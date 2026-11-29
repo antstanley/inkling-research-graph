@@ -1,4 +1,11 @@
 url	depth	status	summary	cited_by
+http://2001.ukrcensus.gov.ua/eng	4	summarized	notes/web/sol/source-c8f2b5596cf895a5.md	
+http://2001.ukrcensus.gov.ua/eng/results/general/language	4	summarized	notes/web/sol/source-03cbdb9424d484da.md	
+http://2001.ukrcensus.gov.ua/eng/results/general/language/Kiev	4	summarized	notes/web/sol/source-86fb74b2d88bd519.md	
+http://2012.sharcs.org/slides/stevens.pdf	4	summarized	notes/web/sol/source-bf957fcc4aab8931.md	
+http://academic.sun.ac.za/su_clast/documents/SALALS2005.pdf	4	summarized	notes/web/sol/source-40c4054b3596bbbd.md	
+http://adminfoo.net/	4	summarized	notes/web/sol/source-24afd9675b90e7bd.md	
+http://docs.jstor.org/jstor-statement-misuse-incident-and-criminal-case.html		summarized	notes/web/sol/source-a197428d5e83e3f7.md	
 http://ftp.gnu.org/gnu/bash	3	summarized	notes/web/sol/source-974e1f742cf27186.md	
 http://incompleteideas.net/book/the-book-2nd.html	3	summarized	notes/web/sol/source-22a4b156923e139f.md	
 http://mirror.techrich.hk/gnu/bash	5	summarized	notes/web/sol/source-5143cf76f63abd0a.md	
@@ -54,7 +61,15 @@ http://www.antipope.org/charlie/old/index.html	3	summarized	notes/web/sol/source
 http://www.antipope.org/charlie/who_am_i/foo.cgi	3	summarized	notes/web/sol/source-069d24c9ef57da3a.md	
 http://www.h2database.com/html/advanced.html	3	summarized	notes/web/sol/source-7cd0763d81970bf4.md	
 https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	3	pending		notes/papers/cachegen.md
+https://9to5mac.com/2016/05/13/apple-officially-acknowledges-reports-of-personal-music-files-being-deleted-itunes-update-coming-next-week-to-hopefully-fix-the-bug		summarized	notes/web/sol/source-39b3e418a21a870e.md	
+https://aanahome.org/		summarized	notes/web/sol/source-6a2fd2b92840e811.md	
+https://abcnews.com/TheLaw/story?id=3175439&page=1		summarized	notes/web/sol/source-30e777818371e6d1.md	
+https://aberteke.walon.org/abertekes-engl.html		summarized	notes/web/sol/source-4fc38b3f83bcd71c.md	
+https://about.jstor.org/products/journals-and-primary-sources/licensed-collections/global-plants		summarized	notes/web/sol/source-bbe97971b14c765b.md	
+https://about.jstor.org/students-and-researchers		summarized	notes/web/sol/source-a5012252afaf83e8.md	
 https://acordo.net/acordo/wp-content/uploads/2020/08/Role-of-Emotion-in-Believable-AgentsBATES.pdf		summarized	notes/expanded/W1993584577.md	
+https://aeon.co/essays/how-did-science-come-to-speak-only-english		summarized	notes/web/sol/source-7b6d17c2978b9adb.md	
+https://aflang.humanities.ucla.edu/language-materials/chadic-languages/hausa/hausa-language-variation-dialects	4	summarized	notes/web/sol/source-6a38c8d3017e7630.md	
 https://ai.google.dev/gemini-api/docs/caching?lang=python	2	summarized	notes/web/gemini-caching.md	notes/papers/epic.md
 https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	3	summarized	notes/web/meta-llama-3-2.md	notes/papers/kvlink.md
 https://ai2-website.s3.amazonaws.com/publications/aristo-milestone.pdf		summarized	notes/expanded/W3122807568.md	
@@ -425,8 +440,10 @@ https://docs.vllm.ai/en/latest	4	summarized	notes/web/vllm-docs.md	https://docs.
 https://docs.vllm.ai/en/latest/design/prefix_caching	5	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
 https://docs.vllm.ai/en/latest/getting_started/installation/gpu		summarized	notes/web/sol/source-54d542b0c28eb6aa.md	
 https://docs.z.ai/guides/capabilities/thinking-mode	2	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
+https://drops.dagstuhl.de/storage/00lipics/lipics-vol287-itcs2024/LIPIcs.ITCS.2024.93/LIPIcs.ITCS.2024.93.pdf		summarized	notes/expanded/W4200630731.md	
 https://duo.com/blog		summarized	notes/web/sol/source-71faba6319121b78.md	
 https://dwheeler.com/flawfinder	3	summarized	notes/web/sol/source-d9eef7f29c012bb0.md	
+https://education.eb.com/en-US?target=https%3A%2F%2Facademic.eb.com%2Flevels%2Fcollegiate%2Farticle%2FCypriot-syllabary%2F28419		summarized	notes/web/sol/source-facce6d6b8bd8215.md	
 https://emscripten.org/	3	summarized	notes/web/sol/source-befb7d706fb2776b.md	
 https://en.cppreference.com/cpp/error/assert	4	summarized	notes/web/sol/source-195008cb0fff51c3.md	
 https://en.cppreference.com/cpp/error/exception/what		summarized	notes/web/sol/source-9d6ae6a549f07306.md	
@@ -1146,6 +1163,7 @@ https://goodreads.com/book/show/4004240.Stranger_In_A_Strange_Land	3	summarized	
 https://goodreads.com/book/show/40445.Altered_Carbon__Takeshi_Kovacs___1_	3	summarized	notes/web/sol/source-bbb83421e36b0c42.md	
 https://goodreads.com/book/show/6561374.We_Can_Remember_It_for_You_Wholesale	3	summarized	notes/web/sol/source-b59f821f8a7755c8.md	
 https://goodreads.com/book/show/81992.Singularity_Sky__Eschaton___1_	3	summarized	notes/web/sol/source-bfd810eff2fbc6ef.md	
+https://graphics.stanford.edu/courses/cs468-06-fall/Papers/06%20indyk%20motwani%20-%20stoc98.pdf		summarized	notes/expanded/W2147717514.md	
 https://hal.science/hal-01120553v1	3	summarized	notes/web/sol/source-35c6656f93129719.md	
 https://hazyresearch.stanford.edu/	3	summarized	notes/web/sol/source-47c00c7aa1f10f21.md	
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	3	summarized	notes/web/sol/source-09bd9ce975aad7fc.md	
@@ -1662,6 +1680,7 @@ https://openrouter.ai/thinkingmachines/inkling-2-mini	3	summarized	notes/web/sol
 https://openslr.org/12	3	summarized	notes/web/sol/source-532f4b4451c9bc92.md	
 https://opensource.org/license/Apache-2.0		summarized	notes/web/sol/source-7c75c9068448b390.md	
 https://opensource.org/license/MIT	4	summarized	notes/web/sol/source-91364d39846cffe4.md	
+https://openssl-library.org/policies/releasestrat/index.html		summarized	notes/web/sol/source-7f18e13bd41c3127.md	
 https://openwrt.org/docs/guide-developer/mac.address	3	summarized	notes/web/sol/source-187b177b7b61a8a8.md	
 https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	3	summarized	notes/web/sol/source-2c30aab3e1040803.md	notes/papers/autellix.md
 https://pages.cs.wisc.edu/~sifakis/papers/SPGrid.pdf		summarized	notes/expanded/W2128943711.md	
@@ -1673,6 +1692,7 @@ https://people.cs.georgetown.edu/~jfineman/papers/csb.pdf		summarized	notes/expa
 https://people.cs.umass.edu/~dganesan/papers/MobiSys12-Falcon.pdf		summarized	notes/expanded/W2133253683.md	
 https://people.csail.mit.edu/brooks/idocs/VonNeumann_EDVAC.pdf		summarized	notes/expanded/W2117489143.md	
 https://people.csail.mit.edu/matei/papers/2015/sigmod_spark_sql.pdf		summarized	notes/expanded/W2038412523.md	
+https://people.eecs.berkeley.edu/~daw/papers/diversevul-raid23.pdf		summarized	notes/expanded/W4387298393.md	
 https://platform.kimi.com/	3	summarized	notes/web/sol/source-537a17c6196b83ad.md	
 https://platform.kimi.com/docs/api/chat	3	summarized	notes/web/sol/source-1246916fdab90ccb.md	
 https://platform.kimi.com/docs/api/join-the-community	3	summarized	notes/web/sol/source-e9eac9a8442994d1.md	
@@ -1690,6 +1710,7 @@ https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-me
 https://platform.openai.com/docs/guides/batch	3	pending		notes/papers/mooncake.md
 https://platform.openai.com/docs/guides/chat-completions	3	pending		notes/papers/autellix.md
 https://play.google.com/store/apps/details?id=com.arm.aichat	3	summarized	notes/web/sol/source-cb4ab038097c9ee1.md	
+https://play.google.com/store/books/details/Neal_Stephenson_Fall_Or_Dodge_in_Hell?id=a6ZtDwAAQBAJ		summarized	notes/web/sol/source-210009148cde34f1.md	
 https://play.google.com/store/books/details?id=PctFEAAAQBAJ	3	summarized	notes/web/sol/source-ea2619be6517c862.md	
 https://play.jqlang.org/	3	summarized	notes/web/sol/source-ddff347fe1e757c9.md	
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3383002		summarized	notes/expanded/W2008985174.md	
@@ -1716,6 +1737,7 @@ https://python.langchain.com/docs/modules/chains	2	pending		notes/papers/cachebl
 https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db	3	pending		notes/papers/cachegen.md
 https://pytorch.org/blog/flash-decoding	3	summarized	notes/web/sol/source-ff121b570cdbfa42.md	notes/papers/lragent.md
 https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	3	pending		notes/papers/droidspeak.md
+https://qualreseachmethods.wordpress.com/wp-content/uploads/2016/05/thomas_2006_a-general-inductive-approach.pdf		summarized	notes/expanded/W2150104072.md	
 https://raw.githubusercontent.com/weedge/learn/8f24d466dbdfc4531f575e2fd6075a274d0f2f68/gpu/Parallel%20Top-K%20Algorithms%20on%20GPU-%20A%20Comprehensive%20Study%20and%20New%20Methods.pdf		summarized	notes/expanded/W4388031374.md	
 https://raw.githubusercontent.com/yhirose/cpp-httplib/refs/heads/master/httplib.h	3	summarized	notes/web/sol/source-59708b3553ff333e.md	
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-vllm.md	https://thinkingmachines.ai/model-card/inkling-2-mini
@@ -1837,6 +1859,7 @@ https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	3	summarized	notes/w
 https://upnp.org/resources/draft-leach-uuids-guids-00.txt	3	summarized	notes/web/sol/source-2e81911510250e0f.md	
 https://ur.wikipedia.org/wiki/%D8%A2%DB%8C%D8%B2%D9%88_639-1_%D8%B1%D9%85%D9%88%D8%B2_%DA%A9%DB%8C_%D9%81%DB%81%D8%B1%D8%B3%D8%AA	3	summarized	notes/web/sol/source-5fc0d28f6aa34be5.md	
 https://url.spec.whatwg.org/	3	summarized	notes/web/sol/source-3d0da7a961d5fb1a.md	
+https://uuidtools.com/uuid-versions-explained		summarized	notes/web/sol/source-43d99868a91623be.md	
 https://valgrind.org/	3	summarized	notes/web/sol/source-327c867742cfddcf.md	
 https://visualstudio.microsoft.com/	3	summarized	notes/web/sol/source-f4f391a6f13d6863.md	
 https://visualstudio.microsoft.com/vs/community	3	summarized	notes/web/sol/source-8c3781ac65917082.md	
@@ -1874,6 +1897,7 @@ https://web.archive.org/web/20251107001604/https://www.itu.int/rec/dologin_pub.a
 https://web.archive.org/web/20251118193654/https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/21_ACPI_Data_Tables_and_Table_Def_Language/ACPI_Data_Tables.html	3	summarized	notes/web/sol/source-60fd85682d73544c.md	
 https://web.archive.org/web/20251228060548/https://lwn.net/Articles/895444	3	summarized	notes/web/sol/source-ed357b16e1175dc0.md	
 https://web.archive.org/web/20260508193148/https://www.rfc-editor.org	3	summarized	notes/web/sol/source-69d96372cce506dd.md	
+https://web.stanford.edu/class/ee398a/handouts/papers/WittenACM87ArithmCoding.pdf		summarized	notes/expanded/W2129652681.md	
 https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf		summarized	notes/expanded/W2173213060.md	
 https://workspace.google.com/solutions/ai	3	summarized	notes/web/sol/source-f008d72d63f402a0.md	notes/papers/sarathi-serve.md
 https://www.aclweb.org/anthology/2020.acl-main.130.pdf		summarized	notes/expanded/W3034446185.md	
@@ -1976,15 +2000,18 @@ https://www.cis.upenn.edu/~mhnaik/papers/eurosys11.pdf		summarized	notes/expande
 https://www.clickssl.net/blog/best-ssl-certificate-providers	3	summarized	notes/web/sol/source-01cc4e660bd3c6e5.md	
 https://www.codacy.com/	3	summarized	notes/web/sol/source-206a62a840213c63.md	
 https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/agents98.pdf		summarized	notes/expanded/W2028476706.md	
+https://www.cs.princeton.edu/courses/archive/spring13/cos598C/broder97resemblance.pdf		summarized	notes/expanded/W2132069633.md	
 https://www.cs.umass.edu/~dganesan/papers/Ubicomp13-PPM.pdf		summarized	notes/expanded/W2102346651.md	
 https://www.csd.uwo.ca/~hlutfiyy/Perv/Papers/weiser91.pdf		summarized	notes/expanded/W1647826363.md	
 https://www.cursor.com/	3	pending		notes/papers/droidspeak.md
 https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	3	summarized	notes/web/sol/source-9da4da0ac3db1acb.md	notes/papers/cachegen.md
+https://www.databricks.com/blog/mpt-7b	3	summarized	notes/web/sol/source-2d3d33cc72748f43.md	
 https://www.doi.org/	2	summarized	notes/web/sol/source-770d35522c1668bf.md	
 https://www.doi.org/the-community/what-are-registration-agencies	3	summarized	notes/web/sol/source-317fca7f915a498f.md	
 https://www.doi.org/the-foundation/about-us	3	summarized	notes/web/sol/source-ec690794162f547c.md	
 https://www.doi.org/the-identifier/what-is-a-doi	3	summarized	notes/web/sol/source-ab54ae58b4d7d8ff.md	
 https://www.elastic.co/contact	3	summarized	notes/web/sol/source-57ac561f56672cfe.md	
+https://www.enterprisedb.com/		summarized	notes/web/sol/source-a0b72535ae54fa50.md	
 https://www.factorio.com/	3	summarized	notes/web/sol/source-0685bc7f9533b71d.md	
 https://www.fsf.org/about/dmca-notice	3	summarized	notes/web/sol/source-082481a0d774d1ee.md	
 https://www.fsf.org/appeal?mtm_campaign=fall26&mtm_source=banner	3	summarized	notes/web/sol/source-bd9ce69b2800f97c.md	
@@ -2378,19 +2405,137 @@ https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mn	3	summarized	notes/web/sol/source-d60c149e098ab3c2.md	
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mr	3	summarized	notes/web/sol/source-f780bc32175cf8fe.md	
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ms	3	summarized	notes/web/sol/source-b9aef8525ca364ae.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mt	3	summarized	notes/web/sol/source-825af2fe56ed5123.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=my	3	summarized	notes/web/sol/source-f324d75f2f5c6843.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=na	3	summarized	notes/web/sol/source-1913926262c269d2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nb	3	summarized	notes/web/sol/source-ef54199bda2d5de5.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nd	3	summarized	notes/web/sol/source-227a640123d0066a.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ne	3	summarized	notes/web/sol/source-7fb4ec394c343088.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ng	3	summarized	notes/web/sol/source-ad8396146f9ac204.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nl	3	summarized	notes/web/sol/source-b6678f1895881c2b.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nn	3	summarized	notes/web/sol/source-0a1afd0a7b5752a7.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=no	3	summarized	notes/web/sol/source-48774cbdc6a55a03.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nr	3	summarized	notes/web/sol/source-7f4f689bc5e99a8d.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=nv	3	summarized	notes/web/sol/source-e9980a47adc11165.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ny	3	summarized	notes/web/sol/source-91ffb6d3d250e423.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=oc	3	summarized	notes/web/sol/source-1660049d4cc06c07.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=oj	3	summarized	notes/web/sol/source-b3ade4fabd7cf08a.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=om	3	summarized	notes/web/sol/source-1f960c6d7e5c364a.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=or	3	summarized	notes/web/sol/source-f64d0040426a528c.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=os	3	summarized	notes/web/sol/source-5c5e7fc4d591c92b.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=pa	3	summarized	notes/web/sol/source-c9d25f98b9609673.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=pi	3	summarized	notes/web/sol/source-37cc39f7b300243e.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=pl	3	summarized	notes/web/sol/source-a3d0d96b5352583a.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ps	3	summarized	notes/web/sol/source-bb368c63881ab2e8.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=pt	3	summarized	notes/web/sol/source-b8bc6a842c3350d8.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=qu	3	summarized	notes/web/sol/source-b08ea022a53c3f39.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=rm	3	summarized	notes/web/sol/source-e8c4f1acb833eaeb.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=rn	3	summarized	notes/web/sol/source-d4a2557dc45c7d72.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ro	3	summarized	notes/web/sol/source-7bee0b8427dbd37b.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ru	3	summarized	notes/web/sol/source-bc968bde9c941cda.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=rw	3	summarized	notes/web/sol/source-cb00e951c6fa2e8f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sa	3	summarized	notes/web/sol/source-129054c7bc0b7a01.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sc	3	summarized	notes/web/sol/source-b72f059c55b64028.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sd	3	summarized	notes/web/sol/source-f918dd0317a17582.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=se	3	summarized	notes/web/sol/source-e0cd11e2c701ea7c.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sg	3	summarized	notes/web/sol/source-227b20bffe936d7e.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=si	3	summarized	notes/web/sol/source-204bdd384c8545b6.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sk	3	summarized	notes/web/sol/source-71542a4382be763e.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sl	3	summarized	notes/web/sol/source-54181b13dbc7a415.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sm	3	summarized	notes/web/sol/source-4521d5a5cde196e7.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sn	3	summarized	notes/web/sol/source-9376ddc9929822bb.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=so	3	summarized	notes/web/sol/source-e3b157818460210c.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sq	3	summarized	notes/web/sol/source-fda9329295c95ec4.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sr	3	summarized	notes/web/sol/source-670da617fd8f5884.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ss	3	summarized	notes/web/sol/source-0ac2d94cd599bbfe.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=st	3	summarized	notes/web/sol/source-934a0752bf1cf100.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=su	3	summarized	notes/web/sol/source-f16975b1e7a76fdf.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sv	3	summarized	notes/web/sol/source-92263b867421312d.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=sw	3	summarized	notes/web/sol/source-9ef7e8c1f4e2266f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ta	3	summarized	notes/web/sol/source-46ba90cdf189d3a3.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=te	3	summarized	notes/web/sol/source-badda87408e16391.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tg	3	summarized	notes/web/sol/source-b5150ab6712cb991.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=th	3	summarized	notes/web/sol/source-3b0b5d595f4565de.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ti	3	summarized	notes/web/sol/source-d1f83b5d43bc358f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tk	3	summarized	notes/web/sol/source-22a985fb075ca45d.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tl	3	summarized	notes/web/sol/source-6d183553e68d8f87.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tn	3	summarized	notes/web/sol/source-ecfe4b91ca18fc95.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=to	3	summarized	notes/web/sol/source-524e1e577b6f2b2f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tr	3	summarized	notes/web/sol/source-01cf3d3536048772.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ts	3	summarized	notes/web/sol/source-f8fded1a01b9aad3.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tt	3	summarized	notes/web/sol/source-7d7a2b1ff048cbff.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=tw	3	summarized	notes/web/sol/source-e8c3a9e4d89dc521.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ty	3	summarized	notes/web/sol/source-a2480464b304d677.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ug	3	summarized	notes/web/sol/source-a02441d908797792.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=uk	3	summarized	notes/web/sol/source-b977935bd80a4224.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ur	3	summarized	notes/web/sol/source-f022810d5e520176.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=uz	3	summarized	notes/web/sol/source-8536dfc060460211.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ve	3	summarized	notes/web/sol/source-c29bb8319a6fe033.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=vi	3	summarized	notes/web/sol/source-e0e1c102c9b0ab48.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=vo	3	summarized	notes/web/sol/source-c4eeb78041235110.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=wa	3	summarized	notes/web/sol/source-774a6c272052f2e9.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=wo	3	summarized	notes/web/sol/source-bf840c096316d418.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=xh	3	summarized	notes/web/sol/source-d2af3bbb296239a3.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=yi	3	summarized	notes/web/sol/source-aaa9cdd9aec65b8e.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=yo	3	summarized	notes/web/sol/source-9f48f77f68c55159.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=za	3	summarized	notes/web/sol/source-94bf73dedeed4e96.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=zh	3	summarized	notes/web/sol/source-7f83e2e39bfa8ad2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=zu	3	summarized	notes/web/sol/source-12ff4ecb71e4ef39.md	
+https://www.microsoft.com/en-us/copilot		summarized	notes/web/sol/source-8078d80f243bee62.md	
 https://www.microsoft.com/en-us/microsoft-copilot	3	pending		notes/papers/sarathi-serve.md
 https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf		summarized	notes/expanded/W2982157693.md	
+https://www.mkdocs.org/	3	summarized	notes/web/sol/source-886bbaf8ad505ed6.md	
 https://www.moltbook.com/	2	summarized	notes/web/moltbook.md	notes/papers/tokendance.md
+https://www.moltbook.com/developers/apply	3	summarized	notes/web/sol/source-1e97a592af0bd935.md	
+https://www.moltbook.com/m	3	summarized	notes/web/sol/source-9728b255f1942857.md	
+https://www.moltbook.com/u	3	summarized	notes/web/sol/source-9810cf57221ef74d.md	
 https://www.mosaicml.com/blog/mpt-7b	3	pending		notes/papers/prompt-cache.md
-https://www.mturk.com/	3	pending		notes/papers/cachegen.md
+https://www.msys2.org/	3	summarized	notes/web/sol/source-d79f9aa200087f7a.md	
+https://www.mturk.com/	3	summarized	notes/web/sol/source-637a3623554fabe9.md	notes/papers/cachegen.md
+https://www.mustgo.com/worldlanguages/bahasa-indonesia	5	summarized	notes/web/sol/source-7981601fb4571cdd.md	
+https://www.mustgo.com/worldlanguages/language-difficulty	5	summarized	notes/web/sol/source-30fc7fc2a594d053.md	
+https://www.mustgo.com/worldlanguages/lao	5	summarized	notes/web/sol/source-46423220331b4fab.md	
+https://www.mustgo.com/worldlanguages/swahili	5	summarized	notes/web/sol/source-e75dc3c58907db51.md	
+https://www.mustgo.com/worldlanguages/xhosa	5	summarized	notes/web/sol/source-ce551c45416e8c01.md	
 https://www.nature.com/articles/s41586-025-09422-z.pdf		summarized	notes/expanded/W4414281281.md	
+https://www.nealstephenson.com/	3	summarized	notes/web/sol/source-3dfc061c483f5d9c.md	
+https://www.nealstephenson.com/acknowledgments.html	3	summarized	notes/web/sol/source-2b8eceb27f9e5bfc.md	
 https://www.nealstephenson.com/anathem.html	2	summarized	notes/web/sol/source-6bf6f26ecef3d907.md	https://www.harpercollins.com/pages/privacy-notice-highlights
+https://www.nealstephenson.com/baroque-cycle	3	summarized	notes/web/sol/source-0bd9eb01e8b8f360.md	
+https://www.nealstephenson.com/blue-origin.html	3	summarized	notes/web/sol/source-b5aed4d2fb9f28a9.md	
+https://www.nealstephenson.com/books	3	summarized	notes/web/sol/source-703bc2bccf664e53.md	
+https://www.nealstephenson.com/chefsteps.html	3	summarized	notes/web/sol/source-607463489989cb0e.md	
+https://www.nealstephenson.com/contact.html	3	summarized	notes/web/sol/source-432a3de2ec3ba40e.md	
+https://www.nealstephenson.com/cryptonomicon.html	3	summarized	notes/web/sol/source-315d509d78e0e286.md	
+https://www.nealstephenson.com/d-heavy-water.html	3	summarized	notes/web/sol/source-9d963b76eff8c3bc.md	
+https://www.nealstephenson.com/fall,-or-dodge-in-hell.html	3	summarized	notes/web/sol/source-2fe976ec8c9d3850.md	
+https://www.nealstephenson.com/furlong-fortnight-bureau.html	3	summarized	notes/web/sol/source-abd0290984164d7c.md	
+https://www.nealstephenson.com/hieroglyph.html	3	summarized	notes/web/sol/source-f912c13ec61f59ad.md	
+https://www.nealstephenson.com/in-the-beginning-was-the-command-line.html	3	summarized	notes/web/sol/source-736698f67e89d3e2.md	
+https://www.nealstephenson.com/iv-labs.html	3	summarized	notes/web/sol/source-a8c40078237442be.md	
+https://www.nealstephenson.com/magic-leap.html	3	summarized	notes/web/sol/source-69597e7a309cf587.md	
+https://www.nealstephenson.com/photos.html	3	summarized	notes/web/sol/source-c8cbed6d5925e19a.md	
+https://www.nealstephenson.com/polostan.html	3	summarized	notes/web/sol/source-81c9d8646d776d97.md	
+https://www.nealstephenson.com/reamde.html	3	summarized	notes/web/sol/source-420b11048362fc47.md	
+https://www.nealstephenson.com/seveneves.html	3	summarized	notes/web/sol/source-447ce4b1fc3008b3.md	
+https://www.nealstephenson.com/snow-crash.html	3	summarized	notes/web/sol/source-e7f480c19ed594d0.md	
+https://www.nealstephenson.com/social-media.html	3	summarized	notes/web/sol/source-3129ce50f314bc41.md	
+https://www.nealstephenson.com/some-remarks.html	3	summarized	notes/web/sol/source-f514ad4e34cbe8dd.md	
+https://www.nealstephenson.com/subutai.html	3	summarized	notes/web/sol/source-be878d5243d825b9.md	
+https://www.nealstephenson.com/termination-shock.html	3	summarized	notes/web/sol/source-10e7088606c62ad6.md	
+https://www.nealstephenson.com/the-big-u.html	3	summarized	notes/web/sol/source-3721b56e7c82e52b.md	
+https://www.nealstephenson.com/the-diamond-age.html	3	summarized	notes/web/sol/source-d59596c81d03f02a.md	
+https://www.nealstephenson.com/tour.html	3	summarized	notes/web/sol/source-8f3353b1bec26a15.md	
+https://www.nealstephenson.com/zodiac.html	3	summarized	notes/web/sol/source-ae84b8a9f621ebe8.md	
 https://www.nsf-shrec.org/sites/default/files/2024-03/Li_CF12.pdf		summarized	notes/expanded/W2082453115.md	
-https://www.nvidia.com/en-us/data-center/dgx-platform	3	pending		notes/papers/sarathi-serve.md
+https://www.nvidia.com/en-us/data-center/dgx-platform	3	summarized	notes/web/sol/source-8509ad4caee90237.md	notes/papers/sarathi-serve.md
 https://www.nvidia.com/location-selector		summarized	notes/web/sol/source-35089228616a9ec8.md	
 https://www.openclaw.org/		summarized	notes/web/sol/source-8137d65105f91d88.md	
 https://www.percona.com/blog/store-uuid-optimized-way		summarized	notes/web/sol/source-aa0432032a119d57.md	
 https://www.perplexity.ai/	3	pending		notes/papers/cachegen.md | notes/papers/sarathi-serve.md
+https://www.postgresql.org/docs/9.4/datatype-uuid.html		summarized	notes/web/sol/source-628ece7e2bd16a99.md	
+https://www.postgresql.org/docs/9.6/pgcrypto.html	4	summarized	notes/web/sol/source-32082a7f004a44bd.md	
+https://www.postgresql.org/docs/9.6/uuid-ossp.html		summarized	notes/web/sol/source-77d90c91f093b59c.md	
 https://www.proceedings.com/content/075/075280-0242open.pdf		summarized	notes/expanded/W7133192941.md	
 https://www.proceedings.com/content/079/079017-2447open.pdf		summarized	notes/expanded/W4415796795.md	
 https://www.proceedings.com/content/079/079017-3180open.pdf		summarized	notes/expanded/W4415796210.md	
@@ -2398,26 +2543,137 @@ https://www.proceedings.com/content/079/079017-3381open.pdf		summarized	notes/ex
 https://www.proceedings.com/content/079/079017-3801open.pdf		summarized	notes/expanded/W4415795411.md	
 https://www.proceedings.com/content/085/085713-0966open.pdf		summarized	notes/expanded/W4407123430.md	
 https://www.proceedings.com/content/085/085713-2914open.pdf		summarized	notes/expanded/W4415330307.md	
+https://www.projectpro.io/	3	summarized	notes/web/sol/source-01e06b822d692c7c.md	
+https://www.projectpro.io/article/-python-nlp-libraries/767	3	summarized	notes/web/sol/source-2c429325a9e36e3d.md	
+https://www.projectpro.io/article/10-nlp-techniques-every-data-scientist-should-know/415	3	summarized	notes/web/sol/source-1a929cf04d327ca3.md	
+https://www.projectpro.io/article/agentic-ai-developer/1180	3	summarized	notes/web/sol/source-1fd13c607b066803.md	
+https://www.projectpro.io/article/agentic-rag/1185	3	summarized	notes/web/sol/source-c2fda0d4e782895c.md	
+https://www.projectpro.io/article/artificial-intelligence-project-ideas/461	3	summarized	notes/web/sol/source-55d7ad15392da7cf.md	
+https://www.projectpro.io/article/azure-devops-interview-questions/888	3	summarized	notes/web/sol/source-5b18e984fbb4401c.md	
+https://www.projectpro.io/article/bert-nlp-model-explained/558	3	summarized	notes/web/sol/source-a78b651d2471d9ae.md	
+https://www.projectpro.io/article/fake-news-detection-project/854	3	summarized	notes/web/sol/source-686e6ed92d1c3573.md	
+https://www.projectpro.io/article/gpt3-vs-gpt4/816	3	summarized	notes/web/sol/source-8298dec4d59d44ea.md	
+https://www.projectpro.io/article/knowledge-representation-in-ai/1181	3	summarized	notes/web/sol/source-87d386571b091516.md	
 https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	2	summarized	notes/web/sol/source-209ae3204219e5f8.md	notes/papers/cacheblend.md | notes/papers/cachegen.md
+https://www.projectpro.io/article/lstm-model/832	3	summarized	notes/web/sol/source-2cae58bc3fb16e28.md	
+https://www.projectpro.io/article/machine-learning-projects-for-resume/466	3	summarized	notes/web/sol/source-4b2b883635100a41.md	
+https://www.projectpro.io/article/nltk/846	3	summarized	notes/web/sol/source-9ef325d186e4546a.md	
+https://www.projectpro.io/article/pandas-cheatsheet/886	3	summarized	notes/web/sol/source-fa88215219438be9.md	
+https://www.projectpro.io/article/sentiment-analysis-project-ideas-with-source-code/518	3	summarized	notes/web/sol/source-907479222cd6a3a2.md	
+https://www.projectpro.io/article/spacy-projects-examples/624	3	summarized	notes/web/sol/source-87be67e0c4202bb1.md	
+https://www.projectpro.io/article/text-summarization-projects/693	3	summarized	notes/web/sol/source-76120a632b63df0d.md	
+https://www.projectpro.io/article/transfer-learning-projects/869	3	summarized	notes/web/sol/source-009b23013c366e8d.md	
+https://www.projectpro.io/article/transformers-bart-model-explained/553	3	summarized	notes/web/sol/source-2d0cd74b8560e0e6.md	
+https://www.projectpro.io/article/what-is-rag/1183	3	summarized	notes/web/sol/source-d33b6899503d1349.md	
+https://www.projectpro.io/blog-category/best-artificial-intelligence-blogs	3	summarized	notes/web/sol/source-65b6023d31b0130d.md	
+https://www.projectpro.io/blog-category/best-aws-cloud-blogs	3	summarized	notes/web/sol/source-b28ed7b17ca2f51a.md	
+https://www.projectpro.io/blog-category/best-big-data-blogs	3	summarized	notes/web/sol/source-e216295601307163.md	
+https://www.projectpro.io/blog-category/best-data-engineering-blogs	3	summarized	notes/web/sol/source-2e89f45f2a8c2071.md	
+https://www.projectpro.io/blog-category/best-data-science-blogs	3	summarized	notes/web/sol/source-2995bc20e5012303.md	
+https://www.projectpro.io/blog-category/best-machine-learning-blogs	3	summarized	notes/web/sol/source-c8275c5e6f252ca4.md	
+https://www.projectpro.io/blog-category/best-microsoft-azure-blogs	3	summarized	notes/web/sol/source-0b1c3eabe6795232.md	
+https://www.projectpro.io/blog/author/daivi	3	summarized	notes/web/sol/source-ca00e88b193db25c.md	
+https://www.projectpro.io/course/natural-language-processing-course	3	summarized	notes/web/sol/source-9801fefb53e4edec.md	
+https://www.projectpro.io/free-learning-resources	3	summarized	notes/web/sol/source-bdf4a173ab2cd7d9.md	
+https://www.projectpro.io/learning-paths/genai-engineer?from=article&source=articleToLearningPath	3	summarized	notes/web/sol/source-76b598714d3f5ba2.md	
+https://www.projectpro.io/project-use-case/agentic-ai-project-to-build-ai-personal-assistant	3	summarized	notes/web/sol/source-be7a79b18afcf0f3.md	
+https://www.projectpro.io/project-use-case/ai-quiz-generator-from-video	3	summarized	notes/web/sol/source-a26ffb2e09aa23a7.md	
+https://www.projectpro.io/project-use-case/apache-iceberg-project-to-build-a-lakehouse	3	summarized	notes/web/sol/source-f6c7bfb6dceb9855.md	
+https://www.projectpro.io/project-use-case/azure-devops-ci-cd-pipeline	3	summarized	notes/web/sol/source-287f5abe338c5128.md	
+https://www.projectpro.io/project-use-case/bert-text-classification-albert-distilbert	3	summarized	notes/web/sol/source-5d62a728d5d04f67.md	
+https://www.projectpro.io/project-use-case/build-refund-request-ai-agent	3	summarized	notes/web/sol/source-10dd77fbe89fb95d.md	
+https://www.projectpro.io/project-use-case/gcp-data-pipeline-example	3	summarized	notes/web/sol/source-4010fc9a7f7e2e9a.md	
+https://www.projectpro.io/project-use-case/looker-studio-dashboard-household-analytics	3	summarized	notes/web/sol/source-9ec39ba8fb1d1a4e.md	
+https://www.projectpro.io/project-use-case/mcp-project-to-build-an-ai-assistant-with-fastmcp	3	summarized	notes/web/sol/source-7bac808e3f141a06.md	
+https://www.projectpro.io/project-use-case/mlops-project-to-build-search-relevancy-algorithm-with-sbert	3	summarized	notes/web/sol/source-1038ad314e2a92d0.md	
+https://www.projectpro.io/project-use-case/nlp-project-for-multi-class-text-classification-using-bert	3	summarized	notes/web/sol/source-114be5c50765afad.md	
+https://www.projectpro.io/project-use-case/outreach-ai-agent-using-crewai	3	summarized	notes/web/sol/source-59803b650f612ffe.md	
+https://www.projectpro.io/project-use-case/wealth-management-agentic-ai-chatbot	3	summarized	notes/web/sol/source-180379096bab14d7.md	
+https://www.projectpro.io/project/project-demo?source=blogBanner	3	summarized	notes/web/sol/source-1763640e4135f505.md	
+https://www.projectpro.io/projects	3	summarized	notes/web/sol/source-c90234bc80fdd89d.md	
+https://www.projectpro.io/projects/data-science-projects	3	summarized	notes/web/sol/source-eaf8cdc0c4c317bb.md	
+https://www.projectpro.io/projects/data-science-projects/data-science-in-finance	3	summarized	notes/web/sol/source-b1816104efed5368.md	
+https://www.projectpro.io/projects/data-science-projects/data-science-projects-in-python	3	summarized	notes/web/sol/source-087f8eef6e4044e0.md	
+https://www.projectpro.io/projects/data-science-projects/data-science-projects-in-r	3	summarized	notes/web/sol/source-aac0805a3cd0ae66.md	
+https://www.projectpro.io/projects/data-science-projects/deep-learning-projects	3	summarized	notes/web/sol/source-369b7b9ae7fde7c0.md	
+https://www.projectpro.io/projects/data-science-projects/keras-deep-learning-projects	3	summarized	notes/web/sol/source-8fcce0fa49fe6987.md	
+https://www.projectpro.io/projects/data-science-projects/machine-learning-in-media-and-entertainment	3	summarized	notes/web/sol/source-12b1d78f7443199b.md	
+https://www.projectpro.io/projects/data-science-projects/machine-learning-in-retail-and-ecommerce	3	summarized	notes/web/sol/source-2ab91750f2eb2f07.md	
+https://www.projectpro.io/projects/data-science-projects/machine-learning-in-telecommunications-industry	3	summarized	notes/web/sol/source-6a484b168bacdc3b.md	
+https://www.projectpro.io/projects/data-science-projects/machine-learning-projects-in-python	3	summarized	notes/web/sol/source-14433aeb33d2fe17.md	
+https://www.projectpro.io/projects/data-science-projects/machine-learning-projects-in-r	3	summarized	notes/web/sol/source-82d874a715433931.md	
+https://www.projectpro.io/projects/data-science-projects/neural-network-projects	3	summarized	notes/web/sol/source-a6e643ce1e97d74e.md	
+https://www.projectpro.io/projects/data-science-projects/nlp-projects	3	summarized	notes/web/sol/source-880938bac47ce869.md	
+https://www.projectpro.io/projects/data-science-projects/pytorch	3	summarized	notes/web/sol/source-2b959e0142d9c1b0.md	
+https://www.projectpro.io/projects/data-science-projects/tensorflow-projects	3	summarized	notes/web/sol/source-f020d0faabfdfad2.md	
+https://www.projectpro.io/recipes	3	summarized	notes/web/sol/source-75514d59a8f332ad.md	
 https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	3	pending		notes/papers/cachegen.md
+https://www.reachthefinals.com/	3	summarized	notes/web/sol/source-4949e40421e229f8.md	
+https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux	3	summarized	notes/web/sol/source-d69790ec3ebbcf1f.md	
 https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	3	pending		notes/papers/pagedattention.md
 https://www.rfc-editor.org/	4	summarized	notes/web/sol/source-56bf964244c09aee.md	
+https://www.rfc-editor.org/info/rfc4122	4	summarized	notes/web/sol/source-7e3f03ce84c52cda.md	
 https://www.rfc-editor.org/info/rfc6901	4	summarized	notes/web/sol/source-e447c98b9082cad1.md	
 https://www.rfc-editor.org/info/rfc6902		summarized	notes/web/sol/source-88c2f0add11568bf.md	
 https://www.rfc-editor.org/info/rfc7396		summarized	notes/web/sol/source-90e7a2a653027911.md	
 https://www.rfc-editor.org/info/rfc8259	4	summarized	notes/web/sol/source-3185ebd63f004c32.md	
+https://www.rfc-editor.org/info/rfc9562	4	summarized	notes/web/sol/source-e7222d1bd88cc8fb.md	
+https://www.rfc-editor.org/rfc/rfc9562.html	3	summarized	notes/web/sol/source-886568d8f77b288e.md	
 https://www.robots.ox.ac.uk/~vgg/publications/2003/Sivic03/sivic03.pdf		summarized	notes/expanded/W2131846894.md	
 https://www.runpod.io/	2	summarized	notes/web/sol/source-b5a578b0056a0146.md	notes/papers/cacheblend.md
+https://www.runpod.io/blog/agents-are-becoming-a-runtime	3	summarized	notes/web/sol/source-ab8c291b1809b2a8.md	
+https://www.runpod.io/blog/inkling-2-mini-on-runpod	3	summarized	notes/web/sol/source-dd988cf043265660.md	
+https://www.runpod.io/blog/one-million-developers	3	summarized	notes/web/sol/source-4ead4409524f465f.md	
+https://www.runpod.io/case-studies/aneta-runpod-case-study	3	summarized	notes/web/sol/source-24c5b6e4edcd5dc0.md	
+https://www.runpod.io/case-studies/civitai-runpod-case-study	3	summarized	notes/web/sol/source-06382213d826ec7b.md	
+https://www.runpod.io/case-studies/coframe-runpod-case-study	3	summarized	notes/web/sol/source-245638993a1bd644.md	
+https://www.runpod.io/case-studies/gendo-runpod-case-study	3	summarized	notes/web/sol/source-e58ebee6c5d665b9.md	
+https://www.runpod.io/case-studies/glamlabs-runpod-training-case-study	3	summarized	notes/web/sol/source-7bb0d5facb8d5ca1.md	
+https://www.runpod.io/case-studies/how-bottodao-cut-its-ai-art-engines-costs-by-73	3	summarized	notes/web/sol/source-da88a17618b6c075.md	
+https://www.runpod.io/case-studies/how-faceless-video-bootstrapped-to-1m-arr	3	summarized	notes/web/sol/source-827e3e6b58ade31d.md	
+https://www.runpod.io/case-studies/how-nodalview-chose-what-to-move	3	summarized	notes/web/sol/source-1fe4df17004af21f.md	
+https://www.runpod.io/case-studies/how-open-source-films-built-an-open-source-vfx-and-agentic-development-pipeline-on-runpod	3	summarized	notes/web/sol/source-c6be7a8f3df1910e.md	
+https://www.runpod.io/case-studies/how-rendair-cut-client-render-approvals-from-three-months-to-one	3	summarized	notes/web/sol/source-0b3f25db3327597e.md	
+https://www.runpod.io/case-studies/how-scatterlab-powers-1-000-rps-with-runpod	3	summarized	notes/web/sol/source-36dcf10cf9d7156e.md	
+https://www.runpod.io/case-studies/how-segmind-scaled-genai-workloads-10x-without-scaling-costs	3	summarized	notes/web/sol/source-6a07a32c4d19d60c.md	
+https://www.runpod.io/case-studies/how-tool-scales-big-ai-ideas-on-runpod	3	summarized	notes/web/sol/source-4b75dd75a955e7d0.md	
+https://www.runpod.io/case-studies/instaheadshots-case-study-serverless	3	summarized	notes/web/sol/source-6b3ee6997cd12b0b.md	
+https://www.runpod.io/case-studies/krnl-runpod-case-study	3	summarized	notes/web/sol/source-0fced20b14513620.md	
+https://www.runpod.io/enterprise	3	summarized	notes/web/sol/source-9e5b745c58cdc591.md	
+https://www.runpod.io/legal/compliance	3	summarized	notes/web/sol/source-4fc8add78eec8409.md	
+https://www.runpod.io/pricing	3	summarized	notes/web/sol/source-bdb62dfdad638106.md	
+https://www.runpod.io/product/cloud-gpus	3	summarized	notes/web/sol/source-8a582599812f92bf.md	
+https://www.runpod.io/product/clusters	3	summarized	notes/web/sol/source-9ba60174bc1d13d2.md	
+https://www.runpod.io/product/serverless	3	summarized	notes/web/sol/source-921704c89498a3d8.md	
+https://www.runpod.io/reports/fall-2026-state-of-ai-compute	3	summarized	notes/web/sol/source-f49db66b3db61043.md	
 https://www.sfbc.com/		summarized	notes/web/sol/source-db8563b55e7251ee.md	
+https://www.sglang.io/blog/inkling-2-small-day0-support	3	summarized	notes/web/sol/source-1224883c9a5edefa.md	
 https://www.slaney.org/malcolm/Microsoft/Slaney2012%28OptimalParametersLocalitySensitiveHashing%29.pdf		summarized	notes/expanded/W2085168338.md	
+https://www.smashwords.com/books/view/702760	3	summarized	notes/web/sol/source-fcaf6a04bb56b7ce.md	
+https://www.star-history.com/	3	summarized	notes/web/sol/source-2426c78ce2d3a306.md	
 https://www.techopedia.com/12-practical-large-language-model-llm-applications	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	3	pending		notes/papers/sarathi-serve.md
-https://www.together.ai/pricing	3	pending		notes/papers/cachegen.md
+https://www.together.ai/pricing	3	summarized	notes/web/sol/source-2e19eb4966799ce1.md	notes/papers/cachegen.md
 https://www.twilio.com/en-us/blog/developers/a-brief-history-of-the-uuid		summarized	notes/web/sol/source-7b6e64bb97ce3006.md	
+https://www.unicode.org/faq/private_use.html	3	summarized	notes/web/sol/source-8e499148c4824146.md	
+https://www.wikidata.org/wiki/Q195284	4	summarized	notes/web/sol/source-5a79e5dc2711ac6c.md	
+https://www.wikidata.org/wiki/Q917906		summarized	notes/web/sol/source-c33227ab7ef26a09.md	
+https://www.youtube.com/watch?v=KwRRuiCCdmc&feature=youtu.be		summarized	notes/web/sol/source-ed06dd27a54eb9c4.md	
+https://www.youtube.com/watch?v=V5vZWHP-RqU&feature=youtu.be		summarized	notes/web/sol/source-0914f8a3ddc00a84.md	
+https://www.zdnet.com/article/tracking-melissas-alter-egos	3	summarized	notes/web/sol/source-a2b0a9966daa781d.md	
 https://x.com/DimitrisPapail/status/1658091355632189440		summarized	notes/web/sol/source-b563280670dfd61a.md	
 https://x.com/GregKamradt/status/1722386725635580292		summarized	notes/web/sol/source-12fb29126a5c7bc9.md	
 https://x.com/GregKamradt/status/1727018183608193393		summarized	notes/web/sol/source-252d8182f203b4fb.md	
 https://x.com/GregKamradt/status/1729573848893579488		summarized	notes/web/sol/source-c8195cd1191aa4fe.md	
-https://you.com/	3	pending		notes/papers/sarathi-serve.md
+https://x.com/eriskiiii	3	summarized	notes/web/sol/source-5d0739ee779fee0d.md	
+https://x.com/openclaw	3	summarized	notes/web/sol/source-aa3119ee44d06d67.md	
+https://x.com/tvnxty/status/2095601307444728212	3	summarized	notes/web/sol/source-ffb420beaed303e9.md	
+https://xml.coverpages.org/iso639a.html	3	summarized	notes/web/sol/source-993b5c0f32b0cd6b.md	
+https://yhirose.github.io/cpp-httplib/en/cookbook/c16-proxy	3	summarized	notes/web/sol/source-7ee95c8f724e2bb2.md	
+https://you.com/	3	summarized	notes/web/sol/source-ef3fdcff2e94470b.md	notes/papers/sarathi-serve.md
 https://yuzhe-fu.github.io/papers/TCSVT.pdf		summarized	notes/expanded/W4394627484.md	
+https://zealdocs.org/	3	summarized	notes/web/sol/source-5e3509867a6889d5.md	
+https://zh.wikipedia.org/wiki/%E9%80%9A%E7%94%A8%E5%94%AF%E4%B8%80%E8%AF%86%E5%88%AB%E7%A0%81	3	summarized	notes/web/sol/source-e4ffe583ab5ce6ef.md	
+https://zh.wikipedia.org/wiki/ISO_639-1%E4%BB%A3%E7%A0%81%E5%88%97%E8%A1%A8	3	summarized	notes/web/sol/source-ae177e4a400a0e16.md	
 https://zhongkan.github.io/static/papers/islped14-drswap.pdf		summarized	notes/expanded/W1964531213.md	
+https://zod.dev/	3	summarized	notes/web/sol/source-1037eea7bbbae1b7.md	
