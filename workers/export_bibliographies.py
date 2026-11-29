@@ -27,6 +27,7 @@ PDF_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\b", re.I)
 PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
 PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
+PDF_DOTTED_NUMBER = re.compile(r"(?<!\S)([1-9]\d{0,3})\.\s+(?=[A-Z][\w'’ -]{1,60},\s*[A-Z]\.)")
 PDF_AUTHOR_YEAR = re.compile(r"^[A-Z][^\n]{3,360}?\b(?:19|20)\d{2}[a-z]?\s*[.)]\s+\w")
 
 
@@ -81,12 +82,14 @@ def extract_pdf(source, layout=False):
     else:
         pages = text.split("\f")
     bibliography = False
+    next_dotted_label = 1
     for number, body in enumerate(pages, 1):
         if body is None:
             return
         heading = PDF_HEADING.search(body)
         if heading:
             bibliography = True
+            next_dotted_label = 1
             body = body[heading.end():]
         if not bibliography:
             continue
@@ -96,6 +99,16 @@ def extract_pdf(source, layout=False):
         page = f"page={number}"
         flattened = " ".join(lines)
         numbered = list(PDF_NUMBER.finditer(flattened))
+        dotted = False
+        if not numbered:
+            dotted_entries = []
+            for match in PDF_DOTTED_NUMBER.finditer(flattened):
+                if int(match[1]) == next_dotted_label + len(dotted_entries):
+                    dotted_entries.append(match)
+            if dotted_entries and (next_dotted_label > 1 or len(dotted_entries) > 1):
+                numbered = dotted_entries
+                next_dotted_label += len(dotted_entries)
+                dotted = True
         assigned = set()
         for index, item in enumerate(numbered):
             end = numbered[index + 1].start() if index + 1 < len(numbered) else len(flattened)
@@ -104,7 +117,8 @@ def extract_pdf(source, layout=False):
                 target = identifier(entry)
                 if target:
                     assigned.add(target)
-                yield page, f"[{item[1]}]", target, entry[:450]
+                label = f"{item[1]}." if dotted else f"[{item[1]}]"
+                yield page, label, target, entry[:450]
         if not numbered:
             for line in lines:
                 author_year = PDF_AUTHOR_YEAR.match(line)
