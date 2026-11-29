@@ -8,6 +8,7 @@ W4281690148	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecd
 W4378505261	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/html/2305.16291v2#bib.bib45	cited arXiv 2006.08381v1 verified by identifier and author list
 W4378505261	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2305.16291v2#page=15	cited arXiv 2006.08381v1 verified by identifier and author list
 W4383097638	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2209.07753v4#page=7	cited arXiv 2006.08381v1 verified by identifier and author list
+W4384304728	https://github.com/lin-tan/clm	https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	replication repository verified against ICSE reference 62
 W4384918448	https://arxiv.org/abs/2306.05949	https://arxiv.org/html/2307.09288v2#bib.bib106	arXiv work verified by the 2023 title and author list, exact revision unresolved
 W4384918448	https://arxiv.org/abs/2306.05949	https://arxiv.org/pdf/2307.09288v2#page=43	arXiv work verified by the 2023 title and author list, exact revision unresolved
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/html/2404.14294v3#bib.bib186	reference 186 verified against the ICLR publication
@@ -17,6 +18,7 @@ W4395065783	source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099
 W4400611829	https://doi.org/10.13140/rg.2.2.28167.37282	https://arxiv.org/html/2407.08454v2#bib.bib40	2023 ResearchGate edition verified by printed DOI and byline
 W4400611829	https://doi.org/10.13140/rg.2.2.28167.37282	https://arxiv.org/pdf/2407.08454v2#page=15	2023 ResearchGate edition verified by printed DOI and byline
 W4400641571	https://github.com/flann-lib/flann	https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	project URL verified for reference 13 after normalizing PDF ligatures
+W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
 W4402671766	source-d5be6af3f94e88e471f19af54fc22ed7af9698112c30160e946b71563c9cba80	https://aclanthology.org/2024.acl-long.172.pdf#page=11	cited arXiv 2304.13343v1 verified by title and author list
 W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp-main.924.pdf#page=6	arXiv work verified by registered metadata and author list, exact revision unresolved
