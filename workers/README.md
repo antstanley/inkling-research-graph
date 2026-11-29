@@ -30,6 +30,8 @@ The chunk worker records a fixed source version and byte hash, divides the extra
 
 The [PDF page corrections](../notes/expanded/pdf-page-corrections.tsv) record cases where embedded form feeds shifted links in an earlier extraction. The `full_review_pdf_page_map` table stores the verified mapping so the original chunk hashes and anchors remain auditable.
 
+The [proceedings footer audit](../notes/expanded/proceedings-footer-audit.tsv) records hash-matched PDFs whose publisher DOI footer was previously exported as a citation. The preferred bibliography retains verified citation targets and links back to the archived source records through the audit's commit column.
+
 ```sh
 python3 workers/full_text_worker.py prepare W4399252473 --fetch
 python3 workers/full_text_worker.py run W4399252473 --limit 8

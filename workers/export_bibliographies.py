@@ -40,6 +40,8 @@ PDF_LINK_SEQUENCE = re.compile(r"\s*1\.\s+https?://\S+\s+2\.\s+https?://\S+\s+3\
 PDF_LINE_DOTTED_NUMBER = re.compile(r"^([1-9]\d{0,3})\.[ \t]+(?=[A-Z]|https?://)", re.M)
 PDF_DOTTED_END = re.compile(r"^(?:Supplement\.|Acknowledg(?:e)?ments[.:]|Publisher['’]s Note)(?:\s|$)", re.I)
 PDF_AUTHOR_YEAR = re.compile(r"^[A-Z][^\n]{3,360}?\b(?:19|20)\d{2}[a-z]?\s*[.)]\s+\w")
+PROCEEDINGS_PDF = re.compile(r"https://(?:www\.)?proceedings\.com/content/\d{3}/(\d{6}-\d{4})open\.pdf")
+PDF_FOLIO = re.compile(r"\d+(?:\s+\d+)*")
 
 
 def plain(html):
@@ -81,9 +83,42 @@ def pdf_text(source, *options):
         return result.stdout.decode("utf-8", errors="replace")
 
 
-def layout_author_year_entries(source, page):
+def pdf_lines(text, footer=None):
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if footer is not None:
+        # The archive adds its own DOI next to the page numbers.
+        for index in range(len(lines) - 1, -1, -1):
+            if footer.fullmatch(lines[index]):
+                return lines[:index]
+            if not PDF_FOLIO.fullmatch(lines[index]):
+                break
+    return lines
+
+
+def proceedings_reference_lines(source, page, text, doi, footer):
+    lines = pdf_lines(text, footer)
+    if doi is None or text.count(doi) != 1 or not any(doi in line for line in lines):
+        return lines
+    # Extraction can move a footer before a column or attach it to a formula.
+    layout = pdf_text(source, "-layout", "-f", str(page), "-l", str(page)) or ""
+    if layout.count(doi) != 1:
+        return lines
+    layout_lines = pdf_lines(layout)
+    if len(pdf_lines(layout, footer)) < len(layout_lines) or any(
+        footer.fullmatch(line) and str(page) in line.split()
+        for line in layout_lines
+    ) or any(
+        footer.fullmatch(column)
+        for line in layout_lines[-12:] if doi in line and line != doi
+        for column in re.split(r"[ \t]{16,}", line)
+    ):
+        return [part for line in lines if (part := line.replace(doi, "").strip())]
+    return lines
+
+
+def layout_author_year_entries(source, page, footer=None):
     text = pdf_text(source, "-layout", "-f", str(page), "-l", str(page))
-    lines = [line.strip() for line in (text or "").splitlines() if line.strip()]
+    lines = pdf_lines(text or "", footer)
     heading = next((index for index, line in enumerate(lines) if PDF_HEADING.fullmatch(line)), None)
     if heading is None:
         return []
@@ -104,7 +139,13 @@ def sequential_labels(matches, start):
     return entries
 
 
-def extract_pdf(source, layout=False):
+def extract_pdf(source, layout=False, resource=""):
+    match = PROCEEDINGS_PDF.fullmatch(resource)
+    doi = None
+    footer = None
+    if match:
+        doi = f"https://doi.org/10.52202/{match[1]}"
+        footer = re.compile(rf"(?:\d+[ \t]+)?{re.escape(doi)}(?:[ \t]+\d+)?")
     options = ["-layout"] if layout else []
     text = pdf_text(source, *options)
     if text is None:
@@ -135,7 +176,7 @@ def extract_pdf(source, layout=False):
             body = body[heading.end():]
         if not bibliography:
             continue
-        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        lines = proceedings_reference_lines(source, number, body, doi, footer)
         if not heading and lines and PDF_APPENDIX.match(lines[0]):
             break
         page = f"page={number}"
@@ -171,7 +212,7 @@ def extract_pdf(source, layout=False):
         if not numbered:
             author_year_entries = [line for line in lines if PDF_AUTHOR_YEAR.match(line)]
             if heading and any(len(entry) > 450 for entry in author_year_entries):
-                layout_entries = layout_author_year_entries(source, number)
+                layout_entries = layout_author_year_entries(source, number, footer)
                 if len(layout_entries) > len(author_year_entries):
                     author_year_entries = layout_entries
             for full_entry in author_year_entries:
@@ -272,7 +313,7 @@ def export_locked(notes, sources, output, prune):
                 extract_html = extract_pmc if pmc else extract
                 entries = extract_html(raw.decode("utf-8", errors="replace"))
             else:
-                entries = extract_pdf(source, "Text was extracted in page layout order." in scope)
+                entries = extract_pdf(source, "Text was extracted in page layout order." in scope, url)
             items = {}
             for anchor, label, target, rendered in entries:
                 identity = anchor, label, target or rendered
