@@ -80,7 +80,10 @@ W3190126809	https://doi.org/10.18653/v1/2021.naacl-main.200	https://aclanthology
 W3190126809	source-44debf3291b66296138f296c47162ef93062d0d4df9178b3d059a689455ff67c	https://aclanthology.org/2022.tacl-1.31.pdf#page=16	arXiv 2107.07261v1 verified by sole registered revision and full byline
 W3195140297	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2108.07732v1#page=26	cited arXiv 2006.08381v1 verified by identifier and author list
 W4281690148	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2206.04615v3#page=63	cited arXiv 2006.08381v1 verified by identifier and author list
+W4310428868	https://arxiv.org/abs/2204.02311	https://arxiv.org/pdf/2211.15533v1#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4315881236	https://arxiv.org/abs/1911.00650	https://arxiv.org/pdf/2301.04246v1#page=56	arXiv family verified from the original bibliography, exact revision unresolved
+W4315881236	https://arxiv.org/abs/2104.05996	https://arxiv.org/pdf/2301.04246v1#page=45	arXiv family verified from the original bibliography, exact revision unresolved
+W4315881236	https://arxiv.org/abs/2104.09995	https://arxiv.org/pdf/2301.04246v1#page=77	arXiv family verified from the original bibliography, exact revision unresolved
 W4317898419	W2951632090	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	arXiv 1906.05416v1 verified by sole registered revision and printed citation
 W4317898419	https://arxiv.org/abs/2004.14503	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	arXiv family verified by printed ID and title, exact revision unresolved
 W4317898419	https://arxiv.org/abs/2105.06912	https://aclanthology.org/2023.tacl-1.1.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
@@ -104,6 +107,11 @@ W4317898419	source-d4bbcabde3b6e3d2c95d1e7b4c525ed1f7be67a6925db3fcd1c8a0e67a296
 W4321448364	https://arxiv.org/abs/1902.00751	https://arxiv.org/pdf/2205.09911v2#page=8	arXiv family verified from the original bibliography, exact revision unresolved
 W4353004366	https://doi.org/10.18653/v1/D19-1599	https://aclanthology.org/2023.tacl-1.17.pdf#page=15	complete DOI verified against printed citation and primary publication
 W4366549767	https://arxiv.org/abs/2102.07350	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf#page=15	arXiv family verified from the original bibliography, exact revision unresolved
+W4366549767	https://arxiv.org/abs/2201.11903	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf#page=15	arXiv family verified from the original bibliography, exact revision unresolved
+W4366549767	https://arxiv.org/abs/2204.14198	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
+W4366549767	https://arxiv.org/abs/2209.15099	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf#page=14	arXiv family verified from the original bibliography, exact revision unresolved
+W4375959372	https://arxiv.org/abs/2211.05100	https://arxiv.org/pdf/2305.04757v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
+W4375959372	https://arxiv.org/abs/2302.07842	https://arxiv.org/pdf/2305.04757v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4378505261	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/html/2305.16291v2#bib.bib45	cited arXiv 2006.08381v1 verified by identifier and author list
 W4378505261	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2305.16291v2#page=15	cited arXiv 2006.08381v1 verified by identifier and author list
 W4380993527	https://arxiv.org/abs/2305.02309	https://arxiv.org/pdf/2306.08568v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
@@ -112,10 +120,13 @@ W4384304728	https://github.com/lin-tan/clm	https://www.cs.purdue.edu/homes/linta
 W4384918448	https://arxiv.org/abs/2306.05949	https://arxiv.org/html/2307.09288v2#bib.bib106	arXiv work verified by the 2023 title and author list, exact revision unresolved
 W4384918448	https://arxiv.org/abs/2306.05949	https://arxiv.org/pdf/2307.09288v2#page=43	arXiv work verified by the 2023 title and author list, exact revision unresolved
 W4386081870	https://arxiv.org/abs/2304.08354	https://arxiv.org/pdf/2308.10848v3#page=12	arXiv family verified from the original bibliography, exact revision unresolved
+W4386081870	https://arxiv.org/abs/2308.08155	https://arxiv.org/pdf/2308.10848v3#page=14	arXiv family verified from the original bibliography, exact revision unresolved
+W4386768656	https://arxiv.org/abs/1807.05358	https://arxiv.org/pdf/2304.11277v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4386908092	https://arxiv.org/abs/2302.12813	https://arxiv.org/pdf/2309.10691v3#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4386908092	https://arxiv.org/abs/2304.12995	https://arxiv.org/pdf/2309.10691v3#page=11	arXiv family verified from the original bibliography, exact revision unresolved
 W4386908092	https://arxiv.org/abs/2306.05301	https://arxiv.org/pdf/2309.10691v3#page=14	arXiv family verified from the original bibliography, exact revision unresolved
 W4387225871	https://arxiv.org/abs/2305.12474	https://arxiv.org/pdf/2309.16609v1#page=34	arXiv family verified from the original bibliography, exact revision unresolved
+W4387293261	https://arxiv.org/abs/2302.12170	https://arxiv.org/pdf/2309.16797v1#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4387293261	https://arxiv.org/abs/2307.03172	https://arxiv.org/pdf/2309.16797v1#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4387559178	https://arxiv.org/abs/2305.14152	https://arxiv.org/pdf/2310.04564v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4387559790	https://arxiv.org/abs/2308.10882	https://arxiv.org/pdf/2310.05209v2#page=13	complete arXiv DOI and sole revision verified on the physical PDF page
@@ -139,6 +150,9 @@ W4388778348	https://arxiv.org/abs/2302.13971	https://aclanthology.org/2023.tacl-
 W4388778348	https://arxiv.org/abs/2307.06908	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4388778348	https://doi.org/10.18653/v1/2020.acl-main.173	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4388778348	https://doi.org/10.18653/v1/2022.acl-long.229	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
+W4389104713	https://arxiv.org/abs/2206.01335	https://arxiv.org/pdf/2302.06527v4#page=19	arXiv family verified from the original bibliography, exact revision unresolved
+W4390690464	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2401.02954v1#page=28	arXiv family verified from the original bibliography, exact revision unresolved
+W4391631327	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2402.03300v3#page=26	arXiv family verified from the original bibliography, exact revision unresolved
 W4391876619	https://doi.org/10.1145/3491102.3502030	https://aclanthology.org/2024.tacl-1.9.pdf#page=12	complete DOI verified against printed citation and primary publication
 W4391901300	https://arxiv.org/abs/2311.04823	https://arxiv.org/pdf/2402.10171v1#page=10	arXiv family verified from the original bibliography, exact revision unresolved
 W4391988257	https://arxiv.org/abs/2307.08691	https://arxiv.org/pdf/2402.12374v1#page=13	arXiv family verified from the original bibliography, exact revision unresolved
@@ -153,33 +167,52 @@ W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/pdf/2404.14294v3#page=33	reference 186 verified against the ICLR publication
 W4395065783	source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6	https://arxiv.org/html/2404.14294v3#bib.bib167	cited arXiv 2310.09499v1 verified by year and byline
 W4395065783	source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6	https://arxiv.org/pdf/2404.14294v3#page=33	cited arXiv 2310.09499v1 verified by year and byline
+W4399174383	https://arxiv.org/abs/2105.09613	https://arxiv.org/pdf/2403.04871v1#page=15	arXiv family verified from the original bibliography, exact revision unresolved
 W4399837985	source-83651d90fe96f137266f662a9c9e740ee6c8082dded93cae49e111fb97d9a406	https://arxiv.org/pdf/2406.12793v2#page=18	arXiv 2309.07045v1 verified by full earlier title and byline
 W4399837985	source-b84997335d6fe92e9999e360adac08c0dc96f6fdd34867cfdfeab0df163aab1f	https://arxiv.org/pdf/2406.12793v2#page=14	arXiv 2404.03648v1 verified by full earlier title and byline
+W4400342789	https://arxiv.org/abs/2403.08540	https://arxiv.org/pdf/2407.01492v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4400342789	https://arxiv.org/abs/2403.16952	https://arxiv.org/pdf/2407.01492v2#page=17	arXiv family verified from the original bibliography, exact revision unresolved
+W4400342789	https://arxiv.org/abs/2404.07177	https://arxiv.org/pdf/2407.01492v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4400611829	https://doi.org/10.13140/rg.2.2.28167.37282	https://arxiv.org/html/2407.08454v2#bib.bib40	2023 ResearchGate edition verified by printed DOI and byline
 W4400611829	https://doi.org/10.13140/rg.2.2.28167.37282	https://arxiv.org/pdf/2407.08454v2#page=15	2023 ResearchGate edition verified by printed DOI and byline
 W4400641571	https://github.com/flann-lib/flann	https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	project URL verified for reference 13 after normalizing PDF ligatures
+W4400681340	https://arxiv.org/abs/2112.00114	https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
+W4400681340	https://arxiv.org/abs/2305.10403	https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4401043863	https://github.com/jinlanfu/GPTScore	https://aclanthology.org/2024.naacl-long.365.pdf#page=1	project URL verified against NAACL PDF footnote 1
 W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
+W4401834466	https://arxiv.org/abs/2305.00447	https://arxiv.org/pdf/2305.19860v5#page=29	arXiv family verified from the original bibliography, exact revision unresolved
+W4401834466	https://arxiv.org/abs/2305.06474	https://arxiv.org/pdf/2305.19860v5#page=29	arXiv family verified from the original bibliography, exact revision unresolved
 W4401834466	https://arxiv.org/abs/2305.07001	https://arxiv.org/pdf/2305.19860v5#page=32	arXiv family verified from the original bibliography, exact revision unresolved
 W4402671766	source-d5be6af3f94e88e471f19af54fc22ed7af9698112c30160e946b71563c9cba80	https://aclanthology.org/2024.acl-long.172.pdf#page=11	cited arXiv 2304.13343v1 verified by title and author list
 W4403160120	https://arxiv.org/abs/2309.16609	https://arxiv.org/pdf/2409.02465v2#page=10	arXiv family verified from the original bibliography, exact revision unresolved
+W4403324134	https://arxiv.org/abs/2310.06825	https://arxiv.org/pdf/2410.05229v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
+W4403324134	https://arxiv.org/abs/2407.21783	https://arxiv.org/pdf/2410.05229v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4403324134	https://arxiv.org/abs/2408.00118	https://arxiv.org/pdf/2410.05229v2#page=14	arXiv family verified from the original bibliography, exact revision unresolved
 W4403883066	https://arxiv.org/abs/2312.11819	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
 W4403883066	source-8ab961b1c9ecde8c07ad69ef234a405e5a251e9c93a1111a544993e68f9747e6	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv sole registered revision matches the printed title and byline
 W4403884021	https://arxiv.org/abs/2305.14325	https://arxiv.org/pdf/2410.02506v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4403884021	https://arxiv.org/abs/2309.07864	https://arxiv.org/pdf/2410.02506v1#page=15	arXiv family verified from the original bibliography, exact revision unresolved
+W4403884021	https://arxiv.org/abs/2310.02170	https://arxiv.org/pdf/2410.02506v1#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4404340748	https://arxiv.org/abs/2404.14688	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	https://arxiv.org/abs/2410.20290	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv 2408.10130v1 verified by sole registered revision and full byline
 W4404340748	source-f3108e1d241466318cf00ee0182451bdc9cb5b5469126ebc0ae1d075eb5fcea2	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv 2310.06201v1 verified by sole registered revision and full byline
 W4404534210	https://arxiv.org/abs/2305.11747	https://arxiv.org/pdf/2311.05232v2#page=44	arXiv family verified from the original bibliography, exact revision unresolved
+W4404534210	https://arxiv.org/abs/2310.11511	https://arxiv.org/pdf/2311.05232v2#page=35	arXiv family verified from the original bibliography, exact revision unresolved
+W4404534210	https://arxiv.org/abs/2312.17044	https://arxiv.org/pdf/2311.05232v2#page=57	arXiv family verified from the original bibliography, exact revision unresolved
 W4404534210	https://arxiv.org/abs/2402.01763	https://arxiv.org/pdf/2311.05232v2#page=42	arXiv family verified from the original bibliography, exact revision unresolved
 W4404534210	https://arxiv.org/abs/2402.09906	https://arxiv.org/pdf/2311.05232v2#page=46	arXiv family verified from the original bibliography, exact revision unresolved
 W4404534210	https://arxiv.org/abs/2402.11457	https://arxiv.org/pdf/2311.05232v2#page=47	arXiv family verified from the original bibliography, exact revision unresolved
 W4404534210	https://arxiv.org/abs/2402.13950	https://arxiv.org/pdf/2311.05232v2#page=48	arXiv family verified from the original bibliography, exact revision unresolved
+W4404534210	https://arxiv.org/abs/2406.13663	https://arxiv.org/pdf/2311.05232v2#page=48	arXiv family verified from the original bibliography, exact revision unresolved
+W4404534210	https://arxiv.org/abs/2406.13692	https://arxiv.org/pdf/2311.05232v2#page=54	arXiv family verified from the original bibliography, exact revision unresolved
 W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp-main.924.pdf#page=6	arXiv work verified by registered metadata and author list, exact revision unresolved
+W4404906917	https://arxiv.org/abs/2311.05437	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4404906917	https://arxiv.org/abs/2311.14332	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4405903187	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2412.19437v2#page=43	arXiv family verified from the original bibliography, exact revision unresolved
+W4405903187	https://arxiv.org/abs/2405.04434	https://arxiv.org/pdf/2412.19437v2#page=37	arXiv family verified from the original bibliography, exact revision unresolved
+W4405903187	https://arxiv.org/abs/2406.11931	https://arxiv.org/pdf/2412.19437v2#page=37	arXiv family verified from the original bibliography, exact revision unresolved
 W4406032263	https://arxiv.org/abs/2403.17844	https://www.proceedings.com/content/085/085713-3786open.pdf#page=19	arXiv family verified from the original bibliography, exact revision unresolved
 W4406032263	https://arxiv.org/abs/2404.07839	https://www.proceedings.com/content/085/085713-3786open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4406032263	https://arxiv.org/abs/2412.06464	https://www.proceedings.com/content/085/085713-3786open.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
@@ -194,9 +227,11 @@ W4407764033	https://arxiv.org/abs/2402.10685	https://proceedings.neurips.cc/pape
 W4407764033	https://arxiv.org/abs/2408.15237	https://proceedings.neurips.cc/paper_files/paper/2025/file/19eae75beed66321d62272e794a9c2ac-Paper-Conference.pdf#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W4407764033	https://arxiv.org/abs/2412.16339	https://proceedings.neurips.cc/paper_files/paper/2025/file/19eae75beed66321d62272e794a9c2ac-Paper-Conference.pdf#page=11	arXiv family verified by printed ID and title, exact revision unresolved
 W4408738433	https://arxiv.org/abs/2205.01068	https://atlarge-research.com/pdfs/2025-cheops-llm.pdf#page=10	arXiv family verified from the original bibliography, exact revision unresolved
+W4408738433	https://arxiv.org/abs/2409.04992	https://atlarge-research.com/pdfs/2025-cheops-llm.pdf#page=9	arXiv family verified from the original bibliography, exact revision unresolved
 W4408847395	https://arxiv.org/abs/2103.03330	https://arxiv.org/pdf/2312.05516v3#page=15	arXiv family verified by printed ID and title, exact revision unresolved
 W4409363627	https://arxiv.org/abs/2309.16157	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928#page=8	arXiv family verified by printed ID and title, exact revision unresolved
 W4411450140	https://arxiv.org/abs/2406.12146	https://arxiv.org/pdf/2403.16218v4#page=22	arXiv family verified from the original bibliography, exact revision unresolved
+W4411551762	https://arxiv.org/abs/2401.01701	https://arxiv.org/pdf/2403.17134v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4414427923	source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6	https://arxiv.org/html/2507.17135v1#bib.bib7	cited arXiv 2406.01125v1 verified by title and author list
 W4414588487	https://arxiv.org/abs/2006.11807	https://www.proceedings.com/content/085/085713-4387open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4414588487	https://arxiv.org/abs/2404.09990	https://www.proceedings.com/content/085/085713-4387open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
@@ -245,6 +280,7 @@ W4415798003	https://arxiv.org/abs/2312.03818	https://www.proceedings.com/content
 W4415798003	https://arxiv.org/abs/2312.08914	https://www.proceedings.com/content/079/079017-1348open.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4415798003	https://arxiv.org/abs/2403.13805	https://www.proceedings.com/content/079/079017-1348open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4415798003	https://arxiv.org/abs/2403.15378	https://www.proceedings.com/content/079/079017-1348open.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4415798094	https://arxiv.org/abs/2401.10744	https://www.proceedings.com/content/079/079017-1097open.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4415798387	https://arxiv.org/abs/2405.19327	https://www.proceedings.com/content/079/079017-0970open.pdf#page=14	arXiv family verified from the original bibliography, exact revision unresolved
 W4415798413	https://arxiv.org/abs/2105.03011	https://www.proceedings.com/content/079/079017-0722open.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4415798413	https://arxiv.org/abs/2307.11088	https://www.proceedings.com/content/079/079017-0722open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
@@ -281,6 +317,8 @@ W4416010183	https://arxiv.org/abs/2503.20783	https://www.proceedings.com/content
 W4416010183	https://arxiv.org/abs/2504.08672	https://www.proceedings.com/content/085/085713-3534open.pdf#page=18	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://arxiv.org/abs/2504.16084	https://www.proceedings.com/content/085/085713-3534open.pdf#page=20	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://doi.org/10.1038/s42256-022-00591-4	https://www.proceedings.com/content/085/085713-3534open.pdf#page=11	journal DOI verified against the printed bibliography
+W4416053139	https://arxiv.org/abs/2407.01284	https://arxiv.org/pdf/2503.07365v2#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4416099982	https://arxiv.org/abs/2407.07000	https://arxiv.org/pdf/2503.22562v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4416284532	https://arxiv.org/abs/2307.13854	https://www.proceedings.com/content/085/085713-4208open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
 W4416284532	https://arxiv.org/abs/2308.00352	https://www.proceedings.com/content/085/085713-4208open.pdf#page=10	arXiv family verified from the original bibliography, exact revision unresolved
 W4416284532	https://arxiv.org/abs/2410.02506	https://www.proceedings.com/content/085/085713-4208open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
