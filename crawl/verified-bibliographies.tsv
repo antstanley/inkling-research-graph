@@ -3,6 +3,9 @@ W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-8548
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
+W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
+W3027879771	https://doi.org/10.1109/tpami.2018.2889473	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	IEEE journal volume and pages verified, printed year differs from issue year
 W3177813494	https://github.com/EleutherAI/gpt-neo	https://arxiv.org/html/2107.03374v2#bib.bib18	unversioned software repository verified against author bibliography
 W3190126809	https://doi.org/10.18653/v1/2020.emnlp-main.712	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
 W3190126809	https://doi.org/10.18653/v1/2021.naacl-main.200	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
@@ -44,6 +47,7 @@ W4388657677	https://doi.org/10.18653/v1/D19-1191	https://arxiv.org/pdf/2110.0661
 W4388778348	https://doi.org/10.18653/v1/2020.acl-main.173	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4388778348	https://doi.org/10.18653/v1/2022.acl-long.229	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4391876619	https://doi.org/10.1145/3491102.3502030	https://aclanthology.org/2024.tacl-1.9.pdf#page=12	complete DOI verified against printed citation and primary publication
+W4393160131	https://arxiv.org/abs/1607.00036	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239#page=8	arXiv family verified by printed ID and title, exact revision unresolved
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/html/2404.14294v3#bib.bib186	reference 186 verified against the ICLR publication
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/pdf/2404.14294v3#page=33	reference 186 verified against the ICLR publication
 W4395065783	source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6	https://arxiv.org/html/2404.14294v3#bib.bib167	cited arXiv 2310.09499v1 verified by year and byline
@@ -64,6 +68,7 @@ W4415798551	https://doi.org/10.1145/3121264.3121266	https://proceedings.neurips.
 W4415798551	https://doi.org/10.5167/uzh-139426	https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	institutional deposit DOI verified against the printed URL and repository registration
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/html/2506.06266v3#bib.bib39	cited arXiv 2502.14617v1 verified by title and byline
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/pdf/2506.06266v3#page=15	cited arXiv 2502.14617v1 verified by title and byline
+W7133214447	https://arxiv.org/abs/1910.07475	https://arxiv.org/pdf/2302.04761v1#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	dataset URL printed in the coauthor manuscript
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1502.03167	https://arxiv.org/html/1806.08804v4#bib.bib18	citation verified against author preprint
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.05493	https://arxiv.org/html/1806.08804v4#bib.bib26	citation verified against author preprint
