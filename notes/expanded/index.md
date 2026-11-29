@@ -1,16 +1,20 @@
 # Expanded academic notes
 
-- [Neural Turing Machines](W2167839676.md) - Source-linked findings.
-- [TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension](W2612431505.md) - Source-linked findings.
-- [Attention Is All You Need](W2626778328.md) - Source-linked findings.
+- [Neural networks and physical systems with emergent collective computational abilities.](W2128084896.md) - Complete extracted-text review.
+- [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
+- [MapReduce: simplified data processing on large clusters](W2173213060.md) - Complete extracted-text review.
+- [Billion-Scale Similarity Search with GPUs](W2593864460.md) - Complete extracted-text review.
+- [TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension](W2612431505.md) - Complete extracted-text review.
+- [Attention Is All You Need](W2626778328.md) - Complete extracted-text review.
+- [The NarrativeQA Reading Comprehension Challenge](W2779681640.md) - Complete extracted-text review.
 - [VirtualHome: Simulating Household Activities Via Programs](W2799002257.md) - Complete extracted-text review.
 - [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Complete extracted-text review.
-- [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Source-linked findings.
-- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2896457183.md) - Source-linked findings.
-- [Decoupled Weight Decay Regularization](W2908510526.md) - Source-linked findings.
-- [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](W2919420119.md) - Source-linked findings.
-- [Generating Long Sequences with Sparse Transformers](W2940744433.md) - Source-linked findings.
-- [Multi-News: A Large-Scale Multi-Document Summarization Dataset and Abstractive Hierarchical Model](W2948120406.md) - Source-linked findings.
+- [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Complete extracted-text review.
+- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2896457183.md) - Complete extracted-text review.
+- [Decoupled Weight Decay Regularization](W2908510526.md) - Complete extracted-text review.
+- [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](W2919420119.md) - Complete extracted-text review.
+- [Generating Long Sequences with Sparse Transformers](W2940744433.md) - Complete extracted-text review.
+- [Multi-News: A Large-Scale Multi-Document Summarization Dataset and Abstractive Hierarchical Model](W2948120406.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Source-linked findings.
 - [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Source-linked findings.
 - [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](W2970641574.md) - Source-linked findings.
@@ -35,6 +39,7 @@
 - [Learning Dense Representations of Phrases at Scale](W3175627818.md) - Source-linked findings.
 - [Generation-Augmented Retrieval for Open-Domain Question Answering](W3176182290.md) - Source-linked findings.
 - [Evaluating Large Language Models Trained on Code](W3177813494.md) - Complete extracted-text review.
+- [♫ MuSiQue: Multihop Questions via Single-hop Question Composition](W3190126809.md) - Complete extracted-text review.
 - [Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](W3196318247.md) - Source-linked findings.
 - [Efficiently Modeling Long Sequences with Structured State Spaces](W3209374680.md) - Source-linked findings.
 - [Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers](W3212459140.md) - Source-linked findings.
@@ -90,6 +95,7 @@
 - [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](W4388584589.md) - Complete extracted-text review.
 - [LLM Augmented Hierarchical Agents](W4388585638.md) - Complete extracted-text review.
 - [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Source-linked findings.
+- [In-Context Retrieval-Augmented Language Models](W4388778348.md) - Complete extracted-text review.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Complete extracted-text review.
 - [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Source-linked findings.
 - [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Source-linked findings.
@@ -109,6 +115,7 @@
 - [LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K](W4391709268.md) - Source-linked findings.
 - [World Model on Million-Length Video And Language With Blockwise RingAttention](W4391833450.md) - Source-linked findings.
 - [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](W4391871644.md) - Source-linked findings.
+- [Lost in the Middle: How Language Models Use Long Contexts](W4391876619.md) - Complete extracted-text review.
 - [Data Engineering for Scaling Language Models to 128K Context](W4391901300.md) - Source-linked findings.
 - [LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens](W4392090070.md) - Source-linked findings.
 - [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md) - Source-linked findings.
@@ -212,6 +219,7 @@
 - [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Complete extracted-text review.
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](W4415622515.md) - Complete extracted-text review.
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Complete extracted-text review.
+- [ArkVale: Efficient Generative LLM Inference with Recallable Key-Value Eviction](W4415795655.md) - Complete extracted-text review.
 - [SGLang: Efficient Execution of Structured Language Model Programs](W4415797413.md) - Complete extracted-text review.
 - [Training-Free Adaptive Diffusion with Bounded Difference Approximation Strategy](W4415799103.md) - Complete extracted-text review.
 - [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](W4415799217.md) - Complete extracted-text review.
@@ -235,6 +243,8 @@
 - [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](W7126190474.md) - Complete extracted-text review.
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](W7127353950.md) - Complete extracted-text review.
 - [OpenAGI: When LLM Meets Domain Experts](W7133192941.md) - Complete extracted-text review.
+- [Focused Transformer: Contrastive Training for Context Scaling](W7133203447.md) - Complete extracted-text review.
+- [Toolformer: Language Models Can Teach Themselves to Use Tools](W7133214447.md) - Complete extracted-text review.
 - [CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](W7133220405.md) - Complete extracted-text review.
 - [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](W7133224090.md) - Complete extracted-text review.
 - [Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models](W7133224126.md) - Complete extracted-text review.

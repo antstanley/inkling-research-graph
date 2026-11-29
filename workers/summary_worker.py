@@ -37,6 +37,8 @@ PUBLISHER_HOSTS = {
     "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
     "drops.dagstuhl.de", "proceedings.iclr.cc", "proceedings.mlsys.org", "www.proceedings.com",
     "www.jstor.org", "danyangzhuo.com", "yuzhe-fu.github.io",
+    "ojs.aaai.org", "pure.mpg.de", "redwood.berkeley.edu", "webpages.charlotte.edu",
+    "webspace.ship.edu",
 }
 SCHEMA = {
     "type": "object",
@@ -139,8 +141,12 @@ def pdf_url(value):
     if not isinstance(value, str):
         return None
     parsed = urlsplit(value)
-    if (parsed.scheme == "https" and parsed.netloc in PUBLISHER_HOSTS
-            and not parsed.fragment and not re.search(r"[\s<>]", value)):
+    if parsed.scheme != "https" or parsed.fragment or re.search(r"[\s<>]", value):
+        return None
+    if parsed.netloc in PUBLISHER_HOSTS:
+        return value
+    if (parsed.netloc == "storage.googleapis.com"
+            and parsed.path.startswith("/deepmind-media/research/")):
         return value
     return None
 
@@ -439,7 +445,7 @@ def summarize(paragraphs):
     return parse_events(auto.stdout)
 
 
-def parse_events(stdout):
+def parse_response(stdout):
     messages = []
     completed = False
     for line in stdout.splitlines():
@@ -456,7 +462,11 @@ def parse_events(stdout):
                 raise ValueError("Summary run produced a tool or other unexpected action")
     if not completed or len(messages) != 1:
         raise ValueError("Expected one structured model response")
-    return json.loads(messages[0])["findings"]
+    return json.loads(messages[0])
+
+
+def parse_events(stdout):
+    return parse_response(stdout)["findings"]
 
 
 def markdown(title, url, digest, findings, paragraphs, scope):

@@ -20,6 +20,8 @@ Sol runs in a temporary directory with a read-only sandbox and shell, unified ex
 
 The `review_scope` field records whether the worker used all available extracted prose or selected passages. The incremental bibliography exporter records the source version, hash, coverage, anchor, and any available target. It preserves earlier records when source files are absent. Run `python3 workers/export_bibliographies.py --prune-cache` after a batch to release completed, hash-matching source files whose bibliography is already recorded. The regular `--fetch` worker also runs the exporter as its cache approaches the `--cache-max-mib` limit.
 
+The [first-hop retrieval ledger](../notes/expanded/direct-first-hop-retrieval.tsv) records citation matches and exact-edition access gaps. [Later retrieval attempts](../notes/expanded/breadth-first-retrieval.tsv) record failed source URLs and any verified alternatives.
+
 ## Full extracted-text review
 
 The chunk worker records a fixed source version and byte hash, divides the extracted text into ordered chunks and stores per-chunk evidence in SQLite. HTML coverage includes body headings, prose, lists, table text and appendices. HTML references are exported separately. PDF coverage includes the text extracted from all pages. Image-only content falls outside both extraction methods.
@@ -31,6 +33,8 @@ python3 workers/full_text_worker.py status W4399252473
 ```
 
 Use `prepare WORK_ID --arxiv ARXIV_ID` for a verified arXiv counterpart of a published DOI, or `--pdf-url URL` for a verified primary PDF. Use `stage WORK_ID` and `collect JOB_DIRECTORY` when Sol must run outside the worker process. Expired chunk leases return to the queue. Calling `prepare` again with the same source and extraction retains completed chunks. The tables `full_reviews` and `full_review_chunks` distinguish complete reviews from active or superseded reviews and track characters, anchors, hashes and findings. The existing summary note remains available until every chunk in the new review has verified evidence.
+
+`stage-batch WORK_ID` stages up to four chunks of one pinned edition for a single tool-disabled Sol reader. Run the printed command in an approved shell and then call `collect-batch JOB_DIRECTORY`. The collector checks each result against its own chunk and retains valid results if another chunk needs a retry.
 
 Public crawl checkpoints omit queued source packets. After restoring a checkpoint, run `prepare WORK_ID --arxiv ARXIV_IDvN --fetch` or `prepare WORK_ID --pdf-url URL --fetch` with the pinned resource reported by the review. Add `--primary-title` when the pinned source has an independently verified title that differs from the index. When the source and chunk hashes match, the worker recreates the pending packets and retains verified findings. Separate reviewed editions appear as separate linked notes under the same work. The summary prompts restrict security, weapons and biological-risk findings to non-operational descriptions.
 
