@@ -99,6 +99,13 @@ def crawl_host(host):
     return host
 
 
+def html_content_regions(url):
+    location = urlsplit(url)
+    if location.hostname == "github.com" and "/" in location.path.strip("/"):
+        return {"article"}
+    return CONTENT_REGIONS
+
+
 def pending_urls(db, count, focus, spread_hosts):
     now = time.time()
     cooling = {row["host"] for row in db.execute(
@@ -369,8 +376,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         text = data.decode("utf-8", errors="replace").replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
-        regions = {"article"} if host == "github.com" else CONTENT_REGIONS
-        parser = BodyParser(regions, include_printed=True)
+        parser = BodyParser(html_content_regions(effective), include_printed=True)
         parser.feed(text)
         if host != "github.com" and not parser.links:
             parser = BodyParser({"body"} if "body" in parser.positions else set(), include_printed=True)

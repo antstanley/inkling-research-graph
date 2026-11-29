@@ -14,7 +14,7 @@ import time
 from urllib.parse import urlsplit
 
 from docx_text import DOCX_MIME, docx_content
-from extract import BodyParser, CONTENT_REGIONS, READABLE_MIMES, open_database, scan_sources
+from extract import BodyParser, READABLE_MIMES, html_content_regions, open_database, scan_sources
 from pdf_text import pdf_pages
 from public_fetch import referral_restriction, validate_url
 from update import QUEUE, canonical_url
@@ -69,8 +69,7 @@ def read_prose(path, mime, url):
     if mime == "text/html":
         text = path.read_text(encoding="utf-8", errors="replace")
         host = urlsplit(url).hostname
-        regions = {"article"} if host == "github.com" else CONTENT_REGIONS
-        parser = ProseParser(regions)
+        parser = ProseParser(html_content_regions(url))
         parser.feed(text)
         passages = parser.paragraphs()
         if not passages and host != "github.com":

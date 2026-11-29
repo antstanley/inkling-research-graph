@@ -1,61 +1,86 @@
-source	target	relation
-https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README companion link
-https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
-https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	README engine link
-https://github.com/Eriskii/inkling-ikv	https://eriskii.net/research/inkling-ikv	README research write-up link
-https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	source link
-https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	source link
-https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	source link
-https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	source link
-https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	source link
-https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link
-https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	source link
-https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
-https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
-https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
-https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
-https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
-https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	source link
-https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
-https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/basics/vision-fine-tuning.md	source link
-https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
-https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
-https://unsloth.ai/docs/models/inkling-2-mini.md	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
-https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
-https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://github.com/unslothai/unsloth	source link
-https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
-https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
-https://claude.ai/	https://claude.ai/login	redirect
-https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
-https://bard.google.com/	https://gemini.google.com/	redirect
-https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/	redirect
-https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
-https://github.com/InternLM/lmdeploy	https://lmdeploy.readthedocs.io/en/latest/	source link
-https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest/	source link
-https://github.com/LMCache/LMCache	https://docs.lmcache.ai/	source link
-https://github.com/NVIDIA/TensorRT-LLM	https://nvidia.github.io/TensorRT-LLM/	source link
-https://github.com/llm-d/llm-d	https://llm-d.ai/docs/architecture	source link
-https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack	redirect
-https://docs.vllm.ai/	https://docs.vllm.ai/en/latest/	redirect
-https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
-https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
-https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
-https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
-https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
-https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching/	related publisher documentation
-https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	redirect
-https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
-https://github.com/Significant-Gravitas/Auto-GPT	https://github.com/Significant-Gravitas/AutoGPT	redirect
-https://github.com/imartinez/privateGPT	https://github.com/zylon-ai/private-gpt	redirect
-https://www.nealstephenson.com/anathem.html	https://www.harpercollins.com/pages/privacy-notice-highlights	current publisher notice for Privacy Policy anchor
+source	target	relation	source_depth	depth_evidence
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README companion link		
+https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link		
+https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	README engine link		
+https://github.com/Eriskii/inkling-ikv	https://eriskii.net/research/inkling-ikv	README research write-up link		
+https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	source link		
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	source link		
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	source link		
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	source link		
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	source link		
+https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link		
+https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	source link		
+https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link		
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link		
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link		
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link		
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini.md	source link		
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	source link		
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link		
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/basics/vision-fine-tuning.md	source link		
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link		
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link		
+https://unsloth.ai/docs/models/inkling-2-mini.md	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link		
+https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://unsloth.ai/docs/models/inkling-2-mini.md	source link		
+https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://github.com/unslothai/unsloth	source link		
+https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect		
+https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect		
+https://claude.ai/	https://claude.ai/login	redirect		
+https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect		
+https://bard.google.com/	https://gemini.google.com/	redirect		
+https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/	redirect		
+https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link		
+https://github.com/InternLM/lmdeploy	https://lmdeploy.readthedocs.io/en/latest/	source link		
+https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest/	source link		
+https://github.com/LMCache/LMCache	https://docs.lmcache.ai/	source link		
+https://github.com/NVIDIA/TensorRT-LLM	https://nvidia.github.io/TensorRT-LLM/	source link		
+https://github.com/llm-d/llm-d	https://llm-d.ai/docs/architecture	source link		
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack	redirect		
+https://docs.vllm.ai/	https://docs.vllm.ai/en/latest/	redirect		
+https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect		
+https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect		
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect		
+https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host		
+https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link		
+https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching/	related publisher documentation		
+https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	redirect		
+https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect		
+https://github.com/Significant-Gravitas/Auto-GPT	https://github.com/Significant-Gravitas/AutoGPT	redirect		
+https://github.com/imartinez/privateGPT	https://github.com/zylon-ai/private-gpt	redirect		
+https://www.nealstephenson.com/anathem.html	https://www.harpercollins.com/pages/privacy-notice-highlights	current publisher notice for Privacy Policy anchor		
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://weaviate.io/	project bibliography reference 1	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://pinecone.io/	project bibliography reference 2	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/spotify/annoy	project bibliography reference 3	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://lucene.apache.org/	project bibliography reference 4	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://github.com/facebookresearch/faiss	project bibliography reference 6	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/pgvector	project bibliography reference 7	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vald.vdaas.org/	project bibliography reference 8	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://qdrant.tech/	project bibliography reference 9	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://trychroma.com/	project bibliography reference 10	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://singlestore.com/	project bibliography reference 11	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://euclidesdb.readthedocs.io/	project bibliography reference 12	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/flann-lib/flann	project bibliography reference 13	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/yahoojapan/NGT	project bibliography reference 14	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/vearch	project bibliography reference 15	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://milvus.io/	project bibliography reference 16	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vespa.ai/	project bibliography reference 17	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://nuclia.com/	project bibliography reference 18	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://marqo.ai/	project bibliography reference 19	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://myscale.com/	project bibliography reference 21	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://opensearch.org/	project bibliography reference 22	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://solr.apache.org/	project bibliography reference 23	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/microsoft/SPTAG	project bibliography reference 24	3	bbe26a160cb5ad55bfa61d2cced8215b39db558b:W4400641571
+http://myscale.com/	https://www.myscale.com/docs/en/overview/	publisher documentation for cited project		

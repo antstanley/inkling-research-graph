@@ -1,15 +1,42 @@
 source	target	relation
+http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 https://arxiv.org/pdf/2006.08381v1	https://pubmed.ncbi.nlm.nih.gov/37271169	linked from note
 https://arxiv.org/pdf/2304.01926v1	https://machinelearning.apple.com/research/high-throughput-vector	linked from note
 https://arxiv.org/pdf/2304.13343v1	https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12	linked from note
 https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
+https://arxiv.org/pdf/2409.09913v1	https://repository.hkust.edu.hk/ir/Record/1783.1-149733	linked from note
 https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
+https://arxiv.org/pdf/2504.10326v1	https://ink.library.smu.edu.sg/sis_research/10277	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://euclidesdb.readthedocs.io/	project bibliography reference 12
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/flann-lib/flann	project bibliography reference 13
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/microsoft/SPTAG	project bibliography reference 24
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/pgvector	project bibliography reference 7
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/spotify/annoy	project bibliography reference 3
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/vearch	project bibliography reference 15
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/yahoojapan/NGT	project bibliography reference 14
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://lucene.apache.org/	project bibliography reference 4
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://marqo.ai/	project bibliography reference 19
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://myscale.com/	project bibliography reference 21
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://nuclia.com/	project bibliography reference 18
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://opensearch.org/	project bibliography reference 22
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://pinecone.io/	project bibliography reference 2
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://qdrant.tech/	project bibliography reference 9
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://singlestore.com/	project bibliography reference 11
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://solr.apache.org/	project bibliography reference 23
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://trychroma.com/	project bibliography reference 10
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vald.vdaas.org/	project bibliography reference 8
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vespa.ai/	project bibliography reference 17
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://weaviate.io/	project bibliography reference 1
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://github.com/facebookresearch/faiss	project bibliography reference 6
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://milvus.io/	project bibliography reference 16
 https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	linked from note
 https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link
 https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
@@ -70,6 +97,7 @@ https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
+https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
 https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note

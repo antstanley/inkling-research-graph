@@ -85,6 +85,7 @@ def main():
     summaries = {}
     edges = set()
     adjacency = defaultdict(set)
+    seed_depths = dict.fromkeys(SEEDS, 0)
 
     def alias(left, right):
         adjacency[left].add((right, 0))
@@ -125,7 +126,15 @@ def main():
             if linked.is_file() and linked.is_relative_to(ROOT):
                 adjacency[source].add((str(linked.relative_to(ROOT)), 1))
     for row in read_rows(REFERENCES):
-        add_reference(row["source"], row["target"], row["relation"])
+        source = row["source"]
+        if row.get("source_depth"):
+            depth = int(row["source_depth"])
+            if depth < 0:
+                raise ValueError(f"Negative verified source depth for {source}")
+            seed_depths[source] = min(seed_depths.get(source, depth), depth)
+            if canonical := canonical_url(source):
+                alias(source, canonical)
+        add_reference(source, row["target"], row["relation"])
     exclusions = citation_exclusions(ROOT / "crawl/excluded-citations.tsv")
     excluded_targets = set()
     graph = ROOT / "graph/citations.tsv"
@@ -138,8 +147,8 @@ def main():
                 excluded_targets.add(target)
                 continue
             adjacency[row["citing_note"]].add((target, 1))
-    depths = dict.fromkeys(SEEDS, 0)
-    pending = deque(SEEDS)
+    depths = dict(seed_depths)
+    pending = deque(seed_depths)
     while pending:
         source = pending.popleft()
         for target, distance in adjacency[source]:
