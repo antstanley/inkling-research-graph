@@ -1,7 +1,7 @@
 url	depth	status	summary	cited_by
 http://ftp.gnu.org/gnu/bash	3	summarized	notes/web/sol/source-974e1f742cf27186.md	
 http://incompleteideas.net/book/the-book-2nd.html	3	summarized	notes/web/sol/source-22a4b156923e139f.md	
-http://mirror.techrich.hk/gnu/bash		summarized	notes/web/sol/source-5143cf76f63abd0a.md	
+http://mirror.techrich.hk/gnu/bash	5	summarized	notes/web/sol/source-5143cf76f63abd0a.md	
 http://smorgasbook.blogspot.com/2015/04/glasshouse-by-charles-stross.html		summarized	notes/web/sol/source-aa212ec8e54454fe.md	
 http://www.aclweb.org/anthology/W/W16/W16-2301	3	pending		notes/papers/pagedattention.md
 http://www.antipope.org/charlie/blog-static	3	summarized	notes/web/sol/source-0393b77677332978.md	
@@ -90,6 +90,7 @@ https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/fine-tuning-
 https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/model-router	9	summarized	notes/web/sol/source-a754666db350078f.md	
 https://azure.microsoft.com/en-us/products/ai-foundry/models		summarized	notes/web/sol/source-968be53ab2cfca6d.md	
 https://bard.google.com/	3	redirect target has no readable public content		notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
+https://bebop.cs.berkeley.edu/pubs/im2004-sparsity.pdf		summarized	notes/expanded/W2130289795.md	
 https://bjoern.hoehrmann.de/	3	summarized	notes/web/sol/source-5c0ee980757c6d1f.md	
 https://blog.character.ai/		summarized	notes/web/sol/source-15c1256fd77e565f.md	
 https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	4	pending		https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024
@@ -1150,6 +1151,7 @@ https://hazyresearch.stanford.edu/	3	summarized	notes/web/sol/source-47c00c7aa1f
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	3	summarized	notes/web/sol/source-09bd9ce975aad7fc.md	
 https://help.openai.com/en	4	summarized	notes/web/sol/source-1ae0d862b26b6618.md	
 https://help.openai.com/en/articles/6614161-how-can-i-contact-support	3	summarized	notes/web/sol/source-6b9fc0521dea03d3.md	
+https://homes.cs.washington.edu/~jfogarty/publications/chi2008-cueflik.pdf		summarized	notes/expanded/W2124332348.md	
 https://homes.cs.washington.edu/~lsz/papers/fze-kdd14.pdf		summarized	notes/expanded/W2090243146.md	
 https://hr.wikipedia.org/wiki/Popis_ISO_639_oznaka_jezika	3	summarized	notes/web/sol/source-959fd388a4056d18.md	
 https://html.spec.whatwg.org/multipage/comms.html	3	summarized	notes/web/sol/source-6fc628156582de8f.md	
@@ -1662,9 +1664,13 @@ https://opensource.org/license/Apache-2.0		summarized	notes/web/sol/source-7c75c
 https://opensource.org/license/MIT	4	summarized	notes/web/sol/source-91364d39846cffe4.md	
 https://openwrt.org/docs/guide-developer/mac.address	3	summarized	notes/web/sol/source-187b177b7b61a8a8.md	
 https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	3	summarized	notes/web/sol/source-2c30aab3e1040803.md	notes/papers/autellix.md
+https://pages.cs.wisc.edu/~sifakis/papers/SPGrid.pdf		summarized	notes/expanded/W2128943711.md	
+https://pages.di.unipi.it/ferragina/cikm2010.pdf		summarized	notes/expanded/W2123142779.md	
 https://papers.nips.cc/paper_files/paper/2025/file/1a074a28c3a6f2056562d00649ae6416-Paper-Conference.pdf		summarized	notes/expanded/W4415273654-ad6ad7404316.md	
 https://par.nsf.gov/servlets/purl/10245792		summarized	notes/expanded/W3095488153.md	
 https://paulrcohen.github.io/papers/Kerr-2011B.pdf		summarized	notes/expanded/W2100404728.md	
+https://people.cs.georgetown.edu/~jfineman/papers/csb.pdf		summarized	notes/expanded/W2126004407.md	
+https://people.cs.umass.edu/~dganesan/papers/MobiSys12-Falcon.pdf		summarized	notes/expanded/W2133253683.md	
 https://people.csail.mit.edu/brooks/idocs/VonNeumann_EDVAC.pdf		summarized	notes/expanded/W2117489143.md	
 https://people.csail.mit.edu/matei/papers/2015/sigmod_spark_sql.pdf		summarized	notes/expanded/W2038412523.md	
 https://platform.kimi.com/	3	summarized	notes/web/sol/source-537a17c6196b83ad.md	
@@ -2330,6 +2336,48 @@ https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=hz	3	summarized	notes/web/sol/source-d7a2273ba6778c21.md	
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ia	3	summarized	notes/web/sol/source-07d95d8b23c1eb4b.md	
 https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=id	3	summarized	notes/web/sol/source-2f1dd41aad816fb2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ie	3	summarized	notes/web/sol/source-11d7eaa73c395026.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ig	3	summarized	notes/web/sol/source-0f2ba4bf71bb5930.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ii	3	summarized	notes/web/sol/source-eceba838d1bdb680.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ik	3	summarized	notes/web/sol/source-6ed3941803ecda74.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=io	3	summarized	notes/web/sol/source-b26f66aa869ff98d.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=is	3	summarized	notes/web/sol/source-1357812251380ea2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=it	3	summarized	notes/web/sol/source-25ef8bb2ebe2e594.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=iu	3	summarized	notes/web/sol/source-f135f2612e447127.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ja	3	summarized	notes/web/sol/source-9d8e4e289732826b.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=jv	3	summarized	notes/web/sol/source-fa8ff2caa59dd49b.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ka	3	summarized	notes/web/sol/source-b852350880d4c8ba.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kg	3	summarized	notes/web/sol/source-7ec727a152d089e3.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ki	3	summarized	notes/web/sol/source-7bc97afa14caa5d9.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kj	3	summarized	notes/web/sol/source-4c51dc36dfb02db1.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kk	3	summarized	notes/web/sol/source-5527ff06054a2ca2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kl	3	summarized	notes/web/sol/source-cb28057d359a9aa9.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=km	3	summarized	notes/web/sol/source-1034302ba1a1c0ae.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kn	3	summarized	notes/web/sol/source-31405851af28563f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ko	3	summarized	notes/web/sol/source-daecbdf4e27c92e7.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kr	3	summarized	notes/web/sol/source-39b481a212d41efe.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ks	3	summarized	notes/web/sol/source-660258ab5364d7bb.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ku	3	summarized	notes/web/sol/source-e0a1cea332ec1947.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kv	3	summarized	notes/web/sol/source-6052e2e6e21e7d15.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=kw	3	summarized	notes/web/sol/source-ecd9307ee204fa71.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ky	3	summarized	notes/web/sol/source-85977e3f78c79924.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=la	3	summarized	notes/web/sol/source-a618993bd46d34df.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lb	3	summarized	notes/web/sol/source-9ff5d58a629f6b22.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lg	3	summarized	notes/web/sol/source-b76e8321d8a6eb69.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=li	3	summarized	notes/web/sol/source-a042339fe9d3f827.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ln	3	summarized	notes/web/sol/source-154879587ea1d7ec.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lo	3	summarized	notes/web/sol/source-6617f6470d32d0e4.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lt	3	summarized	notes/web/sol/source-cdc144dc0f164c77.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lu	3	summarized	notes/web/sol/source-b7e69bf9ca7adbb9.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=lv	3	summarized	notes/web/sol/source-554bc1e7f574a3c8.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mg	3	summarized	notes/web/sol/source-f6aff6c4d65eee9f.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mh	3	summarized	notes/web/sol/source-642a0cddbf24f77c.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mi	3	summarized	notes/web/sol/source-8aaa93d309078a96.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mk	3	summarized	notes/web/sol/source-454558e6563582eb.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ml	3	summarized	notes/web/sol/source-c6eba40c83d693e8.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mn	3	summarized	notes/web/sol/source-d60c149e098ab3c2.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=mr	3	summarized	notes/web/sol/source-f780bc32175cf8fe.md	
+https://www.loc.gov/standards/iso639-2/php/langcodes-keyword.php?SearchType=iso_639_1&SearchTerm=ms	3	summarized	notes/web/sol/source-b9aef8525ca364ae.md	
 https://www.microsoft.com/en-us/microsoft-copilot	3	pending		notes/papers/sarathi-serve.md
 https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf		summarized	notes/expanded/W2982157693.md	
 https://www.moltbook.com/	2	summarized	notes/web/moltbook.md	notes/papers/tokendance.md
@@ -2358,6 +2406,7 @@ https://www.rfc-editor.org/info/rfc6901	4	summarized	notes/web/sol/source-e447c9
 https://www.rfc-editor.org/info/rfc6902		summarized	notes/web/sol/source-88c2f0add11568bf.md	
 https://www.rfc-editor.org/info/rfc7396		summarized	notes/web/sol/source-90e7a2a653027911.md	
 https://www.rfc-editor.org/info/rfc8259	4	summarized	notes/web/sol/source-3185ebd63f004c32.md	
+https://www.robots.ox.ac.uk/~vgg/publications/2003/Sivic03/sivic03.pdf		summarized	notes/expanded/W2131846894.md	
 https://www.runpod.io/	2	summarized	notes/web/sol/source-b5a578b0056a0146.md	notes/papers/cacheblend.md
 https://www.sfbc.com/		summarized	notes/web/sol/source-db8563b55e7251ee.md	
 https://www.slaney.org/malcolm/Microsoft/Slaney2012%28OptimalParametersLocalitySensitiveHashing%29.pdf		summarized	notes/expanded/W2085168338.md	

@@ -14,7 +14,7 @@ import time
 from urllib.parse import urlsplit
 
 from docx_text import DOCX_MIME, docx_content
-from extract import BodyParser, CONTENT_REGIONS, IGNORED_REGIONS, READABLE_MIMES, open_database, scan_sources
+from extract import BodyParser, CONTENT_REGIONS, READABLE_MIMES, open_database, scan_sources
 from pdf_text import pdf_pages
 from public_fetch import referral_restriction, validate_url
 from update import QUEUE, canonical_url
@@ -48,12 +48,7 @@ class ProseParser(BodyParser):
 
     def handle_data(self, data):
         super().handle_data(data)
-        if (
-            any(tag in self.stack for tag in self.content_regions)
-            and not any(tag in self.stack for tag in IGNORED_REGIONS)
-            and not self.ignored_depths
-            and data.strip()
-        ):
+        if self.in_content and not self.in_ignored_region and data.strip():
             self.prose.append((self.heading, data))
 
     def paragraphs(self):
@@ -79,7 +74,7 @@ def read_prose(path, mime, url):
         parser.feed(text)
         passages = parser.paragraphs()
         if not passages and host != "github.com":
-            parser = ProseParser({"body"})
+            parser = ProseParser({"body"} if "body" in parser.positions else set())
             parser.feed(text)
             passages = parser.paragraphs()
     elif mime == "application/pdf":

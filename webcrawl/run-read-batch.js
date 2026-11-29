@@ -1,10 +1,18 @@
 // Run a Sol review batch through the Codex tool loop.
 (async function runWebReadBatch(tools, database, count = 6, fullBody = false, focus = []) {
   const quote = (value) => "'" + String(value).replace(/'/g, "'\\''") + "'";
-  const runCommand = (parts, options = {}) => tools.exec_command({
-    cmd: parts.map(quote).join(" "),
-    ...options,
-  });
+  const runCommand = async (parts, options = {}) => {
+    let result = await tools.exec_command({cmd: parts.map(quote).join(" "), ...options});
+    let output = result.output;
+    while (result.session_id) {
+      result = await tools.write_stdin({
+        session_id: result.session_id, chars: "", yield_time_ms: 1000,
+        max_output_tokens: options.max_output_tokens,
+      });
+      output += result.output;
+    }
+    return {...result, output};
+  };
   const reader = ["python3", "-B", "webcrawl/read.py", "--db", database];
   const manifest = await runCommand(["mktemp", "/tmp/inkling-review-list.XXXXXX"]);
   if (manifest.exit_code !== 0) throw new Error(manifest.output);

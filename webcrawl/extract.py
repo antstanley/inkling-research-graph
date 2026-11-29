@@ -38,7 +38,7 @@ ASSET_EXTENSIONS = {
     ".svg", ".ttf", ".wav", ".webm", ".webp", ".woff", ".woff2", ".gguf", ".safetensors",
     ".bin", ".zip", ".tar", ".gz", ".tgz", ".dmg", ".pkg", ".exe", ".whl",
 }
-IGNORED_REGIONS = {"nav", "footer", "script", "style", "svg", "noscript"}
+IGNORED_REGIONS = {"head", "title", "nav", "footer", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
@@ -51,7 +51,7 @@ EXTRA_REQUESTS_BY_HOST = {"github.com": 3, "wikimedia.org": 0}
 
 
 def open_database(path):
-    db = sqlite3.connect(path)
+    db = sqlite3.connect(path, timeout=60)
     db.row_factory = sqlite3.Row
     db.executescript("""
     CREATE TABLE IF NOT EXISTS documents (
@@ -145,12 +145,21 @@ class BodyParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.content_regions = content_regions
         self.stack = []
+        self.positions = defaultdict(list)
         self.heading = ""
         self.links = []
         self.title_parts = []
         self.anchor = None
         self.heading_parts = None
         self.ignored_depths = set()
+
+    @property
+    def in_content(self):
+        return not self.content_regions or any(self.positions.get(region) for region in self.content_regions)
+
+    @property
+    def in_ignored_region(self):
+        return bool(self.ignored_depths) or any(self.positions.get(region) for region in IGNORED_REGIONS)
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -160,12 +169,11 @@ class BodyParser(HTMLParser):
         classes = set((attrs.get("class") or "").split())
         if role in {"navigation", "banner", "contentinfo", "search"} or classes & CHROME_CLASSES:
             self.ignored_depths.add(len(self.stack))
+        self.positions[tag].append(len(self.stack))
         self.stack.append(tag)
         if tag in CONTENT_REGIONS:
             self.heading = attrs.get("id") or self.heading
-        if not any(region in self.stack for region in self.content_regions):
-            return
-        if self.ignored_depths or any(region in self.stack for region in IGNORED_REGIONS):
+        if not self.in_content or self.in_ignored_region:
             return
         if tag in {"h1", "h2", "h3", "h4"}:
             self.heading_parts = [attrs.get("id") or "", []]
@@ -181,13 +189,15 @@ class BodyParser(HTMLParser):
             locator, parts = self.heading_parts
             self.heading = locator or " ".join(" ".join(parts).split())
             self.heading_parts = None
-        if tag in self.stack:
-            index = len(self.stack) - 1 - self.stack[::-1].index(tag)
+        if positions := self.positions.get(tag):
+            index = positions[-1]
+            for item in reversed(self.stack[index:]):
+                self.positions[item].pop()
             del self.stack[index:]
             self.ignored_depths = {depth for depth in self.ignored_depths if depth < index}
 
     def handle_data(self, data):
-        if "title" in self.stack:
+        if self.positions.get("title"):
             self.title_parts.append(data)
         if self.anchor is not None:
             self.anchor[1].append(data)
@@ -299,13 +309,17 @@ def propagate_depth(db, url, depth):
                 frontier.append((target, source_depth + 1))
 
 
+def record_redirects(db, url, redirects):
+    for redirect in redirects:
+        db.execute("INSERT OR IGNORE INTO redirects VALUES (?, ?, ?, ?)",
+                   (url, redirect["source"], redirect["target"], redirect["status"]))
+
+
 def ingest(db, url, body_path, metadata, *, cached=False):
     record = db.execute("SELECT depth, attempts FROM documents WHERE url = ?", (url,)).fetchone()
     if record is None:
         raise SystemExit(f"URL is absent from queue: {url}")
-    for redirect in metadata.get("redirects", []):
-        db.execute("INSERT OR IGNORE INTO redirects VALUES (?, ?, ?, ?)",
-                   (url, redirect["source"], redirect["target"], redirect["status"]))
+    redirects = metadata.get("redirects", [])
     effective = metadata.get("url_effective") or url
     http_status = metadata.get("http_code", 0)
     mime = (metadata.get("content_type") or "").split(";")[0].lower()
@@ -322,6 +336,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
             ON CONFLICT(host) DO UPDATE SET retry_at=max(retry_at, excluded.retry_at)
         """, (host, now + max(backoff, retry_after)))
     if metadata.get("exitcode", 0) or not body_path.is_file():
+        record_redirects(db, url, redirects)
         deferred_until = metadata.get("deferred_until") or 0
         attempts = record["attempts"] + (0 if deferred_until else 1)
         retry = not metadata.get("blocked") and (http_status in {0, 408, 425, 429} or http_status >= 500)
@@ -333,7 +348,6 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         return
     data = body_path.read_bytes()
     digest = sha256(data).hexdigest()
-    db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (digest, str(body_path)))
     if data.startswith(b"%PDF-"):
         mime = "application/pdf"
     error = None
@@ -345,7 +359,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         parser = BodyParser(regions)
         parser.feed(text)
         if host != "github.com" and not parser.links:
-            parser = BodyParser({"body"})
+            parser = BodyParser({"body"} if "body" in parser.positions else set())
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
@@ -393,6 +407,8 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     else:
         title, links = "", []
         status = "retrieved non-html"
+    record_redirects(db, url, redirects)
+    db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (digest, str(body_path)))
     if not cached or mime in STRUCTURED_DOCUMENT_MIMES or status == "content unavailable":
         db.execute("""
           UPDATE documents SET status=?, attempts=attempts+?, effective_url=?, content_type=?, title=?,
