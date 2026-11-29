@@ -40,3 +40,11 @@ https://claude.ai/	https://claude.ai/login	redirect
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024/	redirect
+https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
+https://github.com/InternLM/lmdeploy	https://lmdeploy.readthedocs.io/en/latest/	source link
+https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest/	source link
+https://github.com/LMCache/LMCache	https://docs.lmcache.ai/	source link
+https://github.com/NVIDIA/TensorRT-LLM	https://nvidia.github.io/TensorRT-LLM/	source link
+https://github.com/llm-d/llm-d	https://llm-d.ai/docs/architecture	source link
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack	redirect
+https://docs.vllm.ai/	https://docs.vllm.ai/en/latest/	redirect

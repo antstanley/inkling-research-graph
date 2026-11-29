@@ -10,6 +10,7 @@ https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-mod
 https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
 https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
+https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
@@ -27,7 +28,10 @@ https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc714078
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/pagoda_baseline_dense/REPORT.md	linked from note
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	linked from note
 https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	linked from note
+https://github.com/InternLM/lmdeploy	https://lmdeploy.readthedocs.io/en/latest	source link
+https://github.com/LMCache/LMCache	https://docs.lmcache.ai/	source link
 https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://github.com/NVIDIA/TensorRT-LLM	https://nvidia.github.io/TensorRT-LLM	source link
 https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
 https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	source link
 https://github.com/ggml-org/ggml	https://github.com/ggml-org/llama.cpp	linked from note
@@ -36,8 +40,12 @@ https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	linked fr
 https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	source link
 https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	linked from note
 https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	source link
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack	redirect
+https://github.com/llm-d/llm-d	https://llm-d.ai/docs/architecture	source link
 https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	linked from note
 https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	source link
+https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest	source link
+https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
