@@ -640,6 +640,9 @@ def save_snapshot(db, filename, compact, publication=False):
                     if data != projected:
                         output.execute("UPDATE works SET metadata = ? WHERE id = ?",
                                        (json.dumps(projected), key))
+                if publication:
+                    from publication import sanitize_publication
+                    sanitize_publication(output)
             output.execute("VACUUM")
 
 
