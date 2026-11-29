@@ -14,12 +14,12 @@ The [documented 32-hop trail](notes/web/depth-first-path.md) records the referri
 
 ## Reading and discovery
 
-This index links 642 summary files. A source can have both a short note and a detailed review.
+This index links 648 summary files. A source can have both a short note and a detailed review.
 
 | Checkpoint | Recorded coverage |
 | --- | ---: |
 | Scientific notes reporting complete extracted-text or full-paper review | 110 |
-| Web notes reporting complete extracted-body review | 250 |
+| Web notes reporting complete extracted-body review | 263 |
 | Academic metadata records fetched | 32,052 |
 | Academic work IDs awaiting lookup | 457,493 |
 
@@ -440,6 +440,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Sandboxing - OpenClaw](notes/web/sol/source-2ad27f91521b8681.md)
 - [llama.cpp/docs/release.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-2bdcbb0784021823.md)
 - [Home - Docs by LangChain](notes/web/sol/source-2ce72577cffa015a.md)
+- [Android NDK | Android Developers](notes/web/sol/source-2d6ebf43a21e5b6c.md)
 - [Charlie's Diary: Gadget Patrol Archives](notes/web/sol/source-2d82456cfc940075.md)
 - [Training Data Documentation - Thinking Machines Lab](notes/web/sol/source-2deffce3d3b1109e.md)
 - [upnp.org](notes/web/sol/source-2e81911510250e0f.md)
@@ -451,6 +452,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Install LangChain - Docs by LangChain](notes/web/sol/source-31f57808c635aea0.md)
 - [LangSmith Agent Server - Docs by LangChain](notes/web/sol/source-3237467a980657f5.md)
 - [Formal grammar - Wikipedia](notes/web/sol/source-338411d67b83057f.md)
+- [Profile for Paul Leach](notes/web/sol/source-3401f6ebc4e7def4.md)
 - [Getting started - OpenClaw](notes/web/sol/source-35378b853faa8921.md)
 - [Charlie's Diary: May 2022 Archives](notes/web/sol/source-35d7c795fcd15452.md)
 - [Use docs programmatically - Docs by LangChain](notes/web/sol/source-3831ba1a2b57527d.md)
@@ -519,6 +521,8 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [How I got here in the end: my non-tech autobiography - Charlie's Diary](notes/web/sol/source-7207136b0f103b95.md)
 - [Configuration reference - OpenClaw](notes/web/sol/source-72a9508ca90ab51d.md)
 - [Birthday attack - Wikipedia](notes/web/sol/source-7308021bf11f9af9.md)
+- [Univerzálně unikátní identifikátor – Wikipedie](notes/web/sol/source-741567cfa3e884e4.md)
+- [Universally Unique Identifier – Wikipedia](notes/web/sol/source-74eac053293194ef.md)
 - [Context caching](notes/web/sol/source-76221bdc913c57b4.md)
 - [Model providers - OpenClaw](notes/web/sol/source-765866245bcc1fc2.md)
 - [Master LLM evaluation: The ultimate guide to better insights](notes/web/sol/source-76a2192fecd3f4ad.md)
@@ -538,6 +542,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [What’s New in Python 2.5 — Python 3.15.2 documentation](notes/web/sol/source-7eac001d88959465.md)
 - [Things · eriskii.net](notes/web/sol/source-7f87d7206e280329.md)
 - [Reminder: why there's no tipjar on this blog - Charlie's Diary](notes/web/sol/source-803ab9bb84898674.md)
+- [Profile for Michael Mealling](notes/web/sol/source-80ace173ff5a9a54.md)
 - [GitHub - yhirose/cpp-httplib: A C++ header-only HTTP/HTTPS server and client library · GitHub](notes/web/sol/source-80fd4477a0248b06.md)
 - [Backus–Naur form - Wikipedia](notes/web/sol/source-82ca020f189b7f26.md)
 - [Control UI - OpenClaw](notes/web/sol/source-843f34d68c365501.md)
@@ -620,6 +625,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [llama.cpp/docs/ops.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-cd8eb5f43834b1f5.md)
 - [Secrets runtime model - OpenClaw](notes/web/sol/source-cf72974c9483e072.md)
 - [TUI - OpenClaw](notes/web/sol/source-d0e8bd20ee421ec7.md)
+- [Liste der ISO-639-Sprachcodes – Wikipedia](notes/web/sol/source-d13f3aec0db5b957.md)
 - [Brute-force search - Wikipedia](notes/web/sol/source-d18eec537c37f4e4.md)
 - [Game Recommendations · eriskii.net](notes/web/sol/source-d3291a06f6131d99.md)
 - [CUDA Programming Guide — CUDA Programming Guide](notes/web/sol/source-d3bfa64db7cf3f24.md)
