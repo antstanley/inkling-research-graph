@@ -1,4 +1,5 @@
 """Package the local citation table and academic checkpoint for the offline explorer."""
+import argparse
 import gzip
 from pathlib import Path
 import re
@@ -16,7 +17,9 @@ sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_exclusions, citation_key, citation_rows
 from public_fetch import referral_restriction
 
-temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-')
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--scratch', type=Path)
+temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-', dir=parser.parse_args().scratch)
 database = Path(temporary.name) / 'graph.sqlite'
 manifest = ROOT/'crawl/checkpoint/manifest.json'
 snapshot = ROOT/'crawl/citations-snapshot.sqlite.zst'

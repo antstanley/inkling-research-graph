@@ -11,15 +11,16 @@ from citation_table import publish_artifact, publish_table
 
 store = ROOT / '.jj/repo/store/git'
 git = ['git', '--git-dir', str(store)] if store.exists() else ['git','-C',str(ROOT)]
+scratch = ROOT / '.jj' if store.exists() else None
 revision = subprocess.check_output([*git, 'rev-parse', 'main'], text=True).strip()
-with tempfile.TemporaryDirectory(prefix='inkling-graph-') as directory:
+with tempfile.TemporaryDirectory(prefix='inkling-graph-', dir=scratch) as directory:
     workspace = Path(directory)
-    with tempfile.TemporaryFile() as archive:
+    with tempfile.TemporaryFile(dir=workspace) as archive:
         subprocess.run([*git, 'archive', revision], stdout=archive, check=True)
         archive.seek(0)
         subprocess.run(['tar', '-x', '-C', directory], stdin=archive, check=True)
-    for script in ['graph/build.py','graph/explore.py']:
-        subprocess.run([sys.executable, script], cwd=workspace, check=True)
+    subprocess.run([sys.executable, 'graph/build.py'], cwd=workspace, check=True)
+    subprocess.run([sys.executable, 'graph/explore.py', '--scratch', directory], cwd=workspace, check=True)
     relative_table = Path('graph/citations.tsv')
     published = publish_table(workspace / relative_table, ROOT / relative_table).relative_to(ROOT)
     index = workspace / 'index.md'
