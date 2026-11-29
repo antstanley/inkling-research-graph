@@ -87,6 +87,7 @@ http://cldr.unicode.org/	4	summarized	notes/web/sol/source-886a2dc93f9e9c00.md
 http://cli.msgpack.org/	4	summarized	notes/web/sol/source-597a589517b243ac.md	
 http://cli.msgpack.org/doc/top.html	4	summarized	notes/web/sol/source-9a56b047d918e22a.md	
 http://clickhouse.com/	4	pending		https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22
+http://code.google.com/		summarized	notes/web/sol/source-24529b221ed9d864.md	
 http://cojs.org/1577-first-printing-press-middle-east-safed	4	summarized	notes/web/sol/source-20f828361bc90d3d.md	
 http://cosmoglotta.pbworks.com/w/page/130687236/FrontPage	5	summarized	notes/web/sol/source-6a9f5e7932682d54.md	
 http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	4	summarized	notes/web/sol/source-4941a9b9120e535d.md	
@@ -197,6 +198,9 @@ http://hackage.haskell.org/package/msgpack	4	summarized	notes/web/sol/source-e00
 http://hackage.haskell.org/package/msgpack-aeson	4	summarized	notes/web/sol/source-3c4d9aaf5316891e.md	
 http://hackage.haskell.org/package/msgpack-idl	4	summarized	notes/web/sol/source-f508ea7d1fa1361e.md	
 http://hackage.haskell.org/package/msgpack-rpc	4	summarized	notes/web/sol/source-35943b8fca3703a2.md	
+http://harryjconnolly.com/blog?cat=59		summarized	notes/web/sol/source-c1a182bd48ce54c5.md	
+http://harryjconnolly.com/circle-of-enemies-chapter-one		summarized	notes/web/sol/source-80385b26940181bf.md	
+http://harryjconnolly.com/the-circle-of-enemies-post		summarized	notes/web/sol/source-e91cbb01b7f599e5.md	
 http://heeris.id.au/2014/ubuntu-plus-mac-pure-efi-boot	4	summarized	notes/web/sol/source-6ef69b9b46488645.md	
 http://hg.nginx.org/nginx/rev/22ee99422329	4	summarized	notes/web/sol/source-fb37e72a90aded7f.md	
 http://hg.nginx.org/nginx/rev/60f916da7294	4	summarized	notes/web/sol/source-7261add42a29681e.md	
@@ -1070,6 +1074,20 @@ http://www.antipope.org/charlie/blog-static/2014/02/merging-minds-machines-and-m
 http://www.antipope.org/charlie/blog-static/2014/02/publishing-were-all-on-the-sam.html	4	summarized	notes/web/sol/source-1b006f92e0e2ee71.md	
 http://www.antipope.org/charlie/blog-static/2014/02/the-singularity-is-further-tha.html	4	summarized	notes/web/sol/source-b76b4d109fba686c.md	
 http://www.antipope.org/charlie/blog-static/2014/03	4	summarized	notes/web/sol/source-7b784ac33f2d1246.md	
+http://www.antipope.org/charlie/blog-static/2014/04	4	summarized	notes/web/sol/source-eeaf08f34d386b77.md	
+http://www.antipope.org/charlie/blog-static/2014/05	4	summarized	notes/web/sol/source-6b2d606acaeceda3.md	
+http://www.antipope.org/charlie/blog-static/2014/06	4	summarized	notes/web/sol/source-56a040861c4228e7.md	
+http://www.antipope.org/charlie/blog-static/2014/07	4	summarized	notes/web/sol/source-a17cb278837e0967.md	
+http://www.antipope.org/charlie/blog-static/2014/08	4	summarized	notes/web/sol/source-48569d87f288215b.md	
+http://www.antipope.org/charlie/blog-static/2014/09	4	summarized	notes/web/sol/source-9ecf29089c9f02bc.md	
+http://www.antipope.org/charlie/blog-static/2014/10	4	summarized	notes/web/sol/source-2ef4ebdecd6b1e80.md	
+http://www.antipope.org/charlie/blog-static/2014/11	4	summarized	notes/web/sol/source-ff8d6cf8077f656d.md	
+http://www.antipope.org/charlie/blog-static/2014/12	4	summarized	notes/web/sol/source-94e0a5b996616812.md	
+http://www.antipope.org/charlie/blog-static/2015/01	4	summarized	notes/web/sol/source-eb835dc43acd1a66.md	
+http://www.antipope.org/charlie/blog-static/2015/02	4	summarized	notes/web/sol/source-6b77cc5f494734c4.md	
+http://www.antipope.org/charlie/blog-static/2015/03	4	summarized	notes/web/sol/source-384d8794ad970fb2.md	
+http://www.antipope.org/charlie/blog-static/2015/04	4	summarized	notes/web/sol/source-d9c3071d394c08bc.md	
+http://www.antipope.org/charlie/blog-static/2015/04/who-got-fantasy-in-my-science-.html	4	summarized	notes/web/sol/source-f7c357c5e19a1d9b.md	
 http://www.antipope.org/charlie/blog-static/2021/11	3	summarized	notes/web/sol/source-e1d787bc5aa710f3.md	
 http://www.antipope.org/charlie/blog-static/2021/12	3	summarized	notes/web/sol/source-59e811bd7529b8d6.md	
 http://www.antipope.org/charlie/blog-static/2022/01	3	summarized	notes/web/sol/source-ff2866f52ff7cc74.md	
@@ -1183,10 +1201,137 @@ http://www.forummusical.com/	4	summarized	notes/web/sol/source-8027541a3eec6465.
 http://www.fosspatents.com/2013/12/federal-patent-court-of-germany.html	4	summarized	notes/web/sol/source-6b2ae8495a6ac5d0.md	
 http://www.foxprohistory.org/interview_wayne_ratliff.htm	4	summarized	notes/web/sol/source-fada7e1917f198a4.md	
 http://www.frederikpohl.com/	4	summarized	notes/web/sol/source-76e22fa11b7ea47c.md	
+http://www.fuaimeanna.ie/en/Recordings.aspx?Ortho=gaeilge	4	summarized	notes/web/sol/source-40ccc9e6ef6447fa.md	
+http://www.gaelicresources.co.uk/about	4	summarized	notes/web/sol/source-be0f74334cb51e74.md	
+http://www.gaelscoileanna.ie/en/category/schools/primary/dublin-bunscoil	4	summarized	notes/web/sol/source-1fd93466a8a42dc1.md	
+http://www.gel.hospedagemdesites.ws/estudoslinguisticos/edicoesanteriores/4publica-estudos-2005/4publica-estudos-2005-pdfs/alternancia-tu-voce-411.pdf?%2Festudoslinguisticos%2Fedicoesanteriores%2F4publica-estudos-2005%2F4publica-estudos-2005-pdfs%2Falternancia-tu-voce-411.pdf=		summarized	notes/web/sol/source-95cd1eb392b0a7b6.md	
+http://www.gel.hospedagemdesites.ws/estudoslinguisticos/edicoesanteriores/4publica-estudos-2006/sistema06/shl.pdf?%2Festudoslinguisticos%2Fedicoesanteriores%2F4publica-estudos-2006%2Fsistema06%2Fshl.pdf=		summarized	notes/web/sol/source-ae65a676fa949eff.md	
+http://www.geocities.ws/kcs_kalam/tonefeat.pdf	4	summarized	notes/web/sol/source-239845b19c5afc16.md	
+http://www.glottopedia.org/index.php/Result_nominal	4	summarized	notes/web/sol/source-770281982b4fc0af.md	
+http://www.glottopedia.org/index.php/Tschetschenisch	4	summarized	notes/web/sol/source-f8acadac4ef31b5d.md	
+http://www.gnu.org/	4	summarized	notes/web/sol/source-efedd298273af1a7.md	
+http://www.gnu.org/gnu/thegnuproject.html		summarized	notes/web/sol/source-2c95c7bbc6d514ee.md	
+http://www.gnu.org/licenses/gpl-3.0.html	4	summarized	notes/web/sol/source-862f7fe66f38cb66.md	
+http://www.gnu.org/philosophy/free-sw.html	4	summarized	notes/web/sol/source-2238fcc95bf1b472.md	
+http://www.gnu.org/software/bash	4	summarized	notes/web/sol/source-77c07aa271106a8c.md	
 http://www.gnu.org/software/smalltalk		summarized	notes/web/sol/source-4299dd07fda72365.md	
+http://www.google.com/?hl=ln		summarized	notes/web/sol/source-34859ee335352008.md	
+http://www.google.com/search?as_eq=wikipedia&q=%22Identificador+%C3%BAnico+universal%22&num=50	4	summarized	notes/web/sol/source-9f53a906ef6084ec.md	
+http://www.google.com/search?q=%28Bjoern+%7C+Bj%C3%B6rn%29+%28Hoehrmann+%7C+H%C3%B6hrmann%29&ie=utf-8	4	summarized	notes/web/sol/source-b2b6683bcec7bc40.md	
 http://www.google.com/search?safe=off&q=%22Identificador+%C3%BAnico+universal%22&tbm=isch&tbs=sur%3Af		summarized	notes/web/sol/source-4c55261d8a388e9a.md	
 http://www.google.com/search?um=1&hl=en&safe=off&client=firefox-a&rls=org.mozilla%3Aen-US%3Aofficial&q=%E3%82%AF%E3%83%AD%E3%83%9F&btnG=Search+Images&tbm=isch		summarized	notes/web/sol/source-1b00f79684326fd3.md	
+http://www.gotw.ca/gotw/030.htm	4	summarized	notes/web/sol/source-af0df8c2edf85c43.md	
+http://www.gotw.ca/publications/mill02.htm	4	summarized	notes/web/sol/source-cbfb9775c3782236.md	
+http://www.gprolog.org/manual	4	summarized	notes/web/sol/source-dfc1e4ad931d43e9.md	
+http://www.greglondon.com/	4	summarized	notes/web/sol/source-ab9461c544c30919.md	
 http://www.h2database.com/html/advanced.html	3	summarized	notes/web/sol/source-7cd0763d81970bf4.md	
+http://www.h2database.com/html/architecture.html	4	summarized	notes/web/sol/source-eef499bfebd87986.md	
+http://www.h2database.com/html/build.html	4	summarized	notes/web/sol/source-1b7a3c54257f8f29.md	
+http://www.h2database.com/html/cheatSheet.html	4	summarized	notes/web/sol/source-20ecd9b90424dc90.md	
+http://www.h2database.com/html/commands.html	4	summarized	notes/web/sol/source-13feac3651d02b85.md	
+http://www.h2database.com/html/datatypes.html	4	summarized	notes/web/sol/source-ed742d0080c46326.md	
+http://www.h2database.com/html/download.html	4	summarized	notes/web/sol/source-5806b2961a37c6b0.md	
+http://www.h2database.com/html/faq.html	4	summarized	notes/web/sol/source-75706586b23c4661.md	
+http://www.h2database.com/html/features.html	4	summarized	notes/web/sol/source-95469a6d6f93b3fa.md	
+http://www.h2database.com/html/functions-aggregate.html	4	summarized	notes/web/sol/source-44e68255f9ed85b0.md	
+http://www.h2database.com/html/functions-window.html	4	summarized	notes/web/sol/source-a070495401dadf00.md	
+http://www.h2database.com/html/functions.html	4	summarized	notes/web/sol/source-742a5598db844d95.md	
+http://www.h2database.com/html/grammar.html	4	summarized	notes/web/sol/source-3337db0f5ccaf77c.md	
+http://www.h2database.com/html/history.html	4	summarized	notes/web/sol/source-e4150aa3c1b50439.md	
+http://www.h2database.com/html/installation.html	4	summarized	notes/web/sol/source-2622dc2d69e95296.md	
+http://www.h2database.com/html/license.html	4	summarized	notes/web/sol/source-de55b52794f35424.md	
+http://www.h2database.com/html/links.html	4	summarized	notes/web/sol/source-722ae80a6070f609.md	
+http://www.h2database.com/html/main.html	4	summarized	notes/web/sol/source-c3bc4e8c35cec9e3.md	
+http://www.h2database.com/html/migration-to-v2.html	4	summarized	notes/web/sol/source-f4c70978864945a5.md	
+http://www.h2database.com/html/mvstore.html	4	summarized	notes/web/sol/source-0ba57bbcdce1321d.md	
+http://www.h2database.com/html/performance.html	4	summarized	notes/web/sol/source-8d520d7e347e278f.md	
+http://www.h2database.com/html/quickstart.html	4	summarized	notes/web/sol/source-d04736d338e23d5a.md	
+http://www.h2database.com/html/security.html	4	summarized	notes/web/sol/source-d7668bf1b6e3514e.md	
+http://www.h2database.com/html/sourceError.html	4	summarized	notes/web/sol/source-ef151cb37a343d32.md	
+http://www.h2database.com/html/systemtables.html	4	summarized	notes/web/sol/source-d0a87ca20a79c0de.md	
+http://www.h2database.com/html/tutorial.html	4	summarized	notes/web/sol/source-8d913d7010b75f1c.md	
+http://www.h2database.com/javadoc/index.html	4	summarized	notes/web/sol/source-3575b345e5bee239.md	
+http://www.hammerspoon.org/	4	summarized	notes/web/sol/source-0cf1a7b84584a004.md	
+http://www.heimskringla.no/wiki/Ynglinga_saga	4	summarized	notes/web/sol/source-234ab3736e1662a3.md	
+http://www.henricson.se/mats	4	summarized	notes/web/sol/source-bb428f74ce96c003.md	
+http://www.highlandsun.com/hyc/Kazakh	4	summarized	notes/web/sol/source-946d9f7dc19200d8.md	
+http://www.hjholm.de/	4	summarized	notes/web/sol/source-cf7fa29573015c63.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=02-AAA-a	4	summarized	notes/web/sol/source-14b4474d571f7db0.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=12-AAB-a	4	summarized	notes/web/sol/source-4d4626bd0421eb27.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=12-AAC	4	summarized	notes/web/sol/source-257199e4b0595190.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=12-AAC-c	4	summarized	notes/web/sol/source-9dd0f15465657db9.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=12-ACB-a	4	summarized	notes/web/sol/source-c93b1f913949da88.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=14-GAG-a	4	summarized	notes/web/sol/source-1bcf54abc026fe78.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=19-HAA-b	4	summarized	notes/web/sol/source-e65b80c262cabff8.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-CKA	4	summarized	notes/web/sol/source-80b67390158c12bc.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-CKA-aa	4	summarized	notes/web/sol/source-c47132c841cb11aa.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-LDA-a	4	summarized	notes/web/sol/source-a586295449ba18e4.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-MFA-a	4	summarized	notes/web/sol/source-8daef3f78912b9a1.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-MFM-a	4	summarized	notes/web/sol/source-ff7d458270821d5a.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=31-MFN-a	4	summarized	notes/web/sol/source-2776b61907a9968a.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=33-AFA-ab	4	summarized	notes/web/sol/source-6f0c72451393c572.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=33-AFA-ac	4	summarized	notes/web/sol/source-74de6fa59f8df364.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=39-BBA-a	4	summarized	notes/web/sol/source-2ba4aa458b7661a8.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=39-CAO-a	4	summarized	notes/web/sol/source-3746f77473ce7429.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=39-CAQ-a	4	summarized	notes/web/sol/source-1616564c1afb06fa.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=40-AAA-a	4	summarized	notes/web/sol/source-e1483f44fed3c530.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=41-AAA-a	4	summarized	notes/web/sol/source-3254f2f24ecba1bc.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=41-AAA-d	4	summarized	notes/web/sol/source-db3a6b2ac2f13177.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=41-BAA-a	4	summarized	notes/web/sol/source-7b193da3e59ffd92.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=42-AAB-aa	4	summarized	notes/web/sol/source-814998994bf34c96.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=42-CAB-baa	4	summarized	notes/web/sol/source-d33db7dacab180ae.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=44-AAB-be	4	summarized	notes/web/sol/source-d3aef0d6a10d1c46.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=44-AAB-bg	4	summarized	notes/web/sol/source-64a1ef288b775378.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=44-AAB-cc	4	summarized	notes/web/sol/source-b8ff867e83727ff2.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=44-AAB-cd	4	summarized	notes/web/sol/source-b8091ff7752867cc.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=44-AAB-da	4	summarized	notes/web/sol/source-d4244108f31657ad.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=45-AAA-a	4	summarized	notes/web/sol/source-29d3cb006a23b802.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=45-CAA-a	4	summarized	notes/web/sol/source-d30531a4b7861f05.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=46-EBA	4	summarized	notes/web/sol/source-90386ed6b5072e8d.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=46-FBA-a	4	summarized	notes/web/sol/source-46487ba6a6d0efcb.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=47-AAA-b	4	summarized	notes/web/sol/source-5f2b9c97e8a3adf5.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=47-AAA-c	4	summarized	notes/web/sol/source-b215c2ce887ea5f9.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=49-DBA-aa	4	summarized	notes/web/sol/source-bf119ef8d8b4d37b.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=49-EBA-a	4	summarized	notes/web/sol/source-7da638f1473aeee0.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=49-EBE-a	4	summarized	notes/web/sol/source-a0003c43de76b533.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=49-EBE-ba	4	summarized	notes/web/sol/source-b0844b89dd9c8bb5.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=5%3D	4	summarized	notes/web/sol/source-a4fd22d3749b3994.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=50-AAA	4	summarized	notes/web/sol/source-4d09c8d376d02f66.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=50-AAA-aj	4	summarized	notes/web/sol/source-8c904fdab646155d.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=50-ABA	4	summarized	notes/web/sol/source-4d1609eb947eba8a.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=50-ABB-a	4	summarized	notes/web/sol/source-afa84d7ce65dd1d9.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-a	4	summarized	notes/web/sol/source-f9fadc4f149d22c3.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-ab	4	summarized	notes/web/sol/source-ea9a07700f3e81ba.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-b	4	summarized	notes/web/sol/source-4582d7c536dcdf8c.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-d	4	summarized	notes/web/sol/source-1bf079b816dc6594.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-e	4	summarized	notes/web/sol/source-fbff72bedab42871.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-ed	4	summarized	notes/web/sol/source-11f7bcabf2e70f85.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-g	4	summarized	notes/web/sol/source-b34023c7d522b555.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-hf	4	summarized	notes/web/sol/source-a78e7b9ee51a5901.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-i	4	summarized	notes/web/sol/source-281591e64817b611.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-k	4	summarized	notes/web/sol/source-2144750895aa902a.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-p	4	summarized	notes/web/sol/source-0fa4baa694a1ef5f.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-q	4	summarized	notes/web/sol/source-6f06d801ebf15328.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAA-s	4	summarized	notes/web/sol/source-7cf24b0352ad8e47.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAB-aa	4	summarized	notes/web/sol/source-e6076ae5f9614639.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAB-da	4	summarized	notes/web/sol/source-24e24c0778d7703a.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAB-db	4	summarized	notes/web/sol/source-327b889b811f8b6c.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAC-cb	4	summarized	notes/web/sol/source-dedd617cada88205.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=51-AAD-c	4	summarized	notes/web/sol/source-b1739344245f305f.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-AAA-aa	4	summarized	notes/web/sol/source-20afe098a5c5deb7.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-AAA-ab	4	summarized	notes/web/sol/source-599ae7408e1cc9e0.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-AAA-ba	4	summarized	notes/web/sol/source-0419924ca61c9283.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ABA	4	summarized	notes/web/sol/source-77dc36af9e09ad13.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ABB-ce	4	summarized	notes/web/sol/source-e08ac8a653aa1071.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACA-b	4	summarized	notes/web/sol/source-620fa5ff45829237.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-a	4	summarized	notes/web/sol/source-07d444f52d2970cd.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-ag	4	summarized	notes/web/sol/source-bdec560829ca6821.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-al	4	summarized	notes/web/sol/source-58cb810ce639a044.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-ba	4	summarized	notes/web/sol/source-7812ed87f468babb.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-db	4	summarized	notes/web/sol/source-4127cc060fae7590.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=52-ACB-g	4	summarized	notes/web/sol/source-ec24d0c07b321fa0.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=53-AAA-a	4	summarized	notes/web/sol/source-e7171e172a5499a2.md	
+http://www.hortensj-garden.org/index.php?tnc=1&tr=lsr&nid=53-AAA-f	4	summarized	notes/web/sol/source-baa1703a540ff7a7.md	
 http://www.lang1234.org/		summarized	notes/web/sol/source-47dbc3147df811c2.md	
 http://www.leninology.co.uk/		summarized	notes/web/sol/source-ce97e1fc11dd4de8.md	
 http://www.newmediaexplorer.org/chris/2006/12/18/more_cell_phone_not_dangerous_industry_spin.htm		summarized	notes/web/sol/source-a4bd479da8b455bc.md	
@@ -1336,6 +1481,7 @@ https://blairwatch.co.uk/		summarized	notes/web/sol/source-0a3bca2abc7ff88d.md
 https://blanu.net/curious_yellow.html	4	summarized	notes/web/sol/source-1b51fa5beb5eb8da.md	
 https://blitiri.com.ar/p/bola		summarized	notes/web/sol/source-0efa3af971939b74.md	
 https://blog.character.ai/	5	summarized	notes/web/sol/source-15c1256fd77e565f.md	
+https://blog.citp.princeton.edu/		summarized	notes/web/sol/source-46f549f8109de910.md	
 https://blog.documentfoundation.org/blog/2013/04/28/libreoffice-happy-to-work-with-coverity-scan-results		summarized	notes/web/sol/source-8e2068eafed9a2e2.md	
 https://blog.founddrama.net/2007/09/accelerando		summarized	notes/web/sol/source-fe64be863126d525.md	
 https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	4	pending		https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024
@@ -1615,7 +1761,7 @@ https://datasciencedojo.com/blog/rag	3	summarized	notes/web/sol/source-ed12b69aa
 https://datasciencedojo.com/blog/rag-application-with-llamaindex	4	summarized	notes/web/sol/source-1ae56d8b58cd5d79.md	
 https://datasciencedojo.com/blog/rag-with-llamaindex	2	pending		notes/papers/cacheblend.md
 https://datasciencedojo.com/llm-bootcamp	3	summarized	notes/web/sol/source-a0233efd1a08b7b3.md	
-https://datatracker.ietf.org/doc/html/draft-iab-protocol-maintenance-01		summarized	notes/web/sol/source-ba62d61369e7eb29.md	
+https://datatracker.ietf.org/doc/html/draft-iab-protocol-maintenance-01	5	summarized	notes/web/sol/source-ba62d61369e7eb29.md	
 https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01	3	summarized	notes/web/sol/source-7b8e70e60caaeb35.md	
 https://datatracker.ietf.org/person/michael@verisignlabs.com	3	summarized	notes/web/sol/source-80ace173ff5a9a54.md	
 https://datatracker.ietf.org/person/paulle@microsoft.com	3	summarized	notes/web/sol/source-3401f6ebc4e7def4.md	
@@ -1648,7 +1794,7 @@ https://developer.mozilla.org/en-US/docs/Web/API/EventSource/url	3	summarized	no
 https://developer.mozilla.org/en-US/docs/Web/API/EventSource/withCredentials	3	summarized	notes/web/sol/source-1385437f0888f30f.md	
 https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events	3	summarized	notes/web/sol/source-5f0883fdd2e2b522.md	
 https://developer.mthreads.com/resources/musa-sdk?tab=overview		summarized	notes/web/sol/source-19b94f2dff02546a.md	
-https://developer.nvidia.com/cuda/gpus		summarized	notes/web/sol/source-a6f673b3c44ce8cb.md	
+https://developer.nvidia.com/cuda/gpus	5	summarized	notes/web/sol/source-a6f673b3c44ce8cb.md	
 https://developer.nvidia.com/cuda/toolkit		summarized	notes/web/sol/source-ff768ad9d0a5d958.md	
 https://developer.nvidia.com/nccl	3	summarized	notes/web/nccl.md	notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
 https://developer.nvidia.com/nvidia-triton-inference-server	3	summarized	notes/web/triton.md	notes/papers/pagedattention.md
@@ -1774,7 +1920,7 @@ https://docs.langchain.com/oss/python/langchain/quickstart	3	summarized	notes/we
 https://docs.langchain.com/oss/python/langgraph/overview	3	summarized	notes/web/sol/source-399cf6369bd3204c.md	
 https://docs.langchain.com/use-these-docs	3	summarized	notes/web/sol/source-3831ba1a2b57527d.md	
 https://docs.lmcache.ai/	4	summarized	notes/web/lmcache-docs.md	https://github.com/LMCache/LMCache
-https://docs.mcpjam.com/		summarized	notes/web/sol/source-9d12296b3e5eba4b.md	
+https://docs.mcpjam.com/	5	summarized	notes/web/sol/source-9d12296b3e5eba4b.md	
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	3	summarized	notes/web/sol/source-6f4e1e3029a27a15.md	
 https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	3	summarized	notes/web/sol/source-b74dc440fe15bfe3.md	
 https://docs.nvidia.com/cuda/cuda-programming-guide/index.html	5	summarized	notes/web/sol/source-d3bfa64db7cf3f24.md	
@@ -1832,7 +1978,7 @@ https://docs.openclaw.ai/gateway/config-gateway	4	summarized	notes/web/sol/sourc
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	5	summarized	notes/web/sol/source-38e48706e031da4c.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/configuration-reference	4	summarized	notes/web/sol/source-72a9508ca90ab51d.md	notes/web/depth-first-path.md
-https://docs.openclaw.ai/gateway/doctor/config-migrations	6	summarized	notes/web/sol/source-dc21929356e40fcd.md	
+https://docs.openclaw.ai/gateway/doctor/config-migrations	5	summarized	notes/web/sol/source-dc21929356e40fcd.md	
 https://docs.openclaw.ai/gateway/openshell	4	summarized	notes/web/sol/source-38ce571e24111fbc.md	
 https://docs.openclaw.ai/gateway/protocol/operator-methods	5	summarized	notes/web/sol/source-b61b6c4baf0eb952.md	
 https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	notes/web/depth-first-path.md
@@ -1898,7 +2044,7 @@ https://docs.typesafe.ai/api/system-one		summarized	notes/web/sol/source-c8fbb63
 https://docs.vllm.ai/	4	pending		https://github.com/vllm-project/vllm
 https://docs.vllm.ai/en/latest	4	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
 https://docs.vllm.ai/en/latest/design/prefix_caching	5	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
-https://docs.vllm.ai/en/latest/getting_started/installation/gpu		summarized	notes/web/sol/source-54d542b0c28eb6aa.md	
+https://docs.vllm.ai/en/latest/getting_started/installation/gpu	5	summarized	notes/web/sol/source-54d542b0c28eb6aa.md	
 https://docs.z.ai/guides/capabilities/thinking-mode	2	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
 https://docutils.sourceforge.io/		summarized	notes/web/sol/source-ff72d752aaa375d6.md	
 https://dominicweb.eu/en/dictionaries/malagasy		summarized	notes/web/sol/source-365cabaea2246416.md	
@@ -2539,18 +2685,24 @@ https://fr.cppreference.com/cpp/locale/locale/classic		summarized	notes/web/sol/
 https://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1	3	summarized	notes/web/sol/source-27f68642c16755e6.md	
 https://fr.wikipedia.org/wiki/Universally_unique_identifier	3	summarized	notes/web/sol/source-e63f82b01b8d5c36.md	
 https://fran.si/134/slovenski-pravopis		summarized	notes/web/sol/source-772ee1d167ffafd8.md	
+https://friendsandheroes.com/uk/manx		summarized	notes/web/sol/source-ebbd5f301d55feca.md	
 https://ftp.gnu.org/gnu/bash	3	summarized	notes/web/sol/source-8d811ba752da9f54.md	
 https://ftp.isc.org/isc/inn/extra-docs/innusenix.pdf		summarized	notes/web/sol/source-3f84ab21e18540c8.md	
 https://galeapps.gale.com/apps/auth?userGroupName=&sid=googlescholar&g-state=TJJCylkJBSFhL0DdrpZrRFdj9Xci52YOhd2IqIiv7%2BXAzyWrFVqSAIR5Q2akRMDAVog6WJCB3dCcJm%2FkxbZMqmXGt0mqRfz1BG6Ta1SVUS8zsRSINBKk4uqRKism400Y&prodId=LitRC		summarized	notes/web/sol/source-ec86288ba77f3804.md	
+https://galiciajewishmuseum.org/		summarized	notes/web/sol/source-8268bccbb23390bb.md	
 https://gamesrevue.com/		summarized	notes/web/sol/source-4bd80c9d3a8a4e09.md	
+https://gandaspace.com/		summarized	notes/web/sol/source-1432c1b2cbabb627.md	
 https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fcontains%3Dcontains%26_special%3D1%26detail_record_view%3D0%26qtype%3Didentifier%257Cisbn%26query%3D0897910818%26locg%3D1		summarized	notes/web/sol/source-5ddde2b6bef16a81.md	
 https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fcontains%3Dcontains%26_special%3D1%26detail_record_view%3D0%26qtype%3Didentifier%257Cisbn%26query%3D9780136116745%26locg%3D1		summarized	notes/web/sol/source-5e3a9ffd6b18ef42.md	
 https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fcontains%3Dcontains%26_special%3D1%26detail_record_view%3D0%26qtype%3Didentifier%257Cisbn%26query%3D9783110260359%26locg%3D1		summarized	notes/web/sol/source-48a3fafcfe5d0b38.md	
+https://gcatholic.org/dioceses/country/PF.htm		summarized	notes/web/sol/source-a8444524ddde75df.md	
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	3	summarized	notes/web/sol/source-886083b5819d7c86.md	
 https://gcc.gnu.org/cgit/gcc/commit?id=d5e48350b40fcec6459dceef282f2ecf6eba3201		summarized	notes/web/sol/source-b4352a0c73f0979b.md	
 https://gedmin.as/		summarized	notes/web/sol/source-a95bf1d91b35e71a.md	
 https://gemini.google.com/	2	pending		https://bard.google.com/ | notes/papers/epic.md
 https://gemini.google/overview/deep-research	3	summarized	notes/web/sol/source-7e932ef884e7ab63.md	notes/papers/tokencake.md
+https://genealogia.ru/projects/maps/maps/map_aichin1_jpg.htm	5	summarized	notes/web/sol/source-f9448f25421dd6bd.md	
+https://genealogia.ru/projects/maps/maps/map_aichin_jpg.htm	5	summarized	notes/web/sol/source-af0551b15628adb1.md	
 https://generateuuid.online/articles/what-is-uuid	3	summarized	notes/web/sol/source-9e61043c099405b8.md	
 https://generateuuid.online/decoder/uuid	3	summarized	notes/web/sol/source-a2ab9db88a533069.md	
 https://geojson.org/		summarized	notes/web/sol/source-90bf880928c164c7.md	
@@ -2878,6 +3030,7 @@ https://github.com/zerocukor287	3	summarized	notes/web/sol/source-117bbbcafe9d47
 https://github.com/zilliztech/GPTCache	3	summarized	notes/web/gptcache.md	notes/papers/cachegen.md
 https://github.com/zylon-ai/private-gpt	4	pending		https://github.com/imartinez/privateGPT
 https://gitlab.invest4soergel.de/users/sign_in		summarized	notes/web/sol/source-f863079f0c9e8988.md	
+https://gizmodo.com/		summarized	notes/web/sol/source-b9641664dec565b5.md	
 https://gizmodo.com/10-science-fiction-novels-that-will-definitely-never-be-5957073		summarized	notes/web/sol/source-a1f84aae78463eb6.md	
 https://gizmodo.com/scientists-make-monkeys-smarter-using-brain-implants-c-5943379		summarized	notes/web/sol/source-6be52422d89fa02c.md	
 https://gizmodo.com/why-the-singularity-isnt-going-to-happen-5661534		summarized	notes/web/sol/source-100c14686e852004.md	
@@ -2917,6 +3070,7 @@ https://goodreads.com/book/show/40445.Altered_Carbon__Takeshi_Kovacs___1_	3	summ
 https://goodreads.com/book/show/6561374.We_Can_Remember_It_for_You_Wholesale	3	summarized	notes/web/sol/source-b59f821f8a7755c8.md	
 https://goodreads.com/book/show/81992.Singularity_Sky__Eschaton___1_	3	summarized	notes/web/sol/source-bfd810eff2fbc6ef.md	
 https://google.github.io/styleguide/cppguide.html	4	summarized	notes/web/sol/source-d9aa0560315f3072.md	
+https://gorsedhkernow.org.uk/holyer-an-gof-publishers-awards		summarized	notes/web/sol/source-d04d226bac2e32db.md	
 https://granades.com/		summarized	notes/web/sol/source-74052afc7a0623a2.md	
 https://grangerfx.com/		summarized	notes/web/sol/source-5b8b951480e52a28.md	
 https://graphics.stanford.edu/courses/cs468-06-fall/Papers/06%20indyk%20motwani%20-%20stoc98.pdf		summarized	notes/expanded/W2147717514.md	
@@ -2924,18 +3078,22 @@ https://graphics.stanford.edu/~kayvonf	4	summarized	notes/web/sol/source-449c427
 https://greek-language.com/		summarized	notes/web/sol/source-9aeab4d1674ff4d9.md	
 https://greekgrammar.wikidot.com/		summarized	notes/web/sol/source-9189c81e425eab73.md	
 https://greenbytes.de/tech/webdav		summarized	notes/web/sol/source-65954e193a3c7f5a.md	
+https://groong.org/ro/ro-20000907.html		summarized	notes/web/sol/source-219016314273f3d3.md	
 https://groups.google.com/access-error?continue=https%3A%2F%2Fgroups.google.com%2Fg%2Flocalgovt2007%3Fhl%3Den		summarized	notes/web/sol/source-4c16b179ee168bca.md	
 https://groups.google.com/g/include-what-you-use		summarized	notes/web/sol/source-382d08809a969ed4.md	
 https://groups.google.com/g/rec.arts.sf.fandom/c/ufhNzZhjf98?hl=en		summarized	notes/web/sol/source-f77b93f2a198136b.md	
+https://grpc.io/		summarized	notes/web/sol/source-7105baed6173f1eb.md	
 https://gtweb.uit.no/korp		summarized	notes/web/sol/source-2bd37380f229671b.md	
 https://gupea.ub.gu.se/items/46641357-b304-4aa4-86de-f3c804a90cd3		summarized	notes/web/sol/source-14cebbe5b2f3c7cb.md	
 https://gwern.net/doc/reinforcement-learning/model/alphago/2018-silver.pdf		summarized	notes/expanded/W2902907165.md	
+https://hackaday.com/2007/05/04/gps-enabled-radar-database		summarized	notes/web/sol/source-b7b5c427055ea871.md	
 https://hal.science/hal-00130119/en		summarized	notes/web/sol/source-3fd4ce1fe0d420d4.md	
 https://hal.science/hal-01120553v1	3	summarized	notes/web/sol/source-35c6656f93129719.md	
 https://handle.itu.int/		summarized	notes/web/sol/source-fafc27d2a57a2fd2.md	
 https://handle.net/	4	summarized	notes/web/sol/source-9c8721aaf1c83807.md	
 https://hardware.slashdot.org/story/03/07/06/2121234/linksys-releases-gpled-code-for-wrt54g		summarized	notes/web/sol/source-3211c74449baabc7.md	
 https://hardware.slashdot.org/story/05/05/13/0529252/your-hard-drive-lies-to-you	4	summarized	notes/web/sol/source-b934cc2ef32b0fa1.md	
+https://hardwaresecrets.com/everything-you-need-to-know-about-the-cpu-c-states-power-saving-modes		summarized	notes/web/sol/source-398bda71d548b865.md	
 https://hazyresearch.stanford.edu/	3	summarized	notes/web/sol/source-47c00c7aa1f10f21.md	
 https://hbr.org/1958/11/management-in-the-1980s		summarized	notes/web/sol/source-c9c29a70fe513525.md	
 https://hbr.org/2012/08/dont-build-a-database-of-ruin		summarized	notes/web/sol/source-103a3aee43ac21fc.md	
@@ -2944,6 +3102,7 @@ https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%
 https://help.openai.com/en	4	summarized	notes/web/sol/source-1ae0d862b26b6618.md	
 https://help.openai.com/en/articles/6614161-how-can-i-contact-support	3	summarized	notes/web/sol/source-6b9fc0521dea03d3.md	
 https://heteromeles.com/		summarized	notes/web/sol/source-b10162f33b9994a9.md	
+https://histdoc.net/sounds/hungary.html		summarized	notes/web/sol/source-30091d125485fc79.md	
 https://hitherby-dragons.wikidot.com/		summarized	notes/web/sol/source-e0470f0f696f640f.md	
 https://home.cse.ust.hk/~kaichen/papers/tabi-eurosys23.pdf		summarized	notes/expanded/W4388874804.md	
 https://homes.cs.washington.edu/~jfogarty/publications/chi2008-cueflik.pdf		summarized	notes/expanded/W2124332348.md	
@@ -3255,6 +3414,7 @@ https://ja.cppreference.com/cpp/named_req/ReversibleContainer	5	summarized	notes
 https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%9F_(%E3%81%8A%E3%81%AD%E3%81%8C%E3%81%84%E3%83%9E%E3%82%A4%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3)		summarized	notes/web/sol/source-ba66fda48842ef1a.md	
 https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	3	summarized	notes/web/sol/source-8a83f1dd983d6dbe.md	
 https://ja.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-02c265982f4cc84a.md	
+https://jaehyeonchoi.com/files/papers/2026-LMSurvey.pdf		summarized	notes/expanded/W4391417956.md	
 https://jan.wildeboer.net/2010/01/why-i-will-not-sign-the-mysql-petition		summarized	notes/web/sol/source-6f2f143c6e5bec63.md	
 https://jdunnmon.github.io/	4	summarized	notes/web/sol/source-9707b4a4b577aeb4.md	
 https://jeremy.org/		summarized	notes/web/sol/source-1ae77f4eb19c707b.md	
@@ -3460,7 +3620,7 @@ https://lark-parser.readthedocs.io/en/stable/index.html	3	summarized	notes/web/s
 https://latinosinlondon.wordpress.com/2011/11/18/kukuli		summarized	notes/web/sol/source-ac2a3faf1126d4b0.md	
 https://lcamtuf.coredump.cx/afl	3	summarized	notes/web/sol/source-1f51fe68366f175c.md	
 https://learn.chatgpt.com/docs/app		summarized	notes/web/sol/source-9e2c32300d9efee6.md	
-https://learn.microsoft.com/en-us		summarized	notes/web/sol/source-5bdaf20f91ad3730.md	
+https://learn.microsoft.com/en-us	5	summarized	notes/web/sol/source-5bdaf20f91ad3730.md	
 https://learn.microsoft.com/en-us/archive/blogs		summarized	notes/web/sol/source-30c67d190481d1f4.md	
 https://learn.microsoft.com/en-us/archive/blogs/chris_pratley		summarized	notes/web/sol/source-f409627d92d5feb6.md	
 https://learn.microsoft.com/en-us/archive/blogs/sqlexpress		summarized	notes/web/sol/source-217a9e5e4ae3b70c.md	
@@ -3668,7 +3828,7 @@ https://miniaud.io/docs/manual	3	summarized	notes/web/sol/source-d55e6f9e091c2a0
 https://mirror.ibcp.fr/pub/gnu	4	summarized	notes/web/sol/source-73c99194cd0612a8.md	
 https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	3	summarized	notes/web/sol/source-ad26410dd0df460e.md	
 https://mkv25.net/		summarized	notes/web/sol/source-3ed9cf52e9d47c66.md	
-https://mlcommons.org/benchmarks		summarized	notes/web/sol/source-d57b3c37b84fad43.md	
+https://mlcommons.org/benchmarks	5	summarized	notes/web/sol/source-d57b3c37b84fad43.md	
 https://mnist.ggerganov.com/	3	summarized	notes/web/sol/source-e03af49e694a2a48.md	
 https://modal.com/docs/guide/sandboxes		summarized	notes/web/sol/source-4e1a0dd4eab55eb7.md	
 https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro	5	summarized	notes/web/sol/source-d2ee308c23dc4fe3.md	
@@ -3697,9 +3857,12 @@ https://nearform.com/		summarized	notes/web/sol/source-6a6a9b0dba348c6f.md
 https://nemequ.github.io/hedley	3	summarized	notes/web/sol/source-9ab083e4b6ff5257.md	
 https://neo4j.com/		summarized	notes/web/sol/source-fb57843f83dd437b.md	
 https://neon.niederlandistik.fu-berlin.de/en/nedling/taalgeschiedenis/taalverandering_in_de_19e_en_20e_eeuw		summarized	notes/web/sol/source-84b1a2b9dd6cf882.md	
+https://newatlas.com/neural-touch-research/29418		summarized	notes/web/sol/source-71e1aa2e25762f5a.md	
 https://newgtlds.icann.org/en/program-status/delegated-strings		summarized	notes/web/sol/source-a1b8b69e06864a18.md	
 https://news.day.az/politics/249744.html		summarized	notes/web/sol/source-f355afdb95ca4213.md	
 https://news.emory.edu/stories/2015/04/targeting-depression-deep-brain-stimulation		summarized	notes/web/sol/source-a3d02e288fd8cc09.md	
+https://news.gallup.com/poll/109228/russian-language-enjoying-boost-postsoviet-states.aspx		summarized	notes/web/sol/source-6385f7eaa1c735f6.md	
+https://news.gallup.com/poll/112270/Russias-Language-Could-Ticket-Migrants.aspx		summarized	notes/web/sol/source-7925b7d683e31316.md	
 https://news.ycombinator.com/item?id=3912149	3	summarized	notes/web/sol/source-f87648de15d76320.md	
 https://newsbreaks.infotoday.com/NewsBreaks/Gates-Foundation-and-OCLC-Announce-WebJunction-16700.asp		summarized	notes/web/sol/source-51af47cc4c819808.md	
 https://newsbreaks.infotoday.com/NewsBreaks/OCLC-Wise-Reimagines-the-ILS-130813.asp		summarized	notes/web/sol/source-fd3aacb9a36924a9.md	
@@ -3849,6 +4012,7 @@ https://play.google.com/store/apps/details?id=com.arm.aichat	3	summarized	notes/
 https://play.google.com/store/books/details/Neal_Stephenson_Fall_Or_Dodge_in_Hell?id=a6ZtDwAAQBAJ		summarized	notes/web/sol/source-210009148cde34f1.md	
 https://play.google.com/store/books/details?id=PctFEAAAQBAJ	3	summarized	notes/web/sol/source-ea2619be6517c862.md	
 https://play.jqlang.org/	3	summarized	notes/web/sol/source-ddff347fe1e757c9.md	
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf		summarized	notes/expanded/W4400681340.md	
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3383002		summarized	notes/expanded/W2008985174.md	
 https://polishlibraries.bn.org.pl/		summarized	notes/web/sol/source-c4bbc53869a9f423.md	
 https://polyformproject.org/licenses/shield/1.0.0	3	summarized	notes/web/sol/source-32eb06c656148994.md	
@@ -3861,6 +4025,7 @@ https://popula.com/2020/07/13/writing-africas-future-in-new-characters		summariz
 https://porneniu.wordpress.com/learn-esperanto		summarized	notes/web/sol/source-834cc6dec5cede8c.md	
 https://portal-lem.com/		summarized	notes/web/sol/source-bea8343d7fe4d530.md	
 https://ports.freebsd.org/cgi/ports.cgi	5	summarized	notes/web/sol/source-e06e23daaef39109.md	
+https://ports.freebsd.org/cgi/ports.cgi?query=flawfinder&stype=name		summarized	notes/web/sol/source-5c4ffec5a1c6cb9e.md	
 https://postgres.cz/wiki/Historie_projektu_PostgreSQL		summarized	notes/web/sol/source-3f5e0362a024299e.md	
 https://powerline.readthedocs.io/en/master/installation.html		summarized	notes/web/sol/source-2a4e18a385727a4a.md	
 https://pp.itu.int/2026/en	5	summarized	notes/web/sol/source-6d4f7fc46499af9f.md	
@@ -4271,6 +4436,9 @@ https://wals.info/languoid/lect/wals_code_tml		summarized	notes/web/sol/source-5
 https://wals.info/languoid/lect/wals_code_zul		summarized	notes/web/sol/source-73e7f75d1892285a.md	
 https://wals.info/refdb/record/Stechishin-1958		summarized	notes/web/sol/source-8bb483c35bee0423.md	
 https://wals.info/valuesets/81A-nav		summarized	notes/web/sol/source-bd82cf66a94128e1.md	
+https://wayback.archive-it.org/		summarized	notes/web/sol/source-5d395b76c96b0c69.md	
+https://wayback.archive-it.org/9650/20200406044849/http://p3-raw.greenpeace.org/international/Global/international/publications/climate/2011/Cool%20IT/dirty-data-report-greenpeace.pdf		summarized	notes/web/sol/source-cdb687bce7df0878.md	
+https://wayback.archive-it.org/9650/20200408042006/http://p3-raw.greenpeace.org/international/Global/international/publications/toxics/2010/version16/Ranking%20tables%20Oct%202010-Microsoft.pdf		summarized	notes/web/sol/source-99e5409141dc18e4.md	
 https://weaviate.io/		summarized	notes/web/sol/source-721b74d0f9c6c531.md	
 https://web.archive.org/web/20060709042853/http://www.h2database.com/html/advanced.html	3	summarized	notes/web/sol/source-5067059418394054.md	
 https://web.archive.org/web/20100606190843/http://msdn.microsoft.com/en-us/library/ms189786.aspx	3	summarized	notes/web/sol/source-0dbe84791df77b54.md	
@@ -4333,6 +4501,7 @@ https://www-formal.stanford.edu/jmc/progress/index.html		summarized	notes/web/so
 https://www.04gh.com/		summarized	notes/web/sol/source-c987c2736a32559f.md	
 https://www.20minutos.es/noticia/2728807/0/avl-publica-gram-tica-valenciana-b-sica-con-formas-m-genuinas-vivas-su-tradicion-historica		summarized	notes/web/sol/source-c2dfde4c94059fdb.md	
 https://www.20minutos.es/noticia/330167/0/catalan/sentencia/filologia		summarized	notes/web/sol/source-cc8c45dfc0078c49.md	
+https://www.abbeys.com.au/captcha-pad?return=%2Fabbeys%2Fabout-galaxy-bookshop.do		summarized	notes/web/sol/source-21315c00b986f9c2.md	
 https://www.abc.es/espana/comunidad-valenciana/abcp-isla-valenciana-murcia-201112260000_noticia.html		summarized	notes/web/sol/source-86471a43346cfe62.md	
 https://www.abc.es/sociedad/20130909/abci-cataluna-ordena-incumplir-sentencias-201309081829.html		summarized	notes/web/sol/source-21199a22fd88f96e.md	
 https://www.abs.gov.au/websitedbs/censushome.nsf/home/cowsredirect	4	summarized	notes/web/sol/source-a240b89c2837f16c.md	
@@ -4542,6 +4711,7 @@ https://www.businessinsider.com/the-cia-made-larry-ellison-a-billionaire-2014-9?
 https://www.businessinsider.com/whatever-happened-to-oracles-founders-in-this-iconic-photo-2012-8		summarized	notes/web/sol/source-b97e8d295c867066.md	
 https://www.c3.hu/~nyelvor/period/1233/123306.htm		summarized	notes/web/sol/source-811c26d745cb4fb7.md	
 https://www.cambridge.org/core/redirect-support		summarized	notes/web/sol/source-025e0755542dfdf3.md	
+https://www.carbon60.com/		summarized	notes/web/sol/source-3f3f3d7336c82fc7.md	
 https://www.carmeq.de/		summarized	notes/web/sol/source-33fbe0a41f7a28ee.md	
 https://www.catalog.slsa.sa.gov.au/search/i?SEARCH=0897910818		summarized	notes/web/sol/source-fd9e21cf328afaac.md	
 https://www.catalog.slsa.sa.gov.au/search/i?SEARCH=9780136116745		summarized	notes/web/sol/source-d0b65cc98f2bbd49.md	
@@ -4644,6 +4814,7 @@ https://www.doi.org/the-identifier/what-is-a-doi	3	summarized	notes/web/sol/sour
 https://www.dublincity.ie/libraries/find-library/dublin-city-library-and-archive		summarized	notes/web/sol/source-6ec65dc9fafa799a.md	
 https://www.dublincore.org/specifications/dublin-core/dcmi-terms/elements11/language		summarized	notes/web/sol/source-01ee56a19a32a098.md	
 https://www.e-slovak.sk/		summarized	notes/web/sol/source-874fe92d6f8e3acb.md	
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11250216/fullTextXML		pending		https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf
 https://www.ecampus.com/advancedsearch		summarized	notes/web/sol/source-8a3b5c72d26b5e9c.md	
 https://www.edm2.com/0411/hpfs2.html		summarized	notes/web/sol/source-874f59526d22a345.md	
 https://www.edrandolphcounty.com/tourism		summarized	notes/web/sol/source-d7b775a22971c610.md	
@@ -4717,10 +4888,27 @@ https://www.fr.brezhoneg.bzh/46-situation-de-la-langue.htm		summarized	notes/web
 https://www.france3breizh.fr/		summarized	notes/web/sol/source-40c619d84862f7d7.md	
 https://www.franceinfo.fr/allemagne-le-francais-bientot-la-deuxieme-langue-officielle-de-la-sarre_587877.html		summarized	notes/web/sol/source-14bd94063b9a272b.md	
 https://www.freebsd.org/	5	summarized	notes/web/sol/source-7b4bc029540985d9.md	
+https://www.freelang.com/enligne/malgache.php		summarized	notes/web/sol/source-c3ea3c070e7eb9da.md	
+https://www.freelang.net/online/tongan.php		summarized	notes/web/sol/source-f2ff0bef838f7941.md	
 https://www.freeradius.org/security		summarized	notes/web/sol/source-942ec9a827129477.md	
+https://www.fsf.org/	4	summarized	notes/web/sol/source-16e7d6c012841520.md	
 https://www.fsf.org/about/dmca-notice	3	summarized	notes/web/sol/source-082481a0d774d1ee.md	
 https://www.fsf.org/appeal?mtm_campaign=fall26&mtm_source=banner	3	summarized	notes/web/sol/source-bd9ce69b2800f97c.md	
+https://www.fsf.org/associate/card		summarized	notes/web/sol/source-739af78780e1929d.md	
+https://www.fsf.org/campaigns/secure-boot-vs-restricted-boot		summarized	notes/web/sol/source-51619253d35d7ff1.md	
+https://www.fsi-language-courses.org/fsi-romanian-language-course		summarized	notes/web/sol/source-4be47c2eae787989.md	
+https://www.fukyo.co.jp/book/b681013.html		summarized	notes/web/sol/source-6cc91227815964ce.md	
+https://www.fundinguniverse.com/company-histories/microsoft-corporation-history		summarized	notes/web/sol/source-a805ed7b97a08351.md	
+https://www.garshol.priv.no/download/text/bnf.html	4	summarized	notes/web/sol/source-506dbfc05d48527d.md	
+https://www.genekeyes.com/Dr_Esperanto.html		summarized	notes/web/sol/source-e95423529c94c245.md	
+https://www.geni.com/blog/last-weekends-outage-68211.html		summarized	notes/web/sol/source-024a096c920e227d.md	
 https://www.genk.be/dialectingenk		summarized	notes/web/sol/source-abed6bc3e2a2fef4.md	
+https://www.german-isbn.de/		summarized	notes/web/sol/source-7a2b769fd7642cfe.md	
+https://www.gettyimages.ae/detail/news-photo/man-reads-a-newspaper-july-31-2001-in-downtown-baku-news-photo/1606170		summarized	notes/web/sol/source-afdb6050045bcbcd.md	
+https://www.gfbv.it/3dossier/eu-min/sardi-de.html		summarized	notes/web/sol/source-f525633eccddeff7.md	
+https://www.gimp.org/docs		summarized	notes/web/sol/source-75af5c857055a006.md	
+https://www.giornalettismo.com/archivio		summarized	notes/web/sol/source-1e4221f5df33ec8f.md	
+https://www.girlsandcorpses.com/		summarized	notes/web/sol/source-1f3d2dc5b2886215.md	
 https://www.gla.ac.uk/		summarized	notes/web/sol/source-b8ae2604303ced0f.md	
 https://www.gmicloud.ai/	3	pending		notes/papers/lmcache.md
 https://www.gmicloud.ai/en		summarized	notes/web/sol/source-01b4c965c505771c.md	
@@ -4732,6 +4920,8 @@ https://www.gnu.org/prep/ftp.html	3	summarized	notes/web/sol/source-ac6de29d7849
 https://www.gnu.org/server/standards/README.translations.html	3	summarized	notes/web/sol/source-50626d39084c08f9.md	
 https://www.gnu.org/software/bash	2	summarized	notes/web/sol/source-3e773d2e2d27f5c2.md	
 https://www.gnu.org/software/bash/manual	3	summarized	notes/web/sol/source-1fbf04fb25ea0db5.md	
+https://www.gnupg.org/	4	summarized	notes/web/sol/source-d5121cb6c1222bdb.md	
+https://www.gnustep.org/developers/documentation.html		summarized	notes/web/sol/source-c1fc7d73d07938a0.md	
 https://www.goodfire.com/	3	summarized	notes/web/sol/source-dcd57e3366fdcb21.md	
 https://www.goodfire.com/research/interpreting-inkling-2-mini	3	summarized	notes/web/sol/source-b3a23517ad094991.md	
 https://www.goodreads.com/author/show/11390.Cordwainer_Smith		summarized	notes/web/sol/source-14d1bf756daaacbd.md	
@@ -4741,6 +4931,7 @@ https://www.goodreads.com/author/show/16368914.Michael_Finocchiaro		summarized	n
 https://www.goodreads.com/author/show/205.Robert_A_Heinlein	4	summarized	notes/web/sol/source-84b584e9a1541ad9.md	
 https://www.goodreads.com/author/show/20532012.Daniel_Allen		summarized	notes/web/sol/source-6c4190ed5599bafb.md	
 https://www.goodreads.com/author/show/22996.Frederik_Pohl	4	summarized	notes/web/sol/source-92c3a25f5986a19d.md	
+https://www.goodreads.com/author/show/2687.Dan_Simmons	5	summarized	notes/web/sol/source-76833a6e3e2cdd39.md	
 https://www.goodreads.com/author/show/27341.John_Varley		summarized	notes/web/sol/source-26a6102d6d7c02b6.md	
 https://www.goodreads.com/author/show/2923163.Jessica_Pearson		summarized	notes/web/sol/source-470f23c6bfe81b7a.md	
 https://www.goodreads.com/author/show/40333942.Christian_G_T_Adleta		summarized	notes/web/sol/source-f6696691ce0b4684.md	
@@ -4753,8 +4944,11 @@ https://www.goodreads.com/book/17866/questions	3	summarized	notes/web/sol/source
 https://www.goodreads.com/book/58245377/questions	3	summarized	notes/web/sol/source-7a467a140e1c2498.md	
 https://www.goodreads.com/book/show/17866.Glasshouse	2	summarized	notes/web/sol/source-a5cafb668862226c.md	
 https://www.goodreads.com/book/show/17866/reviews?reviewFilters=eyJhZnRlciI6Ik16SXpMREV6TlRFeE56YzRNekl3TURBIn0%3D	3	summarized	notes/web/sol/source-94092e64347d310c.md	
+https://www.goodreads.com/book/show/3972.Olympos	5	summarized	notes/web/sol/source-81a018aeb4694425.md	
 https://www.goodreads.com/book/show/58245377-geometry-for-ocelots	2	summarized	notes/web/sol/source-b6a63e5e30ff1023.md	
 https://www.goodreads.com/book/show/58245377/reviews?reviewFilters=eyJhZnRlciI6Ik1qTXdMREUyTkRrNE5ETTJPRGcxTkRBIn0%3D	3	summarized	notes/web/sol/source-2b50feb2f24975d5.md	
+https://www.goodreads.com/book/show/910863.Spin		summarized	notes/web/sol/source-80aa3b5bb372fad7.md	
+https://www.goodreads.com/book/show/945623.Accelerando		summarized	notes/web/sol/source-f30402566bf9b0d3.md	
 https://www.goodreads.com/genres/audiobook	3	summarized	notes/web/sol/source-3a1ecfdc0fc58f7e.md	
 https://www.goodreads.com/genres/contemporary	3	summarized	notes/web/sol/source-645b78c402d23ea8.md	
 https://www.goodreads.com/genres/cyberpunk	3	summarized	notes/web/sol/source-f20215bc5e5555be.md	
@@ -4773,8 +4967,11 @@ https://www.goodreads.com/search?q=The+True+Meaning+of+Smekday+Adam+Rex	3	summar
 https://www.goodreads.com/search?q=There+Is+No+Antimemetics+Division+qntm	3	summarized	notes/web/sol/source-a175e3c1851fe792.md	
 https://www.goodreads.com/search?q=Valuable+Humans+in+Transit+qntm	3	summarized	notes/web/sol/source-976671a3824b09fc.md	
 https://www.goodreads.com/search?q=Worm+Wildbow	3	summarized	notes/web/sol/source-7b02aa61fcce03d3.md	
+https://www.goodreads.com/topic/group_folder/116489?group_id=26989		summarized	notes/web/sol/source-d2b5fc9e8979541d.md	
 https://www.goodreads.com/topic/list_book/17866	3	summarized	notes/web/sol/source-fff78dd1c59432b8.md	
 https://www.goodreads.com/topic/list_book/58245377	3	summarized	notes/web/sol/source-f4674f0aad61cf97.md	
+https://www.goodreads.com/topic/show/44217-note-no-longer-kept-current-master-list-of-author-disambiguation-by-s		summarized	notes/web/sol/source-10ed9a1a43b2ddb9.md	
+https://www.goodreads.com/user/new	4	summarized	notes/web/sol/source-fb449812cd1bd43c.md	
 https://www.goodreads.com/user/show/107104328-snapoutofreality	3	summarized	notes/web/sol/source-c0a5b9356d55c853.md	
 https://www.goodreads.com/user/show/113980-trin	3	summarized	notes/web/sol/source-8719cba85bdaed2f.md	
 https://www.goodreads.com/user/show/114444125-teodora	3	summarized	notes/web/sol/source-ccf773311187256b.md	
@@ -4895,14 +5092,17 @@ https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1214225548		
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1336782669		summarized	notes/web/sol/source-41f75ae93973200c.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1353183360		summarized	notes/web/sol/source-04d896fb7ed9a938.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1492829091		summarized	notes/web/sol/source-baa9fd08213c5359.md	
+https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F157954001		summarized	notes/web/sol/source-2ffca0ea782cd80d.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1638861		summarized	notes/web/sol/source-6ce581851a725e6f.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1680007		summarized	notes/web/sol/source-74e9b1494ea402e0.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F1963056964		summarized	notes/web/sol/source-5da1a98f4ad5d5aa.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F215059115		summarized	notes/web/sol/source-59965f2aabac50a0.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F2577096239		summarized	notes/web/sol/source-23aa8e6d0e9b0545.md	
+https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F26531471		summarized	notes/web/sol/source-b69b72f826e62ba9.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F2774119850		summarized	notes/web/sol/source-881246a88ceb7958.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F2824930101		summarized	notes/web/sol/source-2f441eec72add8e3.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F293525496		summarized	notes/web/sol/source-d056d0fa11191af3.md	
+https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F326279832		summarized	notes/web/sol/source-59cf39d74e2d5a0d.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F3282309146		summarized	notes/web/sol/source-5acb61b26ea7f564.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F369823577		summarized	notes/web/sol/source-52a67eec24969272.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F37768164		summarized	notes/web/sol/source-0e3baef7f44609c7.md	
@@ -4915,6 +5115,7 @@ https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4072192632		
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4072849750		summarized	notes/web/sol/source-3531aecb622f31ac.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4079188610		summarized	notes/web/sol/source-eab0da488d74ad4e.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4105634185		summarized	notes/web/sol/source-eec05bee2f8cf8eb.md	
+https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F41440320		summarized	notes/web/sol/source-cf566a4730129af6.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F415679020		summarized	notes/web/sol/source-5d0c965ca8530f45.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4172867350		summarized	notes/web/sol/source-3f17906010855457.md	
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F4209673907		summarized	notes/web/sol/source-da1e2ed5b488f30f.md	
@@ -4951,6 +5152,12 @@ https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F9518039		sum
 https://www.goodreads.com/user/sign_in?returnurl=%2Freview%2Fshow%2F978566955		summarized	notes/web/sol/source-1635c9993ee7215c.md	
 https://www.goodreads.com/work/quotes/91293856-geometry-for-ocelots		summarized	notes/web/sol/source-91d1ef6522865521.md	
 https://www.goodreads.com/work/quotes/930588-glasshouse		summarized	notes/web/sol/source-a1f3834213d9d501.md	
+https://www.google.com/	4	summarized	notes/web/sol/source-d0e196a0c25d35dd.md	
+https://www.gov.im/lib/docs/treasury/economic/census/census2011reportfinalresized.pdf		summarized	notes/web/sol/source-0215b853683c4251.md	
+https://www.gov.uk/government/organisations/hm-revenue-customs		summarized	notes/web/sol/source-ae0d18943713f70a.md	
+https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-chapter-1-founding-provisions-04-feb		summarized	notes/web/sol/source-e2b7accb9c4bf804.md	
+https://www.greek-language.gr/greekLang/index.html		summarized	notes/web/sol/source-4aadaedf64daef50.md	
+https://www.gregegan.net/	4	summarized	notes/web/sol/source-e79b946ac7adbe09.md	
 https://www.gregegan.net/ALLSKIES/AllSkies.html	3	summarized	notes/web/sol/source-15d840aca9aec90b.md	
 https://www.gregegan.net/BORDER/Border.html	3	summarized	notes/web/sol/source-eb7ba7f0802d09c5.md	
 https://www.gregegan.net/DIASPORA/01/Orphanogenesis.html	3	summarized	notes/web/sol/source-46359045f7394c49.md	
@@ -4986,12 +5193,25 @@ https://www.gregegan.net/TERANESIA/TERANESIA.html	3	summarized	notes/web/sol/sou
 https://www.gregegan.net/ZENDEGI/ZENDEGI.html	3	summarized	notes/web/sol/source-3f58b079fc33878e.md	
 https://www.gregegan.net/images/GregEgan.htm	3	summarized	notes/web/sol/source-2547bc20612267a5.md	
 https://www.gregegan.net/index.html	3	summarized	notes/web/sol/source-1b1aaa30147a5dca.md	
+https://www.grin.com/document/233001		summarized	notes/web/sol/source-4ae39a25d6e6c49b.md	
 https://www.guampedia.com/u-s-naval-era-education		summarized	notes/web/sol/source-ae413133c7c78e05.md	
+https://www.guidgen.com/		summarized	notes/web/sol/source-de8bcfffe908b085.md	
 https://www.h2database.com/html/advanced.html	3	summarized	notes/web/sol/source-b7360487cea8701c.md	
+https://www.hacktivismo.com/		summarized	notes/web/sol/source-3aa7a05457300526.md	
+https://www.haoca.org/		summarized	notes/web/sol/source-473848d5c2f97c77.md	
 https://www.harpercollins.com/pages/privacy-notice-highlights	3	summarized	notes/web/harpercollins-privacy.md	https://www.nealstephenson.com/anathem.html
+https://www.hayakawa-online.co.jp/		summarized	notes/web/sol/source-a2fb4bb3b70b786d.md	
 https://www.heise.de/		summarized	notes/web/sol/source-cea9803f0f371dc7.md	
+https://www.heise.de/en		summarized	notes/web/sol/source-7d88f0df86a768a8.md	
+https://www.helpmysql.org/		summarized	notes/web/sol/source-7897440e17f41659.md	
+https://www.henk-reints.nl/cal/audette/cgfrance.html		summarized	notes/web/sol/source-e7ee37900a72ebd7.md	
+https://www.here.com/		summarized	notes/web/sol/source-9cc73cb96605a622.md	
 https://www.hiascend.com/developer/download/community/result?module=cann	3	summarized	notes/web/sol/source-3670deab1627a7f7.md	
 https://www.hiascend.com/en-sg		summarized	notes/web/sol/source-52aa089c8221d56c.md	
+https://www.hindustantimes.com/punjab/pbi-university-launches-punjabipedia/story-4nxtGZT4ajuIY02MbjwouN.html		summarized	notes/web/sol/source-5ebdda27040cd8b7.md	
+https://www.hindustantimes.com/world/tagore-s-influence-on-lankan-culture/story-ABmSseNTEg4EFv5AAoDpbN.html		summarized	notes/web/sol/source-ad185c3e60b90173.md	
+https://www.hngn.com/articles/130557/20150916/carly-fiorina-hp-thwarted-us-sanctions-sold-120.htm		summarized	notes/web/sol/source-a53cd7ebdb8ced07.md	
+https://www.hormel.com/		summarized	notes/web/sol/source-65032b20291b5cef.md	
 https://www.hp.com/za-en/home.html	5	summarized	notes/web/sol/source-72fd33aca12d79ec.md	
 https://www.hulver.com/scoop/user/theophileescargot/diary		summarized	notes/web/sol/source-b5dcf1b55cd8fa24.md	
 https://www.ibm.com/software		summarized	notes/web/sol/source-9f8a18c1a90638cf.md	
@@ -5449,10 +5669,18 @@ https://www.techopedia.com/12-practical-large-language-model-llm-applications	2	
 https://www.techtarget.com/news/ITPro-Today-Network-Computing-IoT-World-Today-combine-with-TechTarget/846589		summarized	notes/web/sol/source-2d987e880b5ff836.md	
 https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	3	pending		notes/papers/sarathi-serve.md
 https://www.thebooksmugglers.com/2010/01/book-review-the-left-hand-of-darkness-by-ursula-k-leguin.html		summarized	notes/web/sol/source-c2646f68e0a0576e.md	
+https://www.theguardian.com/books/2005/jan/15/features.politics		summarized	notes/web/sol/source-7880a93e8f6ece1b.md	
 https://www.theguardian.com/books/2008/jun/09/sciencefictionfantasyandhorror		summarized	notes/web/sol/source-726b628d2454d375.md	
+https://www.theguardian.com/lifeandstyle/2009/dec/28/new-years-resolutions-doomed-failure		summarized	notes/web/sol/source-b442ca97dc81ee1e.md	
 https://www.theguardian.com/technology/2006/jun/29/guardianweeklytechnologysection5		summarized	notes/web/sol/source-b23e500602388688.md	
 https://www.theguardian.com/theobserverarchive		summarized	notes/web/sol/source-9eeeac2cceb1b49c.md	
 https://www.theguardian.com/uk/2005/aug/23/schools.faithschools		summarized	notes/web/sol/source-b98e2c18079214cf.md	
+https://www.theguardian.com/uk/2007/may/23/humanrights.world		summarized	notes/web/sol/source-cb17adec06fd5f52.md	
+https://www.theguardian.com/uk/the-northerner/2012/feb/07/alan-turing-pardon-lord-mcnally-lord-sharkey-computers		summarized	notes/web/sol/source-d67a106881193393.md	
+https://www.theguardian.com/world		summarized	notes/web/sol/source-8d772e4cdb38fdc5.md	
+https://www.theguardian.com/world/2006/aug/10/terrorism.politics		summarized	notes/web/sol/source-68ddd1e97de8d8b6.md	
+https://www.theguardian.com/world/2006/jan/27/worlddispatch.russia		summarized	notes/web/sol/source-f9303952883b2c85.md	
+https://www.theguardian.com/world/2006/oct/11/iraq.iraq		summarized	notes/web/sol/source-bebdfbbdab4d12d1.md	
 https://www.theweek.in/		summarized	notes/web/sol/source-392d7a903dac04e5.md	
 https://www.together.ai/	5	summarized	notes/web/sol/source-e512e355fe7a020b.md	
 https://www.together.ai/pricing	3	summarized	notes/web/sol/source-2e19eb4966799ce1.md	notes/papers/cachegen.md
@@ -5489,6 +5717,7 @@ https://www.zdoc.app/pt/Significant-Gravitas/AutoGPT	4	summarized	notes/web/sol/
 https://www.zdoc.app/ru/Significant-Gravitas/AutoGPT	4	summarized	notes/web/sol/source-ef0fb8542e08a8fa.md	
 https://www.zdoc.app/zh/Significant-Gravitas/AutoGPT	4	summarized	notes/web/sol/source-d24609c7d0024c86.md	
 https://www.zurnalai.vu.lt/baltistica/en		summarized	notes/web/sol/source-b98d8cb51d28c9fe.md	
+https://www.zyma.me/publication/pie/pie.pdf		summarized	notes/expanded/W4414735925.md	
 https://www2.bcs.rochester.edu/sites/robbie/jacobs.j.n.h.nc91.pdf		summarized	notes/expanded/W2150884987.md	
 https://x.com/DimitrisPapail/status/1658091355632189440		summarized	notes/web/sol/source-b563280670dfd61a.md	
 https://x.com/GregKamradt/status/1722386725635580292		summarized	notes/web/sol/source-12fb29126a5c7bc9.md	
@@ -5510,4 +5739,5 @@ https://zealdocs.org/	3	summarized	notes/web/sol/source-5e3509867a6889d5.md
 https://zh.wikipedia.org/wiki/%E9%80%9A%E7%94%A8%E5%94%AF%E4%B8%80%E8%AF%86%E5%88%AB%E7%A0%81	3	summarized	notes/web/sol/source-e4ffe583ab5ce6ef.md	
 https://zh.wikipedia.org/wiki/ISO_639-1%E4%BB%A3%E7%A0%81%E5%88%97%E8%A1%A8	3	summarized	notes/web/sol/source-ae177e4a400a0e16.md	
 https://zhongkan.github.io/static/papers/islped14-drswap.pdf		summarized	notes/expanded/W1964531213.md	
+https://zjanice.github.io/assets/papers/CSCW25_MetaAgents.pdf		summarized	notes/expanded/W4410049680.md	
 https://zod.dev/	3	summarized	notes/web/sol/source-1037eea7bbbae1b7.md	
