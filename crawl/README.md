@@ -70,7 +70,7 @@ The import walks the source graph from the article and its two project repositor
 
 The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years, citation lists and available publication locations from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
 
-The [verified seed bibliographies](verified-bibliographies.tsv) retain the citing document's bibliography anchor and the matched primary record for the added KVCOMM, TokenDance, CacheBlend, and EPIC references.
+The [verified bibliographies](verified-bibliographies.tsv) retain 46 citing-document bibliography anchors and their matching primary records across KVCOMM, TokenDance, CacheBlend, and EPIC. Import these exact source resolutions with `python3 crawl/citations.py import-graph crawl/verified-bibliographies.tsv`.
 
 A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 
@@ -90,4 +90,4 @@ Each part is an independently compressed SQLite byte range with a content-addres
 
 The published [checkpoint manifest](checkpoint/manifest.json) records 32,052 fetched works, 1,044,046 distinct citing/cited identifier pairs, 225 summarized records, and 14 unavailable records. The queue holds 456,494 identifiers and reaches depth 5. The source crosswalk retains 13,675 historical rows, with 4,026 source-document evidence rows for identifier pairs. The remaining pair evidence comes from OpenAlex.
 
-The [primary-text retrieval log](primary-text-retrieval.tsv) records 22 retrieved PDFs, their page counts and checksums. The public checkpoint retains full-review findings, source hashes and pending chunk state. Its reader can rehydrate pending excerpts from the pinned source files.
+The [primary-text retrieval log](primary-text-retrieval.tsv) records 30 retrieved PDFs, their page counts and checksums. The public checkpoint retains full-review findings, source hashes and pending chunk state. Its reader can rehydrate pending excerpts from the pinned source files.
