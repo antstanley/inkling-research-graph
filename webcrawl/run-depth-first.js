@@ -12,7 +12,7 @@
   while (true) {
     await chain("extend-reviewed");
     const current = JSON.parse(await chain("candidates"));
-    if (Number(current.position) === 32) return {stop: "depth 32", outcomes};
+    if (Number(current.position) >= current.max_depth) return {stop: `depth ${current.max_depth}`, outcomes};
     let added = false;
     for (const candidate of current.candidates) {
       if (!candidate.review_note) {

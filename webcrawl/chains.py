@@ -158,7 +158,7 @@ def append(db, chain, notes, edge):
         raise ValueError("Review the source before choosing a child")
     position = int(parent["position"]) + 1
     if position > MAX_DEPTH:
-        raise ValueError("Depth-first path reached 32 hops. Outgoing citations remain in the frontier.")
+        raise ValueError(f"Depth-first path reached {MAX_DEPTH} hops. Outgoing citations remain in the frontier.")
     target = edge["target"]
     if identity(db, target) in {identity(db, row["url"]) for row in chain}:
         raise ValueError("The target would repeat a document on the current path")
@@ -255,7 +255,7 @@ def main():
             return
         elif args.command == "candidates":
             candidates = path_candidates(db, chain, notes, prior_paths())
-            print(json.dumps({"position": parent["position"], "leaf": parent["url"], "candidates": candidates}))
+            print(json.dumps({"position": parent["position"], "max_depth": MAX_DEPTH, "leaf": parent["url"], "candidates": candidates}))
             return
         save_chain(db, chain, notes)
         print(f"Verified path ledger has {len(chain)} documents and {len(chain) - 1} hops")

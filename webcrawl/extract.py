@@ -19,7 +19,7 @@ from pdf_text import annotation_links, pdf_pages, printed_links
 from public_fetch import referral_restriction, strip_tracking, validate_url
 from update import QUEUE, canonical_url, inline_destination
 
-MAX_DEPTH = 32
+MAX_DEPTH = 128
 MAX_ATTEMPTS = 4
 STRUCTURED_DOCUMENT_MIMES = ("application/pdf", DOCX_MIME)
 READABLE_MIMES = ("text/html", "text/plain", "text/markdown", *STRUCTURED_DOCUMENT_MIMES)

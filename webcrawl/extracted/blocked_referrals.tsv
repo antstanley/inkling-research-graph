@@ -1,4 +1,216 @@
 source	target_host	anchor	locator	reason
+http://aanahome.org/	aanahome.org	Password Reset		account or consent action
+http://about.jstor.org/alumni	www.jstor.org	Register for a free account	h-key-benefits-0	account or consent action
+http://about.jstor.org/alumni	www.jstor.org	Use Workspace with a free personal account	h-with-workspace-you-can	account or consent action
+http://academic.eb.com/levels/collegiate/article/Cypriot-syllabary/28419	education.eb.com	sign in here	Educators (K-12, College/ University, Public Library)	account or consent action
+http://ahdictionary.com/word/search.html	business.harpercollinschristian.com	Booksellers & Retailer Ordering	American Heritage Dictionary Products	account or consent action
+http://ahdictionary.com/word/search.html	www.harpercollins.com	Do Not Sell My Personal Information	American Heritage Dictionary Products	account or consent action
+http://ahdictionary.com/word/search.html?q=catholicity	business.harpercollinschristian.com	Booksellers & Retailer Ordering	American Heritage Dictionary Products	account or consent action
+http://ahdictionary.com/word/search.html?q=catholicity	www.harpercollins.com	Do Not Sell My Personal Information	American Heritage Dictionary Products	account or consent action
+http://ai.mee.nu/	ai.mee.nu			account or consent action
+http://ai.mee.nu/	mee.nu			account or consent action
+http://alppi.eu/wp-content/uploads/2009/11/Andrlik_2009.pdf	nicsell.com	Login		account or consent action
+http://alppi.eu/wp-content/uploads/2009/11/Andrlik_2009.pdf	nicsell.com	Register		account or consent action
+http://alppi.eu/wp-content/uploads/2009/11/Andrlik_2009.pdf	nicsell.com	Register now for free	Auction closed	account or consent action
+http://appveyor.com/	ci.appveyor.com	Create your FREE account now	Build, test, deploy your apps faster, on any platform.	account or consent action
+http://appveyor.com/	ci.appveyor.com	Create your free account now	AppVeyor features	account or consent action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	C++11	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	C++14	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	C++17	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	C++20	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Concepts	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	External Links	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Freestanding implementations	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Function objects	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	I/O manipulators	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Index	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Named requirements	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Non-ANSI/ISO Libraries	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Program utilities	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Ranges	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Standard library extensions v2	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Standard library extensions v3	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Statements	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	Transactional Memory	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	any	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	array	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	atomic	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	atomic_flag	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	atomic_ref	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	basic_regex	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	basic_string	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	basic_string_view	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	byte	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	complex	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	detection idiom	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	format	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	hash	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	initializer_list	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	invocation_type	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	map	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	multibyte	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	numeric_limits	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	observer_ptr	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	optional	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	ostream_joiner	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	pair	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	priority_queue	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	propagate_const	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	randint	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	resource_adaptor	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	scope_exit	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	scope_fail	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	scope_success	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	span	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	std Symbol Index	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	traits	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	tuple	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	type_info	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	unique_resource	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	unordered_map	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	valarray	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	variant	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	vector	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	wide	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	اختبار الميزات	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	الأصناف	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	الاستثناءات	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	التاريخ والوقت	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	التصريح	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	التعابير	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	التهبئة	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	الدوال	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	القالب	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	المواصفات التقنية	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	بيئة النقطة العائمة	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	توليد أعداد شبه عشوائية	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	دعم الأنواع	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	دوال خارجية شائعة	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	دوال رياضية خاصة	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	سلاسل متعددة البايت منتهية بـ ‎ '\0' ‎	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	سلاسل واسعة منتهية بـ‎ '\0' ‎	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	عرض المصدر		interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مفاهيم أساسية	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة التشخيص	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة العمليات الذرية	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة الـ Threads	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة المفاهيم	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة النطاقات	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	مكتبة ملفات النظام	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	ملحقات المكتبة القياسية	firstHeading	interactive or sharing action
+http://ar.cppreference.com/Main_Page	ar.cppreference.com	ملحلقات مكتبة التزامن	firstHeading	interactive or sharing action
+http://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian	arablit.org	Share on Bluesky (Opens in new window) Bluesky	Share this:	interactive or sharing action
+http://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian	arablit.org	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+http://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian	arablit.org	Share on Reddit (Opens in new window) Reddit	Share this:	interactive or sharing action
+http://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian	arablit.org	Share on Tumblr (Opens in new window) Tumblr	Share this:	interactive or sharing action
+http://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian	arablit.org	Share on WhatsApp (Opens in new window) WhatsApp	Share this:	interactive or sharing action
+http://arbres.iker.cnrs.fr/index.php/Grammaire_du_breton	arbres.iker.cnrs.fr	comparaisons	Groupe adjectival	interactive or sharing action
+http://arbres.iker.cnrs.fr/index.php/Grammaire_du_breton	arbres.iker.cnrs.fr	en-leal	Attitude du locuteur	interactive or sharing action
+http://arbres.iker.cnrs.fr/index.php/Grammaire_du_breton	arbres.iker.cnrs.fr	hag all, hag all	Attitude du locuteur	interactive or sharing action
+http://arbres.iker.cnrs.fr/index.php/Grammaire_du_breton	arbres.iker.cnrs.fr	seul vui … seul vui…	Groupe adjectival	interactive or sharing action
+http://archive.org/details/9783838179438	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/9783838179438	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/9783838179438	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/9783838179438	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/9783838179438	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/9783838179438	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/ABrawnsdictionaryEnglishAndTelugu1853	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/AssameseitsFormationAndDevelopment	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/PalestineCensus1922	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/Yayati-Charitra	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/adz5790.0001.001.umich.edu	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/ethologicnavaho00editrich	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.213548	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.459498	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/in.ernet.dli.2015.510168	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/jheegu-bhay-jheegu-khangwah-by-indra-mali	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/onethousandlangu0000unse	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/panjabandpanjabi_202003	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on LinkedIn (Opens in new window) LinkedIn	Share this:	interactive or sharing action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Pinterest (Opens in new window) Pinterest	Share this:	interactive or sharing action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Reddit (Opens in new window) Reddit	Share this:	interactive or sharing action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Tumblr (Opens in new window) Tumblr	Share this:	interactive or sharing action
+http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+http://book.douban.com/isbn/9780136116745	accounts.douban.com	登录/注册		account or authentication service
+http://book.douban.com/isbn/9780136116745	www.douban.com		Network Computer Architecture	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	+ 加入购书单	论坛 · · · · · ·	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	加入购书单	Network Computer Architecture	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	在豆瓣转让	二手市场 · · · · · ·	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	在这本书的论坛里发言	论坛 · · · · · ·	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	我来说两句	内容简介 · · · · · ·	account or consent action
+http://book.douban.com/isbn/9780136116745	www.douban.com	推荐	Network Computer Architecture	account or consent action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on Mastodon (Opens in new window) Mastodon	Share this:	interactive or sharing action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on Reddit (Opens in new window) Reddit	Share this:	interactive or sharing action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on Tumblr (Opens in new window) Tumblr	Share this:	interactive or sharing action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on WhatsApp (Opens in new window) WhatsApp	Share this:	interactive or sharing action
+http://breathesbooks.com/2017/06/21/review-saturns-children	breathesbooks.com	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+http://btrfs.wiki.kernel.org/index.php/FAQ	btrfs.wiki.kernel.org	View source	"... Btrfs is broken by design (aka. Edward Shishkin's ""Unbound(?) internal fragmentation in Btrfs"")"	interactive or sharing action
+http://btrfs.wiki.kernel.org/index.php/Multiple_Device_Support	btrfs.wiki.kernel.org	Discussion	High Level Overview	interactive or sharing action
+http://btrfs.wiki.kernel.org/index.php/Multiple_Device_Support	btrfs.wiki.kernel.org	View source	High Level Overview	interactive or sharing action
+http://bugs.ghostscript.com/show_bug.cgi?id=696012	bugs.ghostscript.com	Details		interactive or sharing action
+http://bugs.ghostscript.com/show_bug.cgi?id=696012	bugs.ghostscript.com	[details]		interactive or sharing action
 http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com		825 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com	Jim Stewart	825 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net		61 Comments	URL credentials
@@ -1230,6 +1442,7 @@ https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a t
 https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial →	Contributors	account or consent action
 https://github.com/earendil-works/pi	discord.com		js-repo-pjax-container	account or consent action
 https://github.com/nlohmann/json/blob/develop/.github/CONTRIBUTING.md	github.com	GitHub account	Reporting an issue	account or consent action
+https://github.com/ollama/ollama-js	ollama.com	Sign up on ollama.com	web search	account or consent action
 https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	FQDN	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	OID	מבנה	interactive or sharing action

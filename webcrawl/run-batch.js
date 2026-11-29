@@ -2,12 +2,20 @@
 // Each curl command uses only the approved direct HTTP transport.
 (async function runWebBatch(tools, database, count = 10, focus = []) {
   const quote = (value) => "'" + String(value).replace(/'/g, "'\\''") + "'";
-  const execute = async (parts) => tools.exec_command({
-    cmd: parts[0] === "curl"
+  const execute = async (parts) => {
+    const cmd = parts[0] === "curl"
       ? "curl -L --fail " + parts.slice(3).map(quote).join(" ")
-      : parts.map(quote).join(" "),
-    max_output_tokens: 5000,
-  });
+      : parts.map(quote).join(" ");
+    let result = await tools.exec_command({cmd, max_output_tokens: 5000});
+    let output = result.output;
+    while (result.session_id) {
+      result = await tools.write_stdin({
+        session_id: result.session_id, chars: "", yield_time_ms: 1000, max_output_tokens: 5000,
+      });
+      output += result.output;
+    }
+    return {...result, output};
+  };
   const verb = ["python3", "webcrawl/extract.py", "--db", database];
   const queue = await execute([
     ...verb, "pending", "--count", count, "--spread-hosts", ...focus.flatMap(url => ["--focus", url]),
