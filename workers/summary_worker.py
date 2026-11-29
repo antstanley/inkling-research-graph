@@ -20,6 +20,8 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from uuid import uuid4
 
+from pdf_pages import pdf_page_bounds
+
 ARXIV = re.compile(r"^https://doi\.org/10\.48550/arxiv\.(\d{4}\.\d{4,5})$", re.I)
 PMC_ARTICLE = re.compile(r"https://pmc\.ncbi\.nlm\.nih\.gov/articles/(PMC\d+)/")
 WORK = re.compile(r"W\d+")
@@ -358,7 +360,8 @@ def candidate_pdf_url(work_id, meta, manual_locations):
     return None
 
 
-def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_file=None, title_page=1):
+def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_file=None, title_page=1,
+               page_range=None):
     url = (manual_locations.get(work_id) if local_file is not None
            else candidate_pdf_url(work_id, meta, manual_locations))
     if not url:
@@ -382,17 +385,22 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_f
         raise ValueError("Primary PDF exceeds size limit or is invalid")
     title = " ".join(meta["title"].split())
     expected = normalize_title(title)
+    arxiv_pdf = re.fullmatch(r"https://arxiv\.org/pdf/(\d{4}\.\d{4,5})(v\d+)?", url)
     with tempfile.TemporaryDirectory(prefix="arxiv-pdf-") as directory:
         path = Path(directory) / "source.pdf"
         path.write_bytes(raw)
-        command = ["pdftotext", "-enc", "UTF-8", "-f", "1", "-l", "60", str(path), "-"]
+        first, last = pdf_page_bounds(path, page_range) if page_range else (1, 60)
+        last = min(last, first + 59)
+        if page_range and title_page == 1:
+            title_page = first
+        command = ["pdftotext", "-enc", "UTF-8", "-f", str(first), "-l", str(last), str(path), "-"]
         extracted = subprocess.run(command, capture_output=True, timeout=25, check=False)
         if extracted.returncode or len(extracted.stdout) > 1_500_000:
             raise ValueError("Primary PDF text extraction failed or exceeded its size limit")
         pages = extracted.stdout.decode("utf-8", errors="replace").split("\f")
-        if title_page > len(pages):
+        if not first <= title_page <= last or title_page - first >= len(pages):
             raise ValueError("Primary PDF title page is absent")
-        title_lines = "\n".join(pages[title_page - 1].splitlines()[:45])
+        title_lines = "\n".join(pages[title_page - first].splitlines()[:45])
         if expected and expected not in normalize_title(title_lines):
             # Multi-line titles can be reordered when reading order is inferred.
             page = str(title_page)
@@ -402,9 +410,15 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_f
             )
             if layout.returncode == 0:
                 title_lines = "\n".join(layout.stdout.decode("utf-8", errors="replace").splitlines()[:45])
-    arxiv_pdf = re.fullmatch(r"https://arxiv\.org/pdf/(\d{4}\.\d{4,5})(v\d+)?", url)
+        version_page = pages[0]
+        if arxiv_pdf is not None and first != 1:
+            opening = subprocess.run(
+                ["pdftotext", "-enc", "UTF-8", "-f", "1", "-l", "1", str(path), "-"],
+                capture_output=True, timeout=25, check=True,
+            )
+            version_page = opening.stdout.decode("utf-8", errors="replace")
     if arxiv_pdf is not None:
-        version = re.search(r"arXiv:\s*" + re.escape(arxiv_pdf[1]) + r"(v\d+)\b", pages[0])
+        version = re.search(r"arXiv:\s*" + re.escape(arxiv_pdf[1]) + r"(v\d+)\b", version_page)
         if version and arxiv_pdf[2] not in (None, version[1]):
             raise ValueError("Primary PDF revision does not match its arXiv URL")
         if version:
@@ -414,7 +428,7 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_f
         raise ValueError("Primary PDF title page does not match the citation index title")
     paragraphs = [
         (f"page={number}", compact)
-        for number, text in enumerate(pages, 1)
+        for number, text in enumerate(pages, first)
         for body in text.splitlines()
         if len(compact := " ".join(body.split())) > 65
     ]
@@ -426,11 +440,11 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_f
     return url, title, raw, paragraphs
 
 
-def source(work_id, meta, directory, fetch, manual_locations, local_file=None, title_page=1):
+def source(work_id, meta, directory, fetch, manual_locations, local_file=None, title_page=1, page_range=None):
     if local_file is not None:
-        return pdf_source(work_id, meta, directory, False, manual_locations, local_file, title_page)
+        return pdf_source(work_id, meta, directory, False, manual_locations, local_file, title_page, page_range)
     if work_id in manual_locations or not ARXIV.fullmatch(meta.get("doi") or ""):
-        return pdf_source(work_id, meta, directory, fetch, manual_locations)
+        return pdf_source(work_id, meta, directory, fetch, manual_locations, title_page=title_page, page_range=page_range)
     try:
         return html_source(meta, directory, fetch)
     except (FileNotFoundError, HTTPError, URLError):

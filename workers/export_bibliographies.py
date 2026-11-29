@@ -13,7 +13,7 @@ import re
 import subprocess
 import sys
 
-from pdf_pages import physical_page_count, split_physical_pages
+from pdf_pages import SCOPED_PDF_REVIEW, pdf_page_bounds, split_physical_pages
 from summary_worker import PMC_ARTICLE
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -148,34 +148,35 @@ def sequential_labels(matches, start):
     return entries
 
 
-def extract_pdf(source, layout=False, resource=""):
+def extract_pdf(source, layout=False, resource="", page_range=None):
     match = PROCEEDINGS_PDF.fullmatch(resource)
     doi = None
     footer = None
     if match:
         doi = f"https://doi.org/10.52202/{match[1]}"
         footer = re.compile(rf"(?:\d+[ \t]+)?{re.escape(doi)}(?:[ \t]+\d+)?")
+    first, last = pdf_page_bounds(source, page_range)
+    selected = ["-f", str(first), "-l", str(last)] if page_range else []
     options = ["-layout"] if layout else []
-    text = pdf_text(source, *options)
+    text = pdf_text(source, *options, *selected)
     if text is None:
         return
     heading = PDF_HEADING.search(text)
     if heading and PDF_LINK_SEQUENCE.match(text, heading.end()):
         # Content order keeps URL-only numbered references on their own lines.
-        ordered = pdf_text(source, "-raw")
+        ordered = pdf_text(source, "-raw", *selected)
         ordered_heading = PDF_HEADING.search(ordered or "")
         if ordered_heading and PDF_LINK_SEQUENCE.match(ordered, ordered_heading.end()):
             text, layout, options = ordered, False, ["-raw"]
-    page_count = physical_page_count(source)
-    pages = None if layout else split_physical_pages(text, page_count)
+    pages = None if layout else split_physical_pages(text, last - first + 1)
     if pages is None:
         # Reading order keeps references in separate columns from merging.
         options = [] if layout else options
         pages = (pdf_text(source, *options, "-f", str(page), "-l", str(page), "-nopgbrk")
-                 for page in range(1, page_count + 1))
+                 for page in range(first, last + 1))
     bibliography = False
     next_dotted_label = 1
-    for number, body in enumerate(pages, 1):
+    for number, body in enumerate(pages, first):
         if body is None:
             return
         heading = PDF_HEADING.search(body)
@@ -331,7 +332,9 @@ def export_locked(notes, sources, output, prune):
                 extract_html = extract_pmc if pmc else extract
                 entries = extract_html(raw.decode("utf-8", errors="replace"))
             else:
-                entries = extract_pdf(source, "Text was extracted in page layout order." in scope, url)
+                scoped = SCOPED_PDF_REVIEW.match(scope)
+                page_range = tuple(map(int, scoped.groups())) if scoped else None
+                entries = extract_pdf(source, "Text was extracted in page layout order." in scope, url, page_range)
             items = {}
             for anchor, label, target, rendered in entries:
                 identity = anchor, label, target or rendered

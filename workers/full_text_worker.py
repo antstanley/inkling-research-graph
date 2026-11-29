@@ -13,7 +13,7 @@ import time
 from uuid import uuid4
 import zlib
 
-from pdf_pages import physical_page_count, split_physical_pages
+from pdf_pages import parse_page_range, pdf_page_bounds, split_physical_pages
 from summary_worker import (
     MAX_HTML, PMC_ARTICLE, SCHEMA, TIMEOUT, WORK, PaperHTML, atomic_write, normalize_title, open_db,
     parse_events, parse_response, pdf_url, primary_locator, sol_command, source, stage,
@@ -178,7 +178,7 @@ def prepare_schema(db):
     """)
 
 
-def extracted_text(resource, raw, layout=False, content_order=False):
+def extracted_text(resource, raw, layout=False, content_order=False, page_range=None):
     if raw.startswith(b"%PDF-"):
         scope = "All extracted PDF text, by page. Includes references and appendices."
         with tempfile.TemporaryDirectory(prefix="full-review-pdf-") as folder:
@@ -189,15 +189,19 @@ def extracted_text(resource, raw, layout=False, content_order=False):
                 command.append("-raw")
             elif layout:
                 command.append("-layout")
-            result = subprocess.run(command + [str(pdf), "-"], capture_output=True, check=True, timeout=30)
+            first, last = pdf_page_bounds(pdf, page_range)
+            selected = ["-f", str(first), "-l", str(last)] if page_range else []
+            if page_range:
+                scope = f"All extracted text on physical PDF pages {first}–{last}. Includes references and appendices in that range."
+            result = subprocess.run(command + selected + [str(pdf), "-"],
+                                    capture_output=True, check=True, timeout=30)
             if len(result.stdout) > 3_000_000:
                 raise ValueError("Full PDF text exceeds the configured extraction limit")
-            count = physical_page_count(pdf)
-            pages = split_physical_pages(result.stdout, count)
+            pages = split_physical_pages(result.stdout, last - first + 1)
             if pages is None:
                 pages = []
                 extracted_bytes = 0
-                for number in range(1, count + 1):
+                for number in range(first, last + 1):
                     result = subprocess.run(
                         command + ["-f", str(number), "-l", str(number), "-nopgbrk", str(pdf), "-"],
                         capture_output=True, check=True, timeout=30,
@@ -213,7 +217,7 @@ def extracted_text(resource, raw, layout=False, content_order=False):
             scope += " Text was extracted in page layout order. Embedded equation image metadata was excluded."
         invalid_encoding = False
         blocks = []
-        for page, content in enumerate(pages, 1):
+        for page, content in enumerate(pages, first):
             try:
                 content = content.decode("utf-8")
             except UnicodeDecodeError:
@@ -226,6 +230,8 @@ def extracted_text(resource, raw, layout=False, content_order=False):
         if invalid_encoding:
             scope += " Invalid character encodings appear as replacement characters."
         return blocks, scope
+    if page_range:
+        raise ValueError("Physical page ranges apply only to PDFs")
     article = FullArticle()
     article.feed(raw.decode("utf-8", errors="replace"))
     article.flush()
@@ -280,14 +286,17 @@ def split_chunks(blocks):
         yield chunk
 
 
-def prepare(db, args):
-    work = db.execute("""
-        SELECT metadata FROM works WHERE id=? AND state IN ('fetched','source_only')
-    """, (args.id,)).fetchone()
-    if not work:
-        raise ValueError("A fetched canonical work is required")
+def prepare(db, args, direct_metadata=None):
+    if direct_metadata is None:
+        work = db.execute("""
+            SELECT metadata FROM works WHERE id=? AND state IN ('fetched','source_only')
+        """, (args.id,)).fetchone()
+        if not work:
+            raise ValueError("A fetched canonical work is required")
+        metadata = json.loads(work["metadata"])
+    else:
+        metadata = direct_metadata
     locations = {args.id: args.pdf_url} if args.pdf_url else {}
-    metadata = json.loads(work["metadata"])
     if getattr(args, "primary_title", None):
         metadata["title"] = " ".join(args.primary_title.split())
     if getattr(args, "arxiv", None):
@@ -298,18 +307,24 @@ def prepare(db, args):
         title = " ".join(metadata["title"].split())
         raw, blocks, scope = local_pmc_source(args.file, resource, title, metadata.get("doi"), args.sources)
     else:
+        page_range = getattr(args, "pdf_pages", None)
         resource, title, raw, _ = source(
             args.id, metadata, args.sources, args.fetch, locations, getattr(args, "file", None),
-            getattr(args, "title_page", 1),
+            getattr(args, "title_page", 1), page_range,
         )
         blocks, scope = extracted_text(
             resource, raw, layout=getattr(args, "pdf_layout", False),
-            content_order=getattr(args, "pdf_content_order", False),
+            content_order=getattr(args, "pdf_content_order", False), page_range=page_range,
         )
     digest = sha256(raw).hexdigest()
     chunks = list(split_chunks(blocks))
     total = sum(len(text) for chunk in chunks for _, text in chunk)
     with db:
+        if direct_metadata is not None:
+            db.execute("""
+                INSERT INTO works (id,depth,state,metadata) VALUES (?,?,'source_only',?)
+                ON CONFLICT(id) DO UPDATE SET depth=min(works.depth,excluded.depth)
+            """, (args.id, args.depth, json.dumps(direct_metadata)))
         previous = db.execute(
             """SELECT total_chunks,total_characters FROM full_reviews
                WHERE work_id=? AND source_sha256=?""", (args.id, digest),
@@ -351,17 +366,16 @@ def prepare(db, args):
 
 
 def prepare_direct_source(db, args):
-    args.id = "source-" + sha256(args.pdf_url.encode()).hexdigest()
+    identity = args.pdf_url
+    if page_range := getattr(args, "pdf_pages", None):
+        first, last = page_range
+        identity += f"#pages={first}-{last}"
+    args.id = "source-" + sha256(identity.encode()).hexdigest()
     metadata = {
         "title": " ".join(args.title.split()),
         "primary_location": {"is_oa": True, "pdf_url": args.pdf_url},
     }
-    with db:
-        db.execute("""
-            INSERT INTO works (id,depth,state,metadata) VALUES (?,?,'source_only',?)
-            ON CONFLICT(id) DO UPDATE SET depth=min(works.depth,excluded.depth)
-        """, (args.id, args.depth, json.dumps(metadata)))
-    prepare(db, args)
+    prepare(db, args, direct_metadata=metadata)
 
 
 def stage_chunk(db, work_id, source_hash=None):
@@ -652,6 +666,7 @@ def main():
     setup.add_argument("--file", type=Path, help="Verified local copy of the primary PDF or PubMed Central HTML")
     setup.add_argument("--title-page", type=int, default=1,
                        help="Actual title page of a verified local PDF with a repository cover sheet")
+    setup.add_argument("--pdf-pages", type=parse_page_range, help="Inclusive physical page range FIRST-LAST")
     order = setup.add_mutually_exclusive_group()
     order.add_argument("--pdf-layout", action="store_true", help="Preserve PDF layout when extracting text")
     order.add_argument("--pdf-content-order", action="store_true", help="Extract text in PDF content order")
@@ -661,6 +676,8 @@ def main():
     direct.add_argument("--pdf-url", required=True)
     direct.add_argument("--depth", type=int, required=True)
     direct.add_argument("--file", type=Path, help="Verified copy of the primary PDF")
+    direct.add_argument("--title-page", type=int, default=1, help="Physical title page of the verified local PDF")
+    direct.add_argument("--pdf-pages", type=parse_page_range, help="Inclusive physical page range FIRST-LAST")
     direct.add_argument("--pdf-content-order", action="store_true", help="Extract text in PDF content order")
     direct.add_argument("--fetch", action="store_true")
     modes.add_parser("stage").add_argument("id")
@@ -682,11 +699,15 @@ def main():
         parser.error("invalid work ID")
     if getattr(args, "limit", 1) < 1:
         parser.error("limit must be positive")
+    pages = getattr(args, "pdf_pages", None)
+    if pages and not getattr(args, "pdf_url", None):
+        parser.error("--pdf-pages requires an explicit --pdf-url")
+    first, last = pages or (1, 60)
     if getattr(args, "title_page", 1) != 1 and (
         not (getattr(args, "file", None) and getattr(args, "pdf_url", None))
-        or not 2 <= args.title_page <= 60
+        or not first <= args.title_page <= min(last, first + 59)
     ):
-        parser.error("--title-page requires a verified local PDF and must be between 1 and 60")
+        parser.error("--title-page requires a verified local PDF and must be in its first 60 selected pages")
     if not getattr(args, "pdf_url", None) and (
         getattr(args, "pdf_layout", False) or getattr(args, "pdf_content_order", False)
     ):
