@@ -52,7 +52,7 @@
 - [Hyena Hierarchy: Towards Larger Convolutional Language Models](W4321593177.md) - Source-linked findings.
 - [LLaMA: Open and Efficient Foundation Language Models](W4322718191.md) - Source-linked findings.
 - [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Source-linked findings.
-- [GPT-4 Technical Report](W4327810158.md) - Source-linked findings.
+- [GPT-4 Technical Report](W4327810158.md) - Complete extracted-text review.
 - [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Source-linked findings.
 - [Landmark Attention: Random-Access Infinite Context Length for Transformers](W4378505330.md) - Source-linked findings.
 - [Extending Context Window of Large Language Models via Position Interpolation](W4382603041.md) - Source-linked findings.
@@ -61,13 +61,13 @@
 - [Retentive Network: A Successor to Transformer for Large Language Models](W4384648484.md) - Source-linked findings.
 - [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](W4384648639.md) - Source-linked findings.
 - [Llama 2: Open Foundation and Fine-Tuned Chat Models](W4384918448.md) - Source-linked findings.
-- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Source-linked findings.
+- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Complete extracted-text review.
 - [Parallel Context Windows for Large Language Models](W4385570090.md) - Source-linked findings.
 - [A Length-Extrapolatable Transformer](W4385570645.md) - Source-linked findings.
 - [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](W4385570777.md) - Source-linked findings.
 - [Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions](W4385571271.md) - Source-linked findings.
 - [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Source-linked findings.
-- [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Source-linked findings.
+- [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Complete extracted-text review.
 - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Source-linked findings.
 - [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](W4386395487.md) - Complete extracted-text review.
 - [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Source-linked findings.
@@ -232,5 +232,7 @@
 - [TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing](W7150785606.md) - Complete extracted-text review.
 - [AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents](W7166831912.md) - Complete extracted-text review.
 - [Sparse is Enough in Scaling Transformers](W7212343481.md) - Source-linked findings.
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models](source-0f38feae35dad579e96c52e48595ac3ffe22e74214c2a23d97b0ad7d712e5b5b.md) - Complete extracted-text review.
+- [Accelerating Inference for Pretrained Language Models by Unified Multi-Perspective Early Exiting](source-a82725582f3e3b07798d63757b841c027313458396c6b410eeac4feb7b80de65.md) - Complete extracted-text review.
 
 [Primary-source bibliography records](citations.tsv)

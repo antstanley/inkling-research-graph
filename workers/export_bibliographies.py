@@ -129,7 +129,7 @@ def export_locked(notes, sources, output, prune):
                 key = row["citing_work"], row["source_anchor"].split("#", 1)[0]
                 rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
     release = []
-    for note in sorted(notes.glob("W*.md")):
+    for note in source_notes(notes):
         content = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
         digest = SOURCE_HASH.search(content)
         scope_match = SCOPE.search(content)
@@ -140,7 +140,8 @@ def export_locked(notes, sources, output, prune):
         if not match:
             continue
         url = match[1]
-        work = note.stem.split("-", 1)[0]
+        direct = re.match(r"source-[0-9a-f]{64}", note.stem)
+        work = direct[0] if direct else note.stem.split("-", 1)[0]
         key = work, url
         version = VERSIONED_URL.search(content)
         source = sources / (f"{version[2]}.html" if version else f"{work}.pdf")
@@ -215,7 +216,7 @@ def notes_index(notes, bibliography):
     from summary_worker import atomic_write
 
     items = ["# Expanded academic notes", ""]
-    for note in sorted(notes.glob("W*.md")):
+    for note in source_notes(notes):
         raw = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
         title = TITLE.search(raw)
         if not title:
@@ -229,6 +230,10 @@ def notes_index(notes, bibliography):
         items.append(f"- [{name}]({note.name}) - {scope}")
     items.extend(("", f"[Primary-source bibliography records]({bibliography.name})", ""))
     atomic_write(notes / "index.md", "\n".join(items).encode("utf-8"))
+
+
+def source_notes(notes):
+    return sorted([*notes.glob("W*.md"), *notes.glob("source-*.md")])
 
 
 if __name__ == "__main__":
