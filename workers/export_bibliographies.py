@@ -28,8 +28,10 @@ PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$
 PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
 PDF_DOTTED_NUMBER = re.compile(r"(?<!\S)([1-9]\d{0,3})\.\s+(?=[A-Z][\w'’ -]{1,60},\s*[A-Z]\.)")
-PDF_LINE_DOTTED_NUMBER = re.compile(r"^([1-9]\d{0,3})\.[ \t]+(?=[A-Z])", re.M)
-PDF_DOTTED_END = re.compile(r"^(?:Supplement\.|Acknowledg(?:e)?ments[.:])(?:\s|$)", re.I)
+PDF_LINK = re.compile(r"https?://[^\s<>()]+")
+PDF_LINK_SEQUENCE = re.compile(r"\s*1\.\s+https?://\S+\s+2\.\s+https?://\S+\s+3\.\s+https?://")
+PDF_LINE_DOTTED_NUMBER = re.compile(r"^([1-9]\d{0,3})\.[ \t]+(?=[A-Z]|https?://)", re.M)
+PDF_DOTTED_END = re.compile(r"^(?:Supplement\.|Acknowledg(?:e)?ments[.:]|Publisher['’]s Note)(?:\s|$)", re.I)
 PDF_AUTHOR_YEAR = re.compile(r"^[A-Z][^\n]{3,360}?\b(?:19|20)\d{2}[a-z]?\s*[.)]\s+\w")
 
 
@@ -99,6 +101,13 @@ def extract_pdf(source, layout=False):
     text = pdf_text(source, *(["-layout"] if layout else []))
     if text is None:
         return
+    heading = PDF_HEADING.search(text)
+    if heading and PDF_LINK_SEQUENCE.match(text, heading.end()):
+        # Content order keeps URL-only numbered references on their own lines.
+        ordered = pdf_text(source, "-raw")
+        ordered_heading = PDF_HEADING.search(ordered or "")
+        if ordered_heading and PDF_LINK_SEQUENCE.match(ordered, ordered_heading.end()):
+            text, layout = ordered, False
     if layout:
         # Read each physical page in reading order so references in separate
         # columns do not merge and form-feed glyphs do not create extra pages.
@@ -144,8 +153,9 @@ def extract_pdf(source, layout=False):
         for index, item in enumerate(numbered):
             end = numbered[index + 1].start() if index + 1 < len(numbered) else len(entry_source)
             entry = " ".join(entry_source[item.end():end].split())
-            if len(entry) > 30:
-                target = identifier(entry)
+            standalone_link = dotted and PDF_LINK.fullmatch(entry)
+            if len(entry) > 30 or standalone_link:
+                target = entry.rstrip(".:") if standalone_link else identifier(entry)
                 if target:
                     assigned.add(target)
                 label = f"{item[1]}." if dotted else f"[{item[1]}]"
