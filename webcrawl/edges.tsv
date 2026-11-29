@@ -1,4 +1,6 @@
 source	target	relation
+https://arxiv.org/pdf/2304.13343v1	https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12	linked from note
+https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
 https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
