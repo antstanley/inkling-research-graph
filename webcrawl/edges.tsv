@@ -102,6 +102,7 @@ https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkli
 https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
 https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11250216/fullTextXML	linked from note
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972	linked from note
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
@@ -137,6 +138,7 @@ https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/
 https://unsloth.ai/docs/models/inkling-2-mini.md	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
 https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://github.com/unslothai/unsloth	source link
 https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
+https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
 https://www.harpercollins.com/pages/privacy-notice-highlights	https://www.nealstephenson.com/anathem.html	linked from note
 https://www.nealstephenson.com/anathem.html	https://www.harpercollins.com/pages/privacy-notice-highlights	current publisher notice for Privacy Policy anchor
 notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
