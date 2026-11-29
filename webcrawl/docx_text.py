@@ -1,14 +1,14 @@
 """Read visible Word body text, table rows, notes and external hyperlinks."""
 
-import re
 from xml.etree import ElementTree
 from zipfile import BadZipFile, ZipFile
+
+from printed_refs import printed_references
 
 DOCX_MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 WORD = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 RELATIONSHIP_ID = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
 MAX_XML_BYTES = 16_000_000
-PRINTED_URL = re.compile(r"""https?://[^\s<>"\[\]]+""")
 
 
 def word_text(element):
@@ -67,11 +67,7 @@ def docx_content(path):
                     for hyperlink in paragraph.iter(WORD + "hyperlink"):
                         if target := urls.get(hyperlink.get(RELATIONSHIP_ID)):
                             links.append((target, word_text(hyperlink) or "Word hyperlink", locator))
-                    for target in PRINTED_URL.findall(word_text(paragraph)):
-                        target = target.rstrip(".,;:")
-                        while target.endswith(")") and target.count(")") > target.count("("):
-                            target = target[:-1]
-                        links.append((target, "URL printed in document", locator))
+                    links.extend(printed_references(word_text(paragraph), locator))
     except (BadZipFile, ElementTree.ParseError, KeyError, RuntimeError) as exc:
         raise ValueError("Word publisher text or hyperlink data could not be read") from exc
     return passages, links

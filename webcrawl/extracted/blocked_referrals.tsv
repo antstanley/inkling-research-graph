@@ -1479,6 +1479,8 @@ http://www.antipope.org/charlie/blog-static/2007/06/the_high_frontier_redux.html
 http://www.antipope.org/charlie/blog-static/2007/06/the_high_frontier_redux.html	gmail.com	Jim Stewart	825 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net		61 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net	L2Gx	61 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2010/05/party-election-broadcast.html	mac.com		156 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2010/05/party-election-broadcast.html	mac.com	Robert Prior	156 Comments	URL credentials
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	accounts.google.com	Sign in with Google	Baltistica	account or authentication service
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	orcid.org	Sign in with Orcid	Baltistica	account, authentication or individualized query parameters
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	www.openarchives.org	Open Archives Initiative	Baltistica	account or consent action
@@ -2708,6 +2710,14 @@ https://ace.wikipedia.org/wiki/Bahsa_D%C3%A8nmark	ace.wikipedia.org	bahsa Jeurma
 https://ace.wikipedia.org/wiki/Bahsa_D%C3%A8nmark	ace.wikipedia.org	question marks, boxes, or other symbols	firstHeading	interactive or sharing action
 https://ace.wikipedia.org/wiki/Bahsa_D%C3%A8nmark	ace.wikipedia.org	rendering support	firstHeading	interactive or sharing action
 https://ace.wikipedia.org/wiki/Bahsa_Jeupang	ace.wikipedia.org	haraih Kanji	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Parisi	ace.wikipedia.org	Afganistan	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Parisi	ace.wikipedia.org	Indo-Ierupa	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Parisi	ace.wikipedia.org	Indo-Iran	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Parisi	ace.wikipedia.org	peusaneut atawa neutamah lom asoe	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Portug%C3%A9h	ace.wikipedia.org	Angola	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Portug%C3%A9h	ace.wikipedia.org	Guinea Khatulistiwa	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Portug%C3%A9h	ace.wikipedia.org	Sao Tome Principe	firstHeading	interactive or sharing action
+https://ace.wikipedia.org/wiki/Bahsa_Portug%C3%A9h	ace.wikipedia.org	peusaneut atawa neutamah lom asoe	firstHeading	interactive or sharing action
 https://adevarul.ro/locale/iasi/cate-litere-mai-lung-cuvant-limba-romana-singurul-termen-contine-vocalele-1_587a0aa75ab6550cb86dda62/index.html	account.paydemic.com	Adevărul de weekend		account or authentication service
 https://adevarul.ro/politica/aurescu-limba-moldoveneasca-nu-exista-este-o-2251715.html	account.paydemic.com	Adevărul de weekend		account or authentication service
 https://adevarul.ro/stiri-externe/europa/ucraina-cere-eliminarea-limbilor-rusa-si-2478651.html	account.paydemic.com	Adevărul de weekend		account or authentication service
@@ -2717,6 +2727,7 @@ https://agpt.co/	platform.agpt.co	Start free for 7 days	hero-heading	account or 
 https://agpt.co/	platform.agpt.co	Start with Max	Max	account or consent action
 https://agpt.co/docs	discord.com		[redacted]	account or consent action
 https://agpt.co/docs/llms-full.txt	discord.com	AutoGPT Discord	Get help	account or consent action
+https://agpt.co/docs/llms-full.txt	discord.com	URL printed in document	Developer Platform	account or consent action
 https://agpt.co/docs/platform/api-and-integrations/api-guide	discord.com	AutoGPT Discord	get-help	account or consent action
 https://agpt.co/experts	platform.agpt.co	Start free for 7 days	One place to bring the big picture.	account or consent action
 https://agpt.co/experts	platform.agpt.co	Start free for 7 days	Your work doesn’t fit a job title?	account or consent action
@@ -3153,6 +3164,48 @@ https://archive.org/details/agrammarpersian00lagoog	archive.org	Hate Speech	Flag
 https://archive.org/details/agrammarpersian00lagoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
 https://archive.org/details/agrammarpersian00lagoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
 https://archive.org/details/agrammarpersian00lagoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/agrammarpersian01jonegoog/page/n316	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/agrammarurdorhi00dowsgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/agrammaryorubal00crowgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/ahistoryancient00mlgoog/page/n24	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/ahistoryspainfr02burkgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Graphic Violence	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Hate Speech	Flag this item for	account or consent action
@@ -3214,6 +3267,7 @@ https://aws.amazon.com/machine-learning/containers	signin.aws.amazon.com	Create 
 https://aws.amazon.com/marketplace/pp/prodview-ctlpeffe5koac?sr=0-1&ref_=beagle&applicationId=AWSMPContessa	jina.ai	Get support	Vendor support	account or consent action
 https://aws.amazon.com/q/developer/build	docs.aws.amazon.com	Documentation How to create your AWS Builder ID Learn more	How to build an API-Driven front-end app using Amazon Q CLI	account or consent action
 https://aws.amazon.com/s3/pricing	signin.aws.amazon.com	Sign up	Amazon S3	account or consent action
+https://bard.google.com/	accounts.google.com	Sign in		account or authentication service
 https://base.garant.ru/32100423/1b93c134b90c6071b4dc3f495464b753	base.garant.ru	�����������	�������� ���������� ������ ��������� ����� ������	account or consent action
 https://bellejar.ca/2017/01/27/now-you-are-six	bellejar.ca	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
 https://bellejar.ca/2017/01/27/now-you-are-six	bellejar.ca	Share on X (Opens in new window) X	Share this:	interactive or sharing action
@@ -3417,6 +3471,10 @@ https://books.google.com/books?id=0iFBDAAAQBAJ&pg=PT811	www.google.com	My librar
 https://books.google.com/books?id=0iFBDAAAQBAJ&pg=PT811	www.google.com	Sign in		account or consent action
 https://books.google.com/books?id=0iY__P2Y5dQC&dq=hindu+munshis+urdu&pg=PA342	www.google.com	My library	Books	account or consent action
 https://books.google.com/books?id=0iY__P2Y5dQC&dq=hindu+munshis+urdu&pg=PA342	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=109tDwAAQBAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=109tDwAAQBAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=10Yhw7zQGjYC	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=10Yhw7zQGjYC	www.google.com	Sign in		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Connexion		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Ma biblioth�que	Livres	account or consent action
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	www.google.com	Connexion		account or consent action
@@ -3738,6 +3796,11 @@ https://claude.com/product/cowork	claude.ai	Try Claude	Max	account or consent ac
 https://claude.com/product/cowork	claude.ai	Try Claude	Pro	account or consent action
 https://claude.com/product/cowork	claude.com	Talk to sales	Get started with Claude Cowork	account or consent action
 https://claude.com/product/cowork	claude.com	Talk to sales	The work behind your best work	account or consent action
+https://claude.com/resources/articles/install-as-app	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
+https://claude.com/resources/articles/introducing-claude-ship	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
+https://claude.com/resources/articles/research	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
+https://claude.com/resources/articles/skills-over-mcp-tasks-and-more	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
+https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
 https://cloud.google.com/ai/gemini?hl=en-ZA	accounts.google.com	Sign in	Start your AI journey today	account or authentication service
 https://cloud.google.com/shielded-vm	accounts.google.com	Sign in	Get tips and best practices	account or authentication service
 https://cloud.google.com/vertex-ai	accounts.google.com	Sign in	How much does it cost to use Gemini platform for document retrieval?	account or authentication service
@@ -3915,6 +3978,39 @@ https://cppreference.com/Talk:Main_Page	cppreference.com	ticotico	Vandalism in e
 https://cppreference.com/Talk:Main_Page	cppreference.com	ticotico	[FRUSTRATION] Still blocked in several pages in the Spanish pages	interactive or sharing action
 https://cppreference.com/Talk:Main_Page	cppreference.com	ticotico	[REDIVIVUS] In es.cppreference.com, Search box is in English and provides results from English search	interactive or sharing action
 https://cppreference.com/Talk:Main_Page	cppreference.com	ticotico	"es.cppreference.com and other companion sites (French) have been trolled with ""Best is Rust"""	interactive or sharing action
+https://cppreference.com/c	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/11	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/c/11	cppreference.com	Template:c/compiler support/11	Compiler support	interactive or sharing action
+https://cppreference.com/c/11	cppreference.com	Template:c/language/history/DR11	Defect reports	interactive or sharing action
+https://cppreference.com/c/11	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/11	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/17	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/c/17	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/17	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	_BitInt	New language features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	__STDC_VERSION_STDBIT_H__	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	__STDC_VERSION_STDCKDINT_H__	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	decodebind N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	decodedecd N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	encodebind N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	encodedecd N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	llquantexpd N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	quantized N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	quantumd N ()	Library features	interactive or sharing action
+https://cppreference.com/c/23	cppreference.com	samequantumd N ()	Library features	interactive or sharing action
+https://cppreference.com/c/95	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/95	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/99	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/c/99	cppreference.com	Template:c/language/history/DR99	Defect reports	interactive or sharing action
+https://cppreference.com/c/99	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/99	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/c/algorithm	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/c/algorithm	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/c/algorithm	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	ASCII tabulka	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	Algoritmy	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	Aritmetika komplexních čísel	firstHeading	interactive or sharing action
@@ -4003,8 +4099,19 @@ https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	l
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	odžibvejština	firstHeading	interactive or sharing action
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	severní ndebelština	firstHeading	interactive or sharing action
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	ťwiština	firstHeading	interactive or sharing action
+https://culture.govmu.org/Pages/Legislations/The%20Hindi%20Speaking%20Union%20%20Act%201994.pdf	culture.govmu.org		2026 U.S.-Africa Business Summit	account, authentication or individualized query parameters
+https://culture.govmu.org/Pages/Legislations/The%20Hindi%20Speaking%20Union%20%20Act%201994.pdf	culture.govmu.org	>> Application form for International Development Schemes	2026 U.S.-Africa Business Summit	account, authentication or individualized query parameters
+https://culture.govmu.org/Pages/Legislations/The%20Hindi%20Speaking%20Union%20%20Act%201994.pdf	culture.govmu.org	Art Exhibition Motifs and Life Poster	post-627	account, authentication or individualized query parameters
 https://curl.se/download.html	pkg.omnios.org	8.23.0	Packages	account, authentication or individualized query parameters
 https://curl.se/download.html	pkg.openindiana.org	8.23.0	Packages	account, authentication or individualized query parameters
+https://cursor.com/	cursor.com	Get started →	Cursor is your coding agent for building ambitious software.	account or consent action
+https://cursor.com/	cursor.com	Get started →	Try Cursor now.	account or consent action
+https://cursor.com/	cursor.com	Request a demo →	Cursor is your coding agent for building ambitious software.	account or consent action
+https://cursor.com/blog	cursor.com	Contact Sales	Get started with Cursor.	account or consent action
+https://cwacanada.ca/2024/08/16/bethesda-game-studios-workers-win-labour-board-certification-officially-join-cwa-canada	cwacanada.ca	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+https://cwacanada.ca/2024/08/16/bethesda-game-studios-workers-win-labour-board-certification-officially-join-cwa-canada	cwacanada.ca	Share on LinkedIn (Opens in new window) LinkedIn	Share this:	interactive or sharing action
+https://cwacanada.ca/2024/08/16/bethesda-game-studios-workers-win-labour-board-certification-officially-join-cwa-canada	cwacanada.ca	Share on Reddit (Opens in new window) Reddit	Share this:	interactive or sharing action
+https://cwacanada.ca/2024/08/16/bethesda-game-studios-workers-win-labour-board-certification-officially-join-cwa-canada	cwacanada.ca	Share on X (Opens in new window) X	Share this:	interactive or sharing action
 https://dawn.googlesource.com/dawn	accounts.google.com	Sign in		account or authentication service
 https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	accounts.google.com	Sign in		account or authentication service
 https://developer.nvidia.com/nccl	discord.com		Submit a Bug, RFE, or Question	account or consent action
@@ -4015,6 +4122,8 @@ https://developer.nvidia.com/nvidia-triton-inference-server	www.nvidia.com	Conta
 https://developers.openai.com/api/docs/guides/tools-remote-mcp	chatgpt.com	Prompt injection	prompt-injection	external chatbot prompt action
 https://developers.openai.com/api/docs/guides/webhooks	chatgpt.com	webhooks	mainContent	external chatbot prompt action
 https://developers.openai.com/api/docs/guides/your-data	openai.com	sales team	[redacted]	account or consent action
+https://docs.langchain.com/	www.langchain.com	URL printed in document	_R_3barmhkd74t9_	account or consent action
+https://docs.langchain.com/langsmith/observability	www.langchain.com	URL printed in document	_R_2harmhkd74t9_	account or consent action
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	claude.ai	Open in Claude	Kubernetes Quickstart	external chatbot prompt action
 https://docs.nvidia.com/dynamo/dev/recipes/browse	claude.ai	Open in Claude	Recipes	external chatbot prompt action
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	claude.ai	Open in Claude	Inkling 2 Mini	external chatbot prompt action
@@ -5133,6 +5242,7 @@ https://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1	fr.wikipedia.org	7	Liste
 https://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1	fr.wikipedia.org	9	Liste_des_codes_ISO_639-1/2/3	interactive or sharing action
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	gcc.gnu.org	Details		interactive or sharing action
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	gcc.gnu.org	[details]		interactive or sharing action
+https://gemini.google.com/	accounts.google.com	Sign in		account or authentication service
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co		js-repo-pjax-container	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	AutoGPT — Your team of AI Experts	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
@@ -5149,6 +5259,7 @@ https://github.com/ollama/ollama-js	ollama.com	Sign up on ollama.com	web search	
 https://github.com/openai/openai-dotnet	platform.openai.com	create a new OpenAI account	Prerequisites	account or consent action
 https://github.com/openai/openai-dotnet	platform.openai.com	log in	Prerequisites	account or consent action
 https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
+https://github.com/xevrion	claude.com		Yash Bavadiya, xevrion	account or consent action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	FQDN	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	OID	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	Open Software foundation	firstHeading	interactive or sharing action
@@ -5261,6 +5372,7 @@ https://hub.docker.com/r/intel/oneapi-basekit	app.docker.com	Sign up		account or
 https://hub.docker.com/r/intel/oneapi-basekit	hub.docker.com	Sign in		account or consent action
 https://hub.docker.com/r/significantgravitas/autogpt	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/r/significantgravitas/autogpt	hub.docker.com	Sign in		account or consent action
+https://huggingface.co/01-ai/Yi-34B-200K	fireworks.ai	URL printed in document	💡General	account or consent action
 https://huggingface.co/BAAI	huggingface.co	Request to join this org	Beijing Academy of Artificial Intelligence	account or consent action
 https://huggingface.co/MiniMaxAI/MiniMax-Music3	discord.com		MiniMaxAI / MiniMax-Music3 Like 1.57k Follow MiniMax 12.7k	account or consent action
 https://huggingface.co/Qwen/Qwen3.8-27B-FP8/discussions/8	huggingface.co	log in	Knowledge cut-off date	account or consent action

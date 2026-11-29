@@ -17,6 +17,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 from citation_table import citation_lines, manifest_path, publish_table
 from docx_text import DOCX_MIME, docx_content
 from pdf_text import annotation_links, pdf_pages, printed_links
+from printed_refs import printed_references
 from public_fetch import referral_restriction, strip_tracking, validate_url
 from update import QUEUE, canonical_url, inline_destination
 
@@ -40,6 +41,7 @@ ASSET_EXTENSIONS = {
 }
 IGNORED_REGIONS = {"head", "title", "nav", "footer", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
+CODE_REGIONS = {"code", "pre", "kbd", "samp"}
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
 IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
@@ -141,9 +143,10 @@ def enqueue(db, url, depth):
 
 
 class BodyParser(HTMLParser):
-    def __init__(self, content_regions):
+    def __init__(self, content_regions, *, include_printed=False):
         super().__init__(convert_charrefs=True)
         self.content_regions = content_regions
+        self.include_printed = include_printed
         self.stack = []
         self.positions = defaultdict(list)
         self.heading = ""
@@ -203,6 +206,10 @@ class BodyParser(HTMLParser):
             self.anchor[1].append(data)
         if self.heading_parts is not None:
             self.heading_parts[1].append(data)
+        if (self.include_printed and self.anchor is None and self.in_content
+                and not self.in_ignored_region
+                and not any(self.positions.get(tag) for tag in CODE_REGIONS)):
+            self.links.extend(printed_references(data, self.heading))
 
 
 def markdown_links(text):
@@ -228,13 +235,20 @@ def markdown_links(text):
         if definition:
             definitions[definition[1].casefold()] = definition[2]
             continue
+        linked = set()
         for link in re.finditer(r"(?<!!)\[([^]]+)\]\(", line):
             if destination := inline_destination(line, link.end()):
                 yield destination, link[1], heading
+                linked.add(destination)
         for link in re.finditer(r"(?<!!)\[([^]]+)\]\[([^]]*)\]", line):
             references.append(((link[2] or link[1]).casefold(), link[1], heading))
         for link in re.finditer(r"<(https?://[^\s>]+)>", line):
             yield link[1], link[1], heading
+            linked.add(link[1])
+        visible = re.sub(r"(`+)(.*?)\1", "", line)
+        for reference in printed_references(visible, heading):
+            if reference[0] not in linked:
+                yield reference
     for key, anchor, locator in references:
         if key in definitions:
             yield definitions[key], anchor, locator
@@ -356,10 +370,10 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     if mime == "text/html":
         host = urlsplit(effective).hostname
         regions = {"article"} if host == "github.com" else CONTENT_REGIONS
-        parser = BodyParser(regions)
+        parser = BodyParser(regions, include_printed=True)
         parser.feed(text)
         if host != "github.com" and not parser.links:
-            parser = BodyParser({"body"} if "body" in parser.positions else set())
+            parser = BodyParser({"body"} if "body" in parser.positions else set(), include_printed=True)
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links

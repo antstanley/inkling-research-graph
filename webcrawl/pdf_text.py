@@ -1,13 +1,12 @@
 """Extract visible PDF text and public URI references without rendering pages."""
 
 import json
-import re
 import subprocess
 import tempfile
 
+from printed_refs import printed_references
+
 MAX_OUTPUT_BYTES = 16_000_000
-PRINTED_URL = re.compile(r"""https?://[^\s<>"\[\]]+""")
-PRINTED_DOI = re.compile(r"\bdoi:\s*(10\.\d{4,9}/[^\s<>\[\]]+)", re.I)
 
 
 def extracted_output(command):
@@ -34,14 +33,7 @@ def pdf_pages(path):
 
 def printed_links(pages):
     for number, page in enumerate(pages, 1):
-        for url in PRINTED_URL.findall(page):
-            target = url.rstrip(".,;:")
-            while target.endswith(")") and target.count(")") > target.count("("):
-                target = target[:-1]
-            yield target, "URL printed in document", f"PDF page {number}"
-        for identifier in PRINTED_DOI.findall(page):
-            target = "https://doi.org/" + identifier.rstrip(".,;:")
-            yield target, "DOI printed in document", f"PDF page {number}"
+        yield from printed_references(page, f"PDF page {number}")
 
 
 def annotation_links(path):
