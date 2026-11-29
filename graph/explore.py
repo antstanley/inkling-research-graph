@@ -79,6 +79,12 @@ unresolved_editions = {
     if row['target'].startswith('https://arxiv.org/abs/')
     and row['relation'].endswith('exact revision unresolved')
 } if verified.is_file() else set()
+doi_fragments = ROOT/'notes/expanded/arxiv-doi-fragments.tsv'
+if doi_fragments.is_file():
+    unresolved_editions.update(
+        row['corrected_target'] for row in citation_rows(doi_fragments)
+        if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', row['corrected_target'])
+    )
 scholarly = {}
 for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
         WHERE w.id LIKE 'doi:%' AND w.canonical_id IS NOT NULL
