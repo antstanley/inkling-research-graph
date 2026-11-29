@@ -2089,14 +2089,59 @@
 - [The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants](W4402667037.md) - Complete extracted-text review.
 - [SciMON: Scientific Inspiration Machines Optimized for Novelty](W4402667050.md) - Complete extracted-text review.
 - [Answer is All You Need: Instruction-following Text Embedding via Answering the Question](W4402667056.md) - Complete extracted-text review.
+- [Retrieval-Augmented Multilingual Knowledge Editing](W4402667097.md) - Complete extracted-text review.
+- [VillagerAgent: A Graph-Based Multi-Agent Framework for Coordinating Complex Task Dependencies in Minecraft](W4402669738.md) - Complete extracted-text review.
+- [ChartCheck: Explainable Fact-Checking over Real-World Chart Images](W4402669758.md) - Complete extracted-text review.
+- [Learning to Generate Instruction Tuning Datasets for Zero-Shot Task Adaptation](W4402670069.md) - Complete extracted-text review.
+- [Unveiling the Truth and Facilitating Change: Towards Agent-based Large-scale Social Movement Simulation](W4402670287.md) - Complete extracted-text review.
+- [Deciphering Digital Detectives: Understanding LLM Behaviors and Capabilities in Multi-Agent Mystery Games](W4402670355.md) - Complete extracted-text review.
+- [LLMs cannot find reasoning errors, but can correct them given the error location](W4402670356.md) - Complete extracted-text review.
+- [PyramidInfer: Pyramid KV Cache Compression for High-throughput LLM Inference](W4402670433.md) - Complete extracted-text review.
+- [Irish-based Large Language Model with Extreme Low-Resource Settings in Machine Translation](W4402670502.md) - Complete extracted-text review.
+- [Extending Context Window of Large Language Models via Semantic Compression](W4402670549.md) - Complete extracted-text review.
 - [Red Teaming Visual Language Models](W4402670570.md) - Selected abstract passages.
 - [AgentTuning: Enabling Generalized Agent Abilities for LLMs](W4402670718.md) - Complete extracted-text review.
+- [MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning](W4402670791.md) - Complete extracted-text review.
+- [LLMLingua-2: Data Distillation for Efficient and Faithful Task-Agnostic Prompt Compression](W4402670850.md) - Complete extracted-text review.
 - [M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation](W4402670856.md) - Complete extracted-text review.
+- [RA-ISF: Learning to Answer and Understand from Retrieval Augmentation via Iterative Self-Feedback](W4402670862.md) - Complete extracted-text review.
 - [L-Eval: Instituting Standardized Evaluation for Long Context Language Models](W4402670999.md) - Complete extracted-text review.
+- [LLMArena: Assessing Capabilities of Large Language Models in Dynamic Multi-Agent Environments](W4402671198.md) - Complete extracted-text review.
+- [When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards](W4402671206.md) - Complete extracted-text review.
+- [PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety](W4402671221.md) - Selected abstract passages.
+- [EconAgent: Large Language Model-Empowered Agents for Simulating Macroeconomic Activities](W4402671229.md) - Complete extracted-text review.
+- [OLMo: Accelerating the Science of Language Models](W4402671236.md) - Complete extracted-text review.
 - [LooGLE: Can Long-Context Language Models Understand Long Contexts?](W4402671258.md) - Complete extracted-text review.
+- [Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View](W4402671292.md) - Complete extracted-text review.
+- [Never Lost in the Middle: Mastering Long-Context Question Answering with Position-Agnostic Decompositional Training](W4402671306.md) - Complete extracted-text review.
 - [∞Bench: Extending Long Context Evaluation Beyond 100K Tokens](W4402671334.md) - Complete extracted-text review.
+- [ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition](W4402671542.md) - Complete extracted-text review.
+- [Video-ChatGPT: Towards Detailed Video Understanding via Large Vision and Language Models](W4402671548.md) - Complete extracted-text review.
+- [IndicGenBench: A Multilingual Benchmark to Evaluate Generation Capabilities of LLMs on Indic Languages](W4402671557.md) - Complete extracted-text review.
+- [RelayAttention for Efficient Large Language Model Serving with Long System Prompts](W4402671632.md) - Complete extracted-text review.
+- [Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models](W4402671637.md) - Complete extracted-text review.
+- [LLM in a flash: Efficient Large Language Model Inference with Limited Memory](W4402671659.md) - Complete extracted-text review.
+- [Bridging the Preference Gap between Retrievers and LLMs](W4402671663.md) - Complete extracted-text review.
+- [Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations](W4402671689.md) - Complete extracted-text review.
+- [AlignBench: Benchmarking Chinese Alignment of Large Language Models](W4402671698.md) - Complete extracted-text review.
+- [GSM-Plus: A Comprehensive Benchmark for Evaluating the Robustness of LLMs as Mathematical Problem Solvers](W4402671761.md) - Complete extracted-text review.
 - [LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding](W4402671766.md) - Complete extracted-text review.
+- [AutoAct: Automatic Agent Learning from Scratch for QA via Self-Planning](W4402671772.md) - Complete extracted-text review.
+- [Large Language Models are not Fair Evaluators](W4402671800.md) - Complete extracted-text review.
 - [LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression](W4402671835.md) - Complete extracted-text review.
+- [SirLLM: Streaming Infinite Retentive LLM](W4402671851.md) - Complete extracted-text review.
+- [MapCoder: Multi-Agent Code Generation for Competitive Problem Solving](W4402671883.md) - Complete extracted-text review.
+- [Long-Context Language Modeling with Parallel Context Encoding](W4402671910.md) - Complete extracted-text review.
+- [Generate-then-Ground in Retrieval-Augmented Generation for Multi-hop Question Answering](W4402671930.md) - Complete extracted-text review.
+- [AoE: Angle-optimized Embeddings for Semantic Textual Similarity](W4402671936.md) - Complete extracted-text review.
+- [DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models](W4402671950.md) - Complete extracted-text review.
+- [OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems](W4402671952.md) - Complete extracted-text review.
+- [LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding](W4402671987.md) - Complete extracted-text review.
+- [Improving Text Embeddings with Large Language Models](W4402672004.md) - Complete extracted-text review.
+- [Draft& Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding](W4402672007.md) - Complete extracted-text review.
+- [Rethinking the Bounds of LLM Reasoning: Are Multi-Agent Discussions the Key?](W4402672029.md) - Complete extracted-text review.
+- [WaveCoder: Widespread And Versatile Enhancement For Code Large Language Models By Instruction Tuning](W4402672073.md) - Complete extracted-text review.
+- [Modeling Uncertainty and Using Post-fusion as Fallback Improves Retrieval Augmented Generation with LLMs](W4402683082.md) - Complete extracted-text review.
 - [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](W4402683949.md) - Complete extracted-text review.
 - [ChatDev: Communicative Agents for Software Development](W4402684050.md) - Complete extracted-text review.
 - [Once for Both: Single Stage of Importance and Sparsity Search for Vision Transformer Compression](W4402816727.md) - Complete extracted-text review.
