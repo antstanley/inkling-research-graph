@@ -34,6 +34,8 @@ The [proceedings footer audit](../notes/expanded/proceedings-footer-audit.tsv) r
 
 The [arXiv DOI fragment audit](../notes/expanded/arxiv-doi-fragments.tsv) records repaired PDF links, the complete printed identifiers and the original source locators. Links without a version suffix refer to the arXiv work family.
 
+The [source target corrections](../notes/expanded/source-target-corrections.tsv) retain the printed entry, original target, source hash and verified locator for individually resolved citations.
+
 ```sh
 python3 workers/full_text_worker.py prepare W4399252473 --fetch
 python3 workers/full_text_worker.py run W4399252473 --limit 8
@@ -57,3 +59,5 @@ Use `prepare WORK_ID --pmc-url URL --file FILE` for an official PubMed Central H
 Public crawl checkpoints omit queued source packets. After restoring a checkpoint, run `prepare WORK_ID --arxiv ARXIV_IDvN --fetch` or `prepare WORK_ID --pdf-url URL --fetch` with the pinned resource reported by the review. Add `--primary-title` when the pinned source has an independently verified title that differs from the index. When the source and chunk hashes match, the worker recreates the pending packets and retains verified findings. Separate reviewed editions appear as separate linked notes under the same work. The summary prompts restrict security, weapons and biological-risk findings to non-operational descriptions.
 
 Use `prepare-source --title TITLE --pdf-url URL --file FILE --depth DEPTH` when a verified publisher PDF lacks an OpenAlex work ID. The worker creates a stable local ID from the primary PDF URL and verifies the source title and content hash. Any later OpenAlex match can be recorded as a separate crosswalk.
+
+Use `prepare-source --title TITLE --arxiv-html ARXIV_IDvN --depth DEPTH` for the official HTML of an exact arXiv revision. Put verified local HTML in `workers/sources/ARXIV_IDvN.html` or add `--fetch`. The stable ID comes from the pinned HTML URL. Use the same command to restore queued chunks from this rendition.

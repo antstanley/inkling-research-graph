@@ -15,7 +15,7 @@ import zlib
 
 from pdf_pages import parse_page_range, pdf_page_bounds, split_physical_pages
 from summary_worker import (
-    MAX_HTML, PMC_ARTICLE, SCHEMA, TIMEOUT, WORK, PaperHTML, atomic_write, normalize_title, open_db,
+    MAX_HTML, PMC_ARTICLE, SCHEMA, TIMEOUT, WORK, PaperHTML, atomic_write, html_source, normalize_title, open_db,
     parse_events, parse_response, pdf_url, primary_locator, sol_command, source, stage,
 )
 
@@ -306,6 +306,9 @@ def prepare(db, args, direct_metadata=None):
     if resource := getattr(args, "pmc_url", None):
         title = " ".join(metadata["title"].split())
         raw, blocks, scope = local_pmc_source(args.file, resource, title, metadata.get("doi"), args.sources)
+    elif getattr(args, "arxiv_html", None):
+        resource, title, raw, _ = html_source(metadata, args.sources, args.fetch)
+        blocks, scope = extracted_text(resource, raw)
     else:
         page_range = getattr(args, "pdf_pages", None)
         resource, title, raw, _ = source(
@@ -366,15 +369,19 @@ def prepare(db, args, direct_metadata=None):
 
 
 def prepare_direct_source(db, args):
-    identity = args.pdf_url
-    if page_range := getattr(args, "pdf_pages", None):
-        first, last = page_range
-        identity += f"#pages={first}-{last}"
+    metadata = {"title": " ".join(args.title.split())}
+    if args.arxiv_html:
+        revision = args.arxiv_html
+        identity = f"https://arxiv.org/html/{revision}"
+        metadata.update(doi="https://doi.org/10.48550/arxiv." + revision.split("v")[0],
+                        _verified_arxiv_revision=revision)
+    else:
+        identity = args.pdf_url
+        metadata["primary_location"] = {"is_oa": True, "pdf_url": args.pdf_url}
+        if args.pdf_pages:
+            first, last = args.pdf_pages
+            identity += f"#pages={first}-{last}"
     args.id = "source-" + sha256(identity.encode()).hexdigest()
-    metadata = {
-        "title": " ".join(args.title.split()),
-        "primary_location": {"is_oa": True, "pdf_url": args.pdf_url},
-    }
     prepare(db, args, direct_metadata=metadata)
 
 
@@ -673,7 +680,9 @@ def main():
     setup.add_argument("--fetch", action="store_true")
     direct = modes.add_parser("prepare-source")
     direct.add_argument("--title", required=True)
-    direct.add_argument("--pdf-url", required=True)
+    direct_source = direct.add_mutually_exclusive_group(required=True)
+    direct_source.add_argument("--pdf-url")
+    direct_source.add_argument("--arxiv-html", help="Exact arXiv HTML revision, including vN")
     direct.add_argument("--depth", type=int, required=True)
     direct.add_argument("--file", type=Path, help="Verified copy of the primary PDF")
     direct.add_argument("--title-page", type=int, default=1, help="Physical title page of the verified local PDF")
@@ -722,6 +731,8 @@ def main():
         parser.error("unrecognized primary PDF URL")
     if args.mode == "prepare-source" and (not args.title.strip() or args.depth < 1):
         parser.error("Direct sources require a title and positive citation depth")
+    if getattr(args, "arxiv_html", None) and not re.fullmatch(r"\d{4}\.\d{4,5}v[1-9]\d*", args.arxiv_html):
+        parser.error("--arxiv-html requires an exact arXiv revision including vN")
     if getattr(args, "arxiv", None) and not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", args.arxiv):
         parser.error("invalid arXiv ID")
     if getattr(args, "primary_title", None) and not (
