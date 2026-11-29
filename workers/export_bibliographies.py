@@ -140,9 +140,10 @@ def export_locked(notes, sources, output, prune):
         if not match:
             continue
         url = match[1]
-        key = note.stem, url
+        work = note.stem.split("-", 1)[0]
+        key = work, url
         version = VERSIONED_URL.search(content)
-        source = sources / (f"{version[2]}.html" if version else f"{note.stem}.pdf")
+        source = sources / (f"{version[2]}.html" if version else f"{work}.pdf")
         if version:
             pinned = sources / (url.rsplit("/", 1)[-1] + ".html")
             if pinned.is_file():
@@ -168,7 +169,7 @@ def export_locked(notes, sources, output, prune):
             for anchor, label, target, rendered in entries:
                 identity = anchor, label, target or rendered
                 items.setdefault(identity, [
-                    note.stem, f"{url}#{anchor}", label, target, rendered,
+                    work, f"{url}#{anchor}", label, target, rendered,
                     digest[1], scope,
                 ])
             if not items:

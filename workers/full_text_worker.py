@@ -180,6 +180,8 @@ def prepare(db, args):
         raise ValueError("A fetched canonical work is required")
     locations = {args.id: args.pdf_url} if args.pdf_url else {}
     metadata = json.loads(work["metadata"])
+    if args.primary_title:
+        metadata["title"] = " ".join(args.primary_title.split())
     if args.arxiv:
         metadata["doi"] = "https://doi.org/10.48550/arxiv." + args.arxiv.split("v")[0]
         if "v" in args.arxiv:
@@ -356,13 +358,21 @@ def publish(db, key, output):
     for number, (chunk, url, _) in enumerate(entries, 1):
         note += f"[^finding-{number}]: [Chunk {chunk} supporting passage]({url}).\n"
     output.mkdir(parents=True, exist_ok=True)
-    destination = output / f"{review['work_id']}.md"
+    canonical = output / f"{review['work_id']}.md"
+    destination = canonical
+    if canonical.is_file():
+        existing = canonical.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        resource = re.search(r"^resource: (.+)$", existing, re.M)
+        complete = "\nreviewed_chunks:" in existing or "\nreview_scope: Full " in existing
+        if complete and resource and resource[1] != review["resource"]:
+            destination = output / f"{review['work_id']}-{review['source_sha256'][:12]}.md"
+            note += f"\nSee the [other fully reviewed edition]({canonical.name}) for its findings.\n"
     atomic_write(destination, note.encode())
     db.execute("UPDATE full_reviews SET state='complete',note=? WHERE work_id=? AND source_sha256=?",
                (str(destination), *key))
     db.execute("""
         UPDATE works SET reading_state='summarized',reading_evidence=? WHERE id=?
-    """, (str(destination), review["work_id"]))
+    """, (str(canonical), review["work_id"]))
 
 
 def collect(db, directory, output):
@@ -405,12 +415,13 @@ def status(db, work_id):
     if work_id is None:
         for row in db.execute("""
             WITH coverage AS (
-                SELECT r.state AS state, r.total_chunks, r.total_characters,
+                SELECT r.work_id, r.state AS state, r.total_chunks, r.total_characters,
                        sum(c.state='reviewed') AS reviewed_chunks
                 FROM full_reviews r JOIN full_review_chunks c USING(work_id,source_sha256)
                 GROUP BY r.work_id,r.source_sha256
             )
-            SELECT state,count(*) AS documents,sum(total_chunks) AS total_chunks,
+            SELECT state,count(*) AS source_reviews,count(DISTINCT work_id) AS distinct_works,
+                   sum(total_chunks) AS total_chunks,
                    sum(reviewed_chunks) AS reviewed_chunks,
                    sum(total_characters) AS total_characters
             FROM coverage GROUP BY state ORDER BY state
@@ -437,6 +448,7 @@ def main():
     alternate = setup.add_mutually_exclusive_group()
     alternate.add_argument("--pdf-url")
     alternate.add_argument("--arxiv", help="Verified arXiv counterpart of the indexed work")
+    setup.add_argument("--primary-title", help="Independently verified title of the pinned revision")
     setup.add_argument("--fetch", action="store_true")
     modes.add_parser("stage").add_argument("id")
     modes.add_parser("status").add_argument("id", nargs="?")
@@ -455,6 +467,10 @@ def main():
         parser.error("unrecognized primary PDF URL")
     if getattr(args, "arxiv", None) and not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", args.arxiv):
         parser.error("invalid arXiv ID")
+    if getattr(args, "primary_title", None) and not (
+        getattr(args, "pdf_url", None) or getattr(args, "arxiv", None)
+    ):
+        parser.error("a verified title variant requires an explicit primary source")
     with closing(open_db(args.database)) as db:
         prepare_schema(db)
         try:
