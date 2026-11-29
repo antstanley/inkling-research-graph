@@ -15,6 +15,11 @@ W1889081078	source-3c2fb262438efce301a3ec87f52ec691949d756d3eb8717b758bb1e2a6e4b
 W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12#ref-CR2	citation verified against publisher bibliography
 W2089269509	https://doi.org/10.1145/321075.321086	https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf#page=19	reference 4 verified against the registered JACM article and visual original
 W2089269509	https://doi.org/10.1145/321075.321086	https://mathweb.ucsd.edu/~ronspubs/66_04_multiprocessing.pdf#page=19	reference 4 verified against the registered JACM article and visual original
+W2095530266	https://doi.org/10.1145/320964.320970	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_5_2
+W2095530266	https://doi.org/10.1287/opre.7.1.10	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_6_2
+W2095530266	https://doi.org/10.1287/opre.8.2.178	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_4_2
+W2095530266	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_1_2
+W2095530266	source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_2_2
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
 W2119144962	source-5bceb94184badd1306f64ebe531239e54581d825b09d307544436c5af5dfd62a	https://arxiv.org/pdf/1510.00149v5#page=12	arXiv v1 was the only revision available when the citing edition appeared
