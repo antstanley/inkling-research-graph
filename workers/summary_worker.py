@@ -14,6 +14,7 @@ import sqlite3
 import subprocess
 import tempfile
 import time
+import unicodedata
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -168,6 +169,11 @@ def prepare(db):
     """)
 
 
+def normalize_title(value):
+    decomposed = unicodedata.normalize("NFKD", value.casefold().replace("&", " and "))
+    return re.sub(r"[^a-z0-9]+", "", decomposed)
+
+
 def claim(db, max_depth, work_ids, published):
     db.execute("BEGIN IMMEDIATE")
     try:
@@ -248,10 +254,7 @@ def html_source(meta, source_directory, fetch):
     url = f"https://arxiv.org/html/{version[1]}"
     parsed.feed(html)
 
-    def normalize(value):
-        return re.sub(r"[^a-z0-9]+", "", value.lower())
-
-    expected = normalize(meta["title"])
+    expected = normalize_title(meta["title"])
     candidates = [parsed.title, "".join(parsed.page_title)]
     candidates.extend(body for _, body in parsed.paragraphs[:20] if len(body) <= 250)
     # Some LaTeXML conversions emit an unresolved macro as the document title.
@@ -262,10 +265,10 @@ def html_source(meta, source_directory, fetch):
             with metadata_path.open(encoding="utf-8") as file:
                 landing_page.feed(file.read(MAX_HTML))
             candidates.append(landing_page.title)
-    title = max(candidates, key=lambda value: SequenceMatcher(None, normalize(value), expected).ratio())
-    if SequenceMatcher(None, normalize(title), expected).ratio() < 0.85:
+    title = max(candidates, key=lambda value: SequenceMatcher(None, normalize_title(value), expected).ratio())
+    if SequenceMatcher(None, normalize_title(title), expected).ratio() < 0.85:
         raise ValueError("Source title does not match the citation index")
-    if normalize(title) == expected:
+    if normalize_title(title) == expected:
         title = " ".join(meta["title"].split())
     if sum(len(body) for _, body in parsed.paragraphs) < 1000:
         raise ValueError("Source does not contain readable full text")
@@ -311,7 +314,7 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations):
     with tempfile.TemporaryDirectory(prefix="arxiv-pdf-") as directory:
         path = Path(directory) / "source.pdf"
         path.write_bytes(raw)
-        command = ["pdftotext", "-f", "1", "-l", "60", str(path), "-"]
+        command = ["pdftotext", "-enc", "UTF-8", "-f", "1", "-l", "60", str(path), "-"]
         extracted = subprocess.run(command, capture_output=True, timeout=25, check=False)
     if extracted.returncode or len(extracted.stdout) > 1_500_000:
         raise ValueError("Primary PDF text extraction failed or exceeded its size limit")
@@ -325,12 +328,9 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations):
         if version:
             url = f"https://arxiv.org/pdf/{arxiv_pdf[1]}{version[1]}"
 
-    def normalize(value):
-        return re.sub(r"[^a-z0-9]+", "", value.lower())
-
     title = " ".join(meta["title"].split())
-    expected = normalize(title)
-    if not expected or expected not in normalize(first_lines):
+    expected = normalize_title(title)
+    if not expected or expected not in normalize_title(first_lines):
         raise ValueError("Primary PDF first page does not match the citation index title")
     paragraphs = [
         (f"page={number}", compact)

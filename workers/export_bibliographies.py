@@ -15,6 +15,11 @@ HREF = re.compile(r'href="(https?://[^"]+)"')
 RESOURCE = re.compile(r"^resource: (https://[^\s]+)$", re.M)
 SOURCE_HASH = re.compile(r"^source_sha256: ([a-f0-9]{64})$", re.M)
 PDF_REF = re.compile(r"https://(?:doi\.org/\s*10\.\d{4,9}/[^\s,;]+|arxiv\.org/(?:abs|pdf)/\d{4}\.\d{4,5}(?:v\d+)?)")
+PDF_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\b", re.I)
+PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
+PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
+PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
+PDF_AUTHOR_YEAR = re.compile(r"^[A-Z][^\n]{3,360}?\b(?:19|20)\d{2}[a-z]?\s*[.)]\s+\w")
 
 
 def plain(html):
@@ -41,23 +46,61 @@ def extract(html):
 
 def extract_pdf(source):
     result = subprocess.run(
-        ["pdftotext", "-f", "1", "-l", "60", str(source), "-"],
+        ["pdftotext", "-enc", "UTF-8", "-f", "1", "-l", "60", str(source), "-"],
         capture_output=True, timeout=25, check=False,
     )
     if result.returncode:
         return
     bibliography = False
     for number, body in enumerate(result.stdout.decode("utf-8", errors="replace").split("\f"), 1):
-        heading = re.search(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$",
-                            body, re.I | re.M)
+        heading = PDF_HEADING.search(body)
         if heading:
             bibliography = True
             body = body[heading.end():]
         if not bibliography:
             continue
-        for match in PDF_REF.finditer(body):
-            target = re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
-            yield f"page={number}", "", target, target
+        lines = [line.strip() for line in body.splitlines() if line.strip()]
+        if not heading and lines and PDF_APPENDIX.match(lines[0]):
+            break
+        page = f"page={number}"
+        flattened = " ".join(lines)
+        numbered = list(PDF_NUMBER.finditer(flattened))
+        assigned = set()
+        for index, item in enumerate(numbered):
+            end = numbered[index + 1].start() if index + 1 < len(numbered) else len(flattened)
+            entry = flattened[item.end():end].strip()
+            if len(entry) > 30:
+                target = identifier(entry)
+                if target:
+                    assigned.add(target)
+                yield page, f"[{item[1]}]", target, entry[:450]
+        if not numbered:
+            for line in lines:
+                author_year = PDF_AUTHOR_YEAR.match(line)
+                if author_year:
+                    # Several references can merge on extraction. Retain the opening
+                    # citation as a locator and avoid assigning a later URL to it.
+                    entry = line[:450]
+                    target = identifier(entry) if len(line) <= 450 else ""
+                    if target:
+                        assigned.add(target)
+                    yield page, "", target, entry
+        targets = dict.fromkeys(
+            [re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
+             for match in PDF_REF.finditer(flattened)]
+            + ["https://arxiv.org/abs/" + match[1] for match in PDF_ARXIV.finditer(flattened)]
+        )
+        for target in targets:
+            if target not in assigned:
+                yield page, "", target, target
+
+
+def identifier(entry):
+    match = PDF_REF.search(entry)
+    if match:
+        return re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
+    match = PDF_ARXIV.search(entry)
+    return "https://arxiv.org/abs/" + match[1] if match else ""
 
 
 def export(notes, sources, output):
@@ -88,7 +131,7 @@ def export(notes, sources, output):
                 url = match[1]
                 entries = extract_pdf(source)
             for anchor, label, target, rendered in entries:
-                key = note.stem, url, anchor, target
+                key = note.stem, url, anchor, label, target or rendered
                 if key in seen:
                     continue
                 seen.add(key)

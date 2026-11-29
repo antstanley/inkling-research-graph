@@ -1,26 +1,74 @@
 # Expanded academic notes
 
+- [Neural Turing Machines](W2167839676.md) - Source-linked findings.
+- [Attention Is All You Need](W2626778328.md) - Source-linked findings.
 - [VirtualHome: Simulating Household Activities Via Programs](W2799002257.md) - Source-linked findings.
 - [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Source-linked findings.
+- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2896457183.md) - Source-linked findings.
+- [Decoupled Weight Decay Regularization](W2908510526.md) - Source-linked findings.
+- [Generating Long Sequences with Sparse Transformers](W2940744433.md) - Source-linked findings.
+- [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Source-linked findings.
+- [Compressive Transformers for Long-Range Sequence Modelling](W2986922898.md) - Source-linked findings.
+- [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Source-linked findings.
+- [Reformer: The Efficient Transformer](W2994673210.md) - Source-linked findings.
+- [Longformer: The Long-Document Transformer](W3015468748.md) - Source-linked findings.
 - [Language Models are Few-Shot Learners](W3030163527.md) - Source-linked findings.
 - [Measuring Massive Multitask Language Understanding](W3083410900.md) - Source-linked findings.
+- [Rethinking Attention with Performers](W3091156754.md) - Source-linked findings.
 - [Rethinking pooling in graph neural networks](W3094309150.md) - Source-linked findings.
 - [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
+- [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3165895465.md) - Source-linked findings.
 - [The Lipschitz Constant of Self-Attention](W3169537799.md) - Source-linked findings.
 - [Evaluating Large Language Models Trained on Code](W3177813494.md) - Source-linked findings.
+- [Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](W3196318247.md) - Source-linked findings.
+- [Efficiently Modeling Long Sequences with Structured State Spaces](W3209374680.md) - Source-linked findings.
+- [Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers](W3212459140.md) - Source-linked findings.
+- [PaLM: Scaling Language Modeling with Pathways](W4224308101.md) - Source-linked findings.
+- [A Survey on Retrieval-Augmented Text Generation](W4226069413.md) - Source-linked findings.
+- [Improving language models by retrieving from trillions of tokens](W4226082499.md) - Source-linked findings.
 - [ReACC: A Retrieval-Augmented Code Completion Framework](W4226350810.md) - Source-linked findings.
+- [In-context Learning and Induction Heads](W4297412003.md) - Source-linked findings.
+- [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Source-linked findings.
+- [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](W4306808908.md) - Source-linked findings.
+- [Large Language Models Struggle to Learn Long-Tail Knowledge](W4309217888.md) - Source-linked findings.
+- [Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP](W4313304293.md) - Source-linked findings.
+- [Hungry Hungry Hippos: Towards Language Modeling with State Space Models](W4313442864.md) - Source-linked findings.
+- [Simple Hardware-Efficient Long Convolutions for Sequence Modeling](W4321011643.md) - Source-linked findings.
+- [Hyena Hierarchy: Towards Larger Convolutional Language Models](W4321593177.md) - Source-linked findings.
+- [LLaMA: Open and Efficient Foundation Language Models](W4322718191.md) - Source-linked findings.
 - [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Source-linked findings.
 - [GPT-4 Technical Report](W4327810158.md) - Source-linked findings.
 - [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Source-linked findings.
+- [LongNet: Scaling Transformers to 1,000,000,000 Tokens](W4383473945.md) - Source-linked findings.
+- [Copy Is All You Need](W4384613834.md) - Source-linked findings.
+- [Retentive Network: A Successor to Transformer for Large Language Models](W4384648484.md) - Source-linked findings.
+- [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](W4384648639.md) - Source-linked findings.
+- [Llama 2: Open Foundation and Fine-Tuned Chat Models](W4384918448.md) - Source-linked findings.
 - [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Source-linked findings.
+- [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Source-linked findings.
 - [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Source-linked findings.
 - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Source-linked findings.
+- [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](W4386395487.md) - Source-linked findings.
+- [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Source-linked findings.
+- [PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training](W4386942555.md) - Source-linked findings.
+- [LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models](W4386978016.md) - Source-linked findings.
+- [A Benchmark for Learning to Translate a New Language from One Grammar Book](W4387225765.md) - Source-linked findings.
 - [Efficient Streaming Language Models with Attention Sinks](W4387294617.md) - Source-linked findings.
 - [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](W4387355950.md) - Source-linked findings.
+- [Ring Attention with Blockwise Transformers for Near-Infinite Context](W4387356039.md) - Source-linked findings.
+- [Retrieval meets Long Context Large Language Models](W4387390366.md) - Source-linked findings.
+- [Mistral 7B](W4387561528.md) - Source-linked findings.
+- [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](W4387800173.md) - Source-linked findings.
 - [Generative Agents: Interactive Simulacra of Human Behavior](W4387835442.md) - Source-linked findings.
+- [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](W4387995158.md) - Source-linked findings.
+- [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](W4388093177.md) - Source-linked findings.
 - [LLM Augmented Hierarchical Agents](W4388585638.md) - Source-linked findings.
+- [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Source-linked findings.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Source-linked findings.
+- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Source-linked findings.
 - [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Source-linked findings.
+- [Zoology: Measuring and Improving Recall in Efficient Language Models](W4389599535.md) - Source-linked findings.
+- [SparQ Attention: Bandwidth-Efficient LLM Inference](W4389600390.md) - Source-linked findings.
 - [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Source-linked findings.
 - [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Source-linked findings.
 - [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md) - Source-linked findings.
