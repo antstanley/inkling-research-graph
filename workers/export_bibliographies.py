@@ -70,6 +70,21 @@ def pdf_text(source, *options):
         return result.stdout.decode("utf-8", errors="replace")
 
 
+def layout_author_year_entries(source, page):
+    text = pdf_text(source, "-layout", "-f", str(page), "-l", str(page))
+    lines = [line.strip() for line in (text or "").splitlines() if line.strip()]
+    heading = next((index for index, line in enumerate(lines) if PDF_HEADING.fullmatch(line)), None)
+    if heading is None:
+        return []
+    lines = lines[heading + 1:]
+    if lines and lines[-1].isdigit():
+        lines.pop()
+    starts = [index for index, line in enumerate(lines) if PDF_AUTHOR_YEAR.match(line)]
+    if len(starts) < 2:
+        return []
+    return [" ".join(lines[start:end]) for start, end in zip(starts, starts[1:] + [len(lines)])]
+
+
 def extract_pdf(source, layout=False):
     text = pdf_text(source, *(["-layout"] if layout else []))
     if text is None:
@@ -120,16 +135,19 @@ def extract_pdf(source, layout=False):
                 label = f"{item[1]}." if dotted else f"[{item[1]}]"
                 yield page, label, target, entry[:450]
         if not numbered:
-            for line in lines:
-                author_year = PDF_AUTHOR_YEAR.match(line)
-                if author_year:
-                    # Several references can merge on extraction. Retain the opening
-                    # citation as a locator and avoid assigning a later URL to it.
-                    entry = line[:450]
-                    target = identifier(entry) if len(line) <= 450 else ""
-                    if target:
-                        assigned.add(target)
-                    yield page, "", target, entry
+            author_year_entries = [line for line in lines if PDF_AUTHOR_YEAR.match(line)]
+            if heading and any(len(entry) > 450 for entry in author_year_entries):
+                layout_entries = layout_author_year_entries(source, number)
+                if len(layout_entries) > len(author_year_entries):
+                    author_year_entries = layout_entries
+            for full_entry in author_year_entries:
+                # A merged line can contain several citation targets. Assign a
+                # target only when the entry falls within the export limit.
+                entry = full_entry[:450]
+                target = identifier(entry) if len(full_entry) <= 450 else ""
+                if target:
+                    assigned.add(target)
+                yield page, "", target, entry
         targets = dict.fromkeys(
             [re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
              for match in PDF_REF.finditer(flattened)]
