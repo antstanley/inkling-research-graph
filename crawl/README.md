@@ -24,6 +24,8 @@ For anonymous traffic, OpenAlex reports the remaining daily credits and reset de
 
 The singleton runner records a `429` restart time automatically. After an external batch receives a rate limit, save the server's retry deadline with `record-rate-limit --until UTC_TIME --scope batch --reason TEXT --evidence URL`. The deadline must include a time zone. It survives restore and prevents new batch plans until that time.
 
+OpenAlex reported zero remaining daily credits on November 29, 2026. This checkpoint records a pause for batch and individual OpenAlex lookups until November 30 at 00:00 UTC.
+
 ## Batch imports
 
 Fetch up to 100 indexed works or DOIs at a time. The loop uses anonymous OpenAlex URLs. It associates DOI results with the requested DOI through either the canonical DOI or a linked edition, such as an arXiv preprint. Omitted or ambiguous IDs remain available to the singleton `run` command.
@@ -54,6 +56,8 @@ When working with an already-fetched, complete OpenAlex work response, use `impo
 python3 crawl/citations.py import-graph graph/citations.tsv
 ```
 
+The command also reads the ordered gzip parts listed in [the graph manifest](../graph/citations/manifest.json) when the standalone TSV has been packed.
+
 The import walks the source graph from the article and its two project repositories, using their shortest observed paths. DOI, arXiv and OpenAlex references enter the work queue. It preserves source rows without those identifiers, including title-only citations, in `graph_edges`. It also reads the `resource` field from existing paper notes, records their paths in `note_links` and marks those work records summarized. A reviewed paper can still be awaiting a metadata lookup. The original source citation and OpenAlex evidence are retained independently.
 
 ## Evidence and reading progress
@@ -70,9 +74,9 @@ The import walks the source graph from the article and its two project repositor
 
 The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years, citation lists and available publication locations from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
 
-The [verified bibliographies](verified-bibliographies.tsv) retain 899 bibliography references linked to publications or author preprints. Each row records the citing edition and gives its bibliography anchor or PDF page. The table includes seven complete identifiers recovered from references split across PDF lines and links checked against systems, model, and benchmark bibliographies. Import these source resolutions with `python3 crawl/citations.py import-graph crawl/verified-bibliographies.tsv`.
+The [verified bibliographies](verified-bibliographies.tsv) retain 1,068 bibliography references linked to publications or author preprints. Each row records the citing edition and gives its bibliography anchor or PDF page. The table includes seven complete identifiers recovered from references split across PDF lines and 70 matching entries retained at additional KVComm edition locators. Import these source resolutions with `python3 crawl/citations.py import-graph crawl/verified-bibliographies.tsv`.
 
-KVComm reference 19 lists Yichen Jiang first. The August 2025 author preprint with the same title lists Peng Ye first and has a longer author list. OpenAlex clusters that preprint with the August 2026 release. The crawl retains both identifiers and the discrepancy while the exact cited edition remains unresolved. [KVComm reference 19](https://arxiv.org/html/2510.12872v2#bib.bib19) [August 2025 preprint](https://doi.org/10.13140/rg.2.2.24421.26087) [August 2026 release](https://doi.org/10.20944/preprints202608.2069.v1)
+Both arXiv versions of KVComm and the NeurIPS proceedings list Yichen Jiang first for the survey. The author-supplied BibTeX gives the title, five authors, and year. The August 2025 author preprint with the same title lists Peng Ye first and has a longer author list. OpenAlex clusters that preprint with the August 2026 release. The crawl retains both identifiers and the discrepancy while the exact cited edition remains unresolved. [KVComm v1 reference 17](https://arxiv.org/html/2510.12872v1#bib.bib17) [KVComm v2 reference 19](https://arxiv.org/html/2510.12872v2#bib.bib19) [Proceedings, page 12](https://papers.nips.cc/paper_files/paper/2025/file/1a074a28c3a6f2056562d00649ae6416-Paper-Conference.pdf#page=12) [August 2025 preprint](https://doi.org/10.13140/rg.2.2.24421.26087) [August 2026 release](https://doi.org/10.20944/preprints202608.2069.v1)
 
 A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 
@@ -90,8 +94,8 @@ python3 crawl/citations.py --db crawl/restored.sqlite status
 
 Each part is an independently compressed SQLite byte range with a content-addressed filename. The ordered manifest gives each part's compressed and raw sizes and SHA-256, plus the original database checksum and crawl counts. Repeated publications reuse any unchanged parts. Before compression, publication applies the public referral policy to historical URL fields and strips tracking parameters while retaining permitted source locators and citation anchors. Restore checks the part checksums, database integrity, foreign keys, and reported counts before creating the destination.
 
-The published [checkpoint manifest](checkpoint/manifest.json) records 81,447 fetched works, 2,969,778 distinct citing/cited identifier pairs, 322 summarized records, and 23 identifiers unavailable in OpenAlex. The 932,198 queued identifiers span depths 4 through 8, with 21,294 at depth 4. Work metadata fetched from OpenAlex extends through depth 4. The source crosswalk retains 167,969 historical rows, and `citation_evidence` records 6,946 source-document evidence rows for identifier pairs. Every identifier pending in the previous checkpoint is present in this one.
+The published [checkpoint manifest](checkpoint/manifest.json) records 96,825 fetched works, 3,775,507 distinct citing/cited identifier pairs, 429 summarized records, and 23 identifiers unavailable in OpenAlex. The 1,043,524 queued identifiers span depths 3 through 8, with 76 at depth 3 and 6,007 at depth 4. Work metadata fetched from OpenAlex extends through depth 4. The source crosswalk retains 342,691 historical rows, and `citation_evidence` records 8,628 source-document evidence rows for identifier pairs. Every identifier pending at the start of this crawl continuation is present in the checkpoint.
 
-This checkpoint captures 323 complete full-text reviews of 322 distinct works, comprising 2,593 reviewed chunks and 22,974,783 normalized source characters. The public checkpoint retains full-review findings, source hashes and chunk state. The reader can rehydrate pending excerpts from pinned source files.
+This checkpoint captures 432 complete full-text reviews of 429 distinct works, comprising 3,181 reviewed chunks and 28,003,833 normalized source characters. The public checkpoint retains full-review findings, source hashes and chunk state. The reader can rehydrate pending excerpts from pinned source files.
 
-The [primary-text retrieval log](primary-text-retrieval.tsv) records 65 retrieved PDFs, their page counts and checksums.
+The [primary-text retrieval log](primary-text-retrieval.tsv) records 66 retrieved PDFs, their page counts and checksums.
