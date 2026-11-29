@@ -18,6 +18,7 @@ HREF = re.compile(r'href="(https?://[^"]+)"')
 RESOURCE = re.compile(r"^resource: (https://[^\s]+)$", re.M)
 SOURCE_HASH = re.compile(r"^source_sha256: ([a-f0-9]{64})$", re.M)
 SCOPE = re.compile(r"^review_scope: (.+)$", re.M)
+TITLE = re.compile(r"^title: (.+)$", re.M)
 PDF_REF = re.compile(r"https://(?:doi\.org/\s*10\.\d{4,9}/[^\s,;]+|arxiv\.org/(?:abs|pdf)/\d{4}\.\d{4,5}(?:v\d+)?)")
 PDF_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\b", re.I)
 PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
@@ -50,10 +51,10 @@ def extract(html):
 
 def extract_pdf(source):
     result = subprocess.run(
-        ["pdftotext", "-enc", "UTF-8", "-f", "1", "-l", "60", str(source), "-"],
-        capture_output=True, timeout=25, check=False,
+        ["pdftotext", "-enc", "UTF-8", str(source), "-"],
+        capture_output=True, timeout=30, check=False,
     )
-    if result.returncode:
+    if result.returncode or len(result.stdout) > 3_000_000:
         return
     bibliography = False
     for number, body in enumerate(result.stdout.decode("utf-8", errors="replace").split("\f"), 1):
@@ -201,8 +202,32 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("notes/expanded/citations.tsv"))
     parser.add_argument("--prune-cache", action="store_true",
                         help="Remove verified source cache files after persisting their bibliography")
+    parser.add_argument("--update-index", action="store_true",
+                        help="Refresh the Markdown index of expanded notes and their coverage")
     args = parser.parse_args()
     export(args.notes, args.sources, args.output, args.prune_cache)
+    if args.update_index:
+        notes_index(args.notes, args.output)
+
+
+def notes_index(notes, bibliography):
+    from summary_worker import atomic_write
+
+    items = ["# Expanded academic notes", ""]
+    for note in sorted(notes.glob("W*.md")):
+        raw = note.read_text(encoding="utf-8")
+        title = TITLE.search(raw)
+        if not title:
+            continue
+        name = json.loads(title[1]) if title[1].startswith('"') else title[1]
+        name = name.replace("[", "\\[").replace("]", "\\]")
+        if "\nreviewed_chunks:" in raw or "\nreview_scope: Full " in raw:
+            scope = "Complete extracted-text review."
+        else:
+            scope = "Source-linked findings."
+        items.append(f"- [{name}]({note.name}) - {scope}")
+    items.extend(("", f"[Primary-source bibliography records]({bibliography.name})", ""))
+    atomic_write(notes / "index.md", "\n".join(items).encode("utf-8"))
 
 
 if __name__ == "__main__":
