@@ -1327,10 +1327,50 @@
 - [Structure-Aware Language Model Pretraining Improves Dense Retrieval on Structured Data](W4385572256.md) - Complete extracted-text review.
 - [Federated Learning of Gboard Language Models with Differential Privacy](W4385572321.md) - Complete extracted-text review.
 - [Peek Across: Improving Multi-Document Modeling via Cross-Document Question-Answering](W4385572458.md) - Complete extracted-text review.
+- [WebCPM: Interactive Web Search for Chinese Long-form Question Answering](W4385572464.md) - Complete extracted-text review.
+- [Self-Instruct: Aligning Language Models with Self-Generated Instructions](W4385572634.md) - Complete extracted-text review.
+- [RankGen: Improving Text Generation with Large Ranking Models](W4385572722.md) - Complete extracted-text review.
+- [Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks](W4385572845.md) - Complete extracted-text review.
+- [RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning](W4385573003.md) - Complete extracted-text review.
+- [Reasoning Like Program Executors](W4385573007.md) - Complete extracted-text review.
+- [Retrieval as Attention: End-to-end Learning of Retrieval and Reading within a Single Transformer](W4385573021.md) - Complete extracted-text review.
+- [Retrieval-Augmented Generative Question Answering for Event Argument Extraction](W4385573027.md) - Complete extracted-text review.
+- [MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text](W4385573236.md) - Complete extracted-text review.
+- [SQuALITY: Building a Long-Document Summarization Dataset the Hard Way](W4385573254.md) - Complete extracted-text review.
+- [Prompt-and-Rerank: A Method for Zero-Shot and Few-Shot Arbitrary Textual Style Transfer with Small Language Models](W4385573257.md) - Complete extracted-text review.
+- [Few-Shot Out-of-Domain Transfer Learning of Natural Language Explanations in a Label-Abundant Setup](W4385573270.md) - Complete extracted-text review.
+- [Revisiting Transformer-based Models for Long Document Classification](W4385573298.md) - Complete extracted-text review.
+- [LawngNLI: A Long-Premise Benchmark for In-Domain Generalization from Short to Long Contexts and for Implication-Based Retrieval](W4385573408.md) - Complete extracted-text review.
+- [The Devil in Linear Transformer](W4385573415.md) - Complete extracted-text review.
+- [Transformer Language Models without Positional Encodings Still Learn Positional Information](W4385573607.md) - Complete extracted-text review.
+- [Few-Shot Anaphora Resolution in Scientific Protocols via Mixtures of In-Context Experts](W4385573688.md) - Complete extracted-text review.
+- [SCROLLS: Standardized CompaRison Over Long Language Sequences](W4385573804.md) - Complete extracted-text review.
+- [ASQA: Factoid Questions Meet Long-Form Answers](W4385573898.md) - Complete extracted-text review.
+- [OpenCQA: Open-ended Question Answering with Charts](W4385573930.md) - Complete extracted-text review.
+- [Controllable Dialogue Simulation with In-context Learning](W4385574182.md) - Complete extracted-text review.
+- [MM-Vet: Evaluating Large Multimodal Models for Integrated Capabilities](W4385645323.md) - Complete extracted-text review.
+- [Time-Parameterized Convolutional Neural Networks for Irregularly Sampled Time Series](W4385681602.md) - Complete extracted-text review.
 - [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Complete extracted-text review.
+- [TPTU: Large Language Model-based AI Agents for Task Planning and Tool Usage](W4385681800.md) - Complete extracted-text review.
+- [AgentBench: Evaluating LLMs as Agents](W4385682136.md) - Complete extracted-text review.
+- [An Empirical Study of Metrics to Measure Representational Harms in Pre-Trained Language Models](W4385734253.md) - Complete extracted-text review.
+- [Accelerating LLM Inference with Staged Speculative Decoding](W4385749968.md) - Complete extracted-text review.
+- [Cumulative Reasoning with Large Language Models](W4385774107.md) - Complete extracted-text review.
+- [BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents](W4385825419.md) - Complete extracted-text review.
+- [ModelScope Text-to-Video Technical Report](W4385848606.md) - Complete extracted-text review.
+- [OctoPack: Instruction Tuning Code Large Language Models](W4385849242.md) - Complete extracted-text review.
+- [ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate](W4385849309.md) - Complete extracted-text review.
+- [RAVEN: In-Context Learning with Retrieval-Augmented Encoder-Decoder Language Models](W4385890381.md) - Complete extracted-text review.
 - [Red Teaming Language Models with Language Models](W4385894687.md) - Selected abstract passages.
 - [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Complete extracted-text review.
 - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Complete extracted-text review.
+- [Convergence of Two-Layer Regression with Nonlinear Units](W4385965866.md) - Complete extracted-text review.
+- [OpenFlamingo: An Open-Source Framework for Training Large Autoregressive Vision-Language Models](W4385970122.md) - Complete extracted-text review.
+- [WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct](W4386044080.md) - Complete extracted-text review.
+- [CMB: A Comprehensive Medical Benchmark in Chinese](W4386044515.md) - Complete extracted-text review.
+- [Open-World Multi-Task Control Through Goal-Aware Representation Learning and Adaptive Horizon Prediction](W4386065365.md) - Complete extracted-text review.
+- [Masked Autoencoders Enable Efficient Knowledge Distillers](W4386072286.md) - Complete extracted-text review.
+- [Learning Video Representations from Large Language Models](W4386076314.md) - Complete extracted-text review.
 - [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](W4386395487.md) - Complete extracted-text review.
 - [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Complete extracted-text review.
 - [PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training](W4386942555.md) - Complete extracted-text review.
@@ -1345,6 +1385,7 @@
 - [Scaling Laws of RoPE-based Extrapolation](W4387559790.md) - Complete extracted-text review.
 - [Mistral 7B](W4387561528.md) - Complete extracted-text review.
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](W4387800173.md) - Complete extracted-text review.
+- [Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks](W4387806231.md) - Selected abstract passages.
 - [Generative Agents: Interactive Simulacra of Human Behavior](W4387835442.md) - Complete extracted-text review.
 - [FABULA: Intelligence Report Generation Using Retrieval-Augmented Narrative Construction](W4387928582.md) - Complete extracted-text review.
 - [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](W4387995158.md) - Complete extracted-text review.
@@ -1374,6 +1415,7 @@
 - [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](W4391045969.md) - Complete extracted-text review.
 - [CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference](W4391157563.md) - Complete extracted-text review.
 - [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Complete extracted-text review.
+- [The Power of Noise: Redefining Retrieval for RAG Systems](W4391376033.md) - Complete extracted-text review.
 - [LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K](W4391709268.md) - Complete extracted-text review.
 - [World Model on Million-Length Video And Language With Blockwise RingAttention](W4391833450.md) - Complete extracted-text review.
 - [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](W4391871644.md) - Complete extracted-text review.
@@ -1415,11 +1457,14 @@
 - [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md) - Complete extracted-text review.
 - [Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting](W4400611538.md) - Complete extracted-text review.
 - [Model Tells You Where to Merge: Adaptive KV Cache Merging for LLMs on Long-Context Tasks](W4400611829.md) - Complete extracted-text review.
+- [Survey of vector database management systems](W4400641571.md) - Complete extracted-text review.
+- [CAGRA: Highly Parallel Graph Construction and Approximate Nearest Neighbor Search for GPUs](W4400909749.md) - Complete extracted-text review.
 - [Effective Long-Context Scaling of Foundation Models](W4401042382.md) - Complete extracted-text review.
 - [Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity](W4401042753.md) - Complete extracted-text review.
 - [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](W4401042914.md) - Complete extracted-text review.
 - [MCCS: A Service-based Approach to Collective Communication for Multi-Tenant Cloud](W4401175629.md) - Complete extracted-text review.
 - [CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving](W4401176373.md) - Complete extracted-text review.
+- [RDMA over Ethernet for Distributed AI Training at Meta Scale](W4401176521.md) - Complete extracted-text review.
 - [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](W4401211704.md) - Complete extracted-text review.
 - [The Llama 3 Herd of Models](W4401306886.md) - Complete extracted-text review.
 - [Qwen2 Technical Report](W4401660192.md) - Complete extracted-text review.
@@ -1460,6 +1505,7 @@
 - [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](W4406650295.md) - Complete extracted-text review.
 - [DeepFlow: Serverless Large Language Model Serving at Scale](W4406840981.md) - Complete extracted-text review.
 - [ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference](W4407123430.md) - Complete extracted-text review.
+- [VideoRAG: Retrieval-Augmented Generation with Extreme Long-Context Videos](W4407176006.md) - Complete extracted-text review.
 - [PolarQuant: Quantizing KV Caches with Polar Transformation](W4407208746.md) - Complete extracted-text review.
 - [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](W4407209161.md) - Complete extracted-text review.
 - [AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society](W4407570917.md) - Complete extracted-text review.
@@ -1547,6 +1593,7 @@
 - [Sparse is Enough in Scaling Transformers](W7212343481.md) - Complete extracted-text review.
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](source-0f38feae35dad579e96c52e48595ac3ffe22e74214c2a23d97b0ad7d712e5b5b.md) - Complete extracted-text review.
 - [Training Verifiers to Solve Math Word Problems](source-2d1526ed7779dfe063f512fa80714c4bc9f5ce173734f8dfb8187ecf3b5cbd1a.md) - Complete extracted-text review.
+- [Plug-and-Play Knowledge Injection for Pre-trained Language Models](source-342536f3eb102ee3bcd54a4bef6424efd719fcd092c5ddac1e35e4c7fc54722c.md) - Complete extracted-text review.
 - [Δ-DiT: A Training-Free Acceleration Method Tailored for Diffusion Transformers](source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6.md) - Complete extracted-text review.
 - [REINFORCE++: A Simple and Efficient Approach for Aligning Large Language Models](source-77e68c647dd448b124a5acfa45bc5cbc2e6069f4cb092a558e9a3389f4c7f555.md) - Complete extracted-text review.
 - [WebArena: A Realistic Web Environment for Building Autonomous Agents](source-8716973baaefcc9dd93a57c5f258d8ecb7f8c43e6d1f53217ef833269cd5e917.md) - Complete extracted-text review.
