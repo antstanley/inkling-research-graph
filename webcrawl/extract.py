@@ -14,13 +14,15 @@ import time
 import tempfile
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
+from docx_text import DOCX_MIME, docx_content
 from pdf_text import annotation_links, pdf_pages, printed_links
 from public_fetch import referral_restriction, strip_tracking, validate_url
 from update import QUEUE, canonical_url
 
 MAX_DEPTH = 32
 MAX_ATTEMPTS = 4
-READABLE_MIMES = ("text/html", "text/plain", "text/markdown", "application/pdf")
+STRUCTURED_DOCUMENT_MIMES = ("application/pdf", DOCX_MIME)
+READABLE_MIMES = ("text/html", "text/plain", "text/markdown", *STRUCTURED_DOCUMENT_MIMES)
 SNAPSHOT_TABLES = (
     ("documents", "depth, url"),
     ("links", "source, target, locator"),
@@ -326,10 +328,10 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     data = body_path.read_bytes()
     digest = sha256(data).hexdigest()
     db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (digest, str(body_path)))
-    if mime == "application/octet-stream" and data.startswith(b"%PDF-"):
+    if data.startswith(b"%PDF-"):
         mime = "application/pdf"
     error = None
-    if mime in READABLE_MIMES and mime != "application/pdf":
+    if mime in {"text/html", "text/plain", "text/markdown"}:
         text = data.decode("utf-8", errors="replace").replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
@@ -349,6 +351,8 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         if is_interstitial:
             links = []
             error = "Publisher access interstitial"
+        elif status == "content unavailable":
+            error = "Publisher response was empty" if not data else "Publisher response had no indexable page content"
     elif mime in {"text/plain", "text/markdown"}:
         title = next((line[2:] for line in text.splitlines() if line.startswith("# ")), "")
         links = list(markdown_links(text))
@@ -370,10 +374,20 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         links.extend(printed_links(pages))
         status = "extracted" if title else "content unavailable"
         error = ". ".join(errors) or None
+    elif mime == DOCX_MIME:
+        try:
+            passages, links = docx_content(body_path)
+            title = next(iter(passages), "")[:180]
+            status = "extracted" if title else "content unavailable"
+            if not title:
+                error = "Word document contains no extractable visible text"
+        except ValueError as exc:
+            title, links = "", []
+            status, error = "content unavailable", str(exc)
     else:
         title, links = "", []
         status = "retrieved non-html"
-    if not cached or mime == "application/pdf":
+    if not cached or mime in STRUCTURED_DOCUMENT_MIMES or status == "content unavailable":
         db.execute("""
           UPDATE documents SET status=?, attempts=attempts+?, effective_url=?, content_type=?, title=?,
           fingerprint=?, error=? WHERE url=?
@@ -501,8 +515,8 @@ def reextract_cached(db, mimes):
     rows = db.execute(f"""
         SELECT * FROM documents WHERE content_type IN ({placeholders})
         AND (status='extracted'
-            OR (content_type='application/pdf' AND status IN ('retrieved non-html', 'content unavailable')))
-    """, mimes).fetchall()
+            OR (content_type IN (?, ?) AND status IN ('retrieved non-html', 'content unavailable')))
+    """, (*mimes, *STRUCTURED_DOCUMENT_MIMES)).fetchall()
     source_paths = scan_sources(db, {row["fingerprint"] for row in rows})
     reprocessed = 0
     for row in rows:

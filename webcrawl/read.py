@@ -13,7 +13,8 @@ import tempfile
 import time
 from urllib.parse import urlsplit
 
-from extract import BodyParser, CONTENT_REGIONS, IGNORED_REGIONS, open_database, scan_sources
+from docx_text import DOCX_MIME, docx_content
+from extract import BodyParser, CONTENT_REGIONS, IGNORED_REGIONS, READABLE_MIMES, open_database, scan_sources
 from pdf_text import pdf_pages
 from public_fetch import validate_url
 from update import QUEUE, canonical_url
@@ -88,6 +89,8 @@ def read_prose(path, mime, url):
             for part in re.split(r"\n\s*\n", page)
             if part.strip()
         ]
+    elif mime == DOCX_MIME:
+        passages, _ = docx_content(path)
     else:
         text = path.read_text(encoding="utf-8", errors="replace")
         passages = [" ".join(part.split()) for part in text.split("\n\n") if part.strip()]
@@ -190,12 +193,13 @@ def stage_jobs(db, count, manifest, full_body, focus):
             partial.add(url)
         else:
             reviewed.add(url)
-    ready = db.execute("""
+    mime_parameters = ", ".join("?" for _ in READABLE_MIMES)
+    ready = db.execute(f"""
         SELECT documents.*, readings.state AS review_state, readings.updated_at AS review_updated
         FROM documents LEFT JOIN readings USING (url)
-        WHERE status='extracted' AND content_type IN ('text/html', 'text/plain', 'text/markdown', 'application/pdf')
+        WHERE status='extracted' AND content_type IN ({mime_parameters})
         ORDER BY depth, url
-    """)
+    """, READABLE_MIMES)
     rows = []
     expiry = time.time() - 900
     for row in ready:
