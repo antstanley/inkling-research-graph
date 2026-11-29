@@ -199,7 +199,7 @@ def usable_target(base, raw_url, anchor):
         return None, "", False
     is_academic = target is None
     if is_academic:
-        target = urlunsplit(("https", host, parts.path, parts.query, ""))
+        target = urlunsplit((parts.scheme, host, parts.path, parts.query, ""))
     try:
         validate_url(target)
     except ValueError:

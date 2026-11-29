@@ -1,4 +1,4 @@
-"""Validate public crawler destinations and prepare pinned HTTPS transport."""
+"""Validate public crawler destinations and prepare pinned HTTP transport."""
 
 import argparse
 from ipaddress import ip_address, ip_network
@@ -7,6 +7,8 @@ import os
 import re
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlsplit, urlunsplit
+
+PORT_BY_SCHEME = {"http": 80, "https": 443}
 
 CREDENTIAL_QUERY_FIELDS = {
     "access_token", "api_key", "apikey", "auth", "authorization", "key", "password",
@@ -36,8 +38,9 @@ def validate_url(url):
     if any(ord(character) <= 32 or ord(character) == 127 for character in url) or "\\" in url:
         raise ValueError("URL contains control characters or a backslash")
     parts = urlsplit(url)
-    if parts.scheme != "https" or not parts.hostname or parts.port not in {None, 443}:
-        raise ValueError("Only HTTPS on port 443 is supported")
+    port = PORT_BY_SCHEME.get(parts.scheme)
+    if port is None or not parts.hostname or parts.port not in {None, port}:
+        raise ValueError("Only HTTP and HTTPS on their standard ports are supported")
     if parts.username is not None or parts.password is not None:
         raise ValueError("URL contains credentials")
     if {key.casefold() for key, _ in parse_qsl(parts.query)} & CREDENTIAL_QUERY_FIELDS:
@@ -50,11 +53,11 @@ def validate_url(url):
         raise ValueError("URL hostname is not a valid DNS name")
     if host.rsplit(".", 1)[-1].isnumeric():
         raise ValueError("Literal IP addresses are outside the document crawl")
-    normalized = urlunsplit(("https", host, parts.path or "/", parts.query, ""))
-    return host, normalized
+    normalized = urlunsplit((parts.scheme, host, parts.path or "/", parts.query, ""))
+    return host, port, normalized
 
 
-def dns_pin(host, answers):
+def dns_pin(host, port, answers):
     addresses = []
     for answer in answers:
         if answer.get("Status") not in {0} or answer.get("TC"):
@@ -66,7 +69,7 @@ def dns_pin(host, answers):
         raise ValueError("DNS returned no public addresses")
     addresses = sorted(set(addresses), key=lambda address: (address.version, address))
     targets = [str(address) if address.version == 4 else f"[{address}]" for address in addresses]
-    return f"{host}:443:{','.join(targets)}"
+    return f"{host}:{port}:{','.join(targets)}"
 
 
 def main():
@@ -84,11 +87,11 @@ def main():
             return
         if args.url is None:
             raise ValueError("URL required")
-        host, url = validate_url(args.url)
+        host, port, url = validate_url(args.url)
         if args.answers:
-            print(dns_pin(host, [json.loads(answer) for answer in args.answers]))
+            print(dns_pin(host, port, [json.loads(answer) for answer in args.answers]))
         else:
-            print(json.dumps({"url": url, "host": host, "label": quote(host, safe="")}))
+            print(json.dumps({"url": url, "host": host, "port": port, "label": quote(host, safe="")}))
     except ValueError as exc:
         parser.exit(2, f"{exc}\n")
 

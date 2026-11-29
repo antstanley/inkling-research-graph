@@ -36,7 +36,7 @@ def canonical_url(url):
     path = parts.path.rstrip("/") or "/"
     if host == "github.com":
         path = path.removesuffix(".git")
-    return urlunsplit(("https", host, path, query, ""))
+    return urlunsplit((parts.scheme, host, path, query, ""))
 
 
 def read_rows(path):

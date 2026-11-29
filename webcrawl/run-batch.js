@@ -6,7 +6,7 @@
     cmd: parts[0] === "curl"
       ? "curl -L --fail " + parts.slice(3).map(quote).join(" ")
       : parts.map(quote).join(" "),
-    max_output_tokens: 2500,
+    max_output_tokens: 5000,
   });
   const verb = ["python3", "webcrawl/extract.py", "--db", database];
   const queue = await execute([...verb, "pending", "--count", count]);
@@ -16,17 +16,18 @@
   if (temporary.exit_code !== 0) throw new Error(temporary.output);
   const directory = temporary.output.trim();
   const transport = [
-    "curl", "-L", "--fail", "-sS", "--noproxy", "*", "--proto", "=https",
-    "--proto-redir", "=https", "--max-redirs", "0", "--no-netrc",
+    "curl", "-L", "--fail", "-sS", "--noproxy", "*", "--proto", "=http,https",
+    "--proto-redir", "=http,https", "--max-redirs", "0", "--no-netrc",
     "--disallow-username-in-url", "--header", "Authorization:", "--header", "Cookie:",
     "--max-time", "15",
   ];
   const config = await execute(["python3", "webcrawl/public_fetch.py", "--check-config"]);
   if (config.exit_code !== 0) throw new Error(config.output);
   const dns = new Map();
-  const resolve = async ({ host, label, url }) => {
-    if (!dns.has(host)) {
-      dns.set(host, (async () => {
+  const resolve = async ({ host, port, label, url }) => {
+    const key = host + ":" + port;
+    if (!dns.has(key)) {
+      dns.set(key, (async () => {
         const responses = await Promise.all(["A", "AAAA"].map((type) => execute([
           ...transport, "--resolve", "dns.google:443:8.8.8.8", "--",
           "https://dns.google/resolve?name=" + label + "&type=" + type,
@@ -43,7 +44,7 @@
           : { error: pin.output.trim(), blocked: pin.output.includes("Nonpublic IP address") };
       })());
     }
-    return dns.get(host);
+    return dns.get(key);
   };
   const retrieve = async (url, body) => {
     let current = url;
@@ -58,16 +59,20 @@
       if (!resolved.pin) {
         return { exitcode: 6, blocked: resolved.blocked, errormsg: resolved.error, redirects };
       }
+      const writeOut = "%{http_code}\\n%{exitcode}\\n%{content_type}\\n%{redirect_url}\\n%{errormsg}\\n";
       const response = await execute([
         ...transport, "--resolve", resolved.pin, "--max-filesize", "2500000",
-        "-o", body, "-w", "%{json}\n", "--", destination.url,
+        "-o", body, "-w", writeOut, "--", destination.url,
       ]);
-      const metadataLine = response.output.split("\n").find((line) => line.startsWith("{"));
-      if (!metadataLine) {
-        return { exitcode: response.exit_code || 1, errormsg: response.output.trim(), redirects };
+      const lines = response.output.split("\n");
+      const start = lines.findIndex((line) => /^\d{3}$/.test(line));
+      if (start < 0 || !/^\d+$/.test(lines[start + 1] || "")) {
+        return { exitcode: response.exit_code || 1, errormsg: "Transport metadata unavailable", redirects };
       }
-      const { url_effective, content_type, http_code, exitcode, errormsg, redirect_url } =
-        JSON.parse(metadataLine);
+      const http_code = Number(lines[start]);
+      const exitcode = Number(lines[start + 1]);
+      const [content_type, redirect_url, errormsg] = lines.slice(start + 2, start + 5);
+      const url_effective = destination.url;
       if (http_code >= 300 && http_code < 400 && redirect_url) {
         const next = await execute(["python3", "webcrawl/public_fetch.py", redirect_url]);
         if (next.exit_code !== 0) {
@@ -84,8 +89,11 @@
 
   const fetched = await Promise.all(urls.map(async (url, index) => {
     const body = directory + "/" + index;
-    const metadata = await retrieve(url, body);
-    return { url, body, metadata };
+    try {
+      return { url, body, metadata: await retrieve(url, body) };
+    } catch {
+      return { url, body, metadata: { exitcode: 1, errormsg: "Transport response could not be decoded" } };
+    }
   }));
   const results = [];
   for (const { url, body, metadata } of fetched) {

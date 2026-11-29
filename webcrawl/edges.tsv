@@ -12,6 +12,8 @@ https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-u
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
 https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
 https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
+https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	https://en.wikipedia.org/wiki/Alexandre_François_(linguist	linked from note
+https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)	https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr	linked from note
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
@@ -216,6 +218,7 @@ notes/papers/mooncake.md	https://platform.openai.com/docs/guides/batch	bibliogra
 notes/papers/mooncake.md	https://research.character.ai/optimizing-inference	bibliography
 notes/papers/mooncake.md	https://resources.nvidia.com/en-us-tensor-core	bibliography
 notes/papers/mooncake.md	https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016	bibliography
+notes/papers/pagedattention.md	http://www.aclweb.org/anthology/W/W16/W16-2301	bibliography
 notes/papers/pagedattention.md	https://aws.amazon.com/bedrock	bibliography
 notes/papers/pagedattention.md	https://bard.google.com/	bibliography
 notes/papers/pagedattention.md	https://developer.nvidia.com/nccl	bibliography
@@ -229,7 +232,6 @@ notes/papers/pagedattention.md	https://openai.com/blog/chatgpt	bibliography
 notes/papers/pagedattention.md	https://openai.com/blog/custom-instructions-for-chatgpt	bibliography
 notes/papers/pagedattention.md	https://openai.com/blog/openai-api	bibliography
 notes/papers/pagedattention.md	https://sharegpt.com/	bibliography
-notes/papers/pagedattention.md	https://www.aclweb.org/anthology/W/W16/W16-2301	bibliography
 notes/papers/pagedattention.md	https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	bibliography
 notes/papers/prompt-cache.md	https://github.com/features/copilot	bibliography
 notes/papers/prompt-cache.md	https://github.com/guidance-ai/guidance	bibliography
