@@ -1,4 +1,19 @@
 citing_note	target	source_locator	relation
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1502.03167	https://arxiv.org/html/1806.08804v4#bib.bib18	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.05493	https://arxiv.org/html/1806.08804v4#bib.bib26	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.06391	https://arxiv.org/html/1806.08804v4#bib.bib39	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1603.05629	https://arxiv.org/html/1806.08804v4#bib.bib7	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1605.05273	https://arxiv.org/html/1806.08804v4#bib.bib30	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1606.01141	https://arxiv.org/html/1806.08804v4#bib.bib23	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1609.02907	https://arxiv.org/html/1806.08804v4#bib.bib22	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1704.01212	https://arxiv.org/html/1806.08804v4#bib.bib15	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1705.09037	https://arxiv.org/html/1806.08804v4#bib.bib25	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1706.02216	https://arxiv.org/html/1806.08804v4#bib.bib16	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1706.08566	https://arxiv.org/html/1806.08804v4#bib.bib33	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1709.04555	https://arxiv.org/html/1806.08804v4#bib.bib19	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1709.05584	https://arxiv.org/html/1806.08804v4#bib.bib17	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1802.04687	https://arxiv.org/html/1806.08804v4#bib.bib21	citation verified against author preprint
+notes/expanded/W2811124557.md	https://arxiv.org/abs/1803.06272	https://arxiv.org/html/1806.08804v4#bib.bib27	citation verified against author preprint
 notes/expanded/W3030163527.md	https://aclanthology.org/H94-1020/	https://arxiv.org/html/2005.14165v4#bib.bib86	citation verified against publication
 notes/expanded/W3030163527.md	https://arxiv.org/abs/1308.3432	https://arxiv.org/html/2005.14165v4#bib.bib10	citation verified against author preprint
 notes/expanded/W3030163527.md	https://arxiv.org/abs/1511.01432	https://arxiv.org/html/2005.14165v4#bib.bib24	citation verified against author preprint
@@ -25,6 +40,57 @@ notes/expanded/W3030163527.md	https://doi.org/10.18653/v1/d18-1007	https://arxiv
 notes/expanded/W3030163527.md	https://doi.org/10.18653/v1/d19-1251	https://arxiv.org/html/2005.14165v4#bib.bib110	citation verified against publication
 notes/expanded/W3030163527.md	https://doi.org/10.18653/v1/n18-1023	https://arxiv.org/html/2005.14165v4#bib.bib54	citation verified against publication
 notes/expanded/W3030163527.md	https://doi.org/10.18653/v1/n19-1388	https://arxiv.org/html/2005.14165v4#bib.bib3	citation verified against publication
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1706.04599	https://arxiv.org/html/2009.03300v3#bib.bib9	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1804.07461	https://arxiv.org/html/2009.03300v3#bib.bib29	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1812.04606	https://arxiv.org/html/2009.03300v3#bib.bib10	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1905.00537	https://arxiv.org/html/2009.03300v3#bib.bib30	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1905.07830	https://arxiv.org/html/2009.03300v3#bib.bib31	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1906.02530	https://arxiv.org/html/2009.03300v3#bib.bib22	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1909.00277	https://arxiv.org/html/2009.03300v3#bib.bib13	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1909.10155	https://arxiv.org/html/2009.03300v3#bib.bib17	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/1910.10683	https://arxiv.org/html/2009.03300v3#bib.bib25	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2009.03300v3#bib.bib14	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2009.03300v3#bib.bib4	citation verified against author preprint
+notes/expanded/W3083410900.md	https://arxiv.org/abs/2008.02275	https://arxiv.org/html/2009.03300v3#bib.bib12	citation verified against author preprint
+notes/expanded/W3083410900.md	https://doi.org/10.1609/aaai.v34i05.6239	https://arxiv.org/html/2009.03300v3#bib.bib2	citation verified against publication
+notes/expanded/W3083410900.md	https://doi.org/10.18653/v1/2020.emnlp-main.703	https://arxiv.org/html/2009.03300v3#bib.bib3	citation verified against publication
+notes/expanded/W3083410900.md	https://doi.org/10.18653/v1/2020.findings-emnlp.171	https://arxiv.org/html/2009.03300v3#bib.bib15	citation verified against publication
+notes/expanded/W3083410900.md	https://doi.org/10.18653/v1/d13-1020	https://arxiv.org/html/2009.03300v3#bib.bib26	citation verified against publication
+notes/expanded/W3083410900.md	https://doi.org/10.18653/v1/d17-1082	https://arxiv.org/html/2009.03300v3#bib.bib18	citation verified against publication
+notes/expanded/W3083410900.md	https://doi.org/10.18653/v1/d18-1260	https://arxiv.org/html/2009.03300v3#bib.bib21	citation verified against publication
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1312.6203	https://arxiv.org/html/2010.11418v1#bib.bib4	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1412.6806	https://arxiv.org/html/2010.11418v1#bib.bib39	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1412.6980	https://arxiv.org/html/2010.11418v1#bib.bib22	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1511.06391	https://arxiv.org/html/2010.11418v1#bib.bib32	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1609.02907	https://arxiv.org/html/2010.11418v1#bib.bib23	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1704.01212	https://arxiv.org/html/2010.11418v1#bib.bib15	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1706.02216	https://arxiv.org/html/2010.11418v1#bib.bib16	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1802.04364	https://arxiv.org/html/2010.11418v1#bib.bib20	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1902.07153	https://arxiv.org/html/2010.11418v1#bib.bib43	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1903.02428	https://arxiv.org/html/2010.11418v1#bib.bib12	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1903.02541	https://arxiv.org/html/2010.11418v1#bib.bib30	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1904.08082	https://arxiv.org/html/2010.11418v1#bib.bib26	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1905.02850	https://arxiv.org/html/2010.11418v1#bib.bib24	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1907.00481	https://arxiv.org/html/2010.11418v1#bib.bib2	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/1912.09893	https://arxiv.org/html/2010.11418v1#bib.bib11	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/2005.00687	https://arxiv.org/html/2010.11418v1#bib.bib17	citation verified against author preprint
+notes/expanded/W3094309150.md	https://arxiv.org/abs/2007.08663	https://arxiv.org/html/2010.11418v1#bib.bib29	citation verified against author preprint
+notes/expanded/W3094309150.md	https://doi.org/10.18653/v1/d18-1244	https://arxiv.org/html/2010.11418v1#bib.bib50	citation verified against publication
+notes/expanded/W3094309150.md	https://doi.org/10.18653/v1/d19-1002	https://arxiv.org/html/2010.11418v1#bib.bib42	citation verified against publication
+notes/expanded/W3134642945.md	https://arxiv.org/abs/1409.3215	https://arxiv.org/html/2103.03874v2#bib.bib36	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/1610.02136	https://arxiv.org/html/2103.03874v2#bib.bib10	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/1711.05101	https://arxiv.org/html/2103.03874v2#bib.bib26	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/1905.00537	https://arxiv.org/html/2103.03874v2#bib.bib39	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/1910.10683	https://arxiv.org/html/2103.03874v2#bib.bib34	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/2006.04757	https://arxiv.org/html/2103.03874v2#bib.bib32	citation verified against author preprint
+notes/expanded/W3134642945.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2103.03874v2#bib.bib11	citation verified against author preprint
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/2020.acl-main.190	https://arxiv.org/html/2103.03874v2#bib.bib29	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/2020.acl-main.92	https://arxiv.org/html/2103.03874v2#bib.bib28	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/2020.emnlp-demos.6	https://arxiv.org/html/2103.03874v2#bib.bib41	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/2020.findings-emnlp.171	https://arxiv.org/html/2103.03874v2#bib.bib19	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/n19-1423	https://arxiv.org/html/2103.03874v2#bib.bib7	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/p16-1084	https://arxiv.org/html/2103.03874v2#bib.bib16	citation verified against publication
+notes/expanded/W3134642945.md	https://doi.org/10.18653/v1/p17-1015	https://arxiv.org/html/2103.03874v2#bib.bib24	citation verified against publication
 notes/expanded/W3169537799.md	https://arxiv.org/abs/1412.6980	https://arxiv.org/html/2006.04710v2#bib.bib16	citation verified against author preprint
 notes/expanded/W3169537799.md	https://arxiv.org/abs/1704.08847	https://arxiv.org/html/2006.04710v2#bib.bib8	citation verified against author preprint
 notes/expanded/W3169537799.md	https://arxiv.org/abs/1802.04034	https://arxiv.org/html/2006.04710v2#bib.bib27	citation verified against author preprint
@@ -63,6 +129,18 @@ notes/expanded/W3177813494.md	https://doi.org/10.18653/v1/2020.emnlp-main.728	ht
 notes/expanded/W3177813494.md	https://doi.org/10.18653/v1/2020.findings-emnlp.139	https://arxiv.org/html/2107.03374v2#bib.bib40	citation verified against publication
 notes/expanded/W3177813494.md	https://doi.org/10.18653/v1/p16-1057	https://arxiv.org/html/2107.03374v2#bib.bib70	citation verified against publication
 notes/expanded/W3177813494.md	https://doi.org/10.18653/v1/p17-1041	https://arxiv.org/html/2107.03374v2#bib.bib119	citation verified against publication
+notes/expanded/W4324297016.md	https://arxiv.org/abs/1811.06965	https://arxiv.org/html/2303.06865v2#bib.bib16	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/1912.01703	https://arxiv.org/html/2303.06865v2#bib.bib31	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2303.06865v2#bib.bib4	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2010.05680	https://arxiv.org/html/2303.06865v2#bib.bib10	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2101.03961	https://arxiv.org/html/2303.06865v2#bib.bib11	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2101.06840	https://arxiv.org/html/2303.06865v2#bib.bib34	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2106.15339	https://arxiv.org/html/2303.06865v2#bib.bib5	citation verified against author preprint
+notes/expanded/W4324297016.md	https://arxiv.org/abs/2201.12023	https://arxiv.org/html/2303.06865v2#bib.bib45	citation verified against author preprint
+notes/expanded/W4324297016.md	https://doi.org/10.1109/sc41404.2022.00051	https://arxiv.org/html/2303.06865v2#bib.bib1	citation verified against publication
+notes/expanded/W4324297016.md	https://doi.org/10.1145/3373376.3378530	https://arxiv.org/html/2303.06865v2#bib.bib15	citation verified against conference record
+notes/expanded/W4324297016.md	https://doi.org/10.18653/v1/2021.naacl-industry.15	https://arxiv.org/html/2303.06865v2#bib.bib40	citation verified against publication
+notes/expanded/W4324297016.md	https://doi.org/10.18653/v1/p16-1144	https://arxiv.org/html/2303.06865v2#bib.bib29	citation verified against publication
 notes/expanded/W4378505261.md	https://arxiv.org/abs/1509.02971	https://arxiv.org/html/2305.16291v2#bib.bib49	citation verified against author preprint
 notes/expanded/W4378505261.md	https://arxiv.org/abs/1602.01783	https://arxiv.org/html/2305.16291v2#bib.bib47	citation verified against author preprint
 notes/expanded/W4378505261.md	https://arxiv.org/abs/1712.06560	https://arxiv.org/html/2305.16291v2#bib.bib40	citation verified against author preprint
@@ -79,6 +157,20 @@ notes/expanded/W4378505261.md	https://arxiv.org/abs/2201.07207	https://arxiv.org
 notes/expanded/W4378505261.md	https://arxiv.org/abs/2210.03094	https://arxiv.org/html/2305.16291v2#bib.bib19	citation verified against author preprint
 notes/expanded/W4378505261.md	https://arxiv.org/abs/2301.12050	https://arxiv.org/html/2305.16291v2#bib.bib53	citation verified against author preprint
 notes/expanded/W4378505261.md	https://doi.org/10.18653/v1/2022.wordplay-1.3	https://arxiv.org/html/2305.16291v2#bib.bib70	citation verified against publication
+notes/expanded/W4378505330.md	https://arxiv.org/abs/1711.05101	https://arxiv.org/html/2305.16300v1#bib.bib21	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/1905.07799	https://arxiv.org/html/2305.16300v1#bib.bib33	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/1911.00172	https://arxiv.org/html/2305.16300v1#bib.bib16	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/1911.05507	https://arxiv.org/html/2305.16300v1#bib.bib28	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/2001.04451	https://arxiv.org/html/2305.16300v1#bib.bib18	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/2007.14062	https://arxiv.org/html/2305.16300v1#bib.bib40	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/2009.14794	https://arxiv.org/html/2305.16300v1#bib.bib7	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/2107.05768	https://arxiv.org/html/2305.16300v1#bib.bib29	citation verified against author preprint
+notes/expanded/W4378505330.md	https://arxiv.org/abs/2108.12409	https://arxiv.org/html/2305.16300v1#bib.bib26	citation verified against author preprint
+notes/expanded/W4378505330.md	https://doi.org/10.18653/v1/2020.emnlp-main.550	https://arxiv.org/html/2305.16300v1#bib.bib15	citation verified against publication
+notes/expanded/W4378505330.md	https://doi.org/10.18653/v1/2021.emnlp-main.62	https://arxiv.org/html/2305.16300v1#bib.bib34	citation verified against publication
+notes/expanded/W4378505330.md	https://doi.org/10.18653/v1/2022.naacl-main.272	https://arxiv.org/html/2305.16300v1#bib.bib30	citation verified against publication
+notes/expanded/W4378505330.md	https://doi.org/10.18653/v1/d19-1445	https://arxiv.org/html/2305.16300v1#bib.bib19	citation verified against publication
+notes/expanded/W4378505330.md	https://doi.org/10.18653/v1/p19-1285	https://arxiv.org/html/2305.16300v1#bib.bib8	citation verified against publication
 notes/expanded/W4382603041.md	https://arxiv.org/abs/1904.10509	https://arxiv.org/html/2306.15595v2#bib.bib5	citation verified against author preprint
 notes/expanded/W4382603041.md	https://arxiv.org/abs/1912.01703	https://arxiv.org/html/2306.15595v2#bib.bib28	citation verified against author preprint
 notes/expanded/W4382603041.md	https://arxiv.org/abs/2001.04451	https://arxiv.org/html/2306.15595v2#bib.bib21	citation verified against author preprint
@@ -163,6 +255,18 @@ notes/expanded/W4388514131.md	https://doi.org/10.1016/j.aiopen.2023.08.012	https
 notes/expanded/W4388584589.md	https://doi.org/10.1038/s41746-021-00455-y	https://arxiv.org/pdf/2311.04934v2#page=13	citation verified from complete bibliography identifier
 notes/expanded/W4388584589.md	https://doi.org/10.1109/sc41404.2022.00051	https://arxiv.org/pdf/2311.04934v2#page=11	citation verified from complete bibliography identifier
 notes/expanded/W4390722419.md	https://doi.org/10.18653/v1/2023.emnlp-main.298	https://arxiv.org/pdf/2401.03462v3#page=10	citation verified from complete bibliography identifier
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2101.03961	https://arxiv.org/html/2401.14361v3#bib.bib8	citation verified against author preprint
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2303.06865	https://arxiv.org/html/2401.14361v3#bib.bib21	citation verified against author preprint
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2312.17238	https://arxiv.org/html/2401.14361v3#bib.bib7	citation verified against author preprint
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2401.08671	https://arxiv.org/html/2401.14361v3#bib.bib9	citation verified against author preprint
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2405.04434	https://arxiv.org/html/2401.14361v3#bib.bib4	citation verified against author preprint
+notes/expanded/W4391272939.md	https://arxiv.org/abs/2406.19707	https://arxiv.org/html/2401.14361v3#bib.bib16	citation verified against author preprint
+notes/expanded/W4392270477.md	https://arxiv.org/abs/1808.05377	https://arxiv.org/html/2402.16823v3#bib.bib11	citation verified against author preprint
+notes/expanded/W4392270477.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2402.16823v3#bib.bib4	citation verified against author preprint
+notes/expanded/W4392270477.md	https://arxiv.org/abs/2008.02275	https://arxiv.org/html/2402.16823v3#bib.bib14	citation verified against author preprint
+notes/expanded/W4392270477.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2402.16823v3#bib.bib15	citation verified against author preprint
+notes/expanded/W4392270477.md	https://arxiv.org/abs/2202.05780	https://arxiv.org/html/2402.16823v3#bib.bib17	citation verified against author preprint
+notes/expanded/W4392270477.md	https://doi.org/10.18653/v1/2023.emnlp-main.936	https://arxiv.org/html/2402.16823v3#bib.bib57	citation verified against publication
 notes/expanded/W4392489911.md	https://arxiv.org/abs/1612.03079	https://arxiv.org/html/2403.02310v3#bib.bib37	citation verified against author preprint
 notes/expanded/W4392489911.md	https://arxiv.org/abs/1712.06139	https://arxiv.org/html/2403.02310v3#bib.bib56	citation verified against author preprint
 notes/expanded/W4392489911.md	https://arxiv.org/abs/1803.08375	https://arxiv.org/html/2403.02310v3#bib.bib27	citation verified against author preprint
@@ -226,6 +330,17 @@ notes/expanded/W4394778349.md	https://doi.org/10.4159/harvard.9780674434929	http
 notes/expanded/W4394778349.md	https://proceedings.mlr.press/v202/fu23a.html	https://arxiv.org/html/2404.06654v3#bib.bib24	citation verified against publication
 notes/expanded/W4394778349.md	https://proceedings.mlr.press/v202/poli23a.html	https://arxiv.org/html/2404.06654v3#bib.bib63	citation verified against publication
 notes/expanded/W4394778349.md	https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html	https://arxiv.org/html/2404.06654v3#bib.bib59	citation verified against publication
+notes/expanded/W4394866620.md	https://arxiv.org/abs/1609.07843	https://arxiv.org/html/2404.09529v1#bib.bib17	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2008.02275	https://arxiv.org/html/2404.09529v1#bib.bib10	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2404.09529v1#bib.bib11	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2105.10497	https://arxiv.org/html/2404.09529v1#bib.bib19	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2211.05102	https://arxiv.org/html/2404.09529v1#bib.bib21	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2211.10438	https://arxiv.org/html/2404.09529v1#bib.bib30	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2211.17192	https://arxiv.org/html/2404.09529v1#bib.bib14	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2303.06865	https://arxiv.org/html/2404.09529v1#bib.bib24	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2310.17157	https://arxiv.org/html/2404.09529v1#bib.bib15	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2401.10774	https://arxiv.org/html/2404.09529v1#bib.bib6	citation verified against author preprint
+notes/expanded/W4394866620.md	https://arxiv.org/abs/2402.16363	https://arxiv.org/html/2404.09529v1#bib.bib32	citation verified against author preprint
 notes/expanded/W4399252473.md	https://arxiv.org/abs/1605.08695	https://arxiv.org/html/2405.19888v1#bib.bib1	citation verified against author preprint
 notes/expanded/W4399252473.md	https://arxiv.org/abs/1612.03079	https://arxiv.org/html/2405.19888v1#bib.bib10	citation verified against author preprint
 notes/expanded/W4399252473.md	https://arxiv.org/abs/1712.06139	https://arxiv.org/html/2405.19888v1#bib.bib39	citation verified against author preprint
@@ -321,7 +436,25 @@ notes/expanded/W4403851196.md	https://arxiv.org/abs/2009.03300	https://arxiv.org
 notes/expanded/W4403851196.md	https://arxiv.org/abs/2103.03874	https://arxiv.org/html/2409.15355v5#bib.bib13	citation verified against author preprint
 notes/expanded/W4403851196.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2409.15355v5#bib.bib5	citation verified against author preprint
 notes/expanded/W4403851196.md	https://doi.org/10.1038/s41586-019-1724-z	https://arxiv.org/html/2409.15355v5#bib.bib35	citation verified against publication
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2410.02506v1#bib.bib24	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2410.02506v1#bib.bib6	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2210.00720	https://arxiv.org/html/2410.02506v1#bib.bib18	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2304.09797	https://arxiv.org/html/2410.02506v1#bib.bib82	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2305.10142	https://arxiv.org/html/2410.02506v1#bib.bib19	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2410.02506v1#bib.bib67	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2308.10848	https://arxiv.org/html/2410.02506v1#bib.bib9	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2310.02003	https://arxiv.org/html/2410.02506v1#bib.bib25	citation verified against author preprint
 notes/expanded/W4403884021.md	https://arxiv.org/abs/2310.02170v1	https://arxiv.org/pdf/2410.02506v1#page=13	citation verified from complete bibliography identifier
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2310.17157	https://arxiv.org/html/2410.02506v1#bib.bib39	citation verified against author preprint
+notes/expanded/W4403884021.md	https://arxiv.org/abs/2402.16823	https://arxiv.org/html/2410.02506v1#bib.bib85	citation verified against author preprint
+notes/expanded/W4403884021.md	https://doi.org/10.18653/v1/2023.emnlp-main.936	https://arxiv.org/html/2410.02506v1#bib.bib72	citation verified against publication
+notes/expanded/W4404312786.md	https://arxiv.org/abs/1405.5869	https://arxiv.org/html/2410.16179v4#bib.bib62	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/1509.02897	https://arxiv.org/html/2410.16179v4#bib.bib7	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/1903.03129	https://arxiv.org/html/2410.16179v4#bib.bib17	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/1912.01703	https://arxiv.org/html/2410.16179v4#bib.bib57	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/2302.02451	https://arxiv.org/html/2410.16179v4#bib.bib74	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2410.16179v4#bib.bib69	citation verified against author preprint
+notes/expanded/W4404312786.md	https://arxiv.org/abs/2403.09054	https://arxiv.org/html/2410.16179v4#bib.bib2	citation verified against author preprint
 notes/expanded/W4404401017.md	https://arxiv.org/abs/1712.05889	https://arxiv.org/html/2404.09526v2#bib.bib39	citation verified against author preprint
 notes/expanded/W4404401017.md	https://arxiv.org/abs/1904.10509	https://arxiv.org/html/2404.09526v2#bib.bib14	citation verified against author preprint
 notes/expanded/W4404401017.md	https://arxiv.org/abs/1909.08053	https://arxiv.org/html/2404.09526v2#bib.bib47	citation verified against author preprint
@@ -445,6 +578,17 @@ notes/expanded/W4414427923.md	https://arxiv.org/abs/2403.03206	https://arxiv.org
 notes/expanded/W4414427923.md	https://arxiv.org/abs/2408.08822	https://arxiv.org/html/2507.17135v1#bib.bib48	citation verified against author preprint
 notes/expanded/W4414427923.md	https://arxiv.org/abs/2408.12588	https://arxiv.org/html/2507.17135v1#bib.bib57	citation verified against author preprint
 notes/expanded/W4415246034.md	https://doi.org/10.1016/j.neucom.2023.127063	https://arxiv.org/pdf/2505.02922v3#page=15	citation verified from complete bibliography identifier
+notes/expanded/W4415797413.md	https://arxiv.org/abs/1912.01703	https://arxiv.org/html/2312.07104v2#bib.bib37	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2203.11171	https://arxiv.org/html/2312.07104v2#bib.bib53	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2210.03629	https://arxiv.org/html/2312.07104v2#bib.bib57	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2211.05102	https://arxiv.org/html/2312.07104v2#bib.bib39	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2211.15458	https://arxiv.org/html/2312.07104v2#bib.bib22	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2303.06865	https://arxiv.org/html/2312.07104v2#bib.bib43	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2307.09702	https://arxiv.org/html/2312.07104v2#bib.bib54	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2307.15337	https://arxiv.org/html/2312.07104v2#bib.bib33	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2309.02427	https://arxiv.org/html/2312.07104v2#bib.bib46	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2312.07104v2#bib.bib11	citation verified against author preprint
+notes/expanded/W4415797413.md	https://arxiv.org/abs/2407.00023	https://arxiv.org/html/2312.07104v2#bib.bib45	citation verified against author preprint
 notes/expanded/W4415799103.md	https://arxiv.org/abs/2006.11239	https://arxiv.org/html/2410.09873v1#bib.bib11	citation verified against author preprint
 notes/expanded/W4415799103.md	https://arxiv.org/abs/2010.02502	https://arxiv.org/html/2410.09873v1#bib.bib39	citation verified against author preprint
 notes/expanded/W4415799103.md	https://arxiv.org/abs/2106.00132	https://arxiv.org/html/2410.09873v1#bib.bib13	citation verified against author preprint
@@ -487,6 +631,9 @@ notes/expanded/W4417114725.md	https://doi.org/10.18653/v1/2023.emnlp-main.825	ht
 notes/expanded/W4417114725.md	https://doi.org/10.18653/v1/2024.acl-long.142	https://arxiv.org/html/2506.06266v3#bib.bib104	citation verified against publication
 notes/expanded/W4417114725.md	https://doi.org/10.18653/v1/d16-1139	https://arxiv.org/html/2506.06266v3#bib.bib47	citation verified against publication
 notes/expanded/W4417114725.md	https://doi.org/10.18653/v1/w15-3049	https://arxiv.org/html/2506.06266v3#bib.bib71	citation verified against publication
+notes/expanded/W6891872946.md	https://arxiv.org/abs/2201.12086	https://arxiv.org/html/2505.19235v1#bib.bib13	citation verified against author preprint
+notes/expanded/W6891872946.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2505.19235v1#bib.bib5	citation verified against author preprint
+notes/expanded/W6891872946.md	https://arxiv.org/abs/2310.17157	https://arxiv.org/html/2505.19235v1#bib.bib22	citation verified against author preprint
 notes/expanded/W6891925823.md	https://arxiv.org/abs/2011.10605	https://arxiv.org/html/2501.06322v1#bib.bib7	citation verified against author preprint
 notes/expanded/W6891925823.md	https://arxiv.org/abs/2308.00352	https://arxiv.org/html/2501.06322v1#bib.bib57	citation verified against author preprint
 notes/expanded/W6891925823.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2501.06322v1#bib.bib135	citation verified against author preprint
@@ -553,6 +700,15 @@ notes/expanded/W7133227460.md	https://doi.org/10.18653/v1/2021.naacl-main.22	htt
 notes/expanded/W7133227460.md	https://doi.org/10.18653/v1/n19-1423	https://arxiv.org/html/2205.14135v2#bib.bib22	citation verified against publication
 notes/expanded/W7133227460.md	https://doi.org/10.18653/v1/p19-1032	https://arxiv.org/html/2205.14135v2#bib.bib79	citation verified against publication
 notes/expanded/W7133227460.md	https://doi.org/10.18653/v1/p19-1285	https://arxiv.org/html/2205.14135v2#bib.bib14	citation verified against publication
+notes/expanded/W7133244816.md	https://arxiv.org/abs/1609.07843	https://arxiv.org/html/2305.17118v2#bib.bib25	citation verified against author preprint
+notes/expanded/W7133244816.md	https://arxiv.org/abs/1910.10683	https://arxiv.org/html/2305.17118v2#bib.bib22	citation verified against author preprint
+notes/expanded/W7133244816.md	https://arxiv.org/abs/2001.04451	https://arxiv.org/html/2305.17118v2#bib.bib16	citation verified against author preprint
+notes/expanded/W7133244816.md	https://arxiv.org/abs/2009.14794	https://arxiv.org/html/2305.17118v2#bib.bib20	citation verified against author preprint
+notes/expanded/W7133244816.md	https://arxiv.org/abs/2205.01068	https://arxiv.org/html/2305.17118v2#bib.bib23	citation verified against author preprint
+notes/expanded/W7133244816.md	https://arxiv.org/abs/2211.05102	https://arxiv.org/html/2305.17118v2#bib.bib6	citation verified against author preprint
+notes/expanded/W7133244816.md	https://doi.org/10.1609/aaai.v34i05.6239	https://arxiv.org/html/2305.17118v2#bib.bib28	citation verified against publication
+notes/expanded/W7133244816.md	https://doi.org/10.18653/v1/d18-1260	https://arxiv.org/html/2305.17118v2#bib.bib24	citation verified against publication
+notes/expanded/W7133244816.md	https://doi.org/10.18653/v1/p19-1472	https://arxiv.org/html/2305.17118v2#bib.bib26	citation verified against publication
 notes/papers/cacheblend.md	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2405.16444v3#bib.bib39	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/1702.08734v1	https://arxiv.org/html/2405.16444v3#bib.bib34	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/1706.03762v7	https://arxiv.org/html/2405.16444v3#bib.bib52	citation verified against publication
@@ -599,6 +755,7 @@ notes/papers/epic.md	https://arxiv.org/abs/2406.17565v1	https://arxiv.org/html/2
 notes/papers/epic.md	https://arxiv.org/abs/2407.21783v1	https://arxiv.org/html/2410.15332v3#bib.bib9	citation verified against author preprint
 notes/papers/epic.md	https://arxiv.org/abs/2501.14417v2	https://arxiv.org/html/2410.15332v3#bib.bib16	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2502.11147v1	https://arxiv.org/html/2410.15332v3#bib.bib15	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.1109/ase56229.2023.00128	https://arxiv.org/html/2410.15332v3#bib.bib14	citation verified against the lead author's publication list and publisher identifier
 notes/papers/epic.md	https://doi.org/10.1145/3600006.3613165	https://arxiv.org/html/2410.15332v3#bib.bib20	citation verified against publication
 notes/papers/epic.md	https://doi.org/10.1145/3651890.3672274	https://arxiv.org/html/2410.15332v3#bib.bib24	citation verified against publication
 notes/papers/epic.md	https://doi.org/10.1145/3689031.3696098	https://arxiv.org/html/2410.15332v3#bib.bib32	citation verified against publication
@@ -684,3 +841,60 @@ notes/papers/tokendance.md	https://proceedings.neurips.cc/paper_files/paper/2024
 notes/papers/tokendance.md	https://www.usenix.org/conference/osdi22/presentation/yu	https://arxiv.org/html/2604.03143v1#bib.bib16	citation verified against publication
 notes/papers/tokendance.md	https://www.usenix.org/conference/osdi24/presentation/agrawal	https://arxiv.org/html/2604.03143v1#bib.bib17	citation verified against publication
 notes/papers/tokendance.md	https://www.usenix.org/conference/osdi24/presentation/lin-chaofan	https://arxiv.org/html/2604.03143v1#bib.bib21	citation verified against publication
+notes/quantization/spinquant.md	https://arxiv.org/abs/1609.07843	https://arxiv.org/html/2405.16406v4#bib.bib28	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1803.05457	https://arxiv.org/html/2405.16406v4#bib.bib9	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1806.08342	https://arxiv.org/html/2405.16406v4#bib.bib19	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1901.08428	https://arxiv.org/html/2405.16406v4#bib.bib20	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1905.07830	https://arxiv.org/html/2405.16406v4#bib.bib49	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1905.10044	https://arxiv.org/html/2405.16406v4#bib.bib8	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/1910.10683	https://arxiv.org/html/2405.16406v4#bib.bib33	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2002.01113	https://arxiv.org/html/2405.16406v4#bib.bib21	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2004.10568	https://arxiv.org/html/2405.16406v4#bib.bib31	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2102.05426	https://arxiv.org/html/2405.16406v4#bib.bib22	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2405.16406v4#bib.bib14	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2211.10438	https://arxiv.org/html/2405.16406v4#bib.bib46	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2211.10438	https://arxiv.org/html/2405.16406v4#bib.bib47	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2405.16406v4#bib.bib40	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2305.17888	https://arxiv.org/html/2405.16406v4#bib.bib26	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2405.16406v4#bib.bib23	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2405.16406v4#bib.bib18	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2405.16406v4#bib.bib41	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2308.12950	https://arxiv.org/html/2405.16406v4#bib.bib34	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2308.13137	https://arxiv.org/html/2405.16406v4#bib.bib37	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.08041	https://arxiv.org/html/2405.16406v4#bib.bib24	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.19102	https://arxiv.org/html/2405.16406v4#bib.bib50	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2312.11805	https://arxiv.org/html/2405.16406v4#bib.bib38	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2401.06118	https://arxiv.org/html/2405.16406v4#bib.bib12	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2401.15024	https://arxiv.org/html/2405.16406v4#bib.bib4	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2402.04396	https://arxiv.org/html/2405.16406v4#bib.bib42	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2402.14905	https://arxiv.org/html/2405.16406v4#bib.bib27	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2402.15319	https://arxiv.org/html/2405.16406v4#bib.bib43	citation verified against author preprint
+notes/quantization/spinquant.md	https://arxiv.org/abs/2405.14917	https://arxiv.org/html/2405.16406v4#bib.bib15	citation verified against author preprint
+notes/quantization/spinquant.md	https://doi.org/10.1609/aaai.v34i05.6239	https://arxiv.org/html/2405.16406v4#bib.bib6	citation verified against publication
+notes/quantization/spinquant.md	https://doi.org/10.18653/v1/2023.emnlp-main.39	https://arxiv.org/html/2405.16406v4#bib.bib25	citation verified against publication
+notes/quantization/spinquant.md	https://doi.org/10.18653/v1/d18-1260	https://arxiv.org/html/2405.16406v4#bib.bib29	citation verified against publication
+notes/quantization/spinquant.md	https://doi.org/10.18653/v1/d19-1454	https://arxiv.org/html/2405.16406v4#bib.bib36	citation verified against publication
+notes/quantization/turboquant.md	https://arxiv.org/abs/1908.10396	https://arxiv.org/html/2504.19874v1#bib.bib27	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/1911.02150	https://arxiv.org/html/2504.19874v1#bib.bib50	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2504.19874v1#bib.bib34	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2504.19874v1#bib.bib11	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2112.01488	https://arxiv.org/html/2504.19874v1#bib.bib46	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2504.19874v1#bib.bib20	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2211.10438	https://arxiv.org/html/2504.19874v1#bib.bib57	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2504.19874v1#bib.bib37	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2504.19874v1#bib.bib58	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2312.10997	https://arxiv.org/html/2504.19874v1#bib.bib23	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2504.19874v1#bib.bib41	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.06082	https://arxiv.org/html/2504.19874v1#bib.bib64	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.10171	https://arxiv.org/html/2504.19874v1#bib.bib21	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.12065	https://arxiv.org/html/2504.19874v1#bib.bib60	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.18096	https://arxiv.org/html/2504.19874v1#bib.bib59	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2504.19874v1#bib.bib33	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2403.05530	https://arxiv.org/html/2504.19874v1#bib.bib52	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2404.16130	https://arxiv.org/html/2504.19874v1#bib.bib19	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2406.02069	https://arxiv.org/html/2504.19874v1#bib.bib12	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2412.08890	https://arxiv.org/html/2504.19874v1#bib.bib36	citation verified against author preprint
+notes/quantization/turboquant.md	https://arxiv.org/abs/2502.02617	https://arxiv.org/html/2504.19874v1#bib.bib28	citation verified against author preprint
+notes/quantization/turboquant.md	https://doi.org/10.18653/v1/2023.emnlp-main.298	https://arxiv.org/html/2504.19874v1#bib.bib6	citation verified against publication
+notes/quantization/turboquant.md	https://doi.org/10.18653/v1/2024.acl-long.172	https://arxiv.org/html/2504.19874v1#bib.bib10	citation verified against publication
+notes/quantization/turboquant.md	https://doi.org/10.18653/v1/2024.acl-long.70	https://arxiv.org/html/2504.19874v1#bib.bib15	citation verified against publication
