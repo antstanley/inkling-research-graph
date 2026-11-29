@@ -61,6 +61,7 @@ http://www.antipope.org/charlie/old/index.html	reviewed	notes/web/sol/source-430
 http://www.antipope.org/charlie/who_am_i/foo.cgi	reviewed	notes/web/sol/source-069d24c9ef57da3a.md	1795947402
 http://www.h2database.com/html/advanced.html	reviewed	notes/web/sol/source-7cd0763d81970bf4.md	1795948528
 http://www.opengroup.org/onlinepubs/9629399/apdxa.htm	reviewed	notes/web/sol/source-702c3f74932e027c.md	1795947403
+http://www.opengroup.org/onlinepubs/9696989899/chap5.htm	reviewed	notes/web/sol/source-f9b047f1f771256d.md	1795948862
 http://www.sf-encyclopedia.com/entry/stross_charles	reviewed	notes/web/sol/source-a9d889d076ef4bc6.md	1795947404
 http://www.sfbc.com/	reviewed	notes/web/sol/source-db8563b55e7251ee.md	1795947486
 https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
@@ -163,7 +164,7 @@ https://docs.langchain.com/oss/python/deepagents/overview	reviewed	notes/web/sol
 https://docs.langchain.com/oss/python/integrations/providers/overview	reviewed	notes/web/sol/source-504901d1b0e7153e.md	1795944841
 https://docs.langchain.com/oss/python/langchain/agents	reviewed	notes/web/sol/source-f11ebc5c64e4c893.md	1795948122
 https://docs.langchain.com/oss/python/langchain/install	reviewed	notes/web/sol/source-31f57808c635aea0.md	1795944841
-https://docs.langchain.com/oss/python/langchain/quickstart	partial review	Finding lacks a valid consecutive source excerpt	1795948529
+https://docs.langchain.com/oss/python/langchain/quickstart	reviewed	notes/web/sol/source-3dce214f5109d70a.md	1795948827
 https://docs.langchain.com/oss/python/langgraph/overview	reviewed	notes/web/sol/source-399cf6369bd3204c.md	1795945020
 https://docs.langchain.com/use-these-docs	reviewed	notes/web/sol/source-3831ba1a2b57527d.md	1795945020
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	reviewed	notes/web/sol/source-6f4e1e3029a27a15.md	1795945020
@@ -275,11 +276,39 @@ https://en.wikipedia.org/wiki/Category:Language_identifiers	reviewed	notes/web/s
 https://en.wikipedia.org/wiki/Category:Short_description_is_different_from_Wikidata	reviewed	notes/web/sol/source-da225be35578cb90.md	1795945323
 https://en.wikipedia.org/wiki/Category:Unique_identifiers	reviewed	notes/web/sol/source-3a11163dfcf578c6.md	1795948639
 https://en.wikipedia.org/wiki/Central_Khmer_language	reviewed	notes/web/sol/source-b9b002ea3f38e563.md	1795948640
+https://en.wikipedia.org/wiki/Chamorro_language	reviewed	notes/web/sol/source-59348dd852432354.md	1795948827
+https://en.wikipedia.org/wiki/Chechen_language	reviewed	notes/web/sol/source-675db8bd5606335a.md	1795948828
+https://en.wikipedia.org/wiki/Chichewa_language	reviewed	notes/web/sol/source-4ae5006a499fece1.md	1795948829
+https://en.wikipedia.org/wiki/Chinese_language	reviewed	notes/web/sol/source-06b027fa8360d255.md	1795948845
+https://en.wikipedia.org/wiki/Chuvash_language	reviewed	notes/web/sol/source-8244beed972cf197.md	1795948846
+https://en.wikipedia.org/wiki/Coordinated_Universal_Time	reviewed	notes/web/sol/source-026e24187e5aa514.md	1795948847
+https://en.wikipedia.org/wiki/Croatian_language	reviewed	notes/web/sol/source-e0ca2b8b8ee46d9a.md	1795948860
+https://en.wikipedia.org/wiki/Cryptographic_hash_function	reviewed	notes/web/sol/source-d41ad28444dcb487.md	1795948863
+https://en.wikipedia.org/wiki/Czech_language	reviewed	notes/web/sol/source-ea1b2200c0869e84.md	1795948878
+https://en.wikipedia.org/wiki/Danish_language	reviewed	notes/web/sol/source-f8fbc0a8b39d3481.md	1795948879
+https://en.wikipedia.org/wiki/Data_Distribution_Service	reviewed	notes/web/sol/source-c7c6492a0c2d8238.md	1795948879
+https://en.wikipedia.org/wiki/Data_mining	reviewed	notes/web/sol/source-a0da5be056782942.md	1795948892
+https://en.wikipedia.org/wiki/Database	reviewed	notes/web/sol/source-be10e69809dd000f.md	1795948907
+https://en.wikipedia.org/wiki/Dhivehi_language	reviewed	notes/web/sol/source-838ea9af6828ca6c.md	1795948894
+https://en.wikipedia.org/wiki/Digor_Ossetian	reviewed	notes/web/sol/source-d62f0aee926cfb89.md	1795948894
+https://en.wikipedia.org/wiki/Doi_(identifier)	reviewed	notes/web/sol/source-e85d72f7d26369e3.md	1795948894
+https://en.wikipedia.org/wiki/Eastern_Armenian	reviewed	notes/web/sol/source-46ea4e7bc80faf6a.md	1795948908
+https://en.wikipedia.org/wiki/Eastern_Orthodox_Church	reviewed	notes/web/sol/source-daac652bf2d24f3d.md	1795948923
+https://en.wikipedia.org/wiki/English_language	reviewed	notes/web/sol/source-ac089f994f4a7534.md	1795948953
+https://en.wikipedia.org/wiki/Esperanto	reviewed	notes/web/sol/source-5fa66a2f405493fa.md	1795948954
+https://en.wikipedia.org/wiki/Estonian_language	reviewed	notes/web/sol/source-8b68870241c02e70.md	1795948955
+https://en.wikipedia.org/wiki/Ewe_language	reviewed	notes/web/sol/source-df81325d931816d3.md	1795948968
+https://en.wikipedia.org/wiki/FAT32	reviewed	notes/web/sol/source-4a886e0bca198847.md	1795948984
+https://en.wikipedia.org/wiki/Fante_dialect	reviewed	notes/web/sol/source-b53f30f01589426f.md	1795948984
+https://en.wikipedia.org/wiki/Faroese_language	reviewed	notes/web/sol/source-b3a8a229840d117f.md	1795948984
+https://en.wikipedia.org/wiki/Fijian_language	reviewed	notes/web/sol/source-6627530b6de0a0cc.md	1795948985
+https://en.wikipedia.org/wiki/Flemish_dialects	reviewed	notes/web/sol/source-ff32655d29de8659.md	1795948985
 https://en.wikipedia.org/wiki/Formal_grammar	reviewed	notes/web/sol/source-338411d67b83057f.md	1795945337
+https://en.wikipedia.org/wiki/French_Polynesia	partial review	3/6 chunks verified	1795948985
 https://en.wikipedia.org/wiki/ISO_639-1	reviewed	notes/web/sol/source-d42b2a3bbca323de.md	1795945337
 https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	reviewed	notes/web/sol/source-c5ad6cd94f7f08f2.md	1795944601
 https://en.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-e918fa738f8adcf8.md	1795945687
-https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	invalid response	Finding lacks a valid consecutive source excerpt	1795945338
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	reviewed	notes/web/sol/source-f4ce0e40575adbac.md	1795949032
 https://eriskii.net/	reviewed	notes/web/sol/source-60ec68185978f562.md	1795945432
 https://eriskii.net/lists	insufficient source	Insufficient publisher prose	1795945433
 https://eriskii.net/lists/books	reviewed	notes/web/sol/source-0cc8ffdc125a22f0.md	1795945445

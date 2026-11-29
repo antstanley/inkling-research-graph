@@ -173,6 +173,7 @@ https://docs.langchain.com/oss/python/integrations/providers/overview	3	summariz
 https://docs.langchain.com/oss/python/langchain/agents	3	summarized	notes/web/sol/source-f11ebc5c64e4c893.md	
 https://docs.langchain.com/oss/python/langchain/install	3	summarized	notes/web/sol/source-31f57808c635aea0.md	
 https://docs.langchain.com/oss/python/langchain/overview	4	summarized	notes/web/sol/source-872e37cc4ce02887.md	
+https://docs.langchain.com/oss/python/langchain/quickstart	3	summarized	notes/web/sol/source-3dce214f5109d70a.md	
 https://docs.langchain.com/oss/python/langgraph/overview	3	summarized	notes/web/sol/source-399cf6369bd3204c.md	
 https://docs.langchain.com/use-these-docs	3	summarized	notes/web/sol/source-3831ba1a2b57527d.md	
 https://docs.lmcache.ai/	4	summarized	notes/web/lmcache-docs.md	https://github.com/LMCache/LMCache
@@ -294,11 +295,40 @@ https://en.wikipedia.org/wiki/Category:Language_identifiers	3	summarized	notes/w
 https://en.wikipedia.org/wiki/Category:Short_description_is_different_from_Wikidata	3	summarized	notes/web/sol/source-da225be35578cb90.md	
 https://en.wikipedia.org/wiki/Category:Unique_identifiers	3	summarized	notes/web/sol/source-3a11163dfcf578c6.md	
 https://en.wikipedia.org/wiki/Central_Khmer_language	3	summarized	notes/web/sol/source-b9b002ea3f38e563.md	
+https://en.wikipedia.org/wiki/Chamorro_language	3	summarized	notes/web/sol/source-59348dd852432354.md	
 https://en.wikipedia.org/wiki/Charles_Stross	4	summarized	notes/web/sol/source-5540d0b749241942.md	
+https://en.wikipedia.org/wiki/Chechen_language	3	summarized	notes/web/sol/source-675db8bd5606335a.md	
+https://en.wikipedia.org/wiki/Chichewa_language	3	summarized	notes/web/sol/source-4ae5006a499fece1.md	
+https://en.wikipedia.org/wiki/Chinese_language	3	summarized	notes/web/sol/source-06b027fa8360d255.md	
+https://en.wikipedia.org/wiki/Chuvash_language	3	summarized	notes/web/sol/source-8244beed972cf197.md	
+https://en.wikipedia.org/wiki/Coordinated_Universal_Time	3	summarized	notes/web/sol/source-026e24187e5aa514.md	
+https://en.wikipedia.org/wiki/Croatian_language	3	summarized	notes/web/sol/source-e0ca2b8b8ee46d9a.md	
+https://en.wikipedia.org/wiki/Cryptographic_hash_function	3	summarized	notes/web/sol/source-d41ad28444dcb487.md	
+https://en.wikipedia.org/wiki/Czech_language	3	summarized	notes/web/sol/source-ea1b2200c0869e84.md	
+https://en.wikipedia.org/wiki/Danish_language	3	summarized	notes/web/sol/source-f8fbc0a8b39d3481.md	
+https://en.wikipedia.org/wiki/Data_Distribution_Service	3	summarized	notes/web/sol/source-c7c6492a0c2d8238.md	
+https://en.wikipedia.org/wiki/Data_mining	3	summarized	notes/web/sol/source-a0da5be056782942.md	
+https://en.wikipedia.org/wiki/Database	3	summarized	notes/web/sol/source-be10e69809dd000f.md	
+https://en.wikipedia.org/wiki/Dhivehi_language	3	summarized	notes/web/sol/source-838ea9af6828ca6c.md	
+https://en.wikipedia.org/wiki/Digor_Ossetian	3	summarized	notes/web/sol/source-d62f0aee926cfb89.md	
+https://en.wikipedia.org/wiki/Doi_(identifier	4	pending		https://en.wikipedia.org/wiki/Doi_(identifier)
+https://en.wikipedia.org/wiki/Doi_(identifier)	3	summarized	notes/web/sol/source-e85d72f7d26369e3.md	
+https://en.wikipedia.org/wiki/Eastern_Armenian	3	summarized	notes/web/sol/source-46ea4e7bc80faf6a.md	
+https://en.wikipedia.org/wiki/Eastern_Orthodox_Church	3	summarized	notes/web/sol/source-daac652bf2d24f3d.md	
+https://en.wikipedia.org/wiki/English_language	3	summarized	notes/web/sol/source-ac089f994f4a7534.md	
+https://en.wikipedia.org/wiki/Esperanto	3	summarized	notes/web/sol/source-5fa66a2f405493fa.md	
+https://en.wikipedia.org/wiki/Estonian_language	3	summarized	notes/web/sol/source-8b68870241c02e70.md	
+https://en.wikipedia.org/wiki/Ewe_language	3	summarized	notes/web/sol/source-df81325d931816d3.md	
+https://en.wikipedia.org/wiki/FAT32	3	summarized	notes/web/sol/source-4a886e0bca198847.md	
+https://en.wikipedia.org/wiki/Fante_dialect	3	summarized	notes/web/sol/source-b53f30f01589426f.md	
+https://en.wikipedia.org/wiki/Faroese_language	3	summarized	notes/web/sol/source-b3a8a229840d117f.md	
+https://en.wikipedia.org/wiki/Fijian_language	3	summarized	notes/web/sol/source-6627530b6de0a0cc.md	
+https://en.wikipedia.org/wiki/Flemish_dialects	3	summarized	notes/web/sol/source-ff32655d29de8659.md	
 https://en.wikipedia.org/wiki/Formal_grammar	3	summarized	notes/web/sol/source-338411d67b83057f.md	
 https://en.wikipedia.org/wiki/ISO_639-1	3	summarized	notes/web/sol/source-d42b2a3bbca323de.md	
 https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	2	summarized	notes/web/sol/source-c5ad6cd94f7f08f2.md	
 https://en.wikipedia.org/wiki/Universally_unique_identifier	2	summarized	notes/web/sol/source-e918fa738f8adcf8.md	
+https://en.wikiversity.org/wiki/ISO_639-1_language_matrix		summarized	notes/web/sol/source-f4ce0e40575adbac.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/meta-roce.md	notes/papers/lmcache.md
 https://eriskii.net/	1	summarized	notes/web/sol/source-60ec68185978f562.md	
 https://eriskii.net/lists/books	2	summarized	notes/web/sol/source-0cc8ffdc125a22f0.md	
@@ -443,6 +473,7 @@ https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	2	summari
 https://modelcontextprotocol.io/specification/2025-06-18	3	summarized	notes/web/mcp-june-2025.md	notes/papers/tokencake.md
 https://modelcontextprotocol.io/specification/2025-06-18/architecture	4	summarized	notes/web/mcp-architecture.md	https://modelcontextprotocol.io/specification/2025-06-18
 https://nvidia.github.io/TensorRT-LLM	4	summarized	notes/web/tensorrt-llm-docs.md	https://github.com/NVIDIA/TensorRT-LLM
+https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250		summarized	notes/expanded/W4393147129.md	
 https://ollama.com/		pending		notes/web/inkling-model-card.md
 https://ollama.com/library/inkling-2-mini	2	summarized	notes/web/inkling-ollama.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://openaccess.thecvf.com/content/CVPR2024/papers/Ye_Once_for_Both_Single_Stage_of_Importance_and_Sparsity_Search_CVPR_2024_paper.pdf		summarized	notes/expanded/W4402816727.md	
@@ -470,6 +501,8 @@ https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac
 https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
 https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
 https://pubs.opengroup.org/onlinepubs/9629399/apdxa.htm	3	summarized	notes/web/sol/source-702c3f74932e027c.md	
+https://pubs.opengroup.org/onlinepubs/9696989899/chap5.htm		summarized	notes/web/sol/source-f9b047f1f771256d.md	
+https://pure.mpg.de/rest/items/item_2407800_3/component/file_2459540/content		summarized	notes/expanded/W2037959956.md	
 https://pusher.com/blog/how-latency-affects-user-engagement	3	pending		notes/papers/cachegen.md
 https://pypi.org/project/tml-renderers	2	summarized	notes/web/tml-renderers.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://python.langchain.com/docs/modules/chains	2	pending		notes/papers/cacheblend.md
@@ -479,6 +512,7 @@ https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	3	pending		note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-vllm.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	3	pending		https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini
 https://redis.io/docs/latest/operate/rs/references	3	pending		notes/papers/lmcache.md
+https://redwood.berkeley.edu/wp-content/uploads/2018/08/hopfield82.pdf		summarized	notes/expanded/W2128084896.md	
 https://reference.langchain.com/?lang=python		summarized	notes/web/sol/source-13677309d8771db2.md	
 https://replicate.com/pricing	3	pending		notes/papers/cachegen.md
 https://replit.com/site/ghostwriter	3	pending		notes/papers/sarathi-serve.md
@@ -508,6 +542,7 @@ https://upnp.org/resources/draft-leach-uuids-guids-00.txt	3	summarized	notes/web
 https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf		summarized	notes/expanded/W2173213060.md	
 https://workspace.google.com/solutions/ai	3	pending		notes/papers/sarathi-serve.md
 https://www.aclweb.org/anthology/2020.emnlp-demos.6	3	pending		notes/papers/cachegen.md
+https://www.aclweb.org/anthology/P18-2124.pdf		summarized	notes/expanded/W2963323070.md	
 https://www.aclweb.org/anthology/W/W16/W16-2301	3	pending		notes/papers/pagedattention.md
 https://www.anthropic.com/index/100k-context-windows	3	pending		notes/papers/cachegen.md
 https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	3	pending		notes/papers/tokencake.md
