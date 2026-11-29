@@ -35,7 +35,7 @@ PUBLISHER_HOSTS = {
     "arxiv.org", "aclanthology.org", "www.aclweb.org", "openaccess.thecvf.com", "proceedings.mlr.press",
     "www.usenix.org", "proceedings.neurips.cc", "papers.nips.cc", "www.vldb.org",
     "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
-    "drops.dagstuhl.de", "proceedings.iclr.cc", "www.proceedings.com",
+    "drops.dagstuhl.de", "proceedings.iclr.cc", "proceedings.mlsys.org", "www.proceedings.com",
 }
 SCHEMA = {
     "type": "object",
