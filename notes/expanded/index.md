@@ -4,7 +4,7 @@
 - [TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension](W2612431505.md) - Source-linked findings.
 - [Attention Is All You Need](W2626778328.md) - Source-linked findings.
 - [VirtualHome: Simulating Household Activities Via Programs](W2799002257.md) - Source-linked findings.
-- [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Source-linked findings.
+- [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Source-linked findings.
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2896457183.md) - Source-linked findings.
 - [Decoupled Weight Decay Regularization](W2908510526.md) - Source-linked findings.
@@ -25,11 +25,11 @@
 - [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](W3039017601.md) - Source-linked findings.
 - [Measuring Massive Multitask Language Understanding](W3083410900.md) - Source-linked findings.
 - [Rethinking Attention with Performers](W3091156754.md) - Source-linked findings.
-- [Rethinking pooling in graph neural networks](W3094309150.md) - Source-linked findings.
+- [Rethinking pooling in graph neural networks](W3094309150.md) - Complete extracted-text review.
 - [Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps](W3115947671.md) - Source-linked findings.
 - [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
 - [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3165895465.md) - Source-linked findings.
-- [The Lipschitz Constant of Self-Attention](W3169537799.md) - Source-linked findings.
+- [The Lipschitz Constant of Self-Attention](W3169537799.md) - Complete extracted-text review.
 - [Efficient Attentions for Long Document Summarization](W3170490008.md) - Source-linked findings.
 - [Learning Dense Representations of Phrases at Scale](W3175627818.md) - Source-linked findings.
 - [Generation-Augmented Retrieval for Open-Domain Question Answering](W3176182290.md) - Source-linked findings.
@@ -85,7 +85,7 @@
 - [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](W4387995158.md) - Source-linked findings.
 - [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](W4388093177.md) - Source-linked findings.
 - [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](W4388584589.md) - Complete extracted-text review.
-- [LLM Augmented Hierarchical Agents](W4388585638.md) - Source-linked findings.
+- [LLM Augmented Hierarchical Agents](W4388585638.md) - Complete extracted-text review.
 - [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Source-linked findings.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Source-linked findings.
 - [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Source-linked findings.
@@ -166,6 +166,7 @@
 - [Multi-modal Retrieval Augmented Multi-modal Generation: Datasets, Evaluation Metrics and Strong Baselines](W4404987470.md) - Source-linked findings.
 - [Marconi: Prefix Caching for the Era of Hybrid LLMs](W4405033074.md) - Source-linked findings.
 - [StructuredRAG: JSON Response Formatting with Large Language Models](W4405425153.md) - Source-linked findings.
+- [DRC-Coder: Automated DRC Checker Code Generation Using LLM Autonomous Agent](W4405898980.md) - Complete extracted-text review.
 - [P/D-Serve: Serving Disaggregated Large Language Model at Scale](W4406023746.md) - Source-linked findings.
 - [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](W4406032994.md) - Complete extracted-text review.
 - [DeepServe: Serverless Large Language Model Serving at Scale](W4406840981.md) - Source-linked findings.
@@ -174,6 +175,7 @@
 - [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](W4407800405.md) - Complete extracted-text review.
 - [Fast State Restoration in LLM Serving with HCache](W4408844835.md) - Source-linked findings.
 - [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](W4408848702.md) - Complete extracted-text review.
+- [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](W4410823254.md) - Complete extracted-text review.
 - [In-Context Learning with Long-Context Models: An In-Depth Exploration](W4411119282.md) - Source-linked findings.
 - [Demystifying LLM-Based Software Engineering Agents](W4411449940.md) - Source-linked findings.
 - [AgentFM: Role-Aware Failure Management for Distributed Databases with LLM-Driven Multi-Agents](W4412703894.md) - Source-linked findings.
@@ -208,13 +210,15 @@
 - [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Source-linked findings.
 - [PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design](W6910238582.md) - Source-linked findings.
 - [Gemma 3 Technical Report](W6947991961.md) - Source-linked findings.
-- [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Source-linked findings.
+- [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Complete extracted-text review.
 - [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](W7124316512.md) - Source-linked findings.
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](W7127353950.md) - Complete extracted-text review.
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](W7133227460.md) - Source-linked findings.
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](W7133244816.md) - Source-linked findings.
 - [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
+- [StructChart: On the Schema, Metric, and Augmentation for Visual Chart Understanding](W7133362448.md) - Complete extracted-text review.
 - [TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing](W7150785606.md) - Complete extracted-text review.
+- [AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents](W7166831912.md) - Complete extracted-text review.
 - [Sparse is Enough in Scaling Transformers](W7212343481.md) - Source-linked findings.
 
 [Primary-source bibliography records](citations.tsv)
