@@ -210,6 +210,15 @@ def academic_id(locator):
 
 
 def link_alias(db, row, key):
+    # A DOI can be bound to a verified primary source explicitly. Read the
+    # current binding because a lookup may have started before that correction.
+    if db.execute("""
+        SELECT 1 FROM works AS alias
+        JOIN works AS primary_work ON primary_work.id = alias.canonical_id
+        WHERE alias.id = ? AND primary_work.state = 'source_only'
+          AND primary_work.id != ?
+    """, (row["id"], key)).fetchone():
+        return
     if row["reading_state"] != "unread":
         db.execute("""
             UPDATE works SET reading_state = ?, reading_evidence = ?
