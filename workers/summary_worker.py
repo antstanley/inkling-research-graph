@@ -36,6 +36,7 @@ PUBLISHER_HOSTS = {
     "www.usenix.org", "proceedings.neurips.cc", "papers.nips.cc", "www.vldb.org",
     "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
     "drops.dagstuhl.de", "proceedings.iclr.cc", "proceedings.mlsys.org", "www.proceedings.com",
+    "www.jstor.org", "danyangzhuo.com", "yuzhe-fu.github.io",
 }
 SCHEMA = {
     "type": "object",
@@ -448,6 +449,9 @@ def parse_events(stdout):
             item = event["item"]
             if item["type"] == "agent_message" and event["type"] == "item.completed":
                 messages.append(item["text"])
+            elif (item["type"] == "error" and event["type"] == "item.completed"
+                  and item.get("message", "").startswith("Falling back from WebSockets to HTTPS transport.")):
+                continue
             elif item["type"] not in {"agent_message", "reasoning"}:
                 raise ValueError("Summary run produced a tool or other unexpected action")
     if not completed or len(messages) != 1:

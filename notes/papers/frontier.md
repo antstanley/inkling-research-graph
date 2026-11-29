@@ -45,7 +45,9 @@ sources:
 
 # Academic reference frontier
 
-The first two lists are the seed papers' bibliographies. The following lists are the outgoing bibliographies of reviewed, directly cited serving papers. Each row is an attributed edge from the section's paper to its cited resource. The citation label goes to the entry in the citing paper. Linked external targets are leads for the next reading pass. Titles without a verified external target have the citing bibliography as their locator. A resource may recur under different papers and revision-specific bibliographies.
+The first two lists preserve all 109 literal seed bibliography rows, with 69 from KVComm and 40 from TokenDance. They include entries with no verified index match and repeated citations to the same work. The [first-hop retrieval ledger](../expanded/direct-first-hop-retrieval.tsv) shows source access and review status for the indexed works outstanding at the start of the follow-up pass.
+
+The following lists cover the outgoing bibliographies of reviewed serving papers. The citation label links to the entry in the citing paper. A separate link points to a candidate target when available. A resource may recur across papers and editions.
 
 ## kvcomm
 
