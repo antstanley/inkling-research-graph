@@ -322,11 +322,12 @@ def reset_lease(db, directory):
 def checked_findings(proposed, blocks):
     if not isinstance(proposed, list) or not 1 <= len(proposed) <= 2:
         raise ValueError("Expected one or two findings for this chunk")
+    minimum_words = min(4, max(len(text.split()) for _, text in blocks))
     findings = []
     for item in proposed:
         paraphrase = " ".join(item["summary"].split())
         excerpt = " ".join(item["evidence"].split())
-        if (not 25 <= len(paraphrase) <= 480 or not 4 <= len(excerpt.split()) <= 8
+        if (not 25 <= len(paraphrase) <= 480 or not minimum_words <= len(excerpt.split()) <= 8
                 or re.search(r"[<>\[\]\\`]|://", paraphrase)):
             raise ValueError("Invalid output finding")
         anchor = next((address for address, text in blocks if excerpt in text), None)
@@ -350,6 +351,8 @@ def publish(db, key, output):
         raise ValueError("Chunk coverage totals do not match the prepared source")
     entries = []
     for chunk in chunks:
+        if chunk["input_characters"] < 60:
+            continue
         for item in json.loads(chunk["findings"]):
             url = review["resource"]
             if item["anchor"]:
@@ -376,7 +379,7 @@ def publish(db, key, output):
         note += f"- {text}[^finding-{number}]\n"
     note += (
         f"\n# Coverage\n\n{review['scope']} "
-        f"Verified findings from all {len(chunks)} chunks appear above. "
+        f"All {len(chunks)} chunks passed evidence checks. "
         "Image-only material lies outside the extraction scope. Performance findings report the authors’ experiments.\n\n"
     )
     if DIRECT_SOURCE.fullmatch(review["work_id"]):

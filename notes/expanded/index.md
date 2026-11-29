@@ -33,7 +33,7 @@
 - [Efficient Attentions for Long Document Summarization](W3170490008.md) - Source-linked findings.
 - [Learning Dense Representations of Phrases at Scale](W3175627818.md) - Source-linked findings.
 - [Generation-Augmented Retrieval for Open-Domain Question Answering](W3176182290.md) - Source-linked findings.
-- [Evaluating Large Language Models Trained on Code](W3177813494.md) - Source-linked findings.
+- [Evaluating Large Language Models Trained on Code](W3177813494.md) - Complete extracted-text review.
 - [Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](W3196318247.md) - Source-linked findings.
 - [Efficiently Modeling Long Sequences with Structured State Spaces](W3209374680.md) - Source-linked findings.
 - [Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers](W3212459140.md) - Source-linked findings.
@@ -46,6 +46,7 @@
 - [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Source-linked findings.
 - [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](W4306808908.md) - Source-linked findings.
 - [Large Language Models Struggle to Learn Long-Tail Knowledge](W4309217888.md) - Source-linked findings.
+- [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](W4309591680.md) - Complete extracted-text review.
 - [Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP](W4313304293.md) - Source-linked findings.
 - [Hungry Hungry Hippos: Towards Language Modeling with State Space Models](W4313442864.md) - Source-linked findings.
 - [Simple Hardware-Efficient Long Convolutions for Sequence Modeling](W4321011643.md) - Source-linked findings.
@@ -68,7 +69,7 @@
 - [Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions](W4385571271.md) - Source-linked findings.
 - [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Source-linked findings.
 - [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Complete extracted-text review.
-- [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Source-linked findings.
+- [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Complete extracted-text review.
 - [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](W4386395487.md) - Complete extracted-text review.
 - [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Source-linked findings.
 - [PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training](W4386942555.md) - Source-linked findings.
@@ -116,19 +117,20 @@
 - [GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM](W4392678657.md) - Complete extracted-text review.
 - [Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](W4392679398.md) - Source-linked findings.
 - [Optimizing LLM Queries in Relational Data Analytics Workloads](W4392736881.md) - Source-linked findings.
+- [RAFT: Adapting Language Model to Domain Specific RAG](W4392930030.md) - Complete extracted-text review.
 - [LLM as a System Service on Mobile Devices](W4392971568.md) - Complete extracted-text review.
 - [AttentionStore: Cost-effective Attention Reuse across Multi-turn Conversations in Large Language Model Serving](W4393853379-034dfef8e73e.md) - Complete extracted-text review.
 - [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](W4393853379.md) - Complete extracted-text review.
 - [Superposition Prompting: Improving and Accelerating Retrieval-Augmented Generation](W4394736693.md) - Source-linked findings.
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](W4394778349.md) - Complete extracted-text review.
-- [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](W4394866620.md) - Source-linked findings.
+- [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](W4394866620.md) - Complete extracted-text review.
 - [A Survey on Efficient Inference for Large Language Models](W4395065783.md) - Source-linked findings.
 - [Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone](W4395474395.md) - Source-linked findings.
 - [XC-Cache: Cross-Attending to Cached Context for Efficient LLM Inference](W4395479837.md) - Source-linked findings.
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](W4396815229.md) - Source-linked findings.
 - [Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection](W4399115375.md) - Source-linked findings.
 - [Parrot: Efficient Serving of LLM-based Applications with Semantic Variable](W4399252473.md) - Complete extracted-text review.
-- [Conveyor: Efficient Tool-aware LLM Serving with Tool Partial Execution](W4399354023.md) - Source-linked findings.
+- [Conveyor: Efficient Tool-aware LLM Serving with Tool Partial Execution](W4399354023.md) - Complete extracted-text review.
 - [RepoQA: Evaluating Long Context Code Understanding](W4399553998.md) - Source-linked findings.
 - [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](W4399794499.md) - Complete extracted-text review.
 - [Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and More?](W4399912398.md) - Source-linked findings.
@@ -157,7 +159,7 @@
 - [Block-Attention for Efficient Prefilling](W4403851196.md) - Complete extracted-text review.
 - [Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](W4403884021.md) - Complete extracted-text review.
 - [EPIC: Efficient Position-Independent Caching for Serving Large Language Models](W4404088579.md) - Complete extracted-text review.
-- [CoreInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation](W4404306441.md) - Source-linked findings.
+- [CoreInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation](W4404306441.md) - Complete extracted-text review.
 - [MagicPIG: LSH Sampling for Efficient LLM Generation](W4404312786.md) - Source-linked findings.
 - [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](W4404340748.md) - Source-linked findings.
 - [LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism](W4404401017.md) - Complete extracted-text review.
@@ -174,6 +176,8 @@
 - [DRC-Coder: Automated DRC Checker Code Generation Using LLM Autonomous Agent](W4405898980.md) - Complete extracted-text review.
 - [P/D-Serve: Serving Disaggregated Large Language Model at Scale](W4406023746.md) - Source-linked findings.
 - [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](W4406032994.md) - Complete extracted-text review.
+- [Instruction-Following Pruning for Large Language Models](W4406130073.md) - Complete extracted-text review.
+- [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](W4406650295.md) - Complete extracted-text review.
 - [DeepFlow: Serverless Large Language Model Serving at Scale](W4406840981.md) - Complete extracted-text review.
 - [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](W4407209161.md) - Source-linked findings.
 - [AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society](W4407570917.md) - Complete extracted-text review.
@@ -197,7 +201,7 @@
 - [SADA: Stability-guided Adaptive Diffusion Acceleration](W4414427923.md) - Source-linked findings.
 - [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](W4414836780.md) - Complete extracted-text review.
 - [Qwen3 Technical Report](W4414939355.md) - Source-linked findings.
-- [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Source-linked findings.
+- [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Complete extracted-text review.
 - [ChartX and ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning](W4415123899.md) - Source-linked findings.
 - [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Complete extracted-text review.
 - [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654.md) - Complete extracted-text review.
@@ -209,7 +213,7 @@
 - [TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications](W4415909411.md) - Complete extracted-text review.
 - [GraphAgent: Agentic Graph Language Assistant](W4416035597.md) - Source-linked findings.
 - [TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text](W4416037017.md) - Complete extracted-text review.
-- [Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](W4416048624.md) - Source-linked findings.
+- [Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](W4416048624.md) - Complete extracted-text review.
 - [HippoMM: Hippocampal-inspired Multimodal Memory for Long Audiovisual Event Understanding](W4416053912.md) - Source-linked findings.
 - [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](W4416249188.md) - Complete extracted-text review.
 - [Cartridges: Lightweight and general-purpose long context representations via self-study](W4417114725.md) - Source-linked findings.
@@ -226,6 +230,7 @@
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](W7127353950.md) - Complete extracted-text review.
 - [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](W7133224090.md) - Complete extracted-text review.
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](W7133227460.md) - Complete extracted-text review.
+- [Speculative Decoding with Big Little Decoder](W7133236027.md) - Complete extracted-text review.
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](W7133244816.md) - Complete extracted-text review.
 - [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
 - [StructChart: On the Schema, Metric, and Augmentation for Visual Chart Understanding](W7133362448.md) - Complete extracted-text review.
