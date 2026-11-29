@@ -66,6 +66,12 @@ for key, path, title, url in db.execute('''SELECT id, reading_evidence,
         titles.setdefault(url, title or url)
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
 # Retain flagged metadata conflicts and distinct local edition notes separately.
+verified = ROOT/'crawl/verified-bibliographies.tsv'
+unresolved_editions = {
+    row['target'].lower().rstrip('/') for row in citation_rows(verified)
+    if row['target'].startswith('https://arxiv.org/abs/')
+    and row['relation'].endswith('exact revision unresolved')
+} if verified.is_file() else set()
 scholarly = {}
 for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
         WHERE w.id LIKE 'doi:%' AND w.canonical_id IS NOT NULL
@@ -75,9 +81,12 @@ for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
         AND json_extract(metadata,'$.doi') IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
     doi = alias.lower().removeprefix('doi:').removeprefix('https://doi.org/')
-    scholarly['https://doi.org/' + doi] = key
     if doi.startswith('10.48550/arxiv.'):
-        scholarly['https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]] = key
+        arxiv = 'https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]
+        if arxiv in unresolved_editions:
+            key = arxiv
+        scholarly[arxiv] = key
+    scholarly['https://doi.org/' + doi] = key
 nodes = []
 ids = {}
 edges = set()
