@@ -73,7 +73,8 @@ def publish(database, destination, chunk_bytes=CHUNK_BYTES):
             name = f"part-{digest}.sqlite.zst"
             target = destination / name
             if target.exists():
-                if target.stat().st_size != len(compressed) or sha256(target.read_bytes()) != digest:
+                if (target.is_symlink() or target.stat().st_size != len(compressed)
+                        or sha256(target.read_bytes()) != digest):
                     raise ValueError(f"Existing checkpoint part is invalid: {name}")
             else:
                 part = stage / name

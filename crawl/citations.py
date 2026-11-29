@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import shutil
 import sqlite3
+import sys
 import tempfile
 import time
 from urllib.error import HTTPError, URLError
@@ -63,7 +64,7 @@ def work_id(url):
 
 
 def connect(path):
-    db = sqlite3.connect(path)
+    db = sqlite3.connect(path, timeout=30)
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA foreign_keys=ON")
     db.executescript("""
@@ -106,8 +107,19 @@ def connect(path):
             source_id INTEGER NOT NULL REFERENCES sources(id),
             PRIMARY KEY (citing, cited, source_id)
         );
+        CREATE VIEW IF NOT EXISTS citation_evidence AS
+            SELECT citing, cited, url AS source_locator,
+                CASE WHEN url LIKE 'https://api.openalex.org/works%' THEN 'secondary_index'
+                     ELSE 'source_document' END AS evidence_type
+            FROM citations JOIN sources ON source_id = sources.id;
         CREATE TABLE IF NOT EXISTS skipped_in_batch (
             work_id TEXT PRIMARY KEY REFERENCES works(id),
+            evidence TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS crawl_pauses (
+            scope TEXT PRIMARY KEY,
+            resume_at REAL NOT NULL,
+            reason TEXT NOT NULL,
             evidence TEXT NOT NULL
         );
         CREATE TABLE IF NOT EXISTS graph_edges (
@@ -232,10 +244,24 @@ def import_graph(db, filename, root, seeds):
     }
     with filename.open(newline="") as source:
         edges = list(csv.DictReader(source, delimiter="\t"))
+    reviewed = {}
+    reviewed_resources = {}
+    for row in db.execute("""
+        SELECT reading_evidence AS path, min(id) AS id FROM works
+        WHERE state = 'fetched' AND reading_state = 'summarized'
+        GROUP BY reading_evidence HAVING count(*) = 1 ORDER BY reading_evidence
+    """):
+        path = row["path"]
+        if path in resources:
+            reviewed[path] = row["id"]
+            resource = resources[path]
+            existing = reviewed_resources.get(resource, row["id"])
+            reviewed_resources[resource] = row["id"] if existing == row["id"] else None
 
     def normalized(locator):
         resource = resources.get(locator, locator)
-        return academic_id(resource) or graph_locator(resource)
+        return (academic_id(resource) or reviewed.get(locator) or
+                reviewed_resources.get(resource) or graph_locator(resource))
 
     outgoing = defaultdict(list)
     for edge in edges:
@@ -273,7 +299,7 @@ def import_graph(db, filename, root, seeds):
 
     with db:
         for path, resource in resources.items():
-            key = academic_id(resource)
+            key = academic_id(normalized(path))
             if key is None or key not in depths:
                 continue
             add_work(db, key, depths[key])
@@ -282,6 +308,7 @@ def import_graph(db, filename, root, seeds):
             db.execute("""
                 UPDATE works SET reading_state = 'summarized', reading_evidence = ?
                 WHERE id = coalesce((SELECT canonical_id FROM works WHERE id = ?), ?)
+                  AND reading_state != 'summarized'
             """, (path, key, key))
 
         for edge in edges:
@@ -290,12 +317,12 @@ def import_graph(db, filename, root, seeds):
             evidence = edge["source_locator"]
             relation = edge["relation"]
             depth = depths.get(normalized(citing))
-            cited_id = academic_id(resources.get(target, target))
+            cited_id = academic_id(normalized(target))
             state = "external" if target.startswith(("https://", "http://", "notes/")) else "unresolved"
             if cited_id and depth is not None:
                 add_work(db, cited_id, depth + 1)
                 state = "enqueued"
-                citing_id = academic_id(resources.get(citing, citing))
+                citing_id = academic_id(normalized(citing))
                 if citing_id:
                     add_work(db, citing_id, depth)
                     db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
@@ -332,42 +359,41 @@ def ingest(db, row, data, evidence=None):
     if WORK.fullmatch(row["id"]) and row["id"] != key:
         # OpenAlex may redirect obsolete identifiers after merging records.
         references.discard(row["id"])
-    with db:
-        previous = db.execute("SELECT depth FROM works WHERE id = ?", (key,)).fetchone()
-        source_depth = min(row["depth"], previous["depth"]) if previous else row["depth"]
-        shorter_path = previous is not None and previous["depth"] != row["depth"]
-        add_work(db, key, row["depth"])
-        db.execute("""
-            UPDATE works SET state = 'fetched', metadata = ?, fetched_at = ?,
-                error = NULL, retry_at = 0, canonical_id = NULL WHERE id = ?
-        """, (json.dumps(metadata), datetime.now(timezone.utc).isoformat(), key))
-        if key != row["id"]:
-            link_alias(db, row, key)
-        evidence = evidence or API + row["id"]
-        db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
-        source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
-        db.execute("INSERT OR IGNORE INTO work_evidence VALUES (?, ?)", (key, source_id))
-        alias = academic_id(data.get("doi") or "")
-        if alias and alias != row["id"]:
-            matching = db.execute("""
-                SELECT * FROM works WHERE id = ? AND state IN ('queued', 'retry', 'unavailable')
-            """, (alias,)).fetchone()
-            if matching:
-                link_alias(db, matching, key)
-                shorter_path |= matching["depth"] != source_depth
-        for reference in references:
-            prior = db.execute("""
-                SELECT depth, canonical_id,
-                    EXISTS(SELECT 1 FROM citations WHERE citing = id) AS has_citations
-                FROM works WHERE id = ?
-            """, (reference,)).fetchone()
-            if prior and prior["depth"] > source_depth + 1:
-                shorter_path |= bool(prior["canonical_id"]) or bool(prior["has_citations"])
-            add_work(db, reference, source_depth + 1)
-            db.execute("INSERT OR IGNORE INTO citations VALUES (?, ?, ?)",
-                       (key, reference, source_id))
-        if shorter_path:
-            propagate_depths(db)
+    previous = db.execute("SELECT depth FROM works WHERE id = ?", (key,)).fetchone()
+    source_depth = min(row["depth"], previous["depth"]) if previous else row["depth"]
+    shorter_path = previous is not None and previous["depth"] != row["depth"]
+    add_work(db, key, row["depth"])
+    db.execute("""
+        UPDATE works SET state = 'fetched', metadata = ?, fetched_at = ?,
+            error = NULL, retry_at = 0, canonical_id = NULL WHERE id = ?
+    """, (json.dumps(metadata), datetime.now(timezone.utc).isoformat(), key))
+    if key != row["id"]:
+        link_alias(db, row, key)
+    evidence = evidence or API + row["id"]
+    db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
+    source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
+    db.execute("INSERT OR IGNORE INTO work_evidence VALUES (?, ?)", (key, source_id))
+    alias = academic_id(data.get("doi") or "")
+    if alias and alias != row["id"]:
+        matching = db.execute("""
+            SELECT * FROM works WHERE id = ? AND state IN ('queued', 'retry', 'unavailable')
+        """, (alias,)).fetchone()
+        if matching:
+            link_alias(db, matching, key)
+            shorter_path |= matching["depth"] != source_depth
+    for reference in sorted(references):
+        prior = db.execute("""
+            SELECT depth, canonical_id,
+                EXISTS(SELECT 1 FROM citations WHERE citing = id) AS has_citations
+            FROM works WHERE id = ?
+        """, (reference,)).fetchone()
+        if prior and prior["depth"] > source_depth + 1:
+            shorter_path |= bool(prior["canonical_id"]) or bool(prior["has_citations"])
+        add_work(db, reference, source_depth + 1)
+        db.execute("INSERT OR IGNORE INTO citations VALUES (?, ?, ?)",
+                   (key, reference, source_id))
+    if shorter_path:
+        propagate_depths(db)
 
 
 def has_capacity(db):
@@ -375,7 +401,32 @@ def has_capacity(db):
     return shutil.disk_usage(Path(path).parent or Path.cwd()).free >= MIN_FREE
 
 
-def batch_url(db, depth, limit, kind):
+def utc_time(timestamp):
+    return datetime.fromtimestamp(timestamp, timezone.utc).isoformat()
+
+
+def record_pause(db, scope, resume_at, reason, evidence):
+    db.execute("""
+        INSERT INTO crawl_pauses VALUES (?, ?, ?, ?)
+        ON CONFLICT(scope) DO UPDATE SET resume_at = excluded.resume_at,
+            reason = excluded.reason, evidence = excluded.evidence
+        WHERE excluded.resume_at >= crawl_pauses.resume_at
+    """, (scope, resume_at, reason, evidence))
+
+
+def active_pause(db, scope):
+    return db.execute("""
+        SELECT resume_at, reason FROM crawl_pauses WHERE resume_at > ? AND scope IN ('all', ?)
+        ORDER BY resume_at DESC LIMIT 1
+    """, (time.time(), scope)).fetchone()
+
+
+def batch_url(db, depth, limit, kind, batches):
+    pause = active_pause(db, "batch")
+    if pause:
+        print(f"Crawl paused until {utc_time(pause['resume_at'])}: {pause['reason']}",
+              file=sys.stderr)
+        return
     if not has_capacity(db):
         raise SystemExit("Crawl paused because the database volume has under 512 MiB free.")
     ids = [row[0] for row in db.execute("""
@@ -384,14 +435,14 @@ def batch_url(db, depth, limit, kind):
         AND retry_at <= ? AND id LIKE ?
         AND id NOT IN (SELECT work_id FROM skipped_in_batch)
         ORDER BY depth, id LIMIT ?
-    """, (depth, time.time(), "doi:%" if kind == "doi" else "W%", limit))]
-    if ids:
-        if kind == "doi":
-            ids = [key.removeprefix("doi:") for key in ids]
-        fields = FETCH_FIELDS + ("locations",) if kind == "doi" else FETCH_FIELDS
+    """, (depth, time.time(), "doi:%" if kind == "doi" else "W%", limit * batches))]
+    if kind == "doi":
+        ids = [key.removeprefix("doi:") for key in ids]
+    fields = FETCH_FIELDS + ("locations",) if kind == "doi" else FETCH_FIELDS
+    for start in range(0, len(ids), limit):
         filters = {
             "per_page": limit,
-            "filter": kind + ":" + "|".join(ids),
+            "filter": kind + ":" + "|".join(ids[start:start + limit]),
             "select": ",".join(fields),
         }
         print(f"{API.rstrip('/')}?{urlencode(filters)}")
@@ -426,17 +477,18 @@ def import_batch(db, records, evidence):
                 matches[key].append(record)
 
     received = set()
-    for key, candidates in matches.items():
-        if len({record["id"] for record in candidates}) != 1:
-            continue
-        row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
-        if row is None:
-            raise ValueError(f"Batch work is not in the queue: {key}")
-        ingest(db, row, candidates[0], evidence)
-        received.add(key)
     with db:
+        db.execute("BEGIN IMMEDIATE")
+        for key, candidates in sorted(matches.items()):
+            if len({record["id"] for record in candidates}) != 1:
+                continue
+            row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
+            if row is None:
+                raise ValueError(f"Batch work is not in the queue: {key}")
+            ingest(db, row, candidates[0], evidence)
+            received.add(key)
         db.executemany("INSERT OR REPLACE INTO skipped_in_batch VALUES (?, ?)",
-                       ((key, evidence) for key in requested - received))
+                       ((key, evidence) for key in sorted(requested - received)))
     print(f"Imported {len(received)} identifiers. {len(requested - received)} "
           "IDs need individual lookup.")
 
@@ -469,6 +521,10 @@ def run(db, depth, limit):
     attempted = 0
     next_request = 0
     while limit is None or attempted < limit:
+        pause = active_pause(db, "singleton")
+        if pause:
+            print(f"Crawl paused until {utc_time(pause['resume_at'])}: {pause['reason']}")
+            break
         if not has_capacity(db):
             print("Crawl paused because the database volume has under 512 MiB free.")
             break
@@ -485,15 +541,28 @@ def run(db, depth, limit):
             db.execute("UPDATE works SET attempts = attempts + 1 WHERE id = ?", (row["id"],))
         attempted += 1
         retry_after = None
+        rate_limited = False
         stop = False
         try:
-            ingest(db, row, fetch(row["id"], api_key))
+            data = fetch(row["id"], api_key)
+            with db:
+                ingest(db, row, data)
             fetched += 1
             continue
         except HTTPError as error:
             detail = f"HTTP {error.code}"
             state = "unavailable" if error.code in (404, 410) else "retry"
             retry_after = error.headers.get("Retry-After")
+            if error.code == 429:
+                rate_limited = True
+                try:
+                    payload = json.loads(error.read(16_384))
+                except ValueError:
+                    payload = {}
+                if isinstance(payload, dict) and payload.get("reason") == "daily_budget":
+                    detail = "HTTP 429 (OpenAlex daily budget exhausted)"
+                    retry_after = retry_after or error.headers.get("X-RateLimit-Reset")
+                    retry_after = retry_after or str(86_400 - time.time() % 86_400)
             stop = error.code in (401, 403, 429) or error.code >= 500
         except (URLError, TimeoutError, ValueError, KeyError, TypeError) as error:
             detail = type(error).__name__
@@ -503,6 +572,8 @@ def run(db, depth, limit):
         with db:
             db.execute("UPDATE works SET state = ?, error = ?, retry_at = ? WHERE id = ?",
                        (state, detail, when, row["id"]))
+            if rate_limited:
+                record_pause(db, "all", when, detail, API + row["id"])
         if stop:
             print(f"Stopped after {row['id']} returned {detail}. The queue is saved.")
             break
@@ -524,6 +595,10 @@ def status(db):
                      "WHERE state IN ('queued', 'retry')").fetchone()[0])
     print("Flagged work records:",
           db.execute("SELECT count(DISTINCT work_id) FROM work_flags").fetchone()[0])
+    for row in db.execute("SELECT * FROM crawl_pauses ORDER BY scope"):
+        pause = dict(row)
+        pause["resume_at"] = utc_time(pause["resume_at"])
+        print(json.dumps(pause))
     print("Source citation rows:")
     for row in db.execute("""
         SELECT state, count(*) AS total FROM graph_edges GROUP BY state ORDER BY state
@@ -543,12 +618,21 @@ def status(db):
         print(json.dumps(dict(row)))
 
 
-def save_snapshot(db, filename, compact):
+def save_snapshot(db, filename, compact, publication=False):
     with closing(sqlite3.connect(filename)) as output:
         db.backup(output)
         if compact:
             with output:
                 output.execute("DROP INDEX IF EXISTS work_queue")
+                if publication and output.execute("""
+                    SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'full_review_chunks'
+                """).fetchone():
+                    output.execute("""
+                        UPDATE full_review_chunks SET data = NULL,
+                            state = CASE WHEN state = 'leased' THEN 'pending' ELSE state END,
+                            lease = NULL, lease_until = 0
+                        WHERE data IS NOT NULL OR state = 'leased'
+                    """)
                 records = output.execute("SELECT id, metadata FROM works WHERE metadata IS NOT NULL")
                 for key, raw in records:
                     data = json.loads(raw)
@@ -579,6 +663,7 @@ def main():
     batch.add_argument("--limit", type=int, default=100, choices=range(1, 101),
                        metavar="1..100")
     batch.add_argument("--kind", choices=("openalex", "doi"), default="openalex")
+    batch.add_argument("--batches", type=int, default=1, choices=range(1, 5))
     batch_import = commands.add_parser("import-batch")
     batch_import.add_argument("filename", type=argparse.FileType())
     batch_import.add_argument("--evidence", required=True)
@@ -607,6 +692,11 @@ def main():
     flag.add_argument("id")
     flag.add_argument("--evidence", required=True)
     flag.add_argument("--reason", required=True)
+    pause = commands.add_parser("record-rate-limit")
+    pause.add_argument("--until", required=True, help="ISO 8601 time with a timezone.")
+    pause.add_argument("--scope", choices=("batch", "all"), default="batch")
+    pause.add_argument("--evidence", required=True)
+    pause.add_argument("--reason", required=True)
     args = parser.parse_args()
     if args.command == "restore":
         from checkpoint import restore
@@ -631,8 +721,17 @@ def main():
                 "https://github.com/Eriskii/inkling-ikv",
             ]
             import_graph(db, args.filename, args.root, seeds)
+        elif args.command == "record-rate-limit":
+            try:
+                resume_at = datetime.fromisoformat(args.until.replace("Z", "+00:00"))
+                if resume_at.tzinfo is None:
+                    raise ValueError("Expected a timezone on --until.")
+            except ValueError as error:
+                parser.error(str(error))
+            with db:
+                record_pause(db, args.scope, resume_at.timestamp(), args.reason, args.evidence)
         elif args.command == "batch-url":
-            batch_url(db, args.max_depth, args.limit, args.kind)
+            batch_url(db, args.max_depth, args.limit, args.kind, args.batches)
         elif args.command == "import-batch":
             with args.filename:
                 records = json.load(args.filename)["results"]
@@ -649,7 +748,7 @@ def main():
             try:
                 with tempfile.TemporaryDirectory() as temporary:
                     database = Path(temporary) / "checkpoint.sqlite"
-                    save_snapshot(db, database, True)
+                    save_snapshot(db, database, True, publication=True)
                     manifest = publish(database, args.directory)
             except (OSError, ValueError, sqlite3.DatabaseError) as error:
                 parser.error(str(error))
@@ -660,7 +759,7 @@ def main():
             if row is None:
                 parser.error(f"Unknown work: {args.id}")
             if args.command == "import-record":
-                with args.filename:
+                with args.filename, db:
                     ingest(db, row, json.load(args.filename))
             elif args.command == "mark-unavailable":
                 if row["state"] not in ("queued", "retry", "unavailable"):

@@ -20,6 +20,10 @@ Run the same command to resume. Lookups retry after network errors, rate limits 
 
 The singleton runner starts at most four requests per second. The batch loop sends one request at a time and stops on an HTTP error, including a rate limit or exhausted daily budget. Both check that the database volume has at least 512 MiB free before requesting more data. See the [OpenAlex authentication and rate limit reference](https://help.openalex.org/api/authentication/).
 
+For anonymous traffic, OpenAlex reports the remaining daily credits and reset delay in the `X-RateLimit-Remaining` and `X-RateLimit-Reset` response headers. A daily-budget `429` has reason `daily_budget` and resets at midnight UTC. Wait the supplied reset time before resuming. Other rate limits can have a much shorter `Retry-After`. [OpenAlex error handling](https://help.openalex.org/api/errors/)
+
+The singleton runner records a `429` restart time automatically. After an external batch receives a rate limit, save the server's retry deadline with `record-rate-limit --until UTC_TIME --scope batch --reason TEXT --evidence URL`. The deadline must include a time zone. It survives restore and prevents new batch plans until that time.
+
 ## Batch imports
 
 Fetch up to 100 indexed works or DOIs at a time. The loop uses anonymous OpenAlex URLs. It associates DOI results with the requested DOI through either the canonical DOI or a linked edition, such as an arXiv preprint. Omitted or ambiguous IDs remain available to the singleton `run` command.
@@ -40,6 +44,8 @@ python3 crawl/citations.py status
 
 When working with an already-fetched, complete OpenAlex work response, use `import-record ARXIV_ID FILE` or `import-record OPENALEX_ID FILE`. The result must contain its canonical OpenAlex ID and `referenced_works`.
 
+`batch-url --batches 4` emits up to four disjoint batches, one URL per line. Fetch them within the service's rate limit and import each response independently. A malformed batch leaves the previous queue state intact.
+
 `mark-unavailable ID --http-status 404` records an independently verified OpenAlex 404. Use 410 for a permanently removed record.
 
 ## Import the source bibliographies
@@ -55,6 +61,7 @@ The import walks the source graph from the article and its two project repositor
 - `seeds` records the source that links each starting work.
 - `works` stores each lookup, its shortest observed depth, retry time, canonical ID when resolved, fetched metadata, and review progress.
 - `citations` connects citing and cited IDs. Its `source_id` joins `sources` to identify the exact metadata endpoint that reported the edge.
+- `citation_evidence` identifies each citing–cited pair's evidence as `source_document` or `secondary_index`. A pair can carry both.
 - `work_evidence` links fetched records to the source endpoints that supplied their metadata.
 - `work_flags` records observed metadata disagreements, retaining the conflicting record and the primary-source evidence.
 - `skipped_in_batch` records IDs omitted in batch responses for which an individual lookup is still useful.
@@ -62,6 +69,8 @@ The import walks the source graph from the article and its two project repositor
 - `note_links` connects note paths and their source resources to database work IDs.
 
 The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years, citation lists and available publication locations from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
+
+The [verified seed bibliographies](verified-bibliographies.tsv) retain the citing document's bibliography anchor and the matched primary record for the added KVCOMM and TokenDance references.
 
 A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 
@@ -79,4 +88,6 @@ python3 crawl/citations.py --db crawl/restored.sqlite status
 
 Each part is an independently compressed SQLite byte range with a content-addressed filename. The ordered manifest gives each part's compressed and raw sizes and SHA-256, plus the original database checksum and crawl counts. Repeated publications reuse any unchanged parts. Restore checks the part checksums, database integrity, foreign keys, and reported counts before creating the destination.
 
-The published [checkpoint manifest](checkpoint/manifest.json) records 11,505 fetched works, 418,583 distinct citing/cited identifier pairs and 161 summarized records. The indexed depth-3 queue was processed, with 14 unavailable. It contains 90,406 queued identifiers at depth 4 and 70,242 at depth 5. The source crosswalk retains 5,219 historical rows, including title-only bibliography citations.
+The published [checkpoint manifest](checkpoint/manifest.json) records 32,052 fetched works, 1,044,046 distinct citing/cited identifier pairs, 225 summarized records, and 14 unavailable records. The queue holds 456,494 identifiers and reaches depth 5. The source crosswalk retains 13,675 historical rows, with 4,026 source-document evidence rows for identifier pairs. The remaining pair evidence comes from OpenAlex.
+
+The [primary-text retrieval log](primary-text-retrieval.tsv) records 13 retrieved PDFs, their page counts and checksums. The public checkpoint retains full-review findings, source hashes and pending chunk state. Its reader can rehydrate pending excerpts from the pinned source files.
