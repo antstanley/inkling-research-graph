@@ -2,6 +2,26 @@ citing_note	target	source_locator	relation
 W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12#ref-CR2	citation verified against publisher bibliography
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
+W2259472270	https://arxiv.org/abs/1508.00657	https://arxiv.org/pdf/1602.02410v1#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1508.00657	https://arxiv.org/pdf/1602.02410v2#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1508.06615	https://arxiv.org/pdf/1602.02410v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1508.06615	https://arxiv.org/pdf/1602.02410v2#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1509.00685	https://arxiv.org/pdf/1602.02410v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1509.00685	https://arxiv.org/pdf/1602.02410v2#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1511.03729	https://arxiv.org/pdf/1602.02410v1#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	https://arxiv.org/abs/1511.03729	https://arxiv.org/pdf/1602.02410v2#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2259472270	source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3	https://arxiv.org/pdf/1602.02410v1#page=9	arXiv 1512.00103v1 identified by matching 2015 byline and the submission history through the citing editions
+W2259472270	source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3	https://arxiv.org/pdf/1602.02410v2#page=9	arXiv 1512.00103v1 identified by matching 2015 byline and the submission history through the citing editions
+W2510842514	https://arxiv.org/abs/1301.5650	https://arxiv.org/pdf/1609.01704v1#page=15	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1301.5650	https://arxiv.org/pdf/1609.01704v7#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1408.5882	https://arxiv.org/pdf/1609.01704v1#page=14	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1408.5882	https://arxiv.org/pdf/1609.01704v7#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1508.06615	https://arxiv.org/pdf/1609.01704v1#page=14	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1508.06615	https://arxiv.org/pdf/1609.01704v7#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1603.09382	https://arxiv.org/pdf/1609.01704v1#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1603.09382	https://arxiv.org/pdf/1609.01704v7#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1607.03474	https://arxiv.org/pdf/1609.01704v1#page=15	arXiv family verified by printed ID and title, exact revision unresolved
+W2510842514	https://arxiv.org/abs/1607.03474	https://arxiv.org/pdf/1609.01704v7#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W2518108298	https://arxiv.org/abs/1510.01444	https://arxiv.org/pdf/1608.03983v5#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W2518108298	https://arxiv.org/abs/1603.09382	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W2518108298	https://arxiv.org/abs/1610.02915	https://arxiv.org/pdf/1608.03983v5#page=11	arXiv family verified by printed ID and title, exact revision unresolved
