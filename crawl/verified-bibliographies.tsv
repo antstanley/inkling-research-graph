@@ -56,6 +56,10 @@ W4388657677	https://doi.org/10.18653/v1/D19-1191	https://arxiv.org/pdf/2110.0661
 W4388778348	https://doi.org/10.18653/v1/2020.acl-main.173	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4388778348	https://doi.org/10.18653/v1/2022.acl-long.229	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4391876619	https://doi.org/10.1145/3491102.3502030	https://aclanthology.org/2024.tacl-1.9.pdf#page=12	complete DOI verified against printed citation and primary publication
+W4393147129	https://arxiv.org/abs/2302.04023	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250#page=8	arXiv family verified by printed ID and title, exact revision unresolved
+W4393147129	https://arxiv.org/abs/2304.14732	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W4393147129	source-0a80822f333f4e1730ce03b22a5bfa4c6889be3cd112e4ee5690e3b85bef0615	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250#page=8	arXiv 2305.04812v2 verified by full title and byline
+W4393147129	source-931b9ad230be98c906a4e6703160856775e65fdef6a37c1b059367a487cef9ae	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250#page=9	arXiv 2305.05862v1 verified by earlier title and complete five-author byline
 W4393160131	https://arxiv.org/abs/1607.00036	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239#page=8	arXiv family verified by printed ID and title, exact revision unresolved
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/html/2404.14294v3#bib.bib186	reference 186 verified against the ICLR publication
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/pdf/2404.14294v3#page=33	reference 186 verified against the ICLR publication
@@ -88,6 +92,10 @@ W4415798551	https://doi.org/10.1145/3121264.3121266	https://proceedings.neurips.
 W4415798551	https://doi.org/10.5167/uzh-139426	https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	institutional deposit DOI verified against the printed URL and repository registration
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/html/2506.06266v3#bib.bib39	cited arXiv 2502.14617v1 verified by title and byline
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/pdf/2506.06266v3#page=15	cited arXiv 2502.14617v1 verified by title and byline
+W7133207889	https://arxiv.org/abs/2205.12674	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W7133207889	https://arxiv.org/abs/2206.06522	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W7133207889	https://arxiv.org/abs/2301.12866	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W7133207889	source-25bc2a74e97b2e28d25203798d6f904cd908239bd69da18f7f08ebb1d5bf1144	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=12	arXiv 2204.10878v1 verified by sole registered revision and full byline
 W7133214447	https://arxiv.org/abs/1910.07475	https://arxiv.org/pdf/2302.04761v1#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/html/2505.17694v2#bib.bib20	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
