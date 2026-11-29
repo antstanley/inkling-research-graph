@@ -39,7 +39,7 @@ PUBLISHER_HOSTS = {
     "www.jstor.org", "danyangzhuo.com", "yuzhe-fu.github.io",
     "as-proceeding.com", "i.cs.hku.hk", "ojs.aaai.org", "par.nsf.gov", "people.csail.mit.edu",
     "pure.mpg.de", "redwood.berkeley.edu", "rithram.github.io", "stacymarsella.org",
-    "tcm.computerhistory.org", "webpages.charlotte.edu", "webspace.ship.edu", "www.bartneck.de",
+    "tcm.computerhistory.org", "webpages.charlotte.edu", "webspace.ship.edu", "www.bartneck.de", "www.csd.uwo.ca",
     "www.isca-archive.org", "www.microsoft.com",
 }
 SCHEMA = {
@@ -149,6 +149,9 @@ def pdf_url(value):
         return value
     if (parsed.netloc == "storage.googleapis.com"
             and parsed.path.startswith("/deepmind-media/research/")):
+        return value
+    if (parsed.netloc == "raw.githubusercontent.com" and not parsed.query
+            and re.fullmatch(r"/[\w.-]+/[\w.-]+/[0-9a-f]{40}/.+\.pdf", parsed.path, re.ASCII)):
         return value
     return None
 
