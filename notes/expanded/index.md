@@ -209,7 +209,7 @@
 - [ChartX and ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning](W4415123899.md) - Complete extracted-text review.
 - [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Complete extracted-text review.
 - [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654.md) - Complete extracted-text review.
-- [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Source-linked findings.
+- [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Complete extracted-text review.
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](W4415622515.md) - Complete extracted-text review.
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Complete extracted-text review.
 - [SGLang: Efficient Execution of Structured Language Model Programs](W4415797413.md) - Complete extracted-text review.
@@ -217,6 +217,7 @@
 - [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](W4415799217.md) - Complete extracted-text review.
 - [TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications](W4415909411.md) - Complete extracted-text review.
 - [GraphAgent: Agentic Graph Language Assistant](W4416035597.md) - Complete extracted-text review.
+- [TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text](W4416037017-a83048870ac6.md) - Complete extracted-text review.
 - [TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text](W4416037017.md) - Complete extracted-text review.
 - [Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](W4416048624.md) - Complete extracted-text review.
 - [HippoMM: Hippocampal-inspired Multimodal Memory for Long Audiovisual Event Understanding](W4416053912.md) - Complete extracted-text review.
@@ -224,27 +225,29 @@
 - [Cartridges: Lightweight and general-purpose long context representations via self-study](W4417114725.md) - Source-linked findings.
 - [LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference](W4417150458.md) - Complete extracted-text review.
 - [Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models](W6891815739.md) - Complete extracted-text review.
-- [CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models](W6891872946.md) - Source-linked findings.
-- [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Source-linked findings.
+- [CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models](W6891872946.md) - Complete extracted-text review.
+- [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Complete extracted-text review.
 - [PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design](W6910238582.md) - Source-linked findings.
 - [Gemma 3 Technical Report](W6947991961.md) - Source-linked findings.
 - [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](W6966825443.md) - Complete extracted-text review.
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Complete extracted-text review.
-- [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](W7124316512.md) - Source-linked findings.
+- [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](W7124316512.md) - Complete extracted-text review.
 - [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](W7126190474.md) - Complete extracted-text review.
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](W7127353950.md) - Complete extracted-text review.
+- [OpenAGI: When LLM Meets Domain Experts](W7133192941.md) - Complete extracted-text review.
 - [CAMEL: Communicative Agents for "Mind" Exploration of Large Language Model Society](W7133220405.md) - Complete extracted-text review.
 - [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](W7133224090.md) - Complete extracted-text review.
 - [Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models](W7133224126.md) - Complete extracted-text review.
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](W7133227460.md) - Complete extracted-text review.
 - [Speculative Decoding with Big Little Decoder](W7133236027.md) - Complete extracted-text review.
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](W7133244816.md) - Complete extracted-text review.
-- [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
+- [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Complete extracted-text review.
 - [StructChart: On the Schema, Metric, and Augmentation for Visual Chart Understanding](W7133362448.md) - Complete extracted-text review.
 - [TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing](W7150785606.md) - Complete extracted-text review.
 - [AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents](W7166831912.md) - Complete extracted-text review.
 - [Sparse is Enough in Scaling Transformers](W7212343481.md) - Source-linked findings.
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](source-0f38feae35dad579e96c52e48595ac3ffe22e74214c2a23d97b0ad7d712e5b5b.md) - Complete extracted-text review.
+- [Training Verifiers to Solve Math Word Problems](source-2d1526ed7779dfe063f512fa80714c4bc9f5ce173734f8dfb8187ecf3b5cbd1a.md) - Complete extracted-text review.
 - [Accelerating Inference for Pretrained Language Models by Unified Multi-Perspective Early Exiting](source-a82725582f3e3b07798d63757b841c027313458396c6b410eeac4feb7b80de65.md) - Complete extracted-text review.
 
 [Primary-source bibliography records](citations.tsv)
