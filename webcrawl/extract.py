@@ -47,6 +47,9 @@ def open_database(path):
         document TEXT NOT NULL, source TEXT NOT NULL, target TEXT NOT NULL,
         http_status INTEGER NOT NULL, PRIMARY KEY (document, source, target)
     );
+    CREATE TABLE IF NOT EXISTS readings (
+        url TEXT PRIMARY KEY, state TEXT NOT NULL, detail TEXT NOT NULL, updated_at INTEGER NOT NULL
+    );
     CREATE INDEX IF NOT EXISTS queue_order ON documents (status, depth, retry_at);
     """)
     return db
@@ -256,7 +259,7 @@ def main():
             ingest(db, options.url, options.body, json.loads(options.metadata))
         else:
             options.output.mkdir(parents=True, exist_ok=True)
-            for table, order in (("documents", "depth, url"), ("links", "source, target, locator"), ("redirects", "document, source, target")):
+            for table, order in (("documents", "depth, url"), ("links", "source, target, locator"), ("redirects", "document, source, target"), ("readings", "url")):
                 rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
                 with (options.output / f"{table}.tsv").open("w", newline="") as output:
                     writer = csv.writer(output, delimiter="\t", lineterminator="\n")

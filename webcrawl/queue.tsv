@@ -28,6 +28,7 @@ https://cohere.com/research/papers/command-a-technical-report.pdf	4	pending		htt
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	3	pending		notes/papers/cachegen.md
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	3	pending		notes/papers/sarathi-serve.md
 https://datasciencedojo.com/blog/llm-for-lawyers	3	pending		notes/papers/cachegen.md
+https://datasciencedojo.com/blog/rag-application-with-llamaindex		summarized	notes/web/sol/source-1ae56d8b58cd5d79.md	
 https://datasciencedojo.com/blog/rag-with-llamaindex	2	pending		notes/papers/cacheblend.md
 https://dev.meta.ai/llama/models/llama-4	3	summarized	notes/web/llama-4.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md
 https://developer.nvidia.com/nccl	3	summarized	notes/web/nccl.md	notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
@@ -45,8 +46,11 @@ https://docs.skyrl.ai/docs/models/inkling2	2	summarized	notes/web/inkling-skyrl.
 https://docs.vllm.ai/	4	pending		https://github.com/vllm-project/vllm
 https://docs.vllm.ai/en/latest	5	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
 https://docs.vllm.ai/en/latest/design/prefix_caching	6	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	2	summarized	notes/web/sol/source-c5ad6cd94f7f08f2.md	
+https://en.wikipedia.org/wiki/Universally_unique_identifier	2	summarized	notes/web/sol/source-e918fa738f8adcf8.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/meta-roce.md	notes/papers/lmcache.md
 https://eriskii.net/research/inkling-ikv	0	summarized	notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky | https://github.com/Eriskii/inkling-ikv
+https://eriskii.net/research/inkling-ikv/llms.txt	1	summarized	notes/web/sol/source-d7c313045aaf33d8.md	
 https://escholarship.org/uc/item/1bm0k1w0	3	pending		notes/papers/mooncake.md
 https://explodingtopics.com/blog/list-of-llms	3	pending		notes/papers/lmcache.md
 https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	3	pending		notes/papers/lmcache.md
@@ -88,7 +92,16 @@ https://github.com/ggerganov/llama.cpp	3	pending		notes/papers/cachegen.md
 https://github.com/ggml-org/ggml	2	summarized	notes/web/ggml.md	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md | https://github.com/ggml-org/llama.cpp
 https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	1	summarized	notes/web/gguf.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763 | https://github.com/ggml-org/ggml
 https://github.com/ggml-org/llama.cpp	1	summarized	notes/web/llama-cpp.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763 | https://github.com/ggml-org/ggml | https://thinkingmachines.ai/model-card/inkling-2-mini
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	2	summarized	notes/web/sol/source-276498eddcfc0f38.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	2	summarized	notes/web/llama-cpp-models.md	https://github.com/ggml-org/llama.cpp
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md	2	summarized	notes/web/sol/source-e2a754b4a04c7636.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	2	summarized	notes/web/sol/source-056b18dc00ee2f17.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md	2	summarized	notes/web/sol/source-cd8eb5f43834b1f5.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	2	summarized	notes/web/sol/source-2bdcbb0784021823.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	2	summarized	notes/web/sol/source-79b61bb6b5242a48.md	
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	2	summarized	notes/web/sol/source-972a5e3857aec86a.md	
+https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	2	summarized	notes/web/sol/source-573e697b3778a0d8.md	
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	2	summarized	notes/web/sol/source-40b4e19ae94e74e4.md	
 https://github.com/gkamradt/LLMTest_NeedleInAHaystack	2	summarized	notes/web/needle-in-haystack.md	notes/papers/epic.md
 https://github.com/gkamradt/needle-in-a-haystack	3	pending		https://github.com/gkamradt/LLMTest_NeedleInAHaystack
 https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	3	summarized	notes/web/gemini-langgraph-quickstart.md	notes/papers/tokencake.md
@@ -177,6 +190,7 @@ https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	3	pending		note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-vllm.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	3	pending		https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini
 https://redis.io/docs/latest/operate/rs/references	3	pending		notes/papers/lmcache.md
+https://reference.langchain.com/?lang=python		summarized	notes/web/sol/source-13677309d8771db2.md	
 https://replicate.com/pricing	3	pending		notes/papers/cachegen.md
 https://replit.com/site/ghostwriter	3	pending		notes/papers/sarathi-serve.md
 https://research.character.ai/optimizing-inference	3	pending		notes/papers/mooncake.md
@@ -184,7 +198,7 @@ https://resources.nvidia.com/en-us-tensor-core	3	pending		notes/papers/mooncake.
 https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	3	pending		notes/papers/cachegen.md
 https://sharegpt.com/	3	pending		notes/papers/cachedattention.md | notes/papers/pagedattention.md
 https://thinkingmachines.ai/model-card/inkling-2-mini	1	summarized	notes/web/inkling-model-card.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763 | https://huggingface.co/thinkingmachines/Inkling-2-Mini | https://ollama.com/library/inkling-2-mini
-https://thinkingmachines.ai/news/inkling-2-mini	3	summarized	notes/web/inkling-announcement.md	https://ollama.com/library/inkling-2-mini
+https://thinkingmachines.ai/news/inkling-2-mini	2	summarized	notes/web/inkling-announcement.md	https://ollama.com/library/inkling-2-mini
 https://tinker.thinkingmachines.ai/	2	public content unavailable		https://thinkingmachines.ai/model-card/inkling-2-mini
 https://tinyurl.com/brmnma2a	3	pending		notes/papers/autellix.md
 https://uccl-project.github.io/posts/kv-transfer-engine	3	pending		notes/papers/lmcache.md

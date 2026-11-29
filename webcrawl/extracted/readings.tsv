@@ -1,0 +1,24 @@
+url	state	detail	updated_at
+https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
+https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
+https://datasciencedojo.com/blog/rag-with-llamaindex	reviewed	notes/web/sol/source-1ae56d8b58cd5d79.md	1795944601
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	reviewed	notes/web/sol/source-c5ad6cd94f7f08f2.md	1795944601
+https://en.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-e918fa738f8adcf8.md	1795944601
+https://eriskii.net/research/inkling-ikv/llms.txt	reviewed	notes/web/sol/source-d7c313045aaf33d8.md	1795944600
+https://gemini.google.com/	insufficient source	Insufficient publisher prose	1795944397
+https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt	insufficient source	Insufficient publisher prose	1795944397
+https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	insufficient source	Insufficient publisher prose	1795944397
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	reviewed	notes/web/sol/source-276498eddcfc0f38.md	1795944472
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md	reviewed	notes/web/sol/source-e2a754b4a04c7636.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	reviewed	notes/web/sol/source-056b18dc00ee2f17.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md	reviewed	notes/web/sol/source-cd8eb5f43834b1f5.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	reviewed	notes/web/sol/source-2bdcbb0784021823.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	reviewed	notes/web/sol/source-79b61bb6b5242a48.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	reviewed	notes/web/sol/source-972a5e3857aec86a.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	reviewed	notes/web/sol/source-573e697b3778a0d8.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	reviewed	notes/web/sol/source-40b4e19ae94e74e4.md	1795944513
