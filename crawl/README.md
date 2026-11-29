@@ -88,6 +88,8 @@ python3 crawl/citations.py --db crawl/restored.sqlite status
 
 Each part is an independently compressed SQLite byte range with a content-addressed filename. The ordered manifest gives each part's compressed and raw sizes and SHA-256, plus the original database checksum and crawl counts. Repeated publications reuse any unchanged parts. Restore checks the part checksums, database integrity, foreign keys, and reported counts before creating the destination.
 
-The published [checkpoint manifest](checkpoint/manifest.json) records 32,052 fetched works, 1,044,046 distinct citing/cited identifier pairs, 225 summarized records, and 14 unavailable records. The queue holds 456,494 identifiers and reaches depth 5. The source crosswalk retains 13,675 historical rows, with 4,026 source-document evidence rows for identifier pairs. The remaining pair evidence comes from OpenAlex.
+The published [checkpoint manifest](checkpoint/manifest.json) records 32,052 fetched works, 1,045,582 distinct citing/cited identifier pairs, 241 summarized records, and 14 unavailable records. The 457,493 queued identifiers extend through depth 8. Work metadata fetched from OpenAlex extends through depth 4. The source crosswalk retains 106,496 historical rows, and `citation_evidence` records 5,972 source-document evidence rows for identifier pairs.
 
-The [primary-text retrieval log](primary-text-retrieval.tsv) records 36 retrieved PDFs, their page counts and checksums. The public checkpoint retains full-review findings, source hashes and pending chunk state. Its reader can rehydrate pending excerpts from the pinned source files.
+This checkpoint captures 84 complete full-text reviews of 83 distinct works, comprising 639 reviewed chunks and 5,669,308 normalized source characters. It preserves the two full publisher-only reviews and their exact bibliography locators. The public checkpoint retains full-review findings, source hashes and chunk state. Its reader can rehydrate pending excerpts from pinned source files in subsequent checkpoints.
+
+The [primary-text retrieval log](primary-text-retrieval.tsv) records 36 retrieved PDFs, their page counts and checksums.
