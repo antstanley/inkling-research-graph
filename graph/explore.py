@@ -1,7 +1,6 @@
 """Package the local citation table and academic checkpoint into a standalone HTML view."""
 import base64
 import gzip
-import json
 from pathlib import Path
 import re
 import sqlite3
@@ -9,6 +8,8 @@ import subprocess
 import shutil
 import sys
 import tempfile
+
+from explorer_format import serialize_graph
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
@@ -78,7 +79,7 @@ excluded_rows = citation_exclusions(ROOT/'crawl/excluded-citations.tsv')
 for row in citation_rows(PAGE/'citations.tsv'):
     if citation_key(row) not in excluded_rows:
         edges.add((node(row['citing_note']),node(row['target']),0))
-payload = json.dumps([nodes,sorted(edges)],ensure_ascii=False,separators=(',',':')).encode()
+payload = serialize_graph(nodes, edges)
 encoded = base64.b64encode(gzip.compress(payload,mtime=0)).decode()
 template = (PAGE/'explorer.template').read_text()
 (PAGE/'explorer.html').write_text(template.replace('__DATA__',encoded))

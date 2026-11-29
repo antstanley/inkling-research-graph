@@ -11,11 +11,39 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr
 <main><section><h2>Referenced by →</h2><div id="incoming"></div></section><section id="focus"><small>Selected document</small><h2 id="title"></h2><p id="detail"></p><p id="links"></p></section><section><h2>→ References</h2><div id="outgoing"></div></section></main>
 <script type="module">
 const el = id => document.getElementById(id);
+function decodeGraph(buffer) {
+ const labelLength = new DataView(buffer).getUint32(0, true);
+ const labelBytes = new Uint8Array(buffer, 4, labelLength);
+ const nodes = JSON.parse(new TextDecoder().decode(labelBytes));
+ const encoded = new Uint8Array(buffer, 4 + labelLength);
+ const incoming = nodes.map(() => []), outgoing = nodes.map(() => []);
+ let offset = 0, source = 0, target = 0, edgeCount = 0;
+ function readUnsigned() {
+   let value = 0;
+   for (let place = 1; offset < encoded.length && Number.isSafeInteger(place); place *= 128) {
+     const byte = encoded[offset++];
+     value += (byte & 127) * place;
+     if (byte < 128 && Number.isSafeInteger(value)) return value;
+   }
+   throw new Error('Invalid citation number');
+ }
+ while (offset < encoded.length) {
+   const sourceDelta = readUnsigned();
+   const targetAndKind = readUnsigned();
+   source += sourceDelta;
+   if (sourceDelta) target = 0;
+   target += Math.floor(targetAndKind / 2);
+   const kind = targetAndKind % 2;
+   outgoing[source].push([target, kind]);
+   incoming[target].push([source, kind]);
+   edgeCount++;
+ }
+ return {nodes, incoming, outgoing, edgeCount};
+}
 try {
  const bytes=Uint8Array.from(atob('__DATA__'),c=>c.charCodeAt(0));
- const [nodes,edges]=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
- const incoming=nodes.map(()=>[]), outgoing=nodes.map(()=>[]);
- for(const [s,t,k] of edges){outgoing[s].push([t,k]);incoming[t].push([s,k]);}
+ const payload=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const {nodes,incoming,outgoing,edgeCount}=decodeGraph(payload);
  const labels=nodes.map(([key,title])=>(title+' '+key).toLowerCase());
  let selected=nodes.findIndex(([key])=>key==='notes/article/inkling-ikv.md');
  function button(title,action){const b=document.createElement('button');b.textContent=title;b.onclick=action;return b;}
@@ -34,6 +62,6 @@ try {
  addEventListener('hashchange',navigate);el('filter').onchange=()=>show(selected);
  el('query').oninput=()=>{const s=el('query').value.trim().toLowerCase();const ul=el('results');ul.replaceChildren();if(!s)return;
    for(let i=0;i<nodes.length&&ul.children.length<15;i++)if(labels[i].includes(s)){const li=document.createElement('li');li.append(button(nodes[i][1],()=>choose(i)));ul.append(li);}};
- el('status').textContent=nodes.length.toLocaleString()+' nodes · '+edges.length.toLocaleString()+' directed records. Select a neighbor to follow its references.';navigate();
+ el('status').textContent=nodes.length.toLocaleString()+' nodes · '+edgeCount.toLocaleString()+' directed records. Select a neighbor to follow its references.';navigate();
 } catch(e) {el('status').textContent='The graph could not be loaded. Open this file in a browser with gzip DecompressionStream support.';}
 </script></html>
