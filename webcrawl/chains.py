@@ -18,8 +18,8 @@ ATTEMPTS = ROOT / "webcrawl/extracted/depth-first-attempts.tsv"
 FIELDS = ("chain", "position", "url", "known_shortest_depth", "referrer", "locator", "anchor", "review_note")
 SEED_CHAIN = (
     ("https://github.com/Eriskii/erisinky", "", "", "notes/github/erisinky.md"),
-    ("https://github.com/Eriskii/inkling-ikv", "The Inference Paradigm", "inkling-ikv", "notes/github/inkling-ikv.md"),
-    ("https://eriskii.net/research/inkling-ikv", "inkling-ikv", "Pre-Processed KV Cartridges & Sparse Paging", "notes/article/inkling-ikv.md"),
+    ("https://github.com/Eriskii/inkling-ikv", "The Inference Paradigm: Two Independent Levers", "inkling-ikv", "notes/github/inkling-ikv.md"),
+    ("https://eriskii.net/research/inkling-ikv", "inkling-ikv", "Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )", "notes/article/inkling-ikv.md"),
     ("https://arxiv.org/abs/2604.03143", "how-did-we-get-here", "TokenDance", "notes/papers/tokendance.md"),
     ("https://github.com/openclaw/openclaw", "https://arxiv.org/html/2604.03143v1#bib.bib24", "OpenClaw contributors (2026)", "notes/web/openclaw.md"),
 )

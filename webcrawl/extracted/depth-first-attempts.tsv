@@ -1,7 +1,7 @@
 chain	position	url	known_shortest_depth	referrer	locator	anchor	review_note
 technical	0	https://github.com/Eriskii/erisinky	0				notes/github/erisinky.md
-technical	1	https://github.com/Eriskii/inkling-ikv	1	https://github.com/Eriskii/erisinky	The Inference Paradigm	inkling-ikv	notes/github/inkling-ikv.md
-technical	2	https://eriskii.net/research/inkling-ikv	0	https://github.com/Eriskii/inkling-ikv	inkling-ikv	Pre-Processed KV Cartridges & Sparse Paging	notes/article/inkling-ikv.md
+technical	1	https://github.com/Eriskii/inkling-ikv	1	https://github.com/Eriskii/erisinky	The Inference Paradigm: Two Independent Levers	inkling-ikv	notes/github/inkling-ikv.md
+technical	2	https://eriskii.net/research/inkling-ikv	0	https://github.com/Eriskii/inkling-ikv	inkling-ikv	Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	notes/article/inkling-ikv.md
 technical	3	https://arxiv.org/abs/2604.03143	1	https://eriskii.net/research/inkling-ikv	how-did-we-get-here	TokenDance	notes/papers/tokendance.md
 technical	4	https://github.com/openclaw/openclaw	2	https://arxiv.org/abs/2604.03143	https://arxiv.org/html/2604.03143v1#bib.bib24	OpenClaw contributors (2026)	notes/web/openclaw.md
 technical	5	https://docs.openclaw.ai/	3	https://github.com/openclaw/openclaw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	Docs	notes/web/sol/source-8b958b195f0c5a10.md

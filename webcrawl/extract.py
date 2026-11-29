@@ -99,7 +99,9 @@ def pending_urls(db, count, focus, spread_hosts):
         "SELECT host FROM host_cooldowns WHERE retry_at>?", (now,)
     )}
     chosen = []
+    spares = []
     hosts = set()
+    spare_hosts = set()
     shallowest = None
     for url, depth in db.execute("""
         SELECT url, depth FROM documents WHERE status IN ('pending', 'retry')
@@ -110,12 +112,17 @@ def pending_urls(db, count, focus, spread_hosts):
         if focus and url not in focus:
             continue
         host = crawl_host(urlsplit(url).hostname)
-        if host in cooling or (spread_hosts and host in hosts):
+        if host in cooling:
+            continue
+        if spread_hosts and host in hosts:
+            if host != "wikimedia.org" and host not in spare_hosts:
+                spares.append(url)
+                spare_hosts.add(host)
             continue
         chosen.append(url)
         shallowest = depth
         hosts.add(host)
-    return chosen
+    return (chosen + spares)[:count]
 
 
 def enqueue(db, url, depth):

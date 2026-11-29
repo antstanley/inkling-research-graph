@@ -1,4 +1,8 @@
 source	target_host	anchor	locator	reason
+http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com		825 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com	Jim Stewart	825 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net		61 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net	L2Gx	61 Comments	URL credentials
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	H2	مراجع	interactive or sharing action
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	Prentice Hall	مراجع	interactive or sharing action
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	ZDNet	مراجع	interactive or sharing action
@@ -33,7 +37,17 @@ https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%
 https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	ar.wikipedia.org	النديبيلية الشمالية	جدول_أيزو_639_الجزئي	interactive or sharing action
 https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	ar.wikipedia.org	خط سميك	جدول_أيزو_639_الجزئي	interactive or sharing action
 https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	ar.wikipedia.org	لغة ذات لهجات متعددة	جدول_أيزو_639_الجزئي	interactive or sharing action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
 https://arcraiders.com/	discord.com	Discord		account or consent action
+https://aws.amazon.com/bedrock	signin.aws.amazon.com	Get started for free	Try AWS AI for Free	account or consent action
+https://aws.amazon.com/bedrock	signin.aws.amazon.com	Get started with Amazon Bedrock	Amazon Bedrock	account or consent action
+https://aws.amazon.com/bedrock/pricing	signin.aws.amazon.com	Get started for free	Amazon Bedrock pricing	account or consent action
+https://aws.amazon.com/s3/pricing	signin.aws.amazon.com	Sign up	Amazon S3	account or consent action
 https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	bn.wikipedia.org	6	firstHeading	interactive or sharing action
 https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	bn.wikipedia.org	Interlingue	firstHeading	interactive or sharing action
 https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	bn.wikipedia.org	অক্সিডেন্টাল	firstHeading	interactive or sharing action
@@ -215,6 +229,10 @@ https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	s
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	ťwiština	firstHeading	interactive or sharing action
 https://dawn.googlesource.com/dawn	accounts.google.com	Sign in		account or authentication service
 https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	accounts.google.com	Sign in		account or authentication service
+https://developer.nvidia.com/nccl	discord.com		Submit a Bug, RFE, or Question	account or consent action
+https://developer.nvidia.com/nccl	discord.com		iuxh6x-2	account or consent action
+https://developer.nvidia.com/nccl	github.com		More Resources	account or consent action
+https://developer.nvidia.com/nccl	github.com		Submit a Bug, RFE, or Question	account or consent action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	See also	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	en.cppreference.com	View source		interactive or sharing action
@@ -290,6 +308,7 @@ https://en.wikipedia.org/wiki/Belarusian_language	en.wikipedia.org	Union of Bela
 https://en.wikipedia.org/wiki/Belarusian_language	en.wikipedia.org	Yazep Lyosik	Soviet_Belarus	interactive or sharing action
 https://en.wikipedia.org/wiki/Belarusian_language	en.wikipedia.org	[ update ]	Discrimination_against_Belarusian_speakers	interactive or sharing action
 https://en.wikipedia.org/wiki/Belarusian_language	en.wikipedia.org	[ update ]	Examples_of_Belarusian-language_media	interactive or sharing action
+https://en.wikipedia.org/wiki/Belarusian_language	en.wikipedia.org	[ update ]	[redacted]	interactive or sharing action
 https://en.wikipedia.org/wiki/Big-endian	en.wikipedia.org	C-Sky	Bi-endianness	interactive or sharing action
 https://en.wikipedia.org/wiki/Bosnian_language	en.wikipedia.org	Josip Silić	Controversy_and_recognition	interactive or sharing action
 https://en.wikipedia.org/wiki/Bosnian_language	en.wikipedia.org	Zvonko Kovač	Controversy_and_recognition	interactive or sharing action
@@ -305,6 +324,7 @@ https://en.wikipedia.org/wiki/Btrfs	en.wikipedia.org	[ update ]	Encryption	inter
 https://en.wikipedia.org/wiki/Btrfs	en.wikipedia.org	[ update ]	File_system_tree	interactive or sharing action
 https://en.wikipedia.org/wiki/Bulgarian_language	en.wikipedia.org	improve it	Other_features	interactive or sharing action
 https://en.wikipedia.org/wiki/Burmese_language	en.wikipedia.org	Myanmar Unicode and NLP Research Center	Computer_fonts_and_standard_keyboard_layout	interactive or sharing action
+https://en.wikipedia.org/wiki/Burmese_language	en.wikipedia.org	Myanmar Unicode and NLP Research Center	[redacted]	interactive or sharing action
 https://en.wikipedia.org/wiki/Catalan_language	en.wikipedia.org	Consorci per a la Normalització Lingüística	Present_day	interactive or sharing action
 https://en.wikipedia.org/wiki/Catalan_language	en.wikipedia.org	Greuges de Guitard Isarn	Middle_Ages	interactive or sharing action
 https://en.wikipedia.org/wiki/Catalan_language	en.wikipedia.org	Institut Aragonès del Català	Standards	interactive or sharing action
@@ -346,6 +366,7 @@ https://en.wikipedia.org/wiki/Czech_language	en.wikipedia.org	Bohemian	firstHead
 https://en.wikipedia.org/wiki/Czech_language	en.wikipedia.org	Neustupný, J.V.	Notes	interactive or sharing action
 https://en.wikipedia.org/wiki/Czech_language	en.wikipedia.org	Nichols, Joanna	Notes	interactive or sharing action
 https://en.wikipedia.org/wiki/Czech_language	en.wikipedia.org	[ update ]	Czech_language_being_used_in_foreign_areas	interactive or sharing action
+https://en.wikipedia.org/wiki/Czech_language	en.wikipedia.org	[ update ]	[redacted]	interactive or sharing action
 https://en.wikipedia.org/wiki/Danish_language	en.wikipedia.org	Laurids Olufsen Kock	Early_Modern	interactive or sharing action
 https://en.wikipedia.org/wiki/Data_Distribution_Service	en.wikipedia.org	improve it	firstHeading	interactive or sharing action
 https://en.wikipedia.org/wiki/Data_Distribution_Service	en.wikipedia.org	improve this article	firstHeading	interactive or sharing action
@@ -734,6 +755,30 @@ https://en.wikipedia.org/wiki/Valencian_language	en.wikipedia.org	Obres e trobes
 https://en.wikipedia.org/wiki/Valencian_language	en.wikipedia.org	metropolitan area	Notes	interactive or sharing action
 https://en.wikipedia.org/wiki/Valencian_language	en.wikipedia.org	periphrastic past	Morphology	interactive or sharing action
 https://en.wikipedia.org/wiki/Venda_language	en.wikipedia.org	improve this section	Luṱhofunḓeraru_lwa_Mibvumo	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	Chen Fu	Old_Vietnamese	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	Forbes	Classification	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	culture freeze	Modern_era	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	improve it	Language_variation	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	improve this article	Computer_support	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	improve this article	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Vietnamese_language	en.wikipedia.org	xí ngầu	Modern_Chinese_influence	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	Hermann Philipps	Modern-day_use_and_resurgence	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	Jakob Sprenger	Modern-day_use_and_resurgence	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	Johann Krüger	Modern-day_use_and_resurgence	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	Johann Schmidt	Modern-day_use_and_resurgence	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	Reglas y consejos sobre investigación científica	References	interactive or sharing action
+https://en.wikipedia.org/wiki/Volapük	en.wikipedia.org	𝑙	Special_consonantal_letters	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	Al Botroûle	Literature	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	Bohan	Other_regional_languages	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	José Schoovaerts	Literature	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	Li Rantoele	Literature	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	Rifondou walon	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Walloon_language	en.wikipedia.org	William Dunker	Literature	interactive or sharing action
+https://en.wikipedia.org/wiki/Welsh_language	en.wikipedia.org	Antiquae linguae Britannicae	History	interactive or sharing action
+https://en.wikipedia.org/wiki/West_Flemish	en.wikipedia.org	editing the article	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Western_Armenian	en.wikipedia.org	Istanbul Armenian dialect	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Western_Armenian	en.wikipedia.org	Shushan Karapetian	[redacted]	interactive or sharing action
+https://en.wikipedia.org/wiki/Windows_Registry	en.wikipedia.org	RegDelNull	Security	interactive or sharing action
 https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Abkhazian	firstHeading	interactive or sharing action
 https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Afrikaans	firstHeading	interactive or sharing action
 https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Albanian	firstHeading	interactive or sharing action
@@ -828,8 +873,19 @@ https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distr
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Threads (Opens in new window) Threads	Share this:	interactive or sharing action
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on WhatsApp (Opens in new window) WhatsApp	Share this:	interactive or sharing action
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+https://explodingtopics.com/blog/list-of-llms	www.semrush.com	Login		account or consent action
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	gcc.gnu.org	Details		interactive or sharing action
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	gcc.gnu.org	[details]		interactive or sharing action
+https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co		js-repo-pjax-container	account or consent action
+https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	AutoGPT — Your team of AI Experts	account or consent action
+https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
+https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial →	AutoGPT Platform	account or consent action
+https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial →	Contributors	account or consent action
+https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co		js-repo-pjax-container	account or consent action
+https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial	AutoGPT — Your team of AI Experts	account or consent action
+https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
+https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial →	AutoGPT Platform	account or consent action
+https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial →	Contributors	account or consent action
 https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
 https://hf.co/blog/inkling2mini	huggingface.co	Upvote 157	Community	account or consent action
 https://hf.co/blog/inkling2mini	huggingface.co	Upvote 157	Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup	account or consent action
@@ -837,6 +893,13 @@ https://hf.co/blog/inkling2mini	huggingface.co	log in	Community	account or conse
 https://hub.docker.com/r/intel/oneapi-basekit	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/r/intel/oneapi-basekit	hub.docker.com	Sign in		account or consent action
 https://huggingface.co/MiniMaxAI/MiniMax-Music3	discord.com		MiniMaxAI / MiniMax-Music3 Like 1.57k Follow MiniMax 12.7k	account or consent action
+https://huggingface.co/Zyphra/ZONOS3-Mini	huggingface.co	Log In	Citation	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-ci-buckets	huggingface.co	Upvote 8	Community	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-ci-buckets	huggingface.co	Upvote 8	How we optimized our workflows and overcame GitHub Actions limitations	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-ci-buckets	huggingface.co	log in	Community	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	huggingface.co	Upvote 239	Community	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	huggingface.co	Upvote 239	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	account or consent action
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	huggingface.co	log in	Community	account or consent action
 https://json-schema.org/	opencollective.com	Your logo here	bronze-sponsors	account, authentication or individualized query parameters
 https://json-schema.org/	opencollective.com	Your logo here	gold-sponsors	account, authentication or individualized query parameters
 https://json-schema.org/	opencollective.com	Your logo here	silver-sponsors	account, authentication or individualized query parameters
@@ -860,10 +923,58 @@ https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker	store.steampowe
 https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker	store.steampowered.com	Sign in		account or consent action
 https://store.steampowered.com/app/1162750/Songs_of_Syx	store.steampowered.com	Sign In	Sign In	account or consent action
 https://store.steampowered.com/app/1162750/Songs_of_Syx	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/1262350/SIGNALIS	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/1262350/SIGNALIS	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/206190/Gunpoint	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/206190/Gunpoint	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/220200/Kerbal_Space_Program	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/220200/Kerbal_Space_Program	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/223830/Xenonauts	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/223830/Xenonauts	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/233450/Prison_Architect	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/233450/Prison_Architect	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/268130/Heat_Signature	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/268130/Heat_Signature	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/323190/Frostpunk	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/323190/Frostpunk	store.steampowered.com	Sign in		account or consent action
+https://store.steampowered.com/app/362620/Software_Inc	store.steampowered.com	Sign In	Sign In	account or consent action
+https://store.steampowered.com/app/362620/Software_Inc	store.steampowered.com	Sign in		account or consent action
 https://tinker.thinkingmachines.ai/	api.workos.com			account or authentication service
 https://tinker.thinkingmachines.ai/	auth.thinkingmachines.ai			account or authentication service
 https://tinker.thinkingmachines.ai/	workos.thinkingmachines.ai			account or authentication service
 https://tinker.thinkingmachines.ai/playground	api.workos.com			account or authentication service
 https://tinker.thinkingmachines.ai/playground	auth.thinkingmachines.ai			account or authentication service
 https://tinker.thinkingmachines.ai/playground	workos.thinkingmachines.ai			account or authentication service
+https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html	vulkan.lunarg.com	Signin		account or consent action
+https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html	vulkan.lunarg.com	Signup		account or consent action
+https://vulkan.lunarg.com/doc/sdk/latest/mac/getting_started.html	vulkan.lunarg.com	Signin		account or consent action
+https://vulkan.lunarg.com/doc/sdk/latest/mac/getting_started.html	vulkan.lunarg.com	Signup		account or consent action
+https://vulkan.lunarg.com/sdk/home	vulkan.lunarg.com	Signin		account or consent action
+https://vulkan.lunarg.com/sdk/home	vulkan.lunarg.com	Signup		account or consent action
+https://workspace.google.com/solutions/ai	workspace.google.com	Get started	AI tools for a better way to work	account or consent action
+https://workspace.google.com/solutions/ai	workspace.google.com	Get started	Try Workspace at no cost for 14 days	account or consent action
+https://workspace.google.com/solutions/ai	workspace.google.com	Start a trial	$12.60	account or consent action
+https://workspace.google.com/solutions/ai	workspace.google.com	try it now	Want to learn more?	account or consent action
+https://www.appveyor.com/	ci.appveyor.com	Create your FREE account now	Build, test, deploy your apps faster, on any platform.	account or consent action
+https://www.appveyor.com/	ci.appveyor.com	Create your free account now	AppVeyor features	account or consent action
+https://www.barnesandnoble.com/w/diaspora-greg-egan/1103660671?ean=2940154009611	www.barnesandnoble.com	Add Item to wish list		account or consent action
+https://www.bing.com/chat	copilot.com		Sign into Copilot	account or consent action
+https://www.bing.com/chat	copilot.com	Sign in	Sign into Copilot	account or consent action
+https://www.codacy.com/	www.codacy.com	Start free	Code Quality & Security for ‍ AI-Assisted Engineering	account or consent action
+https://www.codacy.com/	www.codacy.com	Start free	Code health at scale	account or consent action
+https://www.cursor.com/	cursor.com	Get started →	Cursor is your coding agent for building ambitious software.	account or consent action
+https://www.cursor.com/	cursor.com	Get started →	Try Cursor now.	account or consent action
+https://www.doi.org/the-identifier/what-is-a-doi	doi.org	here	RESOLUTIONS TO DATE PER COUNTRY	account, authentication or individualized query parameters
+https://www.factorio.com/	discord.com		Community	account or consent action
+https://www.factorio.com/	www.factorio.com	Log in		account or consent action
+https://www.factorio.com/	www.factorio.com	Sign up		account or consent action
+https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	Deploy models . Run inference . Scale automatically.	account, authentication or individualized query parameters
+https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	One cloud for | compute, inference, compute, inference, and agents. and agents.	account, authentication or individualized query parameters
+https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	Start serverless . Scale for success	account, authentication or individualized query parameters
+https://www.nealstephenson.com/	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
+https://www.nealstephenson.com/acknowledgments.html	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
 https://www.nealstephenson.com/anathem.html	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
+https://www.runpod.io/blog/agents-are-becoming-a-runtime	console.runpod.io	Get started	Agents are becoming a runtime. Here's what that costs.	account or consent action
+https://www.smashwords.com/books/view/702760	www.smashwords.com	Join		account or consent action
+https://www.smashwords.com/books/view/702760	www.smashwords.com	Sign Up		account or consent action
+https://www.smashwords.com/books/view/702760	www.smashwords.com	Where are my ebooks?	FOR FASTER ANSWERS, CHECK THESE LINKS BEFORE YOU EMAIL US:	account or consent action
