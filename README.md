@@ -12,6 +12,8 @@ At 10.49 million tokens the engine ranked the page containing the target first a
 
 ## Explore the graph
 
+The [offline graph explorer](graph/explorer.html) lets you search for a document and follow its incoming or outgoing references. Download the HTML file from GitHub and open it locally. The filter switches between source-document relationships and the OpenAlex citation index.
+
 ![Directed relationships among summarized documents](graph/overview.svg)
 
 - The [citation table](graph/citations.tsv) records the citing document, target, source locator and relationship. Follow the locator to check a citation against the original.
