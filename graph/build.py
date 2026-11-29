@@ -99,13 +99,12 @@ with (graph/'quantization-citations.tsv').open() as data:
             'citation' if target else 'unresolved citation')
 
 expanded = ROOT/'notes/expanded/citations.tsv'
-if expanded.exists():
-    with expanded.open() as data:
-        for row in csv.DictReader(data, delimiter='\t'):
-            target = row['target']
-            add('notes/expanded/' + row['citing_work'] + '.md',
-                target or row['bibliography_entry'], row['source_anchor'],
-                'citation' if target else 'unresolved citation')
+if expanded.is_file() or manifest_path(expanded).is_file():
+    for row in citation_rows(expanded):
+        target = row['target']
+        add('notes/expanded/' + row['citing_work'] + '.md',
+            target or row['bibliography_entry'], row['source_anchor'],
+            'citation' if target else 'unresolved citation')
 
 web = ROOT/'webcrawl/edges.tsv'
 if web.exists():
