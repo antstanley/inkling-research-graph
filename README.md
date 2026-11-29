@@ -18,7 +18,7 @@ The [offline graph explorer](graph/explorer.html) lets you search for a document
 
 - The [citation table](graph/citations.tsv) records the citing document, target, source locator and relationship. Follow the locator to check a citation against the original.
 - The [paper bibliographies](notes/papers/frontier.md) include works awaiting resolution. Some papers reference the same work, so edge counts exceed unique-document counts.
-- [Crossref title matches](graph/title-matches.tsv) suggest identifiers for citations printed without a URL. They match titles after normalizing punctuation and case. Author lists and publication versions still require verification.
+- [Crossref title matches](graph/title-matches.tsv) suggest identifiers for citations printed without a URL. They match titles after normalizing punctuation and case. The [corroborated matches](graph/resolved-citations.tsv) also match the cited year, first author and at least one coauthor for multi-author works. The table retains the original bibliography locator so readers can check the edition.
 - The [academic queue](crawl/README.md) supplements the authors' bibliographies with OpenAlex metadata. The [web queue](webcrawl/queue.tsv) tracks other document URLs and their review status.
 
 The two starting documents have depth 0. The requested traversal limit is 32. Discovery and reading are in progress. A record in a queue can precede source review and an individual summary. Worker-generated notes record the scope of the read and link each finding to a paragraph or PDF page.

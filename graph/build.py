@@ -16,9 +16,11 @@ for path in sorted((ROOT / 'notes').rglob('*.md')):
         notes[str(path.relative_to(ROOT))] = title[1].strip('"')
 
 def resource_key(url):
-    match = re.match(r'https?://arxiv.org/(abs|html|pdf)/(\d{4}\.\d{4,5})', url)
+    match = re.match(r'https?://arxiv\.org/(abs|html|pdf)/(\d{4}\.\d{4,5})', url)
     if match:
         return 'arxiv:' + match[2]
+    if url.lower().startswith('https://doi.org/'):
+        return url.lower().rstrip('/')
     github = re.fullmatch(r'https://github.com/([^/]+/[^/]+)/(?:tree/[0-9a-f]{40}|blob/[0-9a-f]{40}/README.md)', url)
     return 'https://github.com/' + github[1] if github else url.rstrip('/')
 
@@ -28,8 +30,17 @@ for path in notes:
     if match:
         resources[resource_key(match[1].strip('"'))] = path
 
+resolved = {}
+lookup = graph/'resolved-citations.tsv'
+if lookup.exists():
+    with lookup.open() as data:
+        resolved = {row['source_locator']:row['doi'] for row in csv.DictReader(data, delimiter='\t')}
+
 edges = []
 def add(source, target, evidence, label):
+    if label == 'unresolved citation' and evidence in resolved:
+        target = resolved[evidence]
+        label = 'citation matched by title, authors and year'
     edges.append((source, resources.get(resource_key(target),target), evidence, label))
 
 article = 'notes/article/inkling-ikv.md'
@@ -102,7 +113,8 @@ if extracted.exists():
     with extracted.open() as data:
         for row in csv.DictReader(data, delimiter='\t'):
             source = resources.get(resource_key(row['source']), row['source'])
-            add(source, row['target'], row['source'], 'document hyperlink')
+            if row['kind'] in {'web', 'academic'}:
+                add(source, row['target'], row['source'], 'document hyperlink')
 
 with (graph/'citations.tsv').open('w') as out:
     writer = csv.writer(out, delimiter='\t', lineterminator='\n')
@@ -141,6 +153,7 @@ for folder, heading in [('article','Research article'),('github','Repository doc
     index += ['## '+heading,'']
     for path,title in notes.items():
         if path.startswith('notes/'+folder+'/'):
-            index.append(f'- [{title}]({path})')
+            label = re.sub(r'([\\\[\]])', r'\\\1', title)
+            index.append(f'- [{label}]({path})')
     index.append('')
 (ROOT/'index.md').write_text('\n'.join(index))
