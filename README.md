@@ -12,7 +12,7 @@ At 10.49 million tokens the engine ranked the page containing the target first a
 
 ## Explore the graph
 
-The [offline graph explorer](graph/explorer.html) lets you search for a document and follow its incoming or outgoing references. Download the HTML file from GitHub and open it locally. The filter switches between source-document relationships and the OpenAlex citation index.
+Download [explorer.html](graph/explorer.html) and [explorer-data.gz](graph/explorer-data.gz). Open the HTML file and choose `explorer-data.gz`. A local web server can load the data beside the HTML automatically. Search for a document and follow its incoming or outgoing references. The filter switches between source-document relationships and the OpenAlex citation index.
 
 ![Directed relationships among summarized documents](graph/overview.svg)
 
