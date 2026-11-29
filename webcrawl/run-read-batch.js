@@ -20,41 +20,44 @@
     return JSON.parse(result.output);
   }));
   const jobs = fetched.filter((result) => result.status === "fulfilled").map((result) => result.value);
-  const captures = await Promise.allSettled(jobs.map(async ({directory, command}) => {
-    let result = await tools.exec_command({cmd: command, yield_time_ms: 1000, max_output_tokens: 4500});
+  const setOutput = "from pathlib import Path; import sys; Path(sys.argv[1]).write_text(sys.argv[2])";
+  const collect = async (directory, stdout) => {
+    const lines = stdout.split("\n").filter((line) => line.startsWith("{")).join("\n");
+    const written = await runCommand(["python3", "-c", setOutput, directory + "/output.jsonl", lines]);
+    if (written.exit_code !== 0) {
+      return {status: "output unavailable", directory};
+    }
+    const collected = await runCommand([...reader, "--collect", directory]);
+    return {
+      status: collected.output.startsWith("Partial review:") ? "partial review"
+        : collected.exit_code === 0 && collected.output.startsWith("notes/web/sol/") ? "reviewed" : "invalid response",
+      output: collected.output.trim(),
+    };
+  };
+  let collecting = Promise.resolve();
+  const outcomes = await Promise.allSettled(jobs.map(async ({directory, command}) => {
+    const deadline = Date.now() + 180_000;
+    let result = await tools.exec_command({
+      cmd: command, tty: true, yield_time_ms: 1000, max_output_tokens: 4500,
+    });
     let stdout = result.output;
     while (result.session_id) {
+      if (Date.now() > deadline) {
+        await tools.write_stdin({session_id: result.session_id, chars: "\u0003", max_output_tokens: 100});
+        return {status: "Sol timed out", directory};
+      }
       result = await tools.write_stdin({
         session_id: result.session_id, chars: "", yield_time_ms: 1000, max_output_tokens: 4500,
       });
       stdout += result.output;
     }
-    return {directory, stdout, exitCode: result.exit_code};
+    if (result.exit_code !== 0) {
+      return {status: "Sol unavailable", directory};
+    }
+    // Commit completed responses while slower jobs in this batch are still running.
+    const saved = collecting.then(() => collect(directory, stdout));
+    collecting = saved.catch(() => {});
+    return saved;
   }));
-  const setOutput = "from pathlib import Path; import sys; Path(sys.argv[1]).write_text(sys.argv[2])";
-  const outcomes = [];
-  for (const capture of captures) {
-    if (capture.status === "rejected") {
-      outcomes.push({status: "transport error"});
-      continue;
-    }
-    const {directory, stdout, exitCode} = capture.value;
-    if (exitCode !== 0) {
-      outcomes.push({status: "Sol unavailable", directory});
-      continue;
-    }
-    const lines = stdout.split("\n").filter((line) => line.startsWith("{")).join("\n");
-    const written = await runCommand(["python3", "-c", setOutput, directory + "/output.jsonl", lines]);
-    if (written.exit_code !== 0) {
-      outcomes.push({status: "output unavailable", directory});
-      continue;
-    }
-    const collected = await runCommand([...reader, "--collect", directory]);
-    outcomes.push({
-      status: collected.output.startsWith("Partial review:") ? "partial review"
-        : collected.exit_code === 0 && collected.output.startsWith("notes/web/sol/") ? "reviewed" : "invalid response",
-      output: collected.output.trim(),
-    });
-  }
-  return outcomes;
+  return outcomes.map((item) => item.status === "fulfilled" ? item.value : {status: "transport error"});
 })

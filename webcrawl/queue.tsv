@@ -501,6 +501,7 @@ https://huggingface.co/docs/transformers/perplexity	3	summarized	notes/web/hf-pe
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-weights.md	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx | https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini | https://thinkingmachines.ai/model-card/inkling-2-mini
 https://huggingface.co/transformers/v4.3.0/model_doc/rag.html	3	summarized	notes/web/hf-rag.md	notes/papers/cachegen.md
 https://indatalabs.com/blog/large-language-model-apps	2	summarized	notes/web/sol/source-0a92c1ca8c3f6313.md	notes/papers/cacheblend.md | notes/papers/cachegen.md
+https://json.nlohmann.me/api/basic_json/accept	3	summarized	notes/web/sol/source-729ca163f3d613b9.md	
 https://kimi.moonshot.cn/	3	pending		notes/papers/mooncake.md
 https://komo.ai/	3	pending		notes/papers/sarathi-serve.md
 https://kubernetes.io/docs/home	3	summarized	notes/web/kubernetes-docs.md	notes/papers/autellix.md

@@ -1088,6 +1088,8 @@ https://huggingface.co/collections/thinkingmachines/inkling-2	huggingface.co	Upv
 https://huggingface.co/collections/thinkingmachines/inkling-2	huggingface.co	Upvote 29	thinkingmachines/Inkling-2-Small-MXFP8	account or consent action
 https://huggingface.co/datasets/datacurve/deep-swe	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this dataset	account or consent action
 https://huggingface.co/datasets/datacurve/deep-swe?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=deep_swe	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this dataset	account or consent action
+https://huggingface.co/kyutai/pocket-tts	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this model	account or consent action
+https://huggingface.co/n4ze3m/tiny-voca	huggingface.co	Log In	Acknowledgements	account or consent action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan a Kaukasio	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan nga Azeri	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Afar	[redacted]	interactive or sharing action
@@ -1235,25 +1237,785 @@ https://is.wikipedia.org/wiki/Listi_yfir_tungum%C3%A1lak%C3%B3%C3%B0a_%C3%AD_ISO
 https://is.wikipedia.org/wiki/Listi_yfir_tungum%C3%A1lak%C3%B3%C3%B0a_%C3%AD_ISO_639-1	is.wikipedia.org	Venda	firstHeading	interactive or sharing action
 https://it.wikipedia.org/wiki/Universally_unique_identifier	it.wikipedia.org	Contribuisci	firstHeading	interactive or sharing action
 https://it.wikipedia.org/wiki/Universally_unique_identifier	it.wikipedia.org	questa pagina di discussione	firstHeading	interactive or sharing action
+https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	ja.wikipedia.org	ISO 639-6	firstHeading	interactive or sharing action
+https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	ja.wikipedia.org	ルイ・ド・ボーフロン	firstHeading	interactive or sharing action
+https://ja.wikipedia.org/wiki/UUID	ja.wikipedia.org	util-linux	注釈	interactive or sharing action
 https://json-schema.org/	opencollective.com	Your logo here	bronze-sponsors	account, authentication or individualized query parameters
 https://json-schema.org/	opencollective.com	Your logo here	gold-sponsors	account, authentication or individualized query parameters
 https://json-schema.org/	opencollective.com	Your logo here	silver-sponsors	account, authentication or individualized query parameters
+https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	Prentice Hall	각주	interactive or sharing action
+https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	도메인/OS	역사	interactive or sharing action
+https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	아폴로 네트워크 컴퓨팅 시스템	역사	interactive or sharing action
+https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	표준 형식	정의	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	11	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	16	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	19	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	2	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	28	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	3	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	36	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	4	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	43	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	5	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	6	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	7	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	9	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	대언어	설명	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	은동가어	목록	interactive or sharing action
+https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	판티어	목록	interactive or sharing action
 https://komo.ai/	komo.ai	Sign in		account or consent action
+https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ISO 639	firstHeading	interactive or sharing action
+https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ແມ່ແບບ:Footer ISO 639	ອ່ານເພີ່ມເຕີມ	interactive or sharing action
+https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ແມ່ແບບ:Link FL	ຂໍ້ມູນພາຍນອກ	interactive or sharing action
+https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ແມ່ແບບ:Merge to	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	10	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	13	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	16	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	2	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	3	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	30	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	4	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	44	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	5	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	6	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	7	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	9	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ISO 639-2	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Ji kalba	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Kvanjama kalba	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Ndongų kalba	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Reo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Tvi kalba	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	Twi	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	aar	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	abk	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	afr	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	aka	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	amh	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	arb	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ava	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ave	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	aym	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bak	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bam	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	baq	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bis	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bod	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bre	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bul	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	bur	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	cat	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ces	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	cha	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	che	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	chi	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	chv	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	cos	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	cre	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	dan	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	div	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	dut	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	dzo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ell	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	eng	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	epo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	eus	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ewe	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	fao	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	fas	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	fij	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	fre	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	fry	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ful	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ger	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	gla	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	gle	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	glg	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	glv	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	gre	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	grn	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	guj	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hat	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hau	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hbs	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	heb	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	her	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hin	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hmo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hun	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	hye	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ibo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ice	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	iii	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	iku	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ile	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ina	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ipk	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	jav	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kal	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kan	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kas	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kat	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kau	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kik	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kin	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kom	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kon	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kua	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	kur	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lat	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lav	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lim	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lin	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lit	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ltz	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lub	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	lug	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mah	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mal	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	may	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mlg	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mly	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mon	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mri	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	msa	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	mya	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nau	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nav	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nbl	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nde	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ndo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nep	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nno	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nob	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nor	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	nya	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	oci	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	oji	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ori	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	orm	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	oss	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	per	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	pli	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	pol	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	por	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	pus	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	que	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	roh	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ron	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	rum	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	run	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	rus	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sag	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	san	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sh	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sin	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	slk	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	slo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sme	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	smo	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sna	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	snd	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	som	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sot	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	sqi	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	srd	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	srp	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ssw	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	swa	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	swe	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tah	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tam	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tat	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tel	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tgk	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tgl	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tha	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tib	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tir	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ton	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tsn	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tso	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tuk	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	tur	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	twi	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	uig	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ukr	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	urd	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	uzb	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	ven	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	vie	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	vol	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	wel	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	wln	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	wol	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	xho	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	yid	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	yor	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	zha	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	zho	firstHeading	interactive or sharing action
+https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	lt.wikipedia.org	zul	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Džuanu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Gandu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Hereru valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	ISO 639-2 kodu saraksts	Skatīt_arī	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	ISO 639-3 kodu saraksts	Skatīt_arī	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Kanuru valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Kikuju valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Kvaņamu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Lubakatanga	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Ndongu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Odžibvu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Sangu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Sičuaņas ji valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Tvī valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	Ziemeļndebelu valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	gekoju valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	ji valoda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	kiluba	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	kvaņama	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	luganda	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	magahī	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	ošikvaņama	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	ošivambo	firstHeading	interactive or sharing action
+https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	lv.wikipedia.org	sango	firstHeading	interactive or sharing action
+https://meta.wikimedia.org/wiki/Template:List%20of%20language%20names%20ordered%20by%20code	meta.wikimedia.org	edit list	[redacted]	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	10	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	13	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	16	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	2	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	3	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	4	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	44	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	5	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	6	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	7	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	9	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	Цвана	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	анишинабе	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	бамбара	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	бислама	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	бихари	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	бокмел	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	боџпурски	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	волоф	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	гикују	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	игбо	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	идо	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	инапиак	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	интерлингва	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	интерлингве	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	инуктитут	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	канури	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	квањама	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	кри	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	лимбургшки	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	лингала	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	луганда	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	магадски	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	малагаси	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	маратски	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	мајтилски	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	ндонга	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	нинорск	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	орија	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	пали	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	панџаби	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	санго	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	северен ндабеле	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	синхала	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	тви	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	телушки	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	фула	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	хаитски	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	хереро	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	чилуба	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	ји	firstHeading	interactive or sharing action
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	mk.wikipedia.org	јужен ндабеле	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	10	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	13	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	16	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	2	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	3	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	30	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	4	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	44	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	5	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	6	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	7	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	9	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Algonquia	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Aymara	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Akan	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Anishinaabe	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Arab Baku	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Avaric	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Avestan	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Bihari	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Bokmål Norway	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Bosnià	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Català	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Danès	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Dhivehi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Frisia Barat	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Gallec	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Gikuyu	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Inupiaq	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kalaallisut	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kanuri	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kashmiri	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Komi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kongo	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kreol Haiti	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Kurdish	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Limburgish	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Lingala	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Luganda	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Manx	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Marshall	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Ndebele Selatan	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Ndebele Utara	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Nynorsk Norway	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Occità	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Oriya	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Oromo	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Ossetic	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Polonès	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Pāli	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Sami	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Sardinia	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Shona	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Slavia Gereja Kuno	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Somalia	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Sotho	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Suec	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Tahiti	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Tongan	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Tshiluba	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Tsonga	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Tswana	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Twi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Venda	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Walloon	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Welsh	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Yi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Yoruba	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bahasa Zhuang	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Bulgaria Kuno	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Dené-Yenisei	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Fanti	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	International Auxiliary Language Association	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Japonic	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Kaukasus Barat Laut	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Kaukasus Selatan	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Kaukasus Timur Laut	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Koreanic	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Magahi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Maithili	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Makrobahasa	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Mongol	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Occidental	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Quechua	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Senarai kod ISO 639	Lihat_juga	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Tupi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	Twi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	bahasa Yi	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	leksikostatistik	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	makrobahasa ISO 639	firstHeading	interactive or sharing action
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	tulisan tebal	firstHeading	interactive or sharing action
 https://ndif.us/	login.ndif.us	login.ndif.us	Sign Up for Access	account or authentication service
 https://ndif.us/	nnsight.net	Join Discord ↗	Join the Conversation	account or consent action
 https://news.ycombinator.com/item?id=3912149	news.ycombinator.com	login		account or consent action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Adangme	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Akoli	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Angika	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Arapaho	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Bamileke	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Bandatalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Basa	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Bedawi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Beja	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Bicol	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Blin	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Blissymbolen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Caddo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Chamische talen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Chuukees	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Dajaktalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Dakota	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Duala	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Efik	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Ekajuk	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Ewondo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Fang	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Fante	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Gbaya	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Gondi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Gorontalo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Grebo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Gwich’in	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Hiligaynon	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Himachali	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Iban	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Ijawtalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kachin	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Karen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Khasi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kimbundu	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Klassiek Newari	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kosraeaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kpelle	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Krutalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kumyk	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kurukh	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Kutenai	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Lahnda	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Lamba	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Luba-Lulua	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Luiseno	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Lunda	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Lushai	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mandar	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Manobotalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Marwari	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Masai	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mende	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Micmac	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Middel-iers	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Midden-Amerikaanse Indiaanse talen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mohawk	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mongo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mossi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Mundatalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	N'ko	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Niueaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nogai	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Noord-Amerikaans Indiaanse talen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nyamwezi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nyankole	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nyasa	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nyoro	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Nzima	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Osage	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Otomi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Oud-iers	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Oud-occitaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Oudhoogduits	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Oudprovençaals	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Pahlavi	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Pohnpeiaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Portugese creoolse talen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Rarotongaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Samaritaans	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Sandawe	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Siksika	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Slavey	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Sukuma	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Susu	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Sérères	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Tamashek	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Tereno	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Tigre	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Timne	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Tiv	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Umbundu	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Unami	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Walamo	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Yupiktalen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Zande	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Zenaga	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Zuid-Amerikaanse Indiaanse talen	firstHeading	interactive or sharing action
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	nl.wikipedia.org	Zuni	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	10	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	13	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	2	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	3	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	30	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	4	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	44	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	5	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	6	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	7	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	9	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Kanuri	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Kwanyama	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Lavukaleve	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Liste av ISO 639-2 koder	Se_også	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Liste av ISO 639-3 koder	Se_også	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Luba-Katanga	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Ndonga	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Yi	firstHeading	interactive or sharing action
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	no.wikipedia.org	Zazaki	firstHeading	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Aitian	G-H	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Amara	A-B	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	America centrau	C-D	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Avestan	A-B	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Baish Alemand	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Baish Saxon	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Birman	A-B	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Birman	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Bislama	A-B	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Calmoc	U-Z	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Cingalés	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Egipcian ancian	E-F	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Escandinau ancian	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Esquimés	I-J	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Fijian	E-F	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Filipin	E-F	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Francés ancian	E-F	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Francés mejan	E-F	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Haut-alemand ancian	G-H	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Haut-alemand mejan	G-H	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Hiri motu	G-H	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Illas Tònga	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Inopiac	I-J	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Irlandés ancian	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Irlandés mejan	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Judeoarabi	I-J	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Judeopersan	I-J	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Karachai	K-L	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Kinyarwanda	K-L	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Kirondi	Q-R	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Kwanyama	K-L	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Lao	K-L	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Limborgés	K-L	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Maldivian	C-D	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Malgash	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Manx	G-H	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Nauroenc	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Ndonga	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Neerlandés mejan	C-D	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Norvegian Bokmål	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Norvegian Nynorsk	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Nyanja	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Oròmo	O-P	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Ossèt	O-P	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Persan ancian	O-P	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Retoromanic	Q-R	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Samoan	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Sangho	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Shòna	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Sindi	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Sondanés	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Tagàlog	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Tatgic	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Tigrinha	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Tova	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Tsònga	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	Zhuang	U-Z	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	dzongkha	C-D	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas artificiaus	A-B	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas filipinas	O-P	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas indianas	C-D	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas indianas d'America deu Nòrd	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas indianas d'America deu Sud	S-T	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas khmers	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas malaio-polinesianas	M-N	interactive or sharing action
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	oc.wikipedia.org	lengas papòs	O-P	interactive or sharing action
 https://openai.com/blog/openai-api	platform.openai.com	Sign up (opens in a new window)	OpenAI API	account or consent action
 https://openai.com/blog/openai-api	platform.openai.com	private beta ⁠ (opens in a new window)	This post introduced the OpenAI API in 2020.	account or consent action
+https://pt.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	pt.wikipedia.org	d	Referências	interactive or sharing action
+https://pt.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	pt.wikipedia.org	expandindo-o	Referências	interactive or sharing action
 https://pydantic.dev/	pydantic.dev	Try Logfire free	hm-hero-title	account or consent action
 https://pydantic.dev/	pydantic.dev	Try Logfire free	hm-platform-title	account or consent action
 https://replicate.com/pricing	replicate.com	Sign in		account or consent action
 https://replicate.com/pricing	replicate.com	Try for free		account or consent action
 https://replit.com/site/ghostwriter	replit.com	Get started	The best AI agent builder for production-ready apps	account or consent action
 https://replit.com/site/ghostwriter	replit.com	Get started	Turn your next idea into a working app	account or consent action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	10	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	13	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	16	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	2	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	3	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	30	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	4	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	44	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	5	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	6	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	7	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	9	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Afar	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Albanian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Bambara	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Bislama	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Burmese	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Chamorro	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Chichewa	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Cree	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Divehi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Dzongkha	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Fijiană	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Flemish	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Ganda	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	ISO 639-1	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	ISO 639-2	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	ISO 639-3	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Interlingue	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Inuktitut	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Inupiaq	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kalaallisut	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kannada	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kanuri	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kashmiri	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kikuyu	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kinyarwanda	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Komi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kongo	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Kwanyama	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Limburgish	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Lingala	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Luba-Katanga	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Luxembourgish	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Malayalam	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Marathi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Marshallese	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Mongolian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Nauru	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Navajo	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Ndonga	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	North Ndebele	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Northern Sami	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Norwegian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Ojibwa	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Oriya	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Oromo	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Ossetian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Panjabi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Pāli	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Rundi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Samoan	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sango	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sanskrit	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sardinian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Scottish Gaelic	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Shona	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sindhi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sinhala	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Slovak	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Slovene	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	South Ndebele	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Southern Sotho	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Sundanese	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Swati	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tagalog	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tahitian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tajik	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Telugu	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tigrinya	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tonga	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tsonga	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Tswana	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Twi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Uighur	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Ukrainian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Venda	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Walloon	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Western Frisian	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Xhosa	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Yi	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Yoruba	firstHeading	interactive or sharing action
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	ro.wikipedia.org	Zhuang	firstHeading	interactive or sharing action
+https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	ru.wikipedia.org	bh	Таблица_всех_возможных_двухбуквенных_кодов	interactive or sharing action
+https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	ru.wikipedia.org	sh	Таблица_всех_возможных_двухбуквенных_кодов	interactive or sharing action
+https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	ru.wikipedia.org	Фанти	Таблица	interactive or sharing action
+https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	ru.wikipedia.org	стандартный малайский	Таблица	interactive or sharing action
+https://ru.wikipedia.org/wiki/UUID	ru.wikipedia.org	IETF	Стандарты	interactive or sharing action
+https://ru.wikipedia.org/wiki/UUID	ru.wikipedia.org	Open Software Foundation	firstHeading	interactive or sharing action
 https://segment.com/blog/a-brief-history-of-the-uuid	app.segment.com	Start for free	A brief history of the UUID	account or consent action
 https://semgrep.dev/	semgrep.dev	Sign in		account or consent action
 https://semgrep.dev/	semgrep.dev	Try for free		account or consent action
 https://semgrep.dev/	semgrep.dev	Try for free	Code Security for Builders and Agents	account or consent action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	11	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	16	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	2	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	29	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	3	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	36	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	4	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	43	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	5	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	6	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	7	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	9	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Algic	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Aymaran	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Classical Armenian	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Dené–Yeniseian	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Eskimo–Aleut	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Fanti	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	François, Alexandre	References	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	ISO 639 macrolanguage	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Koreanic	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	L.L. Zamenhof	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Northern Sami	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Standard Malay	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Tupian	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Vanuatuan languages	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	West Flemish	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	Yi languages	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	ancient	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	boldface	Included_codes	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	improve this article	firstHeading	interactive or sharing action
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	simple.wikipedia.org	macrolanguage	Included_codes	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	10	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	13	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	16	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	2	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	3	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	30	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	4	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	44	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	5	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	6	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	7	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	9	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Њанџа	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Џуански	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Авестан	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Акан	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Афар	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Бамбара	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Бихари	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Валун	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Волоф	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Ганда	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Дивехи	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Еве	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Западнофрижански	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Инупијак	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Канури	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Кинјарванда	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Конго	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Корнвалски	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Кри	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Куанјама	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Лимбургијски	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Луба-катанга	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Маори	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Маршалски	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Науру	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Ндебеле, северни	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Ндебеле, јужни	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Ндонга	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Оморо	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Оџибва	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Санго	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Свати	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Северни сами	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Синалезе	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Сихуан ји	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Сото, јужни	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Сунданежански	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Тви	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Тонга	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Ујгур	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Фиџијан	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Фула	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Хаићански	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	Цонга	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	макројезик	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	стандардни малајски	firstHeading	interactive or sharing action
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	sr.wikipedia.org	језичких ознака	firstHeading	interactive or sharing action
 https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker	store.steampowered.com	Sign In	Sign In	account or consent action
 https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker	store.steampowered.com	Sign in		account or consent action
 https://store.steampowered.com/app/1162750/Songs_of_Syx	store.steampowered.com	Sign In	Sign In	account or consent action
@@ -1469,6 +2231,190 @@ https://www.goodreads.com/review/list/3335221?shelf=2017	www.goodreads.com	Conti
 https://www.goodreads.com/review/list/3335221?shelf=2017	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
 https://www.goodreads.com/review/list/3335221?shelf=2017	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
 https://www.goodreads.com/review/list/3335221?shelf=2017	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=cyberpunk	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=cyberpunk	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=cyberpunk	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=cyberpunk	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=dream-sequences	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=dream-sequences	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=dream-sequences	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3335221?shelf=dream-sequences	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=fiction	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=fiction	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=fiction	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=fiction	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=october	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=october	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=october	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=october	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=owned	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=owned	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=owned	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/345066?shelf=owned	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=2018-odyssey	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=2018-odyssey	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=2018-odyssey	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=2018-odyssey	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=sci-fi	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=sci-fi	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=sci-fi	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/3947172?shelf=sci-fi	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=hugo-finalist	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=hugo-finalist	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=hugo-finalist	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=hugo-finalist	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=lgbtq	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=lgbtq	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=lgbtq	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=lgbtq	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=prometheus-winner	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=prometheus-winner	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=prometheus-winner	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/43250213?shelf=prometheus-winner	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=2021-reading-challenge	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=2021-reading-challenge	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=2021-reading-challenge	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=2021-reading-challenge	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=science-fiction	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=science-fiction	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=science-fiction	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=science-fiction	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=social-commentary	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=social-commentary	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=social-commentary	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/4802663?shelf=social-commentary	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=english-21st-c	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=english-21st-c	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=english-21st-c	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=english-21st-c	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=fiction	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=fiction	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=fiction	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=fiction	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=hard-sci-fi	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=hard-sci-fi	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=hard-sci-fi	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/48483884?shelf=hard-sci-fi	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=locus_poll	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=locus_poll	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=locus_poll	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=locus_poll	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=sff	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=sff	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=sff	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/56479?shelf=sff	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/7147893?shelf=science-fiction	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/7147893?shelf=science-fiction	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/7147893?shelf=science-fiction	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/7147893?shelf=science-fiction	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/8101737?shelf=science-fiction	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/8101737?shelf=science-fiction	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/8101737?shelf=science-fiction	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/8101737?shelf=science-fiction	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=favorites-sci-fi	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=favorites-sci-fi	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=favorites-sci-fi	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=favorites-sci-fi	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=reviewed-reads	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=reviewed-reads	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=reviewed-reads	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/list/94611523?shelf=reviewed-reads	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/10141485	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/10141485	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/10141485	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/10141485	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1104494200	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1104494200	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1104494200	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1104494200	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1214225548	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1214225548	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1214225548	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1214225548	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1336782669	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1336782669	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1336782669	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1336782669	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1353183360	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1353183360	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1353183360	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1353183360	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1492829091	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1492829091	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1492829091	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1492829091	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1638861	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1638861	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1638861	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1638861	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1680007	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1680007	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1680007	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1680007	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1963056964	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1963056964	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1963056964	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/1963056964	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/215059115	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/215059115	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/215059115	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/215059115	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2577096239	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2577096239	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2577096239	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2577096239	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2774119850	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2774119850	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2774119850	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2774119850	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2824930101	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2824930101	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2824930101	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/2824930101	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/293525496	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/293525496	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/293525496	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/293525496	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3282309146	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3282309146	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3282309146	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3282309146	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/369823577	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/369823577	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/369823577	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/369823577	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/37768164	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/37768164	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/37768164	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/37768164	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3989414662	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3989414662	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3989414662	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/3989414662	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4039404595	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4039404595	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4039404595	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4039404595	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4040651818	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4040651818	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4040651818	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4040651818	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4041820449	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4041820449	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4041820449	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4041820449	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4048320346	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4048320346	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4048320346	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4048320346	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072192632	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072192632	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072192632	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072192632	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072849750	www.goodreads.com	Continue with Amazon	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072849750	www.goodreads.com	Continue with Apple	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072849750	www.goodreads.com	Continue with Google	Sign in to Goodreads	account or consent action
+https://www.goodreads.com/review/show/4072849750	www.goodreads.com	Sign in with email	Sign in to Goodreads	account or consent action
 https://www.nealstephenson.com/	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
 https://www.nealstephenson.com/acknowledgments.html	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
 https://www.nealstephenson.com/anathem.html	harpercollins.mkt4468.com	Privacy Policy		marketing referral service
