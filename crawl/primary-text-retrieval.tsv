@@ -1,9 +1,12 @@
 primary_pdf	openalex_id	retrieval_state	pages	bytes	sha256
 https://aclanthology.org/2021.naacl-main.365.pdf	W3161820423	retrieved_pdf_title_verified	12	524772	b15b4378988ed4e553dd312eaf334411abcf1fb28c53b846d360435eb55cd193
+https://aclanthology.org/2022.acl-long.375.pdf	W4285272557	retrieved_pdf_title_verified	18	1767719	d25c220b0bf48afbc660ab95b3d3a2ddc24eed29a08c15b1a9b74fc878e6d767
 https://aclanthology.org/2022.coling-1.414.pdf		retrieved_pdf_title_verified	10	738773	aecc2da020b034fd070c009287c155e0285522c0a099b2aa02317f6a501af5ed
 https://aclanthology.org/2022.tacl-1.31.pdf	W3190126809	retrieved_pdf_title_verified	16	883367	c0d8b89636bcbca4972b55ab68f014eb20f74c4b9a4fcf126ca68d7f2ec1e753
 https://aclanthology.org/2023.tacl-1.75.pdf	W4388778348	retrieved_pdf_title_verified	16	1086241	f362315850daf675ec3e72c42adab8f9356a6c6b478a118cc569590e1c62b70f
+https://aclanthology.org/2024.lrec-main.188.pdf	W7131800284	retrieved_pdf_title_verified	14	528475	bc94aef3ad268ff446e5bc14ccc3bbf0c1b65722a8bba18e1e92e48d6add1d1f
 https://aclanthology.org/2024.tacl-1.9.pdf	W4391876619	retrieved_pdf_title_verified	17	2609413	f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b
+https://aclanthology.org/Q18-1023.pdf	W2779681640	retrieved_pdf_title_verified	12	176679	9867e2c4f78b8bc1b1da388f44566bb12ac0581142ac3dcc4036a6eada5048a9
 https://arxiv.org/pdf/1702.08734v1	W2593864460	retrieved_pdf_title_verified	12	1233821	89b2371b261846059d416bdf1423b15a6e3cc7d1b2d5dc2729ee5f6c3399049a
 https://arxiv.org/pdf/1806.08804v4	W2811124557	retrieved_pdf_title_verified	11	2491999	5386956376d59632fdfefff1ce3a4d1b5457c07197bb30c4bfb67b5fcab9a80f
 https://arxiv.org/pdf/2006.04768v3	W3033529678	retrieved_pdf_title_verified	12	922879	1c4e089b6108f5ed0a2f8301ab07a64eab9851dcb471348b88739a6458e2f215
@@ -13,6 +16,7 @@ https://arxiv.org/pdf/2302.07863v4	W7133236027	retrieved_pdf_title_verified	21	1
 https://arxiv.org/pdf/2306.14048v3	W7133224090	retrieved_pdf_title_verified	49	3482403	f2d699db2c1fe34b53677067ba6f3b903a6f87dbd04e4f6ad5b9fa324cdb36df
 https://arxiv.org/pdf/2308.16369v1	W4386395487	retrieved_pdf_title_verified	16	1312532	67a87e83b9f0a0683784ac68d6476efc74082b9edba5e26a57be5f2d2e4f65ea
 https://arxiv.org/pdf/2309.11268v5	W7133362448	retrieved_pdf_title_verified	12	4293592	9aa82366a31cba0f9c6765b2c839847f80b8ae5a3be79e77e98e95852ff6bedb
+https://arxiv.org/pdf/2310.05209v2	W4387559790	retrieved_pdf_title_verified	26	18287244	c1bc6b0e916cfd8d8aa5f046b174f91b7305e367c3de70d5fab19a6d6784df17
 https://arxiv.org/pdf/2310.06825v1	W4387561528	retrieved_pdf_title_verified	9	3749788	dfbac4e7035344b305c947481f2e7e8a02f7a24a563917eb6e47f6591d14c5ae
 https://arxiv.org/pdf/2310.06839v1	W4402671835	retrieved_pdf_title_verified	18	1840055	c873c14dd6b30427ae5bbe5e7a8b16b0f07b74a0ba8ef7712347d5b4ce4186b9
 https://arxiv.org/pdf/2311.03285v3	W4388514131	retrieved_pdf_title_verified	16	737811	c8d93e5a2525d3139d4994740a0057a8f447a568c5a31613976c9fd254867db7
@@ -28,6 +32,7 @@ https://arxiv.org/pdf/2403.10131v2	W4392930030	retrieved_pdf_title_verified	12	7
 https://arxiv.org/pdf/2403.11805v1	W4392971568	retrieved_pdf_title_verified	15	3290319	991080e240c4699ae6cbbfe7495b4a3928abb930b76e711fd3b6eba0351c7843
 https://arxiv.org/pdf/2403.19708v1	W4393853379	retrieved_pdf_title_verified	17	1058448	034dfef8e73ef703dd86f3e90b38eabbb734807d93c2666abdc9c4326f3efb29
 https://arxiv.org/pdf/2404.12457v1	W4414371540	retrieved_pdf_title_verified	14	1286092	b787983abd1de7ca1816913674ee23dfe4f3e7d9f7aeafdb70f8993b57a89a50
+https://arxiv.org/pdf/2406.12793v2	W4399837985	retrieved_pdf_title_verified	19	1209002	cdaafe84e614c44e639cba702a686b0a1caf0bd3e49d9155ad5e8f13256a422d
 https://arxiv.org/pdf/2406.17565v1	W4400104234	retrieved_pdf_title_verified	13	966955	b8ed1c10f22193eb2fe79a686030d7d1cb14e02a1ad42ae948bb0dc0079832f8
 https://arxiv.org/pdf/2410.02506v1	W4403884021	retrieved_pdf_title_verified	37	21130583	f22167e93e36d6d8a8e38fbf23107959cced9e99b05fd559a3c09afa13c41678
 https://arxiv.org/pdf/2412.05311v1	W4405898980	retrieved_pdf_title_verified	9	2080294	722b6b511f19e028b46952a540b7a347a6dec9f3e35ea748c573e8103303aa49
@@ -46,7 +51,10 @@ https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf	W4309591680	retrieved_pdf
 https://proceedings.mlsys.org/paper_files/paper/2024/file/42a452cbafa9dd64e9ba4aa95cc1ef21-Paper-Conference.pdf	W4406650295	retrieved_pdf_title_verified	14	26255277	cd7b88325267627b7159dfc32d3ee3fc5430718bd722afee6da25e14ff7525d6
 https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf	W3027879771	retrieved_pdf_title_verified	16	946122	720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b
 https://proceedings.neurips.cc/paper_files/paper/2023/file/8511d06d5590f4bda24d42087802cc81-Paper-Conference.pdf	W7133203447	retrieved_pdf_title_verified	28	680606	95858eb12ef9ec88adba0b2f5158f5ec233a5406643ff2cc3b392bac2802b6be
+https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf	W7133207889	retrieved_pdf_title_verified	14	611939	d99b5c655b55c784de646a9ca72f6f6959c9158cd25ebd1019d28ebe66534507
 https://proceedings.neurips.cc/paper_files/paper/2024/file/0df38cd13520747e1e64e5b123a78ef8-Paper-Conference.pdf	W4415798938	retrieved_pdf_title_verified	23	786906	c3d372e316d0ae8568ce0cac0f7f620ce618c166e8a8ff19993a404ac0bc83a5
+https://proceedings.neurips.cc/paper_files/paper/2024/file/c2ce2f2701c10a2b2f2ea0bfa43cfaa3-Paper-Conference.pdf	W4415795940	retrieved_pdf_title_verified	57	1583874	306b6a1a52920594d02a999738e5a2ecc159dfa46bfa736820f66e555a1a45d3
 https://proceedings.neurips.cc/paper_files/paper/2024/file/cd4b49379efac6e84186a3ffce108c37-Paper-Conference.pdf	W4415795655	retrieved_pdf_title_verified	22	636340	cd5e4fd3c937e48002905759f9eef9260f2885b99d2e9ab56864d92b5625f02d
+https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf	W2173213060	retrieved_pdf_title_verified	8	238307	7c3d4a6158f38d69ad8dc9e90bc6f8625b13644bd1f30fa1828afa4922efd605
 https://www.usenix.org/system/files/osdi22-yu.pdf		retrieved_pdf_title_verified	19	3906936	b8038438ad8ff99bb131c1a6e16f7df10cf2f962aeb1bf4f1c00cc37e70658ca
 https://www.usenix.org/system/files/osdi24-lee.pdf	W4400222625	retrieved_pdf_title_verified	19	3212724	638e3f536447ce7fbfed1b485654620629a4e34fbd250db74018b8a880c4f029
