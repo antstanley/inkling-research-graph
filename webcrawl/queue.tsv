@@ -90,6 +90,7 @@ https://chat.openai.com/gpts	3	redirect target has no readable public content		n
 https://chatgpt.com/gpts	4	pending		https://chat.openai.com/gpts
 https://clang.llvm.org/	3	summarized	notes/web/sol/source-a0bc46964834db5b.md	
 https://clang.llvm.org/docs/index.html	3	summarized	notes/web/sol/source-2987fddbabc0de89.md	
+https://clang.llvm.org/extra/clang-tidy	3	summarized	notes/web/sol/source-1cfcb129aa5d63f7.md	
 https://claude.ai/	3	summarized	notes/web/anthropic-claude.md	notes/papers/sarathi-serve.md
 https://claude.com/blog/research	3	summarized	notes/web/anthropic-research.md	notes/papers/tokencake.md
 https://claude.com/resources/articles/research	4	pending		https://claude.com/blog/research
@@ -97,15 +98,24 @@ https://clawhub.ai/	3	summarized	notes/web/sol/source-84ef71d44783e259.md
 https://cmake.org/	3	summarized	notes/web/sol/source-69f39c3383e9cb8d.md	
 https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html	3	summarized	notes/web/sol/source-61ef74fabb882d75.md	
 https://cmake.org/cmake/help/latest/module/FindBLAS.html	3	summarized	notes/web/sol/source-9a02317895b5e236.md	
+https://cmake.org/cmake/help/v3.14/module/FetchContent.html	3	summarized	notes/web/sol/source-959476deec65686e.md	
 https://cmake.org/download	3	summarized	notes/web/sol/source-c0d2dff415e40d05.md	
 https://code.claude.com/docs/en/skills		summarized	notes/web/sol/source-542f21c1085b8849.md	
+https://codeberg.org/ember-ana/dollcode.rs	3	summarized	notes/web/sol/source-bc5f7d401b945016.md	
+https://codeql.github.com/	3	summarized	notes/web/sol/source-4b211f106b3063a8.md	
 https://cohere.com/research/papers/command-a-technical-report.pdf	4	pending		https://docs.cohere.com/v1/docs/command-a
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	3	summarized	notes/web/sol/source-f27007270a392d14.md	notes/papers/cachegen.md
+https://community.openclaw.ai/	3	summarized	notes/web/sol/source-2f31da1a8ddbf3c4.md	
 https://containertoolbx.org/	3	summarized	notes/web/sol/source-2809e24613306698.md	
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	3	pending		notes/papers/sarathi-serve.md
+https://coveralls.io/	3	summarized	notes/web/sol/source-561cb1b5833c081a.md	
+https://cppcheck.sourceforge.io/	3	summarized	notes/web/sol/source-fabd876dda07ec48.md	
 https://craphound.com/unwirer		summarized	notes/web/sol/source-8f4d1d5ed3d7bcfa.md	
+https://creativecommons.org/publicdomain/zero/1.0	3	summarized	notes/web/sol/source-f96234b795f3267e.md	
 https://crfm.stanford.edu/2023/03/13/alpaca.html	3	summarized	notes/web/sol/source-d5b0a6f60e225bc9.md	
+https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	3	summarized	notes/web/sol/source-dfc26e2f8a7a7788.md	
 https://curl.se/	3	summarized	notes/web/sol/source-e0820a6e4fb395da.md	
+https://danyangzhuo.com/papers/SIGCOMM24-MCCS.pdf		summarized	notes/expanded/W4401175629.md	
 https://datasciencedojo.com/agentic-ai-bootcamp	3	summarized	notes/web/sol/source-05133b9fd795725d.md	
 https://datasciencedojo.com/blog/a-guide-to-llm-evaluation	3	summarized	notes/web/sol/source-76a2192fecd3f4ad.md	
 https://datasciencedojo.com/blog/ai-hallucinations	3	summarized	notes/web/sol/source-9026b5daf148c478.md	
@@ -378,6 +388,7 @@ https://modelcontextprotocol.io/specification/2025-06-18/architecture	4	summariz
 https://nvidia.github.io/TensorRT-LLM	4	summarized	notes/web/tensorrt-llm-docs.md	https://github.com/NVIDIA/TensorRT-LLM
 https://ollama.com/		pending		notes/web/inkling-model-card.md
 https://ollama.com/library/inkling-2-mini	2	summarized	notes/web/inkling-ollama.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://openaccess.thecvf.com/content/CVPR2024/papers/Ye_Once_for_Both_Single_Stage_of_Importance_and_Sparsity_Search_CVPR_2024_paper.pdf		summarized	notes/expanded/W4402816727.md	
 https://openaccess.thecvf.com/content_cvpr_2018/papers/Puig_VirtualHome_Simulating_Household_CVPR_2018_paper.pdf		summarized	notes/expanded/W2799002257.md	
 https://openai.com/blog/chatgpt	3	pending		notes/papers/cachedattention.md | notes/papers/mooncake.md | notes/papers/pagedattention.md
 https://openai.com/blog/custom-instructions-for-chatgpt	3	pending		notes/papers/pagedattention.md

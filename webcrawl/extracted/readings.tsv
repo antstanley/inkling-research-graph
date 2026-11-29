@@ -94,27 +94,36 @@ https://chat.openai.com/gpts	insufficient source	Insufficient publisher prose	17
 https://ci.appveyor.com/project/nlohmann/json	insufficient source	Insufficient publisher prose	1795947503
 https://clang.llvm.org/	reviewed	notes/web/sol/source-a0bc46964834db5b.md	1795947515
 https://clang.llvm.org/docs/index.html	reviewed	notes/web/sol/source-2987fddbabc0de89.md	1795947515
-https://clang.llvm.org/extra/clang-tidy	partial review	Finding lacks a valid consecutive source excerpt	1795947515
+https://clang.llvm.org/extra/clang-tidy	reviewed	notes/web/sol/source-1cfcb129aa5d63f7.md	1795947583
 https://clawhub.ai/	reviewed	notes/web/sol/source-84ef71d44783e259.md	1795944765
 https://cmake.org/	reviewed	notes/web/sol/source-69f39c3383e9cb8d.md	1795947515
 https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html	reviewed	notes/web/sol/source-61ef74fabb882d75.md	1795944765
 https://cmake.org/cmake/help/latest/module/FindBLAS.html	reviewed	notes/web/sol/source-9a02317895b5e236.md	1795944766
-https://cmake.org/cmake/help/v3.14/module/FetchContent.html	partial review	1/2 chunks verified	1795947516
+https://cmake.org/cmake/help/v3.14/module/FetchContent.html	reviewed	notes/web/sol/source-959476deec65686e.md	1795947583
 https://cmake.org/download	reviewed	notes/web/sol/source-c0d2dff415e40d05.md	1795944766
+https://codeberg.org/ember-ana/dollcode.rs	reviewed	notes/web/sol/source-bc5f7d401b945016.md	1795947583
+https://codeql.github.com/	reviewed	notes/web/sol/source-4b211f106b3063a8.md	1795947583
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	reviewed	notes/web/sol/source-f27007270a392d14.md	1795944766
+https://community.openclaw.ai/	reviewed	notes/web/sol/source-2f31da1a8ddbf3c4.md	1795947583
 https://containertoolbx.org/	reviewed	notes/web/sol/source-2809e24613306698.md	1795944766
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	insufficient source	Insufficient publisher prose	1795944749
+https://coveralls.io/	reviewed	notes/web/sol/source-561cb1b5833c081a.md	1795947584
+https://cppcheck.sourceforge.io/	reviewed	notes/web/sol/source-fabd876dda07ec48.md	1795947584
+https://cppreference.com/	partial review	Summary run produced a tool or other unexpected action	1795947613
+https://creativecommons.org/publicdomain/zero/1.0	reviewed	notes/web/sol/source-f96234b795f3267e.md	1795947584
 https://crfm.stanford.edu/2023/03/13/alpaca.html	reviewed	notes/web/sol/source-d5b0a6f60e225bc9.md	1795944766
+https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	reviewed	notes/web/sol/source-dfc26e2f8a7a7788.md	1795947584
+https://cs.wikipedia.org/wiki/Univerz%C3%A1ln%C4%9B_unik%C3%A1tn%C3%AD_identifik%C3%A1tor	partial review	Summary run produced a tool or other unexpected action	1795947613
 https://curl.se/	reviewed	notes/web/sol/source-e0820a6e4fb395da.md	1795944766
 https://datasciencedojo.com/agentic-ai-bootcamp	reviewed	notes/web/sol/source-05133b9fd795725d.md	1795944779
 https://datasciencedojo.com/blog/a-guide-to-llm-evaluation	reviewed	notes/web/sol/source-76a2192fecd3f4ad.md	1795944779
 https://datasciencedojo.com/blog/ai-hallucinations	reviewed	notes/web/sol/source-9026b5daf148c478.md	1795944779
-https://datasciencedojo.com/blog/best-large-language-models	reviewed	notes/web/sol/source-c3308282d6c9eb98.md	1795944780
+https://datasciencedojo.com/blog/best-large-language-models	partial review	Summary run produced a tool or other unexpected action	1795947613
 https://datasciencedojo.com/blog/claude-fable-5-1-performance-and-safety	reviewed	notes/web/sol/source-1433ed20f6fe1493.md	1795944780
 https://datasciencedojo.com/blog/datasets-data-science-skills	reviewed	notes/web/sol/source-70e82b1628a73a6e.md	1795944780
-https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation	reviewed	notes/web/sol/source-ad882fb8bb4f2612.md	1795944780
+https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation	partial review	Summary run produced a tool or other unexpected action	1795947613
 https://datasciencedojo.com/blog/large-language-models-modern-data-engineering	reviewed	notes/web/sol/source-5a0437c0eaaf38b5.md	1795944780
-https://datasciencedojo.com/blog/llama-2-fine-tuning	reviewed	notes/web/sol/source-7c6889124af3cb8b.md	1795944793
+https://datasciencedojo.com/blog/llama-2-fine-tuning	partial review	Summary run produced a tool or other unexpected action	1795947614
 https://datasciencedojo.com/blog/llm	reviewed	notes/web/sol/source-7a512f572a098530.md	1795944794
 https://datasciencedojo.com/blog/llm-for-lawyers	reviewed	notes/web/sol/source-be811cfb17ce0101.md	1795944794
 https://datasciencedojo.com/blog/model-gateway-ai-agents	reviewed	notes/web/sol/source-76e6ced57782075d.md	1795944794

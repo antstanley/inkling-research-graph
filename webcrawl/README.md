@@ -44,3 +44,19 @@ The transport screens account actions, login and authentication referrals, indiv
 The depth-first ledger keeps the position along a selected citation path distinct from the shortest known breadth-first depth. It records the reviewed predecessor, referring anchor and source locator for each hop. The companion frontier ledger retains outgoing references from each visited document, including references from position 32. The tool-loop runner `run-depth-first.js` can fetch and review selected children using the same transport and reviewer as the breadth-first queue. The focused retrieval and review flags preserve unscheduled siblings in the breadth-first queue. A document already on the path is a cycle and remains visible in the citation evidence.
 
 The first verified technical chain reached position 32 from the ErisInky repository through the companion, research article, TokenDance reference and OpenClaw technical documentation. The terminal page had a shortest known breadth-first depth of 4. The test preserved that page's outgoing references and the earlier branch in the frontier and attempt ledgers.
+
+## Web lane handoff
+
+The active SQLite queue for this workspace is `/tmp/arrrr-webcrawl-citations.sqlite`. Publisher bodies for that queue are cached in `/tmp/inkling-citations.*` and verified by SHA-256 before review. The previous runner finished and released its staged jobs. The continuing worker can resume from the same database.
+
+From the Codex tool loop, load the authored `run-read-batch.js` function and call it as `runWebReadBatch(tools, "/tmp/arrrr-webcrawl-citations.sqlite", 10, true)`. The final flag enables full extracted-body review. To stage and collect the same jobs manually, use the reader commands below. Run the Sol commands from the manifest through the approved direct Codex tool transport and save each JSONL outcome in the corresponding job directory.
+
+```sh
+python3 -B webcrawl/read.py --db /tmp/arrrr-webcrawl-citations.sqlite --full-body --count 10 --manifest /tmp/inkling-next-web-jobs.json
+python3 -B webcrawl/read.py --db /tmp/arrrr-webcrawl-citations.sqlite --collect JOB_DIRECTORY
+python3 -B webcrawl/read.py --db /tmp/arrrr-webcrawl-citations.sqlite --coverage webcrawl/extracted/coverage.json
+```
+
+Review the cached shallow sources first. For new retrieval, choose hyperlinks from reviewed source bodies and pass their URLs as the fourth argument to the authored `run-batch.js` function. The existing breadth-first queue and the depth-first trail provide the observed source and anchor evidence. To refresh the public ledgers, scrub restricted referrals, export a snapshot to a temporary directory and publish the changed review ledgers and notes. A review-only checkpoint can reuse the published retrieval snapshot whenever the source fingerprints already exist there.
+
+The local queue contained 601 extracted bodies, 70,559 pending documents and 132 documents marked for retry at handoff. The published enumeration still records 581 extracted documents and 63,142 pending. The published review counters are 107 full chunked notes, 143 whole-prose single-pass notes, 15 selected-passage notes and 99 manual source notes. Seven chunked pages remain incomplete, with 334 successful chunk checks across the lane. The recent rejected batches stayed in the ledger. Five partial pages recorded a response with an unexpected tool event, one recorded an unexpected finding count and one recorded an evidence-excerpt mismatch. Continue the remaining cached reviews and keep those incomplete until their evidence validates. [Review coverage](extracted/coverage.json) [Chunk ledger](extracted/reading_chunks.tsv)
