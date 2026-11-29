@@ -71,6 +71,8 @@ notes/expanded/W4391631327.md	https://doi.org/10.48550/arXiv.2307	https://arxiv.
 notes/expanded/W4391876619.md	https://doi.org/10.1145/3491102	https://aclanthology.org/2024.tacl-1.9.pdf#page=12	citation	The complete DOI in this source reference resolves via https://doi.org/10.1145/3491102.3502030.
 notes/expanded/W4391901300.md	https://doi.org/10.48550/arXiv	https://arxiv.org/pdf/2402.10171v1#page=10	citation	the DOI text is a prefix without a registered arXiv identifier
 notes/expanded/W4391988257.md	https://doi.org/10.48550/arXiv	https://arxiv.org/pdf/2402.12374v1#page=13	citation	the DOI text is a prefix without a registered arXiv identifier
+notes/expanded/W4396648991.md	https://arxiv.org/abs/2402.03485	https://arxiv.org/html/2405.00208v3#bib.bib428	citation	Zheng bibliography entry has a mismatched identifier. Independent Lopardo citations retain this identifier at p45 and bib239.
+notes/expanded/W4396648991.md	https://arxiv.org/abs/2402.03485	https://arxiv.org/pdf/2405.00208v3#page=55	citation	Zheng bibliography entry has a mismatched identifier. Independent Lopardo citations retain this identifier at p45 and bib239.
 notes/expanded/W4399174383.md	https://doi.org/10.48550/arXiv.2105	https://arxiv.org/pdf/2403.04871v1#page=15	citation	printed arXiv DOI fragment repaired against the primary reference
 notes/expanded/W4400342789.md	https://doi.org/10.48550/arXiv	https://arxiv.org/pdf/2407.01492v2#page=17	citation	the DOI text is a prefix without a registered arXiv identifier
 notes/expanded/W4400342789.md	https://doi.org/10.48550/arXiv.2403	https://arxiv.org/pdf/2407.01492v2#page=13	citation	printed arXiv DOI fragment repaired against the primary reference
