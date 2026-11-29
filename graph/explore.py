@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
 sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_exclusions, citation_key, citation_rows
+from public_fetch import referral_restriction
 
 temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-')
 database = Path(temporary.name) / 'graph.sqlite'
@@ -46,9 +47,14 @@ for path, key in db.execute('''SELECT n.path,coalesce(w.canonical_id,w.id)
         WHERE NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=coalesce(w.canonical_id,w.id))'''):
     if path in notes:
         works[key] = path
-for key, path in db.execute("SELECT id,reading_evidence FROM works WHERE state='source_only'"):
+for key, path, title, url in db.execute('''SELECT id, reading_evidence,
+        json_extract(metadata,'$.title'), json_extract(metadata,'$.primary_location.pdf_url')
+        FROM works WHERE state='source_only' '''):
     if path in notes:
         works[key] = path
+    elif url and url.startswith(('https://', 'http://')) and not referral_restriction(url):
+        works[key] = url
+        titles.setdefault(url, title or url)
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
 # Retain flagged metadata conflicts and distinct local edition notes separately.
 scholarly = {}
