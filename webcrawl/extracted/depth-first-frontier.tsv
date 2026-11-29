@@ -68,8 +68,6 @@ technical	4	https://github.com/openclaw/openclaw	https://soul.md/		Community	sou
 technical	4	https://github.com/openclaw/openclaw	https://steipete.me/		Community	Peter's site	frontier
 technical	4	https://github.com/openclaw/openclaw	https://www.star-history.com/	openclaw/openclaw&type=date&legend=top-left	Community	Star History	frontier
 technical	4	https://github.com/openclaw/openclaw	https://x.com/openclaw		Community	@openclaw	frontier
-technical	5	https://docs.openclaw.ai/	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	5	https://docs.openclaw.ai/	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	5	https://docs.openclaw.ai/	https://community.openclaw.ai/		Come build with us	Community forum Ask questions and share what you’ve built.	frontier
 technical	5	https://docs.openclaw.ai/	https://community.openclaw.ai/		X	Get support	frontier
 technical	5	https://docs.openclaw.ai/	https://docs.openclaw.ai/automation		key-capabilities	Automation Run work on a schedule with cron jobs, hooks, and webhooks.	frontier
@@ -138,8 +136,6 @@ technical	5	https://docs.openclaw.ai/	https://github.com/openclaw/openclaw		Comm
 technical	5	https://docs.openclaw.ai/	https://openclaw.ai/discord?from=docs-home-community		Come build with us	Join us on Discord	frontier
 technical	5	https://docs.openclaw.ai/	https://openclaw.org/		openclaw-%F0%9F%A6%9E	OpenClaw Foundation	frontier
 technical	5	https://docs.openclaw.ai/	https://x.com/openclaw		GitHub	X Follow OpenClaw for project news and updates.	frontier
-technical	6	https://docs.openclaw.ai/platforms	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	6	https://docs.openclaw.ai/platforms	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	6	https://docs.openclaw.ai/platforms	https://community.openclaw.ai/		related	Get support	frontier
 technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway		common-links	Gateway	already on path
 technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway/configuration		common-links	Configuration	already on path
@@ -171,8 +167,6 @@ technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/platform
 technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/platforms/windows		related	Windows Hub	frontier
 technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/start/getting-started		common-links	Getting Started	already on path
 technical	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/vps		vps-and-hosting	VPS hosting	frontier
-technical	7	https://docs.openclaw.ai/install	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	7	https://docs.openclaw.ai/install	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	7	https://docs.openclaw.ai/install	https://community.openclaw.ai/		troubleshooting%3A-openclaw-not-found	Get support	frontier
 technical	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/channels		next%3A-run-onboarding-and-connect-a-channel	Connect a channel Message your agent from Telegram, Discord, Slack, WhatsApp, and more.	frontier
 technical	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/install.md		main	View as Markdown View this page as plain text	already on path
@@ -211,8 +205,6 @@ technical	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/vps		hosti
 technical	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw-windows-node/releases/latest		download-the-desktop-app	Windows Hub releases page	frontier
 technical	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		download-the-desktop-app	OpenClaw GitHub releases	frontier
 technical	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		download-the-desktop-app	OpenClaw releases	frontier
-technical	8	https://docs.openclaw.ai/start/setup	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	8	https://docs.openclaw.ai/start/setup	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	8	https://docs.openclaw.ai/start/setup	https://community.openclaw.ai/		related-docs	Get support	frontier
 technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/auth-credential-semantics	agent-copy-portability	credential-storage-map	Auth credential semantics	frontier
 technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/channels/discord		related-docs	Discord	frontier
@@ -233,8 +225,6 @@ technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/
 technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/openclaw		related-docs	OpenClaw assistant setup	frontier
 technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/setup.md		main	View as Markdown View this page as plain text	already on path
 technical	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/wizard		Setup	Onboarding (CLI)	frontier
-technical	9	https://docs.openclaw.ai/start/getting-started	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	9	https://docs.openclaw.ai/start/getting-started	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	9	https://docs.openclaw.ai/start/getting-started	https://community.openclaw.ai/		related	Get support	frontier
 technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		Send your first message	Channels	frontier
 technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		related	Channels overview	frontier
@@ -260,8 +250,6 @@ technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw
 technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/setup		related	Setup	already on path
 technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/wizard		Complete onboarding	Onboarding (CLI)	frontier
 technical	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/tools		what-to-do-next	Browse tools Browser, exec, web search, skills, and plugins.	already on path
-technical	10	https://docs.openclaw.ai/tools	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	10	https://docs.openclaw.ai/tools	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	10	https://docs.openclaw.ai/tools	https://community.openclaw.ai/		related	Get support	frontier
 technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		built-in-tool-categories	Automation	frontier
 technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		related	Automation	frontier
@@ -358,8 +346,6 @@ technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/tool-
 technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web		built-in-tool-categories	Web tools	frontier
 technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web-fetch		built-in-tool-categories	Web fetch	frontier
 technical	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/web/control-ui/panels	operator-terminal	built-in-tool-categories	Control UI terminal	frontier
-technical	11	https://docs.openclaw.ai/concepts/model-providers	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	11	https://docs.openclaw.ai/concepts/model-providers	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://community.openclaw.ai/		related	Get support	frontier
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/cli/models		related	openclaw models	frontier
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/concepts/model-failover		related	Model failover	frontier
@@ -426,8 +412,6 @@ technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.open
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/gateway/configuration		cli-examples	Configuration	already on path
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/plugins/sdk-agent-harness		related	Agent harness plugins	frontier
 technical	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/providers		related	Providers	frontier
-technical	12	https://docs.openclaw.ai/concepts/models	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	12	https://docs.openclaw.ai/concepts/models	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	12	https://docs.openclaw.ai/concepts/models	https://community.openclaw.ai/		related	Get support	frontier
 technical	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/infer		related	openclaw infer	frontier
 technical	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/models		Models CLI	Models CLI reference Full openclaw models command and flag reference.	frontier
@@ -474,8 +458,6 @@ technical	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/t
 technical	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/tools/video-generation		related	Video generation	frontier
 technical	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/web/control-ui/settings	activity-tab	no-model-configured	Activity recaps	frontier
 technical	12	https://docs.openclaw.ai/concepts/models	https://github.com/openclaw/catalog		hosted-catalog-updates	openclaw/catalog	frontier
-technical	13	https://docs.openclaw.ai/tools/slash-commands	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	13	https://docs.openclaw.ai/tools/slash-commands	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	13	https://docs.openclaw.ai/tools/slash-commands	https://community.openclaw.ai/		related	Get support	frontier
 technical	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/line		bundled-plugin-commands	LINE	frontier
 technical	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/pairing		bundled-plugin-commands	Pairing	frontier
@@ -506,8 +488,6 @@ technical	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw
 technical	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/steer		related	Steer Guide the agent mid-run with /steer .	frontier
 technical	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/tts		core-commands	TTS	frontier
 technical	14	https://docs.openclaw.ai/tools/skills	https://agentskills.io/		skill.md-format	AgentSkills	frontier
-technical	14	https://docs.openclaw.ai/tools/skills	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	14	https://docs.openclaw.ai/tools/skills	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	14	https://docs.openclaw.ai/tools/skills	https://clawhub.ai/		installing-from-clawhub	ClawHub	frontier
 technical	14	https://docs.openclaw.ai/tools/skills	https://community.openclaw.ai/		related	Get support	frontier
 technical	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/clawhub		Skills	ClawHub Browse and install community skills.	frontier
@@ -539,8 +519,6 @@ technical	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tool
 technical	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills-config		related	Skills config Full skills.* config schema and agent allowlists.	frontier
 technical	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills.md		main	View as Markdown View this page as plain text	already on path
 technical	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/slash-commands		related	Slash commands How skill slash commands are registered and routed.	already on path
-technical	15	https://docs.openclaw.ai/start/multiplayer	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	15	https://docs.openclaw.ai/start/multiplayer	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	15	https://docs.openclaw.ai/start/multiplayer	https://community.openclaw.ai/		related	Get support	frontier
 technical	15	https://docs.openclaw.ai/start/multiplayer	https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/routing-to-tunnel/dns		6.-give-widgets-a-separate-sandbox-origin	tunnel DNS routing	frontier
 technical	15	https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/channels		before-you-begin	Channels	frontier
@@ -617,8 +595,6 @@ technical	15	https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai
 technical	15	https://docs.openclaw.ai/start/multiplayer	https://team.openclaw.ai/		how-we-build-openclaw-with-openclaw	team.openclaw.ai	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://anthropic.com/engineering/building-agents-with-the-claude-agent-sdk		the-vendor's-harness%2C-as-a-plugin	Claude Agent SDK	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://arxiv.org/html/2603.12644v1		governance	academic security case studies	frontier
-technical	16	https://docs.openclaw.ai/start/why-openclaw	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	16	https://docs.openclaw.ai/start/why-openclaw	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://community.openclaw.ai/		the-hardened-setup	Get support	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://developers.openai.com/blog/codex-as-a-platform		the-vendor's-harness%2C-as-a-plugin	described its open-source harness and platform integrations	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/automation		Why OpenClaw	scheduling	frontier
@@ -728,8 +704,6 @@ technical	16	https://docs.openclaw.ai/start/why-openclaw	https://openclaw.org/		
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://portal.nousresearch.com/privacy		governance	Nous Portal privacy policy	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation		governance	a $75M round at a $1.5B valuation	frontier
 technical	16	https://docs.openclaw.ai/start/why-openclaw	https://www.paradigm.xyz/portfolio		governance	Paradigm's portfolio	frontier
-technical	17	https://docs.openclaw.ai/web/control-ui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	17	https://docs.openclaw.ai/web/control-ui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	17	https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		feedback-and-bug-reports	official support	frontier
 technical	17	https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		related	Get support	frontier
 technical	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/gateway/health		related	Health Checks	frontier
@@ -838,8 +812,6 @@ technical	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/we
 technical	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/tui		related	TUI	already on path
 technical	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/webchat		related	WebChat	frontier
 technical	17	https://docs.openclaw.ai/web/control-ui	https://github.com/openclaw/openclaw/security/policy		feedback-and-bug-reports	private security reporting	frontier
-technical	18	https://docs.openclaw.ai/web/tui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	18	https://docs.openclaw.ai/web/tui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	18	https://docs.openclaw.ai/web/tui	https://community.openclaw.ai/		related	Get support	frontier
 technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli		related	CLI Reference	already on path
 technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli/config		related	Config	frontier
@@ -855,8 +827,6 @@ technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/tools/sec
 technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/tools/slash-commands		slash-commands	Slash commands	already on path
 technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/web/control-ui		related	Control UI	already on path
 technical	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/web/tui.md		main	View as Markdown View this page as plain text	already on path
-technical	19	https://docs.openclaw.ai/cli	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	19	https://docs.openclaw.ai/cli	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	19	https://docs.openclaw.ai/cli	https://community.openclaw.ai/		related	Get support	frontier
 technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli.md		main	View as Markdown View this page as plain text	already on path
 technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli/acp		command-pages	acp	frontier
@@ -939,8 +909,6 @@ technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/dat
 technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/database-schemas		database	database schemas	frontier
 technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		chat-slash-commands	slash commands	already on path
 technical	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		related	Slash commands	already on path
-technical	20	https://docs.openclaw.ai/gateway/configuration	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	20	https://docs.openclaw.ai/gateway/configuration	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://community.openclaw.ai/		related	Get support	frontier
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/config		related	openclaw config	frontier
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/configure		related	openclaw configure	frontier
@@ -987,8 +955,6 @@ technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.opencla
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/security/audit-checks		related	Security audit checks	frontier
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/trusted-proxy-auth		related	Trusted proxy auth	frontier
 technical	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/install/docker		related	Docker	frontier
-technical	21	https://docs.openclaw.ai/gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	21	https://docs.openclaw.ai/gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	21	https://docs.openclaw.ai/gateway	https://community.openclaw.ai/		resource-profile-and-worker-diagnostics	Get support	frontier
 technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/cli/doctor		hot-reload-modes	openclaw doctor --fix	frontier
 technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway.md		main	View as Markdown View this page as plain text	already on path
@@ -1022,8 +988,6 @@ technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway/t
 technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	module-compile-cache	compile-cache environment policy	frontier
 technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	module-compile-cache	maintenance policy	frontier
 technical	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		openai-compatible-endpoints	Admin HTTP RPC	frontier
-technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://community.openclaw.ai/		lean-worker-memory-admission	Get support	frontier
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/doctor		gateway.reload	openclaw doctor --fix	frontier
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/templates		gateway	Templates	frontier
@@ -1044,8 +1008,6 @@ technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.opencl
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/gateway/trusted-proxy-auth	tls-termination-and-hsts	openai-compatible-endpoints	Trusted Proxy Auth	frontier
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		openai-compatible-endpoints	Admin HTTP RPC	frontier
 technical	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/feature-plugins	enable-custom-plugin-ui	gateway	Feature plugins	frontier
-technical	23	https://docs.openclaw.ai/gateway/secrets/runtime-model	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecrets%2Fruntime-model.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical	23	https://docs.openclaw.ai/gateway/secrets/runtime-model	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecrets%2Fruntime-model.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical	23	https://docs.openclaw.ai/gateway/secrets/runtime-model	https://community.openclaw.ai/		onboarding-reference-preflight	Get support	frontier
 technical	23	https://docs.openclaw.ai/gateway/secrets/runtime-model	https://docs.openclaw.ai/gateway/secrets/runtime-model.md		main	View as Markdown View this page as plain text	already on path
 technical-2	0	https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv		erisinky ( inkling )	Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	already on path
@@ -1117,8 +1079,6 @@ technical-2	4	https://github.com/openclaw/openclaw	https://soul.md/		Community	s
 technical-2	4	https://github.com/openclaw/openclaw	https://steipete.me/		Community	Peter's site	frontier
 technical-2	4	https://github.com/openclaw/openclaw	https://www.star-history.com/	openclaw/openclaw&type=date&legend=top-left	Community	Star History	frontier
 technical-2	4	https://github.com/openclaw/openclaw	https://x.com/openclaw		Community	@openclaw	frontier
-technical-2	5	https://docs.openclaw.ai/	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	5	https://docs.openclaw.ai/	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	5	https://docs.openclaw.ai/	https://community.openclaw.ai/		Come build with us	Community forum Ask questions and share what you’ve built.	frontier
 technical-2	5	https://docs.openclaw.ai/	https://community.openclaw.ai/		X	Get support	frontier
 technical-2	5	https://docs.openclaw.ai/	https://docs.openclaw.ai/automation		key-capabilities	Automation Run work on a schedule with cron jobs, hooks, and webhooks.	frontier
@@ -1187,8 +1147,6 @@ technical-2	5	https://docs.openclaw.ai/	https://github.com/openclaw/openclaw		Co
 technical-2	5	https://docs.openclaw.ai/	https://openclaw.ai/discord?from=docs-home-community		Come build with us	Join us on Discord	frontier
 technical-2	5	https://docs.openclaw.ai/	https://openclaw.org/		openclaw-%F0%9F%A6%9E	OpenClaw Foundation	frontier
 technical-2	5	https://docs.openclaw.ai/	https://x.com/openclaw		GitHub	X Follow OpenClaw for project news and updates.	frontier
-technical-2	6	https://docs.openclaw.ai/platforms	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	6	https://docs.openclaw.ai/platforms	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	6	https://docs.openclaw.ai/platforms	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway		common-links	Gateway	already on path
 technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway/configuration		common-links	Configuration	already on path
@@ -1220,8 +1178,6 @@ technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/platfo
 technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/platforms/windows		related	Windows Hub	frontier
 technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/start/getting-started		common-links	Getting Started	already on path
 technical-2	6	https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/vps		vps-and-hosting	VPS hosting	frontier
-technical-2	7	https://docs.openclaw.ai/install	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	7	https://docs.openclaw.ai/install	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	7	https://docs.openclaw.ai/install	https://community.openclaw.ai/		troubleshooting%3A-openclaw-not-found	Get support	frontier
 technical-2	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/channels		next%3A-run-onboarding-and-connect-a-channel	Connect a channel Message your agent from Telegram, Discord, Slack, WhatsApp, and more.	frontier
 technical-2	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/install.md		main	View as Markdown View this page as plain text	already on path
@@ -1260,8 +1216,6 @@ technical-2	7	https://docs.openclaw.ai/install	https://docs.openclaw.ai/vps		hos
 technical-2	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw-windows-node/releases/latest		download-the-desktop-app	Windows Hub releases page	frontier
 technical-2	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		download-the-desktop-app	OpenClaw GitHub releases	frontier
 technical-2	7	https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		download-the-desktop-app	OpenClaw releases	frontier
-technical-2	8	https://docs.openclaw.ai/start/setup	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	8	https://docs.openclaw.ai/start/setup	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	8	https://docs.openclaw.ai/start/setup	https://community.openclaw.ai/		related-docs	Get support	frontier
 technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/auth-credential-semantics	agent-copy-portability	credential-storage-map	Auth credential semantics	frontier
 technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/channels/discord		related-docs	Discord	frontier
@@ -1282,8 +1236,6 @@ technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/star
 technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/openclaw		related-docs	OpenClaw assistant setup	frontier
 technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/setup.md		main	View as Markdown View this page as plain text	already on path
 technical-2	8	https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/wizard		Setup	Onboarding (CLI)	frontier
-technical-2	9	https://docs.openclaw.ai/start/getting-started	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	9	https://docs.openclaw.ai/start/getting-started	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		Send your first message	Channels	frontier
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		related	Channels overview	frontier
@@ -1309,8 +1261,6 @@ technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.opencl
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/setup		related	Setup	already on path
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/wizard		Complete onboarding	Onboarding (CLI)	frontier
 technical-2	9	https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/tools		what-to-do-next	Browse tools Browser, exec, web search, skills, and plugins.	already on path
-technical-2	10	https://docs.openclaw.ai/tools	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	10	https://docs.openclaw.ai/tools	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	10	https://docs.openclaw.ai/tools	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		built-in-tool-categories	Automation	frontier
 technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		related	Automation	frontier
@@ -1407,8 +1357,6 @@ technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/too
 technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web		built-in-tool-categories	Web tools	frontier
 technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web-fetch		built-in-tool-categories	Web fetch	frontier
 technical-2	10	https://docs.openclaw.ai/tools	https://docs.openclaw.ai/web/control-ui/panels	operator-terminal	built-in-tool-categories	Control UI terminal	frontier
-technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/cli/models		related	openclaw models	frontier
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/concepts/model-failover		related	Model failover	frontier
@@ -1475,8 +1423,6 @@ technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.op
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/gateway/configuration		cli-examples	Configuration	already on path
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/plugins/sdk-agent-harness		related	Agent harness plugins	frontier
 technical-2	11	https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/providers		related	Providers	frontier
-technical-2	12	https://docs.openclaw.ai/concepts/models	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	12	https://docs.openclaw.ai/concepts/models	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/infer		related	openclaw infer	frontier
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/models		Models CLI	Models CLI reference Full openclaw models command and flag reference.	frontier
@@ -1523,8 +1469,6 @@ technical-2	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/tools/video-generation		related	Video generation	frontier
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/web/control-ui/settings	activity-tab	no-model-configured	Activity recaps	frontier
 technical-2	12	https://docs.openclaw.ai/concepts/models	https://github.com/openclaw/catalog		hosted-catalog-updates	openclaw/catalog	frontier
-technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/line		bundled-plugin-commands	LINE	frontier
 technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/pairing		bundled-plugin-commands	Pairing	frontier
@@ -1555,8 +1499,6 @@ technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.opencl
 technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/steer		related	Steer Guide the agent mid-run with /steer .	frontier
 technical-2	13	https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/tts		core-commands	TTS	frontier
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://agentskills.io/		skill.md-format	AgentSkills	frontier
-technical-2	14	https://docs.openclaw.ai/tools/skills	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	14	https://docs.openclaw.ai/tools/skills	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://clawhub.ai/		installing-from-clawhub	ClawHub	frontier
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/clawhub		Skills	ClawHub Browse and install community skills.	frontier
@@ -1588,8 +1530,6 @@ technical-2	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/to
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills-config		related	Skills config Full skills.* config schema and agent allowlists.	frontier
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills.md		main	View as Markdown View this page as plain text	already on path
 technical-2	14	https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/slash-commands		related	Slash commands How skill slash commands are registered and routed.	already on path
-technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/routing-to-tunnel/dns		6.-give-widgets-a-separate-sandbox-origin	tunnel DNS routing	frontier
 technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/channels		before-you-begin	Channels	frontier
@@ -1666,8 +1606,6 @@ technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.
 technical-2	15	https://docs.openclaw.ai/start/multiplayer	https://team.openclaw.ai/		how-we-build-openclaw-with-openclaw	team.openclaw.ai	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://anthropic.com/engineering/building-agents-with-the-claude-agent-sdk		the-vendor's-harness%2C-as-a-plugin	Claude Agent SDK	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://arxiv.org/html/2603.12644v1		governance	academic security case studies	frontier
-technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://community.openclaw.ai/		the-hardened-setup	Get support	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://developers.openai.com/blog/codex-as-a-platform		the-vendor's-harness%2C-as-a-plugin	described its open-source harness and platform integrations	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/automation		Why OpenClaw	scheduling	frontier
@@ -1704,8 +1642,8 @@ technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/cloud-workers		working-together	cloud workers	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openai-http-api		open-standards	OpenAI-compatible API	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openresponses-http-api		open-standards	/v1/responses	frontier
-technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openshell		the-hardened-setup	openshell	frontier
-technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openshell		what-we-do-not-claim	OpenShell backend's	frontier
+technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openshell		the-hardened-setup	openshell	already on path
+technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/openshell		what-we-do-not-claim	OpenShell backend's	already on path
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/opentelemetry		open-standards	OpenTelemetry	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/opentelemetry		the-hardened-setup	OpenTelemetry	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/gateway/operator-scopes		the-hardened-setup	gateway.roles	frontier
@@ -1777,8 +1715,6 @@ technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://openclaw.org/
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://portal.nousresearch.com/privacy		governance	Nous Portal privacy policy	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation		governance	a $75M round at a $1.5B valuation	frontier
 technical-2	16	https://docs.openclaw.ai/start/why-openclaw	https://www.paradigm.xyz/portfolio		governance	Paradigm's portfolio	frontier
-technical-2	17	https://docs.openclaw.ai/web/control-ui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	17	https://docs.openclaw.ai/web/control-ui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		feedback-and-bug-reports	official support	frontier
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/gateway/health		related	Health Checks	frontier
@@ -1887,8 +1823,6 @@ technical-2	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/tui		related	TUI	already on path
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/webchat		related	WebChat	frontier
 technical-2	17	https://docs.openclaw.ai/web/control-ui	https://github.com/openclaw/openclaw/security/policy		feedback-and-bug-reports	private security reporting	frontier
-technical-2	18	https://docs.openclaw.ai/web/tui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	18	https://docs.openclaw.ai/web/tui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	18	https://docs.openclaw.ai/web/tui	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli		related	CLI Reference	already on path
 technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli/config		related	Config	frontier
@@ -1904,8 +1838,6 @@ technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/tools/s
 technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/tools/slash-commands		slash-commands	Slash commands	already on path
 technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/web/control-ui		related	Control UI	already on path
 technical-2	18	https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/web/tui.md		main	View as Markdown View this page as plain text	already on path
-technical-2	19	https://docs.openclaw.ai/cli	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	19	https://docs.openclaw.ai/cli	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	19	https://docs.openclaw.ai/cli	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli.md		main	View as Markdown View this page as plain text	already on path
 technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli/acp		command-pages	acp	frontier
@@ -1988,8 +1920,6 @@ technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/d
 technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/database-schemas		database	database schemas	frontier
 technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		chat-slash-commands	slash commands	already on path
 technical-2	19	https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		related	Slash commands	already on path
-technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/config		related	openclaw config	frontier
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/configure		related	openclaw configure	frontier
@@ -2036,8 +1966,6 @@ technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openc
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/security/audit-checks		related	Security audit checks	frontier
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/trusted-proxy-auth		related	Trusted proxy auth	frontier
 technical-2	20	https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/install/docker		related	Docker	frontier
-technical-2	21	https://docs.openclaw.ai/gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	21	https://docs.openclaw.ai/gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	21	https://docs.openclaw.ai/gateway	https://community.openclaw.ai/		resource-profile-and-worker-diagnostics	Get support	frontier
 technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/cli/doctor		hot-reload-modes	openclaw doctor --fix	frontier
 technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway.md		main	View as Markdown View this page as plain text	already on path
@@ -2071,8 +1999,6 @@ technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway
 technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	module-compile-cache	compile-cache environment policy	frontier
 technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	module-compile-cache	maintenance policy	frontier
 technical-2	21	https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		openai-compatible-endpoints	Admin HTTP RPC	frontier
-technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://community.openclaw.ai/		lean-worker-memory-admission	Get support	frontier
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/doctor		gateway.reload	openclaw doctor --fix	frontier
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/templates		gateway	Templates	frontier
@@ -2093,8 +2019,6 @@ technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.open
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/gateway/trusted-proxy-auth	tls-termination-and-hsts	openai-compatible-endpoints	Trusted Proxy Auth	frontier
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		openai-compatible-endpoints	Admin HTTP RPC	frontier
 technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/feature-plugins	enable-custom-plugin-ui	gateway	Feature plugins	frontier
-technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration-reference.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration-reference.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://community.openclaw.ai/		publication-writer-opt-in	Get support	frontier
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/cli/configure		related	openclaw configure	frontier
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/concepts/storage-locations		pages-in-this-reference-set	Storage locations	frontier
@@ -2153,8 +2077,6 @@ technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/reference/database-engines		pages-in-this-reference-set	Database engines	frontier
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/reference/memory-config		Configuration reference	Memory configuration reference	frontier
 technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/tools/slash-commands		Configuration reference	Slash commands	already on path
-technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://community.openclaw.ai/		related	Get support	frontier
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/concepts/agent-bindings		related	Agent bindings	frontier
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/concepts/model-providers		related	Model providers	already on path
@@ -2228,8 +2150,6 @@ technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openc
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-examples		related	Configuration examples	frontier
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-reference		Configuration — agents	Configuration reference	already on path
 technical-2	24	https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-reference		related	Configuration reference	already on path
-technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fentries-and-multi-agent.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fentries-and-multi-agent.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://community.openclaw.ai/		per-agent-access-profiles	Get support	frontier
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/cli/templates	welcome-description-and-conversation-starters	chat-welcome	Templates	frontier
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/concepts/multi-agent		multi-agent-routing	Multi-Agent	frontier
@@ -2239,14 +2159,10 @@ technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		per-agent-access-profiles	Multi-Agent Sandbox & Tools	frontier
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/thinking	resolution-order	agents.entries-(per-agent-overrides)	thinking resolution order	frontier
 technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/tts	per-agent-voice-overrides	agents.entries-(per-agent-overrides)	Text-to-speech	frontier
-technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-tools%2Fsessions-and-subagents.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-tools%2Fsessions-and-subagents.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://community.openclaw.ai/		tools.swarm	Get support	frontier
 technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents.md		main	View as Markdown View this page as plain text	already on path
 technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/gateway/security/trust-model		per-agent-send-only-access	Security trust model	already on path
 technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/tools/swarm	enable-swarm	tools.swarm	Swarm configuration	frontier
-technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftrust-model.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftrust-model.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://community.openclaw.ai/		reporting-security-issues	Get support	frontier
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/config-tools	tools-agenttoagent	scope%3A-one-trust-boundary-per-gateway	tools.agentToAgent	frontier
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/config-tools	tools-sessions	scope%3A-one-trust-boundary-per-gateway	tools.sessions	frontier
@@ -2255,15 +2171,11 @@ technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://doc
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/operator-scopes	named-operator-roles	scope%3A-one-trust-boundary-per-gateway	Named operator roles	frontier
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/security/exposure-runbook		scope%3A-one-trust-boundary-per-gateway	Gateway exposure runbook	already on path
 technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/security/trust-model.md		main	View as Markdown View this page as plain text	already on path
-technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Fexposure-runbook.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Fexposure-runbook.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://community.openclaw.ai/		review-checklist	Get support	frontier
 technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security		Gateway exposure runbook	Security	already on path
 technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security		main	Security	already on path
 technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security/audit-checks		baseline-checks	Security audit checks	frontier
 technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security/exposure-runbook.md		main	View as Markdown View this page as plain text	already on path
-technical-2	29	https://docs.openclaw.ai/gateway/security	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	29	https://docs.openclaw.ai/gateway/security	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://community.openclaw.ai/		where-each-section-moved	Get support	frontier
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/cli/policy		security-pages	openclaw policy	frontier
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/cli/security		security-pages	openclaw security	frontier
@@ -2360,8 +2272,6 @@ technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.a
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/gateway/security/trust-model	trust-boundary-matrix	where-each-section-moved	Trust boundary matrix	already on path
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/gateway/trusted-proxy-auth		security-pages	Trusted proxy auth	frontier
 technical-2	29	https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/security/THREAT-MODEL-ATLAS		security-pages	Threat model	frontier
-technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftool-permissions.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftool-permissions.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://community.openclaw.ai/		no-filesystem%2Fshell-access-(provider-messaging-allowed)	Get support	frontier
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/cli/openclaw	operations-and-approval	control-plane-tools	OpenClaw setup agent	frontier
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/gateway/config-tools/built-in-tools	tools.openclaw	control-plane-tools	tools.openclaw.autoApproveChanges	frontier
@@ -2376,15 +2286,13 @@ technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https:
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/elevated		sandboxing	Elevated mode	frontier
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		per-agent-access-profiles-(multi-agent)	Multi-Agent Sandbox & Tools	frontier
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/plugin		plugins	Plugins	frontier
-technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsandboxing.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsandboxing.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://community.openclaw.ai/		inaccessible-generated-skills-mountpoint	Get support	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/cli/sandbox		related	openclaw sandbox	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/cloud-workers		related	Cloud Workers	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/config-agents/sandbox	agentsdefaultssandbox	related	Sandbox configuration	already on path
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/config-tools/github-identity	sandbox-opt-in	managed-github-identity	GitHub identity	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/config-tools/github-identity		managed-github-identity	GitHub publication	frontier
-technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/openshell		related	OpenShell	frontier
+technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/openshell		related	OpenShell	already on path
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated		related	Sandbox vs Tool Policy vs Elevated	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated		tool-policy-and-escape-hatches	Sandbox vs Tool Policy vs Elevated	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/sandboxing.md		main	View as Markdown View this page as plain text	already on path
@@ -2423,10 +2331,18 @@ technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/security		related	Security	already on path
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		multi-agent-overrides	Multi-Agent Sandbox & Tools	frontier
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		related	Multi-Agent Sandbox & Tools	frontier
-technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fsandbox.md+so+I+can+ask+questions+about+it		main	Open in ChatGPT Ask questions about this page	frontier
-technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fsandbox.md+so+I+can+ask+questions+about+it		main	Open in Claude Ask questions about this page	frontier
 technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://community.openclaw.ai/		agents.defaults.sandbox	Get support	frontier
 technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/config-agents/sandbox.md		main	View as Markdown View this page as plain text	already on path
-technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/openshell		agents.defaults.sandbox	OpenShell	frontier
+technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/openshell		agents.defaults.sandbox	OpenShell	already on path
 technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/sandboxing		agents.defaults.sandbox	Sandboxing	already on path
 technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/sandboxing	images-and-setup	agents.defaults.sandbox	Sandboxing § Images and setup	already on path
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://community.openclaw.ai/		related	Get support	frontier
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.nvidia.com/openshell/latest		prerequisites	NVIDIA OpenShell documentation	frontier
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/cli/sandbox		related	Sandbox CLI	frontier
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/openshell-workers		OpenShell	OpenShell worker inference	frontier
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/openshell.md		main	View as Markdown View this page as plain text	already on path
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated		related	Sandbox vs Tool Policy vs Elevated	frontier
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing	ssh-backend	OpenShell	SSH backend	already on path
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing		configuration-reference	Sandboxing	already on path
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing		related	Sandboxing	already on path
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		related	Multi-agent sandbox and tools	frontier

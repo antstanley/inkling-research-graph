@@ -47,6 +47,11 @@ def referral_restriction(url):
     if host == "api.workos.com":
         return "account or authentication service"
     pairs = parse_qsl(parts.query, keep_blank_values=True)
+    if (
+        (host == "chatgpt.com" and parts.path in {"", "/"})
+        or (host == "claude.ai" and parts.path.rstrip("/") == "/new")
+    ) and any(key.casefold() in {"q", "prompt"} and value for key, value in pairs):
+        return "external chatbot prompt action"
     fragment_fields = parse_qsl(unquote(parts.fragment), keep_blank_values=True) if "=" in unquote(parts.fragment) else []
     fields = {re.sub(r"[^a-z0-9]", "", key.casefold()) for key, _ in pairs + fragment_fields}
     if fields & AUTH_FIELDS:

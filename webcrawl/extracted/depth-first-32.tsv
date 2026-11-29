@@ -1,0 +1,34 @@
+chain	position	url	known_shortest_depth	referrer	locator	anchor	review_note
+technical-2	0	https://github.com/Eriskii/erisinky	0				notes/github/erisinky.md
+technical-2	1	https://github.com/Eriskii/inkling-ikv	1	https://github.com/Eriskii/erisinky	The Inference Paradigm: Two Independent Levers	inkling-ikv	notes/github/inkling-ikv.md
+technical-2	2	https://eriskii.net/research/inkling-ikv	0	https://github.com/Eriskii/inkling-ikv	inkling-ikv	Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	notes/article/inkling-ikv.md
+technical-2	3	https://arxiv.org/abs/2604.03143	1	https://eriskii.net/research/inkling-ikv	how-did-we-get-here	TokenDance	notes/papers/tokendance.md
+technical-2	4	https://github.com/openclaw/openclaw	2	https://arxiv.org/abs/2604.03143	https://arxiv.org/html/2604.03143v1#bib.bib24	OpenClaw contributors (2026)	notes/web/openclaw.md
+technical-2	5	https://docs.openclaw.ai/	3	https://github.com/openclaw/openclaw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	Docs	notes/web/sol/source-8b958b195f0c5a10.md
+technical-2	6	https://docs.openclaw.ai/platforms	3	https://docs.openclaw.ai/	browse-docs	Platforms macOS, Windows, iOS, Android, nodes, and web surfaces.	notes/web/sol/source-9eb6584637ccdec6.md
+technical-2	7	https://docs.openclaw.ai/install	3	https://docs.openclaw.ai/platforms	related	Install overview	notes/web/sol/source-8f6ae2f941a2a4b2.md
+technical-2	8	https://docs.openclaw.ai/start/setup	3	https://docs.openclaw.ai/install	from-source	Setup	notes/web/sol/source-fc9c2b37ae09ccc5.md
+technical-2	9	https://docs.openclaw.ai/start/getting-started	3	https://docs.openclaw.ai/start/setup	Setup	Getting Started	notes/web/sol/source-35378b853faa8921.md
+technical-2	10	https://docs.openclaw.ai/tools	3	https://docs.openclaw.ai/start/getting-started	what-to-do-next	Browse tools Browser, exec, web search, skills, and plugins.	notes/web/sol/source-9d5922c2ac060c5c.md
+technical-2	11	https://docs.openclaw.ai/concepts/model-providers	3	https://docs.openclaw.ai/tools	troubleshoot-missing-tools	model provider	notes/web/sol/source-765866245bcc1fc2.md
+technical-2	12	https://docs.openclaw.ai/concepts/models	3	https://docs.openclaw.ai/concepts/model-providers	Model providers	Models	notes/web/sol/source-a33e7bf926eb475c.md
+technical-2	13	https://docs.openclaw.ai/tools/slash-commands	3	https://docs.openclaw.ai/concepts/models	%2Fmodel-in-chat	Slash commands	notes/web/sol/source-f4da0defa401e7f6.md
+technical-2	14	https://docs.openclaw.ai/tools/skills	3	https://docs.openclaw.ai/tools/slash-commands	related	Skills How skill slash commands are registered and gated.	notes/web/sol/source-7b31737420ddc694.md
+technical-2	15	https://docs.openclaw.ai/start/multiplayer	3	https://docs.openclaw.ai/tools/skills	ownership-and-sharing	one trust domain	notes/web/sol/source-2e90764bba74c387.md
+technical-2	16	https://docs.openclaw.ai/start/why-openclaw	3	https://docs.openclaw.ai/start/multiplayer	related	Why OpenClaw: working together	notes/web/sol/source-eccfa9f3aecf3033.md
+technical-2	17	https://docs.openclaw.ai/web/control-ui	3	https://docs.openclaw.ai/start/why-openclaw	working-together	Control UI	notes/web/sol/source-843f34d68c365501.md
+technical-2	18	https://docs.openclaw.ai/web/tui	3	https://docs.openclaw.ai/web/control-ui	related	TUI	notes/web/sol/source-d0e8bd20ee421ec7.md
+technical-2	19	https://docs.openclaw.ai/cli	3	https://docs.openclaw.ai/web/tui	related	CLI Reference	notes/web/sol/source-1c94e041aa129be8.md
+technical-2	20	https://docs.openclaw.ai/gateway/configuration	3	https://docs.openclaw.ai/cli	related	Configuration	notes/web/sol/source-4ddc0690c3356fd0.md
+technical-2	21	https://docs.openclaw.ai/gateway	3	https://docs.openclaw.ai/gateway/configuration	related	Gateway runbook	notes/web/sol/source-5d4c758348ef046a.md
+technical-2	22	https://docs.openclaw.ai/gateway/config-gateway	4	https://docs.openclaw.ai/gateway	resource-profile-and-worker-diagnostics	resource profile configuration	notes/web/sol/source-fd021eada97d6985.md
+technical-2	23	https://docs.openclaw.ai/gateway/configuration-reference	4	https://docs.openclaw.ai/gateway/config-gateway	Configuration — gateway	Configuration reference	notes/web/sol/source-72a9508ca90ab51d.md
+technical-2	24	https://docs.openclaw.ai/gateway/config-agents	4	https://docs.openclaw.ai/gateway/configuration-reference	agent-defaults%2C-multi-agent%2C-sessions%2C-and-messages	Configuration - agents	notes/web/sol/source-024ad0831f3fb04f.md
+technical-2	25	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	5	https://docs.openclaw.ai/gateway/config-agents	what-each-page-covers	Configuration — per-agent entries and multi-agent routing	notes/web/sol/source-57a4f5253b5c6550.md
+technical-2	26	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	5	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	agents.entries-(per-agent-overrides)	send-only configuration	notes/web/sol/source-38e48706e031da4c.md
+technical-2	27	https://docs.openclaw.ai/gateway/security/trust-model	4	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	per-agent-send-only-access	Security trust model	notes/web/sol/source-113b0aba40266606.md
+technical-2	28	https://docs.openclaw.ai/gateway/security/exposure-runbook	3	https://docs.openclaw.ai/gateway/security/trust-model	scope%3A-one-trust-boundary-per-gateway	Gateway exposure runbook	notes/web/sol/source-70cc6e125a6b994a.md
+technical-2	29	https://docs.openclaw.ai/gateway/security	3	https://docs.openclaw.ai/gateway/security/exposure-runbook	Gateway exposure runbook	Security	notes/web/sol/source-3a5eec5af2980a4a.md
+technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	4	https://docs.openclaw.ai/gateway/security	Security	cross-provider messaging restrictions	notes/web/sol/source-a042b1b170b173c7.md
+technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	3	https://docs.openclaw.ai/gateway/security/tool-permissions	sandboxing	Sandboxing	notes/web/sol/source-2ad27f91521b8681.md
+technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	4	https://docs.openclaw.ai/gateway/sandboxing	related	Sandbox configuration	notes/web/sol/source-c26733d6d8158be5.md

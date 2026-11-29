@@ -32,3 +32,4 @@ technical-2	29	https://docs.openclaw.ai/gateway/security	3	https://docs.openclaw
 technical-2	30	https://docs.openclaw.ai/gateway/security/tool-permissions	4	https://docs.openclaw.ai/gateway/security	Security	cross-provider messaging restrictions	notes/web/sol/source-a042b1b170b173c7.md
 technical-2	31	https://docs.openclaw.ai/gateway/sandboxing	3	https://docs.openclaw.ai/gateway/security/tool-permissions	sandboxing	Sandboxing	notes/web/sol/source-2ad27f91521b8681.md
 technical-2	32	https://docs.openclaw.ai/gateway/config-agents/sandbox	4	https://docs.openclaw.ai/gateway/sandboxing	related	Sandbox configuration	notes/web/sol/source-c26733d6d8158be5.md
+technical-2	33	https://docs.openclaw.ai/gateway/openshell	4	https://docs.openclaw.ai/gateway/config-agents/sandbox	agents.defaults.sandbox	OpenShell	notes/web/sol/source-38ce571e24111fbc.md

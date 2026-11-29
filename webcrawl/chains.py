@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from extract import MAX_DEPTH, open_database
+from extract import MAX_DEPTH, crawl_host, open_database
 from public_fetch import validate_url
 from update import ROOT, canonical_url
 
@@ -85,15 +85,20 @@ def path_candidates(db, chain, notes, archive):
     tried = visited_successors(db, chain, archive)
     checked = set()
     choices = []
+    cooldowns = dict(db.execute("SELECT host, retry_at FROM host_cooldowns"))
     for edge in sorted(outgoing(db, chain[-1]["url"]), key=technical_rank):
         target = edge["target"]
         key = identity(db, target)
-        if key in used or key in tried or key in checked or urlsplit(target).hostname != "docs.openclaw.ai":
+        if key in used or key in tried or key in checked:
             continue
         checked.add(key)
-        state = db.execute("SELECT status FROM documents WHERE url=?", (target,)).fetchone()
-        if state and state["status"] in {"pending", "retry", "extracted"}:
-            choices.append(dict(edge) | {"retrieval_state": state["status"], "review_note": reviewed_note(db, notes, target)})
+        note = reviewed_note(db, notes, target)
+        state = db.execute("SELECT status, retry_at FROM documents WHERE url=?", (target,)).fetchone()
+        if note or (state and state["status"] in {"pending", "retry", "extracted"}):
+            status = state["status"] if state else "reviewed"
+            host = crawl_host(urlsplit(target).hostname)
+            ready_at = max(state["retry_at"], cooldowns.get(host, 0)) if status in {"pending", "retry"} else 0
+            choices.append(dict(edge) | {"retrieval_state": status, "review_note": note, "ready_at": ready_at})
     return choices
 
 
@@ -162,9 +167,12 @@ def append(db, chain, notes, edge):
     target = edge["target"]
     if identity(db, target) in {identity(db, row["url"]) for row in chain}:
         raise ValueError("The target would repeat a document on the current path")
+    note = reviewed_note(db, notes, target)
+    if not note:
+        raise ValueError("Review the cited document before adding it to the path")
     chain.append(dict(chain=parent["chain"], position=position, url=target,
                       known_shortest_depth=shortest_depth(db, target), referrer=parent["url"],
-                      locator=edge["locator"], anchor=edge["anchor"], review_note=reviewed_note(db, notes, target)))
+                      locator=edge["locator"], anchor=edge["anchor"], review_note=note))
 
 
 def technical_rank(edge):
@@ -191,8 +199,6 @@ def extend_reviewed(db, chain, notes):
             target = edge["target"]
             key = identity(db, target)
             if key in checked or not reviewed_note(db, notes, target):
-                continue
-            if urlsplit(target).hostname != "docs.openclaw.ai":
                 continue
             options.append((edge, key))
             checked.add(key)

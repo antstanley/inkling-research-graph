@@ -27954,10 +27954,8 @@ https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/use
 https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	https://github.com/triton-inference-server/onnxruntime_backend		Onnxruntime backend	Default Max Batch Size and Dynamic Batcher #	web
 https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	https://github.com/triton-inference-server/server/blob/main/qa/L0_warmup/test.sh		L0_warmup	Model Warmup #	web
 https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	https://github.com/triton-inference-server/tensorrt_backend		TensorRT backend	Default Max Batch Size and Dynamic Batcher #	web
-https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	https://claude.ai/new?q=Read+https%3A%2F%2Fdocs.nvidia.com%2Fdynamo%2Fdev%2Fkubernetes%2Fgetting-started%2Fquickstart.md+so+I+can+ask+questions+about+it		Open in Claude	Kubernetes Quickstart	web
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/introduction		Getting Started		web
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart.md		View as Markdown	Kubernetes Quickstart	web
-https://docs.nvidia.com/dynamo/dev/recipes/browse	https://claude.ai/new?q=Read+https%3A%2F%2Fdocs.nvidia.com%2Fdynamo%2Fdev%2Frecipes%2Fbrowse.md+so+I+can+ask+questions+about+it		Open in Claude	Recipes	web
 https://docs.nvidia.com/dynamo/dev/recipes/browse	https://docs.nvidia.com/dynamo/dev/recipes/Muse-Spark-Open		Open recipe	muse-spark-open-816b-a42b	web
 https://docs.nvidia.com/dynamo/dev/recipes/browse	https://docs.nvidia.com/dynamo/dev/recipes/ax-k2		Open recipe	ax-k2	web
 https://docs.nvidia.com/dynamo/dev/recipes/browse	https://docs.nvidia.com/dynamo/dev/recipes/beam-1-0-501b		Open recipe	beam-10-501b-a23b	web
@@ -28005,7 +28003,6 @@ https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	https://github.com/
 https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	https://github.com/ai-dynamo/dynamo/blob/main/recipes/inkling-2-mini/sglang/disagg-b200/deploy.yaml		B200 disaggregated deployment	Source	web
 https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	https://github.com/ai-dynamo/dynamo/blob/main/recipes/inkling-2-mini/sglang/disagg-vr/deploy.yaml		VR200 disaggregated deployment	Source	web
 https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	https://github.com/ai-dynamo/dynamo/tree/main/recipes/inkling-2-mini		Recipe overview	Source	web
-https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://claude.ai/new?q=Read+https%3A%2F%2Fdocs.nvidia.com%2Fdynamo%2Fdev%2Frecipes%2Finkling-2-mini.md+so+I+can+ask+questions+about+it		Open in Claude	Inkling 2 Mini	web
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart		Dynamo platform	prerequisites	web
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://docs.nvidia.com/dynamo/dev/recipes/browse		Model Recipes		web
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md		View as Markdown	Inkling 2 Mini	web
@@ -28016,8 +28013,6 @@ https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dyna
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo/blob/main/recipes/inkling-2-mini/sglang/disagg-b200/deploy.yaml		B200 disaggregated deployment	source	web
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo/blob/main/recipes/inkling-2-mini/sglang/disagg-vr/deploy.yaml		VR200 disaggregated deployment	source	web
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo/tree/main/recipes/inkling-2-mini		Recipe overview	source	web
-https://docs.openclaw.ai/	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Findex.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/	https://community.openclaw.ai/		Community forum Ask questions and share what you’ve built.	Come build with us	web
 https://docs.openclaw.ai/	https://community.openclaw.ai/		Get support	X	web
 https://docs.openclaw.ai/	https://docs.openclaw.ai/automation		Automation Run work on a schedule with cron jobs, hooks, and webhooks.	key-capabilities	web
@@ -28086,8 +28081,6 @@ https://docs.openclaw.ai/	https://github.com/openclaw/openclaw		GitHub Read the 
 https://docs.openclaw.ai/	https://openclaw.ai/discord?from=docs-home-community		Join us on Discord	Come build with us	web
 https://docs.openclaw.ai/	https://openclaw.org/		OpenClaw Foundation	openclaw-%F0%9F%A6%9E	web
 https://docs.openclaw.ai/	https://x.com/openclaw		X Follow OpenClaw for project news and updates.	GitHub	web
-https://docs.openclaw.ai/channels	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fchannels.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/channels	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fchannels.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/channels	https://community.openclaw.ai/		Get support	notes	web
 https://docs.openclaw.ai/channels	https://docs.openclaw.ai/channels.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/channels	https://docs.openclaw.ai/channels/a2a		A2A	supported-channels	web
@@ -28135,8 +28128,6 @@ https://docs.openclaw.ai/channels	https://docs.openclaw.ai/plugins/manage-plugin
 https://docs.openclaw.ai/channels	https://docs.openclaw.ai/plugins/voice-call		Voice Call	related-communication-plugins	web
 https://docs.openclaw.ai/channels	https://docs.openclaw.ai/providers/models		Model Providers	notes	web
 https://docs.openclaw.ai/channels	https://docs.openclaw.ai/web/webchat		WebChat	supported-channels	web
-https://docs.openclaw.ai/cli	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/cli	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fcli.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/cli	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/cli	https://docs.openclaw.ai/cli/acp		acp	command-pages	web
@@ -28219,8 +28210,6 @@ https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/database-engines
 https://docs.openclaw.ai/cli	https://docs.openclaw.ai/reference/database-schemas		database schemas	database	web
 https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		slash commands	chat-slash-commands	web
 https://docs.openclaw.ai/cli	https://docs.openclaw.ai/tools/slash-commands		Slash commands	related	web
-https://docs.openclaw.ai/concepts/architecture	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Farchitecture.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/concepts/architecture	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Farchitecture.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/concepts/architecture	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/channels/pairing		Pairing	pairing-and-local-trust	web
 https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/concepts/agent-loop		Agent Loop	related	web
@@ -28233,8 +28222,6 @@ https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/gateway/
 https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/gateway/security		Security	related	web
 https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/network		Network	related	web
 https://docs.openclaw.ai/concepts/architecture	https://docs.openclaw.ai/plugins/sdk-runtime/gateway-and-nodes	service-scheduling	Service scheduling	timed-work-and-shutdown	web
-https://docs.openclaw.ai/concepts/model-providers	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/concepts/model-providers	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodel-providers.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/concepts/model-providers	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/cli/models		openclaw models	related	web
 https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/concepts/model-failover		Model failover	related	web
@@ -28301,8 +28288,6 @@ https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/gatew
 https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/gateway/configuration		Configuration	cli-examples	web
 https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/plugins/sdk-agent-harness		Agent harness plugins	related	web
 https://docs.openclaw.ai/concepts/model-providers	https://docs.openclaw.ai/providers		Providers	related	web
-https://docs.openclaw.ai/concepts/models	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/concepts/models	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fconcepts%2Fmodels.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/concepts/models	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/infer		openclaw infer	related	web
 https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/cli/models		Models CLI reference Full openclaw models command and flag reference.	Models CLI	web
@@ -28349,8 +28334,6 @@ https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/tools/slash-co
 https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/tools/video-generation		Video generation	related	web
 https://docs.openclaw.ai/concepts/models	https://docs.openclaw.ai/web/control-ui/settings	activity-tab	Activity recaps	no-model-configured	web
 https://docs.openclaw.ai/concepts/models	https://github.com/openclaw/catalog		openclaw/catalog	hosted-catalog-updates	web
-https://docs.openclaw.ai/gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway	https://community.openclaw.ai/		Get support	resource-profile-and-worker-diagnostics	web
 https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/cli/doctor		openclaw doctor --fix	hot-reload-modes	web
 https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway.md		View as Markdown View this page as plain text	main	web
@@ -28384,8 +28367,6 @@ https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/gateway/troubleshootin
 https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	compile-cache environment policy	module-compile-cache	web
 https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/help/environment	temporary-compile-cache	maintenance policy	module-compile-cache	web
 https://docs.openclaw.ai/gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		Admin HTTP RPC	openai-compatible-endpoints	web
-https://docs.openclaw.ai/gateway/config-agents	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/config-agents	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/config-agents	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/concepts/agent-bindings		Agent bindings	related	web
 https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/concepts/model-providers		Model providers	related	web
@@ -28459,8 +28440,6 @@ https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/
 https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-examples		Configuration examples	related	web
 https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-reference		Configuration reference	Configuration — agents	web
 https://docs.openclaw.ai/gateway/config-agents	https://docs.openclaw.ai/gateway/configuration-reference		Configuration reference	related	web
-https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fentries-and-multi-agent.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fentries-and-multi-agent.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://community.openclaw.ai/		Get support	per-agent-access-profiles	web
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/cli/templates	welcome-description-and-conversation-starters	Templates	chat-welcome	web
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/concepts/multi-agent		Multi-Agent	multi-agent-routing	web
@@ -28470,15 +28449,11 @@ https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://d
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		Multi-Agent Sandbox & Tools	per-agent-access-profiles	web
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/thinking	resolution-order	thinking resolution order	agents.entries-(per-agent-overrides)	web
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	https://docs.openclaw.ai/tools/tts	per-agent-voice-overrides	Text-to-speech	agents.entries-(per-agent-overrides)	web
-https://docs.openclaw.ai/gateway/config-agents/sandbox	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fsandbox.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/config-agents/sandbox	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-agents%2Fsandbox.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/config-agents/sandbox	https://community.openclaw.ai/		Get support	agents.defaults.sandbox	web
 https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/config-agents/sandbox.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/openshell		OpenShell	agents.defaults.sandbox	web
 https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/sandboxing		Sandboxing	agents.defaults.sandbox	web
 https://docs.openclaw.ai/gateway/config-agents/sandbox	https://docs.openclaw.ai/gateway/sandboxing	images-and-setup	Sandboxing § Images and setup	agents.defaults.sandbox	web
-https://docs.openclaw.ai/gateway/config-gateway	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/config-gateway	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-gateway.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/config-gateway	https://community.openclaw.ai/		Get support	lean-worker-memory-admission	web
 https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/doctor		openclaw doctor --fix	gateway.reload	web
 https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/cli/templates		Templates	gateway	web
@@ -28499,14 +28474,10 @@ https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/gateway
 https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/gateway/trusted-proxy-auth	tls-termination-and-hsts	Trusted Proxy Auth	openai-compatible-endpoints	web
 https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/admin-http-rpc		Admin HTTP RPC	openai-compatible-endpoints	web
 https://docs.openclaw.ai/gateway/config-gateway	https://docs.openclaw.ai/plugins/feature-plugins	enable-custom-plugin-ui	Feature plugins	gateway	web
-https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-tools%2Fsessions-and-subagents.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfig-tools%2Fsessions-and-subagents.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://community.openclaw.ai/		Get support	tools.swarm	web
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/gateway/security/trust-model		Security trust model	per-agent-send-only-access	web
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	https://docs.openclaw.ai/tools/swarm	enable-swarm	Swarm configuration	tools.swarm	web
-https://docs.openclaw.ai/gateway/configuration	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/configuration	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/configuration	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/config		openclaw config	related	web
 https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/cli/configure		openclaw configure	related	web
@@ -28553,8 +28524,6 @@ https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/
 https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/security/audit-checks		Security audit checks	related	web
 https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/gateway/trusted-proxy-auth		Trusted proxy auth	related	web
 https://docs.openclaw.ai/gateway/configuration	https://docs.openclaw.ai/install/docker		Docker	related	web
-https://docs.openclaw.ai/gateway/configuration-reference	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration-reference.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/configuration-reference	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fconfiguration-reference.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/configuration-reference	https://community.openclaw.ai/		Get support	publication-writer-opt-in	web
 https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/cli/configure		openclaw configure	related	web
 https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/concepts/storage-locations		Storage locations	pages-in-this-reference-set	web
@@ -28613,8 +28582,16 @@ https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.a
 https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/reference/database-engines		Database engines	pages-in-this-reference-set	web
 https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/reference/memory-config		Memory configuration reference	Configuration reference	web
 https://docs.openclaw.ai/gateway/configuration-reference	https://docs.openclaw.ai/tools/slash-commands		Slash commands	Configuration reference	web
-https://docs.openclaw.ai/gateway/sandboxing	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsandboxing.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/sandboxing	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsandboxing.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
+https://docs.openclaw.ai/gateway/openshell	https://community.openclaw.ai/		Get support	related	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.nvidia.com/openshell/latest		NVIDIA OpenShell documentation	prerequisites	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/cli/sandbox		Sandbox CLI	related	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/openshell-workers		OpenShell worker inference	OpenShell	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/openshell.md		View as Markdown View this page as plain text	main	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated		Sandbox vs Tool Policy vs Elevated	related	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing	ssh-backend	SSH backend	OpenShell	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing		Sandboxing	configuration-reference	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/gateway/sandboxing		Sandboxing	related	web
+https://docs.openclaw.ai/gateway/openshell	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		Multi-agent sandbox and tools	related	web
 https://docs.openclaw.ai/gateway/sandboxing	https://community.openclaw.ai/		Get support	inaccessible-generated-skills-mountpoint	web
 https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/cli/sandbox		openclaw sandbox	related	web
 https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/cloud-workers		Cloud Workers	related	web
@@ -28660,12 +28637,8 @@ https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/san
 https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/gateway/security		Security	related	web
 https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		Multi-Agent Sandbox & Tools	multi-agent-overrides	web
 https://docs.openclaw.ai/gateway/sandboxing	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		Multi-Agent Sandbox & Tools	related	web
-https://docs.openclaw.ai/gateway/secrets/runtime-model	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecrets%2Fruntime-model.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/secrets/runtime-model	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecrets%2Fruntime-model.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/secrets/runtime-model	https://community.openclaw.ai/		Get support	onboarding-reference-preflight	web
 https://docs.openclaw.ai/gateway/secrets/runtime-model	https://docs.openclaw.ai/gateway/secrets/runtime-model.md		View as Markdown View this page as plain text	main	web
-https://docs.openclaw.ai/gateway/security	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/security	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/security	https://community.openclaw.ai/		Get support	where-each-section-moved	web
 https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/cli/policy		openclaw policy	security-pages	web
 https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/cli/security		openclaw security	security-pages	web
@@ -28762,15 +28735,11 @@ https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/gateway/secur
 https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/gateway/security/trust-model	trust-boundary-matrix	Trust boundary matrix	where-each-section-moved	web
 https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/gateway/trusted-proxy-auth		Trusted proxy auth	security-pages	web
 https://docs.openclaw.ai/gateway/security	https://docs.openclaw.ai/security/THREAT-MODEL-ATLAS		Threat model	security-pages	web
-https://docs.openclaw.ai/gateway/security/exposure-runbook	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Fexposure-runbook.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/security/exposure-runbook	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Fexposure-runbook.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/security/exposure-runbook	https://community.openclaw.ai/		Get support	review-checklist	web
 https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security		Security	Gateway exposure runbook	web
 https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security		Security	main	web
 https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security/audit-checks		Security audit checks	baseline-checks	web
 https://docs.openclaw.ai/gateway/security/exposure-runbook	https://docs.openclaw.ai/gateway/security/exposure-runbook.md		View as Markdown View this page as plain text	main	web
-https://docs.openclaw.ai/gateway/security/tool-permissions	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftool-permissions.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/security/tool-permissions	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftool-permissions.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://community.openclaw.ai/		Get support	no-filesystem%2Fshell-access-(provider-messaging-allowed)	web
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/cli/openclaw	operations-and-approval	OpenClaw setup agent	control-plane-tools	web
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/gateway/config-tools/built-in-tools	tools.openclaw	tools.openclaw.autoApproveChanges	control-plane-tools	web
@@ -28785,8 +28754,6 @@ https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/elevated		Elevated mode	sandboxing	web
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/multi-agent-sandbox-tools		Multi-Agent Sandbox & Tools	per-agent-access-profiles-(multi-agent)	web
 https://docs.openclaw.ai/gateway/security/tool-permissions	https://docs.openclaw.ai/tools/plugin		Plugins	plugins	web
-https://docs.openclaw.ai/gateway/security/trust-model	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftrust-model.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/security/trust-model	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Fsecurity%2Ftrust-model.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/security/trust-model	https://community.openclaw.ai/		Get support	reporting-security-issues	web
 https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/config-tools	tools-agenttoagent	tools.agentToAgent	scope%3A-one-trust-boundary-per-gateway	web
 https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/config-tools	tools-sessions	tools.sessions	scope%3A-one-trust-boundary-per-gateway	web
@@ -28795,8 +28762,6 @@ https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/g
 https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/operator-scopes	named-operator-roles	Named operator roles	scope%3A-one-trust-boundary-per-gateway	web
 https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/security/exposure-runbook		Gateway exposure runbook	scope%3A-one-trust-boundary-per-gateway	web
 https://docs.openclaw.ai/gateway/security/trust-model	https://docs.openclaw.ai/gateway/security/trust-model.md		View as Markdown View this page as plain text	main	web
-https://docs.openclaw.ai/gateway/telemetry	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Ftelemetry.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/gateway/telemetry	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fgateway%2Ftelemetry.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/gateway/telemetry	https://community.openclaw.ai/		Get support	disable-every-automatic-update-request	web
 https://docs.openclaw.ai/gateway/telemetry	https://docs.openclaw.ai/clawhub/telemetry		ClawHub telemetry	telemetry-controls	web
 https://docs.openclaw.ai/gateway/telemetry	https://docs.openclaw.ai/gateway/config-observability	telemetry	Configuration reference	disable-every-automatic-update-request	web
@@ -28812,8 +28777,6 @@ https://docs.openclaw.ai/gateway/telemetry	https://openclaw.ai/privacy		website 
 https://docs.openclaw.ai/gateway/telemetry	https://telemetry.openclaw.ai/		collection disclosure	Usage telemetry and update checks	web
 https://docs.openclaw.ai/gateway/telemetry	https://telemetry.openclaw.ai/		telemetry.openclaw.ai	approximate-location	web
 https://docs.openclaw.ai/gateway/telemetry	https://telemetry.openclaw.ai/		collection disclosure	main	web
-https://docs.openclaw.ai/help/faq	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fhelp%2Ffaq.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/help/faq	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fhelp%2Ffaq.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/help/faq	https://community.openclaw.ai/		community.openclaw.ai	miscellaneous	web
 https://docs.openclaw.ai/help/faq	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/help/faq	https://docs.openclaw.ai/gateway/configuration		Configuration	FAQ	web
@@ -28984,8 +28947,6 @@ https://docs.openclaw.ai/help/faq	https://docs.openclaw.ai/help/troubleshooting	
 https://docs.openclaw.ai/help/faq	https://docs.openclaw.ai/logging		Logging	Tail the latest log	web
 https://docs.openclaw.ai/help/faq	https://github.com/openclaw/openclaw/blob/main/SECURITY.md		security policy	miscellaneous	web
 https://docs.openclaw.ai/help/faq	https://github.com/openclaw/openclaw/issues/new/choose		GitHub issue chooser	miscellaneous	web
-https://docs.openclaw.ai/install	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/install	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/install	https://community.openclaw.ai/		Get support	troubleshooting%3A-openclaw-not-found	web
 https://docs.openclaw.ai/install	https://docs.openclaw.ai/channels		Connect a channel Message your agent from Telegram, Discord, Slack, WhatsApp, and more.	next%3A-run-onboarding-and-connect-a-channel	web
 https://docs.openclaw.ai/install	https://docs.openclaw.ai/install.md		View as Markdown View this page as plain text	main	web
@@ -29024,15 +28985,11 @@ https://docs.openclaw.ai/install	https://docs.openclaw.ai/vps		VPS Pick a provid
 https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw-windows-node/releases/latest		Windows Hub releases page	download-the-desktop-app	web
 https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		OpenClaw GitHub releases	download-the-desktop-app	web
 https://docs.openclaw.ai/install	https://github.com/openclaw/openclaw/releases		OpenClaw releases	download-the-desktop-app	web
-https://docs.openclaw.ai/install/development-channels	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall%2Fdevelopment-channels.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/install/development-channels	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall%2Fdevelopment-channels.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/install/development-channels	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/install/development-channels	https://docs.openclaw.ai/install/development-channels.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/install/development-channels	https://docs.openclaw.ai/install/installer		Installer internals	related	web
 https://docs.openclaw.ai/install/development-channels	https://docs.openclaw.ai/install/updating		Updating	related	web
 https://docs.openclaw.ai/install/development-channels	https://docs.openclaw.ai/reference/RELEASING		Release policy	related	web
-https://docs.openclaw.ai/install/updating	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall%2Fupdating.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/install/updating	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Finstall%2Fupdating.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/install/updating	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/install/updating	https://docs.openclaw.ai/channels/pairing		pairing	from-chat	web
 https://docs.openclaw.ai/install/updating	https://docs.openclaw.ai/cli/backup		Backup scratch cleanup	run-doctor	web
@@ -29119,8 +29076,6 @@ https://docs.openclaw.ai/install/updating	https://github.com/openclaw/openclaw/i
 https://docs.openclaw.ai/install/updating	https://github.com/openclaw/openclaw/issues/197910		#197910	recover-an-unfinished-publication-after-a-remount	web
 https://docs.openclaw.ai/install/updating	https://github.com/openclaw/openclaw/issues/201057		#201057	recover-an-unfinished-publication-after-a-remount	web
 https://docs.openclaw.ai/install/updating	https://github.com/openclaw/openclaw/issues/201874		#201874	host-prerequisites	web
-https://docs.openclaw.ai/nodes	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fnodes.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/nodes	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fnodes.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/nodes	https://community.openclaw.ai/		Get support	where-each-section-moved	web
 https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/cli/nodes		openclaw nodes	node-pages	web
 https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/gateway/protocol		Gateway protocol	Nodes	web
@@ -29196,8 +29151,6 @@ https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/nodes/troubleshooting		N
 https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/nodes/voicewake		Voice wake	node-pages	web
 https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/reference/device-models		Device model database	Nodes	web
 https://docs.openclaw.ai/nodes	https://docs.openclaw.ai/reference/device-models		Device model database	main	web
-https://docs.openclaw.ai/platforms	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/platforms	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplatforms.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/platforms	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway		Gateway	common-links	web
 https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/gateway/configuration		Configuration	common-links	web
@@ -29230,8 +29183,6 @@ https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/platforms/windows		W
 https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/start/getting-started		Getting Started	common-links	web
 https://docs.openclaw.ai/platforms	https://docs.openclaw.ai/vps		VPS hosting	vps-and-hosting	web
 https://docs.openclaw.ai/plugins	https://docs.openclaw.ai/tools/plugin		Redirecting		web
-https://docs.openclaw.ai/plugins/building-plugins	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplugins%2Fbuilding-plugins.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/plugins/building-plugins	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fplugins%2Fbuilding-plugins.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/plugins/building-plugins	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/plugins/building-plugins	https://docs.openclaw.ai/clawhub		ClawHub	Building plugins	web
 https://docs.openclaw.ai/plugins/building-plugins	https://docs.openclaw.ai/plugins/architecture		Plugin architecture	related	web
@@ -29269,8 +29220,6 @@ https://docs.openclaw.ai/plugins/building-plugins	https://github.com/openclaw/op
 https://docs.openclaw.ai/plugins/building-plugins	https://openclaw.ai/discord?from=docs-plugins-building-plugins		OpenClaw Discord	test-against-beta-releases	web
 https://docs.openclaw.ai/plugins/building-plugins	https://typescript-eslint.io/rules/no-deprecated		@typescript-eslint/no-deprecated	import-conventions	web
 https://docs.openclaw.ai/plugins/building-plugins	https://x.com/openclaw		@openclaw	test-against-beta-releases	web
-https://docs.openclaw.ai/start/getting-started	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/start/getting-started	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fgetting-started.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/start/getting-started	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		Channels	Send your first message	web
 https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/channels		Channels overview	related	web
@@ -29296,13 +29245,9 @@ https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/op
 https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/setup		Setup	related	web
 https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/start/wizard		Onboarding (CLI)	Complete onboarding	web
 https://docs.openclaw.ai/start/getting-started	https://docs.openclaw.ai/tools		Browse tools Browser, exec, web search, skills, and plugins.	what-to-do-next	web
-https://docs.openclaw.ai/start/lore	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Flore.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/start/lore	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Flore.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/start/lore	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/start/lore	https://docs.openclaw.ai/start/getting-started		Getting started	related	web
 https://docs.openclaw.ai/start/lore	https://docs.openclaw.ai/start/lore.md		View as Markdown View this page as plain text	main	web
-https://docs.openclaw.ai/start/multiplayer	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/start/multiplayer	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fmultiplayer.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/start/multiplayer	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/start/multiplayer	https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/routing-to-tunnel/dns		tunnel DNS routing	6.-give-widgets-a-separate-sandbox-origin	web
 https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/channels		Channels	before-you-begin	web
@@ -29377,8 +29322,6 @@ https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/tools/skills
 https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/web/control-ui		Control UI	step-3%3A-sign-the-team-in-to-the-control-ui	web
 https://docs.openclaw.ai/start/multiplayer	https://docs.openclaw.ai/web/control-ui/chat		Chat and code review	how-we-build-openclaw-with-openclaw	web
 https://docs.openclaw.ai/start/multiplayer	https://team.openclaw.ai/		team.openclaw.ai	how-we-build-openclaw-with-openclaw	web
-https://docs.openclaw.ai/start/setup	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/start/setup	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fsetup.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/start/setup	https://community.openclaw.ai/		Get support	related-docs	web
 https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/auth-credential-semantics	agent-copy-portability	Auth credential semantics	credential-storage-map	web
 https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/channels/discord		Discord	related-docs	web
@@ -29401,8 +29344,6 @@ https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/setup.md		Vi
 https://docs.openclaw.ai/start/setup	https://docs.openclaw.ai/start/wizard		Onboarding (CLI)	Setup	web
 https://docs.openclaw.ai/start/why-openclaw	https://anthropic.com/engineering/building-agents-with-the-claude-agent-sdk		Claude Agent SDK	the-vendor's-harness%2C-as-a-plugin	web
 https://docs.openclaw.ai/start/why-openclaw	https://arxiv.org/html/2603.12644v1		academic security case studies	governance	academic
-https://docs.openclaw.ai/start/why-openclaw	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/start/why-openclaw	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fstart%2Fwhy-openclaw.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/start/why-openclaw	https://community.openclaw.ai/		Get support	the-hardened-setup	web
 https://docs.openclaw.ai/start/why-openclaw	https://developers.openai.com/blog/codex-as-a-platform		described its open-source harness and platform integrations	the-vendor's-harness%2C-as-a-plugin	web
 https://docs.openclaw.ai/start/why-openclaw	https://docs.openclaw.ai/automation		scheduling	Why OpenClaw	web
@@ -29512,8 +29453,6 @@ https://docs.openclaw.ai/start/why-openclaw	https://openclaw.org/		OpenClaw Foun
 https://docs.openclaw.ai/start/why-openclaw	https://portal.nousresearch.com/privacy		Nous Portal privacy policy	governance	web
 https://docs.openclaw.ai/start/why-openclaw	https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation		a $75M round at a $1.5B valuation	governance	web
 https://docs.openclaw.ai/start/why-openclaw	https://www.paradigm.xyz/portfolio		Paradigm's portfolio	governance	web
-https://docs.openclaw.ai/tools	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/tools	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/tools	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		Automation	built-in-tool-categories	web
 https://docs.openclaw.ai/tools	https://docs.openclaw.ai/automation		Automation	related	web
@@ -29611,8 +29550,6 @@ https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web		Web tools	bui
 https://docs.openclaw.ai/tools	https://docs.openclaw.ai/tools/web-fetch		Web fetch	built-in-tool-categories	web
 https://docs.openclaw.ai/tools	https://docs.openclaw.ai/web/control-ui/panels	operator-terminal	Control UI terminal	built-in-tool-categories	web
 https://docs.openclaw.ai/tools/skills	https://agentskills.io/		AgentSkills	skill.md-format	web
-https://docs.openclaw.ai/tools/skills	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/tools/skills	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fskills.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/tools/skills	https://clawhub.ai/		ClawHub	installing-from-clawhub	web
 https://docs.openclaw.ai/tools/skills	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/clawhub		ClawHub Browse and install community skills.	Skills	web
@@ -29644,8 +29581,6 @@ https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills-conf
 https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills-config		Skills config Full skills.* config schema and agent allowlists.	related	web
 https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/skills.md		View as Markdown View this page as plain text	main	web
 https://docs.openclaw.ai/tools/skills	https://docs.openclaw.ai/tools/slash-commands		Slash commands How skill slash commands are registered and routed.	related	web
-https://docs.openclaw.ai/tools/slash-commands	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/tools/slash-commands	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Ftools%2Fslash-commands.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/tools/slash-commands	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/line		LINE	bundled-plugin-commands	web
 https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/channels/pairing		Pairing	bundled-plugin-commands	web
@@ -29675,8 +29610,6 @@ https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/sla
 https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/steer		Steer	core-commands	web
 https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/steer		Steer Guide the agent mid-run with /steer .	related	web
 https://docs.openclaw.ai/tools/slash-commands	https://docs.openclaw.ai/tools/tts		TTS	core-commands	web
-https://docs.openclaw.ai/web/control-ui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/web/control-ui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Fcontrol-ui.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		official support	feedback-and-bug-reports	web
 https://docs.openclaw.ai/web/control-ui	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/gateway/health		Health Checks	related	web
@@ -29785,8 +29718,6 @@ https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/dashboard		
 https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/tui		TUI	related	web
 https://docs.openclaw.ai/web/control-ui	https://docs.openclaw.ai/web/webchat		WebChat	related	web
 https://docs.openclaw.ai/web/control-ui	https://github.com/openclaw/openclaw/security/policy		private security reporting	feedback-and-bug-reports	web
-https://docs.openclaw.ai/web/tui	https://chatgpt.com/?hints=search&q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		Open in ChatGPT Ask questions about this page	main	web
-https://docs.openclaw.ai/web/tui	https://claude.ai/new?q=Read+from+https%3A%2F%2Fdocs.openclaw.ai%2Fweb%2Ftui.md+so+I+can+ask+questions+about+it		Open in Claude Ask questions about this page	main	web
 https://docs.openclaw.ai/web/tui	https://community.openclaw.ai/		Get support	related	web
 https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli		CLI Reference	related	web
 https://docs.openclaw.ai/web/tui	https://docs.openclaw.ai/cli/config		Config	related	web
