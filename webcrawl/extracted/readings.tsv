@@ -488,6 +488,8 @@ http://en.chuvash.org/e/43687576617368206d616e75616c	reviewed	notes/web/sol/sour
 http://en.chuvash.org/e/436875766173682d456e676c6973682044696374696f6e617279	reviewed	notes/web/sol/source-d8aa3059d330c802.md	1795958689
 http://en.cppreference.com/w/cpp/container/map/find	reviewed	notes/web/sol/source-f92c66e4d905885f.md	1795958688
 http://en.cppreference.com/w/cpp/container/vector/emplace_back	reviewed	notes/web/sol/source-a60871be45e6d4bf.md	1795958687
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	reviewed	notes/web/sol/source-5138aa8ee41a1bdd.md	1795984398
+http://en.cppreference.com/w/cpp/thread/future_errc	reviewed	notes/web/sol/source-0000fc31b05f502c.md	1795984399
 http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	reviewed	notes/web/sol/source-d707ce2daf281787.md	1795958690
 http://en.ido.li/	reviewed	notes/web/sol/source-1790e610d0720137.md	1795958687
 http://en.wikipedia.org/wiki/12-step_program	reviewed	notes/web/sol/source-838d785cebb7e348.md	1795958690
@@ -752,6 +754,7 @@ http://github.com/ROCm	reviewed	notes/web/sol/source-6eb0bb79fdf6caa3.md	1795959
 http://github.com/falconn-lib/falconn	reviewed	notes/web/sol/source-3bb5c35558f34d1c.md	1795967240
 http://github.com/flann-lib/flann	reviewed	notes/web/sol/source-1ff2479941b6ce3f.md	1795967006
 http://github.com/hoehrmann	insufficient source	Insufficient publisher prose	1795959945
+http://github.com/intrinsiclabsai/gbnfgen	reviewed	notes/web/sol/source-8fb8cabf7a28ce31.md	1795984400
 http://github.com/microsoft/SPTAG	reviewed	notes/web/sol/source-f51f16c6646ecf56.md	1795967007
 http://github.com/nmslib/hnswlib	reviewed	notes/web/sol/source-8e0c751fe97f8d75.md	1795967237
 http://github.com/pgvector	reviewed	notes/web/sol/source-ad725492f4636ba3.md	1795967237
@@ -1497,6 +1500,7 @@ http://pubs.opengroup.org/onlinepubs/009695399/functions/getpwuid.html	reviewed	
 http://pulaagu.com/	reviewed	notes/web/sol/source-8ee58beba06d6c71.md	1795962350
 http://pulaar.org/	reviewed	notes/web/sol/source-a859c3894f472903.md	1795962350
 http://purl.org/dc/elements/1.1/language	reviewed	notes/web/sol/source-01ee56a19a32a098.md	1795962349
+http://qanything.ai/	insufficient source	Insufficient publisher prose	1795984388
 http://qdrant.tech/	reviewed	notes/web/sol/source-ef37780f6055b589.md	1795967007
 http://qspace.qu.edu.qa/bitstream/10576/10736/3/LIS%20paper%20proof.pdf	insufficient source	Insufficient publisher prose	1795962336
 http://radyo.kernewegva.com/	reviewed	notes/web/sol/source-2f35381b9543932c.md	1795962350
@@ -1530,6 +1534,7 @@ http://reviews.llvm.org/rL247416	insufficient source	Insufficient publisher pros
 http://reviews.llvm.org/rL247417	insufficient source	Insufficient publisher prose	1795965800
 http://reviews.llvm.org/rL247420	insufficient source	Insufficient publisher prose	1795965817
 http://revo.bierfaristo.com/vortpunoj.html	reviewed	notes/web/sol/source-46914a56f70ef54a.md	1795962590
+http://rfc7159.net/rfc7159	reviewed	notes/web/sol/source-f168883ffa1ba0d0.md	1795984400
 http://rhaas.blogspot.com/2012/04/did-i-say-32-cores-how-about-64.html	reviewed	notes/web/sol/source-bc9c6e9b1973daff.md	1795962591
 http://rifondou.walon.org/bernus-rif.html	reviewed	notes/web/sol/source-a973b3c27a92e90d.md	1795962608
 http://rifondou.walon.org/index-engl.html	reviewed	notes/web/sol/source-fc490228f5c962e7.md	1795962609
@@ -2700,12 +2705,23 @@ http://www.antipope.org/charlie/blog-static/2022/03	reviewed	notes/web/sol/sourc
 http://www.antipope.org/charlie/blog-static/2022/03/a-letter-from-ukrainian-artist.html	reviewed	notes/web/sol/source-ac93398dc802cbc3.md	1795982579
 http://www.antipope.org/charlie/blog-static/2022/03/yokai-land-qa.html	reviewed	notes/web/sol/source-1a76f1266fd5f931.md	1795982592
 http://www.antipope.org/charlie/blog-static/2022/04	reviewed	notes/web/sol/source-68f8094d3748a0e6.md	1795947240
+http://www.antipope.org/charlie/blog-static/2022/04/hugos-2022.html	reviewed	notes/web/sol/source-8ae58bc8895a5f6d.md	1795983051
 http://www.antipope.org/charlie/blog-static/2022/05	reviewed	notes/web/sol/source-35d7c795fcd15452.md	1795947240
+http://www.antipope.org/charlie/blog-static/2022/05/roe-v-wade-v-sanity.html	reviewed	notes/web/sol/source-fd7a4e098e4f024b.md	1795983134
 http://www.antipope.org/charlie/blog-static/2022/06	reviewed	notes/web/sol/source-6439c40016145e42.md	1795947240
 http://www.antipope.org/charlie/blog-static/2022/07	reviewed	notes/web/sol/source-4131ecb235bfa58e.md	1795947241
 http://www.antipope.org/charlie/blog-static/2022/08	reviewed	notes/web/sol/source-58357a534f9065a3.md	1795947241
+http://www.antipope.org/charlie/blog-static/2022/08/chicon-8-schedule.html	reviewed	notes/web/sol/source-9113866c0eaa88b9.md	1795983187
+http://www.antipope.org/charlie/blog-static/2022/08/the-end-of-education.html	reviewed	notes/web/sol/source-cef8832b2f37480d.md	1795983307
 http://www.antipope.org/charlie/blog-static/2022/09	reviewed	notes/web/sol/source-998ae376460fdf6c.md	1795947241
+http://www.antipope.org/charlie/blog-static/2022/09/necroqueen.html	reviewed	notes/web/sol/source-b020e5a1ed768036.md	1795983351
 http://www.antipope.org/charlie/blog-static/2022/10	reviewed	notes/web/sol/source-76c0cc8e951ebd36.md	1795947241
+http://www.antipope.org/charlie/blog-static/2022/10/upcoming-blog-outage.html	reviewed	notes/web/sol/source-8485e51de714828a.md	1795983351
+http://www.antipope.org/charlie/blog-static/2022/11	reviewed	notes/web/sol/source-9b2b9b07a331145b.md	1795984399
+http://www.antipope.org/charlie/blog-static/2022/12	reviewed	notes/web/sol/source-40fad57cd98c0c9c.md	1795984398
+http://www.antipope.org/charlie/blog-static/2023/01	reviewed	notes/web/sol/source-f8a855760af66130.md	1795984400
+http://www.antipope.org/charlie/blog-static/2023/02	reviewed	notes/web/sol/source-d9d6ff5de72fc2be.md	1795984399
+http://www.antipope.org/charlie/blog-static/2023/03	reviewed	notes/web/sol/source-29f4232863c499c4.md	1795984399
 http://www.antipope.org/charlie/blog-static/administrative	reviewed	notes/web/sol/source-19b3f2c97adbbdd8.md	1795947254
 http://www.antipope.org/charlie/blog-static/archives.html	reviewed	notes/web/sol/source-4ed5a7bcef1a3a64.md	1795948528
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-de.html	reviewed	notes/web/sol/source-bda6bd637fe89173.md	1795947254
@@ -2925,6 +2941,7 @@ http://www.cozylittlebookjournal.com/	reviewed	notes/web/sol/source-acbf935ba838
 http://www.cpll.lu/ortho/intro_ortho.html	reviewed	notes/web/sol/source-43a3a31369f6eae2.md	1795968722
 http://www.cpll.lu/pdf/loi_2004.pdf	reviewed	notes/web/sol/source-f6a1c5bff14a009b.md	1795968757
 http://www.cplusplus.com/doc/tutorial/namespaces	reviewed	notes/web/sol/source-d0e27719b605b4d2.md	1795968741
+http://www.cplusplus.com/reference/cfenv/feupdateenv	reviewed	notes/web/sol/source-5424f5dcc1d203dd.md	1795984400
 http://www.craig-wood.com/nick/articles/pi-chudnovsky	reviewed	notes/web/sol/source-a45acb848aa22ed7.md	1795968742
 http://www.crazyverse.com/ido/ido_for_all.pdf	reviewed	notes/web/sol/source-b33c996c96d0a3a1.md	1795968773
 http://www.cree.name/genuki/dates.htm	reviewed	notes/web/sol/source-505875b3abc8679b.md	1795968757
@@ -3580,6 +3597,7 @@ http://www.kdnuggets.com/polls/2007/data_mining_methodology.htm	reviewed	notes/w
 http://www.keil.com/support/man/docs/c51/c51_xe.htm	insufficient source	Insufficient publisher prose	1795971016
 http://www.kerala.gov.in/index.php?option=com_content&view=article&id=2877&Itemid=2330	reviewed	notes/web/sol/source-558c816178895324.md	1795971030
 http://www.kerala.gov.in/index.php?option=com_content&view=category&layout=blog&id=1337&Itemid=3311	reviewed	notes/web/sol/source-44fc5842008250d8.md	1795971049
+http://www.kernel.org/	reviewed	notes/web/sol/source-46ba6ee5935bd715.md	1795983954
 http://www.kernewegva.com/PDFs/glossary_140810.pdf	reviewed	notes/web/sol/source-0d9eba7876593f44.md	1795971064
 http://www.kernewegva.com/medhelweyth.html	reviewed	notes/web/sol/source-e79e4aee9cb0d8ab.md	1795971079
 http://www.kernowek.net/	reviewed	notes/web/sol/source-8ad81653ac4425f6.md	1795971080
@@ -4391,6 +4409,7 @@ http://www.svt.se/nyheter/inrikes/svenskan-blir-inte-officiellt-sprak	reviewed	n
 http://www.swampshark.com/	insufficient source	Insufficient publisher prose	1795974538
 http://www.swebench.com/	reviewed	notes/web/sol/source-86e00d44d5ce7048.md	1795974560
 http://www.symantec.com/security_response/writeup.jsp?docid=2000-122113-1425-99&tabid=2	insufficient source	Insufficient publisher prose	1795974538
+http://www.syndatis.com/	reviewed	notes/web/sol/source-8cdbbd22ade65599.md	1795984413
 http://www.synthesist.net/	reviewed	notes/web/sol/source-c419634c8f169340.md	1795974562
 http://www.sztaki.hu/?en=	reviewed	notes/web/sol/source-7888869fc4901c1f.md	1795974562
 http://www.t3x.org/subc	reviewed	notes/web/sol/source-f29752a3020f9d14.md	1795974561
@@ -5004,15 +5023,197 @@ https://af.wikipedia.org/wiki/Korsikaans	reviewed	notes/web/sol/source-63827dbb9
 https://af.wikipedia.org/wiki/Kroaties	reviewed	notes/web/sol/source-e6b4e7690e431ea5.md	1795982795
 https://af.wikipedia.org/wiki/Kunsmatige_taal	reviewed	notes/web/sol/source-53f21b846f69d938.md	1795982796
 https://af.wikipedia.org/wiki/Lao_(taal)	reviewed	notes/web/sol/source-aa2823422a1a7c24.md	1795982796
+https://af.wikipedia.org/wiki/Latyn	reviewed	notes/web/sol/source-0aa8aadbce3b3113.md	1795983012
+https://af.wikipedia.org/wiki/Lets	reviewed	notes/web/sol/source-cb8decd7e823db17.md	1795983013
+https://af.wikipedia.org/wiki/Limburgs	reviewed	notes/web/sol/source-39db26e36214abce.md	1795983013
+https://af.wikipedia.org/wiki/Lingala	reviewed	notes/web/sol/source-1c30047c5d0c6ac1.md	1795983013
+https://af.wikipedia.org/wiki/Litaus	reviewed	notes/web/sol/source-27cfedf891985b1f.md	1795983015
+https://af.wikipedia.org/wiki/Luganda	reviewed	notes/web/sol/source-f30133ae4b6c8e06.md	1795983014
+https://af.wikipedia.org/wiki/Luxemburgs	reviewed	notes/web/sol/source-eeb5f99619667162.md	1795983014
+https://af.wikipedia.org/wiki/Lys_van_magte_van_tien	reviewed	notes/web/sol/source-dc8fb0716a1d2858.md	1795983015
+https://af.wikipedia.org/wiki/Malayalam	reviewed	notes/web/sol/source-9e76fd9c2229c025.md	1795983014
+https://af.wikipedia.org/wiki/Maleis	reviewed	notes/web/sol/source-18f34d71bbd6bb46.md	1795983014
+https://af.wikipedia.org/wiki/Malgassies	reviewed	notes/web/sol/source-456433a4c1fb97c6.md	1795983014
+https://af.wikipedia.org/wiki/Maltees	reviewed	notes/web/sol/source-2fc5e9e63d43acc0.md	1795983013
+https://af.wikipedia.org/wiki/Manx-Gaelies	reviewed	notes/web/sol/source-3605b170e01d5aa2.md	1795983027
+https://af.wikipedia.org/wiki/Maori_(taal)	reviewed	notes/web/sol/source-7b6ef509976eaabf.md	1795983027
+https://af.wikipedia.org/wiki/Marathi	reviewed	notes/web/sol/source-dcce69a45e90a995.md	1795983027
+https://af.wikipedia.org/wiki/Marshallees	reviewed	notes/web/sol/source-b3aed936b6e2cd36.md	1795983026
+https://af.wikipedia.org/wiki/Masedonies	reviewed	notes/web/sol/source-c630f3e40f8fddcd.md	1795983028
+https://af.wikipedia.org/wiki/Melissa_rekenaarwurm	reviewed	notes/web/sol/source-b24b2be8de8d8114.md	1795983029
+https://af.wikipedia.org/wiki/Microsoft	reviewed	notes/web/sol/source-3ed577e72b0bc2d9.md	1795983027
+https://af.wikipedia.org/wiki/Microsoft_Windows	reviewed	notes/web/sol/source-c97e7677f3fa998a.md	1795983028
+https://af.wikipedia.org/wiki/Moldawies	reviewed	notes/web/sol/source-1299ab756625a92c.md	1795983028
+https://af.wikipedia.org/wiki/Mongools	reviewed	notes/web/sol/source-3a514c75c3bc2b14.md	1795983033
+https://af.wikipedia.org/wiki/MySQL	reviewed	notes/web/sol/source-a9fc4bfd34c73356.md	1795983028
+https://af.wikipedia.org/wiki/Nauruaans	reviewed	notes/web/sol/source-f637fd33c5c42a44.md	1795983028
+https://af.wikipedia.org/wiki/Navajo_(taal)	reviewed	notes/web/sol/source-c8574f315dfc5298.md	1795983031
+https://af.wikipedia.org/wiki/Nederlands	reviewed	notes/web/sol/source-7fe8adfc76a917b1.md	1795983045
+https://af.wikipedia.org/wiki/Nepalees	reviewed	notes/web/sol/source-000ab05841f8bf3f.md	1795983050
+https://af.wikipedia.org/wiki/Noord-Ndebele	reviewed	notes/web/sol/source-3a980b2feb1d0a5f.md	1795983045
+https://af.wikipedia.org/wiki/Noord-Samies	reviewed	notes/web/sol/source-a14262b52423cd45.md	1795983049
+https://af.wikipedia.org/wiki/Noors	reviewed	notes/web/sol/source-abbaa84a652bf318.md	1795983051
+https://af.wikipedia.org/wiki/Nynorsk	reviewed	notes/web/sol/source-5c76f2b13dd0ff5e.md	1795983045
+https://af.wikipedia.org/wiki/OCLC	reviewed	notes/web/sol/source-6dc5d840a6cec7ca.md	1795983051
+https://af.wikipedia.org/wiki/Oeigoers	reviewed	notes/web/sol/source-de12ce41326cdc76.md	1795983048
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	reviewed	notes/web/sol/source-99d3d6de637cc2cb.md	1795983050
+https://af.wikipedia.org/wiki/Oerdoe	reviewed	notes/web/sol/source-3110f803d4ff9d07.md	1795983074
+https://af.wikipedia.org/wiki/Oesbekies	reviewed	notes/web/sol/source-0e99c33ca99405f0.md	1795983076
+https://af.wikipedia.org/wiki/Oksitaans	reviewed	notes/web/sol/source-b022dad78d39298f.md	1795983076
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	reviewed	notes/web/sol/source-68fc70828207f503.md	1795983078
+https://af.wikipedia.org/wiki/Oracle_Corporation	reviewed	notes/web/sol/source-88922ac82b8bcaae.md	1795983077
+https://af.wikipedia.org/wiki/Oriya	reviewed	notes/web/sol/source-ecb79bcbfe716b1c.md	1795983077
+https://af.wikipedia.org/wiki/Oromo	reviewed	notes/web/sol/source-7615600613ee88eb.md	1795983077
+https://af.wikipedia.org/wiki/Osseties	reviewed	notes/web/sol/source-1fbc4516a5551c1d.md	1795983078
+https://af.wikipedia.org/wiki/Ou_Kerkslawies	reviewed	notes/web/sol/source-a8d846e49d6a6a75.md	1795983077
+https://af.wikipedia.org/wiki/Pali	reviewed	notes/web/sol/source-12627d0f51d4e3a3.md	1795983078
+https://af.wikipedia.org/wiki/Pandjabi	reviewed	notes/web/sol/source-4f95fdaa0419dda1.md	1795983133
+https://af.wikipedia.org/wiki/Pasjtoe	reviewed	notes/web/sol/source-4da376bba049663e.md	1795983132
+https://af.wikipedia.org/wiki/Persies	reviewed	notes/web/sol/source-e504a0d0ae3216ef.md	1795983133
+https://af.wikipedia.org/wiki/Pools	reviewed	notes/web/sol/source-4ddf9048f982b30f.md	1795983134
+https://af.wikipedia.org/wiki/Portugees	reviewed	notes/web/sol/source-2c39c3f9e45fd953.md	1795983132
+https://af.wikipedia.org/wiki/PostgreSQL	reviewed	notes/web/sol/source-8b70121ef3d38e44.md	1795983134
+https://af.wikipedia.org/wiki/Privaatheid	reviewed	notes/web/sol/source-29553a5add35395b.md	1795983134
+https://af.wikipedia.org/wiki/Quechua	reviewed	notes/web/sol/source-af859cb11772e976.md	1795983133
+https://af.wikipedia.org/wiki/Roemeens	reviewed	notes/web/sol/source-8a9f3096ff435fb5.md	1795983133
+https://af.wikipedia.org/wiki/Romansch	reviewed	notes/web/sol/source-e5215f51cba9e903.md	1795983134
+https://af.wikipedia.org/wiki/Russies	reviewed	notes/web/sol/source-3167936d348bd092.md	1795983150
+https://af.wikipedia.org/wiki/Samoaans	reviewed	notes/web/sol/source-609d332b7dd12f64.md	1795983146
+https://af.wikipedia.org/wiki/Sango	reviewed	notes/web/sol/source-9f74366db5bb9431.md	1795983147
+https://af.wikipedia.org/wiki/Sanskrit	reviewed	notes/web/sol/source-ab8b8c4432e5fba1.md	1795983151
+https://af.wikipedia.org/wiki/Sardies	reviewed	notes/web/sol/source-e35f393767385657.md	1795983150
+https://af.wikipedia.org/wiki/Serwies	reviewed	notes/web/sol/source-725b404be0c23f2f.md	1795983149
+https://af.wikipedia.org/wiki/Serwo-Kroaties	reviewed	notes/web/sol/source-db94f140a458d9f6.md	1795983151
+https://af.wikipedia.org/wiki/Shona_(taal)	reviewed	notes/web/sol/source-1c7dec4993ba6238.md	1795983151
+https://af.wikipedia.org/wiki/Sindhi	reviewed	notes/web/sol/source-f6c18e1f12c0dd67.md	1795983149
+https://af.wikipedia.org/wiki/Singalees	reviewed	notes/web/sol/source-fbbdc1816a6d71f1.md	1795983149
+https://af.wikipedia.org/wiki/Skots-Gaelies	reviewed	notes/web/sol/source-96aa78c147a496f7.md	1795983151
+https://af.wikipedia.org/wiki/Slowaaks	reviewed	notes/web/sol/source-ee5c425bb1628c3d.md	1795983165
+https://af.wikipedia.org/wiki/Sloweens	reviewed	notes/web/sol/source-40906f201fcd62ba.md	1795983150
+https://af.wikipedia.org/wiki/Soendanees	reviewed	notes/web/sol/source-df4c3b75a38a4a06.md	1795983151
+https://af.wikipedia.org/wiki/Somalies	reviewed	notes/web/sol/source-2f338291eba77eb1.md	1795983168
+https://af.wikipedia.org/wiki/Spaans	reviewed	notes/web/sol/source-db0ab332ccc626c6.md	1795983166
+https://af.wikipedia.org/wiki/Suid-Ndebele	reviewed	notes/web/sol/source-3235db99a5cae65d.md	1795983169
+https://af.wikipedia.org/wiki/Suid-Sotho	reviewed	notes/web/sol/source-9d9863dfebb433f3.md	1795983164
+https://af.wikipedia.org/wiki/Swahili	reviewed	notes/web/sol/source-6ad37eefeda7f78e.md	1795983168
+https://af.wikipedia.org/wiki/Swazi	reviewed	notes/web/sol/source-90076f2c62a445aa.md	1795983169
+https://af.wikipedia.org/wiki/Sweeds	reviewed	notes/web/sol/source-75332f684fc95b80.md	1795983169
+https://af.wikipedia.org/wiki/Tadjiks	reviewed	notes/web/sol/source-28f773169464e583.md	1795983168
+https://af.wikipedia.org/wiki/Tagalog	reviewed	notes/web/sol/source-b7b49d8b7801b141.md	1795983167
+https://af.wikipedia.org/wiki/Tahitiaans	reviewed	notes/web/sol/source-0a606eafa711e012.md	1795983193
+https://af.wikipedia.org/wiki/Tamil	reviewed	notes/web/sol/source-3cfe601864c1af1a.md	1795983186
+https://af.wikipedia.org/wiki/Tartaars	reviewed	notes/web/sol/source-0ce9ba3e1c1a73ab.md	1795983193
+https://af.wikipedia.org/wiki/Telugu	reviewed	notes/web/sol/source-d9eccc9dbd3eaf6e.md	1795983191
+https://af.wikipedia.org/wiki/Thai	reviewed	notes/web/sol/source-ab83b36a29ccfa98.md	1795983350
+https://af.wikipedia.org/wiki/Tibettaans	reviewed	notes/web/sol/source-64b71ca21df593fd.md	1795983349
+https://af.wikipedia.org/wiki/Tigrinja	reviewed	notes/web/sol/source-ee22e442c17480e5.md	1795983351
+https://af.wikipedia.org/wiki/Tongaans	reviewed	notes/web/sol/source-70895018cbe7b72e.md	1795983351
+https://af.wikipedia.org/wiki/Tsjeggies	reviewed	notes/web/sol/source-08402c2496258ee4.md	1795983372
+https://af.wikipedia.org/wiki/Tsjetsjnies	reviewed	notes/web/sol/source-c2270cf7a136a6e0.md	1795983374
+https://af.wikipedia.org/wiki/Tsjoewasjies	reviewed	notes/web/sol/source-01613c536e7bce72.md	1795983373
+https://af.wikipedia.org/wiki/Tsonga	reviewed	notes/web/sol/source-997fb97a754c7191.md	1795984400
+https://af.wikipedia.org/wiki/Tswana	reviewed	notes/web/sol/source-6db5d24357beb607.md	1795984414
+https://af.wikipedia.org/wiki/Turkmeens	reviewed	notes/web/sol/source-647e0cfc8f88001b.md	1795984413
+https://af.wikipedia.org/wiki/Turks	reviewed	notes/web/sol/source-212661a072c201d6.md	1795984413
+https://af.wikipedia.org/wiki/URI	reviewed	notes/web/sol/source-29c9ee81575d7d96.md	1795984412
+https://afranaphproject.afranaphdatabase.com/images/stories/downloads/casefiles/YorubaGS.pdf	reviewed	notes/web/sol/source-f7ae4a5f3a7000fd.md	1795983187
+https://africa-facts.org/top-10-most-spoken-languages-in-africa	reviewed	notes/web/sol/source-4597c326bd5ee2ad.md	1795983193
+https://africa.businessinsider.com/local/lifestyle/niger-downgrades-french-as-it-distances-from-its-colonial-past-with-a-new-official/xl6ldbr	reviewed	notes/web/sol/source-f54d0163514f60e9.md	1795983205
+https://africa.espn.com/college-football/preview/_/gameId/401754544	reviewed	notes/web/sol/source-58160dbedbbcca5f.md	1795983187
+https://afrikaans.com/	reviewed	notes/web/sol/source-7b622dc5622dc61d.md	1795983188
+https://afriprov.org/nov2001	reviewed	notes/web/sol/source-b52a0c4487d4783b.md	1795983373
+https://afsiemreap.com/	reviewed	notes/web/sol/source-841f855a19ae79cd.md	1795983373
+https://agentica-project.com/	reviewed	notes/web/sol/source-4ad68d3e7e9702af.md	1795983373
+https://agents.md/	reviewed	notes/web/sol/source-e7c64f1131461e39.md	1795983374
+https://agents.runpod.io/	reviewed	notes/web/sol/source-9399b946dbf9c19e.md	1795983374
+https://agentskills.io/	reviewed	notes/web/sol/source-0a8f0e808225fe01.md	1795983373
+https://agentskills.io/home	reviewed	notes/web/sol/source-0a8f0e808225fe01.md	1795983388
+https://agentskills.io/skill-creation/evaluating-skills	reviewed	notes/web/sol/source-4f9e42d107b9824a.md	1795983374
+https://agentskills.io/specification	reviewed	notes/web/sol/source-f36ae4007ec3a8cf.md	1795983374
+https://agpt.co/	reviewed	notes/web/sol/source-2ce7c1f399a06ecc.md	1795983387
 https://agpt.co/docs	reviewed	notes/web/sol/source-0c02e44788a86932.md	1795962200
+https://agpt.co/docs/classic	reviewed	notes/web/sol/source-7be7fc44dcc1e31a.md	1795983387
+https://agpt.co/docs/llms-full.txt	reviewed	notes/web/sol/source-852df1e4db2148e3.md	1795983537
+https://agpt.co/docs/llms.txt	reviewed	notes/web/sol/source-c95226172b5f61e4.md	1795983575
 https://agpt.co/docs/platform/api-and-integrations/api-guide	reviewed	notes/web/sol/source-a230ccc9c9dd19b0.md	1795962207
+https://agpt.co/docs/platform/api-and-integrations/api-guide/api-conventions	reviewed	notes/web/sol/source-4c271fd3d32161bf.md	1795983526
+https://agpt.co/docs/platform/api-and-integrations/api-guide/authentication	reviewed	notes/web/sol/source-f53c65d5f29db7f9.md	1795983535
+https://agpt.co/docs/platform/api-and-integrations/api-guide/environments	reviewed	notes/web/sol/source-27db23d7bcf5d135.md	1795983571
+https://agpt.co/docs/platform/api-and-integrations/api-guide/mcp-server	reviewed	notes/web/sol/source-06ec06ad00d7b27b.md	1795983572
+https://agpt.co/docs/platform/api-and-integrations/api-guide/migrate-from-v1	reviewed	notes/web/sol/source-8f304649d850a5c9.md	1795983575
+https://agpt.co/docs/platform/api-and-integrations/api-guide/quickstart	reviewed	notes/web/sol/source-d5f51fa5d8abb16d.md	1795983574
+https://agpt.co/docs/platform/api-and-integrations/api-guide/running-agents	reviewed	notes/web/sol/source-5a6381ce981e6f92.md	1795983572
+https://agpt.co/docs/platform/api-and-integrations/oauth-guide	reviewed	notes/web/sol/source-69b5c005a2e7b650.md	1795983571
+https://agpt.co/docs/platform/self-hosting/advanced_setup	reviewed	notes/web/sol/source-bf8ea4359cf62b0e.md	1795983573
+https://agpt.co/docs/platform/self-hosting/client-ip	reviewed	notes/web/sol/source-11eb7bdd389605b3.md	1795983598
 https://agpt.co/docs/platform/self-hosting/getting-started	reviewed	notes/web/sol/source-ea96b9ad060ee69d.md	1795962209
 https://agpt.co/docs/platform/self-hosting/installer	reviewed	notes/web/sol/source-90b38c804dc06934.md	1795962209
 https://agpt.co/docs/platform/self-hosting/single-container	reviewed	notes/web/sol/source-0fba65b2a4837f1d.md	1795962210
+https://agpt.co/docs/platform/using-ai-services/copilot-local-llm	reviewed	notes/web/sol/source-11585449dd5c4425.md	1795983573
+https://agpt.co/docs/platform/using-ai-services/d_id	reviewed	notes/web/sol/source-49d2ba5b2416cb1d.md	1795983571
+https://agpt.co/docs/platform/using-the-platform/sharing-and-exporting	reviewed	notes/web/sol/source-e474b6a4d3e37b2d.md	1795983598
 https://agpt.co/experts	reviewed	notes/web/sol/source-76e9ed1a91b66849.md	1795962201
+https://agpt.co/experts/jules	reviewed	notes/web/sol/source-1534ea9a84729b9b.md	1795983573
+https://agpt.co/experts/kai	reviewed	notes/web/sol/source-59f1c2d9f11300a8.md	1795983599
+https://agpt.co/experts/maria	reviewed	notes/web/sol/source-c75e6a81510ed0aa.md	1795983598
+https://agpt.co/experts/max	reviewed	notes/web/sol/source-7740854d36cac65b.md	1795983597
 https://agpt.co/how-it-works	reviewed	notes/web/sol/source-c4bf5f228837f902.md	1795962209
+https://agpt.co/integrations	reviewed	notes/web/sol/source-8bada7c8e8e03efe.md	1795983597
 https://agpt.co/pricing	reviewed	notes/web/sol/source-9a880aeddb0d8bf6.md	1795962210
 https://agpt.co/product/build	reviewed	notes/web/sol/source-2077ccc8ae956310.md	1795962210
+https://agricola.nal.usda.gov/cgi-bin/Pwebrecon.cgi?DB=local&CNT=20&CMD=0897910818	reviewed	notes/web/sol/source-2e32308d89ae8f27.md	1795983599
+https://agricola.nal.usda.gov/cgi-bin/Pwebrecon.cgi?DB=local&CNT=20&CMD=9780136116745	reviewed	notes/web/sol/source-2e32308d89ae8f27.md	1795983614
+https://ahotsak.eus/english	reviewed	notes/web/sol/source-44ae0b0224a60168.md	1795983597
+https://ai-dynamo.org/slack	insufficient source	Insufficient publisher prose	1795983584
+https://ai-prophet.github.io/pm_ranking/blogpost/ranking_llm_250727.html	reviewed	notes/web/sol/source-c16685355407da57.md	1795983599
+https://ai.azure.com/explore/models/Phi-3-mini-128k-instruct/version/5/registry/azureml	insufficient source	Insufficient publisher prose	1795983584
+https://ai.facebook.com/blog/how-ai-is-getting-better-at-detecting-hate-speech	reviewed	notes/web/sol/source-3f0528e943f40055.md	1795983600
+https://ai.facebook.com/blog/large-language-model-llama-meta-ai	reviewed	notes/web/sol/source-3db09fede3301fdc.md	1795984414
+https://ai.facebook.com/subscribe	insufficient source	Insufficient publisher prose	1795983584
+https://ai.glossika.com/language/learn-manx	reviewed	notes/web/sol/source-b3f095ffc91ed8d1.md	1795983598
+https://ai.google.dev/gemini-api/docs/audio	insufficient source	Insufficient publisher prose	1795983584
+https://ai.google.dev/gemma	reviewed	notes/web/sol/source-ae35bf07a68225bc.md	1795983599
+https://ai.google.dev/gemma/docs	reviewed	notes/web/sol/source-8319343c18f5f86a.md	1795983597
+https://ai.google.dev/models/gemini	insufficient source	Insufficient publisher prose	1795983603
+https://ai.google/discover/foundation-models	reviewed	notes/web/sol/source-7bddb731cc135da7.md	1795983613
+https://ai.google/discover/palm2	reviewed	notes/web/sol/source-e116708067ab7ab6.md	1795983615
+https://ai.google/responsibility/principles	reviewed	notes/web/sol/source-4e884629847b4ada.md	1795983615
+https://ai.googleblog.com/2021/08/improved-detection-of-elusive-polyps.html	reviewed	notes/web/sol/source-e4615de24fdaf3e7.md	1795983614
+https://ai.googleblog.com/2022	reviewed	notes/web/sol/source-cdfa64e9c7cd4e5b.md	1795983614
+https://ai.meta.com/about	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/blog	reviewed	notes/web/sol/source-191cc99ce0bbb92f.md	1795983615
+https://ai.meta.com/blog/llama-usage-doubled-may-through-july-2024	reviewed	notes/web/sol/source-ddeb15a818a626f9.md	1795983614
+https://ai.meta.com/blog/meta-llama-3-1	reviewed	notes/web/sol/source-042479f9308ff998.md	1795983614
+https://ai.meta.com/blog/responsible-ai-connect-2024	reviewed	notes/web/sol/source-aa6370e53aaad6f1.md	1795983613
+https://ai.meta.com/blog/together-ai-llamacoder	reviewed	notes/web/sol/source-b5aefc824e9ff499.md	1795983615
+https://ai.meta.com/meta-ai/assistant	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/meta-ai/media-generation	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/muse	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/muse/agentic-ai-examples	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/muse/what-are-ai-agents	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/muse/what-is-agentic-ai	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/opensourceai	reviewed	notes/web/sol/source-df1b4ec534957668.md	1795983626
+https://ai.meta.com/research	insufficient source	Insufficient publisher prose	1795983603
+https://ai.meta.com/resources	reviewed	notes/web/sol/source-2de53b4cd540b787.md	1795983613
+https://ai.meta.com/resources/models-and-libraries/llama-downloads	reviewed	notes/web/sol/source-602c140fe0ce6128.md	1795984413
+https://ai.meta.com/results?content_types%5B0%5D=publication	reviewed	notes/web/sol/source-2a18d6fec30ea527.md	1795984413
+https://ai.meta.com/static-resource/responsible-use-guide	reviewed	notes/web/sol/source-d09d84f3066b2ced.md	1795984414
+https://ai.stanford.edu/~ang/papers/icml00-irl.pdf	reviewed	notes/web/sol/source-52e1622ed73a4e96.md	1795984429
+https://ai.youdao.com/DOCSIRMA/html/aigc/api/embedding/index.html	insufficient source	Insufficient publisher prose	1795984418
+https://aibrix.github.io/	reviewed	notes/web/sol/source-7f2cc75dc91f1c78.md	1795984427
+https://aibrix.github.io/posts/2024-11-12-v0.1.0-release	reviewed	notes/web/sol/source-28ad6c31cb97823e.md	1795984430
+https://aibrix.github.io/posts/2025-02-05-v0.2.0-release	reviewed	notes/web/sol/source-c95c8fae2cda47ea.md	1795984429
+https://aibrix.github.io/posts/2025-03-10-deepseek-r1	reviewed	notes/web/sol/source-22dd5fb09bfb72d3.md	1795984428
+https://aibrix.github.io/posts/2025-05-21-v0.3.0-release	reviewed	notes/web/sol/source-452308288b160604.md	1795984429
+https://aibrix.github.io/posts/2025-08-04-v0.4.0-release	reviewed	notes/web/sol/source-609807d3de9f0200.md	1795984429
+https://aibrix.github.io/posts/2025-11-10-v0.5.0-release	reviewed	notes/web/sol/source-178a8fb7ff403f4c.md	1795984428
+https://aibrix.github.io/posts/2026-03-03-v0.6.0-release	reviewed	notes/web/sol/source-119af44930700016.md	1795984428
+https://aibrix.github.io/posts/2026-06-16-v0.7.0-release	reviewed	notes/web/sol/source-b06b94e474ed53e8.md	1795984454
+https://aibrix.readthedocs.io/latest/designs/architecture.html	reviewed	notes/web/sol/source-c2d16d05b0f89d9c.md	1795984454
+https://aibrix.readthedocs.io/latest/features/gateway-routing/gateway-plugins.html	reviewed	notes/web/sol/source-c1716470b171f9d4.md	1795984454
+https://aibrix.readthedocs.io/latest/features/gateway-routing/pd-disaggregation.html	reviewed	notes/web/sol/source-681023b6c68dd6fc.md	1795984455
+https://aibrix.readthedocs.io/latest/features/model-serving/heterogeneous-gpu.html	reviewed	notes/web/sol/source-55cf178a7a9576cb.md	1795984455
+https://aibrix.readthedocs.io/latest/features/model-serving/lora-dynamic-loading.html	partial review	1/3 chunks verified	1795984455
 https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
 https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
 https://aistudio.google.com/docs/coding-agents.md	reviewed	notes/web/sol/source-792aaac573e3cd96.md	1795965150
@@ -5257,6 +5458,7 @@ https://docs.langchain.com/oss/python/langgraph/overview	reviewed	notes/web/sol/
 https://docs.langchain.com/use-these-docs	reviewed	notes/web/sol/source-3831ba1a2b57527d.md	1795945020
 https://docs.mcpjam.com/getting-started	reviewed	notes/web/sol/source-9d12296b3e5eba4b.md	1795952877
 https://docs.microsoft.com/en-us/azure/ai-foundry/openai/concepts/provisioned-throughput?context=%2Fazure%2Fai-foundry%2Fcontext%2Fcontext&tabs=global-ptum	reviewed	notes/web/sol/source-b6b9971c5506736a.md	1795954714
+https://docs.mistral.ai/capabilities/vision	reviewed	notes/web/sol/source-0db14845d42ee3a3.md	1795983955
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	reviewed	notes/web/sol/source-6f4e1e3029a27a15.md	1795945020
 https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html	reviewed	notes/web/sol/source-d3bfa64db7cf3f24.md	1795945020
 https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	reviewed	notes/web/sol/source-b74dc440fe15bfe3.md	1795945020
@@ -5786,6 +5988,7 @@ https://generateuuid.online/decoder/uuid	reviewed	notes/web/sol/source-a2ab9db88
 https://ggml.ai/	reviewed	notes/web/sol/source-d8b464c635a8d104.md	1795950511
 https://git-scm.com/downloads/win	insufficient source	Insufficient publisher prose	1795945338
 https://github.com/06needhamt	insufficient source	Insufficient publisher prose	1795950498
+https://github.com/0xShug0/audio.cpp/pull/339	reviewed	notes/web/sol/source-cb0dd887e380975a.md	1795983917
 https://github.com/0xflotus	reviewed	notes/web/sol/source-180da71e181377da.md	1795950512
 https://github.com/22elix3r	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/406345	insufficient source	Insufficient publisher prose	1795950498
@@ -5793,6 +5996,7 @@ https://github.com/5tefan	insufficient source	Insufficient publisher prose	17959
 https://github.com/AJ369ninja	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/ALF-ONE	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/AODQ	insufficient source	Insufficient publisher prose	1795950498
+https://github.com/AesSedai	reviewed	notes/web/sol/source-521a20c6d8f7c220.md	1795983954
 https://github.com/Afforix	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/AlexanderLanin	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/AniketDhemare	insufficient source	Insufficient publisher prose	1795950498
@@ -5801,6 +6005,7 @@ https://github.com/AnthonyVH	insufficient source	Insufficient publisher prose	17
 https://github.com/ArsenArsen	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/ArtemSarmini	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/ArthurSonzogni	insufficient source	Insufficient publisher prose	1795950498
+https://github.com/Automattic/juice/pull/269	reviewed	notes/web/sol/source-9e4b3a64fe4b5f16.md	1795983916
 https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt	insufficient source	Insufficient publisher prose	1795944397
 https://github.com/Bosswestfalen	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/Chocobo1	insufficient source	Insufficient publisher prose	1795950498
@@ -5820,6 +6025,7 @@ https://github.com/Dobiasd	insufficient source	Insufficient publisher prose	1795
 https://github.com/EALePain	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/EinarsNG	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/EleutherAI/gpt-neo	reviewed	notes/web/sol/source-3991aa609d6166a6.md	1795971274
+https://github.com/EleutherAI/gpt-neo/issues/150	reviewed	notes/web/sol/source-36bd602d6ec6fc20.md	1795983917
 https://github.com/EnricoBilla	insufficient source	Insufficient publisher prose	1795950498
 https://github.com/EricMCornelius	reviewed	notes/web/sol/source-fa49a8f4728d260d.md	1795950510
 https://github.com/Erikhu1	insufficient source	Insufficient publisher prose	1795950498
@@ -5835,20 +6041,27 @@ https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc714078
 https://github.com/Eriskii/inkling-ikv/blob/main/LICENSE	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/Eriskii/text-block-streaming	reviewed	notes/web/sol/source-019edb0054e4c685.md	1795965170
 https://github.com/Eriskii/vectorInstruct-pub	reviewed	notes/web/sol/source-83c4cd9b3b6fd913.md	1795950512
+https://github.com/ExtReMLapin	reviewed	notes/web/sol/source-40ffebec49c5d3d3.md	1795983954
+https://github.com/EzoeRyou/cpp17book/pull/140	insufficient source	Insufficient publisher prose	1795983920
 https://github.com/Fallen-Breath	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Finkman	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Fiona-J-W	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/FlagOpen/FlagEmbedding/tree/master	reviewed	notes/web/sol/source-9536903db82e24ea.md	1795953006
 https://github.com/FrancoisChabot	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Fytch	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/Geechan	reviewed	notes/web/sol/source-b4ff419a5b35b5da.md	1795983971
 https://github.com/HO-COOH	reviewed	notes/web/sol/source-201fb1be056f68af.md	1795950526
 https://github.com/Hallot	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/HenryRLee	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/Hunterius8	reviewed	notes/web/sol/source-042f22c56fded5a4.md	1795983954
 https://github.com/Itja	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/JohannesGaessler/elo_hellm	reviewed	notes/web/sol/source-3e51b3f1e64ae7db.md	1795983957
+https://github.com/JohannesGaessler/johannesgaessler.github.io/blob/master/llamacpp_quantization_metrics/llamacpp_quantization_metrics.md	reviewed	notes/web/sol/source-287ea2625c8db510.md	1795983956
 https://github.com/JosephDemarest	reviewed	notes/web/sol/source-807abae404b76282.md	1795950526
 https://github.com/Kapeli	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Kapeli/Dash-User-Contributions/tree/master/docsets/JSON_for_Modern_C%2B%2B	reviewed	notes/web/sol/source-34f219d7922b9b39.md	1795950525
 https://github.com/KartikeyG-world	reviewed	notes/web/sol/source-9ec60991a6b45bcb.md	1795950525
+https://github.com/KerfuffleV2	reviewed	notes/web/sol/source-54bbe3bbd2a20de7.md	1795983955
 https://github.com/Klaim	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/KonanM	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Krishnanand-G	insufficient source	Insufficient publisher prose	1795950513
@@ -5863,6 +6076,8 @@ https://github.com/MBalszun	insufficient source	Insufficient publisher prose	179
 https://github.com/Macr0Nerd	reviewed	notes/web/sol/source-9472147bf2bc1267.md	1795950524
 https://github.com/Mark-Dunning	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Mike-Leo-Smith	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/MrJackSpade	reviewed	notes/web/sol/source-52586e332a81f933.md	1795983956
+https://github.com/MrJackSpade/llama.cpp	reviewed	notes/web/sol/source-2877b2fc46f29205.md	1795983955
 https://github.com/MrJia1997	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/NN---	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/inkling2/inkling2_mini_tulu3_packed128k_ep4_cp4.yaml	insufficient source	Insufficient publisher prose	1795950513
@@ -5870,17 +6085,20 @@ https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/vlm_finetune/inkling
 https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/vlm_finetune/inkling2/inkling2_mini_medpix_sft_ep4.yaml	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/NVIDIA/nvidia-container-toolkit	reviewed	notes/web/sol/source-694800b4b8279185.md	1795950526
 https://github.com/NissimBendanan	insufficient source	Insufficient publisher prose	1795950513
-https://github.com/NovaSky-AI/SkyRL/pull/2730	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/NovaSky-AI/SkyRL/pull/2730	reviewed	notes/web/sol/source-37ce2a76bd8353da.md	1795983831
 https://github.com/NovaSky-AI/skyrl-wheels/releases/tag/vllm-inkling2-76a43a186-cu13torch2.14	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/OmnipotentEntity	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Patrick10199	insufficient source	Insufficient publisher prose	1795950513
 https://github.com/Pipeliner	insufficient source	Insufficient publisher prose	1795950513
+https://github.com/Priestru	reviewed	notes/web/sol/source-e0b3faae086ae97b.md	1795983972
 https://github.com/Prince-Mendiratta	reviewed	notes/web/sol/source-15fbb352b2af3786.md	1795950525
-https://github.com/ROCm/ROCm/issues/2654	insufficient source	Insufficient publisher prose	1795950527
+https://github.com/QuintinShaw	reviewed	notes/web/sol/source-aebf8052ad92bb9b.md	1795983972
+https://github.com/ROCm/ROCm/issues/2654	reviewed	notes/web/sol/source-98a337ead20ec7b0.md	1795983830
 https://github.com/RUSLoker	insufficient source	Insufficient publisher prose	1795950527
 https://github.com/ReturnKartikey	insufficient source	Insufficient publisher prose	1795950527
 https://github.com/Robadob	insufficient source	Insufficient publisher prose	1795950527
 https://github.com/SWE-agent/mini-swe-agent	reviewed	notes/web/sol/source-c60d0694dd282987.md	1795953007
+https://github.com/ServeurpersoCom	reviewed	notes/web/sol/source-1ad015fd0962bf65.md	1795983973
 https://github.com/Significant-Gravitas/AutoGPT	reviewed	notes/web/sol/source-7fc08de27bce1b0c.md	1795950538
 https://github.com/Significant-Gravitas/AutoGPT/blob/master/CONTRIBUTING.md	reviewed	notes/web/sol/source-a2c960e984af8014.md	1795962610
 https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE	insufficient source	Insufficient publisher prose	1795962598
@@ -5918,6 +6136,7 @@ https://github.com/YarikTH	insufficient source	Insufficient publisher prose	1795
 https://github.com/YingqiDuan	insufficient source	Insufficient publisher prose	1795950615
 https://github.com/ZahlGraf	insufficient source	Insufficient publisher prose	1795950615
 https://github.com/ZeronSix	insufficient source	Insufficient publisher prose	1795950615
+https://github.com/Zorg33	reviewed	notes/web/sol/source-61418444d01d47b9.md	1795983972
 https://github.com/abbaswasim	insufficient source	Insufficient publisher prose	1795950615
 https://github.com/abc100m	insufficient source	Insufficient publisher prose	1795950615
 https://github.com/abolz	insufficient source	Insufficient publisher prose	1795950615
@@ -5943,6 +6162,7 @@ https://github.com/amirmasoudabdol	reviewed	notes/web/sol/source-2a107ce1ed9ffa0
 https://github.com/amrcode	insufficient source	Insufficient publisher prose	1795950668
 https://github.com/anadim/the-little-retrieval-test	reviewed	notes/web/sol/source-1d0768051827712c.md	1795950679
 https://github.com/andoma	insufficient source	Insufficient publisher prose	1795950668
+https://github.com/andportnoy	reviewed	notes/web/sol/source-56a5287db3a868a0.md	1795983972
 https://github.com/andreas-schwab	insufficient source	Insufficient publisher prose	1795950668
 https://github.com/antonioborondo	insufficient source	Insufficient publisher prose	1795950668
 https://github.com/aokellermann	insufficient source	Insufficient publisher prose	1795950668
@@ -5954,6 +6174,7 @@ https://github.com/ax3l	insufficient source	Insufficient publisher prose	1795950
 https://github.com/axic	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/axnsan12	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/ayush-singh-0601	insufficient source	Insufficient publisher prose	1795950681
+https://github.com/b4rtaz/distributed-llama	reviewed	notes/web/sol/source-4b08cf7e89c6a890.md	1795983971
 https://github.com/banaboi	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/banderzhm	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/barcode	insufficient source	Insufficient publisher prose	1795950681
@@ -5962,6 +6183,7 @@ https://github.com/bebuch	insufficient source	Insufficient publisher prose	17959
 https://github.com/berkus	reviewed	notes/web/sol/source-ce087cec43e8e0f2.md	1795950694
 https://github.com/bitFiedler	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/bl-ue	insufficient source	Insufficient publisher prose	1795950681
+https://github.com/bmtwl/llama.cpp/tree/numamovepages	reviewed	notes/web/sol/source-05ea615f543b947d.md	1795983973
 https://github.com/bogemic	insufficient source	Insufficient publisher prose	1795950681
 https://github.com/bojone/rerope	reviewed	notes/web/sol/source-4155402bb3bf8585.md	1795979297
 https://github.com/bytedance/SandboxFusion?tab=readme-ov-file	reviewed	notes/web/sol/source-d3b039a9b5441135.md	1795952991
@@ -5999,6 +6221,8 @@ https://github.com/daniel-kun	insufficient source	Insufficient publisher prose	1
 https://github.com/dariomt	insufficient source	Insufficient publisher prose	1795950694
 https://github.com/darkdi	reviewed	notes/web/sol/source-b500b7042df45b2b.md	1795950705
 https://github.com/dcbaker	insufficient source	Insufficient publisher prose	1795950694
+https://github.com/ddh0	reviewed	notes/web/sol/source-d4582a7a7e101355.md	1795983972
+https://github.com/ddh0/easy-llama/blob/main/easy_llama/libllama.py	insufficient source	Insufficient publisher prose	1795983959
 https://github.com/ddkilzer	insufficient source	Insufficient publisher prose	1795950694
 https://github.com/deepseek-ai/DeepSpec	reviewed	notes/web/sol/source-50b9cd6dfa9f75d1.md	1795950720
 https://github.com/dennisfischer	insufficient source	Insufficient publisher prose	1795950694
@@ -6054,14 +6278,24 @@ https://github.com/garethsb	insufficient source	Insufficient publisher prose	179
 https://github.com/garethsb-sony	insufficient source	Insufficient publisher prose	1795950915
 https://github.com/gatopeich	insufficient source	Insufficient publisher prose	1795950915
 https://github.com/gcerretani	insufficient source	Insufficient publisher prose	1795950915
+https://github.com/ggerganov	reviewed	notes/web/sol/source-b7acf6ecd2e36993.md	1795983973
+https://github.com/ggerganov/llama.cpp/blob/4d457755c08c4a59a3436959888da81399a25e5d/examples/server/tests/features/rerank.feature	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/blob/4d457755c08c4a59a3436959888da81399a25e5d/include/llama.h	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/blob/4d457755c08c4a59a3436959888da81399a25e5d/src/llama.cpp	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/blob/c8d847d57efdc0f9bbbf881d48c645e151b36fd8/examples/server/public/promptFormats.js	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/blob/d627025c36c0c8b2ec85bc060f0bdced69928dda/ggml.c	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/blob/master/tests/test-chat-template.cpp	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/pull/10162/files	insufficient source	Insufficient publisher prose	1795983959
+https://github.com/ggerganov/llama.cpp/pull/5538	reviewed	notes/web/sol/source-d0220db7bd679dfb.md	1795983973
+https://github.com/ggerganov/llama.cpp/pull/5561	reviewed	notes/web/sol/source-99baecb288a042ab.md	1795983986
 https://github.com/ggml-org	reviewed	notes/web/sol/source-0e3381d7084429b6.md	1795950926
 https://github.com/ggml-org/Llama-Windows	reviewed	notes/web/sol/source-5c4de652631cf109.md	1795950926
 https://github.com/ggml-org/ggml/blob/master/examples/gpt-2/convert-cerebras-to-ggml.py	insufficient source	Insufficient publisher prose	1795951305
 https://github.com/ggml-org/ggml/blob/master/examples/gpt-2/convert-ckpt-to-ggml.py	insufficient source	Insufficient publisher prose	1795951305
 https://github.com/ggml-org/ggml/blob/master/examples/gpt-2/download-model.sh	insufficient source	Insufficient publisher prose	1795951305
 https://github.com/ggml-org/ggml/blob/master/include/ggml.h	insufficient source	Insufficient publisher prose	1795945420
-https://github.com/ggml-org/ggml/discussions/1579	insufficient source	Insufficient publisher prose	1795950915
-https://github.com/ggml-org/ggml/pull/302	insufficient source	Insufficient publisher prose	1795950915
+https://github.com/ggml-org/ggml/discussions/1579	reviewed	notes/web/sol/source-0190253a227ef5c8.md	1795983842
+https://github.com/ggml-org/ggml/pull/302	reviewed	notes/web/sol/source-8f2ce603b2d6f8ff.md	1795983842
 https://github.com/ggml-org/ggml/releases/tag/v1.0.0	insufficient source	Insufficient publisher prose	1795950915
 https://github.com/ggml-org/ggml/tree/master/examples	insufficient source	Insufficient publisher prose	1795950915
 https://github.com/ggml-org/ggml/tree/master/examples/gpt-2	reviewed	notes/web/sol/source-f391b0b83b996381.md	1795950927
@@ -6071,8 +6305,11 @@ https://github.com/ggml-org/ggml/tree/master/src	insufficient source	Insufficien
 https://github.com/ggml-org/llama.cpp-dev	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/ggml-org/llama.cpp-dev/blob/master/README-compile-times.md	reviewed	notes/web/sol/source-e067e087e00bc0d9.md	1795950927
 https://github.com/ggml-org/llama.cpp-dev/blob/master/README-todo-counts.md	reviewed	notes/web/sol/source-29fb883078acb3ea.md	1795950967
+https://github.com/ggml-org/llama.cpp/blob/0b64ee5603d6149c7490a701cf6388359fd0b392/include/llama.h	insufficient source	Insufficient publisher prose	1795983976
+https://github.com/ggml-org/llama.cpp/blob/516a4ca9b5f2fa72c2a71f412929a67cf76a6213/src/llama-sampling.cpp	insufficient source	Insufficient publisher prose	1795983976
 https://github.com/ggml-org/llama.cpp/blob/5fd160bbd9d70b94b5b11b0001fd7f477005e4a0/tools/mtmd/mtmd.h	insufficient source	Insufficient publisher prose	1795950928
 https://github.com/ggml-org/llama.cpp/blob/880e352277fc017df4d5794f0c21c44e1eae2b84/ggml.h	insufficient source	Insufficient publisher prose	1795950928
+https://github.com/ggml-org/llama.cpp/blob/e7d2ecdf2ae86c660aca445a1b69aa9dc21fa833/tools/server/server.cpp	insufficient source	Insufficient publisher prose	1795983976
 https://github.com/ggml-org/llama.cpp/blob/master/.devops	insufficient source	Insufficient publisher prose	1795951729
 https://github.com/ggml-org/llama.cpp/blob/master/.devops/intel.Dockerfile	insufficient source	Insufficient publisher prose	1795950928
 https://github.com/ggml-org/llama.cpp/blob/master/.github/workflows/docker.yml	insufficient source	Insufficient publisher prose	1795950928
@@ -6125,53 +6362,182 @@ https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md	revie
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server	reviewed	notes/web/sol/source-a354f4f157e240d1.md	1795951793
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README-dev.md	reviewed	notes/web/sol/source-45052fa6d79b3bb7.md	1795951780
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	reviewed	notes/web/sol/source-bc5113a3aad94858.md	1795946056
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/server-chat.cpp	insufficient source	Insufficient publisher prose	1795983976
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server/tests/README.md	reviewed	notes/web/sol/source-c88b85777d87ff78.md	1795953023
 https://github.com/ggml-org/llama.cpp/blob/master/tools/tts/README.md	reviewed	notes/web/sol/source-e4bab3b53f6ac5a5.md	1795950967
+https://github.com/ggml-org/llama.cpp/commit/0b64ee5603d6149c7490a701cf6388359fd0b392	insufficient source	Insufficient publisher prose	1795983976
+https://github.com/ggml-org/llama.cpp/commit/0d23f8ce8da6bb13d557233c7b76a5563055fcf5	insufficient source	Insufficient publisher prose	1795983976
 https://github.com/ggml-org/llama.cpp/commit/26c0846	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/discussions/10123	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/discussions/2875	insufficient source	Insufficient publisher prose	1795951292
-https://github.com/ggml-org/llama.cpp/discussions/9268	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/discussions/9669	insufficient source	Insufficient publisher prose	1795950955
+https://github.com/ggml-org/llama.cpp/commit/516a4ca9b5f2fa72c2a71f412929a67cf76a6213	insufficient source	Insufficient publisher prose	1795983976
+https://github.com/ggml-org/llama.cpp/commit/e7d2ecdf2ae86c660aca445a1b69aa9dc21fa833	insufficient source	Insufficient publisher prose	1795983976
+https://github.com/ggml-org/llama.cpp/discussions/10123	reviewed	notes/web/sol/source-ed333a1874ba797b.md	1795983843
+https://github.com/ggml-org/llama.cpp/discussions/12088	reviewed	notes/web/sol/source-68e79e9df6f4ec45.md	1795984000
+https://github.com/ggml-org/llama.cpp/discussions/16117	reviewed	notes/web/sol/source-9f85727f501ff73b.md	1795984001
+https://github.com/ggml-org/llama.cpp/discussions/2875	reviewed	notes/web/sol/source-8bb73acee891f64e.md	1795983817
+https://github.com/ggml-org/llama.cpp/discussions/9268	reviewed	notes/web/sol/source-73ff1d5acb3e19be.md	1795983842
+https://github.com/ggml-org/llama.cpp/discussions/9669	reviewed	notes/web/sol/source-16239c609b185423.md	1795983842
 https://github.com/ggml-org/llama.cpp/graphs/contributors?from=8%2F8%2F2026	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/issues/1437	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/issues/4218	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/issues/7703	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/issues/8073	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/issues/9289	insufficient source	Insufficient publisher prose	1795945420
-https://github.com/ggml-org/llama.cpp/issues/9291	insufficient source	Insufficient publisher prose	1795945420
-https://github.com/ggml-org/llama.cpp/pull/12898	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/13194	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/1443	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/14839	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/15293	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/16391	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/16736	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17216	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17362	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17400	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17470	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17575	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17808	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17859	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/17927	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/18169	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/18228	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/18825	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/18994	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/19677	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/21395	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/23226	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/23976	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/25655	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/26062	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/26178	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/3228	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/5065	insufficient source	Insufficient publisher prose	1795953009
-https://github.com/ggml-org/llama.cpp/pull/5978	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/6555	insufficient source	Insufficient publisher prose	1795950955
-https://github.com/ggml-org/llama.cpp/pull/6659	insufficient source	Insufficient publisher prose	1795950956
-https://github.com/ggml-org/llama.cpp/pull/9510	insufficient source	Insufficient publisher prose	1795950956
-https://github.com/ggml-org/llama.cpp/pull/9639	insufficient source	Insufficient publisher prose	1795953009
+https://github.com/ggml-org/llama.cpp/issues/1	reviewed	notes/web/sol/source-a745b64d61bdb70b.md	1795983986
+https://github.com/ggml-org/llama.cpp/issues/10860	reviewed	notes/web/sol/source-f5b1168f521d3cc2.md	1795984001
+https://github.com/ggml-org/llama.cpp/issues/13	reviewed	notes/web/sol/source-179a5d62167fd734.md	1795984001
+https://github.com/ggml-org/llama.cpp/issues/13484	reviewed	notes/web/sol/source-2c855a43ed320940.md	1795984001
+https://github.com/ggml-org/llama.cpp/issues/1437	reviewed	notes/web/sol/source-c911b76e07ae6928.md	1795983818
+https://github.com/ggml-org/llama.cpp/issues/14625	reviewed	notes/web/sol/source-7635c7a95a94f871.md	1795984015
+https://github.com/ggml-org/llama.cpp/issues/15082	reviewed	notes/web/sol/source-5673c69edb60f3c6.md	1795984013
+https://github.com/ggml-org/llama.cpp/issues/18189	reviewed	notes/web/sol/source-b1e14f3c5c342e4e.md	1795984014
+https://github.com/ggml-org/llama.cpp/issues/18237	reviewed	notes/web/sol/source-9fd3081d30a14b0e.md	1795984013
+https://github.com/ggml-org/llama.cpp/issues/18390	reviewed	notes/web/sol/source-aa426e1af8e758f4.md	1795984027
+https://github.com/ggml-org/llama.cpp/issues/2	reviewed	notes/web/sol/source-5f5cfb5a0284e89c.md	1795984014
+https://github.com/ggml-org/llama.cpp/issues/4	reviewed	notes/web/sol/source-b7384253c59752f4.md	1795984015
+https://github.com/ggml-org/llama.cpp/issues/4218	reviewed	notes/web/sol/source-304306f5ffd1b29b.md	1795983843
+https://github.com/ggml-org/llama.cpp/issues/5	reviewed	notes/web/sol/source-977c93e23b1a9d6e.md	1795984013
+https://github.com/ggml-org/llama.cpp/issues/7703	reviewed	notes/web/sol/source-3cfa873ac8f4ff5a.md	1795983843
+https://github.com/ggml-org/llama.cpp/issues/8073	reviewed	notes/web/sol/source-150eaf0a6569aee8.md	1795983844
+https://github.com/ggml-org/llama.cpp/issues/8555	reviewed	notes/web/sol/source-72af10a5dd9921f0.md	1795984015
+https://github.com/ggml-org/llama.cpp/issues/9289	reviewed	notes/web/sol/source-1afaaaa889e826e9.md	1795983817
+https://github.com/ggml-org/llama.cpp/issues/9291	reviewed	notes/web/sol/source-6fa6e487ad64327d.md	1795983816
+https://github.com/ggml-org/llama.cpp/pull/10071	reviewed	notes/web/sol/source-64ee5135c94dea3d.md	1795984015
+https://github.com/ggml-org/llama.cpp/pull/10162	reviewed	notes/web/sol/source-3b1cb1e20d9402d6.md	1795984012
+https://github.com/ggml-org/llama.cpp/pull/10175	reviewed	notes/web/sol/source-62568367cd020236.md	1795984014
+https://github.com/ggml-org/llama.cpp/pull/10446	reviewed	notes/web/sol/source-3acee757308b2626.md	1795984027
+https://github.com/ggml-org/llama.cpp/pull/10469	reviewed	notes/web/sol/source-204b2dd0a8bc6cc9.md	1795984027
+https://github.com/ggml-org/llama.cpp/pull/10497	reviewed	notes/web/sol/source-1f4318aa332f9e79.md	1795984029
+https://github.com/ggml-org/llama.cpp/pull/10501	reviewed	notes/web/sol/source-1d7b9717faaadd2f.md	1795984026
+https://github.com/ggml-org/llama.cpp/pull/10626	reviewed	notes/web/sol/source-4d432805c899d809.md	1795984027
+https://github.com/ggml-org/llama.cpp/pull/10691	reviewed	notes/web/sol/source-49cfc964313735a0.md	1795984029
+https://github.com/ggml-org/llama.cpp/pull/10704	reviewed	notes/web/sol/source-8e0153ccda0dbeaf.md	1795984027
+https://github.com/ggml-org/llama.cpp/pull/1073	reviewed	notes/web/sol/source-082c981ab1166a55.md	1795984029
+https://github.com/ggml-org/llama.cpp/pull/10783	reviewed	notes/web/sol/source-5e8e442520baae7a.md	1795984028
+https://github.com/ggml-org/llama.cpp/pull/10784	reviewed	notes/web/sol/source-301082ae00539c66.md	1795984029
+https://github.com/ggml-org/llama.cpp/pull/10803	reviewed	notes/web/sol/source-cfabb8ff1f6e1581.md	1795984028
+https://github.com/ggml-org/llama.cpp/pull/10853	reviewed	notes/web/sol/source-38b478bf3908755a.md	1795984042
+https://github.com/ggml-org/llama.cpp/pull/10861	reviewed	notes/web/sol/source-ec05e1f5696630fd.md	1795984041
+https://github.com/ggml-org/llama.cpp/pull/10974	reviewed	notes/web/sol/source-e33d345a0bdf55d8.md	1795984054
+https://github.com/ggml-org/llama.cpp/pull/11016	reviewed	notes/web/sol/source-24584fcd275c0b65.md	1795984058
+https://github.com/ggml-org/llama.cpp/pull/11063	reviewed	notes/web/sol/source-aa0001f4baa79733.md	1795984040
+https://github.com/ggml-org/llama.cpp/pull/11110	reviewed	notes/web/sol/source-c7f6ada712e86d70.md	1795984043
+https://github.com/ggml-org/llama.cpp/pull/11262	reviewed	notes/web/sol/source-f0f0610fb7a980f1.md	1795984042
+https://github.com/ggml-org/llama.cpp/pull/11397	reviewed	notes/web/sol/source-d8c4a81ccb345bba.md	1795984055
+https://github.com/ggml-org/llama.cpp/pull/12181	reviewed	notes/web/sol/source-d525eb2607a62063.md	1795984054
+https://github.com/ggml-org/llama.cpp/pull/12511	reviewed	notes/web/sol/source-f4441950a242cbdb.md	1795984055
+https://github.com/ggml-org/llama.cpp/pull/12761	reviewed	notes/web/sol/source-05063532fda0bf48.md	1795984042
+https://github.com/ggml-org/llama.cpp/pull/12799	reviewed	notes/web/sol/source-f42fbcd3080634f9.md	1795984072
+https://github.com/ggml-org/llama.cpp/pull/12849	reviewed	notes/web/sol/source-60e224690b0b1553.md	1795984072
+https://github.com/ggml-org/llama.cpp/pull/12898	reviewed	notes/web/sol/source-ddfe060ca469e231.md	1795983816
+https://github.com/ggml-org/llama.cpp/pull/13037	reviewed	notes/web/sol/source-7fd1f15d18a526eb.md	1795984073
+https://github.com/ggml-org/llama.cpp/pull/13174	reviewed	notes/web/sol/source-b12a789be359181b.md	1795984073
+https://github.com/ggml-org/llama.cpp/pull/13194	reviewed	notes/web/sol/source-cac4d3c2115352f5.md	1795983816
+https://github.com/ggml-org/llama.cpp/pull/13284	reviewed	notes/web/sol/source-0a2f2c1df732d8f6.md	1795984074
+https://github.com/ggml-org/llama.cpp/pull/13653	reviewed	notes/web/sol/source-0214122369ca8578.md	1795984069
+https://github.com/ggml-org/llama.cpp/pull/13660	reviewed	notes/web/sol/source-58719b811640e1bb.md	1795984074
+https://github.com/ggml-org/llama.cpp/pull/14363	reviewed	notes/web/sol/source-8cf8755359c27047.md	1795984073
+https://github.com/ggml-org/llama.cpp/pull/1443	reviewed	notes/web/sol/source-ec9bb44943d16630.md	1795983843
+https://github.com/ggml-org/llama.cpp/pull/14631	reviewed	notes/web/sol/source-c396766034da83fe.md	1795984072
+https://github.com/ggml-org/llama.cpp/pull/14839	reviewed	notes/web/sol/source-93f68fd01fdaeba7.md	1795983855
+https://github.com/ggml-org/llama.cpp/pull/15108	reviewed	notes/web/sol/source-2823342d3501b3e3.md	1795984073
+https://github.com/ggml-org/llama.cpp/pull/15293	reviewed	notes/web/sol/source-4244bd66b182f17f.md	1795983818
+https://github.com/ggml-org/llama.cpp/pull/15416	reviewed	notes/web/sol/source-42e50123f361ace4.md	1795984073
+https://github.com/ggml-org/llama.cpp/pull/15472	reviewed	notes/web/sol/source-a59279095b5262b8.md	1795984072
+https://github.com/ggml-org/llama.cpp/pull/15550	reviewed	notes/web/sol/source-9c0c4b4570ec2d96.md	1795984086
+https://github.com/ggml-org/llama.cpp/pull/15665	reviewed	notes/web/sol/source-e156905588bf464a.md	1795984086
+https://github.com/ggml-org/llama.cpp/pull/15827	reviewed	notes/web/sol/source-605461d53107b185.md	1795984087
+https://github.com/ggml-org/llama.cpp/pull/16052	reviewed	notes/web/sol/source-c681e7c8b97e33d4.md	1795984086
+https://github.com/ggml-org/llama.cpp/pull/16109	reviewed	notes/web/sol/source-017315bf770cae9a.md	1795984087
+https://github.com/ggml-org/llama.cpp/pull/16310	reviewed	notes/web/sol/source-295d02f5fa64d31f.md	1795984086
+https://github.com/ggml-org/llama.cpp/pull/16382	reviewed	notes/web/sol/source-cc03b05359703505.md	1795984087
+https://github.com/ggml-org/llama.cpp/pull/16391	reviewed	notes/web/sol/source-33d5bdd69917e822.md	1795983817
+https://github.com/ggml-org/llama.cpp/pull/16440	reviewed	notes/web/sol/source-85a6157908ccdf49.md	1795984087
+https://github.com/ggml-org/llama.cpp/pull/16653	reviewed	notes/web/sol/source-245e7a420599c294.md	1795984088
+https://github.com/ggml-org/llama.cpp/pull/16736	reviewed	notes/web/sol/source-fdc81bbb3f4e0253.md	1795983855
+https://github.com/ggml-org/llama.cpp/pull/16818	reviewed	notes/web/sol/source-c14df5b51cc83ff2.md	1795984088
+https://github.com/ggml-org/llama.cpp/pull/16928	reviewed	notes/web/sol/source-4a1f780c78e6f57e.md	1795984101
+https://github.com/ggml-org/llama.cpp/pull/16943	reviewed	notes/web/sol/source-cd2caced61105ee8.md	1795984101
+https://github.com/ggml-org/llama.cpp/pull/17004	reviewed	notes/web/sol/source-778a6d2164080fcf.md	1795984103
+https://github.com/ggml-org/llama.cpp/pull/17216	reviewed	notes/web/sol/source-c8cccc9b5b9d17a6.md	1795983855
+https://github.com/ggml-org/llama.cpp/pull/17362	reviewed	notes/web/sol/source-8e371fc85f70630a.md	1795983856
+https://github.com/ggml-org/llama.cpp/pull/17400	reviewed	notes/web/sol/source-146dee3fdcac425e.md	1795983854
+https://github.com/ggml-org/llama.cpp/pull/17470	reviewed	notes/web/sol/source-b84fc67b9f2c471e.md	1795983855
+https://github.com/ggml-org/llama.cpp/pull/17524	reviewed	notes/web/sol/source-58549d7d477cba76.md	1795984101
+https://github.com/ggml-org/llama.cpp/pull/17575	reviewed	notes/web/sol/source-7b16c00c0d58fb1a.md	1795983853
+https://github.com/ggml-org/llama.cpp/pull/17668	reviewed	notes/web/sol/source-13b3a42b32319e5f.md	1795984100
+https://github.com/ggml-org/llama.cpp/pull/17808	reviewed	notes/web/sol/source-ebd497ec58506a59.md	1795983853
+https://github.com/ggml-org/llama.cpp/pull/17859	reviewed	notes/web/sol/source-f51dd0a8263a2d3d.md	1795983856
+https://github.com/ggml-org/llama.cpp/pull/17927	reviewed	notes/web/sol/source-31486dc04404ddff.md	1795983816
+https://github.com/ggml-org/llama.cpp/pull/18166	reviewed	notes/web/sol/source-9a8035a51e8eb3a6.md	1795984103
+https://github.com/ggml-org/llama.cpp/pull/18169	reviewed	notes/web/sol/source-4b15ced637d3025c.md	1795983856
+https://github.com/ggml-org/llama.cpp/pull/18228	reviewed	notes/web/sol/source-0df362a9c30bc5f9.md	1795983818
+https://github.com/ggml-org/llama.cpp/pull/18374	reviewed	notes/web/sol/source-3906a46e5e3d7556.md	1795984101
+https://github.com/ggml-org/llama.cpp/pull/18607	reviewed	notes/web/sol/source-62a51ebd230556c4.md	1795984102
+https://github.com/ggml-org/llama.cpp/pull/18825	reviewed	notes/web/sol/source-cce66caf2302a504.md	1795983867
+https://github.com/ggml-org/llama.cpp/pull/18936	reviewed	notes/web/sol/source-a95b3c63c31dc21a.md	1795984102
+https://github.com/ggml-org/llama.cpp/pull/18994	reviewed	notes/web/sol/source-db251c8803b88654.md	1795983830
+https://github.com/ggml-org/llama.cpp/pull/19280	reviewed	notes/web/sol/source-44879da8c1a318e1.md	1795984102
+https://github.com/ggml-org/llama.cpp/pull/19677	reviewed	notes/web/sol/source-40e3ed562799c67e.md	1795983866
+https://github.com/ggml-org/llama.cpp/pull/20346	reviewed	notes/web/sol/source-c429f4b7b9fefdfd.md	1795984100
+https://github.com/ggml-org/llama.cpp/pull/20834	reviewed	notes/web/sol/source-347e20dd41e2af82.md	1795984102
+https://github.com/ggml-org/llama.cpp/pull/21395	reviewed	notes/web/sol/source-2f36a205d945cf25.md	1795983867
+https://github.com/ggml-org/llama.cpp/pull/23226	reviewed	notes/web/sol/source-d7a4e465d9765578.md	1795983867
+https://github.com/ggml-org/llama.cpp/pull/23778	reviewed	notes/web/sol/source-8e4cef1beda37169.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/23861	reviewed	notes/web/sol/source-49c20bb339128508.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/23976	reviewed	notes/web/sol/source-8423981b463969aa.md	1795983877
+https://github.com/ggml-org/llama.cpp/pull/24076	reviewed	notes/web/sol/source-e3edab3d5bc659f1.md	1795984118
+https://github.com/ggml-org/llama.cpp/pull/24669	reviewed	notes/web/sol/source-746e0d7301978bde.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/25262	reviewed	notes/web/sol/source-ac927f96b7a42a55.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/25655	reviewed	notes/web/sol/source-d36dfb6e84391abd.md	1795983817
+https://github.com/ggml-org/llama.cpp/pull/25736	reviewed	notes/web/sol/source-3dc70dd095450730.md	1795984117
+https://github.com/ggml-org/llama.cpp/pull/26004	reviewed	notes/web/sol/source-17ac6088feac5e4f.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/26061	reviewed	notes/web/sol/source-29895f5e7f36a0e0.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/26062	reviewed	notes/web/sol/source-3ef2bef941749dc5.md	1795983831
+https://github.com/ggml-org/llama.cpp/pull/26075	reviewed	notes/web/sol/source-3936f78305253bac.md	1795984119
+https://github.com/ggml-org/llama.cpp/pull/26135	reviewed	notes/web/sol/source-5a3c915fe0834929.md	1795984117
+https://github.com/ggml-org/llama.cpp/pull/26178	reviewed	notes/web/sol/source-d99c722b260dcbbb.md	1795983879
+https://github.com/ggml-org/llama.cpp/pull/26296	reviewed	notes/web/sol/source-fd50df40849bb1bf.md	1795984118
+https://github.com/ggml-org/llama.cpp/pull/26520	reviewed	notes/web/sol/source-623ce9cbba9b4dab.md	1795984118
+https://github.com/ggml-org/llama.cpp/pull/26524	reviewed	notes/web/sol/source-e9ea618c544be4f5.md	1795984132
+https://github.com/ggml-org/llama.cpp/pull/28334	reviewed	notes/web/sol/source-a20d2c04153192b6.md	1795984133
+https://github.com/ggml-org/llama.cpp/pull/28876	reviewed	notes/web/sol/source-8b01c3d9bbed9e62.md	1795984132
+https://github.com/ggml-org/llama.cpp/pull/28993	reviewed	notes/web/sol/source-4c26224a23a6ca29.md	1795984132
+https://github.com/ggml-org/llama.cpp/pull/29385	reviewed	notes/web/sol/source-f3b52c4bc461d64d.md	1795984133
+https://github.com/ggml-org/llama.cpp/pull/29556	reviewed	notes/web/sol/source-2f34e229e109eb6c.md	1795984132
+https://github.com/ggml-org/llama.cpp/pull/29599	reviewed	notes/web/sol/source-dc98ff05564c6415.md	1795984134
+https://github.com/ggml-org/llama.cpp/pull/29601	reviewed	notes/web/sol/source-d4658d9b779e459c.md	1795984133
+https://github.com/ggml-org/llama.cpp/pull/29622	reviewed	notes/web/sol/source-20162f4f86f89a14.md	1795984133
+https://github.com/ggml-org/llama.cpp/pull/29773	reviewed	notes/web/sol/source-206655c7bc2bd98a.md	1795984132
+https://github.com/ggml-org/llama.cpp/pull/29818	reviewed	notes/web/sol/source-00870e4a73d994e3.md	1795984134
+https://github.com/ggml-org/llama.cpp/pull/29969	reviewed	notes/web/sol/source-c2133580f795c389.md	1795984133
+https://github.com/ggml-org/llama.cpp/pull/29987	reviewed	notes/web/sol/source-ad757a427fc471c9.md	1795984134
+https://github.com/ggml-org/llama.cpp/pull/29997	reviewed	notes/web/sol/source-735cfbeeace4e44e.md	1795984134
+https://github.com/ggml-org/llama.cpp/pull/3	insufficient source	Insufficient publisher prose	1795984137
+https://github.com/ggml-org/llama.cpp/pull/30159	reviewed	notes/web/sol/source-ccc9435aa37b77b2.md	1795984148
+https://github.com/ggml-org/llama.cpp/pull/30565	reviewed	notes/web/sol/source-32edee5133d9f65b.md	1795984154
+https://github.com/ggml-org/llama.cpp/pull/3228	reviewed	notes/web/sol/source-1db1d7f07ed1f052.md	1795983878
+https://github.com/ggml-org/llama.cpp/pull/32306	reviewed	notes/web/sol/source-dd6296c23310b103.md	1795984148
+https://github.com/ggml-org/llama.cpp/pull/5065	reviewed	notes/web/sol/source-8ac14ffe46dac667.md	1795983878
+https://github.com/ggml-org/llama.cpp/pull/5978	reviewed	notes/web/sol/source-8e0cc6f926ff8071.md	1795983879
+https://github.com/ggml-org/llama.cpp/pull/6555	reviewed	notes/web/sol/source-21470f9d7eb9897d.md	1795983878
+https://github.com/ggml-org/llama.cpp/pull/6659	reviewed	notes/web/sol/source-053d21a3a32bc995.md	1795983878
+https://github.com/ggml-org/llama.cpp/pull/6839	reviewed	notes/web/sol/source-1b07a23b6b60b6c8.md	1795984153
+https://github.com/ggml-org/llama.cpp/pull/6915	reviewed	notes/web/sol/source-566317e4104e171b.md	1795984154
+https://github.com/ggml-org/llama.cpp/pull/8526	reviewed	notes/web/sol/source-b5043676c27859e2.md	1795984151
+https://github.com/ggml-org/llama.cpp/pull/8672	reviewed	notes/web/sol/source-cd10d17944207a5b.md	1795984180
+https://github.com/ggml-org/llama.cpp/pull/8980	reviewed	notes/web/sol/source-5ec86a6c5b98bc8f.md	1795984179
+https://github.com/ggml-org/llama.cpp/pull/9056	reviewed	notes/web/sol/source-70bacb7c30f90c98.md	1795984179
+https://github.com/ggml-org/llama.cpp/pull/9294	reviewed	notes/web/sol/source-5437e767e1c6486c.md	1795984179
+https://github.com/ggml-org/llama.cpp/pull/9308	reviewed	notes/web/sol/source-7a8f08805015283d.md	1795984178
+https://github.com/ggml-org/llama.cpp/pull/9355	reviewed	notes/web/sol/source-45184ceae6ce8a7a.md	1795984180
+https://github.com/ggml-org/llama.cpp/pull/9398	reviewed	notes/web/sol/source-9c6af02694195464.md	1795984178
+https://github.com/ggml-org/llama.cpp/pull/9445	reviewed	notes/web/sol/source-98b236261eeebc0b.md	1795984178
+https://github.com/ggml-org/llama.cpp/pull/9459	reviewed	notes/web/sol/source-f6dbd3d1d68b5c3b.md	1795984180
+https://github.com/ggml-org/llama.cpp/pull/9510	reviewed	notes/web/sol/source-dde9bc8607466d1c.md	1795983831
+https://github.com/ggml-org/llama.cpp/pull/9512	reviewed	notes/web/sol/source-c8b3f2f9d67c5451.md	1795984179
+https://github.com/ggml-org/llama.cpp/pull/9639	reviewed	notes/web/sol/source-f620cd5edbd069f0.md	1795983892
+https://github.com/ggml-org/llama.cpp/pull/9745	reviewed	notes/web/sol/source-68fb90083dc5b3f3.md	1795984181
+https://github.com/ggml-org/llama.cpp/pull/9776	reviewed	notes/web/sol/source-99683fd822c3569a.md	1795984179
+https://github.com/ggml-org/llama.cpp/pull/9798	reviewed	notes/web/sol/source-38d2802d41968c13.md	1795984180
+https://github.com/ggml-org/llama.cpp/pull/9857	reviewed	notes/web/sol/source-d3f8ae3773d21d41.md	1795984199
+https://github.com/ggml-org/llama.cpp/pull/9860	reviewed	notes/web/sol/source-5311f6cb48d9914e.md	1795984198
+https://github.com/ggml-org/llama.cpp/pull/9865	reviewed	notes/web/sol/source-5960af907d24348a.md	1795984197
+https://github.com/ggml-org/llama.cpp/pull/9897	reviewed	notes/web/sol/source-56725f08a63910fc.md	1795984200
 https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+draft%3AFalse+%28author%3Asanmai+OR+author%3Argerganov+OR+author%3AKitaitiMakoto+OR+author%3Adanbev+OR+author%3Aaldehir+OR+author%3Amax-krasnyansky+OR+author%3ACISC+OR+author%3Aggerganov+OR+author%3Aam17an+OR+author%3Ajhen0409+OR+author%3Abartowski1182+OR+author%3Anikwen+OR+author%3Ahipudding+OR+author%3Aravi9+OR+author%3AServeurpersoCom+OR+author%3Athelittlefireman+OR+author%3Apwilkin+OR+author%3Areeselevine+OR+author%3Angxson+OR+author%3Ajeffbolznv+OR+author%3Amarty1885+OR+author%3A0cc4m+OR+author%3ATitaniumtown+OR+author%3Aangt+OR+author%3AIMbackK+OR+author%3Aarthw+OR+author%3AJohannesGaessler+OR+author%3AORippler+OR+author%3Aruixiang63+OR+author%3Axctan+OR+author%3AmasterFoad+OR+author%3Aallozaur+OR+author%3AAndreas-Krebbel+OR+author%3Ayomaytk+OR+author%3Aaendk+OR+author%3Awine99+OR+author%3Agaugarg-nv+OR+author%3Ataronaeo+OR+author%3Aforforever73+OR+author%3Achaxu01+OR+author%3Alhez+OR+author%3AAlekseiNikiforovIBM+OR+author%3Anetrunnereve+OR+author%3Afairydreaming+OR+author%3Aynankani%29+sort%3Aupdated-desc	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+draft%3Ano+sort%3Aupdated-desc+label%3A%22merge+ready%22+	insufficient source	Insufficient publisher prose	1795950956
 https://github.com/ggml-org/llama.cpp/releases	insufficient source	Insufficient publisher prose	1795944655
@@ -6181,9 +6547,9 @@ https://github.com/ggml-org/llama.cpp/tree/master/examples	insufficient source	I
 https://github.com/ggml-org/llama.cpp/tree/master/src/models	insufficient source	Insufficient publisher prose	1795950956
 https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench	reviewed	notes/web/sol/source-bd865c2f593ea154.md	1795950969
 https://github.com/ggml-org/llama.cpp/tree/master/tools/perplexity	reviewed	notes/web/sol/source-5cc30fd1c1e6b581.md	1795950969
-https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks	insufficient source	Insufficient publisher prose	1795944655
-https://github.com/ggml-org/llama.cpp/wiki/Modules	insufficient source	Insufficient publisher prose	1795950956
-https://github.com/ggml-org/llama.cpp/wiki/Templates-supported-by-llama_chat_apply_template	insufficient source	Insufficient publisher prose	1795950956
+https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks	reviewed	notes/web/sol/source-1727e1a1e81c79fa.md	1795983830
+https://github.com/ggml-org/llama.cpp/wiki/Modules	reviewed	notes/web/sol/source-276d79a6feddc055.md	1795983891
+https://github.com/ggml-org/llama.cpp/wiki/Templates-supported-by-llama_chat_apply_template	reviewed	notes/web/sol/source-bcfa0d66a6c4b176.md	1795983830
 https://github.com/gistrec	reviewed	notes/web/sol/source-6483e2f80b39bada.md	1795950968
 https://github.com/gkamradt/needle-in-a-haystack	reviewed	notes/web/sol/source-ba2d30d9d84ced1f.md	1795950968
 https://github.com/gkamradt/needle-in-a-haystack/blob/main/LICENSE.txt	insufficient source	Insufficient publisher prose	1795950956
@@ -6199,6 +6565,7 @@ https://github.com/gnzlbg	insufficient source	Insufficient publisher prose	17959
 https://github.com/gocarlos	insufficient source	Insufficient publisher prose	1795950956
 https://github.com/google/benchmark	reviewed	notes/web/sol/source-57417504cfada321.md	1795950967
 https://github.com/google/brotli	reviewed	notes/web/sol/source-c17886ded057e311.md	1795950969
+https://github.com/google/minja	reviewed	notes/web/sol/source-b8f1ea91531f2c98.md	1795984199
 https://github.com/google/oss-fuzz	reviewed	notes/web/sol/source-6cd8641c27e89fa2.md	1795950969
 https://github.com/google/oss-fuzz/tree/master/projects/json	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/gracicot	reviewed	notes/web/sol/source-b26d262f9f841b00.md	1795950981
@@ -6221,11 +6588,13 @@ https://github.com/hnampally	insufficient source	Insufficient publisher prose	17
 https://github.com/hnkb	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/homer6	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/horenmar	insufficient source	Insufficient publisher prose	1795950970
+https://github.com/huggingface/transformers/blob/5af7d41e49bbfc8319f462eb45253dcb3863dfb7/src/transformers/models/roberta/modeling_roberta.py	insufficient source	Insufficient publisher prose	1795984388
 https://github.com/huggingface/transformers/blob/main/docs/source/en/chat_templating.md	reviewed	notes/web/sol/source-9d510e224f73bac1.md	1795951793
 https://github.com/hum4nBeing	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ibireme/yyjson	reviewed	notes/web/sol/source-16dd6563445e17ab.md	1795950981
 https://github.com/iboB	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/idanshen/Self-Distillation	reviewed	notes/web/sol/source-bba0a56205c22d5b.md	1795953767
+https://github.com/ikawrakow	reviewed	notes/web/sol/source-2bac3059dc9d871d.md	1795984199
 https://github.com/ilqvya	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/intelmatt	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ivanovmp	insufficient source	Insufficient publisher prose	1795950970
@@ -6265,6 +6634,8 @@ https://github.com/justanotheranonymoususer	insufficient source	Insufficient pub
 https://github.com/jwittbrodt	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/jwnimmer-tri	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/kaidokert	reviewed	notes/web/sol/source-76e549164c8caa5a.md	1795950980
+https://github.com/karpathy	reviewed	notes/web/sol/source-4ab2545379727257.md	1795984199
+https://github.com/karpathy/llm.c/blob/6396e393e319f899bb61ba53f8b70c22cf3b038b/Makefile	insufficient source	Insufficient publisher prose	1795984184
 https://github.com/karzhenkov	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/kastiglione	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/kbthomp1	insufficient source	Insufficient publisher prose	1795950970
@@ -6283,6 +6654,7 @@ https://github.com/koemeet	insufficient source	Insufficient publisher prose	1795
 https://github.com/koponomarenko	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/krzysztofwos	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ktonon	insufficient source	Insufficient publisher prose	1795950970
+https://github.com/l3utterfly	reviewed	notes/web/sol/source-f9bb565d3316ba80.md	1795984198
 https://github.com/laterlaugh	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ldionne	insufficient source	Insufficient publisher prose	1795951045
 https://github.com/leha-bot	insufficient source	Insufficient publisher prose	1795951045
@@ -6322,7 +6694,7 @@ https://github.com/miny1233	insufficient source	Insufficient publisher prose	179
 https://github.com/mishig25	insufficient source	Insufficient publisher prose	1795944655
 https://github.com/moodboom	insufficient source	Insufficient publisher prose	1795951088
 https://github.com/mortenfyhn	insufficient source	Insufficient publisher prose	1795951088
-https://github.com/mozilla-ai/llamafile/issues/325	insufficient source	Insufficient publisher prose	1795951088
+https://github.com/mozilla-ai/llamafile/issues/325	reviewed	notes/web/sol/source-de46bbacae08c5b4.md	1795983891
 https://github.com/mpoquet	insufficient source	Insufficient publisher prose	1795951088
 https://github.com/mstan-xx	insufficient source	Insufficient publisher prose	1795951088
 https://github.com/musicinmybrain	insufficient source	Insufficient publisher prose	1795951132
@@ -6333,10 +6705,13 @@ https://github.com/n4ze3m/dizione	reviewed	notes/web/sol/source-3c103ddf9afcd291
 https://github.com/naszta	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nebkat	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nemequ	insufficient source	Insufficient publisher prose	1795951162
+https://github.com/netease-youdao/BCEmbedding	reviewed	notes/web/sol/source-f796133abb7c3b70.md	1795984199
+https://github.com/ngxson	reviewed	notes/web/sol/source-57620182f42fa8e2.md	1795984200
 https://github.com/nibroc	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nickaein	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nicoddemus	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nikhilreddydev	insufficient source	Insufficient publisher prose	1795951162
+https://github.com/nipeone	reviewed	notes/web/sol/source-5accea7ee12a7dac.md	1795984200
 https://github.com/njakob	reviewed	notes/web/sol/source-2b859dd144903c4c.md	1795951174
 https://github.com/njlr	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nlohmann/fifo_map	reviewed	notes/web/sol/source-7a32420b7fad30f2.md	1795951172
@@ -6349,25 +6724,25 @@ https://github.com/nlohmann/json/blob/develop/tests/src/unit-testsuites.cpp	insu
 https://github.com/nlohmann/json/blob/develop/tests/src/unit-udt.cpp	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nlohmann/json/commits	insufficient source	Insufficient publisher prose	1795951162
 https://github.com/nlohmann/json/discussions	insufficient source	Insufficient publisher prose	1795951162
-https://github.com/nlohmann/json/discussions/2824	insufficient source	Insufficient publisher prose	1795951175
-https://github.com/nlohmann/json/discussions/4494	insufficient source	Insufficient publisher prose	1795951175
+https://github.com/nlohmann/json/discussions/2824	reviewed	notes/web/sol/source-31786ef061def776.md	1795983891
+https://github.com/nlohmann/json/discussions/4494	reviewed	notes/web/sol/source-420596131fd35b92.md	1795983892
 https://github.com/nlohmann/json/discussions/categories/q-a	insufficient source	Insufficient publisher prose	1795951175
 https://github.com/nlohmann/json/issues	insufficient source	Insufficient publisher prose	1795951305
-https://github.com/nlohmann/json/issues/1108	insufficient source	Insufficient publisher prose	1795951306
-https://github.com/nlohmann/json/issues/136	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/181	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/1924	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/2189	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/219	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/2324	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/2596	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/289	insufficient source	Insufficient publisher prose	1795951320
-https://github.com/nlohmann/json/issues/290	insufficient source	Insufficient publisher prose	1795951338
-https://github.com/nlohmann/json/issues/485	insufficient source	Insufficient publisher prose	1795951338
-https://github.com/nlohmann/json/issues/4851	insufficient source	Insufficient publisher prose	1795951338
-https://github.com/nlohmann/json/issues/546	insufficient source	Insufficient publisher prose	1795951338
+https://github.com/nlohmann/json/issues/1108	reviewed	notes/web/sol/source-e623ecc73b27baab.md	1795983891
+https://github.com/nlohmann/json/issues/136	reviewed	notes/web/sol/source-2c6a42bbf3b41a11.md	1795983893
+https://github.com/nlohmann/json/issues/181	reviewed	notes/web/sol/source-c03421cd553f5a3d.md	1795983892
+https://github.com/nlohmann/json/issues/1924	reviewed	notes/web/sol/source-89f85d08b1e30479.md	1795983891
+https://github.com/nlohmann/json/issues/2189	reviewed	notes/web/sol/source-632b0483319980c6.md	1795983893
+https://github.com/nlohmann/json/issues/219	reviewed	notes/web/sol/source-724d96cfe0edf274.md	1795983892
+https://github.com/nlohmann/json/issues/2324	reviewed	notes/web/sol/source-4942115b59e4ef30.md	1795983905
+https://github.com/nlohmann/json/issues/2596	reviewed	notes/web/sol/source-ac228bfcebe29255.md	1795983905
+https://github.com/nlohmann/json/issues/289	reviewed	notes/web/sol/source-5dfb4d43b6f38e23.md	1795983905
+https://github.com/nlohmann/json/issues/290	reviewed	notes/web/sol/source-4825f724b23cca4b.md	1795983904
+https://github.com/nlohmann/json/issues/485	reviewed	notes/web/sol/source-3fa6294a99cf80a9.md	1795983905
+https://github.com/nlohmann/json/issues/4851	reviewed	notes/web/sol/source-0a808c8db0d24e5d.md	1795983904
+https://github.com/nlohmann/json/issues/546	reviewed	notes/web/sol/source-07fc0f52472e7236.md	1795983905
 https://github.com/nlohmann/json/issues?q=is%3Aissue+is%3Aclosed	insufficient source	Insufficient publisher prose	1795951338
-https://github.com/nlohmann/json/pull/212	insufficient source	Insufficient publisher prose	1795951338
+https://github.com/nlohmann/json/pull/212	reviewed	notes/web/sol/source-c45201a53f058bd6.md	1795983906
 https://github.com/nlohmann/json/releases	insufficient source	Insufficient publisher prose	1795951338
 https://github.com/nlohmann/json/tree/develop/docs/mkdocs/docs/examples	insufficient source	Insufficient publisher prose	1795951338
 https://github.com/nlohmann/json/tree/develop/tests/src	insufficient source	Insufficient publisher prose	1795951338
@@ -6395,8 +6770,8 @@ https://github.com/nothings/stb/blob/master/stb_tilemap_editor.h	insufficient so
 https://github.com/nothings/stb/blob/master/stb_truetype.h	insufficient source	Insufficient publisher prose	1795951365
 https://github.com/nothings/stb/blob/master/stb_vorbis.c	insufficient source	Insufficient publisher prose	1795951380
 https://github.com/nothings/stb/blob/master/stb_voxel_render.h	insufficient source	Insufficient publisher prose	1795951380
-https://github.com/nothings/stb/issues/280	insufficient source	Insufficient publisher prose	1795951380
-https://github.com/nothings/stb/issues/410	insufficient source	Insufficient publisher prose	1795951380
+https://github.com/nothings/stb/issues/280	reviewed	notes/web/sol/source-2eeddb4c60bae412.md	1795983906
+https://github.com/nothings/stb/issues/410	reviewed	notes/web/sol/source-7a2aa6fa2c5547cf.md	1795983905
 https://github.com/nothings/stb_image_resize	reviewed	notes/web/sol/source-8978334026f2ca4c.md	1795951391
 https://github.com/nothings/stb_sprintf	reviewed	notes/web/sol/source-d39a56c053434ff6.md	1795951391
 https://github.com/nst/JSONTestSuite	reviewed	notes/web/sol/source-bd854b4462fc6d79.md	1795951390
@@ -6405,9 +6780,12 @@ https://github.com/offa	insufficient source	Insufficient publisher prose	1795951
 https://github.com/olegendo	insufficient source	Insufficient publisher prose	1795951395
 https://github.com/ollama/ollama-js	reviewed	notes/web/sol/source-ea497d3583a7fd24.md	1795951408
 https://github.com/ollama/ollama-python	reviewed	notes/web/sol/source-9571133bf055c437.md	1795951407
+https://github.com/ollama/ollama/blob/2fec73eef6e9482f606f185ebb2ae4f75ad1a37c/model/models/gemma3/model_text.go	insufficient source	Insufficient publisher prose	1795984184
 https://github.com/ongjunjie	insufficient source	Insufficient publisher prose	1795951409
 https://github.com/onqtam	reviewed	notes/web/sol/source-5f25634f1ed8c851.md	1795951421
-https://github.com/oobabooga/text-generation-webui/pull/5677	insufficient source	Insufficient publisher prose	1795951409
+https://github.com/oobabooga	reviewed	notes/web/sol/source-00f99897e3df416d.md	1795984198
+https://github.com/oobabooga/text-generation-webui/pull/5677	reviewed	notes/web/sol/source-cd793c78fff280cc.md	1795983832
+https://github.com/oobabooga/text-generation-webui/wiki/Contributing-guidelines	reviewing chunks		1795984203
 https://github.com/openai/model_spec/blob/main/CHANGELOG.md	reviewed	notes/web/sol/source-8ebd122e483d0231.md	1795953745
 https://github.com/openai/openai-dotnet	reviewed	notes/web/sol/source-86b185ffa4dcb32a.md	1795953036
 https://github.com/openai/openai-go	reviewed	notes/web/sol/source-a670c4b9f36b0607.md	1795953037
@@ -6429,8 +6807,9 @@ https://github.com/openclaw/openclaw/blob/main/THIRD_PARTY_NOTICES.md	reviewed	n
 https://github.com/openclaw/openclaw/blob/main/VISION.md	reviewed	notes/web/sol/source-635f55752cea534c.md	1795951420
 https://github.com/openclaw/openclaw/blob/v2026.11.5/extensions/codex/src/app-server/managed-binary.ts	insufficient source	Insufficient publisher prose	1795952796
 https://github.com/openclaw/openclaw/blob/v2026.11.5/extensions/codex/src/app-server/shared-client.ts	insufficient source	Insufficient publisher prose	1795952799
-https://github.com/orgs/json-schema-org/discussions/34	insufficient source	Insufficient publisher prose	1795951409
-https://github.com/orgs/json-schema-org/discussions/35	insufficient source	Insufficient publisher prose	1795951409
+https://github.com/orgs/json-schema-org/discussions/34	reviewed	notes/web/sol/source-bef6e122e4089f1e.md	1795983904
+https://github.com/orgs/json-schema-org/discussions/35	reviewed	notes/web/sol/source-46011f16adc19f8b.md	1795983917
+https://github.com/p-e-w	reviewed	notes/web/sol/source-cd40799ecb5303e7.md	1795984213
 https://github.com/palacaze	insufficient source	Insufficient publisher prose	1795951409
 https://github.com/palmer-dabbelt	insufficient source	Insufficient publisher prose	1795951422
 https://github.com/past-due	insufficient source	Insufficient publisher prose	1795951422
@@ -6454,8 +6833,10 @@ https://github.com/primeintellect-ai/verifiers	reviewed	notes/web/sol/source-ff7
 https://github.com/prncoprs	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/puffetto	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/pvleuven	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/pwilkin	reviewed	notes/web/sol/source-c9a0ba71ccac8654.md	1795984214
 https://github.com/qatcod	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/qis	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/qnixsynapse	reviewed	notes/web/sol/source-680430d99f440494.md	1795984215
 https://github.com/quentin-dev	reviewed	notes/web/sol/source-f8f4e78570fae35f.md	1795951630
 https://github.com/qwename	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/radistmorse	insufficient source	Insufficient publisher prose	1795951618
@@ -6475,6 +6856,7 @@ https://github.com/robertmrk	insufficient source	Insufficient publisher prose	17
 https://github.com/romainreignier	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/rotolof	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/rswanson-ihi	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/rujialiu	reviewed	notes/web/sol/source-08af2ee9df399c4f.md	1795984214
 https://github.com/rvjr	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/ryanjmulder	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/sahilkamate03	reviewed	notes/web/sol/source-aa90d6d9b8fa2101.md	1795951629
@@ -6490,15 +6872,18 @@ https://github.com/senyai	reviewed	notes/web/sol/source-68bd7e8d399bd50f.md	1795
 https://github.com/serge-s	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/sergiud	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/sgl-project/sglang-torchtpu	reviewed	notes/web/sol/source-17e84a3b24a4ff79.md	1795951632
-https://github.com/sgl-project/sglang/pull/51926	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/sgl-project/sglang/pull/51926	reviewed	notes/web/sol/source-8b7f52b8c11a8af8.md	1795983918
 https://github.com/sheredom/subprocess.h	reviewed	notes/web/sol/source-07cd9c5d62a67674.md	1795945432
-https://github.com/sheredom/subprocess.h/issues/1	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/sheredom/subprocess.h/issues/1	reviewed	notes/web/sol/source-2cec669dcb18f0e4.md	1795983917
+https://github.com/sheredom/subprocess.h/issues/100	reviewed	notes/web/sol/source-cbead7aa6c1c95e0.md	1795984213
+https://github.com/sheredom/subprocess.h/pull/101	reviewed	notes/web/sol/source-9f727034e81720d9.md	1795984214
 https://github.com/sheredom/subprocess.h/releases/tag/pre-ai	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/silverweed	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/simdjson/simdjson	reviewed	notes/web/sol/source-c8d1689e67dc685c.md	1795951629
 https://github.com/simnalamburt	reviewed	notes/web/sol/source-1c76589f9870017b.md	1795951631
 https://github.com/skeeto/w64devkit/releases	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/skypjack	reviewed	notes/web/sol/source-b136ca824c064dde.md	1795951631
+https://github.com/slaren	reviewed	notes/web/sol/source-ca713513f0431d63.md	1795984213
 https://github.com/sonulohani	reviewed	notes/web/sol/source-ed7ccfc2335c6ce2.md	1795951630
 https://github.com/sponsors/nlohmann	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/ssam18	insufficient source	Insufficient publisher prose	1795951618
@@ -6628,7 +7013,7 @@ https://github.com/wanwc	insufficient source	Insufficient publisher prose	179595
 https://github.com/wasi-gfx/wasi-webgpu-headers	reviewed	notes/web/sol/source-a9059cd0022648fb.md	1795951668
 https://github.com/wawiesel	insufficient source	Insufficient publisher prose	1795951669
 https://github.com/whackashoe	insufficient source	Insufficient publisher prose	1795951669
-https://github.com/whatwg/html/issues/7363	insufficient source	Insufficient publisher prose	1795953081
+https://github.com/whatwg/html/issues/7363	reviewed	notes/web/sol/source-c6a1707fe182acb2.md	1795983917
 https://github.com/whoshuu	insufficient source	Insufficient publisher prose	1795951669
 https://github.com/wincent	reviewed	notes/web/sol/source-84b9afb5fd612371.md	1795951681
 https://github.com/wla80	insufficient source	Insufficient publisher prose	1795951669
@@ -6646,7 +7031,7 @@ https://github.com/yhirose/cpp-httplib/blob/master/docker/main.cc	insufficient s
 https://github.com/yhirose/cpp-httplib/blob/master/example/ssecli.cc	insufficient source	Insufficient publisher prose	1795951684
 https://github.com/yhirose/cpp-httplib/blob/master/example/ssesvr.cc	insufficient source	Insufficient publisher prose	1795951684
 https://github.com/yhirose/cpp-httplib/graphs/contributors	insufficient source	Insufficient publisher prose	1795951684
-https://github.com/yhirose/cpp-httplib/issues/366	insufficient source	Insufficient publisher prose	1795951684
+https://github.com/yhirose/cpp-httplib/issues/366	reviewed	notes/web/sol/source-77a5eff967f36ae2.md	1795983918
 https://github.com/yhirose/docs-gen	reviewed	notes/web/sol/source-9979f2319ad20e73.md	1795951695
 https://github.com/youdie006	insufficient source	Insufficient publisher prose	1795951698
 https://github.com/zakalibit	insufficient source	Insufficient publisher prose	1795951698
@@ -6699,6 +7084,7 @@ https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	reviewed	no
 https://hub.docker.com/r/intel/oneapi-basekit	reviewed	notes/web/sol/source-70fb831d2f036b03.md	1795951128
 https://hub.docker.com/r/significantgravitas/autogpt	reviewed	notes/web/sol/source-d04269ec21e9d9ab.md	1795962226
 https://huggingface.co/	reviewed	notes/web/sol/source-453cb49f45b2d3e3.md	1795951129
+https://huggingface.co/Alibaba-NLP/gte-multilingual-reranker-base	reviewed	notes/web/sol/source-fa3f1492d9e043a6.md	1795984214
 https://huggingface.co/BAAI	reviewed	notes/web/sol/source-1590cfc862139530.md	1795953345
 https://huggingface.co/BAAI/bge-m3	reviewed	notes/web/sol/source-2eda4773a3cebbc6.md	1795953344
 https://huggingface.co/BAAI/bge-reranker-base	reviewed	notes/web/sol/source-762fb7db131614a5.md	1795953348
@@ -6807,6 +7193,7 @@ https://huggingface.co/google/gemma-2b	reviewed	notes/web/sol/source-86f47fc70cd
 https://huggingface.co/hexgrad/Kokoro-82M	reviewed	notes/web/sol/source-464e108a8a04d874.md	1795951434
 https://huggingface.co/ivrdo	reviewed	notes/web/sol/source-49a191005029e98e.md	1795951433
 https://huggingface.co/jferments	reviewed	notes/web/sol/source-11f4ee977d49598c.md	1795951445
+https://huggingface.co/jinaai/jina-reranker-v1-tiny-en	reviewed	notes/web/sol/source-c5eb75327f077ccb.md	1795984215
 https://huggingface.co/kyutai/pocket-tts	reviewed	notes/web/sol/source-7cd15ce71282b2f6.md	1795951446
 https://huggingface.co/kyutai/pocket-tts-without-voice-cloning	reviewed	notes/web/sol/source-71ae2f522d1ecc37.md	1795951447
 https://huggingface.co/lmsys/longchat-13b-16k	reviewed	notes/web/sol/source-e28660624491cfbb.md	1795951446
@@ -6814,8 +7201,10 @@ https://huggingface.co/lmsys/longchat-7b-16k	reviewed	notes/web/sol/source-95bb9
 https://huggingface.co/lmsys/vicuna-13b-v1.3	reviewed	notes/web/sol/source-39b9b9946772e853.md	1795951447
 https://huggingface.co/m-a-p/YuE2-3B	reviewed	notes/web/sol/source-2d1e190b309f2b26.md	1795951446
 https://huggingface.co/m-a-p/YuE2-Vae	reviewed	notes/web/sol/source-8b2a90c2f8ea93cd.md	1795951447
+https://huggingface.co/maidalun1020/bce-reranker-base_v1	reviewed	notes/web/sol/source-e098026801ba84d1.md	1795984215
 https://huggingface.co/merve	reviewed	notes/web/sol/source-6c2baf0c9c02b455.md	1795951447
 https://huggingface.co/mintCandle	reviewed	notes/web/sol/source-cc473e22c9b32d16.md	1795951664
+https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2/blob/main/tokenizer_config.json	reviewed	notes/web/sol/source-f2ce1f24e6a27465.md	1795984214
 https://huggingface.co/models?language=multilingual	reviewed	notes/web/sol/source-65a8f2e65409b133.md	1795953374
 https://huggingface.co/models?library=gguf&sort=trending	reviewed	notes/web/sol/source-55c388a5857db047.md	1795951663
 https://huggingface.co/models?library=safetensors	reviewed	notes/web/sol/source-101dfb6776cee8c2.md	1795951669
@@ -6866,6 +7255,7 @@ https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8	reviewed	notes/web
 https://huggingface.co/thinkingmachines/TML-d24-varloop-research	reviewed	notes/web/sol/source-0428098a1ab0f34d.md	1795951710
 https://huggingface.co/vs4vijay	reviewed	notes/web/sol/source-33d60483a39ff48e.md	1795951742
 https://huggingface.co/xlm-roberta-base	reviewed	notes/web/sol/source-672c72e083affdfa.md	1795953405
+https://huggingface.co/zai-org/GLM-4.7-Flash/blob/main/chat_template.jinja	reviewed	notes/web/sol/source-832a1c5822e5d67e.md	1795984213
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	reviewed	notes/web/sol/source-05c37e84126d2356.md	1795951741
 https://include-what-you-use.org/	reviewed	notes/web/sol/source-507712d4fea7c615.md	1795951740
 https://indatalabs.com/author/palina-dounar	reviewed	notes/web/sol/source-e71391ebe8a63e8a.md	1795951741
@@ -7367,15 +7757,18 @@ https://www.codacy.com/	reviewed	notes/web/sol/source-206a62a840213c63.md	179595
 https://www.cursor.com/	reviewed	notes/web/sol/source-bbba856f6f338511.md	1795954493
 https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	reviewed	notes/web/sol/source-9da4da0ac3db1acb.md	1795954495
 https://www.doi.org/	reviewed	notes/web/sol/source-770d35522c1668bf.md	1795944687
+https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	reviewed	notes/web/sol/source-08a7097517735714.md	1795984509
+https://www.doi.org/doi-handbook/html/index.html	insufficient source	Insufficient publisher prose	1795984510
 https://www.doi.org/the-community/what-are-registration-agencies	reviewed	notes/web/sol/source-317fca7f915a498f.md	1795954494
 https://www.doi.org/the-foundation/about-us	reviewed	notes/web/sol/source-ec690794162f547c.md	1795954494
+https://www.doi.org/the-identifier/resources/handbook	reviewed	notes/web/sol/source-aa9b91dba6110b1c.md	1795984495
 https://www.doi.org/the-identifier/what-is-a-doi	reviewed	notes/web/sol/source-ab54ae58b4d7d8ff.md	1795954505
 https://www.elastic.co/contact	reviewed	notes/web/sol/source-57ac561f56672cfe.md	1795954506
 https://www.factorio.com/	reviewed	notes/web/sol/source-0685bc7f9533b71d.md	1795954506
 https://www.fsf.org/about/dmca-notice	reviewed	notes/web/sol/source-082481a0d774d1ee.md	1795954506
 https://www.fsf.org/appeal?mtm_campaign=fall26&mtm_source=banner	reviewed	notes/web/sol/source-bd9ce69b2800f97c.md	1795954506
 https://www.fsf.org/associate/support_freedom?referrer=4052	reviewed	notes/web/sol/source-b23fc47c9aa2f6bb.md	1795954510
-https://www.github.com/nlohmann/json/issues/958	insufficient source	Insufficient publisher prose	1795954495
+https://www.github.com/nlohmann/json/issues/958	reviewed	notes/web/sol/source-e94fb0ef1dd48079.md	1795983918
 https://www.gmicloud.ai/	reviewed	notes/web/sol/source-01b4c965c505771c.md	1795954508
 https://www.gnu.org/contact	reviewed	notes/web/sol/source-db40550a1e5f83e4.md	1795954509
 https://www.gnu.org/help	reviewed	notes/web/sol/source-8acd22bac2a0321b.md	1795954507
@@ -7641,6 +8034,7 @@ https://www.jstor.org/stable/2031144	reviewed	notes/web/sol/source-4763c0743ef9e
 https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016	reviewed	notes/web/sol/source-48f4bd0555da87a4.md	1795955244
 https://www.langchain.com/	reviewed	notes/web/sol/source-43e98c38a6c67f47.md	1795955240
 https://www.lark-parser.org/ide	reviewed	notes/web/sol/source-486e8e7678c67351.md	1795955239
+https://www.lenzon.ai/viewer/cms3bz2jn000cpdiqikyr5k7s?voice=google-chirp3	reviewed	notes/web/sol/source-8b96c50a8c624c44.md	1795984398
 https://www.lesswrong.com/posts/kyWCXaw4tPtcZkrSK/instruct-vectors-base-models-can-be-instruct-with-activation	reviewed	notes/web/sol/source-41ca28034b260a47.md	1795955241
 https://www.linuxarena.ai/	reviewed	notes/web/sol/source-68d1aabe9b745021.md	1795955242
 https://www.lmsys.org/blog	insufficient source	Insufficient publisher prose	1795955218
@@ -7870,6 +8264,7 @@ https://www.nealstephenson.com/the-diamond-age.html	reviewed	notes/web/sol/sourc
 https://www.nealstephenson.com/tour.html	reviewed	notes/web/sol/source-8f3353b1bec26a15.md	1795956323
 https://www.nealstephenson.com/zodiac.html	reviewed	notes/web/sol/source-ae84b8a9f621ebe8.md	1795956321
 https://www.nvidia.com/en-us/data-center/dgx-platform	reviewed	notes/web/sol/source-8509ad4caee90237.md	1795956322
+https://www.openmp.org/spec-html/5.0/openmpse61.html	reviewed	notes/web/sol/source-5841238af51aa1f5.md	1795984399
 https://www.openssl.org/policies/releasestrat.html	reviewed	notes/web/sol/source-7f18e13bd41c3127.md	1795956322
 https://www.perplexity.ai/	insufficient source	Insufficient publisher prose	1795956311
 https://www.postgresql.org/docs/9.4/static/datatype-uuid.html	reviewed	notes/web/sol/source-628ece7e2bd16a99.md	1795956322

@@ -103,7 +103,12 @@ def crawl_host(host):
 
 def html_content_regions(url):
     location = urlsplit(url)
-    if location.hostname == "github.com" and "/" in location.path.strip("/"):
+    parts = location.path.strip("/").split("/")
+    if location.hostname == "github.com" and len(parts) >= 2:
+        if len(parts) > 2 and parts[2] == "wiki":
+            return {"article", "#wiki-body"}
+        if len(parts) == 4 and parts[2] in {"issues", "discussions", "pull"} and parts[3].isdigit():
+            return {"article", ".markdown-body"}
         return {"article"}
     return CONTENT_REGIONS
 
@@ -155,6 +160,9 @@ class BodyParser(HTMLParser):
     def __init__(self, content_regions, *, include_printed=False):
         super().__init__(convert_charrefs=True)
         self.content_regions = content_regions
+        self.content_classes = {region[1:] for region in content_regions if region.startswith(".")}
+        self.content_ids = {region[1:] for region in content_regions if region.startswith("#")}
+        self.content_depths = set()
         self.include_printed = include_printed
         self.stack = []
         self.positions = defaultdict(list)
@@ -167,7 +175,9 @@ class BodyParser(HTMLParser):
 
     @property
     def in_content(self):
-        return not self.content_regions or any(self.positions.get(region) for region in self.content_regions)
+        return not self.content_regions or bool(self.content_depths) or any(
+            self.positions.get(region) for region in self.content_regions
+        )
 
     @property
     def in_ignored_region(self):
@@ -179,12 +189,17 @@ class BodyParser(HTMLParser):
             return
         role = (attrs.get("role") or "").lower()
         classes = set((attrs.get("class") or "").split())
+        element_id = attrs.get("id")
         if role in {"navigation", "banner", "contentinfo", "search"} or classes & CHROME_CLASSES:
             self.ignored_depths.add(len(self.stack))
+        if classes & self.content_classes or element_id in self.content_ids:
+            if not self.content_depths:
+                self.heading = element_id or ""
+            self.content_depths.add(len(self.stack))
         self.positions[tag].append(len(self.stack))
         self.stack.append(tag)
         if tag in CONTENT_REGIONS:
-            self.heading = attrs.get("id") or self.heading
+            self.heading = element_id or self.heading
         if not self.in_content or self.in_ignored_region:
             return
         if tag in {"h1", "h2", "h3", "h4"}:
@@ -207,6 +222,7 @@ class BodyParser(HTMLParser):
                 self.positions[item].pop()
             del self.stack[index:]
             self.ignored_depths = {depth for depth in self.ignored_depths if depth < index}
+            self.content_depths = {depth for depth in self.content_depths if depth < index}
 
     def handle_data(self, data):
         if self.positions.get("title"):
@@ -564,13 +580,14 @@ def scan_sources(db, required):
 
 
 
-def reextract_cached(db, mimes):
+def reextract_cached(db, mimes, focus=()):
     placeholders = ", ".join("?" for _ in mimes)
     rows = db.execute(f"""
         SELECT * FROM documents WHERE content_type IN ({placeholders})
         AND (status='extracted'
             OR (content_type IN (?, ?) AND status IN ('retrieved non-html', 'content unavailable')))
-    """, (*mimes, *STRUCTURED_DOCUMENT_MIMES)).fetchall()
+    """, (*mimes, *STRUCTURED_DOCUMENT_MIMES))
+    rows = [row for row in rows if not focus or row["url"] in focus]
     source_paths = scan_sources(db, {row["fingerprint"] for row in rows})
     reprocessed = 0
     for row in rows:
@@ -700,6 +717,7 @@ def main():
     command.add_parser("refresh-traversal")
     reextract = command.add_parser("reextract-cached")
     reextract.add_argument("--mime", action="append", choices=READABLE_MIMES)
+    reextract.add_argument("--focus", action="append", default=[], help="Limit re-extraction to these queued URLs")
     command.add_parser("scrub-referrals")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
@@ -727,7 +745,7 @@ def main():
         elif options.command == "scrub-referrals":
             scrub_referrals(db)
         elif options.command == "reextract-cached":
-            reextract_cached(db, options.mime or READABLE_MIMES)
+            reextract_cached(db, options.mime or READABLE_MIMES, set(options.focus))
         elif options.command == "refresh-traversal":
             refresh_traversal(db)
         elif options.command == "pending":

@@ -246,6 +246,28 @@ http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	
 http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	[edit]	See also	interactive or sharing action
 http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	[edit]	firstHeading	interactive or sharing action
 http://en.cppreference.com/w/cpp/container/vector/emplace_back	en.cppreference.com	View source		interactive or sharing action
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	cppreference.com	[edit]	Example	interactive or sharing action
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	cppreference.com	[edit]	See also	interactive or sharing action
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	cppreference.com	[edit]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	en.cppreference.com	Discussion		interactive or sharing action
+http://en.cppreference.com/w/cpp/numeric/fenv/fetestexcept	en.cppreference.com	View source		interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	cppreference.com	[edit]	Helper classes	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	cppreference.com	[edit]	Non-member functions	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	cppreference.com	[edit]	See also	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	cppreference.com	[edit]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	Discussion		interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	View source		interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/thread/future_errc	en.cppreference.com	stoppable-source	firstHeading	interactive or sharing action
 http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	cppreference.com	[edit]	firstHeading	interactive or sharing action
 http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	en.cppreference.com	Discussion		interactive or sharing action
 http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	en.cppreference.com	View source		interactive or sharing action
@@ -1070,6 +1092,7 @@ http://qdrant.tech/	cloud.qdrant.io	Start Free in Qdrant Cloud	Engines Ready. Aw
 http://qdrant.tech/	cloud.qdrant.io	Start Free in Qdrant Cloud	High-Performance Vector Search at Scale	account or consent action
 http://qdrant.tech/	cloud.qdrant.io	Start Free in Qdrant Cloud	Performance by Design	account or consent action
 http://rechnik.chitanka.info/	rechnik.chitanka.info	Вход	Най-търсени грешни изписвания	account or consent action
+http://rfc7159.net/rfc7159	accounts.google.com	Masuk dengan oogle	Knowledgebase	account or authentication service
 http://rimworldwiki.com/	discordapp.com		firstHeading	account or consent action
 http://rimworldwiki.com/	discordapp.com	#wiki-suggestions	firstHeading	account or consent action
 http://rimworldwiki.com/	discordapp.com	RimWorld Discord	firstHeading	account or consent action
@@ -1504,6 +1527,7 @@ http://www.antipope.org/charlie/blog-static/2012/04/understanding-amazons-strate
 http://www.antipope.org/charlie/blog-static/2020/10	outpostcon.com	Outpost 2020	By Charlie Stross	account or consent action
 http://www.antipope.org/charlie/blog-static/2020/10/upcoming-attractions-1.html	outpostcon.com	Outpost 2020	By Charlie Stross	account or consent action
 http://www.antipope.org/charlie/blog-static/2021/09	www.crowdcast.io	Read The Room webcast	By Charlie Stross	account or consent action
+http://www.antipope.org/charlie/blog-static/2022/09/necroqueen.html	www.quora.com	See also	848 Comments	interactive or sharing action
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	accounts.google.com	Sign in with Google	Baltistica	account or authentication service
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	orcid.org	Sign in with Orcid	Baltistica	account, authentication or individualized query parameters
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	www.openarchives.org	Open Archives Initiative	Baltistica	account or consent action
@@ -3913,6 +3937,128 @@ https://af.wikipedia.org/wiki/Swahili	af.wikipedia.org	Suidelike Bantoid	firstHe
 https://af.wikipedia.org/wiki/Swahili	af.wikipedia.org	Volta-Kongo	firstHeading	interactive or sharing action
 https://af.wikipedia.org/wiki/Swazi	af.wikipedia.org	dit uit te brei	Sagteware_in_Swazi	interactive or sharing action
 https://af.wikipedia.org/wiki/Swazi	af.wikipedia.org	uit te brei	Sagteware_in_Swazi	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Alveolaar	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Approximante	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Dentaal	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Gammalsvenskby	Voormalige_taalminderhede	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Glottaal	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Gustaf Fröding	Eietydse_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Gustav Vasa	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Gustav Vasa Bybel	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Jonger Futhark	Oudnoors	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Nasale	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Nils Ferlin	Voorbeeld	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Noarootsi	Amptelike_status	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Nordiese lande	Amptelike_status	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Nordiese lande	Geografiese_verspreiding	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Onderwerp Werkwoord Voorwerp	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Oudgutnies	Oudnoors	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Ouer Futhark	Oudnoors	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Plek Manier Tyd	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Proto-Noors	Oudnoors	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	SEK	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Seeland	Oudnoors	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Subjunktiewe wyse	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Trilklanke	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Velaar	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Voltooide	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Voornaamwoordelike frases	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Västergötland	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	calques	Woordeskat	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	frikatief	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	getal	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	getalle	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	hoof	Woordeskat	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	imperatiefvorm	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	infinitiefvorm	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	plofklank	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	prosodie	Klanke	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	sintaks	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	supine	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	teenwoordige	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	tweede persoon meervoud	Eietydse_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	tyd	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	umlaut	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	velêre frikatief	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	vervoeg	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	voorklinkers	Moderne_Sweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	voorwerp	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	werkwoord-tweede woordorde	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Ä	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Äldre Västgötalagen	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Å	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	Ö	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	à	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	ä	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	å	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	é	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	ö	Oudsweeds	interactive or sharing action
+https://af.wikipedia.org/wiki/Sweeds	af.wikipedia.org	ü	Skryfstelsel	interactive or sharing action
+https://af.wikipedia.org/wiki/Tadjiks	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tagalog	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tahitiaans	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Puducherry	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Suid-Drawidies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Tamil	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Tamil-skrif	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Tamil–Kannada	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Tamil–Kodagu	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	Tamil–Malayalam	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tamil	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tartaars	af.wikipedia.org	Bessarabië	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tartaars	af.wikipedia.org	Kiptsjak	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tartaars	af.wikipedia.org	Kiptsjak-Bulgar	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tartaars	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Telugu	af.wikipedia.org	Telugu-skrif	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Telugu	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Thai	af.wikipedia.org	Kam-Tai	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Thai	af.wikipedia.org	Tai	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Thai	af.wikipedia.org	Thai-skrif	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Thai	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tibettaans	af.wikipedia.org	Bodisj	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tibettaans	af.wikipedia.org	Sentraal-Tibettaans	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tibettaans	af.wikipedia.org	Tibettaans	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tibettaans	af.wikipedia.org	Tibettaanse skrif	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tibettaans	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tigrinja	af.wikipedia.org	Ethiopies-Semities	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tigrinja	af.wikipedia.org	Suid-Semities	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tigrinja	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tongaans	af.wikipedia.org	dit uit te brei	Verwysings	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	Josef Dobrovský	Geskiedenis_van_Tsjeggies	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	Josef Jungmann	Geskiedenis_van_Tsjeggies	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	Midde-Europa	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	Tsjeggo-Slowaaks	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	accent aigu	Alfabet	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	aspek	Struktuur	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	byvoeglike naamwoorde	Struktuur	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	corona	Alfabet	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	diakritiese tekens	Alfabet	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	enklitiese	Struktuur	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	germanisering	Geskiedenis_van_Tsjeggies	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	háček	Alfabet	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	klemtoon	Struktuur	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	sosiolinguistiese	Sosiolinguistiese_situasie	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	stadsdialekte	Sosiolinguistiese_situasie	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	standaardtaal	Sosiolinguistiese_situasie	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjeggies	af.wikipedia.org	wyse	Struktuur	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	Bats	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	Nach	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	Wainach	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	instrumentaall	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	komparatief	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	lokatief	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjetsjnies	af.wikipedia.org	substantief	Grammatika	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjoewasjies	af.wikipedia.org	Oghoer	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsjoewasjies	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Tsonga	af.wikipedia.org	dit uit te brei	Sagteware_in_Tsonga	interactive or sharing action
+https://af.wikipedia.org/wiki/Turkmeens	af.wikipedia.org	Oghusies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Turkmeens	af.wikipedia.org	Oos-Oghusies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Turkmeens	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Turks	af.wikipedia.org	Oghusies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Turks	af.wikipedia.org	Taalinstituut vir Turks	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Turks	af.wikipedia.org	Wes-Oghusies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Turks	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/URI	af.wikipedia.org	URN	URL_vs._URN	interactive or sharing action
 https://agpt.co/	platform.agpt.co	Start free for 7 days	Pro	account or consent action
 https://agpt.co/	platform.agpt.co	Start free for 7 days	hero-heading	account or consent action
 https://agpt.co/	platform.agpt.co	Start with Max	Max	account or consent action
@@ -5514,6 +5660,114 @@ https://archive.org/details/historyofancient0000frye/page/29	archive.org	Hate Sp
 https://archive.org/details/historyofancient0000frye/page/29	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
 https://archive.org/details/historyofancient0000frye/page/29	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
 https://archive.org/details/historyofancient0000frye/page/29	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofcambodi00chan	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofenglish02baug	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00supeiala	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofgermanl00wate/page/83	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofinneras00souc	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofirishla0000doyl	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofje04grae/page/640/mode/2up	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofkanares00rice_0/page/22/mode/1up?view=theater	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000chai	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofmalayal0000unse	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/historyofyiddish00lipt	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/hpwayhowbillhewl00pack/page/44	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/igboenglishengli00nich/page/27	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.124177/page/n772/mode/2up	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.131341/page/n397/mode/2up	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/in.ernet.dli.2015.153565/page/n8/mode/1up?view=theater	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Graphic Violence	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Hate Speech	Flag this item for	account or consent action
@@ -6063,6 +6317,40 @@ https://books.google.com/books?id=6j1bAAAAQAAJ	www.google.com	My library	Books	a
 https://books.google.com/books?id=6j1bAAAAQAAJ	www.google.com	Sign in		account or consent action
 https://books.google.com/books?id=6jRR9yu-u4kC&pg=PA6	www.google.com	My library	Books	account or consent action
 https://books.google.com/books?id=6jRR9yu-u4kC&pg=PA6	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=6lQTPxdYx8kC	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=6lQTPxdYx8kC	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=6u2sBAAAQBAJ&pg=PA193	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=6u2sBAAAQBAJ&pg=PA193	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=6u4SBgAAQBAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=6u4SBgAAQBAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=6wDU-1Dih_QC	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=6wDU-1Dih_QC	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=71h7DgAAQBAJ&dq=follow+theme+in+their+conversation%2C+even+though+i+have+a+deep+knowledge+%5Bje+possede+a+fond%5D+of+the+common+tongue+of+India%2C+called+Moors+by+the+English%2C+and+Ourdouzebain+by+the+natives+of+the+land.&pg=PA259	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=71h7DgAAQBAJ&dq=follow+theme+in+their+conversation%2C+even+though+i+have+a+deep+knowledge+%5Bje+possede+a+fond%5D+of+the+common+tongue+of+India%2C+called+Moors+by+the+English%2C+and+Ourdouzebain+by+the+natives+of+the+land.&pg=PA259	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=740AqMUW8WQC&pg=PA50	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=740AqMUW8WQC&pg=PA50	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=75Z9AAAAIAAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=75Z9AAAAIAAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=75bhAAAAMAAJ&dq=Baraga+Dictionary+1878&pg=PP11	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=75bhAAAAMAAJ&dq=Baraga+Dictionary+1878&pg=PP11	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=75bhAAAAMAAJ&dq=Baraga+Dictionary+1880&pg=PA305	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=75bhAAAAMAAJ&dq=Baraga+Dictionary+1880&pg=PA305	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=77y2AgAAQBAJ&pg=PA46	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=77y2AgAAQBAJ&pg=PA46	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7BXJgfIo_fYC&pg=PA15	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7BXJgfIo_fYC&pg=PA15	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7BXJgfIo_fYC&pg=PA4	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7BXJgfIo_fYC&pg=PA4	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7D0EAAAAMBAJ&pg=PA13	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7D0EAAAAMBAJ&pg=PA13	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7NtRAAAACAAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7NtRAAAACAAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7QEjPVyd9YMC&pg=PA1162	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7QEjPVyd9YMC&pg=PA1162	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7XuMAgAAQBAJ&pg=PA75	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7XuMAgAAQBAJ&pg=PA75	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=7chEAQAAQBAJ&pg=PT6	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=7chEAQAAQBAJ&pg=PT6	www.google.com	Sign in		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Connexion		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Ma biblioth�que	Livres	account or consent action
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	www.google.com	Connexion		account or consent action
@@ -6288,6 +6576,12 @@ https://builders.intel.com/university/course/developing-with-intel-smart-edge	bu
 https://builders.intel.com/university/course/intel-platform-capabilities-supporting-ai-machine-learning-for-networking	builders.intel.com	Watch Now	Chapter 1: Industry AI Adoption	account or consent action
 https://builders.intel.com/university/course/introduction-to-the-intel-infrastructure-processing-unit-intel-ipu	builders.intel.com	Watch Now	Chapter 1 - Origins of the Intel® Infrastructure Processing Unit (Intel® IPU)	account or consent action
 https://builders.intel.com/university/course/network-enterprise-security-ai	builders.intel.com	Watch Now	Chapter 1: AI Transformation with Intel	account or consent action
+https://buymeacoffee.com/ilintar	buymeacoffee.com	Login		account or consent action
+https://buymeacoffee.com/ilintar	buymeacoffee.com	Start a page		account or consent action
+https://buymeacoffee.com/ilintar	buymeacoffee.com	Start your Buy Me a Coffee page	LLM work / social publishing	account or consent action
+https://buymeacoffee.com/ngxson	buymeacoffee.com	Login		account or consent action
+https://buymeacoffee.com/ngxson	buymeacoffee.com	Start a page		account or consent action
+https://buymeacoffee.com/ngxson	buymeacoffee.com	Start your Buy Me a Coffee page		account or consent action
 https://buymeacoffee.com/xevrion	buymeacoffee.com	Login		account or consent action
 https://buymeacoffee.com/xevrion	buymeacoffee.com	Start a page		account or consent action
 https://buymeacoffee.com/xevrion	buymeacoffee.com	Start your Buy Me a Coffee page	creating free, open-source tools like HatchZip and Gyotaku	account or consent action
@@ -6367,6 +6661,10 @@ https://clas.uchicago.edu/language_teaching/haitiankreyol.shtml	uchicago.us1.lis
 https://clas.uchicago.edu/language_teaching/haitiankreyol.shtml	uchicago.us1.list-manage.com	Subscribe to the CLACS Newsletter	Olivia Blinn	marketing referral service
 https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
 https://claude.com/blog/research	claude.com	Contact sales	Transform how your organization operates with Claude	account or consent action
+https://claude.com/claude-code	slack.com	Add to Slack (opens in new tab)	Kick off coding tasks in Slack	account or consent action
+https://claude.com/claude-code	slack.com	Slack	Create what’s exciting. Maintain what’s essential.	account or consent action
+https://claude.com/claude-code	slack.com	Slack	What Claude Code can take on	account or consent action
+https://claude.com/claude-code	slack.com	Slack (opens in new tab)	Claude Code	account or consent action
 https://claude.com/docs/connectors/building/enterprise-managed-auth	developer.okta.com	Integrator Free Plan	choose-a-test-organization	account or consent action
 https://claude.com/pricing	claude.ai	Try Claude	Free	account or consent action
 https://claude.com/pricing	claude.ai	Try Claude	Max	account or consent action
@@ -8421,6 +8719,7 @@ https://dev.meta.ai/llama/llama-downloads?preselect_models=LLAMA_4_16E_OMNI_V2	d
 https://dev.meta.ai/llama/llama-downloads?preselect_models=LLAMA_4_16E_OMNI_V2	dev.meta.ai		SAM 3.1	account or consent action
 https://dev.meta.ai/llama/llama-downloads?preselect_models=LLAMA_4_16E_OMNI_V2	dev.meta.ai	Contact sales	Your next build starts with Muse.	account or consent action
 https://dev.meta.ai/llama/llama-downloads?preselect_models=LLAMA_4_16E_OMNI_V2	dev.meta.ai	Start building	Your next build starts with Muse.	account or consent action
+https://devcenter.heroku.com/articles/tuning-glibc-memory-behavior	devcenter.heroku.com	Log in to submit feedback.	Feedback	account or consent action
 https://developer.ibm.com/articles/l-power-little-endian-faq-trs	www.ibm.com	Supported features for bare metal POWER8 Linux on Power systems	[redacted]	individualized tracking fragment
 https://developer.meta.com/ai	dev.meta.ai		Muse Ember	account or consent action
 https://developer.meta.com/ai	dev.meta.ai		Muse Glimmer	account or consent action
@@ -8465,6 +8764,7 @@ https://docs.claude.com/en/api/agent-sdk/overview	www.anthropic.com	sales team	b
 https://docs.coveralls.io/	coveralls.io	Log in	run-tests-and-view-coverage-reports	account or consent action
 https://docs.coveralls.io/	coveralls.io	Sign In	[redacted]	account or consent action
 https://docs.coveralls.io/	coveralls.io	Sign In	create-an-account	account or consent action
+https://docs.github.com/developers/overview/github-developer-program	github.com	Register now	in-this-article	account or consent action
 https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app	github.com		[redacted]	account or consent action
 https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app	github.com	https:/ / github.com/ login/ device	[redacted]	account or consent action
 https://docs.google.com/file/d/0ByBfuBCQcURXQktsT3ZjVmZtWkU/edit	accounts.google.com	Sign in		account or authentication service
@@ -8879,10 +9179,44 @@ https://docs.openclaw.ai/gateway/operator-scopes	chatgpt.com	Open in ChatGPT Ask
 https://docs.openclaw.ai/gateway/operator-scopes	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/permission-modes	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/permission-modes	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/portals	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/portals	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/postgresql	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/postgresql	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/prometheus	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/prometheus	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/protocol	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/protocol	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/protocol/operator-methods	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/protocol/operator-methods	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/remote	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/remote	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/restart-recovery	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/restart-recovery	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/sandboxing	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/sandboxing	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/crabbox-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/crabbox-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/docker-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/docker-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/images-and-setup	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/images-and-setup	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/modes-scope-and-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/modes-scope-and-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/multiple-folders-for-one-agent	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/multiple-folders-for-one-agent	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/openshell-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/openshell-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/podman-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/podman-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/setup-command	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/setup-command	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/ssh-backend	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/ssh-backend	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/supported-capability-matrix	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/sandboxing/supported-capability-matrix	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/secrets/runtime-model	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/secrets/runtime-model	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -9498,6 +9832,46 @@ https://en.cppreference.com/cpp/language/dynamic_cast	en.cppreference.com	View s
 https://en.cppreference.com/cpp/language/enum	cppreference.com	[edit]	See also	interactive or sharing action
 https://en.cppreference.com/cpp/language/enum	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/cpp/language/enum	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/escape	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/escape	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/eval_order	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/eval_order	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/except_spec	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/except_spec	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/except_spec	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/explicit	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/explicit	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/explicit_cast	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/explicit_cast	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/explicit_cast	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/expressions	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/expressions	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/final	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/final	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/final	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/floating_literal	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/floating_literal	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/floating_literal	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/for	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/for	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/for	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/friend	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/friend	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/friend	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/function	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/function	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/function_template	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/function_template	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/functions	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/functions	en.cppreference.com	Discussion		interactive or sharing action
+https://en.cppreference.com/cpp/language/functions	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/goto	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/goto	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/history	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/history	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/if	cppreference.com	[edit]	See also	interactive or sharing action
+https://en.cppreference.com/cpp/language/if	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/if	en.cppreference.com	View source		interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	See also	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	en.cppreference.com	View source		interactive or sharing action
@@ -10736,6 +11110,15 @@ https://gist.github.com/brandonprry/bfb0e58682d464e2d2d319644790bdf5	gist.github
 https://gist.github.com/chu-tianxiang/4307937fd94b49c75b61a6967716bae9	gist.github.com	Fork 1 ( 1 )	chu-tianxiang / rerope.py	account or consent action
 https://gist.github.com/chu-tianxiang/4307937fd94b49c75b61a6967716bae9	gist.github.com	Sign in to comment	Uh oh!	account or consent action
 https://gist.github.com/chu-tianxiang/4307937fd94b49c75b61a6967716bae9	gist.github.com	Star 4 ( 4 )	chu-tianxiang / rerope.py	account or consent action
+https://gist.github.com/kalomaze/4473f3f975ff5e5fade06e632498f73e	gist.github.com	Fork 6 ( 6 )	kalomaze / llm_samplers_explained.md	account or consent action
+https://gist.github.com/kalomaze/4473f3f975ff5e5fade06e632498f73e	gist.github.com	Sign in to comment	Uh oh!	account or consent action
+https://gist.github.com/kalomaze/4473f3f975ff5e5fade06e632498f73e	gist.github.com	Star 69 ( 69 )	kalomaze / llm_samplers_explained.md	account or consent action
+https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95	gist.github.com	Fork 2,792 ( 2,792 )	karpathy / microgpt.py	account or consent action
+https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95	gist.github.com	Sign in to comment	Uh oh!	account or consent action
+https://gist.github.com/karpathy/8627fe009c40f57531cb18360106ce95	gist.github.com	Star 5,000+ ( 5,000+ )	karpathy / microgpt.py	account or consent action
+https://gist.github.com/ngxson/b7743b2c76633d9c61ae3eb5e6addf0d	gist.github.com	Fork 0 ( 0 )	ngxson / 0001-rm-pos-vector.patch Secret	account or consent action
+https://gist.github.com/ngxson/b7743b2c76633d9c61ae3eb5e6addf0d	gist.github.com	Sign in to comment	No results found	account or consent action
+https://gist.github.com/ngxson/b7743b2c76633d9c61ae3eb5e6addf0d	gist.github.com	Star 0 ( 0 )	ngxson / 0001-rm-pos-vector.patch Secret	account or consent action
 https://gist.github.com/samhavens/c29c68cdcd420a9aa0202d0839876dac	gist.github.com	Fork 0 ( 0 )	samhavens / mpt_privacy_policy.md	account or consent action
 https://gist.github.com/samhavens/c29c68cdcd420a9aa0202d0839876dac	gist.github.com	Sign in to comment	Privacy Policy	account or consent action
 https://gist.github.com/samhavens/c29c68cdcd420a9aa0202d0839876dac	gist.github.com	Star 0 ( 0 )	samhavens / mpt_privacy_policy.md	account or consent action
@@ -10747,8 +11130,16 @@ https://gist.github.com/wx257osn2/0de9c8f2ef5c609d600a0adf5c4fcdfc	gist.github.c
 https://gist.github.com/wx257osn2/0de9c8f2ef5c609d600a0adf5c4fcdfc	gist.github.com	Star 0 ( 0 )	wx257osn2 / langs-bench-dijkstra.bash	account or consent action
 https://gitee.com/fly-iot	gitee.com	注册		account or consent action
 https://gitee.com/fly-iot	gitee.com	登录		account or consent action
+https://github.com/0cc4m	github.com	Follow		account or consent action
+https://github.com/0cc4m	github.com	Follow	Ruben Ortlam 0cc4m	account or consent action
+https://github.com/0xFS0CIETY	github.com	Follow		account or consent action
+https://github.com/0xFS0CIETY	github.com	Follow	FSOCIETY 0xFS0CIETY	account or consent action
 https://github.com/5Hyeons	github.com	Follow		account or consent action
 https://github.com/5Hyeons	github.com	Follow	Hansss 5Hyeons	account or consent action
+https://github.com/65a	github.com	Follow		account or consent action
+https://github.com/65a	github.com	Follow	65a	account or consent action
+https://github.com/AesSedai	github.com	Follow		account or consent action
+https://github.com/AesSedai	github.com	Follow	AesSedai	account or consent action
 https://github.com/AlexGuteniev	github.com	Follow		account or consent action
 https://github.com/AlexGuteniev	github.com	Follow	AlexGuteniev	account or consent action
 https://github.com/Alexpux	github.com	Follow		account or consent action
@@ -10763,6 +11154,20 @@ https://github.com/ClickHouse/ClickHouse	console.clickhouse.cloud	ClickHouse Clo
 https://github.com/Comfy-Org/ComfyUI	discord.com		ComfyUI	account or consent action
 https://github.com/EleutherAI/gpt-neox	www.comet.com		Comet	account or consent action
 https://github.com/EleutherAI/lm-evaluation-harness	wandb.ai		Weights and Biases	account or consent action
+https://github.com/ExtReMLapin	github.com	Follow		account or consent action
+https://github.com/ExtReMLapin	github.com	Follow	ExtReMLapin	account or consent action
+https://github.com/Geechan	github.com	Follow		account or consent action
+https://github.com/Geechan	github.com	Follow	Geechan	account or consent action
+https://github.com/KerfuffleV2	github.com	Follow		account or consent action
+https://github.com/KerfuffleV2	github.com	Follow	Kerfuffle KerfuffleV2	account or consent action
+https://github.com/MrJackSpade	github.com	Follow		account or consent action
+https://github.com/MrJackSpade	github.com	Follow	Shork MrJackSpade	account or consent action
+https://github.com/Priestru	github.com	Follow		account or consent action
+https://github.com/Priestru	github.com	Follow	Yuuru Priestru	account or consent action
+https://github.com/QuintinShaw	github.com	Follow		account or consent action
+https://github.com/QuintinShaw	github.com	Follow	QuintinShaw	account or consent action
+https://github.com/ServeurpersoCom	github.com	Follow		account or consent action
+https://github.com/ServeurpersoCom	github.com	Follow	Pascal ServeurpersoCom	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co		js-repo-pjax-container	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	AutoGPT — Your team of AI Experts	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
@@ -10773,11 +11178,42 @@ https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a t
 https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
 https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial →	AutoGPT Platform	account or consent action
 https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a trial →	Contributors	account or consent action
+https://github.com/Zorg33	github.com	Follow		account or consent action
+https://github.com/Zorg33	github.com	Follow	Zorg33	account or consent action
+https://github.com/andportnoy	github.com	Follow		account or consent action
+https://github.com/andportnoy	github.com	Follow	Andrey Portnoy andportnoy	account or consent action
+https://github.com/ddh0	github.com	Follow		account or consent action
+https://github.com/ddh0	github.com	Follow	ddh0 ddh0	account or consent action
 https://github.com/earendil-works/pi	discord.com		js-repo-pjax-container	account or consent action
+https://github.com/ggerganov	github.com	Follow		account or consent action
+https://github.com/ggerganov	github.com	Follow	Georgi Gerganov ggerganov	account or consent action
+https://github.com/ggml-org/llama.cpp/pull/25655	localhost			URL credentials
+https://github.com/ikawrakow	github.com	Follow		account or consent action
+https://github.com/ikawrakow	github.com	Follow	Kawrakow ikawrakow	account or consent action
+https://github.com/karpathy	github.com	Follow		account or consent action
+https://github.com/karpathy	github.com	Follow	Andrej karpathy	account or consent action
+https://github.com/l3utterfly	github.com	Follow		account or consent action
+https://github.com/l3utterfly	github.com	Follow	l3utterfly l3utterfly	account or consent action
+https://github.com/ngxson	github.com	Follow		account or consent action
+https://github.com/ngxson	github.com	Follow	Xuan-Son Nguyen ngxson	account or consent action
+https://github.com/nipeone	github.com	Follow		account or consent action
+https://github.com/nipeone	github.com	Follow	nipeone nipeone	account or consent action
 https://github.com/nlohmann/json/blob/develop/.github/CONTRIBUTING.md	github.com	GitHub account	Reporting an issue	account or consent action
 https://github.com/ollama/ollama-js	ollama.com	Sign up on ollama.com	web search	account or consent action
+https://github.com/oobabooga	github.com	Follow		account or consent action
+https://github.com/oobabooga	github.com	Follow	oobabooga	account or consent action
 https://github.com/openai/openai-dotnet	platform.openai.com	create a new OpenAI account	Prerequisites	account or consent action
 https://github.com/openai/openai-dotnet	platform.openai.com	log in	Prerequisites	account or consent action
+https://github.com/p-e-w	github.com	Follow		account or consent action
+https://github.com/p-e-w	github.com	Follow	Philipp Emanuel Weidmann p-e-w	account or consent action
+https://github.com/pwilkin	github.com	Follow		account or consent action
+https://github.com/pwilkin	github.com	Follow	Piotr Wilkin (ilintar) pwilkin	account or consent action
+https://github.com/qnixsynapse	github.com	Follow		account or consent action
+https://github.com/qnixsynapse	github.com	Follow	Akarshan Biswas qnixsynapse	account or consent action
+https://github.com/rujialiu	github.com	Follow		account or consent action
+https://github.com/rujialiu	github.com	Follow	Rujia Liu rujialiu	account or consent action
+https://github.com/slaren	github.com	Follow		account or consent action
+https://github.com/slaren	github.com	Follow	Diego Devesa slaren	account or consent action
 https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
 https://github.com/xevrion	claude.com		Yash Bavadiya, xevrion	account or consent action
 https://grafana.com/	grafana.com	Create free account	the-open-observability-cloud	account or consent action
@@ -10786,6 +11222,10 @@ https://groups.google.com/d/msg/afl-users/4XGI5WccJUo/ll9RH7AIz8UJ	groups.google
 https://groups.google.com/d/msg/afl-users/eWb2PgjLnUo/8AKqadYzSBoJ	groups.google.com		i22	account or consent action
 https://guides.lib.ku.edu/c.php?g=206749&p=1363898	www2.lib.ku.edu	Digital dictionary of Buddhism	Chinese-English Dictionaries （Online）	account or consent action
 https://hal.science/CNRS	cnrs.hal.science	authentifiez-vous	Le portail HAL-CNRS accueille la production scientifique du CNRS déposée par ses chercheurs	account or consent action
+https://hazyresearch.stanford.edu/blog/2024-11-27-tk-fp8	github.com	Checkout our fp8 conversion function here	launching-warp-level-gemms	account or consent action
+https://hazyresearch.stanford.edu/blog/2024-11-27-tk-fp8	github.com	see here	launching-warpgroup-level-gemms	account or consent action
+https://hdl.handle.net/11441%2F29867	idus.us.es	¿Nuevo Usuario? Regístrate.		account or consent action
+https://hdl.handle.net/11511%2F38714	open.metu.edu.tr	Logout		account or consent action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	FQDN	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	OID	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	Open Software foundation	firstHeading	interactive or sharing action
@@ -10982,6 +11422,7 @@ https://huggingface.co/01-ai/Yi-6B-Chat-4bits	fireworks.ai	URL printed in docume
 https://huggingface.co/01-ai/Yi-6B-Chat-8bits	fireworks.ai	URL printed in document	💡General	account or consent action
 https://huggingface.co/01-ai/Yi-9B	fireworks.ai	URL printed in document	💡General	account or consent action
 https://huggingface.co/01-ai/Yi-9B-200K	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-Coder-9B-Chat/discussions/5	huggingface.co	log in	Autocomplete?	account or consent action
 https://huggingface.co/ATH-MaaS/Ovis2.6-80B-A3B/discussions/4	huggingface.co	log in	Add MMMU-Pro evaluation result	account or consent action
 https://huggingface.co/Abiray/Inkling-2-Mini-Uncensored-GGUF	huggingface.co	Log In	Credits & License	account or consent action
 https://huggingface.co/Aikimi/Inkling-2-Mini-JP-GGUF	huggingface.co	Log In	正解数の変化	account or consent action
@@ -11202,6 +11643,8 @@ https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A
 https://ja.wikipedia.org/wiki/UUID	ja.wikipedia.org	util-linux	注釈	interactive or sharing action
 https://james-zou.com/	ai.nejm.org	NEJM AI	News	account, authentication or individualized query parameters
 https://james-zou.com/	watermark.silverchair.com	Bioinformatics	News	account, authentication or individualized query parameters
+https://jan.ai/	discord.com	Discord 0 online	Jan is built in public	account or consent action
+https://jan.ai/	discord.com	Join community 15k+	Meet Jan	account or consent action
 https://jina.ai/	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
 https://jina.ai/?sui=&model=jina-clip-v1	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
 https://jina.ai/?sui=&model=jina-clip-v2	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
@@ -11210,6 +11653,11 @@ https://jina.ai/?sui=&model=jina-colbert-v2	jina.ai	Contact	Your Search Foundati
 https://jina.ai/?sui=&model=jina-embeddings-v2-base-code	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
 https://jina.ai/?sui=&model=jina-embeddings-v3	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
 https://jina.ai/?sui=&model=jina-embeddings-v4	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
+https://jina.ai/?sui=&model=jina-embeddings-v5-text-small	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
+https://jina.ai/?sui=&model=jina-reranker-m0	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
+https://jina.ai/?sui=&model=jina-reranker-v2-base-multilingual	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
+https://jina.ai/?sui=&model=jina-reranker-v3	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
+https://jina.ai/?sui=&model=jina-reranker-v3.5	jina.ai	Contact	Your Search Foundation Supercharged.	account or consent action
 https://jina.ai/embeddings	jina.ai	Contact	Do I need a commercial license?	account or consent action
 https://jina.ai/embeddings	jina.ai	Contact	FAQ	account or consent action
 https://jina.ai/reranker	jina.ai	Contact	Do I need a commercial license?	account or consent action
@@ -11220,6 +11668,14 @@ https://json-schema.org/	opencollective.com	Your logo here	silver-sponsors	accou
 https://jsr.io/@zod/zod	jsr.io	Sign in		account or consent action
 https://jtc1info.org/	login.iso.org	Electronic applications	Get Involved	account or authentication service
 https://jurliga.ligazakon.net/news/244650_v-ukran-onovili-pereklad-vropeysko-khart-ta-viklyuchili-rosysku-z-perelku-mov	auth.ligazakon.net	Увійти		account or authentication service
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	events.linuxfoundation.org		KubeCon + CloudNativeCon Europe 2025	account or consent action
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	events.linuxfoundation.org	Register to Attend	KubeCon + CloudNativeCon Europe 2025	account or consent action
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	events.linuxfoundation.org	the event registration page	KubeCon + CloudNativeCon Europe 2025	account or consent action
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	kccnceu2025.sched.com	Sign up	Clayton Coleman	account or consent action
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	kccnceu2025.sched.com	log in	Clayton Coleman	account or consent action
+https://kccnceu2025.sched.com/event/1txC7/keynote-llm-aware-load-balancing-in-kubernetes-a-new-era-of-efficiency-clayton-coleman-distinguished-engineer-google-jiaxin-shan-software-engineer-bytedance	www.facebook.com	Share	Sign up or log in to save this to your schedule, view media, leave feedback and see who's attending!	account, authentication or individualized query parameters
+https://keda.sh/	zoom-lfx.platform.linuxfoundation.org			account, authentication or individualized query parameters
+https://knigolandia.info/book-review/friday	www.facebook.com	Messenger	Фрайди има мераци към целия свят	account, authentication or individualized query parameters
 https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	Prentice Hall	각주	interactive or sharing action
 https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	도메인/OS	역사	interactive or sharing action
 https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB%B3%84%EC%9E%90	ko.wikipedia.org	아폴로 네트워크 컴퓨팅 시스템	역사	interactive or sharing action
@@ -11241,6 +11697,15 @@ https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko
 https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	은동가어	목록	interactive or sharing action
 https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	ko.wikipedia.org	판티어	목록	interactive or sharing action
 https://komo.ai/	komo.ai	Sign in		account or consent action
+https://komo.ai/earn	komo.ai	Sign in		account or consent action
+https://komo.ai/firsthand	komo.ai	Sign in		account or consent action
+https://komo.ai/library	komo.ai	Sign in		account or consent action
+https://kuwashiijapanese.com/2017/01/08/kanji-and-homophones-part-1	kuwashiijapanese.com	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+https://kuwashiijapanese.com/2017/01/08/kanji-and-homophones-part-1	kuwashiijapanese.com	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+https://lambdalabs.com/service/gpu-cloud?srsltid=AfmBOop5FnmEFTkavVtdZDsLWvHWNg6peXtat-OXJ9MW5GMNsk756PE5	lambda.com	Launch B200 instance	Ready to get started?	account or consent action
+https://lambdalabs.com/service/gpu-cloud?srsltid=AfmBOop5FnmEFTkavVtdZDsLWvHWNg6peXtat-OXJ9MW5GMNsk756PE5	lambda.com	Launch GPU instance	Breakthroughs on demand	account or consent action
+https://lambdalabs.com/service/gpu-cloud?srsltid=AfmBOop5FnmEFTkavVtdZDsLWvHWNg6peXtat-OXJ9MW5GMNsk756PE5	lambda.com	Launch GPU instance	Pay by the minute	account or consent action
+https://lambdalabs.com/service/gpu-cloud?srsltid=AfmBOop5FnmEFTkavVtdZDsLWvHWNg6peXtat-OXJ9MW5GMNsk756PE5	lambda.com	Start building	Designed for builders	account or consent action
 https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ISO 639	firstHeading	interactive or sharing action
 https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ແມ່ແບບ:Footer ISO 639	ອ່ານເພີ່ມເຕີມ	interactive or sharing action
 https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	lo.wikipedia.org	ແມ່ແບບ:Link FL	ຂໍ້ມູນພາຍນອກ	interactive or sharing action
@@ -11799,6 +12264,7 @@ https://openai.com/business/workspace-agents	openai.com	Contact sales	Scale your
 https://openai.com/business/workspace-agents	openai.com	Contact sales	Start using workspace agents today	account or consent action
 https://openai.com/solutions/use-case/agents	openai.com	Contact sales	AI agents that amplify what you do	account or consent action
 https://openai.com/solutions/use-case/agents	openai.com	Contact sales	Work faster, safer, and smarter	account or consent action
+https://platform.openai.com/docs/guides/tools-remote-mcp	chatgpt.com	Prompt injection	prompt-injection	external chatbot prompt action
 https://pt.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	pt.wikipedia.org	d	Referências	interactive or sharing action
 https://pt.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	pt.wikipedia.org	expandindo-o	Referências	interactive or sharing action
 https://pydantic.dev/	pydantic.dev	Try Logfire free	hm-hero-title	account or consent action

@@ -232,6 +232,8 @@ def stage_jobs(db, count, manifest, full_body, focus):
         state = row["review_state"]
         if state in {None, "queued"} or (state == "staged" and row["review_updated"] < expiry):
             rows.append(row)
+        elif focus and state == "insufficient source":
+            rows.append(row)
         elif full_body and (
             state in {"invalid response", "partial review", "reviewing chunks"} or bool(urls & partial)
         ):
