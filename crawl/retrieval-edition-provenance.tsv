@@ -1,0 +1,7 @@
+citing_note	source_locator	related_identifier	disposition
+W4396648991	https://arxiv.org/html/2405.00208v3#bib.bib251	https://arxiv.org/abs/2310.06824	Both 2023 PDFs have the printed full title and byline. The 2024 COLM-format PDF abbreviates the title. The v1 plan represents the family.
+W4396648991	https://arxiv.org/pdf/2405.00208v3#page=46	https://arxiv.org/abs/2310.06824	The printed year and full title agree with v1 and v2. The precise cited revision remains open.
+W4391900182	https://arxiv.org/pdf/2402.09748v1#page=40	https://arxiv.org/abs/1910.06360	Reference 140 has the v2 title and three-author byline with the 2019 v1 deposit year. The sole author on v1 and retitled v3 PDF are preserved separately.
+W4391900182	https://arxiv.org/pdf/2402.09748v1#page=45	https://arxiv.org/abs/2210.17451	Reference 337 cites the unversioned first arXiv family. Its v1 PDF is accessible. The v2 withdrawal has a distinct arXiv link.
+https://arxiv.org/abs/2210.17451v2	https://arxiv.org/abs/2210.17451v2	https://arxiv.org/abs/2205.12410	The author withdrawal notice explicitly links the other arXiv deposit. The two families and EMNLP publication retain separate identities.
+W4385572883	https://aclanthology.org/2022.emnlp-main.388/	https://doi.org/10.18653/v1/2022.emnlp-main.388	The ACL publisher record establishes a separate proceedings edition under the existing indexed DOI.
