@@ -19,41 +19,42 @@
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Complete extracted-text review.
 - [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Complete extracted-text review.
 - [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](W2970641574.md) - Complete extracted-text review.
-- [Transformers: State-of-the-Art Natural Language Processing](W2980282514.md) - Source-linked findings.
+- [Transformers: State-of-the-Art Natural Language Processing](W2980282514.md) - Complete extracted-text review.
 - [Grandmaster level in StarCraft II using multi-agent reinforcement learning](W2982316857.md) - Complete extracted-text review.
-- [Compressive Transformers for Long-Range Sequence Modelling](W2986922898.md) - Source-linked findings.
-- [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Source-linked findings.
+- [Compressive Transformers for Long-Range Sequence Modelling](W2986922898.md) - Complete extracted-text review.
+- [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Complete extracted-text review.
 - [SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization](W2989743967.md) - Source-linked findings.
 - [Reformer: The Efficient Transformer](W2994673210.md) - Source-linked findings.
-- [Longformer: The Long-Document Transformer](W3015468748.md) - Source-linked findings.
-- [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](W3023533951.md) - Source-linked findings.
+- [Longformer: The Long-Document Transformer](W3015468748.md) - Complete extracted-text review.
+- [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](W3023533951.md) - Complete extracted-text review.
 - [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](W3027879771.md) - Complete extracted-text review.
-- [Language Models are Few-Shot Learners](W3030163527.md) - Source-linked findings.
-- [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](W3039017601.md) - Source-linked findings.
-- [Measuring Massive Multitask Language Understanding](W3083410900.md) - Source-linked findings.
-- [Rethinking Attention with Performers](W3091156754.md) - Source-linked findings.
+- [Language Models are Few-Shot Learners](W3030163527.md) - Complete extracted-text review.
+- [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](W3039017601.md) - Complete extracted-text review.
+- [Measuring Massive Multitask Language Understanding](W3083410900.md) - Complete extracted-text review.
+- [Rethinking Attention with Performers](W3091156754.md) - Complete extracted-text review.
 - [Rethinking pooling in graph neural networks](W3094309150.md) - Complete extracted-text review.
-- [Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps](W3115947671.md) - Source-linked findings.
+- [Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps](W3115947671.md) - Complete extracted-text review.
 - [Measuring Massive Multitask Language Understanding](W3121904249.md) - Complete extracted-text review.
-- [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
+- [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Complete extracted-text review.
 - [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3161820423.md) - Complete extracted-text review.
-- [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3165895465.md) - Source-linked findings.
+- [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3165895465.md) - Complete extracted-text review.
 - [The Lipschitz Constant of Self-Attention](W3169537799.md) - Complete extracted-text review.
-- [Efficient Attentions for Long Document Summarization](W3170490008.md) - Source-linked findings.
-- [Learning Dense Representations of Phrases at Scale](W3175627818.md) - Source-linked findings.
-- [Generation-Augmented Retrieval for Open-Domain Question Answering](W3176182290.md) - Source-linked findings.
+- [Efficient Attentions for Long Document Summarization](W3170490008.md) - Complete extracted-text review.
+- [Learning Dense Representations of Phrases at Scale](W3175627818.md) - Complete extracted-text review.
+- [Generation-Augmented Retrieval for Open-Domain Question Answering](W3176182290.md) - Complete extracted-text review.
 - [Evaluating Large Language Models Trained on Code](W3177813494.md) - Complete extracted-text review.
 - [♫ MuSiQue: Multihop Questions via Single-hop Question Composition](W3190126809.md) - Complete extracted-text review.
-- [Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](W3196318247.md) - Source-linked findings.
-- [Efficiently Modeling Long Sequences with Structured State Spaces](W3209374680.md) - Source-linked findings.
-- [Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers](W3212459140.md) - Source-linked findings.
-- [PaLM: Scaling Language Modeling with Pathways](W4224308101.md) - Source-linked findings.
-- [ChapterBreak: A Challenge Dataset for Long-Range Language Models](W4224938976.md) - Source-linked findings.
-- [A Survey on Retrieval-Augmented Text Generation](W4226069413.md) - Source-linked findings.
-- [Improving language models by retrieving from trillions of tokens](W4226082499.md) - Source-linked findings.
-- [ReACC: A Retrieval-Augmented Code Completion Framework](W4226350810.md) - Source-linked findings.
-- [In-context Learning and Induction Heads](W4297412003.md) - Source-linked findings.
-- [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Source-linked findings.
+- [Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation](W3196318247.md) - Complete extracted-text review.
+- [Efficiently Modeling Long Sequences with Structured State Spaces](W3209374680.md) - Complete extracted-text review.
+- [Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers](W3212459140.md) - Complete extracted-text review.
+- [PaLM: Scaling Language Modeling with Pathways](W4224308101.md) - Complete extracted-text review.
+- [ChapterBreak: A Challenge Dataset for Long-Range Language Models](W4224938976.md) - Complete extracted-text review.
+- [A Survey on Retrieval-Augmented Text Generation](W4226069413.md) - Complete extracted-text review.
+- [Improving language models by retrieving from trillions of tokens](W4226082499.md) - Complete extracted-text review.
+- [ReACC: A Retrieval-Augmented Code Completion Framework](W4226350810.md) - Complete extracted-text review.
+- [∞-former: Infinite Memory Transformer](W4285272557.md) - Complete extracted-text review.
+- [In-context Learning and Induction Heads](W4297412003.md) - Complete extracted-text review.
+- [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Complete extracted-text review.
 - [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](W4306808908.md) - Source-linked findings.
 - [Large Language Models Struggle to Learn Long-Tail Knowledge](W4309217888.md) - Source-linked findings.
 - [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](W4309591680.md) - Complete extracted-text review.

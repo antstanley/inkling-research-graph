@@ -161,11 +161,17 @@ def extracted_text(resource, raw):
             )
         if len(result.stdout) > 3_000_000:
             raise ValueError("Full PDF text exceeds the configured extraction limit")
+        scope = "All extracted PDF text, by page. Includes references and appendices."
+        try:
+            extracted = result.stdout.decode("utf-8")
+        except UnicodeDecodeError:
+            extracted = result.stdout.decode("utf-8", errors="replace")
+            scope += " Invalid character encodings appear as replacement characters."
         blocks = []
-        for page, content in enumerate(result.stdout.decode("utf-8").split("\f"), 1):
+        for page, content in enumerate(extracted.split("\f"), 1):
             blocks.extend((f"page={page}", " ".join(line.split()))
                           for line in content.splitlines() if line.strip())
-        return blocks, "All extracted PDF text, by page. Includes references and appendices."
+        return blocks, scope
     article = FullArticle()
     article.feed(raw.decode("utf-8", errors="replace"))
     article.flush()
