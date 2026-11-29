@@ -24,7 +24,9 @@ The [first-hop retrieval ledger](../notes/expanded/direct-first-hop-retrieval.ts
 
 ## Full extracted-text review
 
-The chunk worker records a fixed source version and byte hash, divides the extracted text into ordered chunks and stores per-chunk evidence in SQLite. HTML coverage includes body headings, prose, lists, table text and appendices. HTML references are exported separately. PDF coverage includes the text extracted from all pages. The review scope records whether invalid character encodings required replacement characters. Image-only content falls outside both extraction methods.
+The chunk worker records a fixed source version and byte hash, divides the extracted text into ordered chunks and stores per-chunk evidence in SQLite. HTML coverage includes body headings, prose, lists, table text and appendices. HTML references are exported separately. PDF coverage includes the text extracted from all pages. The review and bibliography workers use `pdfinfo` to check physical page counts before assigning links. The review scope records whether invalid character encodings required replacement characters. Image-only content falls outside both extraction methods.
+
+The [PDF page corrections](../notes/expanded/pdf-page-corrections.tsv) record cases where embedded form feeds shifted links in an earlier extraction. The `full_review_pdf_page_map` table stores the verified mapping so the original chunk hashes and anchors remain auditable.
 
 ```sh
 python3 workers/full_text_worker.py prepare W4399252473 --fetch

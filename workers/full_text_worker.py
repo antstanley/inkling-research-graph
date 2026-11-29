@@ -13,6 +13,7 @@ import time
 from uuid import uuid4
 import zlib
 
+from pdf_pages import physical_page_count, split_physical_pages
 from summary_worker import (
     MAX_HTML, PMC_ARTICLE, SCHEMA, TIMEOUT, WORK, PaperHTML, atomic_write, normalize_title, open_db,
     parse_events, parse_response, pdf_url, primary_locator, sol_command, source, stage,
@@ -166,11 +167,20 @@ def prepare_schema(db):
             PRIMARY KEY (work_id, source_sha256, position),
             FOREIGN KEY (work_id, source_sha256) REFERENCES full_reviews(work_id, source_sha256)
         );
+        CREATE TABLE IF NOT EXISTS full_review_pdf_page_map (
+            work_id TEXT NOT NULL,
+            source_sha256 TEXT NOT NULL,
+            extraction_page INTEGER NOT NULL,
+            physical_page INTEGER NOT NULL,
+            PRIMARY KEY (work_id, source_sha256, extraction_page),
+            FOREIGN KEY (work_id, source_sha256) REFERENCES full_reviews(work_id, source_sha256)
+        );
     """)
 
 
 def extracted_text(resource, raw, layout=False, content_order=False):
     if raw.startswith(b"%PDF-"):
+        scope = "All extracted PDF text, by page. Includes references and appendices."
         with tempfile.TemporaryDirectory(prefix="full-review-pdf-") as folder:
             pdf = Path(folder) / "source.pdf"
             pdf.write_bytes(raw)
@@ -180,25 +190,41 @@ def extracted_text(resource, raw, layout=False, content_order=False):
             elif layout:
                 command.append("-layout")
             result = subprocess.run(command + [str(pdf), "-"], capture_output=True, check=True, timeout=30)
-        if len(result.stdout) > 3_000_000:
-            raise ValueError("Full PDF text exceeds the configured extraction limit")
-        scope = "All extracted PDF text, by page. Includes references and appendices."
+            if len(result.stdout) > 3_000_000:
+                raise ValueError("Full PDF text exceeds the configured extraction limit")
+            count = physical_page_count(pdf)
+            pages = split_physical_pages(result.stdout, count)
+            if pages is None:
+                pages = []
+                extracted_bytes = 0
+                for number in range(1, count + 1):
+                    result = subprocess.run(
+                        command + ["-f", str(number), "-l", str(number), "-nopgbrk", str(pdf), "-"],
+                        capture_output=True, check=True, timeout=30,
+                    )
+                    extracted_bytes += len(result.stdout)
+                    if extracted_bytes > 3_000_000:
+                        raise ValueError("Full PDF text exceeds the configured extraction limit")
+                    pages.append(result.stdout)
+                scope += " Text was extracted separately on each physical page."
         if content_order:
             scope += " Text was extracted in PDF content order. Embedded equation image metadata was excluded."
         elif layout:
             scope += " Text was extracted in page layout order. Embedded equation image metadata was excluded."
-        try:
-            extracted = result.stdout.decode("utf-8")
-        except UnicodeDecodeError:
-            extracted = result.stdout.decode("utf-8", errors="replace")
-            scope += " Invalid character encodings appear as replacement characters."
+        invalid_encoding = False
         blocks = []
-        if layout or content_order:
-            extracted = LATEXIT_METADATA.sub(" ", extracted)
-        pages = re.split(r"(?m)^\f", extracted) if layout else extracted.split("\f")
         for page, content in enumerate(pages, 1):
+            try:
+                content = content.decode("utf-8")
+            except UnicodeDecodeError:
+                content = content.decode("utf-8", errors="replace")
+                invalid_encoding = True
+            if layout or content_order:
+                content = LATEXIT_METADATA.sub(" ", content)
             blocks.extend((f"page={page}", " ".join(line.split()))
                           for line in content.splitlines() if line.strip())
+        if invalid_encoding:
+            scope += " Invalid character encodings appear as replacement characters."
         return blocks, scope
     article = FullArticle()
     article.feed(raw.decode("utf-8", errors="replace"))
@@ -466,13 +492,17 @@ def publish(db, key, output):
             or sum(chunk["input_characters"] for chunk in chunks) != review["total_characters"]):
         raise ValueError("Chunk coverage totals do not match the prepared source")
     entries = []
+    physical_pages = dict(db.execute("""
+        SELECT 'page=' || extraction_page, 'page=' || physical_page
+        FROM full_review_pdf_page_map WHERE work_id=? AND source_sha256=?
+    """, key))
     for chunk in chunks:
         if chunk["input_characters"] < 60:
             continue
         for item in json.loads(chunk["findings"]):
             url = review["resource"]
             if item["anchor"]:
-                url = f'{url}#{item["anchor"]}'
+                url = f'{url}#{physical_pages.get(item["anchor"], item["anchor"])}'
             entries.append((chunk["position"], url, item["summary"]))
     note = (
         "---\ntype: Research Paper\n"

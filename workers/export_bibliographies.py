@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import subprocess
 
+from pdf_pages import physical_page_count, split_physical_pages
 from summary_worker import PMC_ARTICLE
 
 VERSIONED_URL = re.compile(r"^resource: (https://arxiv\.org/html/(\d{4}\.\d{4,5})v\d+)$", re.M)
@@ -99,7 +100,8 @@ def sequential_labels(matches, start):
 
 
 def extract_pdf(source, layout=False):
-    text = pdf_text(source, *(["-layout"] if layout else []))
+    options = ["-layout"] if layout else []
+    text = pdf_text(source, *options)
     if text is None:
         return
     heading = PDF_HEADING.search(text)
@@ -108,14 +110,14 @@ def extract_pdf(source, layout=False):
         ordered = pdf_text(source, "-raw")
         ordered_heading = PDF_HEADING.search(ordered or "")
         if ordered_heading and PDF_LINK_SEQUENCE.match(ordered, ordered_heading.end()):
-            text, layout = ordered, False
-    if layout:
-        # Read each physical page in reading order so references in separate
-        # columns do not merge and form-feed glyphs do not create extra pages.
-        page_count = len(re.findall(r"(?m)^\f", text))
-        pages = (pdf_text(source, "-f", str(page), "-l", str(page)) for page in range(1, page_count + 1))
-    else:
-        pages = text.split("\f")
+            text, layout, options = ordered, False, ["-raw"]
+    page_count = physical_page_count(source)
+    pages = None if layout else split_physical_pages(text, page_count)
+    if pages is None:
+        # Reading order keeps references in separate columns from merging.
+        options = [] if layout else options
+        pages = (pdf_text(source, *options, "-f", str(page), "-l", str(page), "-nopgbrk")
+                 for page in range(1, page_count + 1))
     bibliography = False
     next_dotted_label = 1
     for number, body in enumerate(pages, 1):
@@ -215,7 +217,10 @@ def export_locked(notes, sources, output, prune):
                 rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
     release = []
     for note in source_notes(notes):
-        content = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        try:
+            content = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        except FileNotFoundError:
+            continue
         digest = SOURCE_HASH.search(content)
         scope_match = SCOPE.search(content)
         scope = scope_match[1] if scope_match else ""
@@ -309,7 +314,10 @@ def notes_index(notes, bibliography):
 
     items = ["# Expanded academic notes", ""]
     for note in source_notes(notes):
-        raw = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        try:
+            raw = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        except FileNotFoundError:
+            continue
         title = TITLE.search(raw)
         if not title:
             continue
