@@ -11,6 +11,7 @@ https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/com
 https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
 https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
+https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
@@ -51,11 +52,16 @@ https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/tran
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
+https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
+https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
