@@ -1,12 +1,14 @@
 source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
+https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
 https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
 https://arxiv.org/pdf/1607.00036v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
 https://arxiv.org/pdf/1607.00036v2	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
+https://arxiv.org/pdf/2005.05402v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
 https://arxiv.org/pdf/2006.08381v1	https://pubmed.ncbi.nlm.nih.gov/37271169	linked from note
 https://arxiv.org/pdf/2104.08786v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2207.00032v1	https://www.microsoft.com/en-us/research/publication/deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale	linked from note
@@ -21,6 +23,7 @@ https://arxiv.org/pdf/2305.14857v1	https://www.proceedings.com/content/079/07901
 https://arxiv.org/pdf/2305.16938v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2308.15022v1	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
 https://arxiv.org/pdf/2309.07423v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2309.16157v4	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928	linked from note
 https://arxiv.org/pdf/2310.15916v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2312.09542v1	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
 https://arxiv.org/pdf/2402.15637v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
@@ -29,7 +32,9 @@ https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11
 https://arxiv.org/pdf/2409.09913v1	https://repository.hkust.edu.hk/ir/Record/1783.1-149733	linked from note
 https://arxiv.org/pdf/2410.04199v3	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
 https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
+https://arxiv.org/pdf/2503.09516v5	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/search_tool/README.md	linked from note
 https://arxiv.org/pdf/2504.10326v1	https://ink.library.smu.edu.sg/sis_research/10277	linked from note
+https://arxiv.org/pdf/2504.11442v2	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/multiplayer_rl/text_arena/README.md	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect

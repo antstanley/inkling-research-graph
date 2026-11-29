@@ -2660,6 +2660,17 @@ http://www.antipope.org/charlie/blog-static/2019/09	reviewed	notes/web/sol/sourc
 http://www.antipope.org/charlie/blog-static/2019/10	reviewed	notes/web/sol/source-6fe699e92ee621a6.md	1795980125
 http://www.antipope.org/charlie/blog-static/2019/11	reviewed	notes/web/sol/source-7c81bd9e571a7aa2.md	1795980158
 http://www.antipope.org/charlie/blog-static/2019/12	reviewed	notes/web/sol/source-0172067cafc14279.md	1795980156
+http://www.antipope.org/charlie/blog-static/2020/01	reviewed	notes/web/sol/source-251a390eed9b422c.md	1795980605
+http://www.antipope.org/charlie/blog-static/2020/01/too-many-thoughts-about-genre.html	reviewed	notes/web/sol/source-629456ed7edc8a23.md	1795980645
+http://www.antipope.org/charlie/blog-static/2020/02	reviewed	notes/web/sol/source-8037da0c86aa648d.md	1795980645
+http://www.antipope.org/charlie/blog-static/2020/03	reviewed	notes/web/sol/source-9b49b4b662c72134.md	1795980664
+http://www.antipope.org/charlie/blog-static/2020/04	reviewed	notes/web/sol/source-0087de14ef90d864.md	1795980683
+http://www.antipope.org/charlie/blog-static/2020/05	reviewed	notes/web/sol/source-e95ec11d4dc1f15c.md	1795980700
+http://www.antipope.org/charlie/blog-static/2020/06	reviewed	notes/web/sol/source-41dd20ed9b5c72bf.md	1795980771
+http://www.antipope.org/charlie/blog-static/2020/07	reviewed	notes/web/sol/source-90998b137e51cece.md	1795980770
+http://www.antipope.org/charlie/blog-static/2020/08	reviewed	notes/web/sol/source-8fb2ffeed75f4820.md	1795980802
+http://www.antipope.org/charlie/blog-static/2020/09	reviewed	notes/web/sol/source-eccf76c8b2499290.md	1795980842
+http://www.antipope.org/charlie/blog-static/2020/10	reviewed	notes/web/sol/source-5306ec2b5528560f.md	1795980843
 http://www.antipope.org/charlie/blog-static/2021/11	reviewed	notes/web/sol/source-e1d787bc5aa710f3.md	1795947161
 http://www.antipope.org/charlie/blog-static/2021/12	reviewed	notes/web/sol/source-59e811bd7529b8d6.md	1795947161
 http://www.antipope.org/charlie/blog-static/2022/01	reviewed	notes/web/sol/source-ff2866f52ff7cc74.md	1795947161
@@ -4620,7 +4631,96 @@ http://xml.coverpages.org/AboutXMLCoverPages.html	reviewed	notes/web/sol/source-
 http://xml.coverpages.org/acadapps.html	reviewed	notes/web/sol/source-10e52e632cbc9a69.md	1795980392
 http://xml.coverpages.org/biblio.html	reviewed	notes/web/sol/source-ce50763415a126db.md	1795980388
 http://xml.coverpages.org/caveats.html	reviewed	notes/web/sol/source-289a0027c8b2ebd8.md	1795980387
-http://xml.coverpages.org/conf.html	partial review	21/23 chunks verified	1795980406
+http://xml.coverpages.org/conf.html	reviewed	notes/web/sol/source-e5a9a28051414e22.md	1795980586
+http://xml.coverpages.org/coreStandards.html	reviewed	notes/web/sol/source-7191127b970f7e89.md	1795980581
+http://xml.coverpages.org/css.html	reviewed	notes/web/sol/source-47569c19c22f6a67.md	1795980584
+http://xml.coverpages.org/faqs.html	reviewed	notes/web/sol/source-3f89b5033cdfeb5c.md	1795980583
+http://xml.coverpages.org/gen-apps.html	reviewed	notes/web/sol/source-50ceb85913cf36cd.md	1795980608
+http://xml.coverpages.org/gov-apps.html	reviewed	notes/web/sol/source-746c766bcca82e5a.md	1795980666
+http://xml.coverpages.org/historic.html	reviewed	notes/web/sol/source-d5c09971cfa0b86b.md	1795980666
+http://xml.coverpages.org/languageIdentifiers.html	reviewed	notes/web/sol/source-8dd8a7e7c28031ec.md	1795980685
+http://xml.coverpages.org/library.html	reviewed	notes/web/sol/source-ca5d4598b78d190d.md	1795980684
+http://xml.coverpages.org/newsLinks.html	reviewed	notes/web/sol/source-7b7c323c26944b9b.md	1795980684
+http://xml.coverpages.org/newsletter.html	reviewed	notes/web/sol/source-2135149a8e5ccb13.md	1795980682
+http://xml.coverpages.org/related.html	reviewed	notes/web/sol/source-4da11c8f16453527.md	1795980701
+http://xml.coverpages.org/schemas.html	reviewed	notes/web/sol/source-48369eb02fe347c3.md	1795980770
+http://xml.coverpages.org/semantics.html	reviewed	notes/web/sol/source-1ff4f851c49d4707.md	1795980769
+http://xml.coverpages.org/sgml.html	reviewed	notes/web/sol/source-1b7955c38ddf2b1d.md	1795980769
+http://xml.coverpages.org/siteIndex.html	reviewed	notes/web/sol/source-2624d798830ff53a.md	1795980770
+http://xml.coverpages.org/software.html	reviewed	notes/web/sol/source-b7552519ac902494.md	1795980771
+http://xml.coverpages.org/sponsors.html	reviewed	notes/web/sol/source-bbdc4245d0212052.md	1795980769
+http://xml.coverpages.org/svg.html	reviewed	notes/web/sol/source-7cb8f9aca2ae2e5e.md	1795980789
+http://xml.coverpages.org/techReports.html	reviewed	notes/web/sol/source-e82def7eabdbdfc7.md	1795980787
+http://xml.coverpages.org/techSociety.html	reviewed	notes/web/sol/source-b56c27662779dcc1.md	1795980788
+http://xml.coverpages.org/techTopics.html	reviewed	notes/web/sol/source-07a26296a05b4a39.md	1795980785
+http://xml.coverpages.org/xll.html	reviewed	notes/web/sol/source-0fa45c15805183c4.md	1795980807
+http://xml.coverpages.org/xml.html	reviewed	notes/web/sol/source-1ab0f295a5109129.md	1795980844
+http://xml.coverpages.org/xmlApplications.html	reviewed	notes/web/sol/source-f51fec565929e575.md	1795980855
+http://xml.coverpages.org/xmlIntro.html	reviewed	notes/web/sol/source-b096fefdd0636934.md	1795980854
+http://xml.coverpages.org/xmlQuery.html	reviewed	notes/web/sol/source-925e8cee8ac4b968.md	1795980886
+http://xml.coverpages.org/xsl.html	reviewed	notes/web/sol/source-1b7cdadcf49ff2ac.md	1795980904
+http://xn--lietuvyb-ceb.lt/standartai/lietuvi%C5%B3-kalbos-ab%C4%97c%C4%97l%C4%97	reviewed	notes/web/sol/source-c5eb14c11b7b4715.md	1795980904
+http://xn--volapk-7ya.com/foms-gramatik.html	reviewed	notes/web/sol/source-d74a1cc107b08816.md	1795980941
+http://xn--volapk-7ya.com/quick-look-at-volapuk.html	reviewed	notes/web/sol/source-ebdf2a288eacd252.md	1795980918
+http://xnee.wordpress.com/documentation	reviewed	notes/web/sol/source-1893b1e81dec9040.md	1795980917
+http://yann.lecun.com/exdb/mnist	reviewed	notes/web/sol/source-0d0fb20eb9b692dc.md	1795980917
+http://yi.people.com.cn/	reviewed	notes/web/sol/source-06b8aca08e8d18a6.md	1795980927
+http://yle.fi/aihe/artikkeli/2013/01/31/itaprojekti-matkaa-siperiansuomalaisten-uinuviin-kyliin	reviewed	notes/web/sol/source-3b3292653328fa2b.md	1795980920
+http://yle.fi/aihe/artikkeli/2016/06/14/finnish-phrases-suomen-kielen-fraaseja	reviewed	notes/web/sol/source-312e8bb9044be410.md	1795980918
+http://yorkshire-ranter.blogspot.com/	reviewed	notes/web/sol/source-ddce1cdd1d9369d4.md	1795980919
+http://yorkshire-ranter.blogspot.com/2007/04/maglev-is-dead.html	reviewed	notes/web/sol/source-c1502bb08a8f2bf4.md	1795980920
+http://youronlinechoices.eu/	reviewed	notes/web/sol/source-181624c8e3f5b821.md	1795980919
+http://youtu.be/QKOPP4kIGLc	reviewed	notes/web/sol/source-5e68f7d04c07054e.md	1795980941
+http://youtu.be/wLVOnVsLXqw	reviewed	notes/web/sol/source-f5174ceb08cf3a27.md	1795980940
+http://yudkowsky.net/	reviewed	notes/web/sol/source-b492dc35b6a2027b.md	1795980942
+http://zerodayinitiative.com/advisories/ZDI-16-422	reviewed	notes/web/sol/source-231c22bbc30b86b8.md	1795980941
+http://zerodayinitiative.com/advisories/ZDI-16-538	reviewed	notes/web/sol/source-d48871658b42467c.md	1795980941
+http://zerodayinitiative.com/advisories/ZDI-16-563	reviewed	notes/web/sol/source-aef151f6f18343a0.md	1795980943
+http://zeus.atilf.fr/dmf	reviewed	notes/web/sol/source-ec89e676edc0a2fa.md	1795980955
+http://zilliz.com/	reviewed	notes/web/sol/source-cf826e81d253af7b.md	1795980941
+http://zpravy.idnes.cz/vietnamci-oficialni-narodnostni-mensinou-fiq-/domaci.aspx?c=A130703_133019_domaci_jj	reviewed	notes/web/sol/source-53d51e3d5fa4753c.md	1795980941
+http://zstd.net/	insufficient source	Insufficient publisher prose	1795980931
+http://сувары.рф/node/754	reviewed	notes/web/sol/source-f482e2756b8c026e.md	1795980942
+https://01.ai/	reviewed	notes/web/sol/source-d34dfaf6d6e6f57a.md	1795980942
+https://01.org/blogs/qwang59/2018/how-achieve-s0ix-states-linux	reviewed	notes/web/sol/source-4ca166240fec7e40.md	1795980940
+https://10xlearner.com/	reviewed	notes/web/sol/source-31b05b7d8d924db4.md	1795980940
+https://10xlearner.com/2024/06/07/mcs-0037-elia-terminalizer-harmful-overuse-of-stdmove	reviewed	notes/web/sol/source-90f9fa4e435f5130.md	1795980955
+https://10xlearner.com/2024/06/10/mcs-0038-arm64-on-github-action-api-vs-sdk-using-namespaces-effectively	reviewed	notes/web/sol/source-1db102996faff7ae.md	1795980956
+https://10xlearner.com/2024/06/11/mcs-0039-setting-intentions-rmlint-branch-prediction-in-cpu	reviewed	notes/web/sol/source-8821b6077b24bad6.md	1795980956
+https://10xlearner.com/2024/06/12/mcs-0040-undefined-behavior-wifi-card-twterm	reviewed	notes/web/sol/source-9438baa73b5fa63d.md	1795980957
+https://10xlearner.com/2024/06/13/mcs-0041-githubs-push-rasprover-25m-theft-of-ethereum	reviewed	notes/web/sol/source-edb3ce7bc3ae00b8.md	1795980956
+https://1230thegambler.iheart.com/content/2025-10-03-uconn-vs-fiu-football-prediction-odds-oct-4	reviewed	notes/web/sol/source-287a5b4a76f47bb4.md	1795980958
+https://1drv.ms/b/s!AoSY7m8bBHQlkxFE7SoviMzbdFto?e=7dAUv8	insufficient source	Insufficient publisher prose	1795980947
+https://1drv.ms/b/s!AoSY7m8bBHQlkxQHTN0wGaU6x_Ux?e=VwyO2n	insufficient source	Insufficient publisher prose	1795980947
+https://2001-2009.state.gov/g/drl/rls/irf/2001/5598.htm	reviewed	notes/web/sol/source-e1fd0c58f4aa4ac6.md	1795980958
+https://2009-2017.state.gov/j/drl/rls/hrrpt/humanrightsreport/index.htm?year=2016&dlid=265398	reviewed	notes/web/sol/source-1fbfde3d7d13b1a4.md	1795980960
+https://2009-2017.state.gov/m/fsi/sls/orgoverview/languages	reviewed	notes/web/sol/source-ffe467286fbef50e.md	1795980955
+https://2009-2017.state.gov/r/pa/ei/bgn/3164.htm	reviewed	notes/web/sol/source-8ca5185a9b3601b0.md	1795980955
+https://2009-2017.state.gov/r/pa/ei/bgn/35839.htm	reviewed	notes/web/sol/source-fb3c57b36600b915.md	1795980957
+https://2021-2025.state.gov/reports/2022-report-on-international-religious-freedom/greece	reviewed	notes/web/sol/source-a0ea7f4d9d82925e.md	1795980955
+https://2025.aclweb.org/program/awards	reviewed	notes/web/sol/source-beee30009ef74c26.md	1795980972
+https://2027.eurosys.org/	reviewed	notes/web/sol/source-3ff8e38ec042670c.md	1795980975
+https://24.sapo.pt/atualidade/artigos/portugues-sera-lingua-curricular-em-32-paises-no-proximo-ano-letivo	reviewed	notes/web/sol/source-d7af7084cc1c6a10.md	1795980973
+https://24.sapo.pt/atualidade/artigos/portugues-vai-ser-introduzido-no-ensino-secundario-no-zimbabue	reviewed	notes/web/sol/source-0e93788a9e2fac04.md	1795980974
+https://24x7offshoring.com/english-to-gujarati-translation	reviewed	notes/web/sol/source-afce42aa8f141560.md	1795980975
+https://262.ecma-international.org/5.1	reviewed	notes/web/sol/source-450d8c09b80955ed.md	1795981045
+https://365info.kz/2018/04/turkmenskie-uzbeki-tiho-likuyut-i-sledyat-za-mirziyoevym	reviewed	notes/web/sol/source-c6ceeb43d6bde9e4.md	1795981041
+https://9to5mac.com/2024/07/26/microsoft-starts-campaign-to-make-windows-security-more-like-mac-post-crowdstrike	reviewed	notes/web/sol/source-4c567cabbb0cfd1e.md	1795981041
+https://a.gal/historia-do-reintegracionismo	reviewed	notes/web/sol/source-ad50663981fdff59.md	1795981043
+https://a.gal/reintegracionismo-e-reintegracionistas	reviewed	notes/web/sol/source-ef439184b4115da7.md	1795981041
+https://a.gal/textos-normativos-antigos-da-comissom-linguistica	reviewed	notes/web/sol/source-ab264e8cded2d324.md	1795981041
+https://aa.wikipedia.org/wiki	reviewed	notes/web/sol/source-d8850e4efcc40573.md	1795981042
+https://ab.wikipedia.org/wiki	partial review	Finding lacks a valid consecutive source excerpt	1795981060
+https://ab.wikipedia.org/wiki/%D0%90%D0%B1%D0%B0%D1%88%D0%BA%D1%8C%D1%8B%D1%80_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981060
+https://ab.wikipedia.org/wiki/%D0%90%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981060
+https://ab.wikipedia.org/wiki/%D0%90%D0%B1%D0%BE%D0%BB%D0%B3%D0%B0%D1%80_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981061
+https://ab.wikipedia.org/wiki/%D0%90%D0%B1%D1%8B%D1%80%D0%B7%D0%B5%D0%BD_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981060
+https://ab.wikipedia.org/wiki/%D0%90%D0%B2%D0%B0%D0%BB%D0%BB%D0%B8_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981062
+https://ab.wikipedia.org/wiki/%D0%90%D0%B4%D0%B0%D1%82_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981062
+https://ab.wikipedia.org/wiki/%D0%90%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%8B_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981062
+https://ab.wikipedia.org/wiki/%D0%90%D0%B5%D1%81%D1%82%D0%BE%D0%BD_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	reviewed	notes/web/sol/source-27976d159fc34fea.md	1795981062
+https://ab.wikipedia.org/wiki/%D0%90%D0%B6%D3%99%D1%8B%D1%82%D3%99_%D1%81%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D0%BD_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981060
+https://ab.wikipedia.org/wiki/%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B8%D1%9F%D1%8C%D0%B0%D0%BD_%D0%B1%D1%8B%D0%B7%D1%88%D3%99%D0%B0	partial review	Finding lacks a valid consecutive source excerpt	1795981061
 https://agpt.co/docs	reviewed	notes/web/sol/source-0c02e44788a86932.md	1795962200
 https://agpt.co/docs/platform/api-and-integrations/api-guide	reviewed	notes/web/sol/source-a230ccc9c9dd19b0.md	1795962207
 https://agpt.co/docs/platform/self-hosting/getting-started	reviewed	notes/web/sol/source-ea96b9ad060ee69d.md	1795962209

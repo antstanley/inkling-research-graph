@@ -1501,6 +1501,7 @@ http://www.antipope.org/charlie/blog-static/2010/05/party-election-broadcast.htm
 http://www.antipope.org/charlie/blog-static/2010/05/party-election-broadcast.html	mac.com	Robert Prior	156 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2012/04/understanding-amazons-strategy.html	venussales.com		759 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2012/04/understanding-amazons-strategy.html	venussales.com	Stephen	759 Comments	URL credentials
+http://www.antipope.org/charlie/blog-static/2020/10	outpostcon.com	Outpost 2020	By Charlie Stross	account or consent action
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	accounts.google.com	Sign in with Google	Baltistica	account or authentication service
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	orcid.org	Sign in with Orcid	Baltistica	account, authentication or individualized query parameters
 http://www.baltistica.lt/index.php/baltistica/article/view/2114/2020	www.openarchives.org	Open Archives Initiative	Baltistica	account or consent action
@@ -3649,6 +3650,59 @@ https://af.wikipedia.org/wiki/Noord-Ndebele	af.wikipedia.org	dit uit te brei	Ver
 https://af.wikipedia.org/wiki/Noors	af.wikipedia.org	Høgnorsk	firstHeading	interactive or sharing action
 https://af.wikipedia.org/wiki/Noors	af.wikipedia.org	Riksmål	firstHeading	interactive or sharing action
 https://af.wikipedia.org/wiki/Nynorsk	af.wikipedia.org	spreektaal	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/OCLC	af.wikipedia.org	Dublin	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oeigoers	af.wikipedia.org	Oeigoers	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oeigoers	af.wikipedia.org	Wes-Oeigoers	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oeigoers	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Instrumentaal	Enkelvoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Instrumentaal	Meervoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Lokatief	Enkelvoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Lokatief	Meervoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Suidoos-Slawies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Vokatief	Enkelvoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oekra%C3%AFens	af.wikipedia.org	Vokatief	Meervoud	interactive or sharing action
+https://af.wikipedia.org/wiki/Oerdoe	af.wikipedia.org	Jammu en Kashmir	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oerdoe	af.wikipedia.org	Jharkhand	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oerdoe	af.wikipedia.org	register	firstHeading	account or consent action
+https://af.wikipedia.org/wiki/Oesbekies	af.wikipedia.org	Oeigoers	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oesbekies	af.wikipedia.org	Wes-Oeigoers	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Balkanromaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Campidanies	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Galloiberies	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Galloitalies	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Galluraans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Iberoromaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Istro-Roemaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Italiese groep	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Italoromaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Langues d'oil	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Logudories	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Meglenoroemaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Oksitaans-Romaans	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Romaanse Kunstale	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Sassaries	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Suid-Romaans	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oksitaans	af.wikipedia.org	Wes-Romaans	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	Andrei Roebljof	Ikonostase	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	Boswellia thurifera	Wierook	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	Iaşi	Organisasie_en_leierskap	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	Santorini	Ortodokse_kerke_in_gemeenskap	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	Wladimir	Ikonostase	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	dissipels	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	liturgie	Die_Heilige_Tradisie_en_die_Bybel	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	sakramente	Die_Heilige_Geheimenisse_(Sakramente)	interactive or sharing action
+https://af.wikipedia.org/wiki/Oosters-Ortodokse_Kerk	af.wikipedia.org	sinode	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oriya	af.wikipedia.org	Jharkhand	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oriya	af.wikipedia.org	Oos-Indo-Aries	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oriya	af.wikipedia.org	Oriya	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oriya	af.wikipedia.org	Oriya-alfabet	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oriya	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Oromo	af.wikipedia.org	Laagland Oos-Koesjities	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oromo	af.wikipedia.org	Oromoid	firstHeading	interactive or sharing action
+https://af.wikipedia.org/wiki/Oromo	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Osseties	af.wikipedia.org	dit uit te brei	Eksterne_skakels	interactive or sharing action
+https://af.wikipedia.org/wiki/Ou_Kerkslawies	af.wikipedia.org	Groot-Morawiese Ryk	Geskiedenis	interactive or sharing action
+https://af.wikipedia.org/wiki/Ou_Kerkslawies	af.wikipedia.org	Suidoos-Slawies	firstHeading	interactive or sharing action
 https://agpt.co/	platform.agpt.co	Start free for 7 days	Pro	account or consent action
 https://agpt.co/	platform.agpt.co	Start free for 7 days	hero-heading	account or consent action
 https://agpt.co/	platform.agpt.co	Start with Max	Max	account or consent action
@@ -5028,6 +5082,66 @@ https://archive.org/details/grammairedelalan00boil/page/372/mode/2up?view=theate
 https://archive.org/details/grammairedelalan00boil/page/372/mode/2up?view=theater	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
 https://archive.org/details/grammairedelalan00boil/page/372/mode/2up?view=theater	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
 https://archive.org/details/grammairedelalan00boil/page/372/mode/2up?view=theater	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammairewolofe02dardgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammardictionar00bowerich	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammarofhausal00sch/page/n5	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammarofsindhil00trum	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammaroftelugul0000brow/page/5	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammarofurduorh00dowsiala	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammarofyiddish0000katz	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella00vassgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammaticadella01panzgoog	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Graphic Violence	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Hate Speech	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+https://archive.org/details/grammatikamongol00schm/page/n5/mode/2up	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Graphic Violence	Flag this item for	account or consent action
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	archive.org	Hate Speech	Flag this item for	account or consent action
@@ -5495,6 +5609,28 @@ https://books.google.com/books?id=5PPCYBApSnIC&pg=PA519	www.google.com	My librar
 https://books.google.com/books?id=5PPCYBApSnIC&pg=PA519	www.google.com	Sign in		account or consent action
 https://books.google.com/books?id=5QlWmycTKh0C	www.google.com	My library	Books	account or consent action
 https://books.google.com/books?id=5QlWmycTKh0C	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5TdIAAAAQBAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5TdIAAAAQBAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5Xk9AwAAQBAJ&pg=PA157	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5Xk9AwAAQBAJ&pg=PA157	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5Xk9AwAAQBAJ&pg=PA183	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5Xk9AwAAQBAJ&pg=PA183	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5cQ9AAAAQBAJ&pg=PA302	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5cQ9AAAAQBAJ&pg=PA302	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5dNRAQAAIAAJ&pg=PA78	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5dNRAQAAIAAJ&pg=PA78	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5eLSu0NrcHQC	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5eLSu0NrcHQC	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5i1aMcmLWlMC&pg=PR14	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5i1aMcmLWlMC&pg=PR14	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5i89AAAAIAAJ	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5i89AAAAIAAJ	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5j6yIiBN3L0C&pg=PA4	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5j6yIiBN3L0C&pg=PA4	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5kMrsTj1NeYC	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5kMrsTj1NeYC	www.google.com	Sign in		account or consent action
+https://books.google.com/books?id=5m6mNKXzF1IC&dq=turkic+uzbek+cognate&pg=PA384	www.google.com	My library	Books	account or consent action
+https://books.google.com/books?id=5m6mNKXzF1IC&dq=turkic+uzbek+cognate&pg=PA384	www.google.com	Sign in		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Connexion		account or consent action
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	www.google.com	Ma biblioth�que	Livres	account or consent action
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	www.google.com	Connexion		account or consent action
@@ -7373,6 +7509,159 @@ https://cppreference.com/cpp/string/char_traits	cppreference.com	View source		in
 https://cppreference.com/cpp/string/char_traits	cppreference.com	[edit]	Member functions	interactive or sharing action
 https://cppreference.com/cpp/string/char_traits	cppreference.com	[edit]	See also	interactive or sharing action
 https://cppreference.com/cpp/string/char_traits	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	[edit]	Functions	interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	[edit]	Macros	interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	[edit]	Types	interactive or sharing action
+https://cppreference.com/cpp/string/multibyte	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/string/wide	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/string/wide	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/string/wide	cppreference.com	[edit]	Functions	interactive or sharing action
+https://cppreference.com/cpp/string/wide	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	canonical_slices<>()	C	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	clear_hazard_pointer_batch()	C	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	hazard_pointer	H	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	hazard_pointer_obj_base	H	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	is_nothrow_applicable	I	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	is_nothrow_applicable_v	I	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	is_string_literal()	I	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	make_hazard_pointer()	M	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_barrier()	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_default_domain()	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_domain	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_obj_base	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_retire<>()	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	rcu_synchronize()	R	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	std::simd	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	submdspan<>()	S	interactive or sharing action
+https://cppreference.com/cpp/symbol_index	cppreference.com	submdspan_extents<>()	S	interactive or sharing action
+https://cppreference.com/cpp/text	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/text	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/text	cppreference.com	[edit]	Primitive numeric conversions (since C++17)	interactive or sharing action
+https://cppreference.com/cpp/text	cppreference.com	[edit]	Text encoding identifications (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/text	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	Helper classes	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	Member types	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	Non-member functions	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	See also	interactive or sharing action
+https://cppreference.com/cpp/text/text_encoding	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Atomic operations	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Cache size access (since C++17)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Condition variables	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Cooperative cancellation (since C++20)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Futures	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Latches and Barriers (since C++20)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Mutual exclusion	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Semaphores (since C++20)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	Threads	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	hazard_pointer	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	hazard_pointer_obj_base	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	make_hazard_pointer	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_barrier	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_default_domain	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_domain	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_obj_base	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_retire	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_synchronize	Safe Reclamation (since C++26)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	stoppable-callback-for	Cooperative cancellation (since C++20)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	stoppable-source	Cooperative cancellation (since C++20)	interactive or sharing action
+https://cppreference.com/cpp/thread	cppreference.com	stoppable-source	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	[edit]	See also	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/barrier	cppreference.com	stoppable-source	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	[edit]	Member types	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	[edit]	Non-member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	[edit]	See also	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/jthread	cppreference.com	stoppable-source	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	Discussion		interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	[edit]	See also	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/latch	cppreference.com	stoppable-source	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	Member classes	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	Member types	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	Non-member functions	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	See also	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	hazard_pointer_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	make_hazard_pointer	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_barrier	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_default_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_domain	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_obj_base	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_retire	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	rcu_synchronize	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	stoppable-callback-for	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/thread/thread	cppreference.com	stoppable-source	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/types	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/types	cppreference.com	[edit]	Additional basic types and macros	interactive or sharing action
+https://cppreference.com/cpp/types	cppreference.com	[edit]	Numeric limits	interactive or sharing action
+https://cppreference.com/cpp/types	cppreference.com	[edit]	Runtime type identification	interactive or sharing action
+https://cppreference.com/cpp/types	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://cppreference.com/cpp/types/numeric_limits	cppreference.com	View source		interactive or sharing action
+https://cppreference.com/cpp/types/numeric_limits	cppreference.com	[edit]	Helper classes	interactive or sharing action
+https://cppreference.com/cpp/types/numeric_limits	cppreference.com	[edit]	Member constants	interactive or sharing action
+https://cppreference.com/cpp/types/numeric_limits	cppreference.com	[edit]	Member functions	interactive or sharing action
+https://cppreference.com/cpp/types/numeric_limits	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	ASCII tabulka	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	Algoritmy	firstHeading	interactive or sharing action
 https://cs.cppreference.com/Main_Page	cs.cppreference.com	Aritmetika komplexních čísel	firstHeading	interactive or sharing action
@@ -7925,8 +8214,30 @@ https://docs.openclaw.ai/concepts/model-failover	chatgpt.com	Open in ChatGPT Ask
 https://docs.openclaw.ai/concepts/model-failover	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/model-providers	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/model-providers	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/control-ui-and-keys	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/control-ui-and-keys	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/custom-providers	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/custom-providers	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/official-provider-plugins	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/official-provider-plugins	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/quick-rules	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/model-providers/quick-rules	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/multi-agent	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/multi-agent	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/multi-user	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/multi-user	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/presence	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/presence	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/queue	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/queue	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/queue-steering	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/queue-steering	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/recommended-models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/recommended-models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/session	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/session	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/session-controller	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/session-controller	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -8423,6 +8734,71 @@ https://en.cppreference.com/cpp/filesystem	en.cppreference.com	View source		inte
 https://en.cppreference.com/cpp/freestanding	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/cpp/freestanding	en.cppreference.com	Discussion		interactive or sharing action
 https://en.cppreference.com/cpp/freestanding	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Algorithms library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	C compatibility headers	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Concepts library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Concurrency support library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Containers library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Diagnostics library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Empty C headers	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	General utilities library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Input/output library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Iterators library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Language support library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Meaningless C headers	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Memory management library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Metaprogramming library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Multi-purpose headers	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Numerics library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Ranges library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Special C compatibility headers	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Strings library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Text processing library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	Time library	interactive or sharing action
+https://en.cppreference.com/cpp/header	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/header	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/header/cassert	cppreference.com	[edit]	Macros	interactive or sharing action
+https://en.cppreference.com/cpp/header/cassert	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/header/cassert	en.cppreference.com	Discussion		interactive or sharing action
+https://en.cppreference.com/cpp/header/cassert	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	Error category interface (since C++11)	interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	Predefined standard stream objects	interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	Print functions (since C++23)	interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	Stream-based I/O	interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	Types	interactive or sharing action
+https://en.cppreference.com/cpp/io	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/io	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Algorithm concepts and utilities (since C++20)	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator adaptors	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator associated types (since C++20)	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator concepts (since C++20)	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator customization points (since C++20)	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator operations	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Iterator primitives	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Range access (since C++11)	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	Stream iterators	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/iterator	en.cppreference.com	Discussion		interactive or sharing action
+https://en.cppreference.com/cpp/iterator	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/keyword	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/keyword	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/keyword	en.cppreference.com	register	firstHeading	account or consent action
+https://en.cppreference.com/cpp/language	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/access	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/access	en.cppreference.com	Discussion		interactive or sharing action
+https://en.cppreference.com/cpp/language/access	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/aggregate_initialization	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/aggregate_initialization	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/as_operator	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/as_operator	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/asm	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/asm	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/attributes	cppreference.com	[edit]	Standard attributes	interactive or sharing action
+https://en.cppreference.com/cpp/language/attributes	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/attributes	en.cppreference.com	View source		interactive or sharing action
+https://en.cppreference.com/cpp/language/auto	cppreference.com	[edit]	firstHeading	interactive or sharing action
+https://en.cppreference.com/cpp/language/auto	en.cppreference.com	View source		interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	See also	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	en.cppreference.com	View source		interactive or sharing action
@@ -9682,6 +10058,9 @@ https://github.com/ApostaC	github.com	Follow		account or consent action
 https://github.com/ApostaC	github.com	Follow	Yihua Cheng ApostaC	account or consent action
 https://github.com/Biswa96	github.com	Follow		account or consent action
 https://github.com/Biswa96	github.com	Follow	Biswapriyo Nath Biswa96	account or consent action
+https://github.com/BytedSS0	github.com	Follow		account or consent action
+https://github.com/BytedSS0	github.com	Follow	Shulin.Xin BytedSS0	account or consent action
+https://github.com/ClickHouse/ClickHouse	console.clickhouse.cloud	ClickHouse Cloud	How To Install (Linux, macOS, FreeBSD)	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co		js-repo-pjax-container	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	AutoGPT — Your team of AI Experts	account or consent action
 https://github.com/Significant-Gravitas/Auto-GPT	platform.agpt.co	Sign up for a trial	See the team at work	account or consent action
@@ -9780,6 +10159,18 @@ https://hr.wikipedia.org/wiki/Popis_ISO_639_oznaka_jezika	hr.wikipedia.org	yi	fi
 https://hrcak.srce.hr/16637	hrcak.srce.hr	Prijava		account or consent action
 https://hrcak.srce.hr/186782	hrcak.srce.hr	Prijava		account or consent action
 https://hrcak.srce.hr/207675	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/113654	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/159556	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/21649	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/217440	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/22194	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/22757	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/231979	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/24212	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/256498	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/324369	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/clanak/324379	hrcak.srce.hr	Prijava		account or consent action
+https://hrcak.srce.hr/en/15979	hrcak.srce.hr	Login		account or consent action
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedia.org	ISO 639-3	A_táblázat_tartalma	interactive or sharing action
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedia.org	ISO 639-5	A_táblázat_tartalma	interactive or sharing action
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedia.org	Marshall-szigeteki	Az_ISO_639-1_kódtáblázata	interactive or sharing action
@@ -9833,11 +10224,42 @@ https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedi
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedia.org	északi ndebele	Az_ISO_639-1_kódtáblázata	interactive or sharing action
 https://hub.docker.com/	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/_/php	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/_/php	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/curlimages/curl	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/curlimages/curl	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/intel/deep-learning-essentials	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/intel/deep-learning-essentials	hub.docker.com	Sign in		account or consent action
 https://hub.docker.com/r/intel/oneapi-basekit	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/r/intel/oneapi-basekit	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/intel/oneapi-basekit/tags	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/intel/oneapi-basekit/tags	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/intel/oneapi-toolkit	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/intel/oneapi-toolkit	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/lmsysorg/sglang/tags	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/lmsysorg/sglang/tags	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/lmsysorg/sglang/tags?name=nightly	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/lmsysorg/sglang/tags?name=nightly	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/rocm/vllm-dev	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/rocm/vllm-dev	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/rocm/vllm/tags	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/rocm/vllm/tags	hub.docker.com	Sign in		account or consent action
 https://hub.docker.com/r/significantgravitas/autogpt	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/r/significantgravitas/autogpt	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/significantgravitas/autogpt/tags	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/significantgravitas/autogpt/tags	hub.docker.com	Sign in		account or consent action
+https://hub.docker.com/r/squidfunk/mkdocs-material	app.docker.com	Sign up		account or consent action
+https://hub.docker.com/r/squidfunk/mkdocs-material	hub.docker.com	Sign in		account or consent action
+https://huggingface.co/01-ai/Yi-34B	fireworks.ai	URL printed in document	💡General	account or consent action
 https://huggingface.co/01-ai/Yi-34B-200K	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-34B-Chat	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-34B-Chat-4bits	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-34B-Chat-8bits	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-6B	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-6B-200K	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-6B-Chat	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-6B-Chat-4bits	fireworks.ai	URL printed in document	💡General	account or consent action
+https://huggingface.co/01-ai/Yi-6B-Chat-8bits	fireworks.ai	URL printed in document	💡General	account or consent action
 https://huggingface.co/BAAI	huggingface.co	Request to join this org	Beijing Academy of Artificial Intelligence	account or consent action
 https://huggingface.co/MiniMaxAI/MiniMax-Music3	discord.com		MiniMaxAI / MiniMax-Music3 Like 1.57k Follow MiniMax 12.7k	account or consent action
 https://huggingface.co/Qwen/Qwen3.8-27B-FP8/discussions/8	huggingface.co	log in	Knowledge cut-off date	account or consent action
@@ -9873,6 +10295,7 @@ https://huggingface.co/papers/2402.03216	huggingface.co	Add to collection	Abstra
 https://huggingface.co/papers/2402.03216	huggingface.co	Upvote 11	BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation	account or consent action
 https://huggingface.co/papers/2402.03216	huggingface.co	Upvote 11	community	account or consent action
 https://huggingface.co/papers/2402.03216	huggingface.co	log in	community	account or consent action
+https://ieee-dataport.org/documents/fake-news-dataset	ieee-dataport.org	Send Author a Private Message	QUESTIONS?	account, authentication or individualized query parameters
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan a Kaukasio	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan nga Azeri	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Afar	[redacted]	interactive or sharing action
