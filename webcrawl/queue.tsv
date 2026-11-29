@@ -39,6 +39,15 @@ http://www.antipope.org/charlie/blog-static/humour	3	summarized	notes/web/sol/so
 http://www.antipope.org/charlie/blog-static/news	3	summarized	notes/web/sol/source-09fe03af979c1f7c.md	
 http://www.antipope.org/charlie/blog-static/politics	3	summarized	notes/web/sol/source-3fbdbbae188a6766.md	
 http://www.antipope.org/charlie/blog-static/publicity-stuff	3	summarized	notes/web/sol/source-514c63e281238766.md	
+http://www.antipope.org/charlie/blog-static/publishing	3	summarized	notes/web/sol/source-974d48486f0075db.md	
+http://www.antipope.org/charlie/blog-static/rants/inside-the-mit-media-lab.html	3	summarized	notes/web/sol/source-be60c8bb94cc37cc.md	
+http://www.antipope.org/charlie/blog-static/rants/nothing-like-this-will-be-buil.html	3	summarized	notes/web/sol/source-784fe0bfe16e8a79.md	
+http://www.antipope.org/charlie/blog-static/travel	3	summarized	notes/web/sol/source-fc69381d41e6cd59.md	
+http://www.antipope.org/charlie/blog-static/writing	3	summarized	notes/web/sol/source-af2d5c878616870d.md	
+http://www.antipope.org/charlie/old	3	summarized	notes/web/sol/source-001f42d9db28f010.md	
+http://www.antipope.org/charlie/old/blog-old	3	summarized	notes/web/sol/source-f4e9c723fab4167b.md	
+http://www.antipope.org/charlie/old/index.html	3	summarized	notes/web/sol/source-430032967fb19901.md	
+http://www.antipope.org/charlie/who_am_i/foo.cgi	3	summarized	notes/web/sol/source-069d24c9ef57da3a.md	
 https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	3	pending		notes/papers/cachegen.md
 https://ai.google.dev/gemini-api/docs/caching?lang=python	2	summarized	notes/web/gemini-caching.md	notes/papers/epic.md
 https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	3	summarized	notes/web/meta-llama-3-2.md	notes/papers/kvlink.md
@@ -375,6 +384,7 @@ https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9
 https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
 https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
 https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
+https://pubs.opengroup.org/onlinepubs/9629399/apdxa.htm	3	summarized	notes/web/sol/source-702c3f74932e027c.md	
 https://pusher.com/blog/how-latency-affects-user-engagement	3	pending		notes/papers/cachegen.md
 https://pypi.org/project/tml-renderers	2	summarized	notes/web/tml-renderers.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://python.langchain.com/docs/modules/chains	2	pending		notes/papers/cacheblend.md
@@ -390,6 +400,7 @@ https://replit.com/site/ghostwriter	3	pending		notes/papers/sarathi-serve.md
 https://research.character.ai/optimizing-inference	3	pending		notes/papers/mooncake.md
 https://resources.nvidia.com/en-us-tensor-core	3	pending		notes/papers/mooncake.md
 https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	3	pending		notes/papers/cachegen.md
+https://sf-encyclopedia.com/entry/stross_charles	4	summarized	notes/web/sol/source-a9d889d076ef4bc6.md	
 https://sharegpt.com/	3	pending		notes/papers/cachedattention.md | notes/papers/pagedattention.md
 https://standards.ieee.org/products-programs/regauth		summarized	notes/web/sol/source-8a019fbf448046e8.md	
 https://thinkingmachines.ai/model-acceptable-use-policy	2	summarized	notes/web/sol/source-2a0680eb27eebd43.md	
