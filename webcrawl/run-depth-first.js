@@ -26,6 +26,17 @@
       await report({position: Number(current.position), resource: current.leaf});
     }
     if (Number(current.position) >= current.max_depth) return {stop: `depth ${current.max_depth}`, outcomes};
+    if (!current.candidates.length && ["pending", "retry"].includes(current.leaf_retrieval_state)) {
+      if (current.leaf_ready_at > Date.now() / 1000) {
+        return {stop: "publisher retry pending", retryAt: current.leaf_ready_at, outcomes};
+      }
+      const fetched = await fetch(tools, database, 1, [current.leaf]);
+      if (fetched.some(([, status]) => status === 200)) continue;
+      const afterFetch = JSON.parse(await chain("candidates"));
+      if (afterFetch.leaf_ready_at > Date.now() / 1000) {
+        return {stop: "publisher retry pending", retryAt: afterFetch.leaf_ready_at, outcomes};
+      }
+    }
     let added = false;
     for (const candidate of current.candidates) {
       if (!candidate.review_note) {
@@ -36,7 +47,7 @@
           if (!fetched.some(([, status]) => status === 200)) continue;
         }
         while (true) {
-          const reviewed = await read(tools, database, 6, true, [url]);
+          const reviewed = await read(tools, database, 14, true, [url]);
           if (reviewed.some(({status}) => status === "reviewed")) {
             added = true;
             break;

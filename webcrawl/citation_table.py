@@ -4,7 +4,10 @@ import csv
 import gzip
 from hashlib import sha256
 import json
+from pathlib import Path
 import re
+import shutil
+import tempfile
 
 PACK_THRESHOLD = 44 * 1024 * 1024
 PART_BYTES = 4 * 1024 * 1024
@@ -13,6 +16,36 @@ PART_NAME = re.compile(r"part-\d{5,}-[0-9a-f]{16}\.tsv\.gz")
 
 def manifest_path(table):
     return table.with_suffix("") / "manifest.json"
+
+
+def publish_artifact(source, destination):
+    output = tempfile.NamedTemporaryFile(dir=destination.parent, delete=False)
+    temporary = Path(output.name)
+    try:
+        with output, source.open("rb") as contents:
+            shutil.copyfileobj(contents, output)
+        temporary.replace(destination)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+def publish_table(source, destination):
+    manifest = manifest_path(destination)
+    if not manifest.is_file() and source.stat().st_size < PACK_THRESHOLD:
+        publish_artifact(source, destination)
+        return destination
+    with tempfile.TemporaryDirectory(prefix=".citation-parts-", dir=destination.parent) as temporary:
+        staged = Path(temporary)
+        parts = set(write_citation_parts(source, staged))
+        manifest.parent.mkdir(exist_ok=True)
+        for part in parts:
+            (staged / part).replace(manifest.parent / part)
+        (staged / "manifest.json").replace(manifest)
+    destination.unlink(missing_ok=True)
+    for old in manifest.parent.glob("part-*.tsv.gz"):
+        if old.name not in parts:
+            old.unlink()
+    return manifest
 
 
 def write_citation_parts(table, directory):

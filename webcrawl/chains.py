@@ -8,7 +8,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from extract import MAX_DEPTH, crawl_host, open_database
+from extract import MAX_DEPTH, crawl_host, navigation_link, open_database
 from public_fetch import validate_url
 from update import ROOT, canonical_url
 
@@ -68,6 +68,15 @@ def archive_branch(chain):
         writer.writerows(chain)
 
 
+def citation_prefix(chain):
+    for position, row in enumerate(chain[1:], 1):
+        if navigation_link(row["url"], row["anchor"], row["locator"]):
+            archive_branch(chain)
+            name = f"technical-{len(prior_paths()) + 1}"
+            return [dict(item) | {"chain": name} for item in chain[:position]]
+    return chain
+
+
 def visited_successors(db, prefix, paths):
     prefix_urls = [identity(db, row["url"]) for row in prefix]
     blocked = set()
@@ -80,12 +89,23 @@ def visited_successors(db, prefix, paths):
     return blocked
 
 
-def path_candidates(db, chain, notes, archive):
+def retrieval_state(db, url, cooldowns):
+    row = db.execute("SELECT status, retry_at FROM documents WHERE url=?", (url,)).fetchone()
+    if row is None:
+        return "", 0
+    status = row["status"]
+    host = crawl_host(urlsplit(url).hostname)
+    ready_at = max(row["retry_at"], cooldowns.get(host, 0)) if status in {"pending", "retry"} else 0
+    return status, ready_at
+
+
+def path_candidates(db, chain, notes, archive, cooldowns=None):
     used = {identity(db, row["url"]) for row in chain}
     tried = visited_successors(db, chain, archive)
     checked = set()
     choices = []
-    cooldowns = dict(db.execute("SELECT host, retry_at FROM host_cooldowns"))
+    if cooldowns is None:
+        cooldowns = dict(db.execute("SELECT host, retry_at FROM host_cooldowns"))
     for edge in sorted(outgoing(db, chain[-1]["url"]), key=technical_rank):
         target = edge["target"]
         key = identity(db, target)
@@ -93,12 +113,9 @@ def path_candidates(db, chain, notes, archive):
             continue
         checked.add(key)
         note = reviewed_note(db, notes, target)
-        state = db.execute("SELECT status, retry_at FROM documents WHERE url=?", (target,)).fetchone()
-        if note or (state and state["status"] in {"pending", "retry", "extracted"}):
-            status = state["status"] if state else "reviewed"
-            host = crawl_host(urlsplit(target).hostname)
-            ready_at = max(state["retry_at"], cooldowns.get(host, 0)) if status in {"pending", "retry"} else 0
-            choices.append(dict(edge) | {"retrieval_state": status, "review_note": note, "ready_at": ready_at})
+        status, ready_at = retrieval_state(db, target, cooldowns)
+        if note or status in {"pending", "retry", "extracted"}:
+            choices.append(dict(edge) | {"retrieval_state": status or "reviewed", "review_note": note, "ready_at": ready_at})
     return choices
 
 
@@ -151,10 +168,11 @@ def initialize(db):
 
 
 def outgoing(db, url):
-    return db.execute("""
+    rows = db.execute("""
         SELECT target, fragment, anchor, locator FROM links WHERE source=? AND kind IN ('web','academic')
         ORDER BY target, locator, anchor
-    """, (url,)).fetchall()
+    """, (url,))
+    return [row for row in rows if not navigation_link(row["target"], row["anchor"], row["locator"])]
 
 
 def append(db, chain, notes, edge):
@@ -188,6 +206,7 @@ def extend_reviewed(db, chain, notes):
     if remaining <= 0:
         return
     seen = {identity(db, row["url"]) for row in chain}
+    starting_host = urlsplit(chain[-1]["url"]).hostname
     best = []
     explored = 0
 
@@ -199,6 +218,8 @@ def extend_reviewed(db, chain, notes):
             target = edge["target"]
             key = identity(db, target)
             if key in checked or not reviewed_note(db, notes, target):
+                continue
+            if urlsplit(target).hostname != starting_host:
                 continue
             options.append((edge, key))
             checked.add(key)
@@ -236,6 +257,7 @@ def main():
         notes = notes_by_url()
         parent = chain[-1]
         if args.command == "extend-reviewed":
+            chain = citation_prefix(chain)
             extend_reviewed(db, chain, notes)
         elif args.command == "append":
             if not args.target:
@@ -260,8 +282,11 @@ def main():
             print(json.dumps({"backtracked": True, "position": chain[-1]["position"], "branch": branch_name}))
             return
         elif args.command == "candidates":
-            candidates = path_candidates(db, chain, notes, prior_paths())
-            print(json.dumps({"position": parent["position"], "max_depth": MAX_DEPTH, "leaf": parent["url"], "candidates": candidates}))
+            cooldowns = dict(db.execute("SELECT host, retry_at FROM host_cooldowns"))
+            status, ready_at = retrieval_state(db, parent["url"], cooldowns)
+            candidates = path_candidates(db, chain, notes, prior_paths(), cooldowns)
+            print(json.dumps({"position": parent["position"], "max_depth": MAX_DEPTH, "leaf": parent["url"],
+                              "leaf_retrieval_state": status, "leaf_ready_at": ready_at, "candidates": candidates}))
             return
         save_chain(db, chain, notes)
         print(f"Verified path ledger has {len(chain)} documents and {len(chain) - 1} hops")

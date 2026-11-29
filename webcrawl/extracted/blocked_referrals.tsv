@@ -7,6 +7,7 @@ http://ahdictionary.com/word/search.html	business.harpercollinschristian.com	Boo
 http://ahdictionary.com/word/search.html	www.harpercollins.com	Do Not Sell My Personal Information	American Heritage Dictionary Products	account or consent action
 http://ahdictionary.com/word/search.html?q=catholicity	business.harpercollinschristian.com	Booksellers & Retailer Ordering	American Heritage Dictionary Products	account or consent action
 http://ahdictionary.com/word/search.html?q=catholicity	www.harpercollins.com	Do Not Sell My Personal Information	American Heritage Dictionary Products	account or consent action
+http://ai.google.dev/gemma/responsible	safety.google	Learn more	Relying on humans when it counts	individualized tracking fragment
 http://ai.mee.nu/	ai.mee.nu			account or consent action
 http://ai.mee.nu/	mee.nu			account or consent action
 http://alppi.eu/wp-content/uploads/2009/11/Andrlik_2009.pdf	nicsell.com	Login		account or consent action
@@ -186,6 +187,12 @@ http://archive.org/details/panjabandpanjabi_202003	archive.org	Hate Speech	Flag 
 http://archive.org/details/panjabandpanjabi_202003	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
 http://archive.org/details/panjabandpanjabi_202003	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
 http://archive.org/details/panjabandpanjabi_202003	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Explicit Sexual Content	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Graphic Violence	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Hate Speech	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Marketing/Phishing/Advertising	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Misinformation/Disinformation	Flag this item for	account or consent action
+http://archive.org/details/uzbekstructuralg0000sjob	archive.org	Misleading/Inaccurate/Missing Metadata	Flag this item for	account or consent action
 http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
 http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on LinkedIn (Opens in new window) LinkedIn	Share this:	interactive or sharing action
 http://blog.impactstory.org/introducting-oadoi	blog.openalex.org	Share on Pinterest (Opens in new window) Pinterest	Share this:	interactive or sharing action
@@ -211,6 +218,57 @@ http://btrfs.wiki.kernel.org/index.php/Multiple_Device_Support	btrfs.wiki.kernel
 http://btrfs.wiki.kernel.org/index.php/Multiple_Device_Support	btrfs.wiki.kernel.org	View source	High Level Overview	interactive or sharing action
 http://bugs.ghostscript.com/show_bug.cgi?id=696012	bugs.ghostscript.com	Details		interactive or sharing action
 http://bugs.ghostscript.com/show_bug.cgi?id=696012	bugs.ghostscript.com	[details]		interactive or sharing action
+http://clsiewert.wordpress.com/2014/01/27/altered-carbon-by-richard-k-morgan	clsiewert.wordpress.com	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+http://clsiewert.wordpress.com/2014/01/27/altered-carbon-by-richard-k-morgan	clsiewert.wordpress.com	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+http://cosmoglotta.pbworks.com/	cosmoglotta.pbworks.com	Log in		account or consent action
+http://cosmoglotta.pbworks.com/	cosmoglotta.pbworks.com	Log in	Join this workspace	account or consent action
+http://cosmoglotta.pbworks.com/	cosmoglotta.pbworks.com	log in		account or consent action
+http://cosmoglotta.pbworks.com/	pbworks.com	Try our free business product		account or consent action
+http://cosmoglotta.pbworks.com/	plans.pbworks.com	Get a free wiki		account or consent action
+http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	cosmoglotta.pbworks.com	Log in		account or consent action
+http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	cosmoglotta.pbworks.com	Log in	Join this workspace	account or consent action
+http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	cosmoglotta.pbworks.com	log in		account or consent action
+http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	pbworks.com	Try our free business product		account or consent action
+http://cosmoglotta.pbworks.com/w/page/131845221/Cosmoglotta%20A%20149%20%28oct%201949%29	plans.pbworks.com	Get a free wiki		account or consent action
+http://daily.bhaskar.com/article/BIH-bengali-Oriya-among-12-dialects-as-2nd-language-in-jharkhand-2392920.html	www.bhaskar.com	प्रोफाइल	खबर हटके- जीते-जी अंतिम संस्कार की बुकिंग: ₹100 में खरीदी अंगूठी ₹2.2 लाख की निकली; गधी ने बनाया सबसे लंबी पूंछ का रिकॉर्ड	account, authentication or individualized query parameters
+http://de.euronews.com/2016/02/26/suedafrika-unerklaerliche-gewaltserie-an-universitaeten	www.facebook.com	Messenger	"Südafrika: ""Unerklärliche"" Gewaltserie an Universitäten"	account, authentication or individualized query parameters
+http://en.cppreference.com/w/cpp/container/map/find	cppreference.com	[edit template]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/map/find	cppreference.com	[edit]	See also	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/map/find	cppreference.com	[edit]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/map/find	en.cppreference.com	View source		interactive or sharing action
+http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	[edit template]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	[edit]	See also	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/vector/emplace_back	cppreference.com	[edit]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/container/vector/emplace_back	en.cppreference.com	View source		interactive or sharing action
+http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	cppreference.com	[edit]	firstHeading	interactive or sharing action
+http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	en.cppreference.com	Discussion		interactive or sharing action
+http://en.cppreference.com/w/cpp/utility/functional/equal_to_void	en.cppreference.com	View source		interactive or sharing action
+http://en.wikipedia.org/wiki/12-step_program	en.wikipedia.org	Health & Social Work	Scholarly_publications	interactive or sharing action
+http://en.wikipedia.org/wiki/12-step_program	en.wikipedia.org	International Journal of Group Psychotherapy	Scholarly_publications	interactive or sharing action
+http://en.wikipedia.org/wiki/12-step_program	en.wikipedia.org	Journal of Forensic Psychology Practice	Scholarly_publications	interactive or sharing action
+http://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse	en.wikipedia.org	Sz Magazin	References	interactive or sharing action
+http://en.wikipedia.org/wiki/Abu_Ghraib_torture_and_prisoner_abuse	en.wikipedia.org	ca4.uscourts.gov	References	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Bibiloteca de extensiones de paralelismo v2	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Detection idiom	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Extensiones a la biblioteca de concurrencia	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Extensiones a la biblioteca estándar v2	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Extensiones a la biblioteca estándar v3	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Extensiones de punto flotante, Parte 1	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Extensiones de punto flotante, Parte 4	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Memoria transaccional	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Reflexión	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Ver código fuente		interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	invocation_type	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	ostream_joiner	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	propagate_const	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	randint	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	resource_adaptor	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	scope_exit	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	scope_fail	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	scope_success	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	simd	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	unique_resource	firstHeading	interactive or sharing action
+http://es.cppreference.com/Main_Page	es.cppreference.com	Índice	firstHeading	interactive or sharing action
 http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com		825 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	gmail.com	Jim Stewart	825 Comments	URL credentials
 http://www.antipope.org/charlie/blog-static/2009/03/reminder-why-theres-no-tipjar.html	l2gx.net		61 Comments	URL credentials
@@ -439,33 +497,54 @@ https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	l
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	odžibvejština	firstHeading	interactive or sharing action
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	severní ndebelština	firstHeading	interactive or sharing action
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	cs.wikipedia.org	ťwiština	firstHeading	interactive or sharing action
+https://curl.se/download.html	pkg.omnios.org	8.23.0	Packages	account, authentication or individualized query parameters
+https://curl.se/download.html	pkg.openindiana.org	8.23.0	Packages	account, authentication or individualized query parameters
 https://dawn.googlesource.com/dawn	accounts.google.com	Sign in		account or authentication service
 https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	accounts.google.com	Sign in		account or authentication service
 https://developer.nvidia.com/nccl	discord.com		Submit a Bug, RFE, or Question	account or consent action
 https://developer.nvidia.com/nccl	discord.com		iuxh6x-2	account or consent action
 https://developer.nvidia.com/nccl	github.com		More Resources	account or consent action
 https://developer.nvidia.com/nccl	github.com		Submit a Bug, RFE, or Question	account or consent action
+https://developers.openai.com/api/docs/guides/tools-remote-mcp	chatgpt.com	Prompt injection	prompt-injection	external chatbot prompt action
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	claude.ai	Open in Claude	Kubernetes Quickstart	external chatbot prompt action
 https://docs.nvidia.com/dynamo/dev/recipes/browse	claude.ai	Open in Claude	Recipes	external chatbot prompt action
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	claude.ai	Open in Claude	Inkling 2 Mini	external chatbot prompt action
 https://docs.openclaw.ai/	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/agent-runtime-architecture	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/agent-runtime-architecture	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/channels	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/channels	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/cli	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/cli	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/cli/agent	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/cli/agent	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/cli/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/cli/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-loop	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-loop	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-runtimes	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-runtimes	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-workspace	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/agent-workspace	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/architecture	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/architecture	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/model-providers	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/model-providers	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/concepts/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/session-controller	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/concepts/session-controller	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/config-agents/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/config-agents/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents/sandbox	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-agents/sandbox	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/config-gateway	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -476,12 +555,18 @@ https://docs.openclaw.ai/gateway/configuration	chatgpt.com	Open in ChatGPT Ask q
 https://docs.openclaw.ai/gateway/configuration	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/configuration-reference	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/configuration-reference	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/doctor/config-migrations	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/doctor/config-migrations	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/openshell	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/openshell	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/protocol/operator-methods	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/protocol/operator-methods	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/sandboxing	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/sandboxing	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/secrets/runtime-model	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/secrets/runtime-model	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/security	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/security	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/gateway/security/exposure-runbook	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -494,18 +579,40 @@ https://docs.openclaw.ai/gateway/telemetry	chatgpt.com	Open in ChatGPT Ask quest
 https://docs.openclaw.ai/gateway/telemetry	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/help/faq	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/help/faq	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/help/testing	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/help/testing	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/help/testing/suites	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/help/testing/suites	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install/development-channels	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install/development-channels	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/install/installer	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/install/installer	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install/updating	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/install/updating	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/nodes	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/nodes	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/openclaw-agent-runtime	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/openclaw-agent-runtime	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/platforms	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/platforms	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/plugins/building-plugins	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/plugins/building-plugins	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/manifest/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/manifest/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness/attempt-runtime	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness/attempt-runtime	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness/runtime-config	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-agent-harness/runtime-config	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-runtime	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-runtime	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-runtime/models	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/plugins/sdk-runtime/models	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/providers/openai/runtimes	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/providers/openai/runtimes	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/start/getting-started	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/start/getting-started	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/start/lore	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -518,6 +625,8 @@ https://docs.openclaw.ai/start/why-openclaw	chatgpt.com	Open in ChatGPT Ask ques
 https://docs.openclaw.ai/start/why-openclaw	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/tools	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/tools	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/tools/multi-agent-sandbox-tools	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
+https://docs.openclaw.ai/tools/multi-agent-sandbox-tools	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/tools/skills	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/tools/skills	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/tools/slash-commands	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
@@ -526,6 +635,7 @@ https://docs.openclaw.ai/web/control-ui	chatgpt.com	Open in ChatGPT Ask question
 https://docs.openclaw.ai/web/control-ui	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/web/tui	chatgpt.com	Open in ChatGPT Ask questions about this page	main	external chatbot prompt action
 https://docs.openclaw.ai/web/tui	claude.ai	Open in Claude Ask questions about this page	main	external chatbot prompt action
+https://donate.fsf.org/	my.fsf.org	please login	Support the Free Software Foundation	account or consent action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	See also	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	cppreference.com	[edit]	firstHeading	interactive or sharing action
 https://en.cppreference.com/w/cpp/error/assert	en.cppreference.com	View source		interactive or sharing action
@@ -652,6 +762,9 @@ https://en.wikipedia.org/wiki/Church_Slavonic	en.wikipedia.org	Josef Vajs	Croati
 https://en.wikipedia.org/wiki/Church_Slavonic	en.wikipedia.org	Vojtěch Tkadlčík	Czech_recension	interactive or sharing action
 https://en.wikipedia.org/wiki/Chuvash_language	en.wikipedia.org	improve it	firstHeading	interactive or sharing action
 https://en.wikipedia.org/wiki/Chuvash_language	en.wikipedia.org	р́	1873–1938	interactive or sharing action
+https://en.wikipedia.org/wiki/Context-free_grammar	en.wikipedia.org	Bracketed grammars	Subclasses	interactive or sharing action
+https://en.wikipedia.org/wiki/Context-free_grammar	en.wikipedia.org	Simple grammars	Subclasses	interactive or sharing action
+https://en.wikipedia.org/wiki/Context-free_grammar	en.wikipedia.org	nondeterministic grammars	Subclasses	interactive or sharing action
 https://en.wikipedia.org/wiki/Coordinated_Universal_Time	en.wikipedia.org	Argentinian-German Geodetic Observatory	Timing_centres	interactive or sharing action
 https://en.wikipedia.org/wiki/Coordinated_Universal_Time	en.wikipedia.org	Bulgarian Institute of Metrology	Timing_centres	interactive or sharing action
 https://en.wikipedia.org/wiki/Coordinated_Universal_Time	en.wikipedia.org	Bureau Luxembourgeois de Métrologie (ILNAS)	Timing_centres	interactive or sharing action
@@ -1524,6 +1637,8 @@ https://github.com/Significant-Gravitas/AutoGPT	platform.agpt.co	Sign up for a t
 https://github.com/earendil-works/pi	discord.com		js-repo-pjax-container	account or consent action
 https://github.com/nlohmann/json/blob/develop/.github/CONTRIBUTING.md	github.com	GitHub account	Reporting an issue	account or consent action
 https://github.com/ollama/ollama-js	ollama.com	Sign up on ollama.com	web search	account or consent action
+https://github.com/openai/openai-dotnet	platform.openai.com	create a new OpenAI account	Prerequisites	account or consent action
+https://github.com/openai/openai-dotnet	platform.openai.com	log in	Prerequisites	account or consent action
 https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	FQDN	מבנה	interactive or sharing action
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	he.wikipedia.org	OID	מבנה	interactive or sharing action
@@ -1635,6 +1750,7 @@ https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedi
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	hu.wikipedia.org	északi ndebele	Az_ISO_639-1_kódtáblázata	interactive or sharing action
 https://hub.docker.com/r/intel/oneapi-basekit	app.docker.com	Sign up		account or consent action
 https://hub.docker.com/r/intel/oneapi-basekit	hub.docker.com	Sign in		account or consent action
+https://huggingface.co/BAAI	huggingface.co	Request to join this org	Beijing Academy of Artificial Intelligence	account or consent action
 https://huggingface.co/MiniMaxAI/MiniMax-Music3	discord.com		MiniMaxAI / MiniMax-Music3 Like 1.57k Follow MiniMax 12.7k	account or consent action
 https://huggingface.co/Zyphra/ZONOS3-Mini	huggingface.co	Log In	Citation	account or consent action
 https://huggingface.co/blog/ggml-org/llama-cpp-ci-buckets	huggingface.co	Upvote 8	Community	account or consent action
@@ -1649,12 +1765,25 @@ https://huggingface.co/blog/ggml-org/llamacpp-amd-bench	huggingface.co	log in	Co
 https://huggingface.co/blog/introduction-to-ggml	huggingface.co	Upvote 311	Community	account or consent action
 https://huggingface.co/blog/introduction-to-ggml	huggingface.co	Upvote 311	Introduction to ggml	account or consent action
 https://huggingface.co/blog/introduction-to-ggml	huggingface.co	log in	Community	account or consent action
+https://huggingface.co/collections/BAAI/bge	huggingface.co	Upvote 172	BAAI/bge-reasoner-embed-qwen3-8b-0923	account or consent action
+https://huggingface.co/collections/BAAI/bge	huggingface.co	Upvote 172	BGE	account or consent action
+https://huggingface.co/collections/ggml-org/multimodal-ggufs-68244e01ff1f39e5bebeeedc	huggingface.co	Upvote 22	Multimodal GGUFs	account or consent action
+https://huggingface.co/collections/ggml-org/multimodal-ggufs-68244e01ff1f39e5bebeeedc	huggingface.co	Upvote 22	ggml-org/LFM2-Audio-1.5B-GGUF	account or consent action
 https://huggingface.co/collections/thinkingmachines/inkling-2	huggingface.co	Upvote 29	Inkling 2	account or consent action
 https://huggingface.co/collections/thinkingmachines/inkling-2	huggingface.co	Upvote 29	thinkingmachines/Inkling-2-Small-MXFP8	account or consent action
 https://huggingface.co/datasets/datacurve/deep-swe	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this dataset	account or consent action
 https://huggingface.co/datasets/datacurve/deep-swe?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=deep_swe	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this dataset	account or consent action
+https://huggingface.co/google/gemma-2b	huggingface.co	Log in	Access Gemma on Hugging Face	account or consent action
 https://huggingface.co/kyutai/pocket-tts	huggingface.co	Log in	You need to agree to share your Hugging Face information to access this model	account or consent action
 https://huggingface.co/n4ze3m/tiny-voca	huggingface.co	Log In	Acknowledgements	account or consent action
+https://huggingface.co/papers/2312.15503	huggingface.co	Add to collection	Abstract	account or consent action
+https://huggingface.co/papers/2312.15503	huggingface.co	Upvote 2	Making Large Language Models A Better Foundation For Dense Retrieval	account or consent action
+https://huggingface.co/papers/2312.15503	huggingface.co	Upvote 2	community	account or consent action
+https://huggingface.co/papers/2312.15503	huggingface.co	log in	community	account or consent action
+https://huggingface.co/papers/2402.03216	huggingface.co	Add to collection	Abstract	account or consent action
+https://huggingface.co/papers/2402.03216	huggingface.co	Upvote 11	BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation	account or consent action
+https://huggingface.co/papers/2402.03216	huggingface.co	Upvote 11	community	account or consent action
+https://huggingface.co/papers/2402.03216	huggingface.co	log in	community	account or consent action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan a Kaukasio	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Abagatan nga Azeri	[redacted]	interactive or sharing action
 https://ilo.wikipedia.org/wiki/Listaan_dagiti_kodigo_ti_ISO_639-1	ilo.wikipedia.org	Afar	[redacted]	interactive or sharing action
@@ -2188,6 +2317,7 @@ https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	bahasa Yi	f
 https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	leksikostatistik	firstHeading	interactive or sharing action
 https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	makrobahasa ISO 639	firstHeading	interactive or sharing action
 https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	ms.wikipedia.org	tulisan tebal	firstHeading	interactive or sharing action
+https://my.fsf.org/donate?mtm_campaign=fall26&mtm_source=banner	my.fsf.org	please login	Support the Free Software Foundation	account or consent action
 https://ndif.us/	login.ndif.us	login.ndif.us	Sign Up for Access	account or authentication service
 https://ndif.us/	nnsight.net	Join Discord ↗	Join the Conversation	account or consent action
 https://news.ycombinator.com/item?id=3912149	news.ycombinator.com	login		account or consent action
@@ -2486,6 +2616,10 @@ https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%
 https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	ru.wikipedia.org	стандартный малайский	Таблица	interactive or sharing action
 https://ru.wikipedia.org/wiki/UUID	ru.wikipedia.org	IETF	Стандарты	interactive or sharing action
 https://ru.wikipedia.org/wiki/UUID	ru.wikipedia.org	Open Software Foundation	firstHeading	interactive or sharing action
+https://savannah.gnu.org/	savannah.gnu.org	Hosting requirements		account or consent action
+https://savannah.gnu.org/	savannah.gnu.org	Register New Project		account or consent action
+https://savannah.gnu.org/projects/bash	savannah.gnu.org	Hosting requirements		account or consent action
+https://savannah.gnu.org/projects/bash	savannah.gnu.org	Register New Project		account or consent action
 https://segment.com/blog/a-brief-history-of-the-uuid	app.segment.com	Start for free	A brief history of the UUID	account or consent action
 https://semgrep.dev/	semgrep.dev	Sign in		account or consent action
 https://semgrep.dev/	semgrep.dev	Try for free		account or consent action
@@ -2988,6 +3122,7 @@ https://www.doi.org/the-identifier/what-is-a-doi	doi.org	here	RESOLUTIONS TO DAT
 https://www.factorio.com/	discord.com		Community	account or consent action
 https://www.factorio.com/	www.factorio.com	Log in		account or consent action
 https://www.factorio.com/	www.factorio.com	Sign up		account or consent action
+https://www.fsf.org/associate/support_freedom?referrer=4052	my.fsf.org	please login	Join the FSF	account or consent action
 https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	Deploy models . Run inference . Scale automatically.	account, authentication or individualized query parameters
 https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	One cloud for | compute, inference, compute, inference, and agents. and agents.	account, authentication or individualized query parameters
 https://www.gmicloud.ai/	console.gmicloud.ai	Start in Console	Start serverless . Scale for success	account, authentication or individualized query parameters

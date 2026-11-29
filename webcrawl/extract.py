@@ -14,6 +14,7 @@ import time
 import tempfile
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
+from citation_table import citation_lines, manifest_path, publish_table
 from docx_text import DOCX_MIME, docx_content
 from pdf_text import annotation_links, pdf_pages, printed_links
 from public_fetch import referral_restriction, strip_tracking, validate_url
@@ -261,10 +262,18 @@ def usable_target(base, raw_url, anchor):
 
 
 def navigation_link(target, anchor, locator):
+    location = urlsplit(target)
+    if location.hostname == "community.openclaw.ai":
+        if (
+            locator in {"related-topics-title", "suggested-topics-title"}
+            or location.path in {"", "/", "/categories", "/latest", "/top"}
+            or location.path.startswith(("/c/", "/tags/"))
+        ):
+            return True
     return (
         locator.replace("_", " ").casefold() == "table of contents"
         or bool(NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")))
-        or bool(IGNORED_PATH.match(urlsplit(target).path))
+        or bool(IGNORED_PATH.match(location.path))
     )
 
 
@@ -580,7 +589,11 @@ def write_snapshot(db, directory):
                         raise ValueError(f"Unsafe referral in {table}. Run scrub-referrals before publishing.")
                     writer.writerow(row)
         for snapshot in staged.iterdir():
-            snapshot.replace(directory / snapshot.name)
+            destination = directory / snapshot.name
+            if snapshot.name == "links.tsv":
+                publish_table(snapshot, destination)
+            else:
+                snapshot.replace(destination)
 
 
 def restore_snapshot(db, directory, refetch_unreviewed):
@@ -590,14 +603,14 @@ def restore_snapshot(db, directory, refetch_unreviewed):
     for table, _ in SNAPSHOT_TABLES:
         columns = db.execute(f"PRAGMA table_info({table})").fetchall()
         path = directory / f"{table}.tsv"
-        if table in {"reading_chunks", "blocked_referrals", "host_cooldowns"} and not path.exists():
+        if (table in {"reading_chunks", "blocked_referrals", "host_cooldowns"}
+                and not (path.is_file() or manifest_path(path).is_file())):
             continue
-        with path.open(newline="") as source:
-            rows = csv.reader(source, delimiter="\t")
-            if next(rows, None) != [column["name"] for column in columns]:
-                raise ValueError(f"Snapshot column mismatch in {table}")
-            placeholders = ", ".join("?" for _ in columns)
-            db.executemany(f"INSERT INTO {table} VALUES ({placeholders})", rows)
+        rows = csv.reader(citation_lines(path), delimiter="\t")
+        if next(rows, None) != [column["name"] for column in columns]:
+            raise ValueError(f"Snapshot column mismatch in {table}")
+        placeholders = ", ".join("?" for _ in columns)
+        db.executemany(f"INSERT INTO {table} VALUES ({placeholders})", rows)
     db.execute("UPDATE readings SET state='queued', updated_at=0 WHERE state='staged'")
     db.execute("UPDATE reading_chunks SET state='queued', updated_at=0 WHERE state='staged'")
     if refetch_unreviewed:

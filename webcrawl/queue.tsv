@@ -1,4 +1,6 @@
 url	depth	status	summary	cited_by
+http://ftp.gnu.org/gnu/bash	4	summarized	notes/web/sol/source-974e1f742cf27186.md	
+http://mirror.techrich.hk/gnu/bash		summarized	notes/web/sol/source-5143cf76f63abd0a.md	
 http://smorgasbook.blogspot.com/2015/04/glasshouse-by-charles-stross.html		summarized	notes/web/sol/source-aa212ec8e54454fe.md	
 http://www.aclweb.org/anthology/W/W16/W16-2301	3	pending		notes/papers/pagedattention.md
 http://www.antipope.org/charlie/blog-static	3	summarized	notes/web/sol/source-0393b77677332978.md	
@@ -72,6 +74,7 @@ https://aws.amazon.com/bedrock/pricing	3	summarized	notes/web/bedrock-pricing.md
 https://aws.amazon.com/codewhisperer	3	summarized	notes/web/aws-codewhisperer.md	notes/papers/sarathi-serve.md
 https://aws.amazon.com/ec2/instance-types/p4	3	summarized	notes/web/aws-ec2-p4.md	notes/papers/cachedattention.md
 https://aws.amazon.com/ec2/pricing	3	summarized	notes/web/aws-ec2-pricing.md	notes/papers/cachedattention.md
+https://aws.amazon.com/marketplace/seller-profile?id=seller-stch2ludm6vgy	4	summarized	notes/web/sol/source-80f7279373698f75.md	
 https://aws.amazon.com/q/developer	4	pending		https://aws.amazon.com/codewhisperer
 https://aws.amazon.com/s3/pricing	3	summarized	notes/web/aws-s3-pricing.md	notes/papers/cachegen.md
 https://az.wikipedia.org/wiki/Global_unikal_identifikator	3	summarized	notes/web/sol/source-a53e2a64da3a3831.md	
@@ -85,12 +88,14 @@ https://books.apple.com/us/book/diaspora/id673500234	4	summarized	notes/web/sol/
 https://br.wikipedia.org/wiki/Listenn_glok_kodo%C3%B9_ISO_639-1	3	summarized	notes/web/sol/source-52f96e835f255e45.md	
 https://bsonspec.org/	3	summarized	notes/web/sol/source-6c903d3faa74069c.md	
 https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu	3	summarized	notes/web/sol/source-b207746552965c02.md	
+https://bytedance.github.io/SandboxFusion	4	summarized	notes/web/sol/source-b937490c15ea90e1.md	
 https://ca.wikipedia.org/wiki/Identificador_%C3%BAnic_universal	3	summarized	notes/web/sol/source-e9a947a7cb82089b.md	
 https://ca.wikipedia.org/wiki/Llista_de_codis_d%27idioma_ISO_639	3	summarized	notes/web/sol/source-e1d4d09a551c8aca.md	
 https://cbor.io/	3	summarized	notes/web/sol/source-b2ff9c97faf02493.md	
 https://ccache.dev/	3	summarized	notes/web/sol/source-e060bd6297dbf623.md	
 https://ceca.pku.edu.cn/media/lw/cabfd10474e2f2e6367cc160234ef694.pdf		summarized	notes/expanded/W1990962327.md	
 https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md
+https://ceng621.cankaya.edu.tr/uploads/files/Anintroductiontomultiagentsystems%20%281%29.pdf		summarized	notes/expanded/W1903683453.md	
 https://character.ai/	3	summarized	notes/web/character-ai.md	notes/papers/sarathi-serve.md
 https://chat.openai.com/gpts	3	redirect target has no readable public content		notes/papers/cachegen.md
 https://chatgpt.com/gpts	4	pending		https://chat.openai.com/gpts
@@ -99,6 +104,7 @@ https://clang.llvm.org/docs/index.html	3	summarized	notes/web/sol/source-2987fdd
 https://clang.llvm.org/extra/clang-tidy	3	summarized	notes/web/sol/source-1cfcb129aa5d63f7.md	
 https://claude.ai/	3	summarized	notes/web/anthropic-claude.md	notes/papers/sarathi-serve.md
 https://claude.com/blog/research	3	summarized	notes/web/anthropic-research.md	notes/papers/tokencake.md
+https://claude.com/docs/connectors/building	4	summarized	notes/web/sol/source-bfe53e496c532e5d.md	
 https://claude.com/resources/articles/research	4	pending		https://claude.com/blog/research
 https://clawhub.ai/	3	summarized	notes/web/sol/source-84ef71d44783e259.md	
 https://cmake.org/	3	summarized	notes/web/sol/source-69f39c3383e9cb8d.md	
@@ -107,23 +113,42 @@ https://cmake.org/cmake/help/latest/module/FindBLAS.html	3	summarized	notes/web/
 https://cmake.org/cmake/help/v3.14/module/FetchContent.html	3	summarized	notes/web/sol/source-959476deec65686e.md	
 https://cmake.org/download	3	summarized	notes/web/sol/source-c0d2dff415e40d05.md	
 https://code.claude.com/docs/en/skills		summarized	notes/web/sol/source-542f21c1085b8849.md	
+https://code.visualstudio.com/docs/agent-customization/mcp-servers		summarized	notes/web/sol/source-0cba3ec2128dc212.md	
 https://codeberg.org/ember-ana/dollcode.rs	3	summarized	notes/web/sol/source-bc5f7d401b945016.md	
 https://codeql.github.com/	3	summarized	notes/web/sol/source-4b211f106b3063a8.md	
 https://cohere.com/research/papers/command-a-technical-report.pdf	4	pending		https://docs.cohere.com/v1/docs/command-a
 https://commons.apache.org/sandbox/commons-id/uuid.html		summarized	notes/web/sol/source-bf6b33496e6b57e6.md	
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	3	summarized	notes/web/sol/source-f27007270a392d14.md	notes/papers/cachegen.md
 https://community.openclaw.ai/	3	summarized	notes/web/sol/source-2f31da1a8ddbf3c4.md	
+https://community.openclaw.ai/c/troubleshooting/2	4	summarized	notes/web/sol/source-bcbefb97cec5c961.md	
+https://community.openclaw.ai/t/activity-recap-cancellation-makes-openclaw-fall-back-to-older-codex-until-the-gateway-restarts/563	4	summarized	notes/web/sol/source-cfc093fb1500530c.md	
+https://community.openclaw.ai/t/codex-harness-starts-a-new-thread-on-every-change-of-turn-origin-control-ui-cli-subagent-completion-dropping-earlier-tool-results/541	4	summarized	notes/web/sol/source-413e35f62bffc9d1.md	
+https://community.openclaw.ai/t/connect-to-gateway-ws-127-0-0-1-could-not-connect-to-the-server/209		summarized	notes/web/sol/source-6d1ab27aee057ae1.md	
+https://community.openclaw.ai/t/gateway-keeps-crash-looping-after-an-update-because-a-plugin-cannot-load/39		summarized	notes/web/sol/source-34c8bd88e2d99b98.md	
+https://community.openclaw.ai/t/gateway-still-starts-an-older-openclaw-after-a-macos-upgrade/29		summarized	notes/web/sol/source-acfe0d479e5f58d2.md	
+https://community.openclaw.ai/t/mistral-plugin-warning-persists-after-removing-it-from-configuration/33		summarized	notes/web/sol/source-d34ee4b1938e408b.md	
+https://community.openclaw.ai/t/slack-session-stuck-after-provider-review-acknowledgment-dynamic-tool-catalog-mismatch/521	4	summarized	notes/web/sol/source-679e6956525080d2.md	
+https://community.openclaw.ai/t/supported-shared-oauth-route-for-isolated-agent-exec-memory-tests-and-mandatory-admission-policy/540		summarized	notes/web/sol/source-061744035956e488.md	
 https://containertoolbx.org/	3	summarized	notes/web/sol/source-2809e24613306698.md	
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	3	pending		notes/papers/sarathi-serve.md
+https://courses.compute.dtu.dk/02289/2022/approxds/charikar.pdf		summarized	notes/expanded/W2012833704.md	
 https://coveralls.io/	3	summarized	notes/web/sol/source-561cb1b5833c081a.md	
 https://cppcheck.sourceforge.io/	3	summarized	notes/web/sol/source-fabd876dda07ec48.md	
 https://cppreference.com/	3	summarized	notes/web/sol/source-5941d2b424692b3a.md	
 https://craphound.com/unwirer		summarized	notes/web/sol/source-8f4d1d5ed3d7bcfa.md	
+https://creativecommons.org/licenses/by-nd/4.0		summarized	notes/web/sol/source-f1a36f554ea1b133.md	
 https://creativecommons.org/publicdomain/zero/1.0	3	summarized	notes/web/sol/source-f96234b795f3267e.md	
 https://crfm.stanford.edu/2023/03/13/alpaca.html	3	summarized	notes/web/sol/source-d5b0a6f60e225bc9.md	
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	3	summarized	notes/web/sol/source-dfc26e2f8a7a7788.md	
 https://cs.wikipedia.org/wiki/Univerz%C3%A1ln%C4%9B_unik%C3%A1tn%C3%AD_identifik%C3%A1tor	3	summarized	notes/web/sol/source-741567cfa3e884e4.md	
 https://curl.se/	3	summarized	notes/web/sol/source-e0820a6e4fb395da.md	
+https://curl.se/docs/copyright.html	4	summarized	notes/web/sol/source-b6aae768a7cde61d.md	
+https://curl.se/docs/help-us.html	4	summarized	notes/web/sol/source-a4d04623e86d2dfa.md	
+https://curl.se/donation.html	4	summarized	notes/web/sol/source-c553f764ed7d3a9d.md	
+https://curl.se/download.html	4	summarized	notes/web/sol/source-8aa3c46a0d501403.md	
+https://curl.se/sponsors.html	4	summarized	notes/web/sol/source-6dc5fbdc177d09ad.md	
+https://curl.se/support.html	4	summarized	notes/web/sol/source-3ece09ad9d96b44c.md	
+https://cursor.com/docs/mcp		summarized	notes/web/sol/source-50be7dd56e69aedc.md	
 https://danyangzhuo.com/papers/SIGCOMM24-MCCS.pdf		summarized	notes/expanded/W4401175629.md	
 https://datasciencedojo.com/agentic-ai-bootcamp	3	summarized	notes/web/sol/source-05133b9fd795725d.md	
 https://datasciencedojo.com/blog/a-guide-to-llm-evaluation	3	summarized	notes/web/sol/source-76a2192fecd3f4ad.md	
@@ -156,26 +181,84 @@ https://dev.meta.ai/llama/models/llama-4	3	summarized	notes/web/llama-4.md	https
 https://dev.mysql.com/doc/refman/9.7/en/miscellaneous-functions.html		summarized	notes/web/sol/source-1adacd3e828d1c19.md	
 https://developer.android.com/ndk	3	summarized	notes/web/sol/source-2d6ebf43a21e5b6c.md	
 https://developer.android.com/ndk/guides/stable_apis	3	summarized	notes/web/sol/source-30ee82246a210bef.md	
+https://developer.chrome.com/docs/ai/built-in-apis	4	summarized	notes/web/sol/source-29782c9773c4164e.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource	4	summarized	notes/web/sol/source-63c188439029aeaf.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/EventSource	4	summarized	notes/web/sol/source-bf3a75e34f8d2aa3.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/close	4	summarized	notes/web/sol/source-0ff3b66c0dfe70a6.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/error_event	4	summarized	notes/web/sol/source-1a04ef133cf5cfe8.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/message_event	4	summarized	notes/web/sol/source-bb1d9df4fc99be03.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/open_event	4	summarized	notes/web/sol/source-2845c6abce5c7e8b.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/readyState	4	summarized	notes/web/sol/source-83f8302a7a9f6639.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/url	4	summarized	notes/web/sol/source-53e0493e57ebf9ce.md	
+https://developer.mozilla.org/en-US/docs/Web/API/EventSource/withCredentials	4	summarized	notes/web/sol/source-1385437f0888f30f.md	
+https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events	4	summarized	notes/web/sol/source-5f0883fdd2e2b522.md	
 https://developer.mthreads.com/resources/musa-sdk?tab=overview		summarized	notes/web/sol/source-19b94f2dff02546a.md	
 https://developer.nvidia.com/cuda/gpus		summarized	notes/web/sol/source-a6f673b3c44ce8cb.md	
 https://developer.nvidia.com/cuda/toolkit		summarized	notes/web/sol/source-ff768ad9d0a5d958.md	
 https://developer.nvidia.com/nccl	3	summarized	notes/web/nccl.md	notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
 https://developer.nvidia.com/nvidia-triton-inference-server	3	summarized	notes/web/triton.md	notes/papers/pagedattention.md
 https://developers.google.com/custom-search/v1/introduction?hl=ko	3	summarized	notes/web/google-custom-search.md	notes/papers/lragent.md
+https://developers.openai.com/api/docs	4	summarized	notes/web/sol/source-6ae940f234d4c4d3.md	
+https://developers.openai.com/api/docs/guides/agents	4	summarized	notes/web/sol/source-a86f932d47108584.md	
+https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle		summarized	notes/web/sol/source-4258e3b994c238a4.md	
+https://developers.openai.com/api/docs/guides/agents-api/sessions/manage		summarized	notes/web/sol/source-fdc74d9b52268728.md	
+https://developers.openai.com/api/docs/guides/agents-api/tools/functions	4	summarized	notes/web/sol/source-e38c5b77073a0dbb.md	
+https://developers.openai.com/api/docs/guides/audio	4	summarized	notes/web/sol/source-6ae1805e43e6ca7b.md	
+https://developers.openai.com/api/docs/guides/conversation-state	4	summarized	notes/web/sol/source-18c811ff8c6b4b11.md	
+https://developers.openai.com/api/docs/guides/embeddings	4	summarized	notes/web/sol/source-61b10465fc6a55f4.md	
+https://developers.openai.com/api/docs/guides/file-inputs	4	summarized	notes/web/sol/source-cdd3b88683a3daeb.md	
+https://developers.openai.com/api/docs/guides/function-calling		summarized	notes/web/sol/source-90f2bf11e4fb71c8.md	
+https://developers.openai.com/api/docs/guides/images-vision	4	summarized	notes/web/sol/source-b6262fc276c832f7.md	
+https://developers.openai.com/api/docs/guides/keep-prefix-unchanged	4	summarized	notes/web/sol/source-d053981e184026ac.md	
+https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6-astra	4	summarized	notes/web/sol/source-0aa00f0c16d633a1.md	
+https://developers.openai.com/api/docs/guides/migrate-to-responses	4	summarized	notes/web/sol/source-e55c99509dfc89fc.md	
+https://developers.openai.com/api/docs/guides/model-optimization	4	summarized	notes/web/sol/source-bfbca7d9a55b04a0.md	
+https://developers.openai.com/api/docs/guides/prompt-caching	4	summarized	notes/web/sol/source-c86beef864f4e446.md	
+https://developers.openai.com/api/docs/guides/reasoning	4	summarized	notes/web/sol/source-ec400e9e55dcff2e.md	
+https://developers.openai.com/api/docs/guides/streaming-responses	4	summarized	notes/web/sol/source-b16a4864709236a2.md	
+https://developers.openai.com/api/docs/guides/supervised-fine-tuning	4	summarized	notes/web/sol/source-4efecd9021f6e722.md	
+https://developers.openai.com/api/docs/guides/text	4	summarized	notes/web/sol/source-f8536bb7406e1727.md	
+https://developers.openai.com/api/docs/guides/tools	4	summarized	notes/web/sol/source-e14884c7008ac819.md	
+https://developers.openai.com/api/docs/guides/tools-code-interpreter	4	summarized	notes/web/sol/source-735bbc55b7629565.md	
+https://developers.openai.com/api/docs/guides/tools-connectors-mcp		summarized	notes/web/sol/source-8f086a24d994e466.md	
+https://developers.openai.com/api/docs/guides/tools-tool-search	4	summarized	notes/web/sol/source-666b02e52f00adad.md	
+https://developers.openai.com/api/docs/guides/tools-web-search	4	summarized	notes/web/sol/source-796bc2909a195564.md	
+https://developers.openai.com/api/docs/guides/your-data	4	summarized	notes/web/sol/source-2aca780af5aa59ce.md	
+https://developers.openai.com/api/docs/mcp	4	summarized	notes/web/sol/source-4f1e9f071c6e63f5.md	
+https://developers.openai.com/api/docs/models	4	summarized	notes/web/sol/source-0e5ba6524c75ab00.md	
+https://developers.openai.com/api/reference/overview	4	summarized	notes/web/sol/source-e9461e64934401b6.md	
+https://developers.openai.com/api/reference/python/resources/responses	4	summarized	notes/web/sol/source-26d36b3111373e1e.md	
 https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count	3	summarized	notes/web/sol/source-bcafc4b5bcea1b0b.md	
+https://developers.openai.com/api/reference/resources/$shared	4	summarized	notes/web/sol/source-9d4d6bf579971509.md	
+https://developers.openai.com/api/reference/resources/chat		summarized	notes/web/sol/source-ef63818ccfcba9a0.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create	4	summarized	notes/web/sol/source-2113248b8b9823c1.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/delete	4	summarized	notes/web/sol/source-8e5ffa0de619e6f5.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/list	4	summarized	notes/web/sol/source-6aa8aa905af5198e.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/retrieve	4	summarized	notes/web/sol/source-fe97363eaaf95651.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/update	4	summarized	notes/web/sol/source-db348517ee95154c.md	
+https://developers.openai.com/api/reference/resources/chat/subresources/completions/subresources/messages/methods/list	4	summarized	notes/web/sol/source-d9e08c7980e587fb.md	
+https://developers.openai.com/api/reference/resources/completions		summarized	notes/web/sol/source-10fe8028e76ea501.md	
+https://developers.openai.com/api/reference/resources/completions/methods/create	4	summarized	notes/web/sol/source-ddee7e11b42eca30.md	
+https://developers.openai.com/api/reference/resources/embeddings		summarized	notes/web/sol/source-f28688a03c39d96c.md	
+https://developers.openai.com/api/reference/resources/embeddings/methods/create	4	summarized	notes/web/sol/source-99dba2e22ef9061c.md	
+https://developers.openai.com/api/reference/resources/models		summarized	notes/web/sol/source-b2f4f4765c11f856.md	
+https://developers.openai.com/api/reference/resources/models/methods/delete	4	summarized	notes/web/sol/source-bea92ac00868849c.md	
+https://developers.openai.com/api/reference/resources/models/methods/list	4	summarized	notes/web/sol/source-f9a3ddf07408f8c1.md	
+https://developers.openai.com/api/reference/resources/models/methods/retrieve	4	summarized	notes/web/sol/source-70929c85dbf87f00.md	
+https://developers.openai.com/cookbook/examples/fine_tuning_for_function_calling	4	summarized	notes/web/sol/source-b379bf1e0e9ac4ce.md	
 https://docs.cohere.com/v1/docs/command-a	3	summarized	notes/web/command-a.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md
 https://docs.cohere.com/v1/docs/tool-use	4	pending		https://docs.cohere.com/v1/docs/command-a
 https://docs.endpoints.anyscale.com/pricing	3	source unavailable		notes/papers/cachegen.md
-https://docs.github.com/en/actions/concepts/runners/self-hosted-runners		summarized	notes/web/sol/source-4cbb61e4b1a902d6.md	
+https://docs.github.com/en/actions/concepts/runners/self-hosted-runners	3	summarized	notes/web/sol/source-4cbb61e4b1a902d6.md	
 https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/add-runners	2	summarized	notes/web/sol/source-43de287e6a11d4dc.md	
-https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/configure-the-application		summarized	notes/web/sol/source-c612382c4a5aff56.md	
-https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access		summarized	notes/web/sol/source-92e8e48203928739.md	
-https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/monitor-and-troubleshoot		summarized	notes/web/sol/source-10e47bf0ffe8db65.md	
-https://docs.github.com/en/actions/reference/runners/self-hosted-runners		summarized	notes/web/sol/source-5d7161db0eb08626.md	
-https://docs.github.com/en/actions/reference/security/secure-use		summarized	notes/web/sol/source-215dc07e3642e79b.md	
-https://docs.github.com/en/enterprise-cloud@latest/actions/how-tos/manage-runners/self-hosted-runners/add-runners		summarized	notes/web/sol/source-55eab6ecbd0aeb79.md	
-https://docs.github.com/en/organizations/managing-organization-settings/disabling-or-limiting-github-actions-for-your-organization		summarized	notes/web/sol/source-52cd5ec56653b38d.md	
-https://docs.github.com/en/rest/actions/self-hosted-runners		summarized	notes/web/sol/source-8217448953a4d9a1.md	
+https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/configure-the-application	3	summarized	notes/web/sol/source-c612382c4a5aff56.md	
+https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/manage-access	3	summarized	notes/web/sol/source-92e8e48203928739.md	
+https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/monitor-and-troubleshoot	3	summarized	notes/web/sol/source-10e47bf0ffe8db65.md	
+https://docs.github.com/en/actions/reference/runners/self-hosted-runners	3	summarized	notes/web/sol/source-5d7161db0eb08626.md	
+https://docs.github.com/en/actions/reference/security/secure-use	3	summarized	notes/web/sol/source-215dc07e3642e79b.md	
+https://docs.github.com/en/enterprise-cloud@latest/actions/how-tos/manage-runners/self-hosted-runners/add-runners	3	summarized	notes/web/sol/source-55eab6ecbd0aeb79.md	
+https://docs.github.com/en/organizations/managing-organization-settings/disabling-or-limiting-github-actions-for-your-organization	3	summarized	notes/web/sol/source-52cd5ec56653b38d.md	
+https://docs.github.com/en/rest/actions/self-hosted-runners	3	summarized	notes/web/sol/source-8217448953a4d9a1.md	
 https://docs.langchain.com/	3	summarized	notes/web/sol/source-2ce72577cffa015a.md	
 https://docs.langchain.com/langsmith/agent-server	3	summarized	notes/web/sol/source-3237467a980657f5.md	
 https://docs.langchain.com/langsmith/engine	3	summarized	notes/web/sol/source-ae2a753794c1f761.md	
@@ -191,6 +274,7 @@ https://docs.langchain.com/oss/python/langchain/quickstart	3	summarized	notes/we
 https://docs.langchain.com/oss/python/langgraph/overview	3	summarized	notes/web/sol/source-399cf6369bd3204c.md	
 https://docs.langchain.com/use-these-docs	3	summarized	notes/web/sol/source-3831ba1a2b57527d.md	
 https://docs.lmcache.ai/	4	summarized	notes/web/lmcache-docs.md	https://github.com/LMCache/LMCache
+https://docs.mcpjam.com/		summarized	notes/web/sol/source-9d12296b3e5eba4b.md	
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	3	summarized	notes/web/sol/source-6f4e1e3029a27a15.md	
 https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	3	summarized	notes/web/sol/source-b74dc440fe15bfe3.md	
 https://docs.nvidia.com/cuda/cuda-programming-guide/index.html		summarized	notes/web/sol/source-d3bfa64db7cf3f24.md	
@@ -201,47 +285,73 @@ https://docs.nvidia.com/dynamo/dev/recipes/browse	3	summarized	notes/web/sol/sou
 https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	3	summarized	notes/web/sol/source-a2f2dbef2ae37117.md	
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	2	summarized	notes/web/inkling-dynamo.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/agent-runtime-architecture		summarized	notes/web/sol/source-7149fafac1aedf20.md	
 https://docs.openclaw.ai/channels	3	summarized	notes/web/sol/source-6569d3b4860a9428.md	
 https://docs.openclaw.ai/cli	3	summarized	notes/web/sol/source-1c94e041aa129be8.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/cli/agent	4	summarized	notes/web/sol/source-7fd0e2a6c7931f15.md	
+https://docs.openclaw.ai/cli/models	4	summarized	notes/web/sol/source-c76f184a7e27a261.md	
+https://docs.openclaw.ai/concepts/agent	4	summarized	notes/web/sol/source-820cc6f234c09010.md	
+https://docs.openclaw.ai/concepts/agent-loop	4	summarized	notes/web/sol/source-2b2ea893bc696ff4.md	
+https://docs.openclaw.ai/concepts/agent-runtimes	4	summarized	notes/web/sol/source-f742d2171c70545d.md	
+https://docs.openclaw.ai/concepts/agent-workspace		summarized	notes/web/sol/source-a2cc55f91f453934.md	
 https://docs.openclaw.ai/concepts/architecture	3	summarized	notes/web/sol/source-5b5d95decb12eedd.md	
 https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/concepts/session-controller		summarized	notes/web/sol/source-2371473eab8f3986.md	
 https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-agents	4	summarized	notes/web/sol/source-024ad0831f3fb04f.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	5	summarized	notes/web/sol/source-57a4f5253b5c6550.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/config-agents/models	4	summarized	notes/web/sol/source-6c8d1c8373b89768.md	
 https://docs.openclaw.ai/gateway/config-agents/sandbox	4	summarized	notes/web/sol/source-c26733d6d8158be5.md	
 https://docs.openclaw.ai/gateway/config-gateway	4	summarized	notes/web/sol/source-fd021eada97d6985.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	5	summarized	notes/web/sol/source-38e48706e031da4c.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/configuration-reference	4	summarized	notes/web/sol/source-72a9508ca90ab51d.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/doctor/config-migrations		summarized	notes/web/sol/source-dc21929356e40fcd.md	
 https://docs.openclaw.ai/gateway/openshell	4	summarized	notes/web/sol/source-38ce571e24111fbc.md	
+https://docs.openclaw.ai/gateway/protocol/operator-methods		summarized	notes/web/sol/source-b61b6c4baf0eb952.md	
 https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/secrets/runtime-model	5	summarized	notes/web/sol/source-cf72974c9483e072.md	
+https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress		summarized	notes/web/sol/source-bb76d16c68a5b2d1.md	
 https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5eec5af2980a4a.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/security/tool-permissions	4	summarized	notes/web/sol/source-a042b1b170b173c7.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/security/trust-model	4	summarized	notes/web/sol/source-113b0aba40266606.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/telemetry	3	summarized	notes/web/sol/source-b696ad79ed09b919.md	
 https://docs.openclaw.ai/help/faq	3	summarized	notes/web/sol/source-5b41c8e8fb4e00db.md	
+https://docs.openclaw.ai/help/testing		summarized	notes/web/sol/source-d2a5ca92e05cc607.md	
+https://docs.openclaw.ai/help/testing/suites		summarized	notes/web/sol/source-a5a54f8e8efc1808.md	
 https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/install/development-channels	3	summarized	notes/web/sol/source-7655cfde797a1541.md	
+https://docs.openclaw.ai/install/installer	4	summarized	notes/web/sol/source-546b2abf777b8962.md	
 https://docs.openclaw.ai/install/updating	3	summarized	notes/web/sol/source-e349b00d0a8e624e.md	
 https://docs.openclaw.ai/nodes	3	summarized	notes/web/sol/source-a9670aeff73813a5.md	
+https://docs.openclaw.ai/openclaw-agent-runtime		summarized	notes/web/sol/source-e11193093e84d800.md	
 https://docs.openclaw.ai/platforms	3	summarized	notes/web/sol/source-9eb6584637ccdec6.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/plugins/building-plugins	3	summarized	notes/web/sol/source-64fc592ba4cc4a64.md	
+https://docs.openclaw.ai/plugins/manifest/models	4	summarized	notes/web/sol/source-9af2931f0a281a1f.md	
+https://docs.openclaw.ai/plugins/sdk-agent-harness	4	summarized	notes/web/sol/source-42a8ab365a3bc70f.md	
+https://docs.openclaw.ai/plugins/sdk-agent-harness/attempt-runtime		summarized	notes/web/sol/source-e0daebf83f8fbd6a.md	
+https://docs.openclaw.ai/plugins/sdk-agent-harness/runtime-config		summarized	notes/web/sol/source-aec82cf8e34e87b2.md	
+https://docs.openclaw.ai/plugins/sdk-runtime	4	summarized	notes/web/sol/source-156ee1044a60f11b.md	
+https://docs.openclaw.ai/plugins/sdk-runtime/models		summarized	notes/web/sol/source-f613395898178f7f.md	
+https://docs.openclaw.ai/providers/openai/runtimes	4	summarized	notes/web/sol/source-e830f753b2a464db.md	
 https://docs.openclaw.ai/start/getting-started	3	summarized	notes/web/sol/source-35378b853faa8921.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/start/lore	3	summarized	notes/web/sol/source-2a6b735a7a2bdf11.md	
 https://docs.openclaw.ai/start/multiplayer	3	summarized	notes/web/sol/source-2e90764bba74c387.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/start/setup	3	summarized	notes/web/sol/source-fc9c2b37ae09ccc5.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/start/why-openclaw	3	summarized	notes/web/sol/source-eccfa9f3aecf3033.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/tools	3	summarized	notes/web/sol/source-9d5922c2ac060c5c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/tools/multi-agent-sandbox-tools	4	summarized	notes/web/sol/source-4a6157d84e695e90.md	
 https://docs.openclaw.ai/tools/skills	3	summarized	notes/web/sol/source-7b31737420ddc694.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/tools/slash-commands	3	summarized	notes/web/sol/source-f4da0defa401e7f6.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/web/control-ui	3	summarized	notes/web/sol/source-843f34d68c365501.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/web/tui	3	summarized	notes/web/sol/source-d0e8bd20ee421ec7.md	notes/web/depth-first-path.md
 https://docs.openvino.ai/2026/index.html		summarized	notes/web/sol/source-60802c7bdfe4809b.md	
 https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	3	summarized	notes/web/sol/source-3b068d0fe938e17f.md	
+https://docs.python.org/3/library/re.html	4	summarized	notes/web/sol/source-02d619bbec9f28cb.md	
 https://docs.python.org/3/whatsnew/2.5.html	3	summarized	notes/web/sol/source-7eac001d88959465.md	
+https://docs.rs/regex/latest/regex	4	summarized	notes/web/sol/source-e735e420f2bc1850.md	
 https://docs.runpod.io/get-started/agent-skills	3	summarized	notes/web/sol/source-1a0ca8e5e5083fce.md	
 https://docs.runpod.io/storage/network-volumes	3	summarized	notes/web/sol/source-66475bd1e661e74d.md	
 https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	2	summarized	notes/web/inkling-sglang.md	https://thinkingmachines.ai/model-card/inkling-2-mini
@@ -252,10 +362,10 @@ https://docs.skyrl.ai/docs/models/inkling2	2	summarized	notes/web/inkling-skyrl.
 https://docs.skyrl.ai/docs/models/kimi	3	summarized	notes/web/sol/source-45eaa99e057036ca.md	
 https://docs.typesafe.ai/api/system-one		summarized	notes/web/sol/source-c8fbb6305f04c2a2.md	
 https://docs.vllm.ai/	4	pending		https://github.com/vllm-project/vllm
-https://docs.vllm.ai/en/latest	5	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
-https://docs.vllm.ai/en/latest/design/prefix_caching	6	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
+https://docs.vllm.ai/en/latest	4	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
+https://docs.vllm.ai/en/latest/design/prefix_caching	5	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
 https://docs.vllm.ai/en/latest/getting_started/installation/gpu		summarized	notes/web/sol/source-54d542b0c28eb6aa.md	
-https://docs.z.ai/guides/capabilities/thinking-mode	3	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
+https://docs.z.ai/guides/capabilities/thinking-mode	2	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
 https://duo.com/blog		summarized	notes/web/sol/source-71faba6319121b78.md	
 https://dwheeler.com/flawfinder	3	summarized	notes/web/sol/source-d9eef7f29c012bb0.md	
 https://emscripten.org/	3	summarized	notes/web/sol/source-befb7d706fb2776b.md	
@@ -330,6 +440,7 @@ https://en.wikipedia.org/wiki/Classical_Armenian	3	summarized	notes/web/sol/sour
 https://en.wikipedia.org/wiki/Code_point	3	summarized	notes/web/sol/source-a55eedfdf760b4ac.md	
 https://en.wikipedia.org/wiki/Component_Object_Model	3	summarized	notes/web/sol/source-ef6de6374ed24a0d.md	
 https://en.wikipedia.org/wiki/Constructed_language	3	summarized	notes/web/sol/source-9521d313afe0ade3.md	
+https://en.wikipedia.org/wiki/Context-free_grammar	4	summarized	notes/web/sol/source-d6ea8a5d6bc8eaaa.md	
 https://en.wikipedia.org/wiki/Coordinated_Universal_Time	3	summarized	notes/web/sol/source-026e24187e5aa514.md	
 https://en.wikipedia.org/wiki/Cornish_language	3	summarized	notes/web/sol/source-9dc24e5ddcd90e69.md	
 https://en.wikipedia.org/wiki/Corsican_language	3	summarized	notes/web/sol/source-7806465fd6406142.md	
@@ -516,6 +627,7 @@ https://en.wikipedia.org/wiki/Portuguese_language	3	summarized	notes/web/sol/sou
 https://en.wikipedia.org/wiki/PostgreSQL	3	summarized	notes/web/sol/source-5139cd4c3a250153.md	
 https://en.wikipedia.org/wiki/Prentice_Hall	3	summarized	notes/web/sol/source-2b623c56ce9f1c91.md	
 https://en.wikipedia.org/wiki/Primary_key	3	summarized	notes/web/sol/source-bcef7ba697e69d7c.md	
+https://en.wikipedia.org/wiki/Principle_of_least_astonishment	4	summarized	notes/web/sol/source-a21de15f1cc68b9a.md	
 https://en.wikipedia.org/wiki/Privacy	3	summarized	notes/web/sol/source-f9427270049b24b3.md	
 https://en.wikipedia.org/wiki/Probability	3	summarized	notes/web/sol/source-3982a7b17f7be20d.md	
 https://en.wikipedia.org/wiki/Punjabi_language	3	summarized	notes/web/sol/source-7b603de8a53c163d.md	
@@ -608,6 +720,7 @@ https://en.wikipedia.org/wiki/ZDNet	3	summarized	notes/web/sol/source-a63e83835d
 https://en.wikipedia.org/wiki/Zhuang_language	3	summarized	notes/web/sol/source-7492f2091f2c8b2d.md	
 https://en.wikipedia.org/wiki/Zulu_language	3	summarized	notes/web/sol/source-1d8a525ad4b015ed.md	
 https://en.wikiversity.org/wiki/ISO_639-1_language_matrix	4	summarized	notes/web/sol/source-f4ce0e40575adbac.md	
+https://encoding.spec.whatwg.org/	4	summarized	notes/web/sol/source-abb30eea4a7779d8.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/meta-roce.md	notes/papers/lmcache.md
 https://eo.wikipedia.org/wiki/Listo_de_kodoj_de_ISO_639-1	3	summarized	notes/web/sol/source-0affa31aea732f80.md	
 https://eprints.gla.ac.uk/3442/1/zazzopardi_perplexity.pdf		summarized	notes/expanded/W1975570633.md	
@@ -643,6 +756,7 @@ https://eriskii.net/things?filter=research	2	summarized	notes/web/sol/source-fbb
 https://es.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	3	summarized	notes/web/sol/source-6b1d528797431764.md	
 https://escholarship.org/uc/item/1bm0k1w0	3	pending		notes/papers/mooncake.md
 https://et.wikipedia.org/wiki/Universaalne_unikaalne_identifikaator	3	summarized	notes/web/sol/source-c510e0c2d9c8e480.md	
+https://everything.curl.dev/	4	summarized	notes/web/sol/source-fa205fd36e295ae3.md	
 https://explodingtopics.com/blog/list-of-llms	3	summarized	notes/web/sol/source-8b243deddae5a1da.md	notes/papers/lmcache.md
 https://fa.wikipedia.org/wiki/%D8%B4%D9%86%D8%A7%D8%B3%D9%87_%D9%85%D9%86%D8%AD%D8%B5%D8%B1%D8%A8%D9%87%E2%80%8C%D9%81%D8%B1%D8%AF_%D8%AC%D9%87%D8%A7%D9%86%DB%8C	3	summarized	notes/web/sol/source-996d6b8c2cdcaa87.md	
 https://fa.wikipedia.org/wiki/%D9%81%D9%87%D8%B1%D8%B3%D8%AA_%DA%A9%D8%AF%D9%87%D8%A7%DB%8C_%D8%A7%DB%8C%D8%B2%D9%88_%DB%B1%E2%80%93%DB%B6%DB%B3%DB%B9	3	summarized	notes/web/sol/source-a8e6bd3f58c28ca1.md	
@@ -652,10 +766,13 @@ https://fedoraproject.org/atomic-desktops	3	summarized	notes/web/sol/source-6efb
 https://fedoraproject.org/atomic-desktops/kinoite	3	summarized	notes/web/sol/source-aae063983bb1fd12.md	
 https://fedoraproject.org/atomic-desktops/silverblue	3	summarized	notes/web/sol/source-99a81d85846904fa.md	
 https://fedoraproject.org/workstation	3	summarized	notes/web/sol/source-34c15d507288ebf8.md	
+https://fetch.spec.whatwg.org/	4	summarized	notes/web/sol/source-4232cb73fabc29cd.md	
+https://fever.ai/dataset/fever.html	4	summarized	notes/web/sol/source-5a631adb18988a1a.md	
 https://fi.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-1418056834f564ff.md	
 https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	3	summarized	notes/web/sol/source-1f2c56034001d86f.md	notes/papers/lmcache.md
 https://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1	3	summarized	notes/web/sol/source-27f68642c16755e6.md	
 https://fr.wikipedia.org/wiki/Universally_unique_identifier	3	summarized	notes/web/sol/source-e63f82b01b8d5c36.md	
+https://ftp.gnu.org/gnu/bash	4	summarized	notes/web/sol/source-8d811ba752da9f54.md	
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	3	summarized	notes/web/sol/source-886083b5819d7c86.md	
 https://gemini.google.com/	2	pending		https://bard.google.com/ | notes/papers/epic.md
 https://gemini.google/overview/deep-research	3	summarized	notes/web/sol/source-7e932ef884e7ab63.md	notes/papers/tokencake.md
@@ -682,6 +799,7 @@ https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc714078
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	3	summarized	notes/web/sol/source-372697fb6a9bfcf5.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md
 https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	1	summarized	notes/github/inkling-ikv.md	
 https://github.com/Eriskii/vectorInstruct-pub	3	summarized	notes/web/sol/source-83c4cd9b3b6fd913.md	
+https://github.com/FlagOpen/FlagEmbedding/tree/master	4	summarized	notes/web/sol/source-9536903db82e24ea.md	
 https://github.com/HO-COOH	3	summarized	notes/web/sol/source-201fb1be056f68af.md	
 https://github.com/InternLM/lmdeploy	3	summarized	notes/web/lmdeploy.md	notes/papers/cachedattention.md
 https://github.com/JosephDemarest	3	summarized	notes/web/sol/source-807abae404b76282.md	
@@ -699,6 +817,7 @@ https://github.com/NVIDIA/TensorRT-LLM	3	summarized	notes/web/tensorrt-llm.md	no
 https://github.com/NVIDIA/kvpress	3	summarized	notes/web/kvpress.md	notes/papers/lmcache.md
 https://github.com/NVIDIA/nvidia-container-toolkit	3	summarized	notes/web/sol/source-694800b4b8279185.md	
 https://github.com/Prince-Mendiratta	3	summarized	notes/web/sol/source-15fbb352b2af3786.md	
+https://github.com/SWE-agent/mini-swe-agent	4	summarized	notes/web/sol/source-c60d0694dd282987.md	
 https://github.com/Significant-Gravitas/Auto-GPT	3	summarized	notes/web/autogpt.md	notes/papers/cachegen.md
 https://github.com/Significant-Gravitas/AutoGPT	3	summarized	notes/web/sol/source-7fc08de27bce1b0c.md	https://github.com/Significant-Gravitas/Auto-GPT
 https://github.com/StefanTerdell/zod-to-json-schema	3	summarized	notes/web/sol/source-ad4c39e2fc166e8d.md	
@@ -722,12 +841,15 @@ https://github.com/avionicharshit-byte	3	summarized	notes/web/sol/source-718a7c5
 https://github.com/aws/mit-0	3	summarized	notes/web/sol/source-4b2a35685c45f4e0.md	
 https://github.com/berkus	3	summarized	notes/web/sol/source-ce087cec43e8e0f2.md	
 https://github.com/bytedance/InfiniStore	3	summarized	notes/web/infinistore.md	notes/papers/lmcache.md
+https://github.com/bytedance/SandboxFusion?tab=readme-ov-file	4	summarized	notes/web/sol/source-d3b039a9b5441135.md	
 https://github.com/carlsmedstad	3	summarized	notes/web/sol/source-42e9d40afa99de2a.md	
+https://github.com/catchorg/Catch2	4	summarized	notes/web/sol/source-7ed1b98f5f1bc9da.md	
 https://github.com/codeclown	3	summarized	notes/web/sol/source-1e2c2d6d80581cf4.md	
 https://github.com/commit-msuyog	3	summarized	notes/web/sol/source-62ab2dfdb52259f8.md	
 https://github.com/cortex-command-community/Cortex-Command-Community-Project	3	summarized	notes/web/sol/source-a87597223fd48347.md	
 https://github.com/coryan	3	summarized	notes/web/sol/source-958fcdbaf8df9906.md	
 https://github.com/cpplint/cpplint	3	summarized	notes/web/sol/source-7cf153dbebd1d44c.md	
+https://github.com/curl/curl	4	summarized	notes/web/sol/source-f3f3bc08c4c4a250.md	
 https://github.com/daniel-falk	3	summarized	notes/web/sol/source-15aafbb48173ca8a.md	
 https://github.com/darkdi	3	summarized	notes/web/sol/source-b500b7042df45b2b.md	
 https://github.com/deepseek-ai/3FS	3	summarized	notes/web/three-fs.md	notes/papers/lmcache.md
@@ -768,12 +890,15 @@ https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/CUDA-FEDORA.md	3	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENCL.md	3	summarized	notes/web/sol/source-1f9dba31c6abb514.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md	3	summarized	notes/web/sol/source-92d5ed5e42ed57df.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/SYCL.md	3	summarized	notes/web/sol/source-cda18478f754c82c.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/ZenDNN.md	3	summarized	notes/web/sol/source-5f5255cdcd28dd30.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md	3	summarized	notes/web/sol/source-772a9e429ba982ab.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build-s390x.md	3	summarized	notes/web/sol/source-264255649a899d9b.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	2	summarized	notes/web/sol/source-09d6375b7c00dfa8.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md	2	summarized	notes/web/sol/source-e00d77c2efd110d7.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	2	summarized	notes/web/sol/source-a7b751ec6a353ee5.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	2	summarized	notes/web/sol/source-276498eddcfc0f38.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md	3	summarized	notes/web/sol/source-01c5f557dfdfbe4f.md	
+https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md	3	summarized	notes/web/sol/source-e7fd4105f3105846.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	2	summarized	notes/web/llama-cpp-models.md	https://github.com/ggml-org/llama.cpp
 https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md	2	summarized	notes/web/sol/source-e2a754b4a04c7636.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md	3	summarized	notes/web/sol/source-871ba2221953ed59.md	
@@ -782,14 +907,18 @@ https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md	2	summarized	notes
 https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	2	summarized	notes/web/sol/source-2bdcbb0784021823.md	
 https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	2	summarized	notes/web/sol/source-79b61bb6b5242a48.md	
 https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	2	summarized	notes/web/sol/source-972a5e3857aec86a.md	
+https://github.com/ggml-org/llama.cpp/blob/master/models/templates/README.md	4	summarized	notes/web/sol/source-d7ccce8db651e514.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	2	summarized	notes/web/sol/source-573e697b3778a0d8.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	2	summarized	notes/web/sol/source-40b4e19ae94e74e4.md	
+https://github.com/ggml-org/llama.cpp/blob/master/tools/mtmd/README.md	4	summarized	notes/web/sol/source-5855a0d48a858849.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md	3	summarized	notes/web/sol/source-c5550ab06d06f36f.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README-dev.md	3	summarized	notes/web/sol/source-45052fa6d79b3bb7.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	2	summarized	notes/web/sol/source-bc5113a3aad94858.md	
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/tests/README.md	4	summarized	notes/web/sol/source-c88b85777d87ff78.md	
 https://github.com/ggml-org/llama.cpp/blob/master/tools/tts/README.md	3	summarized	notes/web/sol/source-e4bab3b53f6ac5a5.md	
 https://github.com/ggml-org/llama.cpp/tree/master/ci	1	summarized	notes/web/sol/source-c3d65dc2ffae8051.md	
 https://github.com/ggml-org/llama.cpp/tree/master/tools/cli	1	summarized	notes/web/sol/source-fad11cbe10d7d5ef.md	
+https://github.com/ggml-org/llama.cpp/tree/master/tools/completion	1	summarized	notes/web/sol/source-b3e7b52c4bd98e54.md	
 https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench	1	summarized	notes/web/sol/source-bd865c2f593ea154.md	
 https://github.com/ggml-org/llama.cpp/tree/master/tools/perplexity	1	summarized	notes/web/sol/source-5cc30fd1c1e6b581.md	
 https://github.com/ggml-org/llama.cpp/tree/master/tools/server	1	summarized	notes/web/sol/source-a354f4f157e240d1.md	
@@ -803,6 +932,7 @@ https://github.com/google/oss-fuzz	3	summarized	notes/web/sol/source-6cd8641c27e
 https://github.com/gracicot	3	summarized	notes/web/sol/source-b26d262f9f841b00.md	
 https://github.com/grafail	3	summarized	notes/web/sol/source-30cf9d82a405fc4f.md	
 https://github.com/guidance-ai/guidance	3	summarized	notes/web/guidance.md	notes/papers/prompt-cache.md | notes/papers/sglang.md
+https://github.com/guidance-ai/llguidance/blob/main/docs/syntax.md	4	summarized	notes/web/sol/source-88ea4362c7d6bf2f.md	
 https://github.com/hariomphulre	3	summarized	notes/web/sol/source-57edbecc0e5259dc.md	
 https://github.com/henryiii	3	summarized	notes/web/sol/source-bf258ca8e0937929.md	
 https://github.com/hexgrad/misaki	3	summarized	notes/web/sol/source-4e715c3f16486f85.md	
@@ -813,9 +943,10 @@ https://github.com/ibireme/yyjson	3	summarized	notes/web/sol/source-16dd6563445e
 https://github.com/imartinez/privateGPT	3	summarized	notes/web/private-gpt.md	notes/papers/cachegen.md
 https://github.com/jef	3	summarized	notes/web/sol/source-e8291423f84ee2b3.md	
 https://github.com/joycebrum	3	summarized	notes/web/sol/source-c51ac59760f40705.md	
+https://github.com/jqlang	4	summarized	notes/web/sol/source-f0181c42a0577ae0.md	
 https://github.com/jseward	3	summarized	notes/web/sol/source-e202d52b67dfbddf.md	
-https://github.com/json-schema-org	4	summarized	notes/web/sol/source-eb7daeb2551a87e9.md	
-https://github.com/json-schema-org/json-schema-spec	4	summarized	notes/web/sol/source-7650500c2b897053.md	
+https://github.com/json-schema-org	3	summarized	notes/web/sol/source-eb7daeb2551a87e9.md	
+https://github.com/json-schema-org/json-schema-spec	3	summarized	notes/web/sol/source-7650500c2b897053.md	
 https://github.com/jupjohn	3	summarized	notes/web/sol/source-ae5fab66e9c6b387.md	
 https://github.com/kaidokert	3	summarized	notes/web/sol/source-76e549164c8caa5a.md	
 https://github.com/kevinlul	3	summarized	notes/web/sol/source-0224ef5d9082c327.md	
@@ -853,7 +984,15 @@ https://github.com/nst/JSONTestSuite	3	summarized	notes/web/sol/source-bd854b446
 https://github.com/ollama/ollama-js	3	summarized	notes/web/sol/source-ea497d3583a7fd24.md	
 https://github.com/ollama/ollama-python	3	summarized	notes/web/sol/source-9571133bf055c437.md	
 https://github.com/onqtam	3	summarized	notes/web/sol/source-5f25634f1ed8c851.md	
+https://github.com/openai/openai-dotnet	4	summarized	notes/web/sol/source-86b185ffa4dcb32a.md	
+https://github.com/openai/openai-go	4	summarized	notes/web/sol/source-a670c4b9f36b0607.md	
+https://github.com/openai/openai-java	4	summarized	notes/web/sol/source-1f59889a964cea1a.md	
+https://github.com/openai/openai-node	4	summarized	notes/web/sol/source-d25c0c95eb60186a.md	
 https://github.com/openai/openai-openapi	3	summarized	notes/web/sol/source-7cf20cf97a42e8f6.md	
+https://github.com/openai/openai-openapi/blob/main/CONTRIBUTING.md	4	summarized	notes/web/sol/source-e85cd7fcb368948a.md	
+https://github.com/openai/openai-openapi/blob/main/SECURITY.md	4	summarized	notes/web/sol/source-43606d0363023873.md	
+https://github.com/openai/openai-python	4	summarized	notes/web/sol/source-7870f4db5f1e1f1d.md	
+https://github.com/openai/openai-ruby	4	summarized	notes/web/sol/source-2615740167a47d16.md	
 https://github.com/openclaw/openclaw	2	summarized	notes/web/openclaw.md	notes/papers/tokendance.md | notes/web/depth-first-path.md
 https://github.com/openclaw/openclaw/blob/main/CONTRIBUTING.md	3	summarized	notes/web/sol/source-14615e2cb888832d.md	
 https://github.com/openclaw/openclaw/blob/main/SECURITY.md	3	summarized	notes/web/sol/source-0655e00fbb07e2ae.md	
@@ -877,19 +1016,39 @@ https://github.com/thevilledev	3	summarized	notes/web/sol/source-34cee564e28ae9d
 https://github.com/thinking-machines-lab/tinker-cookbook	2	summarized	notes/web/tinker-cookbook.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/eval/README.md	3	summarized	notes/web/sol/source-f6218573536b17d7.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/README.md	3	summarized	notes/web/sol/source-bb5046e3d3407c2e.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/chat_sl/results/sft_sweep.md	4	summarized	notes/web/sol/source-6da3836e54ea12f2.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tutorials/README.md	3	summarized	notes/web/sol/source-7aa3559ae105d76a.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/eval	2	summarized	notes/web/sol/source-535a5f8e12d48e5f.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes	2	summarized	notes/web/sol/source-a30a9121a043987e.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/audio	2	summarized	notes/web/sol/source-5d359aadeaa24a77.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/audio/asr	2	summarized	notes/web/sol/source-84cab1fe496a94ab.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/audio/emotion	2	summarized	notes/web/sol/source-9f161aae8aaed391.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/audio/medical_asr	2	summarized	notes/web/sol/source-48df39c4e3942217.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/chat_sl	2	summarized	notes/web/sol/source-9f5ae920c5711aae.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/code_rl	2	summarized	notes/web/sol/source-2479ab768bf2e2bf.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/decisions	2	summarized	notes/web/sol/source-64e147c961ec5bdc.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/distillation	2	summarized	notes/web/sol/source-0cb1ba0f9b670ebd.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/forecasting	2	summarized	notes/web/sol/source-db210e91f8afd472.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/harbor_rl	2	summarized	notes/web/sol/source-38a123da1238d0f4.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/math_rl	2	summarized	notes/web/sol/source-f800298b92793597.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/multiplayer_rl	2	summarized	notes/web/sol/source-cccad743abae188f.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/multiplayer_rl/guess_number	2	summarized	notes/web/sol/source-20cecc5656dbdeaa.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/multiplayer_rl/text_arena	2	summarized	notes/web/sol/source-d7c54080e4ca7c37.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/multiplayer_rl/twenty_questions	2	summarized	notes/web/sol/source-492fbb42dbe2bb23.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/preference	2	summarized	notes/web/sol/source-eb4516307cf42aad.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/preference/dpo	2	summarized	notes/web/sol/source-4e52be7847de472b.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/preference/rlhf	2	summarized	notes/web/sol/source-4a89e44242757637.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/preference/shorter	2	summarized	notes/web/sol/source-e12478ade189b349.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/prompt_distillation	2	summarized	notes/web/sol/source-9c4679121609ca10.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/rl_numerics_check	2	summarized	notes/web/sol/source-3b809a7f2e216606.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/rubric	2	summarized	notes/web/sol/source-d660e23d0f5333bc.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/sdft	2	summarized	notes/web/sol/source-9de3a62e9256b614.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/search_tool	2	summarized	notes/web/sol/source-bcd826dd36409632.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/true_thinking_score	2	summarized	notes/web/sol/source-6efb55bec518f8bb.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/verifiers_rl	2	summarized	notes/web/sol/source-b50f3fc1a15eb9bb.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/vlm_classifier	2	summarized	notes/web/sol/source-6f65a5f201469e32.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/renderers	2	summarized	notes/web/sol/source-f7e72ad6f8569cfe.md	
+https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/scripts/inkling	2	summarized	notes/web/sol/source-1801d2de5c80b70b.md	
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tutorials	2	summarized	notes/web/sol/source-7638c6a55cfd5437.md	
 https://github.com/tiangolo/fastapi	3	summarized	notes/web/fastapi.md	notes/papers/pagedattention.md
 https://github.com/tsnl	3	summarized	notes/web/sol/source-5ca3b57a358f9dc9.md	
@@ -925,16 +1084,40 @@ https://goodreads.com/book/show/81992.Singularity_Sky__Eschaton___1_	3	summarize
 https://hal.science/hal-01120553v1	3	summarized	notes/web/sol/source-35c6656f93129719.md	
 https://hazyresearch.stanford.edu/	3	summarized	notes/web/sol/source-47c00c7aa1f10f21.md	
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	3	summarized	notes/web/sol/source-09bd9ce975aad7fc.md	
+https://help.openai.com/en		summarized	notes/web/sol/source-1ae0d862b26b6618.md	
+https://help.openai.com/en/articles/6614161-how-can-i-contact-support	4	summarized	notes/web/sol/source-6b9fc0521dea03d3.md	
 https://hr.wikipedia.org/wiki/Popis_ISO_639_oznaka_jezika	3	summarized	notes/web/sol/source-959fd388a4056d18.md	
+https://html.spec.whatwg.org/multipage/comms.html	4	summarized	notes/web/sol/source-6fc628156582de8f.md	
+https://html.spec.whatwg.org/multipage/dom.html	4	summarized	notes/web/sol/source-7f1c36da64d809e4.md	
+https://html.spec.whatwg.org/multipage/iana.html	4	summarized	notes/web/sol/source-240880a622afa06e.md	
+https://html.spec.whatwg.org/multipage/iframe-embed-object.html	4	summarized	notes/web/sol/source-28dcd3743a73b7b9.md	
+https://html.spec.whatwg.org/multipage/indices.html	4	summarized	notes/web/sol/source-5c675c630c0a8ae6.md	
+https://html.spec.whatwg.org/multipage/infrastructure.html	4	summarized	notes/web/sol/source-e53a2a34c0681f1f.md	
+https://html.spec.whatwg.org/multipage/nav-history-apis.html	4	summarized	notes/web/sol/source-41179b4efaa2c572.md	
+https://html.spec.whatwg.org/multipage/references.html	4	summarized	notes/web/sol/source-4c192f272ae21119.md	
 https://html.spec.whatwg.org/multipage/server-sent-events.html	3	summarized	notes/web/sol/source-f47a21cc6a1ce83e.md	
+https://html.spec.whatwg.org/multipage/urls-and-fetching.html	4	summarized	notes/web/sol/source-ea38635fc96fceea.md	
+https://html.spec.whatwg.org/multipage/webappapis.html	4	summarized	notes/web/sol/source-f56c5552057ff7d7.md	
+https://html.spec.whatwg.org/multipage/workers.html	4	summarized	notes/web/sol/source-b77d59af7b577d60.md	
+https://httpwg.org/specs/rfc7231.html	4	summarized	notes/web/sol/source-e11d04baef61cd35.md	
 https://hu.wikipedia.org/wiki/ISO_639-1_nyelvk%C3%B3dok_list%C3%A1ja	3	summarized	notes/web/sol/source-56e9fce815173f11.md	
 https://hub.docker.com/r/intel/oneapi-basekit	3	summarized	notes/web/sol/source-70fb831d2f036b03.md	
 https://huggingface.co/	3	summarized	notes/web/sol/source-453cb49f45b2d3e3.md	
 https://huggingface.co/01-ai/Yi-34B-200K	3	summarized	notes/web/yi-34b-200k.md	notes/papers/sarathi-serve.md
+https://huggingface.co/BAAI	4	summarized	notes/web/sol/source-1590cfc862139530.md	
+https://huggingface.co/BAAI/bge-m3	4	summarized	notes/web/sol/source-2eda4773a3cebbc6.md	
+https://huggingface.co/BAAI/bge-reranker-base	4	summarized	notes/web/sol/source-762fb7db131614a5.md	
+https://huggingface.co/BAAI/bge-reranker-large	4	summarized	notes/web/sol/source-1d71e909633138ce.md	
+https://huggingface.co/BAAI/bge-reranker-v2-gemma	4	summarized	notes/web/sol/source-c7b5400404b9e4d2.md	
 https://huggingface.co/BAAI/bge-reranker-v2-m3	3	summarized	notes/web/sol/source-3891d3dadfc5a4a4.md	
+https://huggingface.co/BAAI/bge-reranker-v2-m3/discussions	4	summarized	notes/web/sol/source-ba894ef34c53ea02.md	
+https://huggingface.co/BAAI/bge-reranker-v2-m3/tree/main	4	summarized	notes/web/sol/source-4069882242daf1ce.md	
+https://huggingface.co/BAAI/bge-reranker-v2-minicpm-layerwise	4	summarized	notes/web/sol/source-9271243c1f8001ce.md	
 https://huggingface.co/ChanSora	3	summarized	notes/web/sol/source-267f9bcdd8b32da1.md	
 https://huggingface.co/ChuGyouk	3	summarized	notes/web/sol/source-ebc788209f5aad7b.md	
 https://huggingface.co/Doctor-Chad-PhD	3	summarized	notes/web/sol/source-ccc3029f2ca2ebff.md	
+https://huggingface.co/FacebookAI/xlm-roberta-base		summarized	notes/web/sol/source-672c72e083affdfa.md	
+https://huggingface.co/FacebookAI/xlm-roberta-large	4	summarized	notes/web/sol/source-9eb73ef2a8bc317b.md	
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	4	summarized	notes/web/smollm3-checkpoint.md	https://huggingface.co/docs/transformers/model_doc/smollm3
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	5	summarized	notes/web/smollm3-config.md	https://huggingface.co/HuggingFaceTB/SmolLM3-3B
 https://huggingface.co/Junebugg	3	summarized	notes/web/sol/source-25d88017c1934e77.md	
@@ -942,6 +1125,8 @@ https://huggingface.co/Michifumi	3	summarized	notes/web/sol/source-d085c7d3db946
 https://huggingface.co/MiniMaxAI/MiniMax-Music3	3	summarized	notes/web/sol/source-7f4a080681f7ab2f.md	
 https://huggingface.co/Mr-DS-ML-85	3	summarized	notes/web/sol/source-5bb09031f46658d8.md	
 https://huggingface.co/NousResearch/Nous-Hermes-13b	3	summarized	notes/web/sol/source-689d728e69d20fe4.md	
+https://huggingface.co/Qwen/Qwen3-8B	4	summarized	notes/web/sol/source-3527d355ea6aed6c.md	
+https://huggingface.co/Qwen/Qwen3.5-35B-A3B	4	summarized	notes/web/sol/source-e1dfb292d55fb73a.md	
 https://huggingface.co/ResembleAI/chatterbox	3	summarized	notes/web/sol/source-38af13def4ce790c.md	
 https://huggingface.co/ResembleAI/chatterbox-turbo	3	summarized	notes/web/sol/source-c4fdb3af71ae18b3.md	
 https://huggingface.co/Vinzou	3	summarized	notes/web/sol/source-8a3a82d4a4ab7aca.md	
@@ -960,6 +1145,8 @@ https://huggingface.co/blog/introduction-to-ggml	3	summarized	notes/web/sol/sour
 https://huggingface.co/burtenshaw	3	summarized	notes/web/sol/source-f775c663723ede80.md	
 https://huggingface.co/cerebras	3	summarized	notes/web/sol/source-efee6477a6ece351.md	
 https://huggingface.co/clem	3	summarized	notes/web/sol/source-c0d4125c36ecf44c.md	
+https://huggingface.co/collections/BAAI/bge	4	summarized	notes/web/sol/source-586e6d157515875d.md	
+https://huggingface.co/collections/ggml-org/multimodal-ggufs		summarized	notes/web/sol/source-2cf444ae444166b9.md	
 https://huggingface.co/collections/thinkingmachines/inkling-2	3	summarized	notes/web/sol/source-fc3f7dd45ee2367d.md	
 https://huggingface.co/cpoisson	3	summarized	notes/web/sol/source-53a8a6f037b4df68.md	
 https://huggingface.co/danbev	3	summarized	notes/web/sol/source-569f6e90ff78d525.md	
@@ -980,17 +1167,22 @@ https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified	3	summarized	notes/
 https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=swe_bench_%25_resolved	3	summarized	notes/web/sol/source-6922f12d57fdcb33.md	
 https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro	3	summarized	notes/web/sol/source-3d470119de374d4d.md	
 https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=SWE_Bench_Pro_hard	3	summarized	notes/web/sol/source-ba92614a7e9d0810.md	
+https://huggingface.co/datasets/Shitao/bge-m3-data	4	summarized	notes/web/sol/source-2895664ac096599c.md	
 https://huggingface.co/datasets/allenai/tulu-3-sft-mixture	3	summarized	notes/web/sol/source-94d9bb9dd7bbdab8.md	
 https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	3	summarized	notes/web/sharegpt-vicuna.md	notes/papers/autellix.md | notes/papers/tokencake.md
 https://huggingface.co/datasets/datacurve/deep-swe	3	summarized	notes/web/sol/source-7f9ff0a4f06f3ead.md	
 https://huggingface.co/datasets/datacurve/deep-swe?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=deep_swe	3	summarized	notes/web/sol/source-aff5e23d800153d1.md	
+https://huggingface.co/datasets/google/IFEval	4	summarized	notes/web/sol/source-b887eddbe2f718d5.md	
 https://huggingface.co/datasets/harborframework/terminal-bench	3	summarized	notes/web/sol/source-c673b180959106bd.md	
 https://huggingface.co/datasets/harborframework/terminal-bench-2.1	3	summarized	notes/web/sol/source-668451e4276e289d.md	
 https://huggingface.co/datasets/harborframework/terminal-bench-2.1?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=terminalbench_2_1	3	summarized	notes/web/sol/source-94169f1612ce4d7f.md	
 https://huggingface.co/datasets/harborframework/terminal-bench?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=terminalbench_4	3	summarized	notes/web/sol/source-1ddd335cf888fac0.md	
+https://huggingface.co/datasets/open-thoughts/OpenThoughts3-1.2M	4	summarized	notes/web/sol/source-eb4162412eade5cd.md	
 https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	3	summarized	notes/web/sharegpt-raw.md	notes/papers/cachedattention.md
 https://huggingface.co/datasets/project-numina/aimo-validation-aime		summarized	notes/web/sol/source-492f96df7032dc30.md	
+https://huggingface.co/datasets/tianyi-thinks/2018-wiki-index/blob/main/chroma_db.tar.xz	4	summarized	notes/web/sol/source-9ac4db7dafe2f48d.md	
 https://huggingface.co/datasets/ylecun/mnist	3	summarized	notes/web/sol/source-c45f46bcc9ff2a9a.md	
+https://huggingface.co/datasets/zwhe99/DeepMath-103K	4	summarized	notes/web/sol/source-64528371337c0db4.md	
 https://huggingface.co/datasets?format=format%3Ajson	3	summarized	notes/web/sol/source-32788508280c3165.md	
 https://huggingface.co/datasets?library=library%3Adatasets	3	summarized	notes/web/sol/source-3d34c855dd07ad1c.md	
 https://huggingface.co/datasets?library=library%3Apandas	3	summarized	notes/web/sol/source-6120f6e031a5afd9.md	
@@ -1020,6 +1212,7 @@ https://huggingface.co/fishaudio/drama-3	3	summarized	notes/web/sol/source-6ee45
 https://huggingface.co/fishaudio/s2-pro	3	summarized	notes/web/sol/source-cf09e22bdfaea64e.md	
 https://huggingface.co/ggerganov	3	summarized	notes/web/sol/source-b1e60b5565df614a.md	
 https://huggingface.co/ggml-org	3	summarized	notes/web/sol/source-68598e188b3b6838.md	
+https://huggingface.co/google/gemma-2b	4	summarized	notes/web/sol/source-86f47fc70cdda531.md	
 https://huggingface.co/hexgrad/Kokoro-82M	3	summarized	notes/web/sol/source-464e108a8a04d874.md	
 https://huggingface.co/ivrdo	3	summarized	notes/web/sol/source-49a191005029e98e.md	
 https://huggingface.co/jferments	3	summarized	notes/web/sol/source-11f4ee977d49598c.md	
@@ -1032,32 +1225,47 @@ https://huggingface.co/m-a-p/YuE2-3B	3	summarized	notes/web/sol/source-2d1e190b3
 https://huggingface.co/m-a-p/YuE2-Vae	3	summarized	notes/web/sol/source-8b2a90c2f8ea93cd.md	
 https://huggingface.co/merve	3	summarized	notes/web/sol/source-6c2baf0c9c02b455.md	
 https://huggingface.co/mintCandle	3	summarized	notes/web/sol/source-cc473e22c9b32d16.md	
+https://huggingface.co/models?language=multilingual	4	summarized	notes/web/sol/source-65a8f2e65409b133.md	
 https://huggingface.co/models?library=gguf&sort=trending	3	summarized	notes/web/sol/source-55c388a5857db047.md	
 https://huggingface.co/models?library=safetensors	3	summarized	notes/web/sol/source-101dfb6776cee8c2.md	
+https://huggingface.co/models?library=sentence-transformers	4	summarized	notes/web/sol/source-785b90cef10de847.md	
 https://huggingface.co/models?library=transformers	3	summarized	notes/web/sol/source-2c831405ffb361af.md	
 https://huggingface.co/models?other=8-bit	3	summarized	notes/web/sol/source-ec004acd767c0508.md	
+https://huggingface.co/models?other=base_model%3Aadapter%3ABAAI%2Fbge-reranker-v2-m3	4	summarized	notes/web/sol/source-12078182e27543a7.md	
 https://huggingface.co/models?other=base_model%3Aadapter%3Athinkingmachines%2FInkling-2-Mini	3	summarized	notes/web/sol/source-eab19432d73b01c4.md	
+https://huggingface.co/models?other=base_model%3Afinetune%3ABAAI%2Fbge-reranker-v2-m3	4	summarized	notes/web/sol/source-e006835fde570129.md	
 https://huggingface.co/models?other=base_model%3Afinetune%3Athinkingmachines%2FInkling-2-Mini	3	summarized	notes/web/sol/source-c6a72f83e8626567.md	
+https://huggingface.co/models?other=base_model%3Amerge%3ABAAI%2Fbge-reranker-v2-m3	4	summarized	notes/web/sol/source-34572a777f7db52b.md	
 https://huggingface.co/models?other=base_model%3Amerge%3Athinkingmachines%2FInkling-2-Mini	3	summarized	notes/web/sol/source-39fb88487be786a1.md	
+https://huggingface.co/models?other=base_model%3Aquantized%3ABAAI%2Fbge-reranker-v2-m3	4	summarized	notes/web/sol/source-6b71d7f9a9bc9569.md	
 https://huggingface.co/models?other=base_model%3Aquantized%3Athinkingmachines%2FInkling-2-Mini	3	summarized	notes/web/sol/source-f3df60604bb5d700.md	
 https://huggingface.co/models?other=conversational	3	summarized	notes/web/sol/source-d595e67d79788d8a.md	
 https://huggingface.co/models?other=eval-results	3	summarized	notes/web/sol/source-0f355ca1445a8e73.md	
 https://huggingface.co/models?other=inkling2_loop	3	summarized	notes/web/sol/source-242abf56175796ea.md	
 https://huggingface.co/models?other=modelopt	3	summarized	notes/web/sol/source-fcb7320f5e31871b.md	
 https://huggingface.co/models?other=moe	3	summarized	notes/web/sol/source-e7549d5777993f0d.md	
+https://huggingface.co/models?other=text-embeddings-inference	4	summarized	notes/web/sol/source-4488f23860275724.md	
+https://huggingface.co/models?other=xlm-roberta	4	summarized	notes/web/sol/source-35cfef24172c4bce.md	
 https://huggingface.co/models?pipeline_tag=image-text-to-text	3	summarized	notes/web/sol/source-a0af262882a573b8.md	
+https://huggingface.co/models?pipeline_tag=image-text-to-text&sort=trending&search=gguf	4	summarized	notes/web/sol/source-c58bb21107281df8.md	
+https://huggingface.co/models?pipeline_tag=text-classification	4	summarized	notes/web/sol/source-951b9c83648e9311.md	
 https://huggingface.co/n4ze3m/tiny-voca	3	summarized	notes/web/sol/source-aa761416b31101fe.md	
+https://huggingface.co/openbmb/MiniCPM-2B-dpo-bf16	4	summarized	notes/web/sol/source-5a21c25f6b9bdf2a.md	
 https://huggingface.co/openbmb/VoxCPM2	3	summarized	notes/web/sol/source-aae45b7399b0b3ab.md	
+https://huggingface.co/papers/2312.15503	4	summarized	notes/web/sol/source-2b0dcd0883a699bf.md	
+https://huggingface.co/papers/2402.03216	4	summarized	notes/web/sol/source-104867b1093613b6.md	
 https://huggingface.co/pcuenq	3	summarized	notes/web/sol/source-9473b34ae3f78405.md	
 https://huggingface.co/prithivMLmods	3	summarized	notes/web/sol/source-4c01922ccb4e3829.md	
 https://huggingface.co/project-baize/baize-v2-13b	3	summarized	notes/web/sol/source-8652d0772d6efee7.md	
 https://huggingface.co/project516	3	summarized	notes/web/sol/source-dc4cd6b22451e3e4.md	
+https://huggingface.co/quora/datasets		summarized	notes/web/sol/source-426f5579656c9a0f.md	
 https://huggingface.co/spaces/CISCai/gguf-editor	3	summarized	notes/web/sol/source-97d06cf3d2e2e49c.md	
 https://huggingface.co/spaces/ggml-org/gguf-my-lora	3	summarized	notes/web/sol/source-26ba4cd8b7e60858.md	
 https://huggingface.co/spaces/ggml-org/gguf-my-repo	3	summarized	notes/web/sol/source-27d78931bd259d13.md	
 https://huggingface.co/stormrider2003	3	summarized	notes/web/sol/source-48f7ab629632c038.md	
 https://huggingface.co/stornic56	3	summarized	notes/web/sol/source-8bf1faac5af9ca03.md	
 https://huggingface.co/tasks/image-text-to-text	3	summarized	notes/web/sol/source-58a01f613f6bd954.md	
+https://huggingface.co/tasks/text-classification	4	summarized	notes/web/sol/source-8ea505309dccb2d8.md	
 https://huggingface.co/tdakhran	3	summarized	notes/web/sol/source-bd8895dbd19d7ae8.md	
 https://huggingface.co/thinkingmachines	3	summarized	notes/web/sol/source-d0e75af205d3ab2d.md	
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-weights.md	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx | https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini | https://thinkingmachines.ai/model-card/inkling-2-mini
@@ -1113,26 +1321,39 @@ https://indatalabs.com/services/generative-ai-company	3	summarized	notes/web/sol
 https://indatalabs.com/services/large-language-model	3	summarized	notes/web/sol/source-adeff0d779bb92d1.md	
 https://indatalabs.com/services/recommendation-systems	3	summarized	notes/web/sol/source-83e86059cda5bfe0.md	
 https://indatalabs.com/terms	3	summarized	notes/web/sol/source-1f2aa7136f52611f.md	
+https://infra.spec.whatwg.org/	4	summarized	notes/web/sol/source-5864844cf81575b6.md	
 https://is.wikipedia.org/wiki/Listi_yfir_tungum%C3%A1lak%C3%B3%C3%B0a_%C3%AD_ISO_639-1	3	summarized	notes/web/sol/source-93bb9f32ddc8fdd7.md	
 https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines	3	summarized	notes/web/sol/source-8117f6cdcbd0c4fa.md	
 https://it.wikipedia.org/wiki/Universally_unique_identifier	3	summarized	notes/web/sol/source-b176a5a4741068b3.md	
 https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	3	summarized	notes/web/sol/source-8a83f1dd983d6dbe.md	
 https://ja.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-02c265982f4cc84a.md	
 https://jev-skills.github.io/openjev-multimodal/api	3	summarized	notes/web/sol/source-48afa4ad4ec4d30b.md	
+https://jina.ai/api-dashboard	4	summarized	notes/web/sol/source-0b19036bc561faca.md	
+https://jina.ai/api-dashboard/rate-limit	4	summarized	notes/web/sol/source-a1beda5de717c7f4.md	
+https://jina.ai/contact-sales	4	summarized	notes/web/sol/source-43ae5793cb5d39d7.md	
+https://jina.ai/embeddings	4	summarized	notes/web/sol/source-1c1522a7f09c3afb.md	
+https://jina.ai/news/emnlp2026-bof-embeddings-rerankers-smalllm-for-better-search	4	summarized	notes/web/sol/source-a7324d5847ab4f90.md	
+https://jina.ai/news/jina-reranker-m0-multilingual-multimodal-document-reranker	4	summarized	notes/web/sol/source-1ce0f50f452dbb48.md	
+https://jina.ai/news/jina-reranker-v3-0-6b-listwise-reranker-for-sota-multilingual-retrieval	4	summarized	notes/web/sol/source-78f234f3927c1127.md	
+https://jina.ai/news/jina-reranker-v3-5-faster-listwise-reranking-hybrid-attention-self-distillation	4	summarized	notes/web/sol/source-12d4e7d670d8053b.md	
+https://jina.ai/news/submodular-optimization-for-text-selection-passage-reranking-context-engineering	4	summarized	notes/web/sol/source-33a1885f33892ff3.md	
 https://jina.ai/reranker	3	summarized	notes/web/sol/source-714940277d1401f8.md	
 https://jqlang.org/		summarized	notes/web/sol/source-b4d6c50f9e56b4df.md	
-https://json-schema.org/	3	summarized	notes/web/sol/source-320cc6d92fd9ed05.md	
-https://json-schema.org/blog	4	summarized	notes/web/sol/source-b5d7b023fa98f00d.md	
-https://json-schema.org/blog/posts/gsoc26-format-test-suite	4	summarized	notes/web/sol/source-03f7f330e1eaecc2.md	
-https://json-schema.org/community	4	summarized	notes/web/sol/source-c7ab7d7b6d4cfde5.md	
-https://json-schema.org/docs	4	summarized	notes/web/sol/source-2cc80fcf07ba217b.md	
+https://jqlang.org/download	4	summarized	notes/web/sol/source-9983ddd5672d05f1.md	
+https://jqlang.org/manual	4	summarized	notes/web/sol/source-35f02f61c215476f.md	
+https://jqlang.org/tutorial	4	summarized	notes/web/sol/source-6b5ad9bc1fc80592.md	
+https://json-schema.org/	2	summarized	notes/web/sol/source-320cc6d92fd9ed05.md	
+https://json-schema.org/blog	3	summarized	notes/web/sol/source-b5d7b023fa98f00d.md	
+https://json-schema.org/blog/posts/gsoc26-format-test-suite	3	summarized	notes/web/sol/source-03f7f330e1eaecc2.md	
+https://json-schema.org/community	3	summarized	notes/web/sol/source-c7ab7d7b6d4cfde5.md	
+https://json-schema.org/docs	3	summarized	notes/web/sol/source-2cc80fcf07ba217b.md	
 https://json-schema.org/draft/2020-12/json-schema-core	3	summarized	notes/web/sol/source-09814c92dd0c56f3.md	
 https://json-schema.org/draft/2020-12/json-schema-validation	3	summarized	notes/web/sol/source-2551f1b1287da617.md	
-https://json-schema.org/learn	4	summarized	notes/web/sol/source-257cbd1db52bb1e8.md	
-https://json-schema.org/overview/sponsors	4	summarized	notes/web/sol/source-a557bcd42cbbed7b.md	
-https://json-schema.org/specification	4	summarized	notes/web/sol/source-b1ed6cf928767b57.md	
-https://json-schema.org/tools	4	summarized	notes/web/sol/source-928cec793ea57434.md	
-https://json-schema.org/tools?query=&sortBy=name&sortOrder=ascending&groupBy=toolingTypes&licenses=&languages=&drafts=&toolingTypes=&environments=	4	summarized	notes/web/sol/source-5ee3c77b9c4af63c.md	
+https://json-schema.org/learn	3	summarized	notes/web/sol/source-257cbd1db52bb1e8.md	
+https://json-schema.org/overview/sponsors	3	summarized	notes/web/sol/source-a557bcd42cbbed7b.md	
+https://json-schema.org/specification	3	summarized	notes/web/sol/source-b1ed6cf928767b57.md	
+https://json-schema.org/tools	3	summarized	notes/web/sol/source-928cec793ea57434.md	
+https://json-schema.org/tools?query=&sortBy=name&sortOrder=ascending&groupBy=toolingTypes&licenses=&languages=&drafts=&toolingTypes=&environments=	3	summarized	notes/web/sol/source-5ee3c77b9c4af63c.md	
 https://json-schema.org/understanding-json-schema/reference/object	3	summarized	notes/web/sol/source-3965b6bffd82a531.md	
 https://json.nlohmann.me/	3	summarized	notes/web/sol/source-deb88d4589339381.md	
 https://json.nlohmann.me/api/basic_json	3	summarized	notes/web/sol/source-89830b261e27bb31.md	
@@ -1256,11 +1477,19 @@ https://ko.wikipedia.org/wiki/%EB%B2%94%EC%9A%A9_%EA%B3%A0%EC%9C%A0_%EC%8B%9D%EB
 https://ko.wikipedia.org/wiki/ISO_639-1_%EC%BD%94%EB%93%9C_%EB%AA%A9%EB%A1%9D	3	summarized	notes/web/sol/source-310072f1024abd4b.md	
 https://komo.ai/	3	summarized	notes/web/sol/source-a4ca2f6099ccef2b.md	notes/papers/sarathi-serve.md
 https://kubernetes.io/docs/home	3	summarized	notes/web/kubernetes-docs.md	notes/papers/autellix.md
+https://lark-parser.readthedocs.io/en/stable/index.html	4	summarized	notes/web/sol/source-79c3c7e568782092.md	
 https://lcamtuf.coredump.cx/afl	3	summarized	notes/web/sol/source-1f51fe68366f175c.md	
 https://learn.microsoft.com/en-us/dotnet/api/system.guid.tobytearray?view=net-9.0	3	summarized	notes/web/sol/source-309c5c3bf3c9d834.md	
+https://learn.microsoft.com/en-us/previous-versions/windows/desktop/automat/registering-a-type-library?redirectedfrom=MSDN		summarized	notes/web/sol/source-b44bf2ed0cbd9183.md	
 https://learn.microsoft.com/en-us/sql/t-sql/functions/newsequentialid-transact-sql?view=sql-server-ver17&redirectedfrom=MSDN		summarized	notes/web/sol/source-c1ae107d5831968a.md	
+https://learn.microsoft.com/en-us/windows/win32/com/categorizing-by-component-capabilities?redirectedfrom=MSDN		summarized	notes/web/sol/source-86500952ed1fdc8c.md	
 https://learn.microsoft.com/en-us/windows/win32/com/clsid-key-hklm?redirectedfrom=MSDN		summarized	notes/web/sol/source-1a124ecfe817ce6b.md	
+https://learn.microsoft.com/en-us/windows/win32/com/interface-pointers-and-interfaces?redirectedfrom=MSDN		summarized	notes/web/sol/source-3364a6e0dad6f204.md	
+https://libera.chat/	4	summarized	notes/web/sol/source-0a5573bf9b079797.md	
 https://lightseek.org/tokenspeed/recipes/models	3	summarized	notes/web/sol/source-3eb57101182a9793.md	
+https://lists.gnu.org/mailman/listinfo/bug-bash	4	summarized	notes/web/sol/source-c7c834599507eb04.md	
+https://lists.gnu.org/mailman/listinfo/help-bash	4	summarized	notes/web/sol/source-09aeeec968e174f7.md	
+https://lists.gnu.org/mailman/listinfo/info-gnu	4	summarized	notes/web/sol/source-61767093fb9c7c6f.md	
 https://llama.app/	2	summarized	notes/web/sol/source-9a8a4ecaeb9d9098.md	
 https://llama.app/docs/api	3	summarized	notes/web/sol/source-1742791b212b4fa0.md	
 https://llama.app/docs/cli	3	summarized	notes/web/sol/source-2ba2797c204e8035.md	
@@ -1271,21 +1500,42 @@ https://llama.app/models/gemma-4	3	summarized	notes/web/sol/source-a6a3454fd55b4
 https://llama.app/models/gpt-oss	3	summarized	notes/web/sol/source-6672242483b65b3e.md	
 https://llama.app/models/qwen-3-8	3	summarized	notes/web/sol/source-9199c0f4a878c0bc.md	
 https://llm-d.ai/docs/architecture	4	summarized	notes/web/llm-d-architecture.md	https://github.com/llm-d/llm-d
+https://llvm.org/docs/AMDGPUUsage.html	3	summarized	notes/web/sol/source-ed36e7b4ef728a30.md	
+https://llvm.org/docs/LibFuzzer.html	3	summarized	notes/web/sol/source-cab2eb027846158f.md	
 https://lmdeploy.readthedocs.io/en/latest	4	summarized	notes/web/lmdeploy-docs.md	https://github.com/InternLM/lmdeploy
 https://lmsys.org/blog/2023-03-30-vicuna	3	summarized	notes/web/vicuna.md	notes/papers/pagedattention.md
 https://lmsys.org/blog/2023-06-29-longchat	2	summarized	notes/web/longchat.md	notes/papers/cachegen.md
 https://lmsys.org/blog/2025-07-08-ome	3	source unavailable		notes/papers/lmcache.md
+https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B2%E0%BA%8D%E0%BA%8A%E0%BA%B7%E0%BB%88%E0%BA%A5%E0%BA%B0%E0%BA%AB%E0%BA%B1%E0%BA%94%E0%BA%9E%E0%BA%B2%E0%BA%AA%E0%BA%B2_ISO_639-1	3	summarized	notes/web/sol/source-c9f95e85e073b373.md	
 https://lt.wikipedia.org/wiki/S%C4%85ra%C5%A1as:ISO_639-1_kodai	3	summarized	notes/web/sol/source-4df9a3314eda0838.md	
 https://lv.wikipedia.org/wiki/ISO_639-1_kodu_saraksts	3	summarized	notes/web/sol/source-bf501d2e3d4441a0.md	
+https://lwn.net/Articles/895444	3	summarized	notes/web/sol/source-47c230c0b4f243d9.md	
 https://madsys.cs.tsinghua.edu.cn/publication/mars-mobile-application-relaunching-speed-up-through-flash-aware-page-swapping/TC2015-guo.pdf		summarized	notes/expanded/W2005697616.md	
-https://manus.im/	3	pending		notes/papers/droidspeak.md
+https://manus.im/	3	summarized	notes/web/sol/source-3174330a4ca47da9.md	notes/papers/droidspeak.md
 https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus	3	summarized	notes/web/manus-context.md	notes/papers/lmcache.md
+https://marama.huma-num.fr/AF-Atlas-blurbs_e.htm	3	summarized	notes/web/sol/source-cd934fb6693770c7.md	
+https://marimo.io/	3	summarized	notes/web/sol/source-90a2899db32d4d92.md	
+https://mariozechner.at/	3	summarized	notes/web/sol/source-2eb6f96bc47adcb2.md	
 https://medium.com/@_aigeek/best-practices-for-deploying-large-language-models-llms-in-production-fdc5bf240d6a	3	pending		notes/papers/cachegen.md
 https://medium.com/jurdep/top-5-applications-of-large-language-models-llms-in-legal-practice-d29cde9c38ef	3	pending		notes/papers/cachegen.md
-https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	3	pending		notes/papers/droidspeak.md
+https://meta.wikimedia.org/wiki/Template:List_of_language_names_ordered_by_code	4	summarized	notes/web/sol/source-c2814a860b3efcd7.md	
+https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	3	summarized	notes/web/sol/source-21249d163b8b45ef.md	notes/papers/droidspeak.md
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	2	summarized	notes/web/inkling-miles.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-small	3	summarized	notes/web/sol/source-94d86f62fe84cb65.md	
+https://miles.radixark.com/docs/user-guide/training-backend	3	summarized	notes/web/sol/source-f732273662723d24.md	
+https://mimesniff.spec.whatwg.org/	4	summarized	notes/web/sol/source-2b97c2cd910fb94e.md	
+https://miniaud.io/docs	3	summarized	notes/web/sol/source-51be7355449914ce.md	
+https://miniaud.io/docs/examples	3	summarized	notes/web/sol/source-e13c580a8d0019ba.md	
+https://miniaud.io/docs/manual	3	summarized	notes/web/sol/source-d55e6f9e091c2a09.md	
+https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	3	summarized	notes/web/sol/source-ad26410dd0df460e.md	
+https://mnist.ggerganov.com/	3	summarized	notes/web/sol/source-e03af49e694a2a48.md	
+https://modal.com/docs/guide/sandboxes		summarized	notes/web/sol/source-4e1a0dd4eab55eb7.md	
+https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro		summarized	notes/web/sol/source-d2ee308c23dc4fe3.md	
 https://modelcontextprotocol.io/specification/2025-06-18	3	summarized	notes/web/mcp-june-2025.md	notes/papers/tokencake.md
 https://modelcontextprotocol.io/specification/2025-06-18/architecture	4	summarized	notes/web/mcp-architecture.md	https://modelcontextprotocol.io/specification/2025-06-18
+https://molab.marimo.io/notebooks	4	summarized	notes/web/sol/source-02c09db8c55d5656.md	
+https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	3	summarized	notes/web/sol/source-bdb3bb70d32ab6c4.md	
+https://my.fsf.org/donate		summarized	notes/web/sol/source-7cf97763237f0494.md	
 https://nvidia.github.io/TensorRT-LLM	4	summarized	notes/web/tensorrt-llm-docs.md	https://github.com/NVIDIA/TensorRT-LLM
 https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239		summarized	notes/expanded/W4393160131.md	
 https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250		summarized	notes/expanded/W4393147129.md	
@@ -1313,6 +1563,7 @@ https://platform.openai.com/docs/api-reference/chat	3	pending		notes/papers/aute
 https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages	3	pending		notes/papers/cachedattention.md
 https://platform.openai.com/docs/guides/batch	3	pending		notes/papers/mooncake.md
 https://platform.openai.com/docs/guides/chat-completions	3	pending		notes/papers/autellix.md
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3383002		summarized	notes/expanded/W2008985174.md	
 https://predibase.com/customer-service-automation	3	pending		notes/papers/droidspeak.md
 https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
 https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html	3	pending		notes/papers/tokencake.md
@@ -1371,10 +1622,19 @@ https://www.aclweb.org/anthology/2020.emnlp-demos.6	3	pending		notes/papers/cach
 https://www.aclweb.org/anthology/D15-1138.pdf		summarized	notes/expanded/W1962416794.md	
 https://www.aclweb.org/anthology/D15-1202.pdf		summarized	notes/expanded/W2251935656.md	
 https://www.aclweb.org/anthology/D16-1128.pdf		summarized	notes/expanded/W2523790121.md	
+https://www.aclweb.org/anthology/D16-1233.pdf		summarized	notes/expanded/W2963412005.md	
 https://www.aclweb.org/anthology/D17-1040.pdf		summarized	notes/expanded/W2724346673.md	
 https://www.aclweb.org/anthology/D17-1082.pdf		summarized	notes/expanded/W2606964149.md	
 https://www.aclweb.org/anthology/D17-2014.pdf		summarized	notes/expanded/W2615146352.md	
+https://www.aclweb.org/anthology/D18-1076.pdf		summarized	notes/expanded/W2891826200.md	
+https://www.aclweb.org/anthology/D18-1398.pdf		summarized	notes/expanded/W2888541716.md	
+https://www.aclweb.org/anthology/D18-1477.pdf		summarized	notes/expanded/W2890177507.md	
+https://www.aclweb.org/anthology/D18-2012.pdf		summarized	notes/expanded/W2885185669.md	
+https://www.aclweb.org/anthology/D19-1443.pdf		summarized	notes/expanded/W2970100546.md	
+https://www.aclweb.org/anthology/D19-1445.pdf		summarized	notes/expanded/W2969624041.md	
+https://www.aclweb.org/anthology/D19-1633.pdf		summarized	notes/expanded/W2937808806.md	
 https://www.aclweb.org/anthology/E17-2025.pdf		summarized	notes/expanded/W2514713644.md	
+https://www.aclweb.org/anthology/K16-1028.pdf		summarized	notes/expanded/W2963929190.md	
 https://www.aclweb.org/anthology/K17-1034.pdf		summarized	notes/expanded/W2624677889.md	
 https://www.aclweb.org/anthology/N16-1101.pdf		summarized	notes/expanded/W2229833550.md	
 https://www.aclweb.org/anthology/N18-1074.pdf		summarized	notes/expanded/W2789566302.md	
@@ -1383,14 +1643,30 @@ https://www.aclweb.org/anthology/N18-2002.pdf		summarized	notes/expanded/W279828
 https://www.aclweb.org/anthology/N18-2017.pdf		summarized	notes/expanded/W2790415926.md	
 https://www.aclweb.org/anthology/N18-2074.pdf		summarized	notes/expanded/W2789541106.md	
 https://www.aclweb.org/anthology/N18-2097.pdf		summarized	notes/expanded/W2798240283.md	
+https://www.aclweb.org/anthology/P16-1057.pdf		summarized	notes/expanded/W2964325845.md	
 https://www.aclweb.org/anthology/P16-1162.pdf		summarized	notes/expanded/W1816313093.md	
+https://www.aclweb.org/anthology/P17-1015.pdf		summarized	notes/expanded/W2962800603.md	
+https://www.aclweb.org/anthology/P18-1027.pdf		summarized	notes/expanded/W2963951265.md	
 https://www.aclweb.org/anthology/P18-1031.pdf		summarized	notes/expanded/W2798812533.md	
 https://www.aclweb.org/anthology/P18-1078.pdf		summarized	notes/expanded/W2765390718.md	
 https://www.aclweb.org/anthology/P18-2124.pdf		summarized	notes/expanded/W2963323070.md	
 https://www.aclweb.org/anthology/P18-4020.pdf		summarized	notes/expanded/W2795467683.md	
+https://www.aclweb.org/anthology/P19-1212.pdf		summarized	notes/expanded/W2953280096.md	
+https://www.aclweb.org/anthology/P19-1334.pdf		summarized	notes/expanded/W2951286828.md	
+https://www.aclweb.org/anthology/P19-1346.pdf		summarized	notes/expanded/W2950681488.md	
+https://www.aclweb.org/anthology/P19-1355.pdf		summarized	notes/expanded/W2948223045.md	
+https://www.aclweb.org/anthology/P19-1441.pdf		summarized	notes/expanded/W2963854351.md	
+https://www.aclweb.org/anthology/P19-1459.pdf		summarized	notes/expanded/W2952984539.md	
+https://www.aclweb.org/anthology/P19-1580.pdf		summarized	notes/expanded/W2946794439.md	
+https://www.aclweb.org/anthology/P19-1612.pdf		summarized	notes/expanded/W2947497897.md	
+https://www.aclweb.org/anthology/P19-1613.pdf		summarized	notes/expanded/W2949134692.md	
+https://www.aclweb.org/anthology/P19-2031.pdf		summarized	notes/expanded/W2963524349.md	
+https://www.aclweb.org/anthology/P19-3007.pdf		summarized	notes/expanded/W2949202705.md	
+https://www.aclweb.org/anthology/P19-3019.pdf		summarized	notes/expanded/W2949028947.md	
 https://www.aclweb.org/anthology/W/W16/W16-2301	3	pending		notes/papers/pagedattention.md
 https://www.aclweb.org/anthology/W18-2501.pdf		summarized	notes/expanded/W2793978524.md	
 https://www.aclweb.org/anthology/W18-6319.pdf		summarized	notes/expanded/W2798362442.md	
+https://www.aclweb.org/anthology/W19-4828.pdf		summarized	notes/expanded/W2953337107.md	
 https://www.anthropic.com/index/100k-context-windows	3	pending		notes/papers/cachegen.md
 https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	3	pending		notes/papers/tokencake.md
 https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html	2	summarized	notes/web/sol/source-86bf3c47dd869ca9.md	
@@ -1399,6 +1675,7 @@ https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-sou
 https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference	3	pending		notes/papers/cachegen.md
 https://www.automationanywhere.com/solutions/aisera		summarized	notes/web/sol/source-1f6ee1040564f746.md	
 https://www.bartneck.de/publications/2004/designCentredFrameworkForSocialHRI/bartneckForlizziROMAN2004.pdf		summarized	notes/expanded/W1487719657.md	
+https://www.bestpractices.dev/en/projects/63/passing		summarized	notes/web/sol/source-7b411e91308dee1c.md	
 https://www.bing.com/chat	3	pending		notes/papers/sarathi-serve.md
 https://www.cis.upenn.edu/~mhnaik/papers/eurosys11.pdf		summarized	notes/expanded/W2023380813.md	
 https://www.csd.uwo.ca/~hlutfiyy/Perv/Papers/weiser91.pdf		summarized	notes/expanded/W1647826363.md	
@@ -1406,6 +1683,7 @@ https://www.cursor.com/	3	pending		notes/papers/droidspeak.md
 https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	3	pending		notes/papers/cachegen.md
 https://www.doi.org/	2	summarized	notes/web/sol/source-770d35522c1668bf.md	
 https://www.gmicloud.ai/	3	pending		notes/papers/lmcache.md
+https://www.gnu.org/software/bash	3	summarized	notes/web/sol/source-3e773d2e2d27f5c2.md	
 https://www.goodreads.com/author/show/11390.Cordwainer_Smith		summarized	notes/web/sol/source-14d1bf756daaacbd.md	
 https://www.goodreads.com/author/show/205.Robert_A_Heinlein	4	summarized	notes/web/sol/source-84b584e9a1541ad9.md	
 https://www.goodreads.com/author/show/22996.Frederik_Pohl	4	summarized	notes/web/sol/source-92c3a25f5986a19d.md	

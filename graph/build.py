@@ -3,9 +3,13 @@ import csv
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'webcrawl'))
+from citation_table import citation_rows, manifest_path
+
 papers = ROOT / "notes/papers"
 graph = ROOT / "graph"
 notes = {}
@@ -109,12 +113,11 @@ if web.exists():
             add(source, row['target'], row['source'], row['relation'])
 
 extracted = ROOT/'webcrawl/extracted/links.tsv'
-if extracted.exists():
-    with extracted.open() as data:
-        for row in csv.DictReader(data, delimiter='\t'):
-            source = resources.get(resource_key(row['source']), row['source'])
-            if row['kind'] in {'web', 'academic'}:
-                add(source, row['target'], row['source'], 'document hyperlink')
+if extracted.is_file() or manifest_path(extracted).is_file():
+    for row in citation_rows(extracted):
+        source = resources.get(resource_key(row['source']), row['source'])
+        if row['kind'] in {'web', 'academic'}:
+            add(source, row['target'], row['source'], 'document hyperlink')
 
 with (graph/'citations.tsv').open('w') as out:
     writer = csv.writer(out, delimiter='\t', lineterminator='\n')
