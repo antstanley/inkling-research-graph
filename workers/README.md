@@ -20,6 +20,8 @@ Sol runs in a temporary directory with a read-only sandbox and shell, unified ex
 
 The `review_scope` field records whether the worker used all available extracted prose or selected passages. The incremental bibliography exporter records the source version, hash, coverage, anchor, and any available target. It preserves earlier records when source files are absent. Run `python3 workers/export_bibliographies.py --prune-cache` after a batch to release completed, hash-matching source files whose bibliography is already recorded. The regular `--fetch` worker also runs the exporter as its cache approaches the `--cache-max-mib` limit.
 
+The [bibliography archive](../notes/expanded/citations/manifest.json) stores the logical `citations.tsv` in ordered gzip parts. Use `webcrawl.citation_table.citation_rows` with the logical TSV path to read either format. The reader checks the reconstructed byte count and SHA-256 against the manifest.
+
 The [first-hop retrieval ledger](../notes/expanded/direct-first-hop-retrieval.tsv) records citation matches and exact-edition access gaps. [Later retrieval attempts](../notes/expanded/breadth-first-retrieval.tsv) record failed source URLs and any verified alternatives.
 
 ## Full extracted-text review

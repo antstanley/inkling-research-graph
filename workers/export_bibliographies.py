@@ -7,12 +7,17 @@ import json
 import tempfile
 from hashlib import sha256
 from html import unescape
+from os.path import relpath
 from pathlib import Path
 import re
 import subprocess
+import sys
 
 from pdf_pages import physical_page_count, split_physical_pages
 from summary_worker import PMC_ARTICLE
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from webcrawl.citation_table import citation_rows, manifest_path, publish_table
 
 VERSIONED_URL = re.compile(r"^resource: (https://arxiv\.org/html/(\d{4}\.\d{4,5})v\d+)$", re.M)
 BIB_ITEM = re.compile(r'<li id="([A-Za-z0-9_.:-]+)" class="ltx_bibitem\b[^"]*">(.*?)</li>', re.S)
@@ -201,20 +206,23 @@ FIELDS = (
 )
 
 
-def export(notes, sources, output, prune=False):
+def export(notes, sources, output, prune=False, update_index=False):
     sources.mkdir(parents=True, exist_ok=True)
     with (sources / ".bibliographies.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        export_locked(notes, sources, output, prune)
+        had_flat_table = output.is_file()
+        published = export_locked(notes, sources, output, prune)
+        if update_index or (had_flat_table and published != output and (notes / "index.md").is_file()):
+            notes_index(notes, published)
+        return published
 
 
 def export_locked(notes, sources, output, prune):
     rows = {}
-    if output.is_file():
-        with output.open(encoding="utf-8", newline="") as stream:
-            for row in csv.DictReader(stream, delimiter="\t"):
-                key = row["citing_work"], row["source_anchor"].split("#", 1)[0]
-                rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
+    if output.is_file() or manifest_path(output).is_file():
+        for row in citation_rows(output):
+            key = row["citing_work"], row["source_anchor"].split("#", 1)[0]
+            rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
     release = []
     for note in source_notes(notes):
         try:
@@ -277,23 +285,20 @@ def export_locked(notes, sources, output, prune):
             rows[key] = list(items.values())
         release.append(source)
     output.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile(
-        mode="w", encoding="utf-8", newline="", dir=output.parent, delete=False,
-    ) as stream:
-        staging = Path(stream.name)
-        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
-        writer.writerow(FIELDS)
-        for group in sorted(rows):
-            writer.writerows(rows[group])
-    try:
-        staging.replace(output)
-    finally:
-        staging.unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".bibliography-", dir=output.parent) as directory:
+        staging = Path(directory) / output.name
+        with staging.open("w", encoding="utf-8", newline="") as stream:
+            writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+            writer.writerow(FIELDS)
+            for group in sorted(rows):
+                writer.writerows(rows[group])
+        published = publish_table(staging, output)
     if prune:
         for source in sorted(set(release)):
             source.unlink(missing_ok=True)
     print(f"Exported {sum(map(len, rows.values()))} bibliography records. "
           f"Released {len(set(release)) if prune else 0} verified source files.")
+    return published
 
 
 def main():
@@ -306,9 +311,7 @@ def main():
     parser.add_argument("--update-index", action="store_true",
                         help="Refresh the Markdown index of expanded notes and their coverage")
     args = parser.parse_args()
-    export(args.notes, args.sources, args.output, args.prune_cache)
-    if args.update_index:
-        notes_index(args.notes, args.output)
+    export(args.notes, args.sources, args.output, args.prune_cache, args.update_index)
 
 
 def notes_index(notes, bibliography):
@@ -334,7 +337,7 @@ def notes_index(notes, bibliography):
         else:
             scope = "Source-linked findings."
         items.append(f"- [{name}]({note.name}) - {scope}")
-    items.extend(("", f"[Primary-source bibliography records]({bibliography.name})", ""))
+    items.extend(("", f"[Primary-source bibliography records]({relpath(bibliography, notes)})", ""))
     atomic_write(notes / "index.md", "\n".join(items).encode("utf-8"))
 
 

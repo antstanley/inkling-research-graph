@@ -2498,27 +2498,69 @@
 - [Contextual Experience Replay for Self-Improvement of Language Agents](W4412945322.md) - Complete extracted-text review.
 - [Linguistic Generalizability of Test-Time Scaling in Mathematical Reasoning](W4412945328.md) - Complete extracted-text review.
 - [Attention Entropy is a Key Factor: An Analysis of Parallel Context Encoding with Full-attention-based Pre-trained Language Models](W4412945494.md) - Complete extracted-text review.
+- [How to Train Long-Context Language Models (Effectively)](W4412945523.md) - Complete extracted-text review.
+- [Efficient Pretraining Data Selection for Language Models via Multi-Actor Collaboration](W4412945542.md) - Complete extracted-text review.
+- [Distilling an End-to-End Voice Assistant Without Instruction Training Data](W4412945669.md) - Complete extracted-text review.
+- [MathOdyssey: Benchmarking Mathematical Problem-Solving Skills in Large Language Models Using Odyssey Math Data](W4413054423.md) - Complete extracted-text review.
+- [Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation](W4413145497.md) - Complete extracted-text review.
+- [Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis](W4413146669.md) - Complete extracted-text review.
+- [Image Over Text: Transforming Formula Recognition Evaluation with Character Detection Matching](W4413155934.md) - Complete extracted-text review.
+- [VoCo-LLaMA: Towards Vision Compression with Large Language Models](W4413157571.md) - Complete extracted-text review.
+- [Timestep Embedding Tells: It’s Time to Cache for Video Diffusion Model](W4413157724.md) - Complete extracted-text review.
+- [An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-Tuning](W4414037010.md) - Complete extracted-text review.
+- [ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression](W4414197699.md) - Complete extracted-text review.
 - [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](W4414281281.md) - Complete extracted-text review.
+- [RotateKV: Accurate and Robust 2-Bit KV Cache Quantization for LLMs via Outlier-Aware Adaptive Rotations](W4414359395.md) - Complete extracted-text review.
 - [RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation](W4414371540.md) - Complete extracted-text review.
 - [SADA: Stability-guided Adaptive Diffusion Acceleration](W4414427923.md) - Complete extracted-text review.
+- [Active Preference Optimization for Sample Efficient RLHF](W4414544662.md) - Complete extracted-text review.
+- [Ideas in Inference-time Scaling can Benefit Generative Pre-training Algorithms](W4414565016.md) - Complete extracted-text review.
+- [ImgEdit: A Unified Image Editing Dataset and Benchmark](W4414588487.md) - Complete extracted-text review.
 - [DiffKV : Differentiated Memory Management for Large Language Models with Parallel KV Compaction](W4414735889.md) - Complete extracted-text review.
 - [Pie: A Programmable Serving System for Emerging LLM Applications](W4414735925.md) - Complete extracted-text review.
 - [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](W4414836780.md) - Complete extracted-text review.
+- [AutoLogi: Automated Generation of Logic Puzzles for Evaluating Reasoning Abilities of Large Language Models](W4414845990.md) - Complete extracted-text review.
+- [OpenVLThinker: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles](W4414876400.md) - Complete extracted-text review.
 - [Qwen3 Technical Report](W4414939355.md) - Complete extracted-text review.
+- [AutoReproduce: Automatic AI Experiment Reproduction with Paper Lineage](W4415036172.md) - Complete extracted-text review.
 - [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Complete extracted-text review.
+- [Alchemist: Towards the Design of Efficient Online Continual Learning System](W4415084139.md) - Complete extracted-text review.
+- [EliteKV: Scalable KV Cache Compression via RoPE Frequency Selection and Joint Low-Rank Projection](W4415085075.md) - Complete extracted-text review.
+- [Training Plug-n-Play Knowledge Modules with Deep Context Distillation](W4415100734.md) - Complete extracted-text review.
 - [ChartX and ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning](W4415123899.md) - Complete extracted-text review.
+- [MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning](W4415189319.md) - Complete extracted-text review.
 - [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Complete extracted-text review.
 - [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654-ad6ad7404316.md) - Complete extracted-text review.
 - [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654.md) - Complete extracted-text review.
+- [An Extensible Software Transport Layer for GPU Networking](W4415307233.md) - Complete extracted-text review.
 - [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Complete extracted-text review.
 - [Efficient Serving of LLM Applications with Probabilistic Demand Modeling](W4415332981.md) - Complete extracted-text review.
+- [Are Large Vision Language Models Good Game Players?](W4415334831.md) - Complete extracted-text review.
+- [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](W4415337833.md) - Complete extracted-text review.
+- [Cached Adaptive Token Merging: Dynamic Token Reduction and Redundant Computation Elimination in Diffusion Model](W4415338914.md) - Complete extracted-text review.
+- [Voice Evaluation of Reasoning Ability: Diagnosing the Modality-Induced Performance Gap](W4415339245.md) - Complete extracted-text review.
+- [IntentVCNet: Bridging Spatio-Temporal Gaps for Intention-Oriented Controllable Video Captioning](W4415537838.md) - Complete extracted-text review.
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](W4415622515.md) - Complete extracted-text review.
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Complete extracted-text review.
+- [B'MOJO: Hybrid State Space Realizations of Foundation Models with Eidetic and Fading Memory](W4415795206.md) - Complete extracted-text review.
+- [Gorilla: Large Language Model Connected with Massive APIs](W4415795271.md) - Complete extracted-text review.
+- [Humor in AI: Massive Scale Crowd-Sourced Preferences and Benchmarks for Cartoon Captioning](W4415795339.md) - Complete extracted-text review.
+- [CogVLM: Visual Expert for Pretrained Language Models](W4415795395.md) - Complete extracted-text review.
 - [InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory](W4415795411.md) - Complete extracted-text review.
+- [AutoSurvey: Large Language Models Can Automatically Write Surveys](W4415795595.md) - Complete extracted-text review.
+- [Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models](W4415795646.md) - Complete extracted-text review.
 - [ArkVale: Efficient Generative LLM Inference with Recallable Key-Value Eviction](W4415795655.md) - Complete extracted-text review.
+- [Iterative Reasoning Preference Optimization](W4415795685.md) - Complete extracted-text review.
+- [Parallelizing Linear Transformers with the Delta Rule over Sequence Length](W4415795816.md) - Complete extracted-text review.
 - [xLSTM: Extended Long Short-Term Memory](W4415795940.md) - Complete extracted-text review.
 - [BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack](W4415795958.md) - Complete extracted-text review.
+- [Fast Sampling via Discrete Non-Markov Diffusion Models with Predetermined Transition Time](W4415795969.md) - Complete extracted-text review.
+- [Simplified and Generalized Masked Diffusion for Discrete Data](W4415796024.md) - Complete extracted-text review.
 - [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](W4415796210.md) - Complete extracted-text review.
+- [MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark](W4415796274.md) - Complete extracted-text review.
+- [MAmmoTH2: Scaling Instructions from the Web](W4415796482.md) - Complete extracted-text review.
+- [Compressing Large Language Models using Low Rank and Low Precision Decomposition](W4415796567.md) - Complete extracted-text review.
+- [Reducing Transformer Key-Value Cache Size with Cross-Layer Attention](W4415796681.md) - Complete extracted-text review.
 - [Many-Shot In-Context Learning](W4415796795.md) - Complete extracted-text review.
 - [SGLang: Efficient Execution of Structured Language Model Programs](W4415797413.md) - Complete extracted-text review.
 - [Stress-Testing Long-Context Language Models with Lifelong ICL and Task Haystack](W4415798551.md) - Complete extracted-text review.
@@ -2640,4 +2682,4 @@
 - [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning](source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5.md) - Complete extracted-text review.
 - [RetGen: A Joint Framework for Retrieval and Grounded Text Generation Modeling](source-fe6e2075e6b29db072195e2adb00f3ca32ca279a19ebacbb8028b3611eb8b36c.md) - Complete extracted-text review.
 
-[Primary-source bibliography records](citations.tsv)
+[Primary-source bibliography records](citations/manifest.json)
