@@ -3,7 +3,6 @@
 import argparse
 from collections import defaultdict, deque
 from contextlib import closing
-import csv
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 import json
@@ -237,13 +236,15 @@ def link_known_dois(db):
 
 
 def import_graph(db, filename, root, seeds):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "webcrawl"))
+    from citation_table import citation_rows
+
     resources = {
         path.relative_to(root).as_posix(): value
         for path in (root / "notes").rglob("*.md")
         if (value := note_resource(path))
     }
-    with filename.open(newline="") as source:
-        edges = list(csv.DictReader(source, delimiter="\t"))
+    edges = list(citation_rows(filename))
     reviewed = {}
     reviewed_resources = {}
     for row in db.execute("""

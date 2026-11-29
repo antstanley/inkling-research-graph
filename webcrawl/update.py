@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from citation_table import citation_rows, manifest_path
 from public_fetch import referral_restriction
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -125,10 +126,12 @@ def main():
                 adjacency[source].add((str(linked.relative_to(ROOT)), 1))
     for row in read_rows(REFERENCES):
         add_reference(row["source"], row["target"], row["relation"])
-    for row in read_rows(ROOT / "graph/citations.tsv"):
-        if "citing_note" in row and row.get("target") and row.get("relation") != "unresolved citation":
-            target = row["target"]
-            adjacency[row["citing_note"]].add((canonical_url(target) or target, 1))
+    graph = ROOT / "graph/citations.tsv"
+    if graph.is_file() or manifest_path(graph).is_file():
+        for row in citation_rows(graph):
+            if "citing_note" in row and row.get("target") and row.get("relation") != "unresolved citation":
+                target = row["target"]
+                adjacency[row["citing_note"]].add((canonical_url(target) or target, 1))
     depths = dict.fromkeys(SEEDS, 0)
     pending = deque(SEEDS)
     while pending:

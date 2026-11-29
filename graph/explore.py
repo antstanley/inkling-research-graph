@@ -1,6 +1,5 @@
 """Package the local citation table and academic checkpoint into a standalone HTML view."""
 import base64
-import csv
 import gzip
 import json
 from pathlib import Path
@@ -13,6 +12,9 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
+sys.path.insert(0, str(ROOT / 'webcrawl'))
+from citation_table import citation_rows
+
 temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-')
 database = Path(temporary.name) / 'graph.sqlite'
 manifest = ROOT/'crawl/checkpoint/manifest.json'
@@ -72,9 +74,8 @@ for source,target in db.execute('''SELECT DISTINCT coalesce(a.canonical_id,a.id)
     JOIN works a ON a.id=c.citing JOIN works b ON b.id=c.cited
     WHERE s.url LIKE 'https://api.openalex.org/%' '''):
     edges.add((node(source),node(target),1))
-with (PAGE/'citations.tsv').open() as file:
-    for row in csv.DictReader(file,delimiter='\t'):
-        edges.add((node(row['citing_note']),node(row['target']),0))
+for row in citation_rows(PAGE/'citations.tsv'):
+    edges.add((node(row['citing_note']),node(row['target']),0))
 payload = json.dumps([nodes,sorted(edges)],ensure_ascii=False,separators=(',',':')).encode()
 encoded = base64.b64encode(gzip.compress(payload,mtime=0)).decode()
 template = (PAGE/'explorer.template').read_text()

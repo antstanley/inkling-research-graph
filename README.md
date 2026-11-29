@@ -17,7 +17,7 @@ The [offline graph explorer](graph/explorer.html) lets you search for a document
 ![Directed relationships among summarized documents](graph/overview.svg)
 
 - The [32-hop trail](notes/web/depth-first-path.md) follows one branch from the inference engine to the OpenClaw sandbox configuration. Each row links the referring source and its summary.
-- The [citation table](graph/citations.tsv) records the citing document, target, source locator and relationship. Follow the locator to check a citation against the original.
+- The citation table linked from the [document index](index.md) records the citing document, target, source locator and relationship. For larger snapshots, the index links to a manifest that lists the gzip parts in order and gives the checksum of the reassembled TSV.
 - The [paper bibliographies](notes/papers/frontier.md) include works awaiting resolution. Some papers reference the same work, so edge counts exceed unique-document counts.
 - [Crossref title matches](graph/title-matches.tsv) suggest identifiers for citations printed without a URL. They match titles after normalizing punctuation and case. The [corroborated matches](graph/resolved-citations.tsv) also match the cited year, first author and at least one coauthor for multi-author works. The table retains the original bibliography locator so readers can check the edition.
 - The [academic queue](crawl/README.md) supplements the authors' bibliographies with OpenAlex metadata. The [web queue](webcrawl/queue.tsv) tracks other document URLs and their review status.
