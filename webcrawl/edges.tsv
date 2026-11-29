@@ -1,5 +1,6 @@
 source	target	relation
 https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	linked from note
+https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link
 https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
 https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
@@ -20,32 +21,58 @@ https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc714078
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/pagoda_baseline_dense/REPORT.md	linked from note
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	linked from note
 https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	linked from note
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	source link
 https://github.com/ggml-org/ggml	https://github.com/ggml-org/llama.cpp	linked from note
 https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://github.com/ggml-org/ggml	linked from note
 https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	source link
 https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	source link
 https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	linked from note
+https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	source link
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
+https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/ggml-org/llama.cpp	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/basics/vision-fine-tuning.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	source link
 notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
 notes/papers/autellix.md	https://github.com/langchain-ai/langgraph	bibliography
 notes/papers/autellix.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	bibliography
@@ -135,7 +162,6 @@ notes/papers/epic.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	bibli
 notes/papers/epic.md	https://platform.moonshot.cn/docs/api/caching	bibliography
 notes/papers/kvcomm.md	https://huggingface.co/datasets/ChuGyouk/AIME-22-25	bibliography
 notes/papers/kvlink.md	https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	bibliography
-notes/papers/kvlink.md	https://dx.doi.org/10.5281/zenodo.12608602	bibliography
 notes/papers/lmcache.md	https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	bibliography
 notes/papers/lmcache.md	https://explodingtopics.com/blog/list-of-llms	bibliography
 notes/papers/lmcache.md	https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	bibliography
@@ -152,23 +178,8 @@ notes/papers/lmcache.md	https://redis.io/docs/latest/operate/rs/references	bibli
 notes/papers/lmcache.md	https://uccl-project.github.io/posts/kv-transfer-engine	bibliography
 notes/papers/lmcache.md	https://www.gmicloud.ai/	bibliography
 notes/papers/lragent.md	https://developers.google.com/custom-search/v1/introduction?hl=ko	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.1609/aaai.v39i20.35509	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.acl-long.165	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.697	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.1140	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.466	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/D18-1259	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.52202/079017-4397	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3738220	bibliography
-notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3739950	bibliography
 notes/papers/lragent.md	https://pytorch.org/blog/flash-decoding	bibliography
 notes/papers/mooncake.md	https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.1109/ISCA.2016.41	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.1109/MDAT.2015.2463282	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3282046	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3299509	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.13140/RG.2.2.28167.37282	bibliography
-notes/papers/mooncake.md	https://dx.doi.org/10.23919/DATE51398.2021.9474146	bibliography
 notes/papers/mooncake.md	https://escholarship.org/uc/item/1bm0k1w0	bibliography
 notes/papers/mooncake.md	https://github.com/NVIDIA/FasterTransformer	bibliography
 notes/papers/mooncake.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
@@ -225,17 +236,6 @@ notes/papers/sglang.md	https://github.com/guidance-ai/guidance	bibliography
 notes/papers/sglang.md	https://github.com/huggingface/text-generation-inference	bibliography
 notes/papers/sglang.md	https://github.com/langchain-ai/langchain	bibliography
 notes/papers/tokencake.md	https://claude.com/blog/research	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3651890.3672274	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716245	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716278	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696072	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696086	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764810	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764823	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.1145/3767295.3803570	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.554	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.naacl-long.347	bibliography
-notes/papers/tokencake.md	https://dx.doi.org/10.52202/085713-4208	bibliography
 notes/papers/tokencake.md	https://gemini.google/overview/deep-research	bibliography
 notes/papers/tokencake.md	https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	bibliography
 notes/papers/tokencake.md	https://huggingface.co/datasets/AlignmentLab-AI/agentcode	bibliography
@@ -250,6 +250,5 @@ notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/has
 notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	bibliography
 notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	bibliography
 notes/papers/tokencake.md	https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	bibliography
-notes/papers/tokendance.md	https://dx.doi.org/10.52202/079017-0040	bibliography
 notes/papers/tokendance.md	https://github.com/openclaw/openclaw	bibliography
 notes/papers/tokendance.md	https://www.moltbook.com/	bibliography

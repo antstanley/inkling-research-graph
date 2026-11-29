@@ -15,7 +15,7 @@ SEEDS = ("https://github.com/Eriskii/erisinky", "https://eriskii.net/research/in
 LINK = re.compile(r"\]\((https?://[^\s)]+)\)")
 URL_LINE = re.compile(r"^resource: ['\"]?(https?://[^\s'\"]+)", re.M)
 ACADEMIC_HOSTS = {
-    "arxiv.org", "aclanthology.org", "openreview.net", "doi.org", "dl.acm.org",
+    "arxiv.org", "aclanthology.org", "openreview.net", "doi.org", "dx.doi.org", "dl.acm.org",
     "proceedings.neurips.cc", "papers.neurips.cc", "proceedings.mlsys.org",
     "proceedings.mlr.press", "ieeexplore.ieee.org", "usenix.org", "www.usenix.org",
     "pmlr.org", "semanticscholar.org", "api.semanticscholar.org",
@@ -47,7 +47,7 @@ def read_rows(path):
 
 
 def main():
-    rows = {row["url"]: row for row in read_rows(QUEUE)}
+    rows = {row["url"]: row for row in read_rows(QUEUE) if canonical_url(row["url"])}
     discovered = {}
     summaries = {}
     edges = set()

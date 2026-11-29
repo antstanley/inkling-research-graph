@@ -1,3 +1,9 @@
+---
+type: document
+title: Web and repository reference queue
+description: Reproducible queue for nonacademic source links and review coverage.
+---
+
 # Web and repository reference queue
 
 Run `python3 webcrawl/update.py` from the workspace to refresh the URL queue and directed edges. The script reads the OKF notes, attributed bibliography entries, and `references.tsv`. Add primary-source links to a note after reviewing it. Use `references.tsv` for source links that do not have a corresponding note or that need an explicit relation.
