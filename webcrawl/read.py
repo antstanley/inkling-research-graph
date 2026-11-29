@@ -160,7 +160,7 @@ def make_job(row, url, passages, scope, *, ordinal=None, total=1):
     return {"directory": str(directory), "command": shlex.join(invocation)}
 
 
-def stage_jobs(db, count, manifest, full_body):
+def stage_jobs(db, count, manifest, full_body, focus):
     db.execute("BEGIN IMMEDIATE")
     with QUEUE.open() as queue:
         known_notes = {row["url"]: row["summary"] for row in csv.DictReader(queue, delimiter="\t")
@@ -182,6 +182,8 @@ def stage_jobs(db, count, manifest, full_body):
     rows = []
     expiry = time.time() - 900
     for row in ready:
+        if focus and row["url"] not in focus:
+            continue
         urls = {row["url"], canonical_url(row["effective_url"])}
         if urls & reviewed:
             continue
@@ -314,7 +316,10 @@ def coverage(db, directory):
             )
         """).fetchone()[0],
         "verified_chunks": db.execute("SELECT count(*) FROM reading_chunks WHERE state='reviewed'").fetchone()[0],
-        "manual_source_notes": sum(1 for _ in directory.parent.glob("*.md")),
+        "manual_source_notes": sum(
+            1 for note in directory.parent.glob("*.md")
+            if re.search(r"^resource: https?://", note.read_text(encoding="utf-8"), re.M)
+        ),
     }
     return json.dumps(result, indent=2) + "\n"
 
@@ -324,6 +329,7 @@ def main():
     parser.add_argument("--db", type=Path, required=True)
     parser.add_argument("--count", type=int, default=6)
     parser.add_argument("--full-body", action="store_true")
+    parser.add_argument("--focus", action="append", default=[])
     parser.add_argument("--collect", type=Path)
     parser.add_argument("--manifest", type=Path)
     parser.add_argument("--coverage", type=Path)
@@ -339,7 +345,7 @@ def main():
         elif args.coverage:
             args.coverage.write_text(coverage(db, args.output), encoding="utf-8")
         else:
-            stage_jobs(db, args.count, args.manifest, args.full_body)
+            stage_jobs(db, args.count, args.manifest, args.full_body, set(args.focus))
 
 
 if __name__ == "__main__":

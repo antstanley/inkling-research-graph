@@ -3,6 +3,7 @@ http://smorgasbook.blogspot.com/2015/04/glasshouse-by-charles-stross.html		summa
 http://www.aclweb.org/anthology/W/W16/W16-2301	3	pending		notes/papers/pagedattention.md
 http://www.antipope.org/charlie/blog-static	3	summarized	notes/web/sol/source-0393b77677332978.md	
 http://www.antipope.org/charlie/blog-static//2007/11/japan-some-impressions.html	3	summarized	notes/web/sol/source-c331de6088ce6e5f.md	
+http://www.antipope.org/charlie/blog-static/2007/05/shaping-the-future.html	3	summarized	notes/web/sol/source-25d3b2168748bc0b.md	
 https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	3	pending		notes/papers/cachegen.md
 https://ai.google.dev/gemini-api/docs/caching?lang=python	2	summarized	notes/web/gemini-caching.md	notes/papers/epic.md
 https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	3	summarized	notes/web/meta-llama-3-2.md	notes/papers/kvlink.md
@@ -107,10 +108,19 @@ https://docs.openclaw.ai/concepts/architecture	3	summarized	notes/web/sol/source
 https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	
 https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	
 https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	
+https://docs.openclaw.ai/gateway/config-agents	4	summarized	notes/web/sol/source-024ad0831f3fb04f.md	
+https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent		summarized	notes/web/sol/source-57a4f5253b5c6550.md	
+https://docs.openclaw.ai/gateway/config-agents/sandbox	4	summarized	notes/web/sol/source-c26733d6d8158be5.md	
+https://docs.openclaw.ai/gateway/config-gateway	4	summarized	notes/web/sol/source-fd021eada97d6985.md	
+https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents		summarized	notes/web/sol/source-38e48706e031da4c.md	
 https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	
+https://docs.openclaw.ai/gateway/configuration-reference	4	summarized	notes/web/sol/source-72a9508ca90ab51d.md	
 https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	
+https://docs.openclaw.ai/gateway/secrets/runtime-model		summarized	notes/web/sol/source-cf72974c9483e072.md	
 https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5eec5af2980a4a.md	
 https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	
+https://docs.openclaw.ai/gateway/security/tool-permissions	4	summarized	notes/web/sol/source-a042b1b170b173c7.md	
+https://docs.openclaw.ai/gateway/security/trust-model	4	summarized	notes/web/sol/source-113b0aba40266606.md	
 https://docs.openclaw.ai/help/faq	3	summarized	notes/web/sol/source-5b41c8e8fb4e00db.md	
 https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	
 https://docs.openclaw.ai/install/updating	3	summarized	notes/web/sol/source-e349b00d0a8e624e.md	

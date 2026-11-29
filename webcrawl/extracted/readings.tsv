@@ -1,5 +1,5 @@
 url	state	detail	updated_at
-http://craphound.com/unwirer	partial review	6/7 chunks verified	1795946111
+http://craphound.com/unwirer	reviewed	notes/web/sol/source-8f4d1d5ed3d7bcfa.md	1795946251
 http://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	notes/web/sol/source-1adacd3e828d1c19.md	1795946112
 http://en.wikipedia.org/wiki/Charles_Stross	reviewed	notes/web/sol/source-5540d0b749241942.md	1795945475
 http://handle.itu.int/11.1002/1000/11746	reviewed	notes/web/sol/source-7ad8d590ccccc0b1.md	1795945475
@@ -9,10 +9,12 @@ http://msdn.microsoft.com/en-us/library/ms691424(VS.85).aspx	reviewed	notes/web/
 http://smorgasbook.blogspot.ca/2015/04/glasshouse-by-charles-stross.html	reviewed	notes/web/sol/source-aa212ec8e54454fe.md	1795945488
 http://standards.ieee.org/develop/regauth	reviewed	notes/web/sol/source-8a019fbf448046e8.md	1795945488
 http://unlicense.org/	reviewed	notes/web/sol/source-1d81b43112ca5990.md	1795945489
-http://upnp.org/resources/draft-leach-uuids-guids-00.txt	reviewed	notes/web/sol/source-2e81911510250e0f.md	1795945489
+http://upnp.org/resources/draft-leach-uuids-guids-00.txt	reviewed	notes/web/sol/source-2e81911510250e0f.md	1795946265
 http://www.aclweb.org/anthology/W/W16/W16-2301	reviewed	notes/web/sol/source-ffca4b9ae6368db2.md	1795945489
-http://www.antipope.org/charlie/blog-static	reviewed	notes/web/sol/source-0393b77677332978.md	1795945489
-http://www.antipope.org/charlie/blog-static//2007/11/japan-some-impressions.html	reviewed	notes/web/sol/source-c331de6088ce6e5f.md	1795945489
+http://www.antipope.org/charlie/blog-static	reviewed	notes/web/sol/source-0393b77677332978.md	1795946252
+http://www.antipope.org/charlie/blog-static//2007/11/japan-some-impressions.html	reviewed	notes/web/sol/source-c331de6088ce6e5f.md	1795946265
+http://www.antipope.org/charlie/blog-static/2007/05/shaping-the-future.html	reviewed	notes/web/sol/source-25d3b2168748bc0b.md	1795946295
+http://www.antipope.org/charlie/blog-static/2007/06/the-high-frontier-redux.html	partial review	33/62 chunks verified	1795946366
 https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
 https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
 https://aistudio.google.com/docs/text-generation	invalid response	Finding lacks a valid consecutive source excerpt	1795944701
@@ -90,12 +92,21 @@ https://docs.openclaw.ai/channels	reviewed	notes/web/sol/source-6569d3b4860a9428
 https://docs.openclaw.ai/cli	reviewed	notes/web/sol/source-1c94e041aa129be8.md	1795945033
 https://docs.openclaw.ai/concepts/architecture	reviewed	notes/web/sol/source-5b5d95decb12eedd.md	1795945033
 https://docs.openclaw.ai/concepts/model-providers	reviewed	notes/web/sol/source-765866245bcc1fc2.md	1795945033
-https://docs.openclaw.ai/concepts/models	reviewed	notes/web/sol/source-a33e7bf926eb475c.md	1795945033
+https://docs.openclaw.ai/concepts/models	reviewed	notes/web/sol/source-a33e7bf926eb475c.md	1795946883
 https://docs.openclaw.ai/gateway	reviewed	notes/web/sol/source-5d4c758348ef046a.md	1795945033
+https://docs.openclaw.ai/gateway/config-agents	reviewed	notes/web/sol/source-024ad0831f3fb04f.md	1795946689
+https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	reviewed	notes/web/sol/source-57a4f5253b5c6550.md	1795946715
+https://docs.openclaw.ai/gateway/config-agents/sandbox	reviewed	notes/web/sol/source-c26733d6d8158be5.md	1795946767
+https://docs.openclaw.ai/gateway/config-gateway	reviewed	notes/web/sol/source-fd021eada97d6985.md	1795946607
+https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	reviewed	notes/web/sol/source-38e48706e031da4c.md	1795946729
 https://docs.openclaw.ai/gateway/configuration	reviewed	notes/web/sol/source-4ddc0690c3356fd0.md	1795945034
+https://docs.openclaw.ai/gateway/configuration-reference	reviewed	notes/web/sol/source-72a9508ca90ab51d.md	1795946677
 https://docs.openclaw.ai/gateway/sandboxing	reviewed	notes/web/sol/source-2ad27f91521b8681.md	1795945034
+https://docs.openclaw.ai/gateway/secrets/runtime-model	reviewed	notes/web/sol/source-cf72974c9483e072.md	1795946620
 https://docs.openclaw.ai/gateway/security	reviewed	notes/web/sol/source-3a5eec5af2980a4a.md	1795945034
 https://docs.openclaw.ai/gateway/security/exposure-runbook	reviewed	notes/web/sol/source-70cc6e125a6b994a.md	1795945047
+https://docs.openclaw.ai/gateway/security/tool-permissions	reviewed	notes/web/sol/source-a042b1b170b173c7.md	1795946754
+https://docs.openclaw.ai/gateway/security/trust-model	reviewed	notes/web/sol/source-113b0aba40266606.md	1795946741
 https://docs.openclaw.ai/gateway/telemetry	invalid response	Finding lacks a valid consecutive source excerpt	1795945047
 https://docs.openclaw.ai/help/faq	reviewed	notes/web/sol/source-5b41c8e8fb4e00db.md	1795945047
 https://docs.openclaw.ai/install	reviewed	notes/web/sol/source-8f6ae2f941a2a4b2.md	1795945047
@@ -105,13 +116,13 @@ https://docs.openclaw.ai/nodes	reviewed	notes/web/sol/source-a9670aeff73813a5.md
 https://docs.openclaw.ai/platforms	reviewed	notes/web/sol/source-9eb6584637ccdec6.md	1795945048
 https://docs.openclaw.ai/plugins	insufficient source	Insufficient publisher prose	1795945048
 https://docs.openclaw.ai/start/getting-started	reviewed	notes/web/sol/source-35378b853faa8921.md	1795945064
-https://docs.openclaw.ai/start/multiplayer	reviewed	notes/web/sol/source-2e90764bba74c387.md	1795945064
+https://docs.openclaw.ai/start/multiplayer	reviewed	notes/web/sol/source-2e90764bba74c387.md	1795946884
 https://docs.openclaw.ai/start/setup	reviewed	notes/web/sol/source-fc9c2b37ae09ccc5.md	1795945064
 https://docs.openclaw.ai/start/why-openclaw	reviewed	notes/web/sol/source-eccfa9f3aecf3033.md	1795945065
 https://docs.openclaw.ai/tools	reviewed	notes/web/sol/source-9d5922c2ac060c5c.md	1795945065
-https://docs.openclaw.ai/tools/skills	reviewed	notes/web/sol/source-7b31737420ddc694.md	1795945065
-https://docs.openclaw.ai/tools/slash-commands	reviewed	notes/web/sol/source-f4da0defa401e7f6.md	1795945065
-https://docs.openclaw.ai/web/control-ui	reviewed	notes/web/sol/source-843f34d68c365501.md	1795945065
+https://docs.openclaw.ai/tools/skills	reviewed	notes/web/sol/source-7b31737420ddc694.md	1795946898
+https://docs.openclaw.ai/tools/slash-commands	reviewed	notes/web/sol/source-f4da0defa401e7f6.md	1795946898
+https://docs.openclaw.ai/web/control-ui	reviewed	notes/web/sol/source-843f34d68c365501.md	1795946911
 https://docs.openclaw.ai/web/tui	reviewed	notes/web/sol/source-d0e8bd20ee421ec7.md	1795945078
 https://docs.openvino.ai/	reviewed	notes/web/sol/source-60802c7bdfe4809b.md	1795945078
 https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	invalid response	Finding lacks a valid consecutive source excerpt	1795945079

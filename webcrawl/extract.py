@@ -543,6 +543,7 @@ def main():
     command.add_parser("scrub-referrals")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
+    pending.add_argument("--focus", action="append", default=[])
     receive = command.add_parser("ingest")
     receive.add_argument("url")
     receive.add_argument("body", type=Path)
@@ -567,11 +568,12 @@ def main():
         elif options.command == "refresh-traversal":
             refresh_traversal(db)
         elif options.command == "pending":
+            flags = (" AND url IN (" + ",".join("?" for _ in options.focus) + ")") if options.focus else ""
             rows = db.execute("""
                 SELECT url FROM documents WHERE status IN ('pending', 'retry')
                 AND depth <= ? AND retry_at <= ?
-                ORDER BY depth, attempts, url LIMIT ?
-            """, (MAX_DEPTH, time.time(), options.count))
+            """ + flags + " ORDER BY depth, attempts, url LIMIT ?",
+               (MAX_DEPTH, time.time(), *options.focus, options.count))
             print(json.dumps([row["url"] for row in rows]))
         elif options.command == "ingest":
             ingest(db, options.url, options.body, json.loads(options.metadata))

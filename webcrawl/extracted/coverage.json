@@ -1,8 +1,8 @@
 {
   "single_pass_full_extracted_prose": 143,
-  "single_pass_selected_passages": 24,
-  "chunked_full_extracted_body": 15,
+  "single_pass_selected_passages": 15,
+  "chunked_full_extracted_body": 34,
   "chunked_pages_in_progress": 1,
-  "verified_chunks": 77,
+  "verified_chunks": 175,
   "manual_source_notes": 99
 }

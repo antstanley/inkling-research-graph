@@ -1,6 +1,6 @@
 // Execute from the Codex tool loop after loading this function.
 // Each curl command uses only the approved direct HTTP transport.
-(async function runWebBatch(tools, database, count = 10) {
+(async function runWebBatch(tools, database, count = 10, focus = []) {
   const quote = (value) => "'" + String(value).replace(/'/g, "'\\''") + "'";
   const execute = async (parts) => tools.exec_command({
     cmd: parts[0] === "curl"
@@ -9,7 +9,7 @@
     max_output_tokens: 5000,
   });
   const verb = ["python3", "webcrawl/extract.py", "--db", database];
-  const queue = await execute([...verb, "pending", "--count", count]);
+  const queue = await execute([...verb, "pending", "--count", count, ...focus.flatMap(url => ["--focus", url])]);
   if (queue.exit_code !== 0) throw new Error(queue.output);
   const urls = JSON.parse(queue.output);
   const temporary = await execute(["mktemp", "-d", "/tmp/inkling-citations.XXXXXX"]);
