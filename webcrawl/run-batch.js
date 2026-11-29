@@ -22,7 +22,11 @@
   ]);
   if (queue.exit_code !== 0) throw new Error(queue.output);
   const urls = JSON.parse(queue.output);
-  const temporary = await execute(["mktemp", "-d", "/tmp/inkling-citations.XXXXXX"]);
+  if (!urls.length) return [];
+  const location = "from pathlib import Path; root=Path.cwd()/'.jj'; print(root if root.is_dir() and not root.is_symlink() else '/tmp')";
+  const cache = await execute(["python3", "-B", "-c", location]);
+  if (cache.exit_code !== 0) throw new Error(cache.output);
+  const temporary = await execute(["mktemp", "-d", cache.output.trim() + "/inkling-citations.XXXXXX"]);
   if (temporary.exit_code !== 0) throw new Error(temporary.output);
   const directory = temporary.output.trim();
   const transport = [

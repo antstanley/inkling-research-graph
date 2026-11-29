@@ -23,6 +23,7 @@ from update import QUEUE, canonical_url, inline_destination
 
 MAX_DEPTH = 128
 MAX_ATTEMPTS = 4
+DOCUMENT_PART_BYTES = 960 * 1024
 STRUCTURED_DOCUMENT_MIMES = ("application/pdf", DOCX_MIME)
 READABLE_MIMES = ("text/html", "text/plain", "text/markdown", *STRUCTURED_DOCUMENT_MIMES)
 SNAPSHOT_TABLES = (
@@ -42,6 +43,7 @@ ASSET_EXTENSIONS = {
 IGNORED_REGIONS = {"head", "title", "nav", "footer", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
 CODE_REGIONS = {"code", "pre", "kbd", "samp"}
+CACHE_ROOTS = (Path("/tmp").resolve(), Path(__file__).resolve().parents[1] / ".jj")
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
 IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
@@ -534,7 +536,7 @@ def local_source(path):
     return (
         path.name.isdigit() and path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
         and path.parent.name.startswith("inkling-citations.")
-        and path.parent.resolve().parent == Path("/tmp").resolve()
+        and path.parent.resolve().parent in CACHE_ROOTS
         and path.stat().st_uid == os.getuid() and path.parent.stat().st_uid == os.getuid()
         and path.stat().st_size <= 2_500_000
     )
@@ -548,7 +550,8 @@ def scan_sources(db, required):
             matches[fingerprint] = path
     if required <= matches.keys():
         return matches
-    for path in Path("/tmp").glob("inkling-citations.*/*"):
+    candidates = (path for root in CACHE_ROOTS for path in root.glob("inkling-citations.*/*"))
+    for path in candidates:
         if path in indexed or not local_source(path):
             continue
         fingerprint = sha256(path.read_bytes()).hexdigest()
@@ -642,7 +645,9 @@ def write_snapshot(db, directory):
                     writer.writerow(row)
         for snapshot in staged.iterdir():
             destination = directory / snapshot.name
-            if snapshot.name == "links.tsv":
+            if snapshot.name == "documents.tsv":
+                publish_table(snapshot, destination, part_bytes=DOCUMENT_PART_BYTES)
+            elif snapshot.name == "links.tsv":
                 publish_table(snapshot, destination)
             else:
                 snapshot.replace(destination)

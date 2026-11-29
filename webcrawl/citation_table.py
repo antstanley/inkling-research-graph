@@ -30,14 +30,14 @@ def publish_artifact(source, destination):
         temporary.unlink(missing_ok=True)
 
 
-def publish_table(source, destination):
+def publish_table(source, destination, *, part_bytes=PART_BYTES):
     manifest = manifest_path(destination)
     if not manifest.is_file() and source.stat().st_size < PACK_THRESHOLD:
         publish_artifact(source, destination)
         return destination
     with tempfile.TemporaryDirectory(prefix=".citation-parts-", dir=destination.parent) as temporary:
         staged = Path(temporary)
-        parts = set(write_citation_parts(source, staged))
+        parts = set(write_citation_parts(source, staged, part_bytes=part_bytes))
         manifest.parent.mkdir(exist_ok=True)
         for part in parts:
             (staged / part).replace(manifest.parent / part)
@@ -49,7 +49,7 @@ def publish_table(source, destination):
     return manifest
 
 
-def write_citation_parts(table, directory):
+def write_citation_parts(table, directory, *, part_bytes=PART_BYTES):
     directory.mkdir(parents=True, exist_ok=True)
     digest = sha256()
     parts = []
@@ -63,7 +63,7 @@ def write_citation_parts(table, directory):
     block = bytearray()
     with table.open("rb") as source:
         for line in source:
-            if block and len(block) + len(line) > PART_BYTES:
+            if block and len(block) + len(line) > part_bytes:
                 write_part(block)
                 block.clear()
             block.extend(line)
