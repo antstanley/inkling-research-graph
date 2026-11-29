@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-from citation_table import citation_rows, manifest_path
+from citation_table import citation_exclusions, citation_key, citation_rows, manifest_path
 from public_fetch import referral_restriction
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,7 +14,6 @@ QUEUE = ROOT / "webcrawl/queue.tsv"
 REFERENCES = ROOT / "webcrawl/references.tsv"
 EDGES = ROOT / "webcrawl/edges.tsv"
 FIELDS = ("url", "depth", "status", "summary", "cited_by")
-CITATION_KEY_FIELDS = ("citing_note", "target", "source_locator", "relation")
 SEEDS = ("https://github.com/Eriskii/erisinky", "https://eriskii.net/research/inkling-ikv")
 LINK = re.compile(r"\]\((?=<?https?://)")
 URL_LINE = re.compile(r"^resource: ['\"]?(https?://[^\s'\"]+)", re.M)
@@ -127,10 +126,7 @@ def main():
                 adjacency[source].add((str(linked.relative_to(ROOT)), 1))
     for row in read_rows(REFERENCES):
         add_reference(row["source"], row["target"], row["relation"])
-    exclusions = {
-        tuple(row[field] for field in CITATION_KEY_FIELDS)
-        for row in read_rows(ROOT / "crawl/excluded-citations.tsv")
-    }
+    exclusions = citation_exclusions(ROOT / "crawl/excluded-citations.tsv")
     excluded_targets = set()
     graph = ROOT / "graph/citations.tsv"
     if graph.is_file() or manifest_path(graph).is_file():
@@ -138,7 +134,7 @@ def main():
             if "citing_note" not in row or not row.get("target") or row.get("relation") == "unresolved citation":
                 continue
             target = canonical_url(row["target"]) or row["target"]
-            if tuple(row.get(field, "") for field in CITATION_KEY_FIELDS) in exclusions:
+            if citation_key(row) in exclusions:
                 excluded_targets.add(target)
                 continue
             adjacency[row["citing_note"]].add((target, 1))

@@ -12,6 +12,7 @@ import tempfile
 PACK_THRESHOLD = 44 * 1024 * 1024
 PART_BYTES = 4 * 1024 * 1024
 PART_NAME = re.compile(r"part-\d{5,}-[0-9a-f]{16}\.tsv\.gz")
+CITATION_KEY_FIELDS = ("citing_note", "target", "source_locator", "relation")
 
 
 def manifest_path(table):
@@ -105,3 +106,13 @@ def citation_lines(table):
 
 def citation_rows(table):
     return csv.DictReader(citation_lines(table), delimiter="\t")
+
+
+def citation_key(row):
+    return tuple(row.get(field, "") for field in CITATION_KEY_FIELDS)
+
+
+def citation_exclusions(path):
+    if not (path.is_file() or manifest_path(path).is_file()):
+        return set()
+    return {citation_key(row) for row in citation_rows(path)}

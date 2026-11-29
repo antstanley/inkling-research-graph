@@ -13,7 +13,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
 sys.path.insert(0, str(ROOT / 'webcrawl'))
-from citation_table import citation_rows
+from citation_table import citation_exclusions, citation_key, citation_rows
 
 temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-')
 database = Path(temporary.name) / 'graph.sqlite'
@@ -74,8 +74,10 @@ for source,target in db.execute('''SELECT DISTINCT coalesce(a.canonical_id,a.id)
     JOIN works a ON a.id=c.citing JOIN works b ON b.id=c.cited
     WHERE s.url LIKE 'https://api.openalex.org/%' '''):
     edges.add((node(source),node(target),1))
+excluded_rows = citation_exclusions(ROOT/'crawl/excluded-citations.tsv')
 for row in citation_rows(PAGE/'citations.tsv'):
-    edges.add((node(row['citing_note']),node(row['target']),0))
+    if citation_key(row) not in excluded_rows:
+        edges.add((node(row['citing_note']),node(row['target']),0))
 payload = json.dumps([nodes,sorted(edges)],ensure_ascii=False,separators=(',',':')).encode()
 encoded = base64.b64encode(gzip.compress(payload,mtime=0)).decode()
 template = (PAGE/'explorer.template').read_text()
