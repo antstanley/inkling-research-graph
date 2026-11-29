@@ -155,6 +155,8 @@ W4387293261	https://arxiv.org/abs/2307.03172	https://arxiv.org/pdf/2309.16797v1#
 W4387559178	https://arxiv.org/abs/2305.14152	https://arxiv.org/pdf/2310.04564v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4387559790	https://arxiv.org/abs/2308.10882	https://arxiv.org/pdf/2310.05209v2#page=13	complete arXiv DOI and sole revision verified on the physical PDF page
 W4387559790	https://arxiv.org/abs/2308.12950	https://arxiv.org/pdf/2310.05209v2#page=13	complete arXiv DOI verified on the physical PDF page, exact revision unresolved
+W4387559790	https://doi.org/10.1109/SC41405.2020.00024	https://arxiv.org/html/2310.05209v2#bib.bib41	registered publisher citation verified against primary bibliography
+W4387559790	https://doi.org/10.1109/SC41405.2020.00024	https://arxiv.org/pdf/2310.05209v2#page=13	registered publisher citation verified against primary bibliography
 W4387559790	https://doi.org/10.1162/tacl_a_00276	https://arxiv.org/pdf/2310.05209v2#page=12	complete DOI verified on the physical PDF page and in ACL Anthology
 W4387559790	https://doi.org/10.1609/aaai.v34i05.6239	https://arxiv.org/pdf/2310.05209v2#page=10	complete DOI verified on the physical PDF page and in the publisher registration
 W4387559790	https://doi.org/10.1609/aaai.v34i05.6399	https://arxiv.org/pdf/2310.05209v2#page=14	complete DOI verified on the physical PDF page and in the publisher registration
@@ -163,6 +165,8 @@ W4387559790	https://doi.org/10.18653/v1/2023.acl-long.816	https://arxiv.org/pdf/
 W4387559790	https://doi.org/10.18653/v1/d18-1260	https://arxiv.org/pdf/2310.05209v2#page=12	complete DOI verified on the physical PDF page and in ACL Anthology
 W4387559790	https://doi.org/10.18653/v1/p16-1144	https://arxiv.org/pdf/2310.05209v2#page=13	complete DOI verified on the physical PDF page and in ACL Anthology
 W4387559790	https://doi.org/10.18653/v1/p19-1472	https://arxiv.org/pdf/2310.05209v2#page=15	complete DOI verified on the physical PDF page and in ACL Anthology
+W4387559790	https://doi.org/10.21437/interspeech.2016-876	https://arxiv.org/html/2310.05209v2#bib.bib52	registered publisher citation verified against primary bibliography
+W4387559790	https://doi.org/10.21437/interspeech.2016-876	https://arxiv.org/pdf/2310.05209v2#page=14	registered publisher citation verified against primary bibliography
 W4387560542	https://arxiv.org/abs/2308.12950	https://arxiv.org/pdf/2310.05915v1#page=14	arXiv family verified from the original bibliography, exact revision unresolved
 W4388657677	https://arxiv.org/abs/2111.04198	https://arxiv.org/pdf/2110.06612v3#page=10	arXiv family verified by printed ID and title, exact revision unresolved
 W4388657677	https://doi.org/10.18653/v1/2021.acl-long.137	https://arxiv.org/pdf/2110.06612v3#page=10	complete DOI verified against printed citation and primary publication
@@ -175,6 +179,7 @@ W4388778348	https://arxiv.org/abs/2307.06908	https://aclanthology.org/2023.tacl-
 W4388778348	https://doi.org/10.18653/v1/2020.acl-main.173	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4388778348	https://doi.org/10.18653/v1/2022.acl-long.229	https://aclanthology.org/2023.tacl-1.75.pdf#page=13	complete DOI verified against printed citation and primary publication
 W4389104713	https://arxiv.org/abs/2206.01335	https://arxiv.org/pdf/2302.06527v4#page=19	arXiv family verified from the original bibliography, exact revision unresolved
+W4389326242	https://doi.org/10.21437/interspeech.2023-1036	https://arxiv.org/html/2312.00752v2#bib.bibx29	registered publisher citation verified against primary bibliography
 W4390690464	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2401.02954v1#page=28	arXiv family verified from the original bibliography, exact revision unresolved
 W4391631327	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2402.03300v3#page=26	arXiv family verified from the original bibliography, exact revision unresolved
 W4391876619	https://doi.org/10.1145/3491102.3502030	https://aclanthology.org/2024.tacl-1.9.pdf#page=12	complete DOI verified against printed citation and primary publication
@@ -234,6 +239,7 @@ W4404534210	https://arxiv.org/abs/2406.13692	https://arxiv.org/pdf/2311.05232v2#
 W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp-main.924.pdf#page=6	arXiv work verified by registered metadata and author list, exact revision unresolved
 W4404906917	https://arxiv.org/abs/2311.05437	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4404906917	https://arxiv.org/abs/2311.14332	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4405898980	source-b12c661f59af70d7fd7b2f7c86d42217656daec4b98c46bce1e18c8703823d13	https://arxiv.org/pdf/2412.05311v1#page=9	only predated version
 W4405903187	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2412.19437v2#page=43	arXiv family verified from the original bibliography, exact revision unresolved
 W4405903187	https://arxiv.org/abs/2405.04434	https://arxiv.org/pdf/2412.19437v2#page=37	arXiv family verified from the original bibliography, exact revision unresolved
 W4405903187	https://arxiv.org/abs/2406.11931	https://arxiv.org/pdf/2412.19437v2#page=37	arXiv family verified from the original bibliography, exact revision unresolved
@@ -252,23 +258,92 @@ W4407764033	https://arxiv.org/abs/2408.15237	https://proceedings.neurips.cc/pape
 W4407764033	https://arxiv.org/abs/2412.16339	https://proceedings.neurips.cc/paper_files/paper/2025/file/19eae75beed66321d62272e794a9c2ac-Paper-Conference.pdf#page=11	arXiv family verified by printed ID and title, exact revision unresolved
 W4408738433	https://arxiv.org/abs/2205.01068	https://atlarge-research.com/pdfs/2025-cheops-llm.pdf#page=10	arXiv family verified from the original bibliography, exact revision unresolved
 W4408738433	https://arxiv.org/abs/2409.04992	https://atlarge-research.com/pdfs/2025-cheops-llm.pdf#page=9	arXiv family verified from the original bibliography, exact revision unresolved
+W4408844835	https://arxiv.org/abs/2401.01313	https://arxiv.org/html/2410.05004v1#bib.bib49	cited arXiv family verified; cited revision unresolved
+W4408844835	https://arxiv.org/abs/2401.01313	https://arxiv.org/pdf/2410.05004v1#page=15	cited arXiv family verified; cited revision unresolved
+W4408844835	https://doi.org/10.1145/3341301.3359646	https://arxiv.org/html/2410.05004v1#bib.bib37	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3341301.3359646	https://arxiv.org/pdf/2410.05004v1#page=15	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3492321.3519554	https://arxiv.org/html/2410.05004v1#bib.bib56	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3492321.3519554	https://arxiv.org/pdf/2410.05004v1#page=16	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3575693.3575703	https://arxiv.org/html/2410.05004v1#bib.bib18	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3575693.3575703	https://arxiv.org/pdf/2410.05004v1#page=14	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3600006.3613169	https://arxiv.org/html/2410.05004v1#bib.bib46	registered publisher citation verified against primary bibliography
+W4408844835	https://doi.org/10.1145/3600006.3613169	https://arxiv.org/pdf/2410.05004v1#page=15	registered publisher citation verified against primary bibliography
+W4408844835	source-166aab67049a999424f56a497b9d05667dbe0605c3f477f61d85c12ece14b218	https://arxiv.org/html/2410.05004v1#bib.bib12	only arXiv version compatible with the citation and edition date
+W4408844835	source-166aab67049a999424f56a497b9d05667dbe0605c3f477f61d85c12ece14b218	https://arxiv.org/pdf/2410.05004v1#page=14	only arXiv version compatible with the citation and edition date
 W4408847395	https://arxiv.org/abs/2103.03330	https://arxiv.org/pdf/2312.05516v3#page=15	arXiv family verified by printed ID and title, exact revision unresolved
 W4409363627	https://arxiv.org/abs/2309.16157	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928#page=8	arXiv family verified by printed ID and title, exact revision unresolved
+W4410823254	https://arxiv.org/abs/1611.01578	https://arxiv.org/html/2502.15816v1#bib.bib137	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
+W4410823254	https://arxiv.org/abs/1611.01578	https://arxiv.org/pdf/2502.15816v1#page=8	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
+W4410823254	https://arxiv.org/abs/1611.01578	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
 W4410823254	https://arxiv.org/abs/2301.00774	https://arxiv.org/html/2502.15816v1#bib.bib28	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2301.00774	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2301.00774	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	cited arXiv family verified by title and lead author, revision unresolved
+W4410823254	https://arxiv.org/abs/2303.08999	https://arxiv.org/html/2502.15816v1#bib.bib135	mixed record with 2021 conference year and 2023 arXiv identifier
+W4410823254	https://arxiv.org/abs/2303.08999	https://arxiv.org/pdf/2502.15816v1#page=8	mixed record with 2021 conference year and 2023 arXiv identifier
+W4410823254	https://arxiv.org/abs/2303.08999	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	mixed record with 2021 conference year and 2023 arXiv identifier
 W4410823254	https://arxiv.org/abs/2310.15929	https://arxiv.org/html/2502.15816v1#bib.bib65	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2310.15929	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2310.15929	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	cited arXiv family verified by title and lead author, revision unresolved
+W4410823254	https://arxiv.org/abs/2401.16818	https://arxiv.org/html/2502.15816v1#bib.bib101	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2401.16818	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2401.16818	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2402.11295	https://arxiv.org/html/2502.15816v1#bib.bib123	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2402.11295	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2402.11295	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2403.12844	https://arxiv.org/html/2502.15816v1#bib.bib57	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2403.12844	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2403.12844	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	cited arXiv family verified; cited revision unresolved
 W4410823254	https://arxiv.org/abs/2408.06646	https://arxiv.org/html/2502.15816v1#bib.bib125	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2408.06646	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv family verified by title and lead author, revision unresolved
 W4410823254	https://arxiv.org/abs/2408.06646	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv family verified by title and lead author, revision unresolved
+W4410823254	https://arxiv.org/abs/2410.13056	https://arxiv.org/html/2502.15816v1#bib.bib11	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2410.13056	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2410.13056	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=6	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.12523	https://arxiv.org/html/2502.15816v1#bib.bib7	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.12523	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.12523	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=6	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.19146	https://arxiv.org/html/2502.15816v1#bib.bib5	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.19146	https://arxiv.org/pdf/2502.15816v1#page=7	cited arXiv family verified; cited revision unresolved
+W4410823254	https://arxiv.org/abs/2411.19146	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=6	cited arXiv family verified; cited revision unresolved
+W4410823254	source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3	https://arxiv.org/html/2502.15816v1#bib.bib2	only arXiv version compatible with the citation and edition date
+W4410823254	source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=6	only arXiv version compatible with the citation and edition date
+W4410823254	source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b	https://arxiv.org/html/2502.15816v1#bib.bib42	only arXiv version compatible with the citation and edition date
+W4410823254	source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-145dbdbee2765d8b0b52f11d94479327704bc00c4a16fbaeb8cf322d05aff30a	https://arxiv.org/html/2502.15816v1#bib.bib46	only arXiv version compatible with the citation and edition date
+W4410823254	source-145dbdbee2765d8b0b52f11d94479327704bc00c4a16fbaeb8cf322d05aff30a	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-145dbdbee2765d8b0b52f11d94479327704bc00c4a16fbaeb8cf322d05aff30a	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-508757cc33c36741086330a26844980299da0bb810c626ca39ce273c2b7e80e0	https://arxiv.org/html/2502.15816v1#bib.bib50	only arXiv version compatible with the citation and edition date
+W4410823254	source-508757cc33c36741086330a26844980299da0bb810c626ca39ce273c2b7e80e0	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-508757cc33c36741086330a26844980299da0bb810c626ca39ce273c2b7e80e0	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-73ba463e87ac1a8ab916eff2dcd37176944a38999d0483926314c18494566cd1	https://arxiv.org/html/2502.15816v1#bib.bib74	sole arXiv revision verified, reading plan uses the official HTML
+W4410823254	source-73ba463e87ac1a8ab916eff2dcd37176944a38999d0483926314c18494566cd1	https://arxiv.org/pdf/2502.15816v1#page=8	sole arXiv revision verified, reading plan uses the official HTML
+W4410823254	source-73ba463e87ac1a8ab916eff2dcd37176944a38999d0483926314c18494566cd1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	sole arXiv revision verified, reading plan uses the official HTML
+W4410823254	source-82912b0db10ff6e5dcc393d5e9dfab1bbcc5451dbd1a82312758d6aa8575eb23	https://arxiv.org/html/2502.15816v1#bib.bib43	only arXiv version compatible with the citation and edition date
+W4410823254	source-82912b0db10ff6e5dcc393d5e9dfab1bbcc5451dbd1a82312758d6aa8575eb23	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-82912b0db10ff6e5dcc393d5e9dfab1bbcc5451dbd1a82312758d6aa8575eb23	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
 W4410823254	source-98e57e4ba7527bdb09d58028dbff0bcd34f4fc2d53f47a2dfe64960f258e7223	https://arxiv.org/html/2502.15816v1#bib.bib121	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-98e57e4ba7527bdb09d58028dbff0bcd34f4fc2d53f47a2dfe64960f258e7223	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-98e57e4ba7527bdb09d58028dbff0bcd34f4fc2d53f47a2dfe64960f258e7223	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv sole revision verified by the printed title and lead author
+W4410823254	source-a33c9b0cfd984057efdef6bd871e6084d56abe255807456eaff8e34e6d661131	https://arxiv.org/html/2502.15816v1#bib.bib85	only arXiv version compatible with the citation and edition date
+W4410823254	source-a33c9b0cfd984057efdef6bd871e6084d56abe255807456eaff8e34e6d661131	https://arxiv.org/pdf/2502.15816v1#page=8	only arXiv version compatible with the citation and edition date
+W4410823254	source-a33c9b0cfd984057efdef6bd871e6084d56abe255807456eaff8e34e6d661131	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	only arXiv version compatible with the citation and edition date
+W4410823254	source-b150e987606e5620eaaa65d41552cdaa91d3ac42ea56e70925eab16a1bffdb1b	https://arxiv.org/html/2502.15816v1#bib.bib100	only predated version with cited title
+W4410823254	source-b150e987606e5620eaaa65d41552cdaa91d3ac42ea56e70925eab16a1bffdb1b	https://arxiv.org/pdf/2502.15816v1#page=8	only predated version with cited title
+W4410823254	source-b150e987606e5620eaaa65d41552cdaa91d3ac42ea56e70925eab16a1bffdb1b	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	only predated version with cited title
 W4410823254	source-d0de08a83899f8059dff584a83071e323d630171cc8ce7b2da129ecf1e2ec90f	https://arxiv.org/html/2502.15816v1#bib.bib112	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-d0de08a83899f8059dff584a83071e323d630171cc8ce7b2da129ecf1e2ec90f	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-d0de08a83899f8059dff584a83071e323d630171cc8ce7b2da129ecf1e2ec90f	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv sole revision verified by the printed title and lead author
+W4410823254	source-e4167bbec31a151ff8ab34ad2b86bc6a8a4071d5cb0ad2ed391c8216ce8ad398	https://arxiv.org/html/2502.15816v1#bib.bib136	only arXiv version compatible with the citation and edition date
+W4410823254	source-e4167bbec31a151ff8ab34ad2b86bc6a8a4071d5cb0ad2ed391c8216ce8ad398	https://arxiv.org/pdf/2502.15816v1#page=8	only arXiv version compatible with the citation and edition date
+W4410823254	source-e4167bbec31a151ff8ab34ad2b86bc6a8a4071d5cb0ad2ed391c8216ce8ad398	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	only arXiv version compatible with the citation and edition date
+W4410823254	source-e446d980304a274c7854e2c7549206200b3828e6099947de5b9fcfcb8064ca7e	https://arxiv.org/html/2502.15816v1#bib.bib39	only arXiv version compatible with the citation and edition date
+W4410823254	source-e446d980304a274c7854e2c7549206200b3828e6099947de5b9fcfcb8064ca7e	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-e446d980304a274c7854e2c7549206200b3828e6099947de5b9fcfcb8064ca7e	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-f5334bfba347756b695c7a1d1b65d23010191dc0d6c3bccfa1b391a1136a45e9	https://arxiv.org/html/2502.15816v1#bib.bib67	only arXiv version compatible with the citation and edition date
+W4410823254	source-f5334bfba347756b695c7a1d1b65d23010191dc0d6c3bccfa1b391a1136a45e9	https://arxiv.org/pdf/2502.15816v1#page=7	only arXiv version compatible with the citation and edition date
+W4410823254	source-f5334bfba347756b695c7a1d1b65d23010191dc0d6c3bccfa1b391a1136a45e9	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=7	only arXiv version compatible with the citation and edition date
 W4410823254	source-f8fd749c248adb84616183f7f05ef13bea668c3162a2bc96f2fc07debf8a9f75	https://arxiv.org/html/2502.15816v1#bib.bib113	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-f8fd749c248adb84616183f7f05ef13bea668c3162a2bc96f2fc07debf8a9f75	https://arxiv.org/pdf/2502.15816v1#page=8	cited arXiv sole revision verified by the printed title and lead author
 W4410823254	source-f8fd749c248adb84616183f7f05ef13bea668c3162a2bc96f2fc07debf8a9f75	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	cited arXiv sole revision verified by the printed title and lead author
@@ -381,10 +456,16 @@ W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/html/2505.17694v2
 W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2212.04088	https://arxiv.org/html/2505.17694v2#bib.bib3	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2212.04088	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2305.08845	https://arxiv.org/html/2505.17694v2#bib.bib24	cited arXiv family verified; cited revision unresolved
 W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/html/2505.17694v2#bib.bib25	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/pdf/2505.17694v2#page=27	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/html/2505.17694v2#bib.bib19	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/pdf/2505.17694v2#page=25	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://doi.org/10.1002/j.1538-7305.1966.tb01709.x	https://arxiv.org/html/2505.17694v2#bib.bib48	registered publisher citation verified against primary bibliography
+W7161581731	https://doi.org/10.1145/1498765.1498785	https://arxiv.org/html/2505.17694v2#bib.bib62	registered publisher citation verified against primary bibliography
+W7161581731	https://doi.org/10.1145/3676641.3716243	https://arxiv.org/html/2505.17694v2#bib.bib61	registered publisher citation verified against primary bibliography
+W7161581731	https://doi.org/10.1145/3725273	https://arxiv.org/html/2505.17694v2#bib.bib10	registered publisher citation verified against primary bibliography
+W7161581731	https://doi.org/10.1145/3749168	https://arxiv.org/html/2505.17694v2#bib.bib9	registered publisher citation verified against primary bibliography
 https://arxiv.org/abs/1510.01444	https://arxiv.org/abs/1512.03107	https://arxiv.org/abs/1510.01444	arXiv withdrawal notice identifies the merged manuscript
 https://en.wikipedia.org/wiki/Hausa_language	https://doi.org/10.1515/9783110639063-010	https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325#cite_note-bondarev-52	printed DOI verified against the named publication
 https://en.wikipedia.org/wiki/Hausa_language	source-f4e7f9f44fa2ac9f0d5a681485dd7d2b89696a4d34696dc8ee6f00e2fe1f58fc	https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325#cite_note-bondarev-52	exact chapter scoped to physical book pages 247–280
