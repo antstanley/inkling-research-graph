@@ -32,11 +32,18 @@ else:
         shutil.copyfileobj(source,destination)
 db = sqlite3.connect(database)
 notes = {}
+direct_notes = {}
 for note in (ROOT/'notes').rglob('*.md'):
     text = note.read_text()
     title = re.search(r'^title: (.+)$',text,re.M)
     if title:
-        notes[str(note.relative_to(ROOT))] = title[1].strip('"')
+        path = str(note.relative_to(ROOT))
+        notes[path] = title[1].strip('"')
+        edition = re.search(r'^source_id: (source-[0-9a-f]{64})$', text, re.M)
+        if edition and note.stem == edition[1]:
+            resource = re.search(r'^resource: (.+)$', text, re.M)
+            if resource:
+                direct_notes[(edition[1], resource[1].strip('"\''))] = path
 works = {}
 titles = dict(notes)
 for key, title in db.execute("SELECT id, json_extract(metadata,'$.title') FROM works WHERE id LIKE 'W%'"):
@@ -50,6 +57,8 @@ for path, key in db.execute('''SELECT n.path,coalesce(w.canonical_id,w.id)
 for key, path, title, url in db.execute('''SELECT id, reading_evidence,
         json_extract(metadata,'$.title'), json_extract(metadata,'$.primary_location.pdf_url')
         FROM works WHERE state='source_only' '''):
+    if path not in notes:
+        path = direct_notes.get((key, url))
     if path in notes:
         works[key] = path
     elif url and url.startswith(('https://', 'http://')) and not referral_restriction(url):
