@@ -19,3 +19,15 @@ Use `workers/sources/<arXiv-ID>.html` or `workers/sources/<OpenAlex-work-ID>.pdf
 Sol runs in a temporary directory with a read-only sandbox and shell, unified execution and web search disabled. The worker passes normalized article prose as data, rejects event logs containing tool actions, checks that supporting excerpts occur in the submitted text, and constructs citation links itself. The source may still influence the wording of a finding. Claim-level fact checking remains a separate review step, particularly for metrics and limitations.
 
 The `review_scope` field records whether the worker used all available extracted prose or selected passages. The incremental bibliography exporter records the source version, hash, coverage, anchor, and any available target. It preserves earlier records when source files are absent. Run `python3 workers/export_bibliographies.py --prune-cache` after a batch to release completed, hash-matching source files whose bibliography is already recorded. The regular `--fetch` worker also runs the exporter as its cache approaches the `--cache-max-mib` limit.
+
+## Full extracted-text review
+
+The chunk worker records a fixed source version and byte hash, divides the extracted text into ordered chunks and stores per-chunk evidence in SQLite. HTML coverage includes body headings, prose, lists, table text and appendices. HTML references are exported separately. PDF coverage includes the text extracted from all pages. Image-only content falls outside both extraction methods.
+
+```sh
+python3 workers/full_text_worker.py prepare W4399252473 --fetch
+python3 workers/full_text_worker.py run W4399252473 --limit 8
+python3 workers/full_text_worker.py status W4399252473
+```
+
+Use `stage WORK_ID` and `collect JOB_DIRECTORY` when Sol must run outside the worker process. Expired chunk leases return to the queue. Calling `prepare` again with the same source and extraction retains completed chunks. The tables `full_reviews` and `full_review_chunks` distinguish complete reviews from active or superseded reviews and track characters, anchors, hashes and findings. The existing summary note remains available until every chunk in the new review has verified evidence.

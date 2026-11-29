@@ -3,6 +3,7 @@
 import argparse
 import csv
 import fcntl
+import json
 import tempfile
 from hashlib import sha256
 from html import unescape
@@ -130,7 +131,10 @@ def export_locked(notes, sources, output, prune):
     for note in sorted(notes.glob("W*.md")):
         content = note.read_text(encoding="utf-8")
         digest = SOURCE_HASH.search(content)
-        scope = SCOPE.search(content)
+        scope_match = SCOPE.search(content)
+        scope = scope_match[1] if scope_match else ""
+        if scope.startswith('"'):
+            scope = json.loads(scope)
         match = RESOURCE.search(content)
         if not match:
             continue
@@ -142,7 +146,7 @@ def export_locked(notes, sources, output, prune):
         if previous and digest and all(row[5] in ("", digest[1]) for row in previous):
             for row in previous:
                 row[5] = digest[1]
-                row[6] = scope[1] if scope else row[6]
+                row[6] = scope or row[6]
         else:
             previous = []
         if not digest or not source.is_file() or source.is_symlink():
@@ -160,7 +164,7 @@ def export_locked(notes, sources, output, prune):
                 identity = anchor, label, target or rendered
                 items.setdefault(identity, [
                     note.stem, f"{url}#{anchor}", label, target, rendered,
-                    digest[1], scope[1] if scope else "",
+                    digest[1], scope,
                 ])
             if not items:
                 continue
