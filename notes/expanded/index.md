@@ -86,10 +86,66 @@
 - [Two are Better than One: An Ensemble of Retrieval- and Generation-Based Dialog Systems](W2539809671.md) - Complete extracted-text review.
 - [Neural Machine Translation in Linear Time](W2540404261.md) - Complete extracted-text review.
 - [Cyclical Learning Rates for Training Neural Networks](W2544860310.md) - Complete extracted-text review.
+- [Categorical Reparameterization with Gumbel-Softmax](W2547875792.md) - Complete extracted-text review.
+- [DeepCoder: Learning to Write Programs](W2550100435.md) - Complete extracted-text review.
+- [Bidirectional Attention Flow for Machine Comprehension](W2551396370.md) - Complete extracted-text review.
+- [Learning Recurrent Span Representations for Extractive Question Answering](W2556691798.md) - Complete extracted-text review.
+- [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](W2561238782.md) - Complete extracted-text review.
+- [Language Modeling with Gated Convolutional Networks](W2567070169.md) - Complete extracted-text review.
+- [Improving Neural Language Models with a Continuous Cache](W2571859396.md) - Complete extracted-text review.
+- [RL$^2$: Fast Reinforcement Learning via Slow Reinforcement Learning](W2578206533.md) - Complete extracted-text review.
+- [PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications](W2581236139.md) - Complete extracted-text review.
+- [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](W2581624817.md) - Complete extracted-text review.
+- [SampleRNN: An Unconditional End-to-End Neural Audio Generation Model](W2584032004.md) - Complete extracted-text review.
+- [Learning to Optimize Neural Nets](W2593649546.md) - Complete extracted-text review.
 - [Billion-Scale Similarity Search with GPUs](W2593864460.md) - Complete extracted-text review.
+- [Parallel Multiscale Autoregressive Density Estimation](W2594961016.md) - Complete extracted-text review.
+- [A Structured Self-attentive Sentence Embedding](W2597655663.md) - Complete extracted-text review.
+- [RobustFill: Neural Program Learning under Noisy I/O](W2601273560.md) - Complete extracted-text review.
+- [A New Unbiased and Efficient Class of LSH-Based Samplers and Estimators for Partition Function Computation in Log-Linear Models](W2604653570.md) - Complete extracted-text review.
+- [Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks](W2604763608.md) - Complete extracted-text review.
+- [Factorization tricks for LSTM networks](W2605203995.md) - Complete extracted-text review.
+- [Sharp Minima Can Generalize For Deep Nets](W2605372163.md) - Complete extracted-text review.
+- [Learning to Generate Reviews and Discovering Sentiment](W2606347107.md) - Complete extracted-text review.
+- [RACE: Large-scale ReAding Comprehension Dataset From Examinations](W2606964149.md) - Complete extracted-text review.
+- [Fast Generation for Convolutional Autoregressive Models](W2607821317.md) - Complete extracted-text review.
+- [A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference](W2607892599.md) - Complete extracted-text review.
+- [SearchQA: A New Q&A Dataset Augmented with Context from a Search Engine](W2609826708.md) - Complete extracted-text review.
+- [Efficient Natural Language Response Suggestion for Smart Reply](W2611029872.md) - Complete extracted-text review.
 - [TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension](W2612431505.md) - Complete extracted-text review.
+- [A Deep Reinforced Model for Abstractive Summarization](W2612675303.md) - Complete extracted-text review.
+- [Snapshot Ensembles: Train 1, get M for free](W2612983688.md) - Complete extracted-text review.
+- [Inferring and Executing Programs for Visual Reasoning](W2613404084.md) - Complete extracted-text review.
+- [Convolutional Sequence to Sequence Learning](W2613904329.md) - Complete extracted-text review.
+- [ParlAI: A Dialog Research Software Platform](W2615146352.md) - Complete extracted-text review.
+- [Learning to Prune Deep Neural Networks via Layer-wise Optimal Brain Surgeon](W2618305643.md) - Complete extracted-text review.
+- [Shake-Shake regularization](W2619184049.md) - Complete extracted-text review.
+- [Zero-Shot Relation Extraction via Reading Comprehension](W2624677889.md) - Complete extracted-text review.
+- [Deal or No Deal? End-to-End Learning for Negotiation Dialogues](W2625113742.md) - Complete extracted-text review.
 - [Attention Is All You Need](W2626778328.md) - Complete extracted-text review.
+- [Grounded Language Learning in a Simulated 3D World](W2627585944.md) - Complete extracted-text review.
+- [Pruning Convolutional Neural Networks for Resource Efficient Inference](W2707890836.md) - Complete extracted-text review.
+- [Efficient Attention using a Fixed-Size Memory Representation](W2724346673.md) - Complete extracted-text review.
+- [A parallel corpus of Python functions and documentation strings for automated code documentation and code generation](W2728773317.md) - Complete extracted-text review.
+- [Proximal Policy Optimization Algorithms](W2736601468.md) - Complete extracted-text review.
+- [Learning Transferable Architectures for Scalable Image Recognition](W2736941579.md) - Complete extracted-text review.
+- [Crowdsourcing Multiple Choice Science Questions](W2738674657.md) - Complete extracted-text review.
+- [MEMEN: Multi-layer Embedding with Memory Networks for Machine Comprehension](W2739749670.md) - Complete extracted-text review.
+- [Learned in Translation: Contextualized Word Vectors](W2740711318.md) - Complete extracted-text review.
+- [A Downsampled Variant of ImageNet as an Alternative to the CIFAR datasets](W2741430497.md) - Complete extracted-text review.
+- [Skip RNN: Learning to Skip State Updates in Recurrent Neural Networks](W2749590927.md) - Complete extracted-text review.
+- [StarCraft II: A New Challenge for Reinforcement Learning](W2749807327.md) - Complete extracted-text review.
+- [Unbounded cache model for online language modeling with open vocabulary](W2752497102.md) - Complete extracted-text review.
+- [Parallelizing Linear Recurrent Neural Nets Over Sequence Length](W2754232744.md) - Complete extracted-text review.
+- [A Survey of Machine Learning for Big Code and Naturalness](W2754629507.md) - Complete extracted-text review.
+- [Normalized Direction-preserving Adam](W2755543420.md) - Complete extracted-text review.
+- [Learning to update Auto-associative Memory in Recurrent Neural Networks for Improving Sequence Memorization](W2755728112.md) - Complete extracted-text review.
+- [Simple and Effective Multi-Paragraph Reading Comprehension](W2765390718.md) - Complete extracted-text review.
+- [mixup: Beyond Empirical Risk Minimization](W2765407302.md) - Complete extracted-text review.
+- [Unsupervised Machine Translation Using Monolingual Corpora Only](W2765961751.md) - Complete extracted-text review.
 - [The NarrativeQA Reading Comprehension Challenge](W2779681640.md) - Complete extracted-text review.
+- [Deep Learning using Rectified Linear Units (ReLU)](W2792643794-e609152ecb09.md) - Complete extracted-text review.
+- [Deep Learning using Rectified Linear Units (ReLU)](W2792643794.md) - Complete extracted-text review.
 - [VirtualHome: Simulating Household Activities Via Programs](W2799002257.md) - Complete extracted-text review.
 - [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Complete extracted-text review.
@@ -322,6 +378,7 @@
 - [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Complete extracted-text review.
 - [ChartX and ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning](W4415123899.md) - Complete extracted-text review.
 - [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Complete extracted-text review.
+- [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654-ad6ad7404316.md) - Complete extracted-text review.
 - [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654.md) - Complete extracted-text review.
 - [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Complete extracted-text review.
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](W4415622515.md) - Complete extracted-text review.
