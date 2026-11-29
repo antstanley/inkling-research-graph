@@ -1,3 +1,8 @@
+---
+type: Document
+title: Academic citation crawl
+---
+
 # Academic citation crawl
 
 The crawler records OpenAlex work metadata and outgoing citations in SQLite. The article seeds start at depth 1. Each citation adds one hop, and work IDs and aliases are deduplicated. The default lookup limit is depth 32. A fetched work may expose children beyond the lookup limit, so the frontier can contain depth 33 even if every eligible work has been looked up.
@@ -32,12 +37,25 @@ python3 crawl/citations.py status
 
 When working with an already-fetched, complete OpenAlex work response, use `import-record ARXIV_ID FILE` or `import-record OPENALEX_ID FILE`. The result must contain its canonical OpenAlex ID and `referenced_works`.
 
+`mark-unavailable ID --http-status 404` records an independently verified OpenAlex 404. Use 410 for a permanently removed record.
+
+## Import the source bibliographies
+
+```sh
+python3 crawl/citations.py import-graph graph/citations.tsv
+```
+
+The import walks the source graph from the article and its two project repositories, using their shortest observed paths. DOI, arXiv and OpenAlex references enter the work queue. It preserves source rows without those identifiers, including title-only citations, in `graph_edges`. It also reads the `resource` field from existing paper notes, records their paths in `note_links` and marks those work records summarized. A reviewed paper can still be awaiting a metadata lookup. The original source citation and OpenAlex evidence are retained independently.
+
 ## Evidence and reading progress
 
 - `seeds` records the source that links each starting work.
 - `works` stores each lookup, its shortest observed depth, retry time, canonical ID when resolved, fetched metadata, and review progress.
 - `citations` connects citing and cited IDs. Its `source_id` joins `sources` to identify the exact metadata endpoint that reported the edge.
+- `work_evidence` links fetched records to the source endpoints that supplied their metadata.
 - `skipped_in_batch` records IDs omitted in batch responses for which an individual lookup is still useful.
+- `graph_edges` stores each source reference as captured, with its bibliography locator and the shortest observed citing-source depth.
+- `note_links` connects note paths and their source resources to database work IDs.
 
 The OpenAlex graph reflects that index's historical coverage. An indexed edge is metadata evidence. A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 
@@ -45,7 +63,7 @@ The OpenAlex graph reflects that index's historical coverage. An indexed edge is
 
 Create a consistent, independently resumable copy with `python3 crawl/citations.py snapshot PATH`. Pass `--db PATH` before a command to use the copied state.
 
-The included snapshot contains 1,879 fetched work records and 89,460 distinct citation edges. It has a partially processed depth-3 queue and a discovered frontier at depth 4. Two papers are marked summarized. Nine IDs omitted in batch results still need singleton lookups.
+The included snapshot contains 1,908 fetched work records, 91,605 distinct citing/cited identifier pairs and 27 summarized papers. It has a partially processed depth-3 queue and a discovered frontier at depth 4. It also stores 1,817 source citation rows, including 580 citations awaiting identification from their titles or bibliography text.
 
 ```sh
 gzip -dc crawl/citations-snapshot.sqlite.gz > crawl/restored.sqlite

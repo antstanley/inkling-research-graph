@@ -1,7 +1,9 @@
 """Persist an OpenAlex outgoing-citation crawl in SQLite."""
 
 import argparse
+from collections import defaultdict, deque
 from contextlib import closing
+import csv
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 import json
@@ -12,18 +14,33 @@ import shutil
 import sqlite3
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import parse_qs, quote, urlencode, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 API = "https://api.openalex.org/works/"
 WORK = re.compile(r"W[0-9]+")
 ARXIV = re.compile(r"\d{4}\.\d{4,5}(?:v\d+)?")
+DOI = re.compile(r"10\.\d{4,9}/\S+", re.IGNORECASE)
+INLINE_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5}(?:v\d+)?)\b", re.IGNORECASE)
 MIN_FREE = 512 * 1024 * 1024
 
 
 def lookup(value):
+    if value.startswith(("http://", "https://")):
+        locator = urlsplit(value)
+        if locator.hostname in ("arxiv.org", "www.arxiv.org", "export.arxiv.org"):
+            value = locator.path.split("/")[-1].removesuffix(".pdf")
+        elif locator.hostname in ("doi.org", "dx.doi.org"):
+            value = unquote(locator.path.lstrip("/"))
+    value = value.removeprefix("doi:")
     if ARXIV.fullmatch(value):
         return "doi:10.48550/arXiv." + value.split("v")[0]
+    if value.lower().startswith("10.48550/arxiv."):
+        arxiv = value[len("10.48550/arxiv."):]
+        if ARXIV.fullmatch(arxiv):
+            return lookup(arxiv)
+    if DOI.fullmatch(value):
+        return "doi:" + value.lower()
     return work_id(value)
 
 
@@ -61,6 +78,11 @@ def connect(path):
             id INTEGER PRIMARY KEY,
             url TEXT NOT NULL UNIQUE
         );
+        CREATE TABLE IF NOT EXISTS work_evidence (
+            work_id TEXT NOT NULL REFERENCES works(id),
+            source_id INTEGER NOT NULL REFERENCES sources(id),
+            PRIMARY KEY (work_id, source_id)
+        );
         CREATE TABLE IF NOT EXISTS citations (
             citing TEXT NOT NULL REFERENCES works(id),
             cited TEXT NOT NULL REFERENCES works(id),
@@ -70,6 +92,21 @@ def connect(path):
         CREATE TABLE IF NOT EXISTS skipped_in_batch (
             work_id TEXT PRIMARY KEY REFERENCES works(id),
             evidence TEXT NOT NULL
+        );
+        CREATE TABLE IF NOT EXISTS graph_edges (
+            citing_note TEXT NOT NULL,
+            target TEXT NOT NULL,
+            source_locator TEXT NOT NULL,
+            relation TEXT NOT NULL,
+            source_depth INTEGER,
+            cited_work TEXT REFERENCES works(id),
+            state TEXT NOT NULL,
+            PRIMARY KEY (citing_note, target, source_locator, relation)
+        );
+        CREATE TABLE IF NOT EXISTS note_links (
+            path TEXT PRIMARY KEY,
+            resource TEXT NOT NULL,
+            work_id TEXT NOT NULL REFERENCES works(id)
         );
         CREATE INDEX IF NOT EXISTS work_queue
             ON works (state, depth, retry_at, id);
@@ -95,6 +132,9 @@ def propagate_depths(db):
                 FROM citations JOIN works ON id = citing
                 UNION ALL
                 SELECT canonical_id, depth FROM works WHERE canonical_id IS NOT NULL
+                UNION ALL
+                SELECT alias.id, canonical.depth FROM works AS alias
+                JOIN works AS canonical ON canonical.id = alias.canonical_id
             ), minimums AS (
                 SELECT id, min(depth) AS depth FROM proposals GROUP BY id
             )
@@ -115,6 +155,129 @@ def seed(db, values, evidence):
         propagate_depths(db)
 
 
+def note_resource(path):
+    with path.open() as note:
+        if note.readline().strip() != "---":
+            return None
+        for line in note:
+            if line.strip() == "---":
+                break
+            if line.startswith("resource:"):
+                return line.split(":", 1)[1].strip().strip("\"'")
+    return None
+
+
+def graph_locator(locator):
+    # GitHub repository landing pages and pinned repository views are one node.
+    return re.sub(r"^(https://github\.com/[^/]+/[^/]+)/tree/[^/]+/?$", r"\1",
+                  locator.rstrip("/"))
+
+
+def academic_id(locator):
+    try:
+        return lookup(locator)
+    except ValueError:
+        cited = INLINE_ARXIV.search(locator)
+        return lookup(cited.group(1)) if cited else None
+
+
+def link_alias(db, row, key):
+    if row["reading_state"] != "unread":
+        db.execute("""
+            UPDATE works SET reading_state = ?, reading_evidence = ?
+            WHERE id = ? AND reading_state = 'unread'
+        """, (row["reading_state"], row["reading_evidence"], key))
+    db.execute("""
+        UPDATE works SET canonical_id = ?, state = 'resolved', error = NULL,
+            retry_at = 0 WHERE id = ?
+    """, (key, row["id"]))
+
+
+def link_known_dois(db):
+    for row in db.execute("""
+        SELECT id, json_extract(metadata, '$.doi') AS doi FROM works
+        WHERE state = 'fetched' AND json_extract(metadata, '$.doi') IS NOT NULL
+    """):
+        alias = academic_id(row["doi"])
+        if alias and alias != row["id"]:
+            matching = db.execute("""
+                SELECT * FROM works WHERE id = ? AND state IN ('queued', 'retry', 'unavailable')
+            """, (alias,)).fetchone()
+            if matching:
+                link_alias(db, matching, row["id"])
+
+
+def import_graph(db, filename, root, seeds):
+    resources = {
+        path.relative_to(root).as_posix(): value
+        for path in (root / "notes").rglob("*.md")
+        if (value := note_resource(path))
+    }
+    with filename.open(newline="") as source:
+        edges = list(csv.DictReader(source, delimiter="\t"))
+
+    def normalized(locator):
+        resource = resources.get(locator, locator)
+        return academic_id(resource) or graph_locator(resource)
+
+    outgoing = defaultdict(list)
+    for edge in edges:
+        outgoing[normalized(edge["citing_note"])].append(normalized(edge["target"]))
+
+    # BFS over actual links from the original web seeds, including non-paper nodes.
+    depths = {normalized(value): 0 for value in seeds}
+    queue = deque(depths)
+    while queue:
+        citing = queue.popleft()
+        for cited in outgoing[citing]:
+            if cited not in depths:
+                depths[cited] = depths[citing] + 1
+                queue.append(cited)
+
+    with db:
+        for path, resource in resources.items():
+            key = academic_id(resource)
+            if key is None or key not in depths:
+                continue
+            add_work(db, key, depths[key])
+            db.execute("INSERT OR REPLACE INTO note_links VALUES (?, ?, ?)",
+                       (path, resource, key))
+            db.execute("""
+                UPDATE works SET reading_state = 'summarized', reading_evidence = ?
+                WHERE id = coalesce((SELECT canonical_id FROM works WHERE id = ?), ?)
+            """, (path, key, key))
+
+        for edge in edges:
+            citing = edge["citing_note"]
+            target = edge["target"]
+            evidence = edge["source_locator"]
+            relation = edge["relation"]
+            depth = depths.get(normalized(citing))
+            cited_id = academic_id(resources.get(target, target))
+            state = "external" if target.startswith(("https://", "http://", "notes/")) else "unresolved"
+            if cited_id and depth is not None:
+                add_work(db, cited_id, depth + 1)
+                state = "enqueued"
+                citing_id = academic_id(resources.get(citing, citing))
+                if citing_id:
+                    add_work(db, citing_id, depth)
+                    db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
+                    db.execute("""
+                        INSERT OR IGNORE INTO citations (citing, cited, source_id)
+                        SELECT ?, ?, id FROM sources WHERE url = ?
+                    """, (citing_id, cited_id, evidence))
+            elif cited_id:
+                cited_id = None
+                state = "unreachable"
+            db.execute("""
+                INSERT OR REPLACE INTO graph_edges VALUES (?, ?, ?, ?, ?, ?, ?)
+            """, (citing, target, evidence, relation, depth, cited_id, state))
+        link_known_dois(db)
+        propagate_depths(db)
+
+    print(f"Imported {len(edges)} source citation rows.")
+
+
 def ingest(db, row, data, evidence=None):
     key = work_id(data["id"])
     references = {work_id(url) for url in data["referenced_works"]}
@@ -128,14 +291,20 @@ def ingest(db, row, data, evidence=None):
                 error = NULL, retry_at = 0, canonical_id = NULL WHERE id = ?
         """, (json.dumps(data), datetime.now(timezone.utc).isoformat(), key))
         if key != row["id"]:
-            db.execute("""
-                UPDATE works SET canonical_id = ?, state = 'resolved', error = NULL,
-                    retry_at = 0 WHERE id = ?
-            """, (key, row["id"]))
+            link_alias(db, row, key)
         evidence = evidence or API + row["id"]
         db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
         source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
+        db.execute("INSERT OR IGNORE INTO work_evidence VALUES (?, ?)", (key, source_id))
         shorter_path = key != row["id"]
+        alias = academic_id(data.get("doi") or "")
+        if alias and alias != row["id"]:
+            matching = db.execute("""
+                SELECT * FROM works WHERE id = ? AND state IN ('queued', 'retry', 'unavailable')
+            """, (alias,)).fetchone()
+            if matching:
+                link_alias(db, matching, key)
+                shorter_path = True
         for reference in references:
             prior = db.execute("SELECT depth, state FROM works WHERE id = ?",
                                (reference,)).fetchone()
@@ -251,6 +420,11 @@ def status(db):
     print("Works needing an individual lookup:",
           db.execute("SELECT count(*) FROM skipped_in_batch JOIN works ON id = work_id "
                      "WHERE state IN ('queued', 'retry')").fetchone()[0])
+    print("Source citation rows:")
+    for row in db.execute("""
+        SELECT state, count(*) AS total FROM graph_edges GROUP BY state ORDER BY state
+    """):
+        print(json.dumps(dict(row)))
     print("Queue by depth:")
     for row in db.execute("""
         SELECT depth, state, count(*) AS total FROM works
@@ -289,6 +463,14 @@ def main():
     batch_import.add_argument("--evidence", required=True)
     snapshot = commands.add_parser("snapshot")
     snapshot.add_argument("filename")
+    graph = commands.add_parser("import-graph")
+    graph.add_argument("filename", type=Path)
+    graph.add_argument("--root", type=Path, default=Path("."))
+    graph.add_argument("--root-locator", action="append",
+                       help="Original web seed, with depth zero. Repeat for each seed.")
+    unavailable = commands.add_parser("mark-unavailable")
+    unavailable.add_argument("id")
+    unavailable.add_argument("--http-status", type=int, choices=(404, 410), required=True)
     mark = commands.add_parser("mark")
     mark.add_argument("id")
     mark.add_argument("state", choices=("read", "summarized"))
@@ -301,6 +483,13 @@ def main():
             run(db, args.max_depth, args.max_fetches)
         elif args.command == "status":
             status(db)
+        elif args.command == "import-graph":
+            seeds = args.root_locator or [
+                "https://eriskii.net/research/inkling-ikv",
+                "https://github.com/Eriskii/erisinky",
+                "https://github.com/Eriskii/inkling-ikv",
+            ]
+            import_graph(db, args.filename, args.root, seeds)
         elif args.command == "batch-url":
             batch_url(db, args.max_depth, args.limit)
         elif args.command == "import-batch":
@@ -343,6 +532,14 @@ def main():
             if args.command == "import-record":
                 with args.filename:
                     ingest(db, row, json.load(args.filename))
+            elif args.command == "mark-unavailable":
+                if row["state"] not in ("queued", "retry", "unavailable"):
+                    parser.error("Only unresolved works can be marked unavailable.")
+                with db:
+                    db.execute("""
+                        UPDATE works SET state = 'unavailable', error = ?, retry_at = 0,
+                            attempts = attempts + 1 WHERE id = ?
+                    """, (f"HTTP {args.http_status} from {API}{key}", key))
             else:
                 with db:
                     db.execute("""
