@@ -75,13 +75,15 @@ https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/think
 https://github.com/NVIDIA/FasterTransformer	3	summarized	notes/web/fastertransformer.md	notes/papers/cachedattention.md | notes/papers/mooncake.md | notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
 https://github.com/NVIDIA/TensorRT-LLM	3	summarized	notes/web/tensorrt-llm.md	notes/papers/autellix.md | notes/papers/mooncake.md | notes/papers/sarathi-serve.md | notes/papers/scalesim.md | notes/papers/sglang.md
 https://github.com/NVIDIA/kvpress	3	summarized	notes/web/kvpress.md	notes/papers/lmcache.md
-https://github.com/Significant-Gravitas/Auto-GPT	3	pending		notes/papers/cachegen.md
+https://github.com/Significant-Gravitas/Auto-GPT	3	summarized	notes/web/autogpt.md	notes/papers/cachegen.md
+https://github.com/Significant-Gravitas/AutoGPT	3	pending		https://github.com/Significant-Gravitas/Auto-GPT
 https://github.com/ai-dynamo/dynamo	3	summarized	notes/web/dynamo.md	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini | notes/papers/droidspeak.md | notes/papers/lmcache.md
 https://github.com/bytedance/InfiniStore	3	summarized	notes/web/infinistore.md	notes/papers/lmcache.md
 https://github.com/deepseek-ai/3FS	3	summarized	notes/web/three-fs.md	notes/papers/lmcache.md
 https://github.com/facebookresearch/xformers	3	summarized	notes/web/xformers.md	notes/papers/cachegen.md
+https://github.com/fastapi/fastapi	4	pending		https://github.com/tiangolo/fastapi
 https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	2	pending		notes/papers/cacheblend.md
-https://github.com/features/copilot	3	pending		notes/papers/droidspeak.md | notes/papers/pagedattention.md | notes/papers/prompt-cache.md | notes/papers/sarathi-serve.md
+https://github.com/features/copilot	3	summarized	notes/web/github-copilot.md	notes/papers/droidspeak.md | notes/papers/pagedattention.md | notes/papers/prompt-cache.md | notes/papers/sarathi-serve.md
 https://github.com/ggerganov/llama.cpp	3	pending		notes/papers/cachegen.md
 https://github.com/ggml-org/ggml	2	summarized	notes/web/ggml.md	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md | https://github.com/ggml-org/llama.cpp
 https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	1	summarized	notes/web/gguf.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763 | https://github.com/ggml-org/ggml
@@ -89,34 +91,36 @@ https://github.com/ggml-org/llama.cpp	1	summarized	notes/web/llama-cpp.md	https:
 https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	2	summarized	notes/web/llama-cpp-models.md	https://github.com/ggml-org/llama.cpp
 https://github.com/gkamradt/LLMTest_NeedleInAHaystack	2	summarized	notes/web/needle-in-haystack.md	notes/papers/epic.md
 https://github.com/gkamradt/needle-in-a-haystack	3	pending		https://github.com/gkamradt/LLMTest_NeedleInAHaystack
-https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	3	pending		notes/papers/tokencake.md
-https://github.com/guidance-ai/guidance	3	pending		notes/papers/prompt-cache.md | notes/papers/sglang.md
+https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	3	summarized	notes/web/gemini-langgraph-quickstart.md	notes/papers/tokencake.md
+https://github.com/guidance-ai/guidance	3	summarized	notes/web/guidance.md	notes/papers/prompt-cache.md | notes/papers/sglang.md
 https://github.com/huggingface/text-generation-inference	3	summarized	notes/web/tgi.md	notes/papers/sglang.md
-https://github.com/imartinez/privateGPT	3	pending		notes/papers/cachegen.md
+https://github.com/imartinez/privateGPT	3	summarized	notes/web/private-gpt.md	notes/papers/cachegen.md
 https://github.com/kserve/kserve	3	summarized	notes/web/kserve.md	notes/papers/lmcache.md
-https://github.com/langchain-ai/langchain	3	pending		notes/papers/cachegen.md | notes/papers/sglang.md
-https://github.com/langchain-ai/langgraph	3	pending		notes/papers/autellix.md
+https://github.com/langchain-ai/langchain	3	summarized	notes/web/langchain.md	notes/papers/cachegen.md | notes/papers/sglang.md
+https://github.com/langchain-ai/langgraph	3	summarized	notes/web/langgraph.md	notes/papers/autellix.md
 https://github.com/llm-d/llm-d	3	summarized	notes/web/llm-d.md	notes/papers/lmcache.md
 https://github.com/meta-llama/llama-models	4	summarized	notes/web/llama-models.md	https://dev.meta.ai/llama/models/llama-4
 https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	5	summarized	notes/web/llama4-card.md	https://github.com/meta-llama/llama-models
 https://github.com/openclaw/openclaw	2	summarized	notes/web/openclaw.md	notes/papers/tokendance.md
-https://github.com/pathwaycom/llm-app	3	pending		notes/papers/cachegen.md
-https://github.com/tatsu-lab/stanford_alpaca	3	pending		notes/papers/pagedattention.md
+https://github.com/pathwaycom/llm-app	3	summarized	notes/web/pathway-serviette.md	notes/papers/cachegen.md
+https://github.com/pathwaycom/serviette	4	pending		https://github.com/pathwaycom/llm-app
+https://github.com/tatsu-lab/stanford_alpaca	3	summarized	notes/web/stanford-alpaca.md	notes/papers/pagedattention.md
 https://github.com/thinking-machines-lab/tinker-cookbook	2	summarized	notes/web/tinker-cookbook.md	https://thinkingmachines.ai/model-card/inkling-2-mini
-https://github.com/tiangolo/fastapi	3	pending		notes/papers/pagedattention.md
+https://github.com/tiangolo/fastapi	3	summarized	notes/web/fastapi.md	notes/papers/pagedattention.md
 https://github.com/unslothai/unsloth	4	pending		https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md
 https://github.com/vllm-project/aibrix	3	summarized	notes/web/aibrix.md	notes/papers/droidspeak.md
 https://github.com/vllm-project/production-stack	3	summarized	notes/web/vllm-production-stack.md	notes/papers/droidspeak.md | notes/papers/lmcache.md
 https://github.com/vllm-project/vllm	3	summarized	notes/web/vllm.md	notes/papers/cachedattention.md | notes/papers/sarathi-serve.md
 https://github.com/zilliztech/GPTCache	3	summarized	notes/web/gptcache.md	notes/papers/cachegen.md
-https://huggingface.co/01-ai/Yi-34B-200K	3	pending		notes/papers/sarathi-serve.md
+https://github.com/zylon-ai/private-gpt	4	pending		https://github.com/imartinez/privateGPT
+https://huggingface.co/01-ai/Yi-34B-200K	3	summarized	notes/web/yi-34b-200k.md	notes/papers/sarathi-serve.md
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	4	summarized	notes/web/smollm3-checkpoint.md	https://huggingface.co/docs/transformers/model_doc/smollm3
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	5	summarized	notes/web/smollm3-config.md	https://huggingface.co/HuggingFaceTB/SmolLM3-3B
-https://huggingface.co/datasets/AlignmentLab-AI/agentcode	3	pending		notes/papers/tokencake.md
+https://huggingface.co/datasets/AlignmentLab-AI/agentcode	3	summarized	notes/web/agentcode.md	notes/papers/tokencake.md
 https://huggingface.co/datasets/ChuGyouk/AIME-22-25	2	summarized	notes/web/aime-22-25.md	notes/papers/kvcomm.md
-https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	3	pending		notes/papers/autellix.md | notes/papers/tokencake.md
-https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	3	pending		notes/papers/cachedattention.md
-https://huggingface.co/docs/transformers/index	3	pending		notes/papers/cachegen.md
+https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	3	summarized	notes/web/sharegpt-vicuna.md	notes/papers/autellix.md | notes/papers/tokencake.md
+https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	3	summarized	notes/web/sharegpt-raw.md	notes/papers/cachedattention.md
+https://huggingface.co/docs/transformers/index	3	summarized	notes/web/transformers-docs.md	notes/papers/cachegen.md
 https://huggingface.co/docs/transformers/model_doc/smollm3	3	summarized	notes/web/smollm3.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md | https://huggingface.co/HuggingFaceTB/SmolLM3-3B
 https://huggingface.co/docs/transformers/perplexity	3	summarized	notes/web/hf-perplexity.md	notes/papers/cachegen.md
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	2	summarized	notes/web/inkling-weights.md	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx | https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini | https://thinkingmachines.ai/model-card/inkling-2-mini
@@ -124,7 +128,7 @@ https://huggingface.co/transformers/v4.3.0/model_doc/rag.html	3	summarized	notes
 https://indatalabs.com/blog/large-language-model-apps	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://kimi.moonshot.cn/	3	pending		notes/papers/mooncake.md
 https://komo.ai/	3	pending		notes/papers/sarathi-serve.md
-https://kubernetes.io/docs/home	3	pending		notes/papers/autellix.md
+https://kubernetes.io/docs/home	3	summarized	notes/web/kubernetes-docs.md	notes/papers/autellix.md
 https://llm-d.ai/docs/architecture	4	summarized	notes/web/llm-d-architecture.md	https://github.com/llm-d/llm-d
 https://lmdeploy.readthedocs.io/en/latest	4	summarized	notes/web/lmdeploy-docs.md	https://github.com/InternLM/lmdeploy
 https://lmsys.org/blog/2023-03-30-vicuna	3	summarized	notes/web/vicuna.md	notes/papers/pagedattention.md
@@ -141,6 +145,7 @@ https://modelcontextprotocol.io/specification/2025-06-18/architecture	4	summariz
 https://nvidia.github.io/TensorRT-LLM	4	summarized	notes/web/tensorrt-llm-docs.md	https://github.com/NVIDIA/TensorRT-LLM
 https://ollama.com/		pending		notes/web/inkling-model-card.md
 https://ollama.com/library/inkling-2-mini	2	summarized	notes/web/inkling-ollama.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://openaccess.thecvf.com/content_cvpr_2018/papers/Puig_VirtualHome_Simulating_Household_CVPR_2018_paper.pdf		summarized	notes/expanded/W2799002257.md	
 https://openai.com/blog/chatgpt	3	pending		notes/papers/cachedattention.md | notes/papers/mooncake.md | notes/papers/pagedattention.md
 https://openai.com/blog/custom-instructions-for-chatgpt	3	pending		notes/papers/pagedattention.md
 https://openai.com/blog/gpt-4-api-general-availability	3	pending		notes/papers/cachegen.md
@@ -210,6 +215,7 @@ https://www.microsoft.com/en-us/microsoft-copilot	3	pending		notes/papers/sarath
 https://www.moltbook.com/	2	summarized	notes/web/moltbook.md	notes/papers/tokendance.md
 https://www.mosaicml.com/blog/mpt-7b	3	pending		notes/papers/prompt-cache.md
 https://www.mturk.com/	3	pending		notes/papers/cachegen.md
+https://www.nature.com/articles/s41586-025-09422-z.pdf		summarized	notes/expanded/W4414281281.md	
 https://www.nvidia.com/en-us/data-center/dgx-platform	3	pending		notes/papers/sarathi-serve.md
 https://www.perplexity.ai/	3	pending		notes/papers/cachegen.md | notes/papers/sarathi-serve.md
 https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md

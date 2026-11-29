@@ -54,3 +54,7 @@ https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get
 https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching/	related publisher documentation
+https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	redirect
+https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
+https://github.com/Significant-Gravitas/Auto-GPT	https://github.com/Significant-Gravitas/AutoGPT	redirect
+https://github.com/imartinez/privateGPT	https://github.com/zylon-ai/private-gpt	redirect

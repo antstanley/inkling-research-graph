@@ -1,0 +1,97 @@
+"""Validate public crawler destinations and prepare pinned HTTPS transport."""
+
+import argparse
+from ipaddress import ip_address, ip_network
+import json
+import os
+import re
+from pathlib import Path
+from urllib.parse import parse_qsl, quote, urlsplit, urlunsplit
+
+CREDENTIAL_QUERY_FIELDS = {
+    "access_token", "api_key", "apikey", "auth", "authorization", "key", "password",
+    "secret", "signature", "sig", "token", "x-amz-credential", "x-amz-security-token",
+    "x-amz-signature",
+}
+
+
+TRANSITION_NETWORKS = tuple(ip_network(network) for network in (
+    "64:ff9b::/96", "64:ff9b:1::/48", "2001::/32", "2002::/16",
+))
+
+
+def public_address(value):
+    address = ip_address(value)
+    mapped = getattr(address, "ipv4_mapped", None)
+    if mapped is not None:
+        address = mapped
+    if (not address.is_global or address.is_multicast or address.is_reserved
+        or getattr(address, "is_site_local", False)
+        or any(address in network for network in TRANSITION_NETWORKS)):
+        raise ValueError(f"Nonpublic IP address: {value}")
+    return address
+
+
+def validate_url(url):
+    if any(ord(character) <= 32 or ord(character) == 127 for character in url) or "\\" in url:
+        raise ValueError("URL contains control characters or a backslash")
+    parts = urlsplit(url)
+    if parts.scheme != "https" or not parts.hostname or parts.port not in {None, 443}:
+        raise ValueError("Only HTTPS on port 443 is supported")
+    if parts.username is not None or parts.password is not None:
+        raise ValueError("URL contains credentials")
+    if {key.casefold() for key, _ in parse_qsl(parts.query)} & CREDENTIAL_QUERY_FIELDS:
+        raise ValueError("URL query contains possible credentials")
+    host = parts.hostname.encode("idna").decode("ascii").rstrip(".").lower()
+    if "." not in host or host.endswith((".localhost", ".local", ".internal", ".test", ".invalid", ".onion")):
+        raise ValueError("URL is not for a public internet hostname")
+    valid_label = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
+    if len(host) > 253 or any(not valid_label.fullmatch(label) for label in host.split(".")):
+        raise ValueError("URL hostname is not a valid DNS name")
+    if host.rsplit(".", 1)[-1].isnumeric():
+        raise ValueError("Literal IP addresses are outside the document crawl")
+    normalized = urlunsplit(("https", host, parts.path or "/", parts.query, ""))
+    return host, normalized
+
+
+def dns_pin(host, answers):
+    addresses = []
+    for answer in answers:
+        if answer.get("Status") not in {0} or answer.get("TC"):
+            raise ValueError("DNS resolution did not return a complete public response")
+        for item in answer.get("Answer", []):
+            if item.get("type") in {1, 28}:
+                addresses.append(public_address(item["data"]))
+    if not addresses:
+        raise ValueError("DNS returned no public addresses")
+    addresses = sorted(set(addresses), key=lambda address: (address.version, address))
+    targets = [str(address) if address.version == 4 else f"[{address}]" for address in addresses]
+    return f"{host}:443:{','.join(targets)}"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("url", nargs="?")
+    parser.add_argument("--check-config", action="store_true")
+    parser.add_argument("--answers", nargs=2)
+    args = parser.parse_args()
+    try:
+        if args.check_config:
+            homes = [Path.home(), Path.home() / ".config", *(Path(os.environ[key]) for key in ("CURL_HOME", "XDG_CONFIG_HOME")
+                     if os.environ.get(key))]
+            if any((home / filename).is_file() for home in homes for filename in (".curlrc", "curlrc")):
+                raise ValueError("User curl configuration prevents isolated transport")
+            return
+        if args.url is None:
+            raise ValueError("URL required")
+        host, url = validate_url(args.url)
+        if args.answers:
+            print(dns_pin(host, [json.loads(answer) for answer in args.answers]))
+        else:
+            print(json.dumps({"url": url, "host": host, "label": quote(host, safe="")}))
+    except ValueError as exc:
+        parser.exit(2, f"{exc}\n")
+
+
+if __name__ == "__main__":
+    main()

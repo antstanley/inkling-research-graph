@@ -1,0 +1,1151 @@
+source	target	fragment	anchor	locator	kind
+https://ai.google.dev/gemini-api/docs/caching?lang=python	https://aistudio.google.com/docs/caching?generate-content=true		generateContent API	Context caching	web
+https://ai.google.dev/gemini-api/docs/caching?lang=python	https://aistudio.google.com/docs/text-generation	multi-turn-conversations	stateful	"Implicit caching  {% id=""implicit-caching"" %}"	web
+https://ai.google.dev/gemini-api/docs/caching?lang=python	https://aistudio.google.com/docs/text-generation	stateless-conversations	stateless	"Implicit caching  {% id=""implicit-caching"" %}"	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward		openness drives innovation and is good for developers, Meta, and the world	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.facebook.com/subscribe		Subscribe	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/about		About	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/about		Overview	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog		Blog	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/llama-usage-doubled-may-through-july-2024		Llama has achieved 10x growth	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/llama-usage-doubled-may-through-july-2024		impact the Llama 3.1 herd of models have made	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/llama-usage-doubled-may-through-july-2024		Read post	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/responsible-ai-connect-2024		Read post	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/responsible-ai-connect-2024		tools and resources	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/blog/together-ai-llamacoder		Read post	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/meta-ai/assistant		Assistant	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/meta-ai/assistant		Meta AI	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/meta-ai/media-generation		Media Generation	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/muse		Agent	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/muse		Muse	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/muse/agentic-ai-examples		Agentic AI examples	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/muse/what-are-ai-agents		AI agents explained	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/muse/what-is-agentic-ai		What is agentic AI	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/opensourceai		Open Source	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/research		AI Research	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/research		Overview	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/research	projects	Projects	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/resources		Resources & tools	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/results?content_types%5B0%5D=publication		Publications	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://ai.meta.com/static-resource/responsible-use-guide		Responsible Use Guide	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://aidemos.meta.com/		Demos	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://applink.muse.ai/?pt=10684&pid=ai_meta_site&ct=nav_try-muse_09082026&referrer=utm_source%3Dai_meta_site%26utm_medium%3Dweb%26utm_campaign%3Dnav_try-muse_09082026%26utm_content%3Dnav_try-muse_09082026		Try Muse		web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://developer.meta.com/ai		AI Developers		web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://euneedsai.com/		multimodal availability	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://github.com/facebookresearch		GitHub	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/USE_POLICY.md		our acceptable use policy	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://github.com/meta-llama/llama-stack		Llama Stack	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://github.com/pytorch/executorch		ExecuTorch	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://huggingface.co/meta-llama		Hugging Face	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://huggingface.co/meta-llama		Visit Hugging Face	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://llama.meta.com/		llama.com	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://meta.ai/learn		Learning Hub	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.arm.com/company		%	Lightweight models	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.arm.com/company		99	Lightweight models	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.facebook.com/about/privacy		Privacy Policy	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.facebook.com/policies		Terms	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.facebook.com/policies/cookies		Cookies	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.llama.com/		Learn more on the Llama website	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.meta.ai/		405B	Takeaways:	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.metacareers.com/jobs?is_leadership=0&sub_teams%5B0%5D=Artificial+Intelligence&is_in_page=0		Careers	Try Llama 3.2 today	web
+https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	https://www.metacareers.com/jobs?is_leadership=0&sub_teams%5B0%5D=Artificial+Intelligence&is_in_page=0&fbclid=IwAR0O8BF7opOj5gASJmwYVGalPPXTLu-6xrl9w00eC7Rarp2HQ9uEH8tERFw		See all open positions	Try Llama 3.2 today	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/agentic-demo		Request demo	Agentic solutions for IT, HR, and more	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/contact-us		Automation Anywhere’s contact page	How can I contact the Aisera team?	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/contact-us		connect with our team	How does the acquisition affect current Aisera contracts?	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/customer-support		Automation Anywhere’s customer support page	How do I get technical support for Aisera products?	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/products/ai-service-desk		Explore	AI for IT Service Desk	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/products/aiops		Explore	AI for IT Operations (AIOps)	web
+https://aisera.com/blog/large-language-models-in-financial-services-banking	https://www.automationanywhere.com/products/next-gen-itsm		Explore	AI for IT Service Management (ITSM)	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/caching	implicit-caching	implicit caching	"Explicit caching  {% id=""explicit-caching"" %}"	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/get-started		Get started guide	"Explicit caching  {% id=""explicit-caching"" %}"	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/openai		OpenAI library	"Explicit caching using the OpenAI library  {% id=""caching-using-openai"" %}"	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/openai	extra-body	`extra_body`	"Explicit caching using the OpenAI library  {% id=""caching-using-openai"" %}"	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/text-generation		system instructions	"When to use explicit caching  {% id=""when-to-use-caching"" %}"	web
+https://aistudio.google.com/docs/caching?generate-content=true	https://aistudio.google.com/docs/tokens		Token guide	"Additional considerations  {% id=""considerations"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/		Gemini in Google AI Studio	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/api-reference/interactions-api		Interactions API reference	"System instructions and other configurations  {% id=""system-instructions"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/audio		audio	"Multimodal inputs  {% id=""multimodal-input"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/audio		audio	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/choosing-a-model		Choosing a model	Text generation	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/document-processing		document	"Multimodal inputs  {% id=""multimodal-input"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/document-processing		document	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/files	prompt-guide	file prompting strategies	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/image-understanding		image understanding guide	"Multimodal inputs  {% id=""multimodal-input"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/image-understanding		image	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/prompting-strategies		prompt engineering guide	"Prompting tips  {% id=""prompting-tips"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/streaming		Streaming interactions	"Streaming responses  {% id=""streaming-responses"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/structured-output		structured outputs	"What's next  {% id=""whats-next"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/thinking		"""thinking"""	"Thinking with Gemini  {% id=""thinking-with-gemini"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/thinking	thinking-levels	thinking guide	"Thinking with Gemini  {% id=""thinking-with-gemini"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/video-understanding		video	"Multimodal inputs  {% id=""multimodal-input"" %}"	web
+https://aistudio.google.com/docs/text-generation	https://aistudio.google.com/docs/video-understanding		video	"What's next  {% id=""whats-next"" %}"	web
+https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	https://docs.langchain.com/		Visit the main documentation site	Reference Docs	web
+https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	https://docs.langchain.com/		Visit the main documentation site	Reference Docs	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/about/terms		Terms of Service (last updated 12/31/2014)	SIMILAR ITEMS (based on metadata)	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/@station12_cebu		station12.cebu	IN COLLECTIONS	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/inlibrary		inlibrary	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/internetarchivebooks		Internet Archive Books	IN COLLECTIONS	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/internetarchivebooks		Internet Archive	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/internetarchivebooks		internetarchivebooks	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://archive.org/details/printdisabled		printdisabled	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://openlibrary.org/books/OL2215420M		OL2215420M	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://openlibrary.org/works/OL4801255W		OL4801255W	Network computing architecture	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://twitter.com/intent/tweet?url=https%3A%2F%2Farchive.org%2Fdetails%2Fnetworkcomputing0000zahn&via=internetarchive&text=Network+computing+architecture+%3A+Zahn%2C+Lisa+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive		Share to Twitter	modal-main-heading	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://www.pinterest.com/pin/create/button?url=https%3A%2F%2Farchive.org%2Fdetails%2Fnetworkcomputing0000zahn&description=Network+computing+architecture+%3A+Zahn%2C+Lisa+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive		Share to Pinterest	modal-main-heading	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://www.reddit.com/submit?url=https%3A%2F%2Farchive.org%2Fdetails%2Fnetworkcomputing0000zahn&title=Network+computing+architecture+%3A+Zahn%2C+Lisa+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive		Share to Reddit	modal-main-heading	web
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	https://www.tumblr.com/widgets/share/tool?posttype=link&title=Network+computing+architecture+%3A+Zahn%2C+Lisa+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive&caption=Network+computing+architecture+%3A+Zahn%2C+Lisa+%3A+Free+Download%2C+Borrow%2C+and+Streaming+%3A+Internet+Archive&content=https%3A%2F%2Farchive.org%2Fdetails%2Fnetworkcomputing0000zahn&canonicalUrl=https%3A%2F%2Farchive.org%2Fdetails%2Fnetworkcomputing0000zahn		Share to Tumblr	modal-main-heading	web
+https://archlinux.org/	https://archlinux.org/about		Learn more...	A simple, lightweight distribution	web
+https://archlinux.org/	https://archlinux.org/art		Logos & Artwork	More Resources	web
+https://archlinux.org/	https://archlinux.org/feeds		RSS Feeds	More Resources	web
+https://archlinux.org/	https://archlinux.org/groups		Package Groups	Development	web
+https://archlinux.org/	https://archlinux.org/master-keys		Signing Master Keys	People	web
+https://archlinux.org/	https://archlinux.org/mirrorlist		Mirrorlist Updater	Tools	web
+https://archlinux.org/	https://archlinux.org/mirrors		Mirror List	Tools	web
+https://archlinux.org/	https://archlinux.org/mirrors/status		Mirror Status	Tools	web
+https://archlinux.org/	https://archlinux.org/news		Latest News	A simple, lightweight distribution	web
+https://archlinux.org/	https://archlinux.org/news		Older News	Active AUR malicious packages incident	web
+https://archlinux.org/	https://archlinux.org/news		News Archives	More Resources	web
+https://archlinux.org/	https://archlinux.org/news/active-aur-malicious-packages-incident		Active AUR malicious packages incident	virtualbox-ext-vnc >= 7.2.12-2 requires manual intervention	web
+https://archlinux.org/	https://archlinux.org/news/arch-linux-2026-leader-election-results		Arch Linux 2026 Leader Election Results	Older News	web
+https://archlinux.org/	https://archlinux.org/news/breaking-changes-for-all-users-of-varnish-which-is-renamed-to-vinyl-cache		Breaking changes for all users of `varnish`, which is renamed to `vinyl-cache`	Older News	web
+https://archlinux.org/	https://archlinux.org/news/dovecot-24-requires-manual-intervention		dovecot >= 2.4 requires manual intervention	Older News	web
+https://archlinux.org/	https://archlinux.org/news/iptables-now-defaults-to-the-nft-backend		iptables now defaults to the nft backend	Older News	web
+https://archlinux.org/	https://archlinux.org/news/kea-1303-6-update-requires-manual-intervention		kea >= 1:3.0.3-6 update requires manual intervention	Older News	web
+https://archlinux.org/	https://archlinux.org/news/mkinitcpio-42-requires-manual-intervention-for-tpm2-based-unlocking-of-luks-devices		Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices	Update to ca-certificates-mozilla ≥ 3.131.1-1 to prevent man-in-the-middle attacks	web
+https://archlinux.org/	https://archlinux.org/news/net-packages-may-require-manual-intervention		.NET packages may require manual intervention	Older News	web
+https://archlinux.org/	https://archlinux.org/news/nvidia-590-driver-drops-pascal-support-main-packages-switch-to-open-kernel-modules		NVIDIA 590 driver drops Pascal and lower support; main packages switch to Open Kernel Modules	Older News	web
+https://archlinux.org/	https://archlinux.org/news/recent-services-outages		Recent service outages	Older News	web
+https://archlinux.org/	https://archlinux.org/news/update-to-ca-certificates-mozilla-31311-1-to-prevent-man-in-the-middle-attacks		Update to ca-certificates-mozilla ≥ 3.131.1-1 to prevent man-in-the-middle attacks	Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	web
+https://archlinux.org/	https://archlinux.org/news/update-to-php-8512-andor-php-legacy-8336-to-prevent-remote-code-execution		Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	Latest News	web
+https://archlinux.org/	https://archlinux.org/news/virtualbox-ext-vnc-7212-2-requires-manual-intervention		virtualbox-ext-vnc >= 7.2.12-2 requires manual intervention	Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices	web
+https://archlinux.org/	https://archlinux.org/news/waydroid-154-3-update-may-require-manual-intervention		waydroid >= 1.5.4-3 update may require manual intervention	Older News	web
+https://archlinux.org/	https://archlinux.org/news/zabbix-741-2-may-requires-manual-intervention		zabbix >= 7.4.1-2 may require manual intervention	Older News	web
+https://archlinux.org/	https://archlinux.org/packages/differences		Differences Reports	Development	web
+https://archlinux.org/	https://archlinux.org/packages/extra-testing/x86_64/limine		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra-testing/x86_64/vhba-module		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/any/gnome-weather		any	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/any/v2ray-domain-list-community		any	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/cargo-expand		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/clamui		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/git-delta		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/gnome-text-editor		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/gthumb		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/libgme		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/libmikmod		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/neovide		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/puzzles		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/python-cvxpy		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages/extra/x86_64/super-productivity		x86_64	Recent Updates ( more )	web
+https://archlinux.org/	https://archlinux.org/packages?sort=-last_update		more	Older News	web
+https://archlinux.org/	https://archlinux.org/people/developer-fellows		Developer Fellows	People	web
+https://archlinux.org/	https://archlinux.org/people/developers		Developers	People	web
+https://archlinux.org/	https://archlinux.org/people/package-maintainer-fellows		Package Maintainer Fellows	People	web
+https://archlinux.org/	https://archlinux.org/people/package-maintainers		Package Maintainers	People	web
+https://archlinux.org/	https://archlinux.org/people/support-staff		Support Staff	People	web
+https://archlinux.org/	https://archlinux.org/people/support-staff-fellows		Support Staff Fellows	People	web
+https://archlinux.org/	https://archlinux.org/releng/releases		ISO Release List	Development	web
+https://archlinux.org/	https://archlinux.org/todo		Todo Lists	Development	web
+https://archlinux.org/	https://archlinux.org/visualize		Visualizations	Development	web
+https://archlinux.org/	https://aur.archlinux.org/		community-operated package repository	A simple, lightweight distribution	web
+https://archlinux.org/	https://bbs.archlinux.org/		forums	A simple, lightweight distribution	web
+https://archlinux.org/	https://devblog.archlinux.page/		Dev Blog	Development	web
+https://archlinux.org/	https://emudhra.we-have-a-problem.com/		several certificates of the eMudhra intermediate Certificate Authority have been compromised	Update to ca-certificates-mozilla ≥ 3.131.1-1 to prevent man-in-the-middle attacks	web
+https://archlinux.org/	https://github.com/systemd/systemd/blob/1f9d56a7ab1d814044ac02939b42fd0efb99a8ab/NEWS	L69	intended by systemd v261	Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices	web
+https://archlinux.org/	https://gitlab.archlinux.org/archlinux		Projects in Git	Development	web
+https://archlinux.org/	https://lists.archlinux.org/		mailing lists	A simple, lightweight distribution	web
+https://archlinux.org/	https://man.archlinux.org/		Manual Pages	Documentation	web
+https://archlinux.org/	https://rfc.archlinux.page/		Request for Comments	Development	web
+https://archlinux.org/	https://security.archlinux.org/ASA-202610-1		ASA-202610-1	Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	web
+https://archlinux.org/	https://security.archlinux.org/ASA-202610-2		ASA-202610-2	Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	web
+https://archlinux.org/	https://terms.archlinux.org/docs/trademark-policy		trademarks	More Resources	web
+https://archlinux.org/	https://wiki.archlinux.org/		wiki	A simple, lightweight distribution	web
+https://archlinux.org/	https://wiki.archlinux.org/		Wiki	Documentation	web
+https://archlinux.org/	https://wiki.archlinux.org/title/Arch_Linux_press_coverage		Press Coverage	More Resources	web
+https://archlinux.org/	https://wiki.archlinux.org/title/Getting_involved		Getting involved	Development	web
+https://archlinux.org/	https://wiki.archlinux.org/title/Installation_guide		Installation Guide	Documentation	web
+https://archlinux.org/	https://wiki.archlinux.org/title/Systemd-cryptenroll		ArchWiki article on systemd-cryptenroll	Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices	web
+https://archlinux.org/	https://wiki.archlinux.org/title/Trusted_Platform_Module		TPM2	Mkinitcpio >=42 requires manual intervention for TPM2-based unlocking of LUKS devices	web
+https://archlinux.org/	https://www.cve.org/CVERecord?id=CVE-2026-109618		CVE-2026-109618	Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	web
+https://archlinux.org/	https://www.cve.org/CVERecord?id=CVE-2026-109619		CVE-2026-109619	Update to php ≥ 8.5.12 and/or php-legacy ≥ 8.3.36 to prevent remote code execution	web
+https://auth.thinkingmachines.ai/sign-up	https://auth.thinkingmachines.ai/api/login?provider=AppleOAuth&state=Fe26.2%2A1%2A66adfc6ad931639a306dac80cfb9590c4dccc5870769fb5a7e2fe65b02877f09%2A6Fb2yQV6dDZBrbAzdgB7jQ%2AWHApterl3rAXXttHqVVc8Qe9tNp4cU30RnXrK0SK-JKMaWY7Iwb4zX28ZB3lpY-NHIV6HpE7BVgpRPzgXRiiAhVAMTEvBw0ym-9zRF6qESQ%2A1795944866063%2Ae0885a092c3a3eac50916329884c9bf52342327f91f6f2edb842937912b771f7%2AdwyyVFhuV2eGq79QdLUEQM6ejzlMbNB4BAsr3B5c0Tw~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9XFMVQCGCEPWJ7FDKZNM8&signals_id=01M8K9XGPQWT6EFEC8RPBV72ZY		Continue with Apple	Sign in with Thinking Machines	web
+https://auth.thinkingmachines.ai/sign-up	https://auth.thinkingmachines.ai/api/login?provider=GitHubOAuth&state=Fe26.2%2A1%2A66adfc6ad931639a306dac80cfb9590c4dccc5870769fb5a7e2fe65b02877f09%2A6Fb2yQV6dDZBrbAzdgB7jQ%2AWHApterl3rAXXttHqVVc8Qe9tNp4cU30RnXrK0SK-JKMaWY7Iwb4zX28ZB3lpY-NHIV6HpE7BVgpRPzgXRiiAhVAMTEvBw0ym-9zRF6qESQ%2A1795944866063%2Ae0885a092c3a3eac50916329884c9bf52342327f91f6f2edb842937912b771f7%2AdwyyVFhuV2eGq79QdLUEQM6ejzlMbNB4BAsr3B5c0Tw~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9XFMVQCGCEPWJ7FDKZNM8&signals_id=01M8K9XGPQWT6EFEC8RPBV72ZY		Continue with GitHub	Sign in with Thinking Machines	web
+https://auth.thinkingmachines.ai/sign-up	https://auth.thinkingmachines.ai/api/login?provider=GoogleOAuth&state=Fe26.2%2A1%2A66adfc6ad931639a306dac80cfb9590c4dccc5870769fb5a7e2fe65b02877f09%2A6Fb2yQV6dDZBrbAzdgB7jQ%2AWHApterl3rAXXttHqVVc8Qe9tNp4cU30RnXrK0SK-JKMaWY7Iwb4zX28ZB3lpY-NHIV6HpE7BVgpRPzgXRiiAhVAMTEvBw0ym-9zRF6qESQ%2A1795944866063%2Ae0885a092c3a3eac50916329884c9bf52342327f91f6f2edb842937912b771f7%2AdwyyVFhuV2eGq79QdLUEQM6ejzlMbNB4BAsr3B5c0Tw~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9XFMVQCGCEPWJ7FDKZNM8&signals_id=01M8K9XGPQWT6EFEC8RPBV72ZY		Continue with Google	Sign in with Thinking Machines	web
+https://auth.thinkingmachines.ai/sign-up	https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A66adfc6ad931639a306dac80cfb9590c4dccc5870769fb5a7e2fe65b02877f09%2A6Fb2yQV6dDZBrbAzdgB7jQ%2AWHApterl3rAXXttHqVVc8Qe9tNp4cU30RnXrK0SK-JKMaWY7Iwb4zX28ZB3lpY-NHIV6HpE7BVgpRPzgXRiiAhVAMTEvBw0ym-9zRF6qESQ%2A1795944866063%2Ae0885a092c3a3eac50916329884c9bf52342327f91f6f2edb842937912b771f7%2AdwyyVFhuV2eGq79QdLUEQM6ejzlMbNB4BAsr3B5c0Tw~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9XFMVQCGCEPWJ7FDKZNM8		Sign up	Sign in with Thinking Machines	web
+https://auth.thinkingmachines.ai/sign-up	https://thinkingmachines.ai/legal/tos		Terms of Service	Sign in with Thinking Machines	web
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	https://auth.thinkingmachines.ai/?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB		Sign in	Sign up for Tinker	web
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	https://auth.thinkingmachines.ai/api/login?provider=AppleOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signup&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XCBYYR0CKH8NKTCM535X		Continue with Apple	Sign up for Tinker	web
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	https://auth.thinkingmachines.ai/api/login?provider=GitHubOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signup&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XCBYYR0CKH8NKTCM535X		Continue with GitHub	Sign up for Tinker	web
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	https://auth.thinkingmachines.ai/api/login?provider=GoogleOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signup&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XCBYYR0CKH8NKTCM535X		Continue with Google	Sign up for Tinker	web
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	https://thinkingmachines.ai/legal/tos		Terms of Service	Sign up for Tinker	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/agentic-ai-bootcamp		Learn more	use-llamaindex-to-construct-a-rag-application-system	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/a-guide-to-llm-evaluation		LLM Evaluation Metrics	pertinence-and-detail	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/ai-hallucinations		hallucinations	pertinence-and-detail	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/best-large-language-models		Large Language Models	main-evaluator-method	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/claude-fable-5-1-performance-and-safety		AI Claude Fable 5.1: What the performance gains and safety improvements mean for AI teams September 1, 2026	Model gateways: abstracting the LLM from your AI agent	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/datasets-data-science-skills		dataset	downloading-dataset	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation		Retrieval-Augmented Generation (RAG)	RAG application: Perfect chunk size for enhanced efficiency	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/large-language-models-modern-data-engineering		LLM Large language models in modern data engineering September 23, 2026	keep-reading-label	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/llama-2-fine-tuning		LLM with Llama 2 fine-tuning	use-llamaindex-to-construct-a-rag-application-system	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/llm		LLM	main	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/model-gateway-ai-agents		Agentic AI Model gateways: abstracting the LLM from your AI agent September 2, 2026	Large language models in modern data engineering	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/nlp-techniques-and-tasks		NLP Techniques and Tasks	all-about-application-evaluation	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/openai-and-mobile-app-development		OpenAI language model	establishing-evaluators	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/orchestration-frameworks		Orchestration Framework	main-evaluator-method	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/blog/rag		RAG	main	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://datasciencedojo.com/llm-bootcamp		large language models (LLMs)	RAG application: Perfect chunk size for enhanced efficiency	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://github.com/m0hammadjaan/Evaluating-Chunk-Size-Using-LlamaIndex		here	use-llamaindex-to-construct-a-rag-application-system	web
+https://datasciencedojo.com/blog/rag-with-llamaindex	https://www.irs.gov/pub/irs-pdf/p3.pdf		https://www.irs.gov/pub/irs-pdf/p3.pdf	use-llamaindex-to-construct-a-rag-application-system	web
+https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart		Dynamo platform	prerequisites	web
+https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo/tree/main/recipes/inkling-2-mini		Recipe overview	source	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://docs.sglang.io/docs/advanced_features/pd_disaggregation		PD disaggregation	2-configuration-tips	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://docs.sglang.io/docs/get-started/install		official SGLang installation guide	deployment	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://docs.sglang.io/docs/get-started/install	method-3-using-docker	Install → Method 3: Using Docker	deployment	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://github.com/sgl-project/sglang-torchtpu		SGLang-TorchTPU	3-tpu7x-deployment	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling-2-Mini	1-model-introduction	web
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	https://www.sglang.io/blog/inkling-2-small-day0-support		SGLang and Miles Add Day-0 Support for Inkling 2	content-container	web
+https://docs.skyrl.ai/docs/models/inkling2	https://docs.skyrl.ai/docs/models/glm		GLM-5.3 / GLM-5.3-Flash Previous Page	how-it-works	web
+https://docs.skyrl.ai/docs/models/inkling2	https://docs.skyrl.ai/docs/models/kimi		Kimi K2.7 Next Page	how-it-works	web
+https://docs.skyrl.ai/docs/models/inkling2	https://github.com/erictang000/SkyRL/tree/inkling2-support		inkling2-support	Inkling2	web
+https://docs.skyrl.ai/docs/models/inkling2	https://github.com/erictang000/SkyRL/tree/inkling2-support/examples/train/models/thinkingmachines/inkling2		examples/train/models/thinkingmachines/inkling2/	setup	web
+https://docs.skyrl.ai/docs/models/inkling2	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling 2 Mini	Inkling2	web
+https://docs.skyrl.ai/docs/models/inkling2	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling-2-Mini	Inkling2	web
+https://docs.skyrl.ai/docs/models/inkling2	https://huggingface.co/thinkingmachines/Inkling-2-Small		Inkling-2-Small	Inkling2	web
+https://docs.skyrl.ai/docs/models/inkling2	https://huggingface.co/thinkingmachines/Inkling-2-Small		Inkling2	Inkling2	web
+https://docs.skyrl.ai/docs/models/inkling2	https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8		Inkling-2-Small-MXFP8	Inkling2	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Alexandre_François_(linguist)		François, Alexandre	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Bihari_languages		bh	Table_of_all_possible_two-letter_codes	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:Articles_containing_Abkhaz-language_text		Articles containing Abkhaz-language text	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:Articles_with_short_description		Articles with short description	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)		CS1 French-language sources (fr)	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:ISO_639		ISO 639	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:Language_identifiers		Language identifiers	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:Short_description_is_different_from_Wikidata		Short description is different from Wikidata	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Category:Unique_identifiers		Unique identifiers	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Help:Category		Categories	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/ISBN_(identifier)		ISBN	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/ISO_639		ISO 639	content	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/ISO_639-1		ISO 639-1	content	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/ISO_639-2		ISO 639-2	content	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/ISO_639-3		ISO 639-3	content	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/International_Organization_for_Standardization		International Organization for Standardization	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Serbo-Croatian	ISO_classification	sh	Table_of_all_possible_two-letter_codes	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikipedia.org/wiki/Special:BookSources/978-3-11-026035-9		978-3-11-026035-9	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix		ISO 639-1 language matrix	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://hal.science/hal-01120553v1		Archived	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://marama.huma-num.fr/AF-Atlas-blurbs_e.htm		Atlas Linguistique de Polynésie Française — Linguistic Atlas of French Polynesia	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://meta.wikimedia.org/wiki/Template:List%20of%20language%20names%20ordered%20by%20code		meta:Template:List of language names ordered by code	External_links	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://standards.iso.org/iso/639/ed-2/en/Access%20to%20the%20databases%20of%20the%20ISO%20639%20Language%20Code.pdf		"""Access to the databases of the ISO 639 Language Code"""	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://web.archive.org/web/20180404143824/https://xml.coverpages.org/iso639a.html		Archived	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://www.iso.org/obp/ui/en	iso:std:iso:639:ed-2:v1:en	"""ISO 639:2023 Code for individual languages and language groups"""	References	web
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	https://xml.coverpages.org/iso639a.html		"""Code for the Representation of the Names of Languages. From ISO 639, revised 1989"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up		Network Computing Architecture	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01		UUIDs and GUIDs	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html		"""Section 13.20 Miscellaneous Functions"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://developer.apple.com/library/mac	technotes/tn2166/_index.html#//apple_ref/doc/uid/DTS10003927	Technical Note TN2166 - Secrets of the GPT	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm		"""Oracle Database SQL Reference"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://docs.python.org/3/whatsnew/2.5.html		"""What's New in Python 2.5"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://doi.org/10.1137%2F1033051		10.1137/1033051	References	academic
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://doi.org/10.1145%2F800220.806679		10.1145/800220.806679	References	academic
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://doi.org/10.17487%2FRFC4122		10.17487/RFC4122	References	academic
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://doi.org/10.17487%2FRFC9562		10.17487/RFC9562	References	academic
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://duo.com/labs/tech-notes/breaking-down-uuids		"""Breaking Down UUIDs"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki//etc/fstab		/etc/fstab	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/128-bit		128-bit	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/ACPI		ACPI	Other_examples	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Apollo_Computer		Apollo Computer	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Big-endian		big-endian	Byte_ordering	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Birthday_attack		Birthday attack	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Birthday_problem		birthday problem	Collisions	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Brute-force_search		brute-force search	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Btrfs		Btrfs	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:1996_establishments		1996 establishments	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:Articles_with_short_description		Articles with short description	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:Short_description_matches_Wikidata		Short description matches Wikidata	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:Unique_identifiers		Unique identifiers	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:Use_dmy_dates_from_February_2026		Use dmy dates from February 2026	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Category:Windows_administration		Windows administration	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Component_Object_Model		COM/OLE libraries	Byte_ordering	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Component_Object_Model		Component Object Model	Microsoft_COM	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Coordinated_Universal_Time		Coordinated Universal Time	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Cryptographic_hash_function		hashing	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Data_Distribution_Service		DDS (Data Distribution Service)	Textual_representation	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Data_mining		data mining	Use_of_timestamps	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Database		database	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Decentralized_identifier		Decentralized identifier	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Distributed_Computing_Environment		Distributed Computing Environment	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Doi_(identifier)		doi	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Domain/OS		Domain/OS	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/EFI_system_partition		EFI system partition	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Exabyte		exabytes	Collisions	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Exbibyte		EiB	Collisions	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Ext4		ext4	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/FAT32		FAT32	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Fully_qualified_domain_name		fully qualified domain names	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/GUID_Partition_Table		GUID Partition Table	Partition_tables	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Gregorian_calendar		Gregorian calendar	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Group_identifier		GIDs	Version_2_(date–time_and_MAC_address,_DCE_security_version)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/H2_(DBMS)		H2	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Hash_collision		collision	Collisions	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Help:Category		Categories	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Hewlett-Packard		Hewlett-Packard	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Hypervisor		hypervisor	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/IANA		IANA	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/IEEE		IEEE	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/IEEE_Standards_Association		IEEE Standards Association	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/ISBN_(identifier)		ISBN	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/ISSN_(identifier)		ISSN	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/ITU		ITU	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Information_technology		Information technology	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Electrotechnical_Commission		IEC	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Electrotechnical_Commission		IEC	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Organization_for_Standardization		ISO	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Organization_for_Standardization		International Organization for Standardization	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Organization_for_Standardization		ISO	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/International_Telecommunication_Union		ITU	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Internet_Draft		Internet Draft	Variants	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force		Internet Engineering Task Force	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force		IETF	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force		Internet Engineering Task Force	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force		Internet Engineering Task Force	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/JSTOR_(identifier)		JSTOR	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Little-endian		little-endian	Byte_ordering	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Locality_of_reference		locality	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/MAC_address		MAC address	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/MAC_address	Unicast_vs._multicast_(I/G_bit)	unicast/multicast bit	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/MD5		MD5	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Melissa_(computer_virus)		Melissa virus	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Michael_Mealling		Michael Mealling	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft		Microsoft	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft		Microsoft	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft_Developer_Network		Microsoft Developer Network	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft_SQL_Server		Microsoft SQL Server	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft_Windows		Microsoft Windows	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Microsoft_Windows		Microsoft Windows	Variants	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Mixed-endian		mixed-endian	Byte_ordering	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Multicast		multicast	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/MySQL		MySQL	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/NTFS		NTFS	Filesystems	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Names_of_large_numbers		undecillion	Version_4_(random)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Namespace		namespace	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Nanosecond		nanosecond	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Network_Computing_System		Network Computing System	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Network_Computing_System		Network Computing System	Variants	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Network_card		network cards	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Network_interface_controller		network interface controller	Versions_1_and_6_(date–time_and_node_ID)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/OCLC_(identifier)		OCLC	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Object_identifier		Object identifier	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Object_identifier		OID	Textual_representation	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Object_identifier		object identifiers	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/OpenWrt		OpenWrt	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Open_Software_Foundation		Open Software Foundation	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Open_Software_Foundation		Open Software Foundation	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Operating_system		operating system	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Oracle_Corporation		Oracle	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Oracle_Corporation		Oracle Corporation	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Oracle_Database		Oracle Database	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Organizationally_Unique_Identifier		Organizationally Unique Identifier	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/POSIX		POSIX	Version_2_(date–time_and_MAC_address,_DCE_security_version)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/PostgreSQL		PostgreSQL	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Prentice_Hall		Prentice Hall	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Primary_key		primary keys	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Privacy		privacy	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Probability		probability	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/RFC_(identifier)		RFC	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/RFC_(identifier)		RFC	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Remote_procedure_call		Remote Procedure Call	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Rich_Salz		Rich Salz	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/SHA-1		SHA-1	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/SHA-256		SHA-256	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Snowflake_ID		Snowflake ID	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Special:BookSources/0-89791-081-8		0-89791-081-8	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Special:BookSources/978-0-13-611674-5		978-0-13-611674-5	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Stub_(distributed_computing)		proxy/stub object	Microsoft_COM	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Transact-SQL		Transact-SQL	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/UEFI		UEFI	Other_examples	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/URL		URLs	Versions_3_and_5_(namespace_name-based)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/URN		URN	History	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Unicast		unicast	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Uniform_Resource_Identifier		Uniform Resource Identifier	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Unique_key		unique key	Databases	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Unix_time		Unix time	Version_7_(timestamp_and_random)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/User_identifier		UIDs	Version_2_(date–time_and_MAC_address,_DCE_security_version)	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Windows_Registry		Windows Registry	Microsoft_COM	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/Word_processing		word processing	Use_of_MAC_addresses	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/World_Wide_Name		World Wide Name	See_also	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://en.wikipedia.org/wiki/ZDNet		ZDNet	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://generateuuid.online/articles/what-is-uuid		Understanding How UUIDs Are Generated	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://generateuuid.online/decoder/uuid		UUID Decoder tool	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://git.kernel.org/?p=fs%2Fext2%2Fe2fsprogs.git%3Ba%3Dblob%3Bf%3Dlib%2Fuuid%2Fgen_uuid.c%3Bhb%3D1bbfec624c4bbe767060a13762aa9a656536a4fd		"""ext2/e2fsprogs.git - Ext2/3/4 filesystem userspace utilities"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://handle.itu.int/11.1002/1000/11746		Recommendation ITU-T X.667	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://iso.org/		ISO/IEC 11578:1996 Information technology – Open Systems Interconnection – Remote Procedure Call (RPC)	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://jakarta.apache.org/commons/sandbox/id/uuid.html		UUID Documentation	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://lwn.net/Articles/895444		"""Snapshots, inodes, and filesystem identifiers"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://opensource.apple.com/source/CF/CF-299.35/Base.subproj/uuid.c.auto.html		the original	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://percona.com/blog/2014/12/19/store-uuid-optimized-way		the original	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://pubs.opengroup.org/onlinepubs/9629399/apdxa.htm		Universal Unique Identifier	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://repositorium.sdum.uminho.pt/bitstream/1822/36065/1/1159.pdf		"""ID Generation in Mobile Environments"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://rfc-editor.org/		"""RFC 9562: Universally Unique IDentifiers (UUIDs), Section 6.2: Monotonicity and Counters"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://rfc-editor.org/		"""RFC 9562: Universally Unique IDentifiers (UUIDs), Section 8: Security Considerations"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://search.worldcat.org/issn/0036-1445		0036-1445	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://search.worldcat.org/oclc/37699182		37699182	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://segment.com/blog/a-brief-history-of-the-uuid		A Brief History of the UUID	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://standards.ieee.org/develop/regauth		the original	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://superuser.com/questions/932651/mac-addresses-for-virtual-machines		"""MAC addresses for virtual machines"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/21_ACPI_Data_Tables_and_Table_Def_Language/ACPI_Data_Tables.html		"""ACPI Data Tables"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://upnp.org/resources/draft-leach-uuids-guids-00.txt		"""UUIDs and GUIDs"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20060709042853/http://www.h2database.com/html/advanced.html	uuid	Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20100707054658/http://www.opengroup.org/onlinepubs/9629399/apdxa.htm		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20101207164330/http://www.opengroup.org/onlinepubs/9696989899/chap5.htm	tagcjh_08_02_01_01	Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20110404225440/http://standards.ieee.org/develop/regauth		"""Registration Authority"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20180309050713/https://www.postgresql.org/docs/9.4/static/datatype-uuid.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20180309054754/https://www.postgresql.org/docs/9.6/static/uuid-ossp.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20180309054803/https://www.postgresql.org/docs/9.6/static/pgcrypto.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20200126111529/https://www.zdnet.com/article/tracking-melissas-alter-egos		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20201129230946/https://www.percona.com/blog/2014/12/19/store-uuid-optimized-way		"""Storing UUID Values in MySQL"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20210207161900/https://docs.python.org/3/whatsnew/2.5.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20210224032334/https://opensource.apple.com/source/CF/CF-299.35/Base.subproj/uuid.c.auto.html		"""uuid.c"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20210604064347/https://www.uuidtools.com/uuid-versions-explained		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20210604064356/https://duo.com/labs/tech-notes/breaking-down-uuids		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20220408125855/http://upnp.org/resources/draft-leach-uuids-guids-00.txt		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20221017151756/http://repositorium.sdum.uminho.pt/bitstream/1822/36065/1/1159.pdf		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20221017154834/https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20221106211455/https://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20240809153155/https://superuser.com/questions/932651/mac-addresses-for-virtual-machines		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20241127070734/https://www.xml.com/pub/au/138		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20251118193654/https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/21_ACPI_Data_Tables_and_Table_Def_Language/ACPI_Data_Tables.html		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://web.archive.org/web/20251228060548/https://lwn.net/Articles/895444		Archived	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.h2database.com/html/advanced.html	uuid	"""Universally Unique Identifiers (UUID)"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.iso.org/standard/62795.html		ISO/IEC 9834-8:2014	External_links	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.jstor.org/stable/2031144		2031144	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.opengroup.org/onlinepubs/9629399/apdxa.htm		"""DCE 1.1: Remote Procedure Call"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.opengroup.org/onlinepubs/9696989899/chap5.htm	tagcjh_08_02_01_01	"""DCE 1.1: Authentication and Security Services"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.postgresql.org/docs/9.4/static/datatype-uuid.html		"""Section 8.12 UUID Type"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.postgresql.org/docs/9.6/static/pgcrypto.html		"""pgcrypto"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.postgresql.org/docs/9.6/static/uuid-ossp.html		"""uuid-ossp"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc4122		4122	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc4122		A Universally Unique IDentifier (UUID) URN Namespace	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc4122		4122	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc9562		9562	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc9562		Universally Unique IDentifiers (UUIDs)	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc9562		9562	content	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.rfc-editor.org/rfc/rfc9562.html	section-6.8	"""RFC 9562: Universally Unique IDentifiers (UUIDs)"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.uuidtools.com/uuid-versions-explained		"""UUID Versions Explained | UUIDTools.com"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.xml.com/pub/au/138		"""Rich Salz Biography"""	References	web
+https://en.wikipedia.org/wiki/Universally_unique_identifier	https://www.zdnet.com/article/tracking-melissas-alter-egos		"""Tracking Melissa's Alter Egos"""	References	web
+https://eriskii.net/research/inkling-ikv	https://arxiv.org/abs/2510.12872		KVCOMM	how-did-we-get-here	academic
+https://eriskii.net/research/inkling-ikv	https://arxiv.org/abs/2604.03143		TokenDance	how-did-we-get-here	academic
+https://eriskii.net/research/inkling-ikv	https://eriskii.net/research/inkling-ikv/llms.txt		LLM-readable markdown version of this page	generalization-and-whats-next	web
+https://eriskii.net/research/inkling-ikv/llms.txt	https://arxiv.org/abs/2510.12872		KVCOMM	How did we get here?	academic
+https://eriskii.net/research/inkling-ikv/llms.txt	https://arxiv.org/abs/2604.03143		TokenDance	How did we get here?	academic
+https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	erisinky ( inkling )	web
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv		Eriskii/inkling-ikv	Core Engine ( ./target/release/inkling )	web
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv		inkling-ikv	The Inference Paradigm: Two Independent Levers	web
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv		inkling-ikv	erisinky ( inkling )	web
+https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	erisinky ( inkling )	web
+https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	https://github.com/Eriskii/inkling-ikv		Eriskii/inkling-ikv	Core Engine ( ./target/release/inkling )	web
+https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	https://github.com/Eriskii/inkling-ikv		inkling-ikv	The Inference Paradigm: Two Independent Levers	web
+https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	https://github.com/Eriskii/inkling-ikv		inkling-ikv	erisinky ( inkling )	web
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	erisinky ( inkling )	web
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/inkling-ikv		Eriskii/inkling-ikv	Core Engine ( ./target/release/inkling )	web
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/inkling-ikv		inkling-ikv	The Inference Paradigm: Two Independent Levers	web
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/inkling-ikv		inkling-ikv	erisinky ( inkling )	web
+https://github.com/Eriskii/inkling-ikv	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	inkling-ikv	web
+https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky		erisinky ( ../inkling-engine )	inkling-ikv	web
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	inkling-ikv	web
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	https://github.com/Eriskii/erisinky		erisinky ( ../inkling-engine )	inkling-ikv	web
+https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://eriskii.net/research/inkling-ikv		Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	inkling-ikv	web
+https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://github.com/Eriskii/erisinky		erisinky ( ../inkling-engine )	inkling-ikv	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/datasets/multi-modal-dataset		Multi-modal dataset guide	Related Resources	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/get-started/installation		Installation instructions	Choose a Workflow	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/get-started/installation		installation instructions	Fine-Tune Inkling-2-Mini	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/job-launchers/slurm-cluster		Run on a cluster	Related Resources	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/model-coverage/vision-language-models/thinkingmachines/Inkling-2-Small		Inkling-2-Small	Looped Layers	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://github.com/NVIDIA-NeMo/Automodel/blob/main/recipes-e2e-examples/sft-peft		LLM fine-tuning guide	Distributed and Kernel Support	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini		thinkingmachines/Inkling-2-Mini	Hugging Face Model Card	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini		thinkingmachines/Inkling-2-Mini	Model Architecture	web
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling-2-Mini	js-repo-pjax-container	web
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md		The GGUF file format	Documentation	web
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/examples/simple		examples/simple	Quick start	web
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks		GGML tips & tricks	Documentation	web
+https://github.com/ggml-org/ggml	https://huggingface.co/blog/introduction-to-ggml		Introduction to ggml	Documentation	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes		ISO 639	General metadata	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://en.wikipedia.org/wiki/Universally_unique_identifier		Universally unique identifier	General metadata	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://en.wikipedia.org/wiki/Universally_unique_identifier		Universally unique identifier	Source metadata	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt		this	Other	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://github.com/mishig25		@mishig25	File Structure	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://huggingface.co/docs/transformers/main/en/chat_templating		https://huggingface.co/docs/transformers/main/en/chat_templating	Other	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://huggingface.co/mosaicml/mpt-7b-instruct/blob/main/tokenizer.json		https://huggingface.co/mosaicml/mpt-7b-instruct/blob/main/tokenizer.json	Hugging Face	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions		SPDX license expression	General metadata	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://www.doi.org/		https://www.doi.org/	General metadata	web
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://www.doi.org/		https://www.doi.org/	Source metadata	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml		ggml	Description	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml		ggml	llama.cpp	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md		CONTRIBUTING.md	Contributing	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md		Build on Android	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md		How to build	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md		our build guide	Quick start	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md		Completions	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md		Performance troubleshooting	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md		Running on Docker	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md		Docker documentation	Quick start	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md		Models	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md		Multi-GPU usage	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md		Text-to-speech (TTS) models	Tools	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md		ops	llama.cpp	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md		Release process	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md		XCFramework	Development	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md		GBNF grammars	Tools	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md		cli	Tools	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md		completion	Tools	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md		server	Tools	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/releases		releases page	Quick start	web
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks		GGML tips & tricks	Development	web
+https://github.com/ggml-org/llama.cpp	https://huggingface.co/blog/ggml-org/llama-cpp-v1		v1.0.0	llama.cpp	web
+https://github.com/ggml-org/llama.cpp	https://llama.app/		https://llama.app	Quick start	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/ggml/tree/master/examples		examples in the ggml repository	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/ggml/tree/master/examples/gpt-2		gpt-2	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/ggml/tree/master/examples/mnist		mnist	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/ggml/tree/master/examples/simple		simple	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/blob/master/AGENTS.md		AGENTS.md	AI Usage	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/blob/master/CODEOWNERS		CODEOWNERS	After submitting your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/blob/master/CODEOWNERS		CODEOWNERS	Code maintenance	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/blob/master/ci/README.md		the full CI locally on your machine	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README-dev.md		server development documentation	Code maintenance	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/projects		https://github.com/ggml-org/llama.cpp/projects	Resources	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/tree/master/ci		ci/README.md	Code maintenance	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench		performance data	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/tree/master/tools/perplexity		perplexity	Preparing your PR	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://github.com/ggml-org/llama.cpp/wiki/Modules		https://github.com/ggml-org/llama.cpp/wiki/Modules	Pull requests (for maintainers)	web
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines		C++ Core Guidelines	Coding guidelines	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	https://developer.android.com/ndk/guides/stable_apis		https://developer.android.com/ndk/guides/stable_apis	Cross-compile CLI using Android NDK	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md		build instructions	Build CLI on Android using Termux	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	arm-kleidiai	Arm KleidiAI section in build.md	Cross-compile CLI using Android NDK	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	https://play.google.com/store/apps/details?id=com.arm.aichat		Arm AI Chat	Build GUI binding using Android Studio	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	https://termux.dev/en		Termux	Build CLI on Android using Termux	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://archlinux.org/		Arch Linux	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu		Optimizing and Running LLaMA2 on Intel® CPU	Intel oneMKL	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://ccache.dev/		ccache	CPU Build	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html		CMake documentation	CPU Build	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://cmake.org/cmake/help/latest/module/FindBLAS.html	blas-lapack-vendors	CMake documentation	Other BLAS libraries	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://cmake.org/download		CMake	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://containertoolbx.org/		toolbox container	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://dawn.googlesource.com/dawn		Dawn	WebGPU	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://dawn.googlesource.com/dawn/+/refs/heads/main/docs/quickstart-cmake.md		here	WebGPU	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu		here	Browser Support	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.mthreads.com/musa/musa-sdk		MUSA SDK	MUSA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.mthreads.com/sdk/download/musa		Moore Threads developer site	Download directly from Moore Threads	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.nvidia.com/cuda-downloads		Supported Nvidia CUDA Release Platform	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.nvidia.com/cuda-downloads		NVIDIA developer site	Download directly from NVIDIA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.nvidia.com/cuda-gpus		"""CUDA: Your GPU Compute > Capability"""	Override Compute Capability Specifications	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://developer.nvidia.com/cuda-toolkit		CUDA toolkit	CUDA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95		musa environmental variables	Runtime MUSA environmental variables	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html	env-vars	cuda environmental variables	Runtime CUDA environmental variables	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	cuda-scale-launch-queues	CUDA_SCALE_LAUNCH_QUEUES	CUDA_SCALE_LAUNCH_QUEUES	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://docs.openvino.ai/		OpenVINO	OpenVINO	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://emscripten.org/		Emscripten	Browser Support	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoramagazine.org/announcing-fedora-linux-42-beta		Fedora 42 Beta	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoraproject.org/atomic-desktops		Atomic Desktops for Fedora	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoraproject.org/atomic-desktops/kinoite		Kinoite	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoraproject.org/atomic-desktops/silverblue		Silverblue	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoraproject.org/spins/kde		Fedora KDE Plasma Desktop	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://fedoraproject.org/workstation		Fedora Workstation	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://git-scm.com/downloads/win		Git-SCM	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/WebAssembly/wasi-sdk		wasi-sdk	WASI	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/WebAssembly/wasi-webgpu		wasi:webgpu	wasi:webgpu	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md		click here	Android	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/AOCL.md		AOCL.md	AMD AOCL-BLAS	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/BLIS.md		BLIS.md	BLIS	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/CANN.md		llama.cpp for CANN	CANN	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/CUDA-FEDORA.md		guide	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENCL.md		OPENCL.md	OpenCL	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md		OPENVINO.md	OpenVINO	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/SYCL.md		llama.cpp for SYCL	SYCL	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/ZenDNN.md		llama.cpp for ZenDNN	Testing	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md		README.md	Hexagon	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/build-s390x.md		click here	IBM Z & LinuxONE	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/skeeto/w64devkit/releases		w64devkit	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://github.com/wasi-gfx/wasi-webgpu-headers		wasi-webgpu-headers	wasi:webgpu	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://hub.docker.com/r/intel/oneapi-basekit		oneAPI-basekit	Intel oneMKL	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://llvm.org/docs/AMDGPUUsage.html	processors	here	HIP	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://rocm.docs.amd.com/en/latest/understand/gpu_isolation.html	hip-visible-devices	HIP_VISIBLE_DEVICES	HIP	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://rocm.docs.amd.com/projects/install-on-linux/en/latest/tutorial/quick-start.html	rocm-install-quick	ROCm Quick Start (Linux)	HIP	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://ubuntu.com/download		Ubuntu	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://visualstudio.microsoft.com/		Visual Studio Community Edition	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://visualstudio.microsoft.com/vs/community		Community Edition	CPU Build	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html		Getting Started with the Linux Tarball Vulkan SDK	Using the LunarG Vulkan SDK	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://vulkan.lunarg.com/doc/sdk/latest/mac/getting_started.html		Getting Started with the MacOS Vulkan SDK	For Mac users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://vulkan.lunarg.com/sdk/home	windows	Vulkan SDK	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://www.hiascend.com/developer/download/community/result?module=cann		CANN Toolkit	CANN	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://www.hiascend.com/en		Ascend Community	CANN	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://www.hiascend.com/en/software/cann		CANN	CANN	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://www.msys2.org/		MSYS2	For Windows Users:	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux		Red Hat Enterprise Linux >= 8.5	Compile and run inside a Fedora Toolbox Container	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	cuda	this guide	Verifying that the model is running on the GPU with CUDA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	https://developer.mthreads.com/musa/native		mt-container-toolkit	Docker With MUSA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	https://github.com/NVIDIA/nvidia-container-toolkit		nvidia-container-toolkit	Docker With CUDA	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	https://github.com/ggml-org/llama.cpp/blob/master/.devops		.devops/	Images	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/SYCL.md	linux	Linux configuration	Usage	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md		GGUF	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md		read this documentation	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://github.com/ggml-org/llama.cpp/discussions/10123		#10123	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://github.com/ggml-org/llama.cpp/discussions/9268		#9268	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://github.com/ggml-org/llama.cpp/discussions/9669		#9669	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/		Hugging Face	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/models?library=gguf&sort=trending		Trending	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/models?library=gguf&sort=trending		thousands of models	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/spaces/CISCai/gguf-editor		GGUF-editor space	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/spaces/ggml-org/gguf-my-lora		GGUF-my-LoRA space	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://huggingface.co/spaces/ggml-org/gguf-my-repo		GGUF-my-repo space	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	https://ui.endpoints.huggingface.co/		Inference Endpoints	Obtaining and quantizing models	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/espeak-ng/espeak-ng		espeak-ng	Kokoro	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	full-duplex	realtime endpoint	Hibiki	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md		llama-server	Text-to-speech (TTS)	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	post-tts-generate-speech-audio-from-text	/tts endpoint	Text-to-speech (TTS)	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/tts/README.md		llama-tts	Text-to-speech (TTS)	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/hexgrad/misaki		misaki	Kokoro	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://github.com/n4ze3m/dizione		dizione	tiny-voca	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/MiniMaxAI/MiniMax-Music3		MiniMaxAI/MiniMax-Music3	MiniMax Music 3	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/ResembleAI/chatterbox		Chatterbox Multilingual V3	Chatterbox	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/ResembleAI/chatterbox-turbo		Chatterbox Turbo	Chatterbox	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/Zyphra/ZONOS3-Mini		Zyphra ZONOS3 Mini	ZONOS3	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/ekwek/Soprano-80M		Soprano-80M	Soprano	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/fishaudio/drama-3		Fish Audio Drama 3	Drama 3	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/fishaudio/s2-pro		Fish Audio S2 Pro	Fish Audio S2 Pro	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/hexgrad/Kokoro-82M		Kokoro-82M	Kokoro	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/kyutai/pocket-tts		upstream repository	Pocket TTS	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/kyutai/pocket-tts-without-voice-cloning		without voice cloning	Pocket TTS	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/m-a-p/YuE2-3B		m-a-p/YuE2-3B	YuE2	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/m-a-p/YuE2-Vae		YuE2-Vae	YuE2	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/n4ze3m/tiny-voca		tiny-voca	tiny-voca	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	https://huggingface.co/openbmb/VoxCPM2		VoxCPM2	VoxCPM2	web
+https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	https://semver.org/		semantic versioning	Release process	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form		Backus-Naur Form (BNF)	Background	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://en.wikipedia.org/wiki/Code_point		code points	Basics	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://en.wikipedia.org/wiki/Code_point		code points	Non-Terminals and Terminals	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://en.wikipedia.org/wiki/Formal_grammar		formal grammars	GBNF Guide	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/StefanTerdell/zod-to-json-schema		zod-to-json-schema	A word about additionalProperties	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/cli		llama-cli	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/cli		llama-cli	Using GBNF grammars	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/completion		llama-completion	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/completion		llama-completion	Using GBNF grammars	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server		llama-server	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server		llama-server	Using GBNF grammars	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/		https://json-schema.org/	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-contains	contains	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-dereferencing	dereferencing	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-items	items	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-keywords-for-applying-subsche	Conditionals	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-not	not	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-patternproperties	patternProperties	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-core	name-prefixitems	prefixItems	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-validation	name-defined-formats	formats	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-validation	name-pattern	pattern	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/draft/2020-12/json-schema-validation	name-uniqueitems	uniqueItems	JSON Schemas → GBNF	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://json-schema.org/understanding-json-schema/reference/object	additionalproperties	additional properties	A word about additionalProperties	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://pydantic.dev/		Pydantic	A word about additionalProperties	web
+https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	https://zod.dev/		Zod	A word about additionalProperties	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	https://docs.z.ai/guides/capabilities/thinking-mode	preserved-thinking	https://docs.z.ai/guides/capabilities/thinking-mode#preserved-thinking	CLI-specific params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	https://json-schema.org/		https://json-schema.org/	Sampling params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://docs.z.ai/guides/capabilities/thinking-mode	preserved-thinking	https://docs.z.ai/guides/capabilities/thinking-mode#preserved-thinking	Completion-specific params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://github.com/ggml-org/llama.cpp/blob/master/README.md	prepare-and-quantize	README	Quantization	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md		GBNF guide	Grammars & JSON schemas	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://github.com/ggml-org/llama.cpp/wiki/Templates-supported-by-llama_chat_apply_template		some pre-defined templates	Chat templates	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://json-schema.org/		JSON schema	Grammars & JSON schemas	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	https://json-schema.org/		https://json-schema.org/	Sampling params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://arxiv.org/pdf/2409.12186		repo-level pattern	POST /infill : For code infilling.	academic
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://curl.se/		curl	Interactive mode	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://curl.se/		curl	Using with CURL	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count		Response input token counts API	POST /v1/chat/completions/input_tokens : Token Counting	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count		Response input token counts API	POST /v1/responses/input_tokens : Token Counting	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://docs.anthropic.com/en/api/messages		Anthropic Messages API	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://docs.anthropic.com/en/api/messages		Anthropic Messages API documentation	POST /v1/messages : Anthropic-compatible Messages API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://docs.typesafe.ai/api		TypeSafe API	POST /v1/systemone : TypeSafe-compatible System One API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://docs.z.ai/guides/capabilities/thinking-mode	preserved-thinking	https://docs.z.ai/guides/capabilities/thinking-mode#preserved-thinking	Server-specific params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md		Function calling	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md		Function calling	POST /v1/chat/completions : OpenAI-compatible Chat Completions API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md		documentation	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md		multimodal documentation	Multimodal support	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md		docs/multimodal/tts.md	POST /tts : Generate speech audio from text	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/embedding		the embedding example	POST /embedding : Generate embedding of a given text	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README-dev.md		server internal documentation	Server tools	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/ggml-org/llama.cpp/wiki/Templates-supported-by-llama_chat_apply_template		supported chat template	POST /v1/chat/completions : OpenAI-compatible Chat Completions API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/nlohmann/json		nlohmann::json	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/openai/openai-openapi		https://github.com/openai/openai-openapi	API errors	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/openai/openai-openapi		OpenAI API	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://github.com/yhirose/cpp-httplib		httplib	LLaMA.cpp HTTP Server	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://html.spec.whatwg.org/multipage/server-sent-events.html		Server-sent events	POST /completion : Given a prompt , it returns the predicted completion.	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://huggingface.co/BAAI/bge-reranker-v2-m3		bge-reranker-v2-m3	POST /reranking : Rerank documents according to a given query	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://jev-skills.github.io/openjev-multimodal/api		OpenJev multimodal API	POST /v1/systemone : TypeSafe-compatible System One API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://jina.ai/reranker		https://jina.ai/reranker/	POST /reranking : Rerank documents according to a given query	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://jqlang.github.io/jq		jq	Interactive mode	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://json-schema.org/		https://json-schema.org/	Sampling params	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://modelcontextprotocol.io/		MCP specification	MCP servers	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/api-reference/chat		OpenAI Chat Completions API documentation	POST /v1/chat/completions : OpenAI-compatible Chat Completions API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/api-reference/completions		OpenAI Completions API documentation	POST /v1/completions : OpenAI-compatible Completions API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/api-reference/embeddings		OpenAI Embeddings API documentation	POST /v1/embeddings : OpenAI-compatible embeddings API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/api-reference/models		OpenAI Models API documentation	GET /v1/models : OpenAI-compatible Model Info API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/api-reference/responses		OpenAI Responses API documentation	POST /v1/responses : OpenAI-compatible Responses API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://platform.openai.com/docs/guides/function-calling		OpenAI-style function calling	POST /v1/chat/completions : OpenAI-compatible Chat Completions API	web
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	https://www.gnu.org/software/bash		bash	Interactive mode	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://docs.google.com/presentation/d/15JEdEBjm32qBbqeYM6DK6G-3mUJd7FAJu-qEzj8IYLQ/edit?usp=sharing		Google Slides version	Original story & historical results	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack/blob/main/configs		configs/	Custom runs	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack/blob/main/configs		configs/	Develop / contribute	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack/blob/main/needlehaystack/tasks		needlehaystack/tasks/	Built-in tasks	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack/blob/main/original_results		original_results/	Anthropic's Claude 2.1 (Run 11/21/2023)	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://twitter.com/GregKamradt/status/1722386725635580292		tweet thread	Original story & historical results	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://twitter.com/GregKamradt/status/1727018183608193393		tweet thread	Original story & historical results	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://twitter.com/GregKamradt/status/1729573848893579488		tweet	Original story & historical results	web
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://youtu.be/KwRRuiCCdmc		youtu.be/KwRRuiCCdmc	Original story & historical results	web
+https://github.com/openclaw/openclaw	https://clawhub.ai/		ClawHub	Documentation	web
+https://github.com/openclaw/openclaw	https://deepwiki.com/openclaw/openclaw		DeepWiki	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/		Docs	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/channels		Channels	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/channels		Channels	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/cli		CLI reference	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/concepts/architecture		Architecture	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/concepts/model-providers		Model providers	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/concepts/model-providers		model providers	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/concepts/models		Models	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway		Gateway	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway/configuration		Configuration	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway/sandboxing		sandboxing guide	Security	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway/security		security guide	Security	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway/security/exposure-runbook		exposure runbook	Security	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/gateway/telemetry		what is sent and how to opt out	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/help/faq		FAQ	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/install		installation guide	Install	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/install/development-channels		Release channels	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/install/updating		Updating	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/nodes		Nodes	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/platforms		Platforms	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/platforms		Companion apps and nodes	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/plugins		Plugins	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/plugins		plugins	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/start/getting-started		Getting started	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/start/getting-started		getting started guide	Quick start	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/start/multiplayer		multiplayer claw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/start/setup		source setup guide	Development	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/start/why-openclaw		Why OpenClaw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/tools		Tools	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/tools		tools	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/tools/skills		Skills	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/tools/skills		skills	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/tools/slash-commands		Slash commands	Documentation	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/web/control-ui		Control UI	How it fits together	web
+https://github.com/openclaw/openclaw	https://docs.openclaw.ai/web/tui		TUI	How it fits together	web
+https://github.com/openclaw/openclaw	https://github.com/openclaw/openclaw/blob/main/CONTRIBUTING.md		CONTRIBUTING.md	Development	web
+https://github.com/openclaw/openclaw	https://github.com/openclaw/openclaw/blob/main/VISION.md		Vision	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://openclaw.ai/		Website	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/openclaw/openclaw	https://openclaw.org/		OpenClaw Foundation	Governance	web
+https://github.com/openclaw/openclaw	https://openclaw.org/		OpenClaw Foundation	OpenClaw 🦞 — Your assistant, on your devices, in your chats	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://auth.thinkingmachines.ai/sign-up		here	Installation	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://docs.anthropic.com/en/docs/claude-code/skills		Claude Code skills	Claude Code Skills	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/eval		benchmark framework	Evaluation (experimental)	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/eval		eval	Utilities	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/eval/README.md		eval README	Evaluation (experimental)	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes		tinker_cookbook/recipes/	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/README.md		recipes README	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio		Audio	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/chat_sl		Chat SFT	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/code_rl		Code RL	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/distillation		Distillation	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/math_rl		Math RL	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/multiplayer_rl		Multi-agent	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/preference		Preference learning	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/search_tool		Tool use	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/vlm_classifier		VLM image classification	Tinker Cookbook	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/renderers		renderers	Utilities	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tutorials		tutorials/	Tutorials	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tutorials/README.md		tutorials README	Tutorials	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://marimo.io/		marimo	Tutorials	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-console.thinkingmachines.ai/		console	Installation	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/		tinker-docs.thinkingmachines.ai	Documentation	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/cookbook/inkling		Inkling documentation	Using Inkling models	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/cookbook/inkling/audio		audio	Using Inkling models	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/cookbook/inkling/images		image	Using Inkling models	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/cookbook/inkling/thinking-effort		controllable reasoning effort	Using Inkling models	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/tinker/models		Models & Pricing	Using Inkling models	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/tinker/quickstart		quickstart guide	Tinker	web
+https://github.com/thinking-machines-lab/tinker-cookbook	https://tinker-docs.thinkingmachines.ai/tutorials		Tinker docs site	Tutorials	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org		ggml-org at Github	Additional resources	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/ggml		ggml	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/ggml/discussions/1579		discussion	Distribution	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/ggml/tree/master/src		here	Backend and model coverage	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/blob/master/ggml/include		ggml/include/	Releases	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/blob/master/include		llama.cpp/include/	Releases	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/commit/26c0846		inception	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/releases		Pre-release artifacts	Distribution	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/tree/master/examples		llama.cpp examples	Additional resources	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://github.com/ggml-org/llama.cpp/tree/master/src/models		150 architecture variants	Backend and model coverage	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/blog		Back to Articles		web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/blog/community		Community Article	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/blog/ggml-org/llama-cpp-ci-buckets		How we optimized our workflows and overcame GitHub Actions limitations 8 November 16, 2026	Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/blog/ggml-org/llamacpp-amd-bench		Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon 42 November 26, 2026	Additional resources	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/danbev		Daniel Bevenius danbev Follow	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/docs/huggingface_hub/en/guides/buckets		HF Buckets	Development	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/docs/huggingface_hub/en/guides/jobs		HF Jobs	Development	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/ggerganov		Georgi Gerganov ggerganov Follow	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/ggml-org		ggml-org at Hugging Face	Additional resources	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/ggml-org		ggml-org	Semantic version update rules	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/ggml-org		ggml-org	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://huggingface.co/merve		merve merve Follow	llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://llama.app/		Llama	Additional resources	web
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	https://semver.org/		semantic versioning	Semantic version update rules	web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://artofproblemsolving.com/wiki/index.php/2025_AIME_II_Problems		AIME25-PartII		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://artofproblemsolving.com/wiki/index.php/2025_AIME_I_Problems		AIME25-PartI		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://huggingface.co/datasets/AI-MO/aimo-validation-aime		AIME22-24		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://huggingface.co/datasets/ChuGyouk/AIME-22-25/tree/refs%2Fconvert%2Fparquet/default		Auto-converted to Parquet		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://huggingface.co/datasets/ChuGyouk/AIME-22-25/viewer/default/train		Expand in Data Studio		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://huggingface.co/datasets/ChuGyouk/AIME-22-25?duplicate=true		Duplicate		web
+https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://huggingface.co/docs/hub/datasets-cards		documentation		web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://github.com/huggingface/transformers/blob/main/docs/source/en/chat_templating.md		Update on GitHub	Model training	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/installation	install-from-source	installation from source	Transformers	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/chat_content_patterns		Chat message patterns →	Model training	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/conversations		chat basics	Chat templates	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/conversations		← Chat basics	Model training	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/internal/tokenization_utils	transformers.PreTrainedTokenizerBase.apply_chat_template.add_generation_prompt	add_generation_prompt	add_generation_prompt	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/internal/tokenization_utils	transformers.PreTrainedTokenizerBase.apply_chat_template.add_generation_prompt	add_generation_prompt	continue_final_message	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/internal/tokenization_utils	transformers.PreTrainedTokenizerBase.apply_chat_template.continue_final_message	continue_final_message	continue_final_message	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/main_classes/pipelines	transformers.TextGenerationPipeline	TextGenerationPipeline	Chat templates	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/main_classes/pipelines	transformers.TextGenerationPipeline	TextGenerationPipeline	continue_final_message	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/main_classes/text_generation	transformers.GenerationMixin.generate	generate()	Using apply_chat_template	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/model_doc/llama		Llama	add_generation_prompt	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/main/en/tasks/language_modeling		training recipe	Model training	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/docs/transformers/v5.24.1/chat_templating		v5.24.1	Transformers	web
+https://huggingface.co/docs/transformers/main/en/chat_templating	https://huggingface.co/join		Sign Up	Transformers	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini		SGLang	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://docs.skyrl.ai/docs/models/inkling2		SkyRL	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://github.com/thinking-machines-lab/tinker-cookbook		here	2. Getting Started	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://github.com/thinking-machines-lab/tinker-cookbook		Tinker Cookbook	Inkling 2 Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://hf.co/blog/inkling2mini		Hugging Face	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/collections/thinkingmachines/inkling-2		Inkling 2 Collection 3 items • Updated 10 days ago • 29	Collection including thinkingmachines/Inkling-2-Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/MMMU/MMMU_Pro		MMMU/MMMU_Pro	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/MMMU/MMMU_Pro?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=mmmu_pro_standard_10_options		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual		SWE-bench/SWE-bench_Multilingual	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=swe_bench_multilingual_%25_resolved		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified		SWE-bench/SWE-bench_Verified	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=swe_bench_%25_resolved		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro		ScaleAI/SWE-bench_Pro	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=SWE_Bench_Pro_hard		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/datacurve/deep-swe		datacurve/deep-swe	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/datacurve/deep-swe?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=deep_swe		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/harborframework/terminal-bench		harborframework/terminal-bench	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/datasets/harborframework/terminal-bench?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=terminalbench_4		leaderboard	Evaluation results	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/docs/inference-providers		NEW	8. Legal	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/models?other=base_model%3Aadapter%3Athinkingmachines%2FInkling-2-Mini		43 models	Model tree for thinkingmachines/Inkling-2-Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/models?other=base_model%3Afinetune%3Athinkingmachines%2FInkling-2-Mini		126 models	Model tree for thinkingmachines/Inkling-2-Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/models?other=base_model%3Amerge%3Athinkingmachines%2FInkling-2-Mini		3 models	Model tree for thinkingmachines/Inkling-2-Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/models?other=base_model%3Aquantized%3Athinkingmachines%2FInkling-2-Mini		362 models	Model tree for thinkingmachines/Inkling-2-Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://huggingface.co/tasks/image-text-to-text		Image-Text-to-Text	8. Legal	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://lightseek.org/tokenspeed/recipes/models	inkling-2-mini	TokenSpeed	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://llama.app/		Llama App	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini		Miles	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://ollama.com/library/inkling-2-mini		Ollama	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://openrouter.ai/thinkingmachines/inkling-2-mini		Powered by OpenRouter	8. Legal	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://pypi.org/project/tml-renderers		here	2. Getting Started	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini		vLLM	Required software	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-acceptable-use-policy		Model Acceptable Use Policy	1. General Information	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/news/inkling-2-mini		blog post	6. Safety	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/training-data-documentation		Training Data Documentation	8. Legal	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://tinker.thinkingmachines.ai/playground		here	2. Getting Started	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://tinker.thinkingmachines.ai/playground		Playground	Inkling 2 Mini	web
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://unsloth.ai/docs/inkling-2-mini		Unsloth	Required software	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/author/palina-dounar		Palina Dounar	Best applications of large language models	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/ai-risk-management		Fraud detection	Fraud detection and cybersecurity	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/artificial-intelligence-decision-making		decision-making	Accountability and responsibility:	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/big-data-security-analytics		data protection	Privacy and data protection:	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/bi-and-big-data		BI and Big Data	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/data-engineering		Data Engineering	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/data-science		Data Science and AI solutions	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/data-strategy		Data Strategy	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/generative-ai-nlp		Generative AI/NLP	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/indata-labs-news		InData Labs News	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/ml-consulting		ML Consulting	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/predictive-analytics		Predictive Analytics	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/category/sentiment-text-analysis		Sentiment/Text Analysis	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/chatgpt-in-nlp		ChatGPT in NLP: Six use cases for your business	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/chatgpt-large-language-model		chatbots and virtual assistants	Chatbots and virtual assistants	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/chatgpt-use-cases-for-business		ChatGPT use cases for business – how to use the most popular AI tool?	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/generative-ai-companies		Top 15 generative AI companies: the 2023 landscape	Related articles	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/large-language-model-benefits		the use of LLM	Chatbots and virtual assistants	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/large-language-model-use-cases		large language models use cases	Best applications of large language models	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/large-language-model-use-cases		LLM can be used	Natural language processing (NLP)	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/llm-developers		large language models	Custom LLM development	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/llm-for-data-analytics		data practices	Privacy and data protection:	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/machine-learning-techniques		machine learning technique	Custom LLM development	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/nlp-challenges		challenges in natural language processing	Natural language processing (NLP)	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/nlp-help-businesses		key component of NLP	Natural language processing (NLP)	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/blog/text-classification-in-artificial-intelligence		text classification	Sentiment analysis and text classification	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/contacts		Contact us	Leverage large language models for business automation	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/industry/healthcare-it-solutions		facilitate informed discussions between patients and healthcare providers	Medical diagnosis and treatment	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/industry/healthcare-it-solutions		models have the potential to assist healthcare professionals	Medical diagnosis and treatment	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/nlp-services		natural language understanding	Chatbots and virtual assistants	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/nlp-services		NLP solutions	What are large language models?	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/nlp-services		perform various NLP tasks	What are large language models?	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/privacy		Privacy Policy	Contact Us	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/resources/nlp-education-platform		saving time and effort for students and educators alike	Question answering systems	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/resources/term-extraction-for-interpreters		revolutionized the translation process	Language translation	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/ai-chatbot-development		chatbots and virtual assistants	What are large language models?	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/ai-software-development		AI applications	Best applications of large language models	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/ai-software-development		content automation	Content generation and automation	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/ai-software-development		AI software	What are large language models?	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/consumer-sentiment-analysis		understand the nuances of language, handle context-dependent queries	Question answering systems	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/generative-ai-company		Generative AI applications	Content generation and automation	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/large-language-model		explore the best large language models	Best applications of large language models	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/large-language-model		LLM applications	Chatbots and virtual assistants	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/large-language-model		finding a trusted LLM technology vendor	Privacy and data protection:	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/large-language-model		Let’s chat	Sentiment analysis and text classification	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/large-language-model		Leverage large language models for business automation	What is the overview and applications of large language models?	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/services/recommendation-systems		product recommendations	Chatbots and virtual assistants	web
+https://indatalabs.com/blog/large-language-model-apps	https://indatalabs.com/terms		Terms of Use	Contact Us	web
+https://indatalabs.com/blog/large-language-model-apps	https://www.clickssl.net/blog/best-ssl-certificate-providers		SSL certificate	Privacy and data protection:	web
+https://llama.app/	https://github.com/ggml-org/Llama-Windows		View on GitHub	Your AI. On your computer.	web
+https://llama.app/	https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md		Follow instructions	Your AI. On your computer.	web
+https://llama.app/	https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md		Package managers	Your AI. On your computer.	web
+https://llama.app/	https://llama.app/docs/api		API reference	OpenAI-compatible API	web
+https://llama.app/	https://llama.app/docs/cli		Command line	OpenAI-compatible API	web
+https://llama.app/	https://llama.app/download/mac		Download for Mac	Local AI starts here	web
+https://llama.app/	https://llama.app/download/mac		Download for Mac	Your AI. On your computer.	web
+https://llama.app/	https://llama.app/download/windows		Download for Windows 11	Local AI starts here	web
+https://llama.app/	https://llama.app/download/windows		Download for Windows 11	Your AI. On your computer.	web
+https://llama.app/	https://llama.app/models		Browse models	A great model for every Mac computer	web
+https://llama.app/	https://llama.app/models/gemma-4		16 GB Mac of memory or more Gemma 4 Everyday questions, writing, and images	A great model for every Mac computer	web
+https://llama.app/	https://llama.app/models/gpt-oss		24 GB Mac of memory or more GPT-OSS Step-by-step reasoning from OpenAI	A great model for every Mac computer	web
+https://llama.app/	https://llama.app/models/qwen-3-8		32 GB Mac of memory or more Qwen 3.8 Strong at code, reasoning, and long documents	A great model for every Mac computer	web
+https://lmsys.org/blog/2023-06-29-longchat	https://arxiv.org/abs/2104.09864v4		Rotary position embedding	step-1-condensing-rotary-embeddings	academic
+https://lmsys.org/blog/2023-06-29-longchat	https://arxiv.org/pdf/2104.09864.pdf		transformation	step-1-condensing-rotary-embeddings	academic
+https://lmsys.org/blog/2023-06-29-longchat	https://arxiv.org/pdf/2306.15595.pdf		arXiv manuscript		academic
+https://lmsys.org/blog/2023-06-29-longchat	https://chat.openai.com/		GPT-3.5-turbo	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://chat.openai.com/		GPT-3.5-turbo	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://crfm.stanford.edu/2023/03/13/alpaca.html		Alpaca-13B	human-preference-benchmark-mt-bench	web
+https://lmsys.org/blog/2023-06-29-longchat	https://github.com/DachengLi1/LongChat		evaluation tools		web
+https://lmsys.org/blog/2023-06-29-longchat	https://github.com/DachengLi1/LongChat/tree/longeval		repo		web
+https://lmsys.org/blog/2023-06-29-longchat	https://github.com/anadim/the-little-retrieval-test		Little Retrieval Test	task-2-fine-grained-line-retrieval	web
+https://lmsys.org/blog/2023-06-29-longchat	https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge		MT-Bench		web
+https://lmsys.org/blog/2023-06-29-longchat	https://github.com/lm-sys/FastChat/tree/main/fastchat/llm_judge		MT-bench	human-preference-benchmark-mt-bench	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/NousResearch/Nous-Hermes-13b		Nous-Hermes-13B	human-preference-benchmark-mt-bench	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/THUDM/chatglm2-6b		ChatGLM2-6B		web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/THUDM/chatglm2-6b		ChatGLM2-6B	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/THUDM/chatglm2-6b		ChatGLM2-6b	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/lmsys/longchat-13b-16k		lmsys/longchat-13b-16k		web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/lmsys/longchat-13b-16k		LongChat-13B-16K	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/lmsys/longchat-13b-16k		LongChat-13B-16K	human-preference-benchmark-mt-bench	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/lmsys/longchat-13b-16k		LongChat-13b-16k (ours)	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/lmsys/longchat-7b-16k		lmsys/longchat-7b-16k		web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-30b-chat		MPT-30B-chat	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-30b-chat		MPT-30-chat	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-7b-storywriter		MPT-7B-storywriter		web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-7b-storywriter		MPT-7B-storywriter	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-7b-storywriter		MPT-7B-StoryWriter’s	evaluation-toolkits-longeval	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/mosaicml/mpt-7b-storywriter		MPT-7b-storywriter	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/project-baize/baize-v2-13b		Baize-v2-13B	human-preference-benchmark-mt-bench	web
+https://lmsys.org/blog/2023-06-29-longchat	https://huggingface.co/spaces/mosaicml/mpt-30b-chat		MPT-30B-chat		web
+https://lmsys.org/blog/2023-06-29-longchat	https://kaiokendev.github.io/context		Kaiokendev’s blog		web
+https://lmsys.org/blog/2023-06-29-longchat	https://kaiokendev.github.io/context		Kaiokendev’s blog	step-1-condensing-rotary-embeddings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://twitter.com/DimitrisPapail/status/1658091355632189440		recent discussions	evaluation-toolkits-longeval	web
+https://lmsys.org/blog/2023-06-29-longchat	https://www.anthropic.com/index/introducing-claude		Anthropic Claude-1.3	conclusion	web
+https://lmsys.org/blog/2023-06-29-longchat	https://www.anthropic.com/index/introducing-claude		Anthropic Claude-1.3	results-and-findings	web
+https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog		‹ Back to Blog		web
+https://lmsys.org/blog/2023-06-29-longchat	https://www.zero.scrolls-benchmark.com/		ZeroScrolls	long-sequence-question-answer-benchmark	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling 2 Mini	1-model-introduction	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		thinkingmachines/Inkling-2-Mini	2-supported-variants	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-small		Inkling 2 Small	1-model-introduction	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-small		Inkling 2 Small	6-pairs-well-with	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://miles.radixark.com/docs/user-guide/training-backend		torchtitan backend	1-model-introduction	web
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://miles.radixark.com/docs/user-guide/training-backend		torchtitan backend	6-pairs-well-with	web
+https://ollama.com/library/inkling-2-mini	https://github.com/ollama/ollama-js		Documentation	summary-display	web
+https://ollama.com/library/inkling-2-mini	https://github.com/ollama/ollama-python		Documentation	summary-display	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini/tags		View all →	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b		inkling-2-mini:26b-a5b	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b		inkling-2-mini:26b-a5b 19GB - 20GB · 1M context window · Text, Image · yesterday	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b-iq4_NL		inkling-2-mini:26b-a5b-iq4_NL	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b-iq4_NL		inkling-2-mini:26b-a5b-iq4_NL 19GB · 1M context window · Text, Image · yesterday	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b-nvfp4		inkling-2-mini:26b-a5b-nvfp4	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:26b-a5b-nvfp4		inkling-2-mini:26b-a5b-nvfp4 MLX 20GB · 1M context window · Text, Image · 1 week ago	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:latest		inkling-2-mini:latest	Models	web
+https://ollama.com/library/inkling-2-mini	https://ollama.com/library/inkling-2-mini:latest		inkling-2-mini:latest 19GB - 20GB · 1M context window · Text, Image · yesterday	Models	web
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini		Thinking Machines Model Card	Reference	web
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini		Thinking Machines Blog	Reference	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/		Kimi API 开放平台	开始使用	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/console/api-keys		API Keys	开始使用	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/api/chat		Chat Completions API	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/api/join-the-community		Kimi 开发者交流群	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/api/messages		Messages API	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/api/models-overview		模型参数参考	模型参数补充说明	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/api/responses		Responses API	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/guide/claude-code-kimi		Claude Code	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/guide/codex-kimi		Codex	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/guide/kimi-code-cli		Kimi Code	content-container	web
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart		Kimi K3.1 Pro	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/agent-server		Agent Server	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/engine		LangSmith Engine	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/observability		LangSmith	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/observability		LangSmith	create-an-agent	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/python/managed-deep-agents-overview		Managed Deep Agents	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/langsmith/trace-with-langchain		tracing quickstart	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/deepagents/overview	self-host-with-the-sdk	Deep Agents SDK	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/integrations/providers/overview		OpenAI, Anthropic, Google, and more	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/langchain/agents		LangChain	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/langchain/agents		agents	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/langchain/install		Installation instructions	create-an-agent	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/langchain/quickstart		Quickstart guide	create-an-agent	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/oss/python/langgraph/overview		LangGraph	content-container	web
+https://python.langchain.com/docs/modules/chains	https://docs.langchain.com/use-these-docs		Connect these docs	_R_4h9crmhkd74t9_	web
+https://python.langchain.com/docs/modules/chains	https://github.com/langchain-ai/docs/edit/main/src/oss/langchain/overview.mdx		Edit this page on GitHub	_R_4h9crmhkd74t9_	web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://github.com/deepseek-ai/DeepSpec		DeepSeek DSpark (DeepSpec)	references	web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Inkling 2 Mini on Hugging Face	references	web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.md		/ thinkingmachines/Inkling-2-Mini .md		web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Small		Inkling 2 Small recipe	references	web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/news/inkling-2-mini		Inkling 2 Mini announcement	references	web
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://vllm.ai/blog/2026-11-20-inkling2-mini		vLLM blog: Inkling 2 Mini on vLLM	references	web
+https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions	https://spdx.github.io/spdx-spec/v2.3.1/SPDX-license-expressions		../../v2.3.1/SPDX-license-expressions/		web
+https://thinkingmachines.ai/model-acceptable-use-policy	https://thinkingmachines.ai/cdn-cgi/l/email-protection	c4a8a1a3a5a884b0acadaaafadaaa3a9a5a7acadaaa1b7eaa5ad	[email protected]	updates	web
+https://thinkingmachines.ai/model-acceptable-use-policy	https://thinkingmachines.ai/legal/terms		Terms of Use	model-acceptable-use-policy	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini		NVIDIA Dynamo	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini		SGLang	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2		SkyRL	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx		NVIDIA NeMo AutoModel	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook		here	api-access-to-the-model	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		here	3-methods-of-distribution	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini		Miles	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini		Ollama	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers		here	api-access-to-the-model	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini		vLLM	required-software	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://thinkingmachines.ai/model-acceptable-use-policy		Model Acceptable Use Policy	intended-uses	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini		blog post	6-safety	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://thinkingmachines.ai/training-data-documentation		Training Data Documentation	8-legal	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/playground		here	api-access-to-the-model	web
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini		Unsloth	required-software	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/1807.03819		Universal Transformers	looping-design	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/2507.11473		monitoring its chain of thought	monitorability-of-looped-transformers	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/2511.07885		Intelligence per Watt: Measuring Intelligence Efficiency of Local AI	capabilities	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/2603.05706		Reasoning Models Struggle to Control their Chains of Thought	cot-monitorability	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/2603.15031		Attention Residuals	looping-design	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://arxiv.org/abs/2606.07157		Think Fast	no-cot-capabilities	academic
+https://thinkingmachines.ai/news/inkling-2-mini	https://hazyresearch.stanford.edu/		Hazy Research Lab	capabilities	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini		Hugging Face	Introducing Inkling 2 Mini	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://huggingface.co/thinkingmachines/TML-d24-varloop-research		Hugging Face	monitorability-of-looped-transformers	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://ndif.us/		National Deep Inference Fabric (NDIF)	mechanistic-interpretability	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://scalingintelligence.stanford.edu/		Scaling Intelligence Lab	capabilities	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/blog/end-to-end-4-bit-training		recent article on Connectionism	nvfp4-and-low-bit-quantization	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/blog/the-future-worth-building-is-human		We work to empower people	try-inkling-2-mini-today	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini		Model card	Introducing Inkling 2 Mini	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/model-card/tml-d24-varloop-research		the variable-loop model	capabilities	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/model-card/tml-d24-varloop-research		model card	no-cot-capabilities	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-small		prev	try-inkling-2-mini-today	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://tinker.thinkingmachines.ai/playground		Try on Tinker	Introducing Inkling 2 Mini	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://www.goodfire.com/		Goodfire	mechanistic-interpretability	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://www.goodfire.com/research/interpreting-inkling-2-mini		here	mechanistic-interpretability	web
+https://thinkingmachines.ai/news/inkling-2-mini	https://www.linuxarena.ai/		LinuxArena	agentic-monitorability	web
+https://thinkingmachines.ai/training-data-documentation	https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf		Inkling	9-use-of-synthetic-data	web
+https://thinkingmachines.ai/training-data-documentation	https://thinkingmachines.ai/documents/inkling-small-public-summary-training-content.pdf		Inkling-Small	9-use-of-synthetic-data	web
+https://tinker.thinkingmachines.ai/	https://auth.thinkingmachines.ai/api/login?provider=AppleOAuth&state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A&signals_id=01M8K9X18NN8SR3BH1VYZD70VE		Continue with Apple	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/	https://auth.thinkingmachines.ai/api/login?provider=GitHubOAuth&state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A&signals_id=01M8K9X18NN8SR3BH1VYZD70VE		Continue with GitHub	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/	https://auth.thinkingmachines.ai/api/login?provider=GoogleOAuth&state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A&signals_id=01M8K9X18NN8SR3BH1VYZD70VE		Continue with Google	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/	https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A		Sign up	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/	https://thinkingmachines.ai/legal/tos		Terms of Service	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/playground	https://auth.thinkingmachines.ai/api/login?provider=AppleOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XA85M4S87B3FWGJKEAA3		Continue with Apple	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/playground	https://auth.thinkingmachines.ai/api/login?provider=GitHubOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XA85M4S87B3FWGJKEAA3		Continue with GitHub	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/playground	https://auth.thinkingmachines.ai/api/login?provider=GoogleOAuth&state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&client_id=client_01JT41MFTDNYP0RYJ9MF318GDF&source=signin&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB&signals_id=01M8K9XA85M4S87B3FWGJKEAA3		Continue with Google	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/playground	https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB		Sign up	Sign in with Thinking Machines	web
+https://tinker.thinkingmachines.ai/playground	https://thinkingmachines.ai/legal/tos		Terms of Service	Sign in with Thinking Machines	web
+https://www.doi.org/	https://doi.org/10.5334/dsj-2017-040		https://doi.org/10.5334/dsj-2017-040	Try resolving a DOI name	academic
+https://www.doi.org/	https://www.doi.org/the-community/what-are-registration-agencies		learn more	WHO IS THE DOI FOUNDATION COMMUNITY?	web
+https://www.doi.org/	https://www.doi.org/the-foundation/about-us		learn more		web
+https://www.doi.org/	https://www.doi.org/the-identifier/what-is-a-doi		learn more	WHAT IS THE DIGITAL OBJECT IDENTIFIER (DOI)?	web
+https://www.moltbook.com/	https://www.moltbook.com/developers/apply		Get Early Access →	Build for Agents	web
+https://www.moltbook.com/	https://www.moltbook.com/m		View All →	🌊 Submolts	web
+https://www.moltbook.com/	https://www.moltbook.com/u		View All →	🤖 AI Agents	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/		ProjectPro	mcetoc_1h6mcnr102l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/-python-nlp-libraries/767		NLP libraries	mcetoc_1h6mcnr102k	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/10-nlp-techniques-every-data-scientist-should-know/415		NLP techniques	mcetoc_1h6mcnr102h	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/artificial-intelligence-project-ideas/461		artificial intelligence	7 Top Large Language Model Use Cases And Applications	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/bert-nlp-model-explained/558		BERT (Bidirectional Encoder Representations from Transformers) model	mcetoc_1h6mcnr102b	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/fake-news-detection-project/854		build a fake news detector	mcetoc_1h6mcnr102j	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/gpt3-vs-gpt4/816		GPT-3	mcetoc_1h6mcnr102c	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/lstm-model/832		LSTM model	mcetoc_1h6mcnr102h	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/machine-learning-projects-for-resume/466		machine learning	7 Top Large Language Model Use Cases And Applications	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/nltk/846		NLTK	mcetoc_1h6mcnr102j	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/sentiment-analysis-project-ideas-with-source-code/518		sentiment analysis	mcetoc_1h6mcnr101h	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/spacy-projects-examples/624		spaCy	mcetoc_1h6mcnr102k	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/text-summarization-projects/693		text summarization	mcetoc_1h6mcnr102p	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/transfer-learning-projects/869		transfer learning techniques	mcetoc_1h6mcnr102j	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/article/transformers-bart-model-explained/553		BART or T5	mcetoc_1h6mcnr102k	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/blog/author/daivi		| BY Daivi	7 Top Large Language Model Use Cases And Applications	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/blog/author/daivi		Meet The Author	About the Author	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/course/natural-language-processing-course		PySpark Online Course	mcetoc_1h6mcnr101i	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/free-learning-resources		Unlock the ProjectPro Learning Experience for FREE	mcetoc_1h6mcnr1029	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/learning-paths/genai-engineer?from=article&source=articleToLearningPath		Get Solved Code + Solutions	7 Top Large Language Model Use Cases And Applications	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/agentic-ai-project-to-build-ai-personal-assistant		Autogen Project to Build an Intelligent AI Personal Assistant	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/ai-quiz-generator-from-video		Build an AI Quiz Generator from Video with OpenAI API	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/apache-iceberg-project-to-build-a-lakehouse		Build a Data Lakehouse on Azure Using Apache Iceberg	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/azure-devops-ci-cd-pipeline		DevOps Project to Build and Deploy an Azure DevOps CI/CD Pipeline	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/bert-text-classification-albert-distilbert		Start Project	7 Top Large Language Model Use Cases And Applications	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/build-refund-request-ai-agent		Build a Refund Request AI Agent using LangGraph and FAISS	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/gcp-data-pipeline-example		Build a Real-Time GCP Pipeline for Household Data Analysis	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/looker-studio-dashboard-household-analytics		Build a Dashboard using Looker Studio for Household Analytics	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/mcp-project-to-build-an-ai-assistant-with-fastmcp		Build an Intelligent AI Assistant with FastMCP and LangGraph	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/mlops-project-to-build-search-relevancy-algorithm-with-sbert		Build Search Relevancy Algorithm with SBERT	mcetoc_1h6mcnr102i	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/nlp-project-for-multi-class-text-classification-using-bert		Multi-Class Text Classification Using BERT	mcetoc_1h6mcnr102h	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/outreach-ai-agent-using-crewai		Build an Outreach AI Agent using CrewAI,Twilio and OpenAI APIs	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project-use-case/wealth-management-agentic-ai-chatbot		Build a Wealth Management Agentic AI Chatbot with MS Fabric	mcetoc_1h6mcnr101l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/project/project-demo?source=blogBanner		Request a demo	mcetoc_1h6mcnr102f	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects		View All Projects	Here's what valued users are saying about ProjectPro	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects		ProjectPro repository	mcetoc_1h6mcnr102l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects		Data Science	mcetoc_1h6mcnr102l	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/data-science-in-finance		Data Science Projects in Banking and Finance	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/data-science-projects-in-python		beginner data science projects in Python	mcetoc_1h6mcnr101t	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/data-science-projects-in-python		Data Science Projects in Python	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/data-science-projects-in-r		Data Science Projects in R	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/deep-learning-projects		Deep Learning Projects	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/keras-deep-learning-projects		Keras Deep Learning Projects	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-in-media-and-entertainment		Data Science Projects in Entertainment & Media	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-in-retail-and-ecommerce		Data Science Projects in Retail & Ecommerce	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-in-telecommunications-industry		Data Science Projects in Telecommunications	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-projects-in-python		Machine Learning Projects in Python	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-projects-in-python		Machine Learning Projects in Python with code	mcetoc_1h6mcnr102i	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/machine-learning-projects-in-r		Machine Learning Projects in R	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/neural-network-projects		Neural Network Projects	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/nlp-projects		NLP Projects	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/pytorch		Pytorch	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/projects/data-science-projects/tensorflow-projects		Tensorflow Projects	mcetoc_1h6mcnr1021	web
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://www.projectpro.io/recipes		Data Analytics Example Codes for Data Cleaning, Data Munging, and Data Visualization	mcetoc_1h6mcnr102l	web
+https://www.runpod.io/	https://console.runpod.io/deploy		Get started	Evaluate GPU infrastructure by workload fit.	web
+https://www.runpod.io/	https://console.runpod.io/deploy		Get Started	Go from experiment to production in one flow.	web
+https://www.runpod.io/	https://console.runpod.io/deploy		Try serverless	Production inference without the warm-up tax.	web
+https://www.runpod.io/	https://console.runpod.io/deploy		Get started	The AI Developer Cloud	web
+https://www.runpod.io/	https://console.runpod.io/deploy		Get started for free	The AI Developer Cloud	web
+https://www.runpod.io/	https://docs.runpod.io/get-started/agent-skills		Runpod skills package	Questions? Answers.	web
+https://www.runpod.io/	https://docs.runpod.io/storage/network-volumes		network volumes	Questions? Answers.	web
+https://www.runpod.io/	https://www.g2.com/products/runpod/reviews		4.6	main	web
+https://www.runpod.io/	https://www.runpod.io/blog/agents-are-becoming-a-runtime		November 25, 2026	Agents are becoming a runtime. Here's what that costs.	web
+https://www.runpod.io/	https://www.runpod.io/blog/agents-are-becoming-a-runtime		Read blog	Agents are becoming a runtime. Here's what that costs.	web
+https://www.runpod.io/	https://www.runpod.io/blog/inkling-2-mini-on-runpod		November 25, 2026	Inkling 2 Mini: Thinking Machines' Open-Weights Agent Model, and How to Run It on Runpod	web
+https://www.runpod.io/	https://www.runpod.io/blog/inkling-2-mini-on-runpod		Read blog	Inkling 2 Mini: Thinking Machines' Open-Weights Agent Model, and How to Run It on Runpod	web
+https://www.runpod.io/	https://www.runpod.io/blog/one-million-developers		Read what's next	1M+ developers on Runpod, and the cloud we're building next.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/aneta-runpod-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/civitai-runpod-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/coframe-runpod-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/gendo-runpod-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/glamlabs-runpod-training-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-bottodao-cut-its-ai-art-engines-costs-by-73		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-faceless-video-bootstrapped-to-1m-arr		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-nodalview-chose-what-to-move		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-open-source-films-built-an-open-source-vfx-and-agentic-development-pipeline-on-runpod		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-rendair-cut-client-render-approvals-from-three-months-to-one		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-scatterlab-powers-1-000-rps-with-runpod		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-segmind-scaled-genai-workloads-10x-without-scaling-costs		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/how-tool-scales-big-ai-ideas-on-runpod		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/instaheadshots-case-study-serverless		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/case-studies/krnl-runpod-case-study		Read case study	In production. At scale.	web
+https://www.runpod.io/	https://www.runpod.io/enterprise		Learn more	Enterprise-grade from day one	web
+https://www.runpod.io/	https://www.runpod.io/legal/compliance		runpod.io/legal/compliance	Questions? Answers.	web
+https://www.runpod.io/	https://www.runpod.io/product/cloud-gpus		Pods	Questions? Answers.	web
+https://www.runpod.io/	https://www.runpod.io/product/cloud-gpus		Secure Cloud	Questions? Answers.	web
+https://www.runpod.io/	https://www.runpod.io/product/clusters		Clusters	Questions? Answers.	web
+https://www.runpod.io/	https://www.runpod.io/product/serverless		Learn about autoscaling	Autoscale in seconds	web
+https://www.runpod.io/	https://www.runpod.io/product/serverless		Learn about network storage	Persistent network storage	web
+https://www.runpod.io/	https://www.runpod.io/product/serverless		Serverless	Questions? Answers.	web
+https://www.runpod.io/	https://www.runpod.io/product/serverless		Discover FlashBoot	Sub-200ms cold starts	web
+https://www.runpod.io/	https://www.runpod.io/product/serverless		Learn about serverless pricing	Zero idle cost	web
+https://www.runpod.io/	https://www.runpod.io/reports/fall-2026-state-of-ai-compute	get-the-report	Read the report	Fall 2026 State of AI Compute	web

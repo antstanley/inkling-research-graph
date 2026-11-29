@@ -12,3 +12,11 @@ Run `python3 webcrawl/update.py` from the workspace to refresh the URL queue and
 - `edges.tsv` records the citing source, target, and provenance of each link. Source locator text is retained in the notes. Links added for context and links attributed to source bibliographies carry distinct relation labels.
 - The updater preserves manually recorded review statuses and assigns `summarized` when it finds a matching OKF resource.
 - The queue records substantive document and bibliography links. Site navigation, same-page anchors, badges, images and other presentation assets are outside the document graph. Academic bibliographies continue in the parallel academic crawl.
+
+## Primary-document extraction
+
+`extract.py` persists a breadth-first retrieval queue in SQLite. Run `python3 webcrawl/extract.py --db /tmp/inkling-web.sqlite seed` after refreshing `queue.tsv`. It derives depth from either seed, follows links through depth 32, and retains pending and delayed retries. The loader keeps the shorter depth when a previously queued URL is discovered through a shorter route.
+
+`run-batch.js` is the Codex tool-loop transport. Load the function and call it with the tool registry, database path and batch size. It validates each destination and each redirect, queries a pinned public DNS resolver, validates A and AAAA responses and pins the actual connection to the validated addresses. Requests omit credentials and cookies. It uses the approved direct curl transport because subprocess network access is restricted in this workspace.
+
+`python3 webcrawl/extract.py --db /tmp/inkling-web.sqlite snapshot webcrawl/extracted` exports document state, link anchors and redirect chains. HTML extraction uses the main or article region where present. It skips site navigation and footers, attempts a body fallback for other sites, and keeps the original anchor text and closest heading. It records academic referrals for the academic crawler. Extraction status means the transport obtained content, while a summary in `queue.tsv` records a reviewed source.
