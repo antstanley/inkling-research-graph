@@ -1,6 +1,7 @@
 # Expanded academic notes
 
 - [A design-centred framework for social human-robot interaction](W1487719657.md) - Complete extracted-text review.
+- [Fight, Flight, or Negotiate: Believable Strategies for Conversing Under Crisis](W1497503445.md) - Selected abstract passages.
 - [VAX-11/780: A Virtual Address Extension to the DEC PDP-11 Family](W1501021587.md) - Complete extracted-text review.
 - [Show, Attend and Tell: Neural Image Caption Generation with Visual Attention](W1514535095.md) - Complete extracted-text review.
 - [Adam: A Method for Stochastic Optimization](W1522301498.md) - Complete extracted-text review.
@@ -2915,6 +2916,7 @@
 - [Synchronous Faithfulness Monitoring for Trustworthy Retrieval-Augmented Generation](source-7aaca156ed30633277e6f01468c0b9911714c02a3aaae52359a088ec5f20075b.md) - Complete extracted-text review.
 - [PALM: Pre-training an Autoencoding&Autoregressive Language Model for Context-conditioned Generation](source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa.md) - Complete extracted-text review.
 - [MUG: Interactive Multimodal Grounding on User Interfaces](source-7c26db2b2e551c404f19550a88f61080e38374f198460ac8a799a1348d68cd9f.md) - Complete extracted-text review.
+- [Acoustic characteristics of Punjabi retroflex and dental stops](source-7c9d0d230fca2bf81dfb3237800abf82bcdd0ba1d2fd4e1abac0e2d5e4c94b32.md) - Complete extracted-text review.
 - [ADADELTA: An Adaptive Learning Rate Method](source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9.md) - Complete extracted-text review.
 - [Data-free Parameter Pruning for Deep Neural Networks](source-7fd85266e39c19d5a8be138f493fbcb4206bb0e1392afa74798bba7e530a00e7.md) - Complete extracted-text review.
 - [A Neural Attention Model for Abstractive Sentence Summarization](source-7ffdf5e88ab0c6b7c5c2554c5df10662703e736d8257ac024e219074e0666f35.md) - Complete extracted-text review.
@@ -2939,6 +2941,7 @@
 - [A Systematic Analysis of Chunking Strategies for Reliable Question Answering](source-9d779aaff8f64bdaa2e218613445eb5cd4a49c5daef5075b119f8abdb425b7ef.md) - Complete extracted-text review.
 - [Beyond Goldfish Memory: Long-Term Open-Domain Conversation](source-9d8f339b8e3a84a655d4bb30f8b859d5e7c9b8845e84f300fdb47669f28229a1.md) - Complete extracted-text review.
 - [Reasoning Over Semantic-Level Graph for Fact Checking](source-9fd0d4d4fbe21511b9960af1135304745efe6cbbae1e894d211e77b2941116b7.md) - Complete extracted-text review.
+- [Assessing levels of endangerment in the Catalogue of Endangered Languages (ELCat) using the Language Endangerment Index (LEI)](source-a17974cf8f633e4a29521b5bdb98a8278f57011333977767c4c38f477c53d8d3.md) - Complete extracted-text review.
 - [Highway Long Short-Term Memory RNNs for Distant Speech Recognition](source-a34914147112c2e750a8c56820f8094a06b7ede8a0baedaa807fb33abd5e537b.md) - Complete extracted-text review.
 - [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](source-a618d0ab4f691dab696d02d5389ac90a2d13b01152265745e1afbd160f80ecbf.md) - Complete extracted-text review.
 - [Deep Networks with Stochastic Depth](source-a6447adca35137d6df251b844146e5660cae56b7f172a748481123e0dfd51556.md) - Complete extracted-text review.
@@ -2968,6 +2971,7 @@
 - [Maxout Networks](source-baffe8f056e1f61708fb82be0545c5a06f5612ad4a00d4aa9dbbb5484f73a7ed.md) - Complete extracted-text review.
 - [We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?](source-bc15d597cf5aaf96f14da9ad7c9119e9c6434e91070d08be70060a6e55f5adf8.md) - Complete extracted-text review.
 - [Linformer: Self-Attention with Linear Complexity](source-bca5e18d5b96f148ba9e0a99d8422f203c1f7d2c1c979633ff558957bf428f2c.md) - Complete extracted-text review.
+- [Migrant Networks and Credit: Dynamics of Punjabi Migration to the Gulf Countries](source-bd30a93dd40cb48004278fdc11c6854771ef98ecda0ed46f71fb74236f4c105f.md) - Complete extracted-text review.
 - [R1-Zero's "Aha Moment" in Visual Reasoning on a 2B Non-SFT Model](source-bde91a7e31dada62088189992d52274719de7eb714d53a9516c70f29d689be16.md) - Complete extracted-text review.
 - [Deep Learning in Neural Networks: An Overview](source-bec7ef34ed42080c7be5a3c913d13489787b7a68f05f22dfda479fd5bc910479.md) - Complete extracted-text review.
 - [Combining Similarity Features and Deep Representation Learning for Stance Detection in the Context of Checking Fake News](source-bfad1d3adeb9fad658c6fb07baf8117126846ef93039b2120d9b78f97f38d93a.md) - Complete extracted-text review.
@@ -2978,6 +2982,7 @@
 - [Genius: A Generalizable and Purely Unsupervised Self-Training Framework for Advanced Reasoning](source-c622d2578b48343df8a105e06be6b883378055fc6d6c9804edfd66bb01e60b44.md) - Complete extracted-text review.
 - [Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity](source-c8a2fda6a795b47f6d8dd6b4910e6554137753d88ae9134f8e5683721823d42f.md) - Complete extracted-text review.
 - [Multilingual Language Processing From Bytes](source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3.md) - Complete extracted-text review.
+- [RSG: Beating SGD without Smoothness and/or Strong Convexity](source-d01134b56c4227c4c5c41371a1cbb121714d4ccd91c17cae3589f6f41e0a2dcf.md) - Complete extracted-text review.
 - [A corrective agentic hybrid RAG and an operations-grounded evaluation for a scientific facility](source-d2c55bacb05c05105f88cc3e235b9e3e289d34f9e8ba90295e03fb4f5c7cba88.md) - Complete extracted-text review.
 - [An overview of gradient descent optimization algorithms](source-d3f31f44c8f9924dd2f59d09b100b919a9a1f8ebdf68daad45036a187d816b61.md) - Complete extracted-text review.
 - [Prompt Programming for Large Language Models: Beyond the Few-Shot Paradigm](source-d400bf00a894e70dafb85c175c49f7f3d65f90a0497827dcd7da43ac4b108069.md) - Complete extracted-text review.
