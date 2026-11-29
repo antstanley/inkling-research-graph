@@ -23,6 +23,8 @@ ARXIV = re.compile(r"\d{4}\.\d{4,5}(?:v\d+)?")
 DOI = re.compile(r"10\.\d{4,9}/\S+", re.IGNORECASE)
 INLINE_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5}(?:v\d+)?)\b", re.IGNORECASE)
 MIN_FREE = 512 * 1024 * 1024
+METADATA_FIELDS = ("id", "doi", "title", "display_name", "publication_year",
+                   "referenced_works", "referenced_works_count")
 
 
 def lookup(value):
@@ -32,6 +34,11 @@ def lookup(value):
             value = locator.path.split("/")[-1].removesuffix(".pdf")
         elif locator.hostname in ("doi.org", "dx.doi.org"):
             value = unquote(locator.path.lstrip("/"))
+        elif locator.hostname == "link.springer.com":
+            value = re.sub(r"^/(article|chapter|book|content/pdf)/", "",
+                           unquote(locator.path)).removesuffix(".pdf")
+        elif locator.hostname == "dl.acm.org":
+            value = re.sub(r"^/doi/(?:abs/|pdf/|full/)?", "", unquote(locator.path))
     value = value.removeprefix("doi:")
     if ARXIV.fullmatch(value):
         return "doi:10.48550/arXiv." + value.split("v")[0]
@@ -82,6 +89,12 @@ def connect(path):
             work_id TEXT NOT NULL REFERENCES works(id),
             source_id INTEGER NOT NULL REFERENCES sources(id),
             PRIMARY KEY (work_id, source_id)
+        );
+        CREATE TABLE IF NOT EXISTS work_flags (
+            work_id TEXT NOT NULL REFERENCES works(id),
+            evidence TEXT NOT NULL,
+            reason TEXT NOT NULL,
+            PRIMARY KEY (work_id, evidence)
         );
         CREATE TABLE IF NOT EXISTS citations (
             citing TEXT NOT NULL REFERENCES works(id),
@@ -224,14 +237,34 @@ def import_graph(db, filename, root, seeds):
     for edge in edges:
         outgoing[normalized(edge["citing_note"])].append(normalized(edge["target"]))
 
-    # BFS over actual links from the original web seeds, including non-paper nodes.
+    # Walk documented links from the original web seeds and known indexed work paths.
     depths = {normalized(value): 0 for value in seeds}
+    for node in outgoing:
+        if not academic_id(node):
+            continue
+        row = db.execute("""
+            SELECT depth FROM works WHERE id = ? AND NOT EXISTS (
+                SELECT 1 FROM work_flags WHERE work_id = coalesce(canonical_id, id)
+            )
+        """, (node,)).fetchone()
+        if row:
+            depths[node] = min(depths.get(node, row["depth"]), row["depth"])
+    for row in db.execute("""
+        SELECT depth, json_extract(metadata, '$.doi') AS doi FROM works
+        WHERE state = 'fetched' AND json_extract(metadata, '$.doi') IS NOT NULL
+          AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id = works.id)
+    """):
+        node = academic_id(row["doi"])
+        if node in outgoing:
+            depths[node] = min(depths.get(node, row["depth"]), row["depth"])
+
     queue = deque(depths)
     while queue:
         citing = queue.popleft()
         for cited in outgoing[citing]:
-            if cited not in depths:
-                depths[cited] = depths[citing] + 1
+            depth = depths[citing] + 1
+            if depth < depths.get(cited, float("inf")):
+                depths[cited] = depth
                 queue.append(cited)
 
     with db:
@@ -281,22 +314,25 @@ def import_graph(db, filename, root, seeds):
 def ingest(db, row, data, evidence=None):
     key = work_id(data["id"])
     references = {work_id(url) for url in data["referenced_works"]}
+    metadata = {field: data[field] for field in METADATA_FIELDS if field in data}
     if WORK.fullmatch(row["id"]) and row["id"] != key:
         # OpenAlex may redirect obsolete identifiers after merging records.
         references.discard(row["id"])
     with db:
+        previous = db.execute("SELECT depth FROM works WHERE id = ?", (key,)).fetchone()
+        source_depth = min(row["depth"], previous["depth"]) if previous else row["depth"]
+        shorter_path = previous is not None and previous["depth"] != row["depth"]
         add_work(db, key, row["depth"])
         db.execute("""
             UPDATE works SET state = 'fetched', metadata = ?, fetched_at = ?,
                 error = NULL, retry_at = 0, canonical_id = NULL WHERE id = ?
-        """, (json.dumps(data), datetime.now(timezone.utc).isoformat(), key))
+        """, (json.dumps(metadata), datetime.now(timezone.utc).isoformat(), key))
         if key != row["id"]:
             link_alias(db, row, key)
         evidence = evidence or API + row["id"]
         db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
         source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
         db.execute("INSERT OR IGNORE INTO work_evidence VALUES (?, ?)", (key, source_id))
-        shorter_path = key != row["id"]
         alias = academic_id(data.get("doi") or "")
         if alias and alias != row["id"]:
             matching = db.execute("""
@@ -304,13 +340,16 @@ def ingest(db, row, data, evidence=None):
             """, (alias,)).fetchone()
             if matching:
                 link_alias(db, matching, key)
-                shorter_path = True
+                shorter_path |= matching["depth"] != source_depth
         for reference in references:
-            prior = db.execute("SELECT depth, state FROM works WHERE id = ?",
-                               (reference,)).fetchone()
-            if prior and prior["depth"] > row["depth"] + 1:
-                shorter_path |= prior["state"] in ("fetched", "resolved")
-            add_work(db, reference, row["depth"] + 1)
+            prior = db.execute("""
+                SELECT depth, canonical_id,
+                    EXISTS(SELECT 1 FROM citations WHERE citing = id) AS has_citations
+                FROM works WHERE id = ?
+            """, (reference,)).fetchone()
+            if prior and prior["depth"] > source_depth + 1:
+                shorter_path |= bool(prior["canonical_id"]) or bool(prior["has_citations"])
+            add_work(db, reference, source_depth + 1)
             db.execute("INSERT OR IGNORE INTO citations VALUES (?, ?, ?)",
                        (key, reference, source_id))
         if shorter_path:
@@ -420,6 +459,8 @@ def status(db):
     print("Works needing an individual lookup:",
           db.execute("SELECT count(*) FROM skipped_in_batch JOIN works ON id = work_id "
                      "WHERE state IN ('queued', 'retry')").fetchone()[0])
+    print("Flagged work records:",
+          db.execute("SELECT count(DISTINCT work_id) FROM work_flags").fetchone()[0])
     print("Source citation rows:")
     for row in db.execute("""
         SELECT state, count(*) AS total FROM graph_edges GROUP BY state ORDER BY state
@@ -475,6 +516,10 @@ def main():
     mark.add_argument("id")
     mark.add_argument("state", choices=("read", "summarized"))
     mark.add_argument("--evidence", required=True)
+    flag = commands.add_parser("flag")
+    flag.add_argument("id")
+    flag.add_argument("--evidence", required=True)
+    flag.add_argument("--reason", required=True)
     args = parser.parse_args()
     with closing(connect(args.db)) as db:
         if args.command == "seed":
@@ -540,6 +585,10 @@ def main():
                         UPDATE works SET state = 'unavailable', error = ?, retry_at = 0,
                             attempts = attempts + 1 WHERE id = ?
                     """, (f"HTTP {args.http_status} from {API}{key}", key))
+            elif args.command == "flag":
+                with db:
+                    db.execute("INSERT OR REPLACE INTO work_flags VALUES (?, ?, ?)",
+                               (row["canonical_id"] or key, args.evidence, args.reason))
             else:
                 with db:
                     db.execute("""

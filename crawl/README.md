@@ -53,17 +53,20 @@ The import walks the source graph from the article and its two project repositor
 - `works` stores each lookup, its shortest observed depth, retry time, canonical ID when resolved, fetched metadata, and review progress.
 - `citations` connects citing and cited IDs. Its `source_id` joins `sources` to identify the exact metadata endpoint that reported the edge.
 - `work_evidence` links fetched records to the source endpoints that supplied their metadata.
+- `work_flags` records observed metadata disagreements, retaining the conflicting record and the primary-source evidence.
 - `skipped_in_batch` records IDs omitted in batch responses for which an individual lookup is still useful.
 - `graph_edges` stores each source reference as captured, with its bibliography locator and the shortest observed citing-source depth.
 - `note_links` connects note paths and their source resources to database work IDs.
 
-The OpenAlex graph reflects that index's historical coverage. An indexed edge is metadata evidence. A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
+The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years and citation lists from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
+
+A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 
 ## Transfer
 
 Create a consistent, independently resumable copy with `python3 crawl/citations.py snapshot PATH`. Pass `--db PATH` before a command to use the copied state.
 
-The included snapshot contains 1,908 fetched work records, 91,605 distinct citing/cited identifier pairs and 27 summarized papers. It has a partially processed depth-3 queue and a discovered frontier at depth 4. It also stores 1,817 source citation rows, including 580 citations awaiting identification from their titles or bibliography text.
+The included snapshot contains 3,656 fetched work records, 186,057 distinct citing/cited identifier pairs and 74 summarized records. Its discovered frontier reaches depth 4 and includes pending lookups at depths 2, 3 and 4. It stores 5,219 historical source citation rows, including 1,978 with title or bibliography text alone.
 
 ```sh
 gzip -dc crawl/citations-snapshot.sqlite.gz > crawl/restored.sqlite
