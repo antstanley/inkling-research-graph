@@ -6,7 +6,7 @@ import json
 import os
 import re
 from pathlib import Path
-from urllib.parse import parse_qsl, quote, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, quote, unquote, urlencode, urlsplit, urlunsplit
 
 PORT_BY_SCHEME = {"http": 80, "https": 443}
 
@@ -15,6 +15,68 @@ CREDENTIAL_QUERY_FIELDS = {
     "secret", "signature", "sig", "token", "x-amz-credential", "x-amz-security-token",
     "x-amz-signature",
 }
+
+
+AUTH_FIELDS = {
+    "accesstoken", "apikey", "auth", "authorization", "authorizationsessionid",
+    "codechallenge", "credentials", "email", "emailhash", "invitationcode", "invitationtoken", "invitecode", "invitetoken", "memberid",
+    "optout", "password", "recipient", "redirecturi", "refreshtoken", "resetkey",
+    "resettoken", "sessionid", "subscriberid", "token", "unsubscribe", "verificationcode",
+}
+ACTION_SEGMENTS = {
+    "authorize", "authenticate", "callback", "confirm-unsubscribe", "delete-account", "email-optout",
+    "invitation", "invite", "login", "logout", "opt-out", "optout", "password-reset", "register",
+    "reset-password", "sign-in", "sign-up", "signin", "signup", "unsubscribe", "verify-email",
+    "privacy-opt-out", "do-not-sell", "manage-subscriptions", "preference-center",
+}
+MARKETING_HOSTS = ("mkt4468.com", "rm02.net", "list-manage.com")
+
+
+def referral_restriction(url):
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return "malformed referral"
+    if parts.scheme not in PORT_BY_SCHEME or not parts.hostname:
+        return None
+    host = parts.hostname.lower().rstrip(".")
+    if any(host == domain or host.endswith("." + domain) for domain in MARKETING_HOSTS):
+        return "marketing referral service"
+    if host.split(".")[0] in {"auth", "account", "accounts", "login", "workos"}:
+        return "account or authentication service"
+    if host == "api.workos.com":
+        return "account or authentication service"
+    pairs = parse_qsl(parts.query, keep_blank_values=True)
+    fields = {re.sub(r"[^a-z0-9]", "", key.casefold()) for key, _ in pairs}
+    if fields & AUTH_FIELDS:
+        return "account, authentication or individualized query parameters"
+    segments = set(unquote(parts.path).casefold().split("/"))
+    if segments & ACTION_SEGMENTS and not segments & {"docs", "documentation", "guides", "reference"}:
+        return "account or consent action"
+    if any(
+        (key.casefold() == "action" and value.casefold() in {"edit", "delete", "submit", "register", "subscribe", "unsubscribe"})
+        or (key.casefold() == "share" and value)
+        for key, value in pairs
+    ):
+        return "interactive or sharing action"
+    if parts.username is not None or parts.password is not None:
+        return "URL credentials"
+    return None
+
+
+TRACKING_QUERY_FIELDS = {
+    "trk", "gclid", "dclid", "fbclid", "msclkid", "mc_cid", "mc_eid", "mkt_tok",
+}
+
+
+def strip_tracking(url):
+    parts = urlsplit(url)
+    values = parse_qsl(parts.query, keep_blank_values=True)
+    retained = [(name, value) for name, value in values
+                if not name.casefold().startswith("utm_") and name.casefold() not in TRACKING_QUERY_FIELDS]
+    if len(retained) == len(values):
+        return url
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(retained), parts.fragment))
 
 
 TRANSITION_NETWORKS = tuple(ip_network(network) for network in (
@@ -41,8 +103,8 @@ def validate_url(url):
     port = PORT_BY_SCHEME.get(parts.scheme)
     if port is None or not parts.hostname or parts.port not in {None, port}:
         raise ValueError("Only HTTP and HTTPS on their standard ports are supported")
-    if parts.username is not None or parts.password is not None:
-        raise ValueError("URL contains credentials")
+    if reason := referral_restriction(url):
+        raise ValueError(f"Non-document URL: {reason}")
     if {key.casefold() for key, _ in parse_qsl(parts.query)} & CREDENTIAL_QUERY_FIELDS:
         raise ValueError("URL query contains possible credentials")
     host = parts.hostname.encode("idna").decode("ascii").rstrip(".").lower()
@@ -53,7 +115,7 @@ def validate_url(url):
         raise ValueError("URL hostname is not a valid DNS name")
     if host.rsplit(".", 1)[-1].isnumeric():
         raise ValueError("Literal IP addresses are outside the document crawl")
-    normalized = urlunsplit((parts.scheme, host, parts.path or "/", parts.query, ""))
+    normalized = strip_tracking(urlunsplit((parts.scheme, host, parts.path or "/", parts.query, "")))
     return host, port, normalized
 
 

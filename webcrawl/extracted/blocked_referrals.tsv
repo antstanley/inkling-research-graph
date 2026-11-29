@@ -1,0 +1,122 @@
+source	target_host	anchor	locator	reason
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	H2	مراجع	interactive or sharing action
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	Prentice Hall	مراجع	interactive or sharing action
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	ZDNet	مراجع	interactive or sharing action
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	proxy/stub object	الاتصال_عن_بعد	interactive or sharing action
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	برنتيس هول	مراجع	interactive or sharing action
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	ar.wikipedia.org	جمعية معايير معهد مهندسي الكهرباء والإلكترونيات	مراجع	interactive or sharing action
+https://dawn.googlesource.com/dawn	accounts.google.com	Sign in		account or authentication service
+https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	accounts.google.com	Sign in		account or authentication service
+https://en.wikipedia.org/wiki/128-bit	en.wikipedia.org	C3 programming language	Software	interactive or sharing action
+https://en.wikipedia.org/wiki/128-bit	en.wikipedia.org	[ update ]	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/128-bit	en.wikipedia.org	improve it	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/ACPI	en.wikipedia.org	[ update ]	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	en.wikipedia.org	improve this article	firstHeading	interactive or sharing action
+https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form	en.wikipedia.org	Instaparse	Software_that_accepts_BNF_(or_a_superset)_as_input	interactive or sharing action
+https://en.wikipedia.org/wiki/Big-endian	en.wikipedia.org	C-Sky	Bi-endianness	interactive or sharing action
+https://en.wikipedia.org/wiki/Btrfs	en.wikipedia.org	[ update ]	Checking_and_recovery	interactive or sharing action
+https://en.wikipedia.org/wiki/Btrfs	en.wikipedia.org	[ update ]	Encryption	interactive or sharing action
+https://en.wikipedia.org/wiki/Btrfs	en.wikipedia.org	[ update ]	File_system_tree	interactive or sharing action
+https://en.wikipedia.org/wiki/Formal_grammar	en.wikipedia.org	edit	Model-theoretic_grammars	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Abkhazian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Afrikaans	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Albanian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Aragonese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Armenian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Assamese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Azerbaijani	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Basque	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Belarusian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Bengali	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Bokmål	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Bosnian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Bulgarian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Burmese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Castilian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Catalan	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Chechen	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Church Slavic	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Cornish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Croatian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Czech	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Danish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Dutch	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Estonian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Faroese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Fijian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Finnish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Galician	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	German	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Greek	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Greenlandic	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Haitian Creole	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Hindi	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Icelandic	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Indonesian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Irish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Japanese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Javanese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Kirghiz	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Kongo	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Korean	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Kurdish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Latvian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Limburgish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Lingala	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Lithuanian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Macedonian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Malagasy	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Malay	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Maltese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Manx	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Moldavian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Mongolian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Nepali	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Northern Sami	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Norwegian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Nynorsk	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Occitan	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Portuguese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Provençal	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Romanian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Sardinian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Scottish Gaelic	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Serbian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Slovak	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Slovenian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Somali	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Spanish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Swahili	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Swedish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Tahitian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Template:Footer ISO 639	References	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Tibetan	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Turkish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Turkmen	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Urdu	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Uzbek	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Valencian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Vietnamese	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Volapük	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Welsh	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Western Frisian	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	Yiddish	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	and	firstHeading	interactive or sharing action
+https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	en.wikiversity.org	languages	firstHeading	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Bluesky (Opens in new window) Bluesky	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Facebook (Opens in new window) Facebook	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Hacker News (Opens in new window) Hacker News	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on LinkedIn (Opens in new window) LinkedIn	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Mastodon (Opens in new window) Mastodon	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Reddit (Opens in new window) Reddit	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on Threads (Opens in new window) Threads	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on WhatsApp (Opens in new window) WhatsApp	Share this:	interactive or sharing action
+https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	engineering.fb.com	Share on X (Opens in new window) X	Share this:	interactive or sharing action
+https://github.com/thinking-machines-lab/tinker-cookbook	auth.thinkingmachines.ai	here	Installation	account or authentication service
+https://tinker.thinkingmachines.ai/	api.workos.com			account or authentication service
+https://tinker.thinkingmachines.ai/	auth.thinkingmachines.ai			account or authentication service
+https://tinker.thinkingmachines.ai/	workos.thinkingmachines.ai			account or authentication service
+https://tinker.thinkingmachines.ai/playground	api.workos.com			account or authentication service
+https://tinker.thinkingmachines.ai/playground	auth.thinkingmachines.ai			account or authentication service
+https://tinker.thinkingmachines.ai/playground	workos.thinkingmachines.ai			account or authentication service
+https://www.nealstephenson.com/anathem.html	harpercollins.mkt4468.com	Privacy Policy		marketing referral service

@@ -13,7 +13,7 @@ import sqlite3
 import time
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
-from public_fetch import validate_url
+from public_fetch import referral_restriction, strip_tracking, validate_url
 from update import QUEUE, canonical_url
 
 MAX_DEPTH = 32
@@ -23,6 +23,8 @@ SNAPSHOT_TABLES = (
     ("links", "source, target, locator"),
     ("redirects", "document, source, target"),
     ("readings", "url"),
+    ("reading_chunks", "url, fingerprint, ordinal"),
+    ("blocked_referrals", "source, target_host, anchor, locator"),
 )
 ASSET_EXTENSIONS = {
     ".avif", ".css", ".gif", ".ico", ".jpeg", ".jpg", ".mp3", ".mp4", ".otf", ".png",
@@ -56,6 +58,16 @@ def open_database(path):
     );
     CREATE TABLE IF NOT EXISTS readings (
         url TEXT PRIMARY KEY, state TEXT NOT NULL, detail TEXT NOT NULL, updated_at INTEGER NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS reading_chunks (
+        url TEXT NOT NULL, fingerprint TEXT NOT NULL, ordinal INTEGER NOT NULL,
+        total INTEGER NOT NULL, state TEXT NOT NULL, updated_at INTEGER NOT NULL,
+        findings TEXT NOT NULL DEFAULT '', attempts INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (url, fingerprint, ordinal)
+    );
+    CREATE TABLE IF NOT EXISTS blocked_referrals (
+        source TEXT NOT NULL, target_host TEXT NOT NULL, anchor TEXT NOT NULL, locator TEXT NOT NULL,
+        reason TEXT NOT NULL, PRIMARY KEY (source, target_host, anchor, locator, reason)
     );
     CREATE TABLE IF NOT EXISTS local_bodies (
         fingerprint TEXT PRIMARY KEY, path TEXT UNIQUE NOT NULL
@@ -283,6 +295,13 @@ def ingest(db, url, body_path, metadata, *, cached=False):
           fingerprint=?, error=NULL WHERE url=?
         """, (status, effective, mime, title, digest, url))
     for href, anchor, locator in links:
+        try:
+            addressed = urljoin(effective, href)
+        except ValueError:
+            continue
+        if reason := referral_restriction(addressed):
+            record_blocked_referral(db, url, addressed, anchor, locator, reason)
+            continue
         target, fragment, is_academic = usable_target(effective, href, anchor)
         if target and target != url and target != canonical_url(effective):
             kind = "academic" if is_academic else "web"
@@ -292,6 +311,69 @@ def ingest(db, url, body_path, metadata, *, cached=False):
                        (url, target, fragment, anchor, locator, kind))
     if not cached:
         propagate_depth(db, url, record["depth"])
+
+
+def record_blocked_referral(db, source, target, anchor, locator, reason):
+    if referral_restriction(source):
+        return
+    try:
+        host = urlsplit(target).hostname or ""
+    except ValueError:
+        host = ""
+    anchor = "" if re.search(r"https?://", anchor) else " ".join(anchor.split())[:180]
+    locator = "" if re.search(r"https?://", locator) else " ".join(locator.split())[:180]
+    db.execute("INSERT OR IGNORE INTO blocked_referrals VALUES (?, ?, ?, ?, ?)",
+               (source, host, anchor, locator, reason))
+
+
+def scrub_referrals(db):
+    db.execute("BEGIN IMMEDIATE")
+    affected = {}
+    for row in db.execute("SELECT url, effective_url FROM documents").fetchall():
+        original, effective = row["url"], row["effective_url"] or ""
+        if referral_restriction(original):
+            affected[original] = "blocked root"
+        elif reason := referral_restriction(effective):
+            affected[original] = "blocked redirect"
+            record_blocked_referral(db, original, effective, "", "", reason)
+        elif strip_tracking(original) != original:
+            clean = strip_tracking(original)
+            enqueue(db, clean, db.execute("SELECT depth FROM documents WHERE url=?", (original,)).fetchone()[0])
+            affected[original] = "tracking alias"
+        elif effective and strip_tracking(effective) != effective:
+            db.execute("UPDATE documents SET effective_url=? WHERE url=?", (strip_tracking(effective), original))
+    for row in db.execute("SELECT rowid, * FROM links").fetchall():
+        if row["source"] in affected or referral_restriction(row["source"]):
+            db.execute("DELETE FROM links WHERE rowid=?", (row["rowid"],))
+        elif reason := referral_restriction(row["target"]):
+            record_blocked_referral(db, row["source"], row["target"], row["anchor"], row["locator"], reason)
+            db.execute("DELETE FROM links WHERE rowid=?", (row["rowid"],))
+        elif strip_tracking(row["target"]) != row["target"]:
+            db.execute("UPDATE OR IGNORE links SET target=? WHERE rowid=?", (strip_tracking(row["target"]), row["rowid"]))
+            db.execute("DELETE FROM links WHERE rowid=? AND target=?", (row["rowid"], row["target"]))
+    for row in db.execute("SELECT rowid, * FROM redirects").fetchall():
+        if referral_restriction(row["source"]) or referral_restriction(row["target"]) or row["document"] in affected:
+            if reason := referral_restriction(row["target"]):
+                record_blocked_referral(db, row["document"], row["target"], "", "", reason)
+            db.execute("DELETE FROM redirects WHERE rowid=?", (row["rowid"],))
+        else:
+            updated = tuple(strip_tracking(row[key]) for key in ("source", "target"))
+            if updated != (row["source"], row["target"]):
+                db.execute("DELETE FROM redirects WHERE rowid=?", (row["rowid"],))
+                if updated[0] != updated[1]:
+                    db.execute("INSERT OR IGNORE INTO redirects VALUES (?, ?, ?, ?)",
+                               (row["document"], *updated, row["http_status"]))
+    for url, action in affected.items():
+        db.execute("DELETE FROM readings WHERE url=?", (url,))
+        db.execute("DELETE FROM reading_chunks WHERE url=?", (url,))
+        if action in {"blocked root", "tracking alias"}:
+            db.execute("DELETE FROM documents WHERE url=?", (url,))
+        else:
+            db.execute("""
+                UPDATE documents SET status='account or action redirect', effective_url='', content_type='',
+                    title='', fingerprint='', error='Redirect to a non-document endpoint' WHERE url=?
+            """, (url,))
+    print(f"Screened and cleaned {len(affected)} source records")
 
 
 def local_source(path):
@@ -401,23 +483,36 @@ def restore_snapshot(db, directory, refetch_unreviewed):
         raise ValueError("Restore requires a new or empty database")
     for table, _ in SNAPSHOT_TABLES:
         columns = db.execute(f"PRAGMA table_info({table})").fetchall()
-        with (directory / f"{table}.tsv").open(newline="") as source:
+        path = directory / f"{table}.tsv"
+        if table in {"reading_chunks", "blocked_referrals"} and not path.exists():
+            continue
+        with path.open(newline="") as source:
             rows = csv.reader(source, delimiter="\t")
             if next(rows, None) != [column["name"] for column in columns]:
                 raise ValueError(f"Snapshot column mismatch in {table}")
             placeholders = ", ".join("?" for _ in columns)
             db.executemany(f"INSERT INTO {table} VALUES ({placeholders})", rows)
     db.execute("UPDATE readings SET state='queued', updated_at=0 WHERE state='staged'")
+    db.execute("UPDATE reading_chunks SET state='queued', updated_at=0 WHERE state='staged'")
     if refetch_unreviewed:
         with QUEUE.open(newline="") as queue:
-            already_read = [(row["url"],) for row in csv.DictReader(queue, delimiter="\t")
-                            if row["status"] == "summarized"]
+            already_read = []
+            for row in csv.DictReader(queue, delimiter="\t"):
+                if row["status"] != "summarized":
+                    continue
+                note = Path(row["summary"])
+                if note.is_file() and "reading_scope: Selected publisher passages" in note.read_text():
+                    continue
+                already_read.append((row["url"],))
         db.execute("CREATE TEMP TABLE existing_summaries (url TEXT PRIMARY KEY)")
         db.executemany("INSERT OR IGNORE INTO existing_summaries VALUES (?)", already_read)
         db.execute("""
             UPDATE documents SET status='pending', attempts=0, retry_at=0
             WHERE status='extracted' AND url NOT IN (SELECT url FROM existing_summaries)
-              AND url NOT IN (SELECT url FROM readings WHERE state='reviewed')
+              AND NOT EXISTS (
+                  SELECT 1 FROM reading_chunks WHERE url=documents.url AND fingerprint=documents.fingerprint
+                  GROUP BY url, fingerprint HAVING sum(state='reviewed')=max(total)
+              )
         """)
 
 
@@ -428,6 +523,7 @@ def main():
     command.add_parser("seed")
     command.add_parser("refresh-traversal")
     command.add_parser("reextract-cached")
+    command.add_parser("scrub-referrals")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
     receive = command.add_parser("ingest")
@@ -447,6 +543,8 @@ def main():
                     if row["depth"] and int(row["depth"]) <= MAX_DEPTH:
                         enqueue(db, row["url"], int(row["depth"]))
                         propagate_depth(db, row["url"], int(row["depth"]))
+        elif options.command == "scrub-referrals":
+            scrub_referrals(db)
         elif options.command == "reextract-cached":
             reextract_cached(db)
         elif options.command == "refresh-traversal":

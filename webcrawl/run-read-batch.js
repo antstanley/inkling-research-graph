@@ -1,5 +1,5 @@
 // Run a Sol review batch through the Codex tool loop.
-(async function runWebReadBatch(tools, database, count = 6) {
+(async function runWebReadBatch(tools, database, count = 6, fullBody = false) {
   const quote = (value) => "'" + String(value).replace(/'/g, "'\\''") + "'";
   const runCommand = (parts, options = {}) => tools.exec_command({
     cmd: parts.map(quote).join(" "),
@@ -9,7 +9,7 @@
   const manifest = await runCommand(["mktemp", "/tmp/inkling-review-list.XXXXXX"]);
   if (manifest.exit_code !== 0) throw new Error(manifest.output);
   const list = manifest.output.trim();
-  const stage = await runCommand([...reader, "--count", count, "--manifest", list]);
+  const stage = await runCommand([...reader, "--count", count, "--manifest", list, ...(fullBody ? ["--full-body"] : [])]);
   if (stage.exit_code !== 0) throw new Error(stage.output);
   const jobCount = Number(stage.output.trim());
   const readManifest = "import json, sys; print(json.dumps(json.load(open(sys.argv[1]))[int(sys.argv[2])]))";
@@ -51,7 +51,8 @@
     }
     const collected = await runCommand([...reader, "--collect", directory]);
     outcomes.push({
-      status: collected.exit_code === 0 && collected.output.startsWith("notes/web/sol/") ? "reviewed" : "invalid response",
+      status: collected.output.startsWith("Partial review:") ? "partial review"
+        : collected.exit_code === 0 && collected.output.startsWith("notes/web/sol/") ? "reviewed" : "invalid response",
       output: collected.output.trim(),
     });
   }

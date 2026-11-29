@@ -2,7 +2,6 @@ url	state	detail	updated_at
 http://craphound.com/unwirer	reviewed	notes/web/sol/source-8f4d1d5ed3d7bcfa.md	1795945475
 http://en.wikipedia.org/wiki/Charles_Stross	reviewed	notes/web/sol/source-5540d0b749241942.md	1795945475
 http://handle.itu.int/11.1002/1000/11746	reviewed	notes/web/sol/source-7ad8d590ccccc0b1.md	1795945475
-http://harpercollins.mkt4468.com/HCUSATNealStephensonExternal/LPT.url?kn=769837&vs=MDhhYjZiMWMtZjJkOS00NTc5LThkZTItZDcxOGMzNzBhYWM4OzsS1	insufficient source	Insufficient publisher prose	1795945463
 http://io9.com/5957073/10-science-fiction-novels-that-will-definitely-never-be-movies	reviewed	notes/web/sol/source-a1f84aae78463eb6.md	1795945475
 http://msdn.microsoft.com/en-us/library/ms189786.aspx	reviewed	notes/web/sol/source-c1ae107d5831968a.md	1795945475
 http://msdn.microsoft.com/en-us/library/ms691424(VS.85).aspx	reviewed	notes/web/sol/source-1a124ecfe817ce6b.md	1795945488
@@ -18,12 +17,9 @@ https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/we
 https://aistudio.google.com/docs/text-generation	invalid response	Finding lacks a valid consecutive source excerpt	1795944701
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
-https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	staged		1795945420
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	queued		0
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	reviewed	notes/web/sol/source-246825721aa69fdf.md	1795944701
 https://archlinux.org/	reviewed	notes/web/sol/source-4f1c7487b30817cc.md	1795944701
-https://auth.thinkingmachines.ai/sign-up	insufficient source	Insufficient publisher prose	1795944688
-https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	insufficient source	Insufficient publisher prose	1795944688
-https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A	insufficient source	Insufficient publisher prose	1795944688
 https://bard.google.com/	insufficient source	Insufficient publisher prose	1795944688
 https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu	reviewed	notes/web/sol/source-b207746552965c02.md	1795944702
 https://ccache.dev/	reviewed	notes/web/sol/source-e060bd6297dbf623.md	1795944702
@@ -54,7 +50,7 @@ https://datasciencedojo.com/blog/nlp-techniques-and-tasks	reviewed	notes/web/sol
 https://datasciencedojo.com/blog/openai-and-mobile-app-development	reviewed	notes/web/sol/source-b175b146da459536.md	1795944794
 https://datasciencedojo.com/blog/orchestration-frameworks	reviewed	notes/web/sol/source-4a06a2e1e545b75c.md	1795944794
 https://datasciencedojo.com/blog/rag	reviewed	notes/web/sol/source-ed12b69aa28152ea.md	1795944795
-https://datasciencedojo.com/blog/rag-with-llamaindex	reviewed	notes/web/sol/source-1ae56d8b58cd5d79.md	1795944601
+https://datasciencedojo.com/blog/rag-with-llamaindex	reviewed	notes/web/sol/source-1ae56d8b58cd5d79.md	1795945671
 https://datasciencedojo.com/llm-bootcamp	reviewed	notes/web/sol/source-a0233efd1a08b7b3.md	1795944809
 https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01	reviewed	notes/web/sol/source-7b8e70e60caaeb35.md	1795944809
 https://dawn.googlesource.com/dawn	reviewed	notes/web/sol/source-5b169a3884b3a1da.md	1795944809
@@ -151,7 +147,7 @@ https://en.wikipedia.org/wiki/Category:Unique_identifiers	invalid response	Findi
 https://en.wikipedia.org/wiki/Formal_grammar	reviewed	notes/web/sol/source-338411d67b83057f.md	1795945337
 https://en.wikipedia.org/wiki/ISO_639-1	reviewed	notes/web/sol/source-d42b2a3bbca323de.md	1795945337
 https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	reviewed	notes/web/sol/source-c5ad6cd94f7f08f2.md	1795944601
-https://en.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-e918fa738f8adcf8.md	1795944601
+https://en.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-e918fa738f8adcf8.md	1795945687
 https://en.wikiversity.org/wiki/ISO%20639-1%20language%20matrix	invalid response	Finding lacks a valid consecutive source excerpt	1795945338
 https://eriskii.net/	reviewed	notes/web/sol/source-60ec68185978f562.md	1795945432
 https://eriskii.net/lists	insufficient source	Insufficient publisher prose	1795945433
@@ -166,7 +162,7 @@ https://eriskii.net/projects/dollcode	reviewed	notes/web/sol/source-7cea7a61bd9c
 https://eriskii.net/projects/fishslider	insufficient source	Insufficient publisher prose	1795945433
 https://eriskii.net/projects/flower-test	reviewed	notes/web/sol/source-48b6bef8f87bb57c.md	1795945446
 https://eriskii.net/projects/telephone	reviewed	notes/web/sol/source-6407cce6aaf2c1c4.md	1795945461
-https://eriskii.net/research/inkling-ikv/llms.txt	reviewed	notes/web/sol/source-d7c313045aaf33d8.md	1795944600
+https://eriskii.net/research/inkling-ikv/llms.txt	reviewed	notes/web/sol/source-d7c313045aaf33d8.md	1795945658
 https://eriskii.net/research/instruct-vectors	reviewed	notes/web/sol/source-13ed245342199891.md	1795945461
 https://eriskii.net/things?filter=blog	reviewed	notes/web/sol/source-7f87d7206e280329.md	1795945462
 https://eriskii.net/things?filter=projects	reviewed	notes/web/sol/source-af46af9a39172534.md	1795945462
@@ -177,17 +173,17 @@ https://explodingtopics.com/blog/list-of-llms	reviewed	notes/web/sol/source-8b24
 https://fedoramagazine.org/announcing-fedora-linux-42-beta	reviewed	notes/web/sol/source-6c482734b6ac39b9.md	1795945338
 https://fedoraproject.org/atomic-desktops	reviewed	notes/web/sol/source-6efb6439cdd43fa9.md	1795945338
 https://fedoraproject.org/atomic-desktops/kinoite	reviewed	notes/web/sol/source-aae063983bb1fd12.md	1795945338
-https://fedoraproject.org/atomic-desktops/silverblue	staged		1795945338
-https://fedoraproject.org/workstation	staged		1795945338
-https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	staged		1795945338
+https://fedoraproject.org/atomic-desktops/silverblue	queued		0
+https://fedoraproject.org/workstation	queued		0
+https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	queued		0
 https://gemini.google.com/	insufficient source	Insufficient publisher prose	1795944397
-https://gemini.google/overview/deep-research	staged		1795945338
-https://generateuuid.online/articles/what-is-uuid	staged		1795945338
-https://generateuuid.online/decoder/uuid	staged		1795945338
-https://ggml.ai/	staged		1795945338
+https://gemini.google/overview/deep-research	queued		0
+https://generateuuid.online/articles/what-is-uuid	queued		0
+https://generateuuid.online/decoder/uuid	queued		0
+https://ggml.ai/	queued		0
 https://git-scm.com/downloads/win	insufficient source	Insufficient publisher prose	1795945338
 https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt	insufficient source	Insufficient publisher prose	1795944397
-https://github.com/DachengLi1/LongChat	staged		1795945338
+https://github.com/DachengLi1/LongChat	queued		0
 https://github.com/DachengLi1/LongChat/tree/longeval	reviewed	notes/web/sol/source-bf7361022b4c0612.md	1795945433
 https://github.com/Eriskii/LinuxMagicForce	invalid response	Finding lacks a valid consecutive source excerpt	1795945462
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/LICENSE	insufficient source	Insufficient publisher prose	1795945419
@@ -199,12 +195,12 @@ https://github.com/ggml-org/ggml/blob/master/include/ggml.h	insufficient source	
 https://github.com/ggml-org/llama.cpp-dev	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	reviewed	notes/web/sol/source-d7cd8b561eaa25da.md	1795944654
 https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	reviewed	notes/web/sol/source-ed3ab551728f6a40.md	1795944654
-https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	reviewed	notes/web/sol/source-09d6375b7c00dfa8.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	reviewed	notes/web/sol/source-09d6375b7c00dfa8.md	1795945688
 https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md	reviewed	notes/web/sol/source-e00d77c2efd110d7.md	1795944654
 https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	reviewed	notes/web/sol/source-a7b751ec6a353ee5.md	1795944654
 https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	reviewed	notes/web/sol/source-276498eddcfc0f38.md	1795944472
 https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md	reviewed	notes/web/sol/source-e2a754b4a04c7636.md	1795944512
-https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	reviewed	notes/web/sol/source-056b18dc00ee2f17.md	1795944512
+https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	reviewed	notes/web/sol/source-056b18dc00ee2f17.md	1795945688
 https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md	reviewed	notes/web/sol/source-cd8eb5f43834b1f5.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	reviewed	notes/web/sol/source-2bdcbb0784021823.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	reviewed	notes/web/sol/source-79b61bb6b5242a48.md	1795944512
@@ -232,8 +228,6 @@ https://python.langchain.com/docs/modules/chains	reviewed	notes/web/sol/source-8
 https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions	insufficient source	Insufficient publisher prose	1795944675
 https://thinkingmachines.ai/model-acceptable-use-policy	reviewed	notes/web/sol/source-2a0680eb27eebd43.md	1795944687
 https://thinkingmachines.ai/training-data-documentation	reviewed	notes/web/sol/source-2deffce3d3b1109e.md	1795944687
-https://tinker.thinkingmachines.ai/	insufficient source	Insufficient publisher prose	1795944675
-https://tinker.thinkingmachines.ai/playground	insufficient source	Insufficient publisher prose	1795944675
 https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html	reviewed	notes/web/sol/source-86bf3c47dd869ca9.md	1795945462
 https://www.doi.org/	reviewed	notes/web/sol/source-770d35522c1668bf.md	1795944687
 https://www.goodreads.com/book/show/17866.Glasshouse	reviewed	notes/web/sol/source-a5cafb668862226c.md	1795945462

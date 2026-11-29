@@ -6,6 +6,8 @@ import re
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+from public_fetch import referral_restriction
+
 ROOT = Path(__file__).resolve().parents[1]
 QUEUE = ROOT / "webcrawl/queue.tsv"
 REFERENCES = ROOT / "webcrawl/references.tsv"
@@ -23,7 +25,13 @@ ACADEMIC_HOSTS = {
 
 
 def canonical_url(url):
-    parts = urlsplit(url.rstrip(".,;"))
+    url = url.rstrip(".,;")
+    if referral_restriction(url):
+        return None
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return None
     if not parts.hostname or parts.scheme not in {"http", "https"}:
         return None
     host = parts.hostname.lower()
@@ -31,7 +39,9 @@ def canonical_url(url):
         return None
     query = urlencode([
         (key, value) for key, value in parse_qsl(parts.query, keep_blank_values=True)
-        if not key.startswith("utm_") and key != "trk"
+        if not key.casefold().startswith("utm_") and key.casefold() not in {
+            "trk", "gclid", "dclid", "fbclid", "msclkid", "mc_cid", "mc_eid", "mkt_tok",
+        }
     ])
     path = parts.path.rstrip("/") or "/"
     if host == "github.com":
