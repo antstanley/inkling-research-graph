@@ -10,14 +10,16 @@ Start with the two seed documents to trace the engine, its cartridge experiments
 
 Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).
 
+The [documented 32-hop trail](notes/web/depth-first-path.md) records the referring link and shortest known depth for each document on one completed branch.
+
 ## Reading and discovery
 
-This index links 540 summary files. A source can have both a short note and a detailed review.
+This index links 555 summary files. A source can have both a short note and a detailed review.
 
 | Checkpoint | Recorded coverage |
 | --- | ---: |
-| Scientific notes reporting complete extracted-text or full-paper review | 51 |
-| Web notes reporting complete extracted-body review | 158 |
+| Scientific notes reporting complete extracted-text or full-paper review | 68 |
+| Web notes reporting complete extracted-body review | 177 |
 | Academic metadata records fetched | 32,052 |
 | Academic work IDs awaiting lookup | 456,494 |
 
@@ -186,6 +188,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](notes/expanded/W4392679398.md)
 - [Optimizing LLM Queries in Relational Data Analytics Workloads](notes/expanded/W4392736881.md)
 - [LLM as a System Service on Mobile Devices](notes/expanded/W4392971568.md)
+- [AttentionStore: Cost-effective Attention Reuse across Multi-turn Conversations in Large Language Model Serving](notes/expanded/W4393853379-034dfef8e73e.md)
 - [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](notes/expanded/W4393853379.md)
 - [Superposition Prompting: Improving and Accelerating Retrieval-Augmented Generation](notes/expanded/W4394736693.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](notes/expanded/W4394778349.md)
@@ -242,18 +245,20 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [DRC-Coder: Automated DRC Checker Code Generation Using LLM Autonomous Agent](notes/expanded/W4405898980.md)
 - [P/D-Serve: Serving Disaggregated Large Language Model at Scale](notes/expanded/W4406023746.md)
 - [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](notes/expanded/W4406032994.md)
-- [DeepServe: Serverless Large Language Model Serving at Scale](notes/expanded/W4406840981.md)
+- [DeepFlow: Serverless Large Language Model Serving at Scale](notes/expanded/W4406840981.md)
 - [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](notes/expanded/W4407209161.md)
 - [AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society](notes/expanded/W4407570917.md)
 - [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](notes/expanded/W4407800405.md)
 - [Fast State Restoration in LLM Serving with HCache](notes/expanded/W4408844835.md)
 - [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](notes/expanded/W4408848702.md)
+- [Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads](notes/expanded/W4409963643.md)
 - [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](notes/expanded/W4410823254.md)
 - [In-Context Learning with Long-Context Models: An In-Depth Exploration](notes/expanded/W4411119282.md)
 - [Demystifying LLM-Based Software Engineering Agents](notes/expanded/W4411449940.md)
 - [AgentFM: Role-Aware Failure Management for Distributed Databases with LLM-Driven Multi-Agents](notes/expanded/W4412703894.md)
 - [LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks](notes/expanded/W4412886690.md)
 - [RASD: Retrieval-Augmented Speculative Decoding](notes/expanded/W4412888552.md)
+- [Efficient Long-Decoding Inference with Reasoning-Aware Attention Sparsity](notes/expanded/W4412888721.md)
 - [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](notes/expanded/W4412944812.md)
 - [Dolphin: Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback](notes/expanded/W4412944985.md)
 - [SURVEYFORGE : On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing](notes/expanded/W4412945309.md)
@@ -271,6 +276,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](notes/expanded/W4415622515.md)
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](notes/expanded/W4415709749.md)
 - [SGLang: Efficient Execution of Structured Language Model Programs](notes/expanded/W4415797413.md)
+- [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](notes/expanded/W4415799217.md)
 - [TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications](notes/expanded/W4415909411.md)
 - [GraphAgent: Agentic Graph Language Assistant](notes/expanded/W4416035597.md)
 - [TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text](notes/expanded/W4416037017.md)
@@ -284,6 +290,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](notes/expanded/W6891925823.md)
 - [PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design](notes/expanded/W6910238582.md)
 - [Gemma 3 Technical Report](notes/expanded/W6947991961.md)
+- [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](notes/expanded/W6966825443.md)
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](notes/expanded/W7084090962.md)
 - [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](notes/expanded/W7124316512.md)
 - [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](notes/expanded/W7126190474.md)
@@ -379,6 +386,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [SmolLM3-3B model card](notes/web/smollm3-checkpoint.md)
 - [SmolLM3-3B checkpoint configuration](notes/web/smollm3-config.md)
 - [SmolLM3 Transformers documentation](notes/web/smollm3.md)
+- [Configuration — agents - OpenClaw](notes/web/sol/source-024ad0831f3fb04f.md)
 - [Charlie's Diary](notes/web/sol/source-0393b77677332978.md)
 - [Agentic AI bootcamp | 10-week online program](notes/web/sol/source-05133b9fd795725d.md)
 - [llama.cpp/docs/multimodal/tts.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-056b18dc00ee2f17.md)
@@ -388,6 +396,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Applications of Large Language Models - InData Labs](notes/web/sol/source-0a92c1ca8c3f6313.md)
 - [GitHub - nlohmann/json: JSON for Modern C++ · GitHub](notes/web/sol/source-0aa6c8de225b4322.md)
 - [Book Recommendations · eriskii.net](notes/web/sol/source-0cc8ffdc125a22f0.md)
+- [Security trust model - OpenClaw](notes/web/sol/source-113b0aba40266606.md)
 - [LangChain Reference Docs](notes/web/sol/source-13677309d8771db2.md)
 - [Instruct Vectors · eriskii.net](notes/web/sol/source-13ed245342199891.md)
 - [Claude Fable 5.1: Benchmarks, pricing, and safety changes](notes/web/sol/source-1433ed20f6fe1493.md)
@@ -400,6 +409,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Aisera | Automation Anywhere](notes/web/sol/source-1f6ee1040564f746.md)
 - [7 Top Large Language Model Use Cases And Applications](notes/web/sol/source-209ae3204219e5f8.md)
 - [Network computing architecture : Zahn, Lisa : Free Download, Borrow, and Streaming : Internet Archive Hamburger icon Internet Archive logo Web icon Texts icon Video icon Audio icon](notes/web/sol/source-246825721aa69fdf.md)
+- [Shaping the future - Charlie's Diary](notes/web/sol/source-25d3b2168748bc0b.md)
 - [llama.cpp/docs/docker.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-276498eddcfc0f38.md)
 - [toolbx](notes/web/sol/source-2809e24613306698.md)
 - [Model Acceptable Use Policy - Thinking Machines Lab](notes/web/sol/source-2a0680eb27eebd43.md)
@@ -417,6 +427,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Formal grammar - Wikipedia](notes/web/sol/source-338411d67b83057f.md)
 - [Getting started - OpenClaw](notes/web/sol/source-35378b853faa8921.md)
 - [Use docs programmatically - Docs by LangChain](notes/web/sol/source-3831ba1a2b57527d.md)
+- [Configuration — cross-agent, session, and subagent tools - OpenClaw](notes/web/sol/source-38e48706e031da4c.md)
 - [LangGraph overview - Docs by LangChain](notes/web/sol/source-399cf6369bd3204c.md)
 - [Security - OpenClaw](notes/web/sol/source-3a5eec5af2980a4a.md)
 - [Category:Language identifiers - Wikipedia](notes/web/sol/source-3c371bc1c6415fe4.md)
@@ -435,6 +446,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Diaspora — Greg Egan](notes/web/sol/source-54a6959c36bc0280.md)
 - [Charles Stross - Wikipedia](notes/web/sol/source-5540d0b749241942.md)
 - [llama.cpp/tools/cli/README.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-573e697b3778a0d8.md)
+- [Configuration — per-agent entries and multi-agent routing - OpenClaw](notes/web/sol/source-57a4f5253b5c6550.md)
 - [Large language models in modern data engineering](notes/web/sol/source-5a0437c0eaaf38b5.md)
 - [dawn - Git at Google](notes/web/sol/source-5b169a3884b3a1da.md)
 - [FAQ - OpenClaw](notes/web/sol/source-5b41c8e8fb4e00db.md)
@@ -458,6 +470,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Gateway exposure runbook - OpenClaw](notes/web/sol/source-70cc6e125a6b994a.md)
 - [Dataset boost: 32 resources for data science skills](notes/web/sol/source-70e82b1628a73a6e.md)
 - [Duo Blog: Discover Security Insights and News | Cisco Duo](notes/web/sol/source-71faba6319121b78.md)
+- [Configuration reference - OpenClaw](notes/web/sol/source-72a9508ca90ab51d.md)
 - [Birthday attack - Wikipedia](notes/web/sol/source-7308021bf11f9af9.md)
 - [Context caching](notes/web/sol/source-76221bdc913c57b4.md)
 - [Model providers - OpenClaw](notes/web/sol/source-765866245bcc1fc2.md)
@@ -499,6 +512,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Overview - OpenClaw](notes/web/sol/source-9d5922c2ac060c5c.md)
 - [Platforms - OpenClaw](notes/web/sol/source-9eb6584637ccdec6.md)
 - [LLM bootcamp | In-person and online | Data Science Dojo](notes/web/sol/source-a0233efd1a08b7b3.md)
+- [Tool and agent permissions - OpenClaw](notes/web/sol/source-a042b1b170b173c7.md)
 - [10 Science Fiction Novels That Will Definitely Never Be Movies](notes/web/sol/source-a1f84aae78463eb6.md)
 - [Models CLI - OpenClaw](notes/web/sol/source-a33e7bf926eb475c.md)
 - [Glasshouse by Charles Stross | Goodreads Loading... Loading...](notes/web/sol/source-a5cafb668862226c.md)
@@ -524,6 +538,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [GitHub - DachengLi1/LongChat: Official repository for LongChat and LongEval · GitHub](notes/web/sol/source-bf7361022b4c0612.md)
 - [Download CMake](notes/web/sol/source-c0d2dff415e40d05.md)
 - [NEWSEQUENTIALID (Transact-SQL) - SQL Server | Microsoft Learn](notes/web/sol/source-c1ae107d5831968a.md)
+- [Configuration — agent sandboxing - OpenClaw](notes/web/sol/source-c26733d6d8158be5.md)
 - [7 best large language models you must explore](notes/web/sol/source-c3308282d6c9eb98.md)
 - [Japan: some impressions - Charlie's Diary](notes/web/sol/source-c331de6088ce6e5f.md)
 - [List of ISO 639 language codes - Wikipedia](notes/web/sol/source-c5ad6cd94f7f08f2.md)
@@ -531,6 +546,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Atreeshake · eriskii.net](notes/web/sol/source-c91842407cfce933.md)
 - [GLM-5.3 / GLM-5.3-Flash](notes/web/sol/source-ca825e5a4dfe23b1.md)
 - [llama.cpp/docs/ops.md at master · ggml-org/llama.cpp · GitHub](notes/web/sol/source-cd8eb5f43834b1f5.md)
+- [Secrets runtime model - OpenClaw](notes/web/sol/source-cf72974c9483e072.md)
 - [TUI - OpenClaw](notes/web/sol/source-d0e8bd20ee421ec7.md)
 - [Brute-force search - Wikipedia](notes/web/sol/source-d18eec537c37f4e4.md)
 - [Game Recommendations · eriskii.net](notes/web/sol/source-d3291a06f6131d99.md)
@@ -559,6 +575,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Slash commands - OpenClaw](notes/web/sol/source-f4da0defa401e7f6.md)
 - [Things · eriskii.net](notes/web/sol/source-fbb70dbcfab26ab7.md)
 - [Setup - OpenClaw](notes/web/sol/source-fc9c2b37ae09ccc5.md)
+- [Configuration — gateway - OpenClaw](notes/web/sol/source-fd021eada97d6985.md)
 - [CUDA Toolkit - Free Tools and Training | NVIDIA Developer](notes/web/sol/source-ff768ad9d0a5d958.md)
 - [Findings of the 2016 Conference on Machine Translation - ACL Anthology](notes/web/sol/source-ffca4b9ae6368db2.md)
 - [Stanford Alpaca repository](notes/web/stanford-alpaca.md)

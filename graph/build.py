@@ -12,7 +12,7 @@ notes = {}
 for path in sorted((ROOT / 'notes').rglob('*.md')):
     source = path.read_text()
     title = re.search(r'^title: (.+)$', source, re.M)
-    if title and path.stem != 'frontier':
+    if title and re.search(r'^resource: ', source, re.M):
         notes[str(path.relative_to(ROOT))] = title[1].strip('"')
 
 def resource_key(url):
@@ -148,6 +148,8 @@ index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
          'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
          '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
          'Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
+if (ROOT/'notes/web/depth-first-path.md').exists():
+    index.extend(['The [documented 32-hop trail](notes/web/depth-first-path.md) records the referring link and shortest known depth for each document on one completed branch.', ''])
 manifest = ROOT/'crawl/checkpoint/manifest.json'
 web_coverage = ROOT/'webcrawl/extracted/coverage.json'
 if manifest.exists() and web_coverage.exists():
