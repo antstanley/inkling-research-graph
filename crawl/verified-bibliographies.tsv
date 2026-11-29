@@ -2,6 +2,13 @@ citing_note	target	source_locator	relation
 W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12#ref-CR2	citation verified against publisher bibliography
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
+W2518108298	https://arxiv.org/abs/1510.01444	https://arxiv.org/pdf/1608.03983v5#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W2518108298	https://arxiv.org/abs/1603.09382	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2518108298	https://arxiv.org/abs/1610.02915	https://arxiv.org/pdf/1608.03983v5#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2518108298	https://arxiv.org/abs/1703.05051	https://arxiv.org/pdf/1608.03983v5#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W2518108298	source-6583dc91bb0fe13119eb0e9b73427b4c3a75aae223b0ff83efba7de67e6cb372	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv 1608.06993v1 identified by the three-author byline
+W2518108298	source-76fe78cfff61674e9caab73ceb35094934e66638e2078a975ad69836aa4891dd	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv 1204.3982v1 verified by sole registered revision and printed title and byline
+W2518108298	source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9	https://arxiv.org/pdf/1608.03983v5#page=13	arXiv 1212.5701v1 verified by sole registered revision and printed title and author
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
 W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
@@ -129,6 +136,7 @@ W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/html/2505.17694v2
 W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/pdf/2505.17694v2#page=27	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/html/2505.17694v2#bib.bib19	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/pdf/2505.17694v2#page=25	arXiv family verified by printed ID and title, exact revision unresolved
+https://arxiv.org/abs/1510.01444	https://arxiv.org/abs/1512.03107	https://arxiv.org/abs/1510.01444	arXiv withdrawal notice identifies the merged manuscript
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/multiplayer_rl/text_arena	https://arxiv.org/abs/2504.11442	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/multiplayer_rl/text_arena/README.md#L170	arXiv family verified by printed ID and title, exact revision unresolved
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/search_tool	https://arxiv.org/abs/2503.09516	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/search_tool/README.md#L3	arXiv family verified by printed ID and title, exact revision unresolved
 https://github.com/thinking-machines-lab/tinker-cookbook/tree/main/tinker_cookbook/recipes/search_tool	https://arxiv.org/abs/2503.09516	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/search_tool/README.md#L71	arXiv family verified by printed ID and title, exact revision unresolved
