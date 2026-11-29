@@ -1,4 +1,8 @@
 citing_note	target	source_locator	relation	reason
+notes/expanded/W2544860310.md	https://arxiv.org/abs/1600.04747	https://arxiv.org/pdf/1506.01186v6#page=9	citation	printed arXiv month 00 is malformed; title, author and dates identify arXiv 1609.04747v1
+notes/expanded/W3095488153.md	https://arxiv.org/abs/1506.01497	https://par.nsf.gov/servlets/purl/10245792#page=24	citation	extraction marker 24 maps to physical PDF page 14 for the same verified 15-page published copy
+notes/expanded/W3095488153.md	https://arxiv.org/abs/1511.02799	https://par.nsf.gov/servlets/purl/10245792#page=24	citation	extraction marker 24 maps to physical PDF page 14 for the same verified 15-page published copy
+notes/expanded/W3095488153.md	https://arxiv.org/abs/1710.03368	https://par.nsf.gov/servlets/purl/10245792#page=24	citation	extraction marker 24 maps to physical PDF page 14 for the same verified 15-page published copy
 notes/expanded/W3190126809.md	https://doi.org/10.18653/v1/2020	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	citation	The complete DOI in this source reference resolves via https://doi.org/10.18653/v1/2020.emnlp-main.712.
 notes/expanded/W3190126809.md	https://doi.org/10.18653/v1/2021	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	citation	The complete DOI in this source reference resolves via https://doi.org/10.18653/v1/2021.naacl-main.200.
 notes/expanded/W4317898419.md	https://doi.org/10.1007/978-3-319	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	citation	The complete DOI in this source reference resolves via https://doi.org/10.1007/978-3-319-24027-5_20.

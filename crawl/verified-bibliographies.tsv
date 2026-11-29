@@ -52,6 +52,17 @@ W2523060838	https://arxiv.org/abs/1511.05432	https://arxiv.org/pdf/1609.04836v2#
 W2523060838	https://arxiv.org/abs/1611.01838	https://arxiv.org/pdf/1609.04836v2#page=10	arXiv family verified by printed ID and title, exact revision unresolved
 W2523060838	source-e127bbc6c0e6b702ff0df2794128bf5eb4090baf0872c6e213f180e51545dbcb	https://arxiv.org/pdf/1609.04836v2#page=10	arXiv 1606.04838v1 identified by printed title and byline and submission dates
 W2523060838	source-fb8c9781e59521580e55796b52dae4bb7f5c891b8265bd27563686cc61d44fe3	https://arxiv.org/pdf/1609.04836v2#page=12	arXiv 1604.04326v1 verified by sole registered revision and printed title and byline
+W2525332836	https://arxiv.org/abs/1603.01547	https://arxiv.org/pdf/1609.07843v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2525332836	https://arxiv.org/abs/1603.08148	https://arxiv.org/pdf/1609.07843v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2525332836	https://arxiv.org/abs/1607.03474	https://arxiv.org/pdf/1609.07843v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2539809671	https://arxiv.org/abs/1605.06069	https://arxiv.org/pdf/1610.07149v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2539809671	source-11458eb0cdc0e4a191ec3e40866cf7a10f614dd672966e78898edba5c86673e1	https://arxiv.org/pdf/1610.07149v1#page=11	arXiv v1 identified by older title and matching byline
+W2539809671	source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9	https://arxiv.org/pdf/1610.07149v1#page=11	arXiv sole registered revision matches the printed title and author
+W2539809671	source-c18eb44eca7a573643fc3cf0162c3c01b47d2646ad98a02452b0f3c9e202c402	https://arxiv.org/pdf/1610.07149v1#page=11	arXiv v1 identified by exact title and distinct ordered byline
+W2544860310	https://arxiv.org/abs/1603.09382	https://arxiv.org/pdf/1506.01186v6#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W2544860310	source-6583dc91bb0fe13119eb0e9b73427b4c3a75aae223b0ff83efba7de67e6cb372	https://arxiv.org/pdf/1506.01186v6#page=9	arXiv DenseNet v1 identified by three-author byline
+W2544860310	source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9	https://arxiv.org/pdf/1506.01186v6#page=9	arXiv sole registered revision matches the printed title and author
+W2544860310	source-d3f31f44c8f9924dd2f59d09b100b919a9a1f8ebdf68daad45036a187d816b61	https://arxiv.org/pdf/1506.01186v6#page=9	arXiv 1609.04747v1 identified by author, title and dates despite malformed printed ID
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
 W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
@@ -60,6 +71,9 @@ W3027879771	https://arxiv.org/abs/2004.07202	https://proceedings.neurips.cc/pape
 W3027879771	https://doi.org/10.1109/tpami.2018.2889473	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	IEEE journal volume and pages verified, printed year differs from issue year
 W3027879771	source-316361d57733eeb7137c47832da369be4589f6c63f16500fb81cdba87e095cdc	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=15	arXiv 2004.14366v1 verified by the full earlier title and author list
 W3027879771	source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=10	arXiv 2004.07159v1 verified by the complete five-author byline
+W3095488153	https://arxiv.org/abs/1506.01497	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv family verified by printed ID and title, exact revision unresolved
+W3095488153	https://arxiv.org/abs/1511.02799	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv family verified by printed ID and title, exact revision unresolved
+W3095488153	source-6b4620e87f78da1ecbfe9f1a84b4884be4a63181865fba8a71969a42d57fbbd8	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv 1710.03368v1 printed explicitly at reference 14
 W3177813494	https://github.com/EleutherAI/gpt-neo	https://arxiv.org/html/2107.03374v2#bib.bib18	unversioned software repository verified against author bibliography
 W3190126809	https://doi.org/10.18653/v1/2020.emnlp-main.712	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
 W3190126809	https://doi.org/10.18653/v1/2021.naacl-main.200	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
@@ -132,6 +146,8 @@ W4401043863	https://github.com/jinlanfu/GPTScore	https://aclanthology.org/2024.n
 W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
 W4402671766	source-d5be6af3f94e88e471f19af54fc22ed7af9698112c30160e946b71563c9cba80	https://aclanthology.org/2024.acl-long.172.pdf#page=11	cited arXiv 2304.13343v1 verified by title and author list
+W4403883066	https://arxiv.org/abs/2312.11819	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
+W4403883066	source-8ab961b1c9ecde8c07ad69ef234a405e5a251e9c93a1111a544993e68f9747e6	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv sole registered revision matches the printed title and byline
 W4404340748	https://arxiv.org/abs/2404.14688	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	https://arxiv.org/abs/2410.20290	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv 2408.10130v1 verified by sole registered revision and full byline
