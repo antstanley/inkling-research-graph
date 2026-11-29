@@ -41,7 +41,12 @@ titles = dict(notes)
 for key, title in db.execute("SELECT id, json_extract(metadata,'$.title') FROM works WHERE id LIKE 'W%'"):
     works[key] = key
     titles[key] = title or key
-for path, key in db.execute('SELECT n.path,coalesce(w.canonical_id,w.id) FROM note_links n JOIN works w ON w.id=n.work_id'):
+for path, key in db.execute('''SELECT n.path,coalesce(w.canonical_id,w.id)
+        FROM note_links n JOIN works w ON w.id=n.work_id
+        WHERE NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=coalesce(w.canonical_id,w.id))'''):
+    if path in notes:
+        works[key] = path
+for key, path in db.execute("SELECT id,reading_evidence FROM works WHERE state='source_only'"):
     if path in notes:
         works[key] = path
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.

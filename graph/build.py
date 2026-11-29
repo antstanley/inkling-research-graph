@@ -22,9 +22,9 @@ for path in sorted((ROOT / 'notes').rglob('*.md')):
         notes[str(path.relative_to(ROOT))] = title[1].strip('"')
 
 def resource_key(url):
-    match = re.match(r'https?://arxiv\.org/(abs|html|pdf)/(\d{4}\.\d{4,5})', url)
+    match = re.fullmatch(r'https?://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5}(?:v\d+)?)(?:\.pdf)?/?(?:[?#].*)?', url)
     if match:
-        return 'arxiv:' + match[2]
+        return 'arxiv:' + match[1]
     if url.lower().startswith('https://doi.org/'):
         return url.lower().rstrip('/')
     github = re.fullmatch(r'https://github.com/([^/]+/[^/]+)/(?:tree/[0-9a-f]{40}|blob/[0-9a-f]{40}/README.md)', url)
@@ -121,6 +121,11 @@ if extracted.is_file() or manifest_path(extracted).is_file():
         if row['kind'] in {'web', 'academic'}:
             add(source, row['target'], row['source'], 'document hyperlink')
 
+verified = ROOT/'crawl/verified-bibliographies.tsv'
+if verified.is_file():
+    for row in citation_rows(verified):
+        edges.append((row['citing_note'], row['target'], row['source_locator'], row['relation']))
+
 with (graph/'citations.tsv').open('w') as out:
     writer = csv.writer(out, delimiter='\t', lineterminator='\n')
     writer.writerow(['citing_note','target','source_locator','relation'])
@@ -153,8 +158,13 @@ index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
          'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
          '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
          'Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
+chain = ROOT/'webcrawl/extracted/depth-first.tsv'
+if chain.is_file():
+    with chain.open() as data:
+        hops = max((int(row['position']) for row in csv.DictReader(data, delimiter='\t')), default=0)
+    index.extend([f'The [{hops}-hop citation trail](webcrawl/extracted/depth-first.tsv) records the referring link and shortest known depth for each reviewed document on the selected route.', ''])
 if (ROOT/'notes/web/depth-first-path.md').exists():
-    index.extend(['The [documented 32-hop trail](notes/web/depth-first-path.md) records the referring link and shortest known depth for each document on one completed branch.', ''])
+    index.extend(['The [32-hop account](notes/web/depth-first-path.md) preserves the earlier checkpoint.', ''])
 manifest = ROOT/'crawl/checkpoint/manifest.json'
 web_coverage = ROOT/'webcrawl/extracted/coverage.json'
 if manifest.exists() and web_coverage.exists():
