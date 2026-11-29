@@ -20,7 +20,7 @@ DOCUMENT_EXTENSIONS = {".html", ".htm", ".md", ".txt", ".pdf", ".rst", ".mdx", "
 IGNORED_REGIONS = {"nav", "footer", "aside", "header", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
-IGNORED_PATH = re.compile(r"^/(?:login|signup|search|settings|pricing|sponsors)(?:/|$)")
+IGNORED_PATH = re.compile(r"^/(?:login|signup|search|settings|sponsors)(?:/|$)")
 NON_REFERENCE_SECTION = re.compile(
     r"^(?:table(?: of contents)?|thanks|acknowledg(?:e)?ments?|named sponsors|priority sponsor|"
     r"sponsors?|contributors|community|ways to get involved|support|projects using .+|license)$",
@@ -205,7 +205,13 @@ def ingest(db, url, body_path, metadata):
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
-        status = "extracted" if links or title else "content unavailable"
+        is_interstitial = re.fullmatch(
+            r"just a moment[.…]*|access denied|attention required!?|verify you are human",
+            title, re.I,
+        )
+        status = "extracted" if (links or title) and not is_interstitial else "content unavailable"
+        if is_interstitial:
+            links = []
     elif mime in {"text/plain", "text/markdown"}:
         title = next((line[2:] for line in text.splitlines() if line.startswith("# ")), "")
         links = list(markdown_links(text))
@@ -258,6 +264,7 @@ def main():
         elif options.command == "ingest":
             ingest(db, options.url, options.body, json.loads(options.metadata))
         else:
+            db.execute("BEGIN")
             options.output.mkdir(parents=True, exist_ok=True)
             for table, order in (("documents", "depth, url"), ("links", "source, target, locator"), ("redirects", "document, source, target"), ("readings", "url")):
                 rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")

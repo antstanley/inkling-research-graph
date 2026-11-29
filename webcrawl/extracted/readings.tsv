@@ -1,6 +1,17 @@
 url	state	detail	updated_at
+https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
+https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
+https://aistudio.google.com/docs/text-generation	invalid response	Finding lacks a valid consecutive source excerpt	1795944701
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
+https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	reviewed	notes/web/sol/source-246825721aa69fdf.md	1795944701
+https://archlinux.org/	reviewed	notes/web/sol/source-4f1c7487b30817cc.md	1795944701
+https://auth.thinkingmachines.ai/sign-up	insufficient source	Insufficient publisher prose	1795944688
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2A12d57858e005e3e3ea6fea2c87abc29c3272cd533dea8a557be132e6a47fc800%2Aq0QP9wxI-V409tLr4hDTgg%2AVJi89O-I-YwEmf_1J4N9TB0Ntl-FTz1IPlthQoVjWthYYF-rkvEhkUK3Ls9VUDHe5sniL4-4IPKTqrgmxGM0QWG_tJRT6sHWZtiibUpAQVs%2A1795944857779%2Af46ec811547108afc428cf91d6d5bfdf6d1e922a82a2562ef8d23b72146ab122%2AXtqEgwCFPkihg8EUjkiWwzCFayHTkCVASVoB5YQ_G1s~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9X841M1KTPSSMBRBTW2VB	insufficient source	Insufficient publisher prose	1795944688
+https://auth.thinkingmachines.ai/sign-up?state=Fe26.2%2A1%2Ab49849e459c29c1c0a33a75f2ad14bebe1cacb195c20194c3718937497d99d12%2AYY09v-qac52-Gn6MWeJR8A%2AWY_fQmlVX0mYwzVSrOtSjEFcXFJhV96WgSBjP-PNL-opsHximqR4jA50oT0x6TnBAp8qpHze26oaKscYOBx9eBnnXoHVNNyz07bO6Qi-uBo%2A1795944847277%2Aa2a23ae728394d17259f2050404dfbd794973fe78dbe537eb32064bbf2329ffc%2Az5wQ89yczCBijxf_XY9rWUyWUnRyuHy2Cw8coudt-hI~2&redirect_uri=https%3A%2F%2Ftinker.thinkingmachines.ai%2Fcallback&authorization_session_id=01M8K9WYTG8CVD4QD7RDJT7E6A	insufficient source	Insufficient publisher prose	1795944688
+https://bard.google.com/	insufficient source	Insufficient publisher prose	1795944688
+https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu	reviewed	notes/web/sol/source-b207746552965c02.md	1795944702
+https://ccache.dev/	reviewed	notes/web/sol/source-e060bd6297dbf623.md	1795944702
 https://datasciencedojo.com/blog/rag-with-llamaindex	reviewed	notes/web/sol/source-1ae56d8b58cd5d79.md	1795944601
 https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	reviewed	notes/web/sol/source-c5ad6cd94f7f08f2.md	1795944601
 https://en.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-e918fa738f8adcf8.md	1795944601
@@ -8,11 +19,11 @@ https://eriskii.net/research/inkling-ikv/llms.txt	reviewed	notes/web/sol/source-
 https://gemini.google.com/	insufficient source	Insufficient publisher prose	1795944397
 https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt	insufficient source	Insufficient publisher prose	1795944397
 https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	insufficient source	Insufficient publisher prose	1795944397
-https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	queued	Earlier Sol invocation did not complete	0
-https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	queued	Earlier Sol invocation did not complete	0
-https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	queued	Earlier Sol invocation did not complete	0
-https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md	queued	Earlier Sol invocation did not complete	0
-https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	queued	Earlier Sol invocation did not complete	0
+https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md	reviewed	notes/web/sol/source-d7cd8b561eaa25da.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/docs/android.md	reviewed	notes/web/sol/source-ed3ab551728f6a40.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md	reviewed	notes/web/sol/source-09d6375b7c00dfa8.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/docs/completions.md	reviewed	notes/web/sol/source-e00d77c2efd110d7.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/docs/development/token_generation_performance_tips.md	reviewed	notes/web/sol/source-a7b751ec6a353ee5.md	1795944654
 https://github.com/ggml-org/llama.cpp/blob/master/docs/docker.md	reviewed	notes/web/sol/source-276498eddcfc0f38.md	1795944472
 https://github.com/ggml-org/llama.cpp/blob/master/docs/multi-gpu.md	reviewed	notes/web/sol/source-e2a754b4a04c7636.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md	reviewed	notes/web/sol/source-056b18dc00ee2f17.md	1795944512
@@ -22,3 +33,21 @@ https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	reviewed	n
 https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	reviewed	notes/web/sol/source-972a5e3857aec86a.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	reviewed	notes/web/sol/source-573e697b3778a0d8.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	reviewed	notes/web/sol/source-40b4e19ae94e74e4.md	1795944513
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	reviewed	notes/web/sol/source-bc5113a3aad94858.md	1795944654
+https://github.com/ggml-org/llama.cpp/releases	insufficient source	Insufficient publisher prose	1795944655
+https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks	insufficient source	Insufficient publisher prose	1795944655
+https://github.com/mishig25	insufficient source	Insufficient publisher prose	1795944655
+https://huggingface.co/blog/ggml-org/llama-cpp-v1	reviewed	notes/web/sol/source-6841e619fcd7e8d9.md	1795944673
+https://huggingface.co/docs/transformers/main/en/chat_templating	reviewed	notes/web/sol/source-709a63231528c9eb.md	1795944674
+https://indatalabs.com/blog/large-language-model-apps	reviewed	notes/web/sol/source-0a92c1ca8c3f6313.md	1795944674
+https://llama.app/	reviewed	notes/web/sol/source-9a8a4ecaeb9d9098.md	1795944674
+https://platform.moonshot.cn/docs/api/caching	reviewed	notes/web/sol/source-e6e7ad81af998bc3.md	1795944674
+https://python.langchain.com/docs/modules/chains	reviewed	notes/web/sol/source-872e37cc4ce02887.md	1795944674
+https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions	insufficient source	Insufficient publisher prose	1795944675
+https://thinkingmachines.ai/model-acceptable-use-policy	reviewed	notes/web/sol/source-2a0680eb27eebd43.md	1795944687
+https://thinkingmachines.ai/training-data-documentation	reviewed	notes/web/sol/source-2deffce3d3b1109e.md	1795944687
+https://tinker.thinkingmachines.ai/	insufficient source	Insufficient publisher prose	1795944675
+https://tinker.thinkingmachines.ai/playground	insufficient source	Insufficient publisher prose	1795944675
+https://www.doi.org/	reviewed	notes/web/sol/source-770d35522c1668bf.md	1795944687
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	reviewed	notes/web/sol/source-209ae3204219e5f8.md	1795944687
+https://www.runpod.io/	reviewed	notes/web/sol/source-b5a578b0056a0146.md	1795944687

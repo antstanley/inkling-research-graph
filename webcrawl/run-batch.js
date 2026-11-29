@@ -39,7 +39,8 @@
           ...responses.map((response) => response.output),
         ]);
         return pin.exit_code === 0
-          ? { pin: pin.output.trim() } : { error: pin.output.trim(), blocked: true };
+          ? { pin: pin.output.trim() }
+          : { error: pin.output.trim(), blocked: pin.output.includes("Nonpublic IP address") };
       })());
     }
     return dns.get(host);
