@@ -23,8 +23,8 @@
 - [Grandmaster level in StarCraft II using multi-agent reinforcement learning](W2982316857.md) - Complete extracted-text review.
 - [Compressive Transformers for Long-Range Sequence Modelling](W2986922898.md) - Complete extracted-text review.
 - [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Complete extracted-text review.
-- [SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization](W2989743967.md) - Source-linked findings.
-- [Reformer: The Efficient Transformer](W2994673210.md) - Source-linked findings.
+- [SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization](W2989743967.md) - Complete extracted-text review.
+- [Reformer: The Efficient Transformer](W2994673210.md) - Complete extracted-text review.
 - [Longformer: The Long-Document Transformer](W3015468748.md) - Complete extracted-text review.
 - [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](W3023533951.md) - Complete extracted-text review.
 - [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](W3027879771.md) - Complete extracted-text review.
@@ -55,71 +55,76 @@
 - [∞-former: Infinite Memory Transformer](W4285272557.md) - Complete extracted-text review.
 - [In-context Learning and Induction Heads](W4297412003.md) - Complete extracted-text review.
 - [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Complete extracted-text review.
-- [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](W4306808908.md) - Source-linked findings.
-- [Large Language Models Struggle to Learn Long-Tail Knowledge](W4309217888.md) - Source-linked findings.
+- [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](W4306808908.md) - Complete extracted-text review.
+- [Large Language Models Struggle to Learn Long-Tail Knowledge](W4309217888.md) - Complete extracted-text review.
 - [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](W4309591680.md) - Complete extracted-text review.
-- [Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP](W4313304293.md) - Source-linked findings.
-- [Hungry Hungry Hippos: Towards Language Modeling with State Space Models](W4313442864.md) - Source-linked findings.
-- [Simple Hardware-Efficient Long Convolutions for Sequence Modeling](W4321011643.md) - Source-linked findings.
-- [Hyena Hierarchy: Towards Larger Convolutional Language Models](W4321593177.md) - Source-linked findings.
-- [LLaMA: Open and Efficient Foundation Language Models](W4322718191.md) - Source-linked findings.
-- [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Source-linked findings.
+- [Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP](W4313304293.md) - Complete extracted-text review.
+- [Hungry Hungry Hippos: Towards Language Modeling with State Space Models](W4313442864.md) - Complete extracted-text review.
+- [Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering](W4317898419.md) - Complete extracted-text review.
+- [Simple Hardware-Efficient Long Convolutions for Sequence Modeling](W4321011643.md) - Complete extracted-text review.
+- [Hyena Hierarchy: Towards Larger Convolutional Language Models](W4321593177.md) - Complete extracted-text review.
+- [LLaMA: Open and Efficient Foundation Language Models](W4322718191.md) - Complete extracted-text review.
+- [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Complete extracted-text review.
 - [GPT-4 Technical Report](W4327810158.md) - Complete extracted-text review.
-- [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Source-linked findings.
-- [Landmark Attention: Random-Access Infinite Context Length for Transformers](W4378505330.md) - Source-linked findings.
-- [Extending Context Window of Large Language Models via Position Interpolation](W4382603041.md) - Source-linked findings.
-- [LongNet: Scaling Transformers to 1,000,000,000 Tokens](W4383473945.md) - Source-linked findings.
-- [Copy Is All You Need](W4384613834.md) - Source-linked findings.
-- [Retentive Network: A Successor to Transformer for Large Language Models](W4384648484.md) - Source-linked findings.
-- [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](W4384648639.md) - Source-linked findings.
-- [Llama 2: Open Foundation and Fine-Tuned Chat Models](W4384918448.md) - Source-linked findings.
+- [Efficient Long-Text Understanding with Short-Text Models](W4353004366.md) - Complete extracted-text review.
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Complete extracted-text review.
+- [Random-Access Infinite Context Length for Transformers](W4378505330.md) - Complete extracted-text review.
+- [Extending Context Window of Large Language Models via Position Interpolation](W4382603041.md) - Complete extracted-text review.
+- [LongNet: Scaling Transformers to 1,000,000,000 Tokens](W4383473945.md) - Complete extracted-text review.
+- [Copy Is All You Need](W4384613834.md) - Complete extracted-text review.
+- [Retentive Network: A Successor to Transformer for Large Language Models](W4384648484.md) - Complete extracted-text review.
+- [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](W4384648639.md) - Complete extracted-text review.
+- [Llama 2: Open Foundation and Fine-Tuned Chat Models](W4384918448.md) - Complete extracted-text review.
+- [Creating Large Language Model Applications Utilizing LangChain: A Primer on Developing LLM Apps Fast](W4385287322.md) - Complete extracted-text review.
 - [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Complete extracted-text review.
-- [Parallel Context Windows for Large Language Models](W4385570090.md) - Source-linked findings.
-- [A Length-Extrapolatable Transformer](W4385570645.md) - Source-linked findings.
-- [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](W4385570777.md) - Source-linked findings.
-- [Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions](W4385571271.md) - Source-linked findings.
-- [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Source-linked findings.
+- [Parallel Context Windows for Large Language Models](W4385570090.md) - Complete extracted-text review.
+- [A Length-Extrapolatable Transformer](W4385570645.md) - Complete extracted-text review.
+- [When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories](W4385570777.md) - Complete extracted-text review.
+- [Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions](W4385571271.md) - Complete extracted-text review.
+- [Towards General Text Embeddings with Multi-stage Contrastive Learning](W4385681674.md) - Complete extracted-text review.
 - [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Complete extracted-text review.
 - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Complete extracted-text review.
 - [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](W4386395487.md) - Complete extracted-text review.
-- [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Source-linked findings.
-- [PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training](W4386942555.md) - Source-linked findings.
-- [LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models](W4386978016.md) - Source-linked findings.
-- [A Benchmark for Learning to Translate a New Language from One Grammar Book](W4387225765.md) - Source-linked findings.
+- [YaRN: Efficient Context Window Extension of Large Language Models](W4386435778.md) - Complete extracted-text review.
+- [PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training](W4386942555.md) - Complete extracted-text review.
+- [LongLoRA: Efficient Fine-tuning of Long-Context Large Language Models](W4386978016.md) - Complete extracted-text review.
+- [A Benchmark for Learning to Translate a New Language from One Grammar Book](W4387225765.md) - Complete extracted-text review.
 - [Efficient Streaming Language Models with Attention Sinks](W4387294617.md) - Complete extracted-text review.
 - [Efficient Memory Management for Large Language Model Serving with PagedAttention](W4387321091.md) - Complete extracted-text review.
 - [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](W4387355950.md) - Complete extracted-text review.
-- [Ring Attention with Blockwise Transformers for Near-Infinite Context](W4387356039.md) - Source-linked findings.
-- [Retrieval meets Long Context Large Language Models](W4387390366.md) - Source-linked findings.
+- [Ring Attention with Blockwise Transformers for Near-Infinite Context](W4387356039.md) - Complete extracted-text review.
+- [Retrieval meets Long Context Large Language Models](W4387390366.md) - Complete extracted-text review.
+- [Scaling Laws of RoPE-based Extrapolation](W4387559790.md) - Complete extracted-text review.
 - [Mistral 7B](W4387561528.md) - Complete extracted-text review.
-- [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](W4387800173.md) - Source-linked findings.
+- [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](W4387800173.md) - Complete extracted-text review.
 - [Generative Agents: Interactive Simulacra of Human Behavior](W4387835442.md) - Complete extracted-text review.
 - [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](W4387995158.md) - Complete extracted-text review.
-- [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](W4388093177.md) - Source-linked findings.
+- [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](W4388093177.md) - Complete extracted-text review.
 - [S-LoRA: Serving Thousands of Concurrent LoRA Adapters](W4388514131.md) - Complete extracted-text review.
 - [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](W4388584589.md) - Complete extracted-text review.
 - [LLM Augmented Hierarchical Agents](W4388585638.md) - Complete extracted-text review.
-- [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Source-linked findings.
+- [Exploring Dense Retrieval for Dialogue Response Selection](W4388657677.md) - Complete extracted-text review.
+- [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Complete extracted-text review.
 - [In-Context Retrieval-Augmented Language Models](W4388778348.md) - Complete extracted-text review.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Complete extracted-text review.
-- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Source-linked findings.
-- [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Source-linked findings.
-- [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](W4389519226.md) - Source-linked findings.
+- [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Complete extracted-text review.
+- [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Complete extracted-text review.
+- [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](W4389519226.md) - Complete extracted-text review.
 - [Compressing Context to Enhance Inference Efficiency of Large Language Models](W4389523718.md) - Source-linked findings.
-- [RWKV: Reinventing RNNs for the Transformer Era](W4389524555.md) - Source-linked findings.
-- [Zoology: Measuring and Improving Recall in Efficient Language Models](W4389599535.md) - Source-linked findings.
-- [SparQ Attention: Bandwidth-Efficient LLM Inference](W4389600390.md) - Source-linked findings.
-- [Retrieval-Augmented Generation for Large Language Models: A Survey](W4389984066.md) - Source-linked findings.
-- [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Source-linked findings.
-- [Long Context Compression with Activation Beacon](W4390722419.md) - Source-linked findings.
-- [Mixtral of Experts](W4390723197.md) - Source-linked findings.
-- [E^2-LLM: Efficient and Extreme Length Extension of Large Language Models](W4390961274.md) - Source-linked findings.
-- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](W4391045969.md) - Source-linked findings.
+- [RWKV: Reinventing RNNs for the Transformer Era](W4389524555.md) - Complete extracted-text review.
+- [Zoology: Measuring and Improving Recall in Efficient Language Models](W4389599535.md) - Complete extracted-text review.
+- [SparQ Attention: Bandwidth-Efficient LLM Inference](W4389600390.md) - Complete extracted-text review.
+- [Retrieval-Augmented Generation for Large Language Models: A Survey](W4389984066.md) - Complete extracted-text review.
+- [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Complete extracted-text review.
+- [Long Context Compression with Activation Beacon](W4390722419.md) - Complete extracted-text review.
+- [Mixtral of Experts](W4390723197.md) - Complete extracted-text review.
+- [E^2-LLM: Efficient and Extreme Length Extension of Large Language Models](W4390961274.md) - Complete extracted-text review.
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](W4391045969.md) - Complete extracted-text review.
 - [CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference](W4391157563.md) - Complete extracted-text review.
-- [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Source-linked findings.
-- [LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K](W4391709268.md) - Source-linked findings.
-- [World Model on Million-Length Video And Language With Blockwise RingAttention](W4391833450.md) - Source-linked findings.
-- [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](W4391871644.md) - Source-linked findings.
+- [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Complete extracted-text review.
+- [LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K](W4391709268.md) - Complete extracted-text review.
+- [World Model on Million-Length Video And Language With Blockwise RingAttention](W4391833450.md) - Complete extracted-text review.
+- [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](W4391871644.md) - Complete extracted-text review.
 - [Lost in the Middle: How Language Models Use Long Contexts](W4391876619.md) - Complete extracted-text review.
 - [Data Engineering for Scaling Language Models to 128K Context](W4391901300.md) - Source-linked findings.
 - [LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens](W4392090070.md) - Source-linked findings.

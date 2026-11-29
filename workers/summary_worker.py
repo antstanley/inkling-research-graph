@@ -37,7 +37,7 @@ PUBLISHER_HOSTS = {
     "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
     "drops.dagstuhl.de", "proceedings.iclr.cc", "proceedings.mlsys.org", "www.proceedings.com",
     "www.jstor.org", "danyangzhuo.com", "yuzhe-fu.github.io",
-    "ojs.aaai.org", "pure.mpg.de", "redwood.berkeley.edu", "webpages.charlotte.edu",
+    "as-proceeding.com", "ojs.aaai.org", "pure.mpg.de", "redwood.berkeley.edu", "webpages.charlotte.edu",
     "webspace.ship.edu",
 }
 SCHEMA = {
