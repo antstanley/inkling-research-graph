@@ -184,6 +184,12 @@ def open_db(path):
 
 def prepare(db):
     db.executescript("""
+        CREATE TABLE IF NOT EXISTS work_flags (
+            work_id TEXT NOT NULL REFERENCES works(id),
+            evidence TEXT NOT NULL,
+            reason TEXT NOT NULL,
+            PRIMARY KEY (work_id, evidence)
+        );
         CREATE TABLE IF NOT EXISTS summary_jobs (
             work_id TEXT PRIMARY KEY REFERENCES works(id),
             status TEXT NOT NULL,
@@ -228,6 +234,7 @@ def claim(db, max_depth, work_ids, published, manual_locations):
             LEFT JOIN summary_jobs j ON j.work_id=w.id
             WHERE w.state='fetched' AND w.depth<=?
               AND w.reading_state='unread'
+              AND NOT EXISTS (SELECT 1 FROM work_flags f WHERE f.work_id=w.id)
               AND (j.status IS NULL OR (j.status='retry' AND j.retry_at<=?)
                    OR (j.status='running' AND j.lease_until<=?))
             """ + eligible + " ORDER BY w.depth, w.id LIMIT 1", parameters).fetchone()
@@ -257,6 +264,7 @@ def register_existing_notes(db, notes):
             UPDATE works SET reading_state='summarized',reading_evidence=?
             WHERE state='fetched' AND reading_state='unread'
               AND lower(json_extract(metadata,'$.doi'))=?
+              AND NOT EXISTS (SELECT 1 FROM work_flags f WHERE f.work_id=works.id)
               AND NOT EXISTS (
                   SELECT 1 FROM summary_jobs WHERE work_id=works.id
                     AND status='running' AND lease_until>?
@@ -558,7 +566,9 @@ def finish(db, work_id, token, destination, note, outcome):
     db.execute("BEGIN IMMEDIATE")
     try:
         current = db.execute(
-            "SELECT lease,attempts FROM summary_jobs WHERE work_id=?", (work_id,)
+            """SELECT lease,attempts FROM summary_jobs j WHERE j.work_id=?
+               AND NOT EXISTS (SELECT 1 FROM work_flags f WHERE f.work_id=j.work_id)""",
+            (work_id,),
         ).fetchone()
         if current is None or current["lease"] != token:
             db.rollback()
@@ -632,7 +642,8 @@ def process_one(args):
         except (FileNotFoundError, HTTPError, URLError, ValueError, KeyError, TypeError,
                 RuntimeError, subprocess.TimeoutExpired) as failure:
             error = failure_reason(failure)
-        finish(db, work_id, token, destination, note, error)
+        if not finish(db, work_id, token, destination, note, error):
+            return work_id, "Review lease is no longer eligible"
         return work_id, error
 
 
@@ -688,7 +699,7 @@ def main():
             except (OSError, ValueError, KeyError, TypeError) as failure:
                 error = failure_reason(failure)
             if not finish(db, work_id, job["token"], args.output / f"{work_id}.md", note, error):
-                parser.error(f"No matching lease for {work_id}")
+                parser.error(f"No eligible lease for {work_id}")
             print(work_id, error or "summarized")
             return
         register_existing_notes(db, args.notes)
