@@ -1,0 +1,1296 @@
+citing_note	target	source_locator	relation
+notes/article/inkling-ikv.md	notes/github/erisinky.md	https://eriskii.net/research/inkling-ikv	links to
+notes/article/inkling-ikv.md	notes/papers/kvcomm.md	https://eriskii.net/research/inkling-ikv	links to
+notes/article/inkling-ikv.md	notes/papers/tokendance.md	https://eriskii.net/research/inkling-ikv	links to
+notes/github/erisinky.md	notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	links to
+notes/github/erisinky.md	notes/github/inkling-ikv.md	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	links to
+notes/github/erisinky.md	notes/github/technical-report.md	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/docs/technical_report.html	contains document
+notes/github/inkling-ikv.md	notes/github/harness-design.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	contains document
+notes/github/inkling-ikv.md	notes/github/research-notes.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	contains document
+notes/github/inkling-ikv.md	notes/github/benchmark-matrix.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	contains document
+notes/github/research-notes.md	https://arxiv.org/abs/2404.00456	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2405.16406	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2406.03482	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2502.02617	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2504.19874	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2402.02750	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2401.18079	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2303.06865	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2312.17238	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2401.14361	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2312.12456	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2406.10774	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2410.21465	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2406.19707	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2410.16179	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2505.02922	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd4b49379efac6e84186a3ffce108c37-Abstract.html	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2311.04934	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2405.16444	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2410.15332	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2410.07590	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2409.15355	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2502.16002	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2510.09665	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2506.06266	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/kvcomm.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/tokendance.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://dev.meta.ai/llama/models/llama-4	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://docs.cohere.com/v1/docs/command-a	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://huggingface.co/docs/transformers/model_doc/smollm3	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2503.19786	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2505.09388	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2404.06654	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2412.15204	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	https://arxiv.org/abs/2406.06025	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/harness-design.md	notes/github/erisinky.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	named reference
+notes/github/harness-design.md	notes/papers/kvcomm.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	named reference
+notes/github/harness-design.md	notes/papers/tokendance.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	named reference
+notes/github/benchmark-matrix.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/BATCH1_AUDIT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	named reference
+notes/github/benchmark-matrix.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	named reference
+notes/github/benchmark-matrix.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/pagoda_baseline_dense/REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	named reference
+notes/papers/kvcomm.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2510.12872v2#bib.bib1	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2510.12872v2#bib.bib2	citation
+notes/papers/kvcomm.md	Drc-coder: Automated drc checker code generation using llm autonomous agent	https://arxiv.org/html/2510.12872v2#bib.bib3	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2510.12872v2#bib.bib4	citation
+notes/papers/kvcomm.md	notes/papers/lmcache.md	https://arxiv.org/html/2510.12872v2#bib.bib5	citation
+notes/papers/kvcomm.md	https://huggingface.co/datasets/ChuGyouk/AIME-22-25	https://arxiv.org/html/2510.12872v2#bib.bib6	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2110.14168	https://arxiv.org/html/2510.12872v2#bib.bib7	citation
+notes/papers/kvcomm.md	Softact: A high-precision softmax architecture for transformers supporting nonlinear functions	https://arxiv.org/html/2510.12872v2#bib.bib8	unresolved citation
+notes/papers/kvcomm.md	Openagi: When llm meets domain experts	https://arxiv.org/html/2510.12872v2#bib.bib9	unresolved citation
+notes/papers/kvcomm.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2510.12872v2#bib.bib10	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2407.21783	https://arxiv.org/html/2510.12872v2#bib.bib11	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2501.12948	https://arxiv.org/html/2510.12872v2#bib.bib12	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2510.12872v2#bib.bib13	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2103.03874	https://arxiv.org/html/2510.12872v2#bib.bib14	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2509.04439	https://arxiv.org/html/2510.12872v2#bib.bib15	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2409.12186	https://arxiv.org/html/2510.12872v2#bib.bib16	citation
+notes/papers/kvcomm.md	AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents, 2025	https://arxiv.org/html/2510.12872v2#bib.bib17	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2507.17135	https://arxiv.org/html/2510.12872v2#bib.bib18	citation
+notes/papers/kvcomm.md	A comprehensive survey of llm-driven collective intelligence: Past, present, and future	https://arxiv.org/html/2510.12872v2#bib.bib19	unresolved citation
+notes/papers/kvcomm.md	The lipschitz constant of self-attention	https://arxiv.org/html/2510.12872v2#bib.bib20	unresolved citation
+notes/papers/kvcomm.md	notes/papers/pagedattention.md	https://arxiv.org/html/2510.12872v2#bib.bib21	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2303.17760	https://arxiv.org/html/2510.12872v2#bib.bib22	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2412.12009	https://arxiv.org/html/2510.12872v2#bib.bib23	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2504.10739	https://arxiv.org/html/2510.12872v2#bib.bib24	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2405.04434	https://arxiv.org/html/2510.12872v2#bib.bib25	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2312.15224	https://arxiv.org/html/2510.12872v2#bib.bib26	citation
+notes/papers/kvcomm.md	notes/papers/droidspeak.md	https://arxiv.org/html/2510.12872v2#bib.bib27	citation
+notes/papers/kvcomm.md	notes/papers/cachegen.md	https://arxiv.org/html/2510.12872v2#bib.bib28	citation
+notes/papers/kvcomm.md	Rethinking pooling in graph neural networks	https://arxiv.org/html/2510.12872v2#bib.bib29	unresolved citation
+notes/papers/kvcomm.md	Genai at the edge: Comprehensive survey on empowering edge devices	https://arxiv.org/html/2510.12872v2#bib.bib30	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2510.12872v2#bib.bib31	citation
+notes/papers/kvcomm.md	Llm augmented hierarchical agents	https://arxiv.org/html/2510.12872v2#bib.bib32	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2307.16789	https://arxiv.org/html/2510.12872v2#bib.bib33	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2408.11061	https://arxiv.org/html/2510.12872v2#bib.bib34	citation
+notes/papers/kvcomm.md	AutoGPT	https://arxiv.org/html/2510.12872v2#bib.bib35	unresolved citation
+notes/papers/kvcomm.md	The proof and measurement of association between two things	https://arxiv.org/html/2510.12872v2#bib.bib36	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2510.12872v2#bib.bib37	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2501.06322	https://arxiv.org/html/2510.12872v2#bib.bib38	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2305.16291	https://arxiv.org/html/2510.12872v2#bib.bib39	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2502.02723	https://arxiv.org/html/2510.12872v2#bib.bib40	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2506.02281	https://arxiv.org/html/2510.12872v2#bib.bib41	citation
+notes/papers/kvcomm.md	Vision-zero: Scalable vlm self-improvement via strategic gamified self-play, 2025	https://arxiv.org/html/2510.12872v2#bib.bib42	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2410.18311	https://arxiv.org/html/2510.12872v2#bib.bib43	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2505.19235	https://arxiv.org/html/2510.12872v2#bib.bib44	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2201.11903	https://arxiv.org/html/2510.12872v2#bib.bib45	citation
+notes/papers/kvcomm.md	Loongserve: Efficiently serving long-context large language models with elastic sequence parallelism	https://arxiv.org/html/2510.12872v2#bib.bib46	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2505.22618	https://arxiv.org/html/2510.12872v2#bib.bib47	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2510.12872v2#bib.bib48	citation
+notes/papers/kvcomm.md	Mccs: A service-based approach to collective communication for multi-tenant cloud	https://arxiv.org/html/2510.12872v2#bib.bib49	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2407.01489	https://arxiv.org/html/2510.12872v2#bib.bib50	citation
+notes/papers/kvcomm.md	Structchart: On the schema, metric, and augmentation for visual chart understanding	https://arxiv.org/html/2510.12872v2#bib.bib51	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2402.12185	https://arxiv.org/html/2510.12872v2#bib.bib52	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2510.12872v2#bib.bib53	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2406.00059	https://arxiv.org/html/2510.12872v2#bib.bib54	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2503.04629	https://arxiv.org/html/2510.12872v2#bib.bib55	citation
+notes/papers/kvcomm.md	notes/papers/kvlink.md	https://arxiv.org/html/2510.12872v2#bib.bib56	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2412.17029	https://arxiv.org/html/2510.12872v2#bib.bib57	citation
+notes/papers/kvcomm.md	notes/papers/cacheblend.md	https://arxiv.org/html/2510.12872v2#bib.bib58	citation
+notes/papers/kvcomm.md	Once for both: Single stage of importance and sparsity search for vision transformer compression	https://arxiv.org/html/2510.12872v2#bib.bib59	unresolved citation
+notes/papers/kvcomm.md	Training-free adaptive diffusion with bounded difference approximation strategy	https://arxiv.org/html/2510.12872v2#bib.bib60	unresolved citation
+notes/papers/kvcomm.md	Hierarchical graph representation learning with differentiable pooling	https://arxiv.org/html/2510.12872v2#bib.bib61	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2501.03916	https://arxiv.org/html/2510.12872v2#bib.bib62	citation
+notes/papers/kvcomm.md	Agenttuning: Enabling generalized agent abilities for llms	https://arxiv.org/html/2510.12872v2#bib.bib63	unresolved citation
+notes/papers/kvcomm.md	Sample-centric feature generation for semi-supervised few-shot learning	https://arxiv.org/html/2510.12872v2#bib.bib64	unresolved citation
+notes/papers/kvcomm.md	Cut the crap: An economical communication pipeline for LLM-based multi-agent systems	https://arxiv.org/html/2510.12872v2#bib.bib65	unresolved citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2504.06614	https://arxiv.org/html/2510.12872v2#bib.bib66	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2404.09529	https://arxiv.org/html/2510.12872v2#bib.bib67	citation
+notes/papers/kvcomm.md	notes/papers/sglang.md	https://arxiv.org/html/2510.12872v2#bib.bib68	citation
+notes/papers/kvcomm.md	https://arxiv.org/abs/2402.16823	https://arxiv.org/html/2510.12872v2#bib.bib69	citation
+notes/papers/tokendance.md	notes/papers/sarathi-serve.md	https://arxiv.org/html/2604.03143v1#bib.bib17	citation
+notes/papers/tokendance.md	notes/papers/tokencake.md	https://arxiv.org/html/2604.03143v1#bib.bib13	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2604.03143v1#bib.bib7	citation
+notes/papers/tokendance.md	notes/papers/cachedattention.md	https://arxiv.org/html/2604.03143v1#bib.bib32	citation
+notes/papers/tokendance.md	Fast state restoration in llm serving with hcache	https://arxiv.org/html/2604.03143v1#bib.bib14	unresolved citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2604.03143v1#bib.bib35	citation
+notes/papers/tokendance.md	https://proceedings.mlsys.org/paper_files/paper/2024/file/a66caa1703fe34705a4368c3014c1966-Paper-Conference.pdf	https://arxiv.org/html/2604.03143v1#bib.bib31	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2308.00352	https://arxiv.org/html/2604.03143v1#bib.bib28	citation
+notes/papers/tokendance.md	https://dx.doi.org/10.52202/079017-0040	https://arxiv.org/html/2604.03143v1#bib.bib40	citation
+notes/papers/tokendance.md	notes/papers/epic.md	https://arxiv.org/html/2604.03143v1#bib.bib4	citation
+notes/papers/tokendance.md	notes/papers/lragent.md	https://arxiv.org/html/2604.03143v1#bib.bib34	citation
+notes/papers/tokendance.md	notes/papers/pagedattention.md	https://arxiv.org/html/2604.03143v1#bib.bib1	citation
+notes/papers/tokendance.md	infinigen: Efficient generative inference of large language models with dynamic kv cache management	https://arxiv.org/html/2604.03143v1#bib.bib18	unresolved citation
+notes/papers/tokendance.md	https://proceedings.neurips.cc/paper_files/paper/2023/file/a3621ee907def47c1b952ade25c67698-Paper-Conference.pdf	https://arxiv.org/html/2604.03143v1#bib.bib30	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2603.01801	https://arxiv.org/html/2604.03143v1#bib.bib26	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2408.10269	https://arxiv.org/html/2604.03143v1#bib.bib11	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2405.19888	https://arxiv.org/html/2604.03143v1#bib.bib21	citation
+notes/papers/tokendance.md	notes/papers/droidspeak.md	https://arxiv.org/html/2604.03143v1#bib.bib33	citation
+notes/papers/tokendance.md	notes/papers/cachegen.md	https://arxiv.org/html/2604.03143v1#bib.bib19	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2604.03143v1#bib.bib36	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2604.03143v1#bib.bib38	citation
+notes/papers/tokendance.md	notes/papers/autellix.md	https://arxiv.org/html/2604.03143v1#bib.bib22	citation
+notes/papers/tokendance.md	https://www.moltbook.com/	https://arxiv.org/html/2604.03143v1#bib.bib25	citation
+notes/papers/tokendance.md	https://github.com/openclaw/openclaw	https://arxiv.org/html/2604.03143v1#bib.bib24	citation
+notes/papers/tokendance.md	notes/papers/scalesim.md	https://arxiv.org/html/2604.03143v1#bib.bib12	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2604.03143v1#bib.bib8	citation
+notes/papers/tokendance.md	Agentsociety: large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society	https://arxiv.org/html/2604.03143v1#bib.bib9	unresolved citation
+notes/papers/tokendance.md	Virtualhome: simulating household activities via programs	https://arxiv.org/html/2604.03143v1#bib.bib10	unresolved citation
+notes/papers/tokendance.md	https://aclanthology.org/2024.acl-long.810/	https://arxiv.org/html/2604.03143v1#bib.bib27	citation
+notes/papers/tokendance.md	notes/papers/mooncake.md	https://arxiv.org/html/2604.03143v1#bib.bib20	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2407.00326	https://arxiv.org/html/2604.03143v1#bib.bib23	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2604.03143v1#bib.bib29	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2604.03143v1#bib.bib37	citation
+notes/papers/tokendance.md	notes/papers/kvlink.md	https://arxiv.org/html/2604.03143v1#bib.bib5	citation
+notes/papers/tokendance.md	notes/papers/cacheblend.md	https://arxiv.org/html/2604.03143v1#bib.bib3	citation
+notes/papers/tokendance.md	notes/papers/kvcomm.md	https://arxiv.org/html/2604.03143v1#bib.bib6	citation
+notes/papers/tokendance.md	https://arxiv.org/abs/2501.01005	https://arxiv.org/html/2604.03143v1#bib.bib15	citation
+notes/papers/tokendance.md	Orca: a distributed serving system for transformer-based generative models	https://arxiv.org/html/2604.03143v1#bib.bib16	unresolved citation
+notes/papers/tokendance.md	https://proceedings.neurips.cc/paper_files/paper/2023/file/6ceefa7b15572587b78ecfcebb2827f8-Paper-Conference.pdf	https://arxiv.org/html/2604.03143v1#bib.bib39	citation
+notes/papers/tokendance.md	notes/papers/sglang.md	https://arxiv.org/html/2604.03143v1#bib.bib2	citation
+notes/papers/cacheblend.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	https://arxiv.org/html/2405.16444v3#bib.bib1	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2405.16444v3#bib.bib2	citation
+notes/papers/cacheblend.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://arxiv.org/html/2405.16444v3#bib.bib3	citation
+notes/papers/cacheblend.md	https://indatalabs.com/blog/large-language-model-apps	https://arxiv.org/html/2405.16444v3#bib.bib4	citation
+notes/papers/cacheblend.md	https://python.langchain.com/docs/modules/chains/	https://arxiv.org/html/2405.16444v3#bib.bib5	citation
+notes/papers/cacheblend.md	https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	https://arxiv.org/html/2405.16444v3#bib.bib6	citation
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html#langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain	https://arxiv.org/html/2405.16444v3#bib.bib7	citation
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	https://arxiv.org/html/2405.16444v3#bib.bib8	citation
+notes/papers/cacheblend.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	https://arxiv.org/html/2405.16444v3#bib.bib9	citation
+notes/papers/cacheblend.md	https://www.runpod.io/	https://arxiv.org/html/2405.16444v3#bib.bib10	citation
+notes/papers/cacheblend.md	Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023	https://arxiv.org/html/2405.16444v3#bib.bib11	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2405.16444v3#bib.bib12	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2405.16444v3#bib.bib13	citation
+notes/papers/cacheblend.md	Scatterbrain: Unifying sparse and low-rank attention	https://arxiv.org/html/2405.16444v3#bib.bib14	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2009.14794	https://arxiv.org/html/2405.16444v3#bib.bib15	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2405.16444v3#bib.bib16	citation
+notes/papers/cacheblend.md	Griffin: Mixing gated linear recurrences with local attention for efficient language models, 2024	https://arxiv.org/html/2405.16444v3#bib.bib17	unresolved citation
+notes/papers/cacheblend.md	Mapreduce: simplified data processing on large clusters	https://arxiv.org/html/2405.16444v3#bib.bib18	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2402.09398	https://arxiv.org/html/2405.16444v3#bib.bib19	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/1906.01749	https://arxiv.org/html/2405.16444v3#bib.bib20	citation
+notes/papers/cacheblend.md	Attentionstore: Cost-effective attention reuse across multi-turn conversations in large language model serving, 2024	https://arxiv.org/html/2405.16444v3#bib.bib21	unresolved citation
+notes/papers/cacheblend.md	Retrieval-augmented generation for large language models: A survey, 2023	https://arxiv.org/html/2405.16444v3#bib.bib22	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2312.10997	https://arxiv.org/html/2405.16444v3#bib.bib23	citation
+notes/papers/cacheblend.md	Prompt cache: Modular attention reuse for low-latency inference, 2023	https://arxiv.org/html/2405.16444v3#bib.bib24	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/1911.12237	https://arxiv.org/html/2405.16444v3#bib.bib25	citation
+notes/papers/cacheblend.md	Mamba: Linear-time sequence modeling with selective state spaces, 2023	https://arxiv.org/html/2405.16444v3#bib.bib26	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2011.01060	https://arxiv.org/html/2405.16444v3#bib.bib27	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2405.16444v3#bib.bib28	citation
+notes/papers/cacheblend.md	https://datasciencedojo.com/blog/rag-with-llamaindex/	https://arxiv.org/html/2405.16444v3#bib.bib29	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2405.16444v3#bib.bib30	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2310.05736	https://arxiv.org/html/2405.16444v3#bib.bib31	citation
+notes/papers/cacheblend.md	Longllmlingua: Accelerating and enhancing llms in long context scenarios via prompt compression, 2023	https://arxiv.org/html/2405.16444v3#bib.bib32	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2404.12457	https://arxiv.org/html/2405.16444v3#bib.bib33	citation
+notes/papers/cacheblend.md	Billion-scale similarity search with GPUs, 2017	https://arxiv.org/html/2405.16444v3#bib.bib34	unresolved citation
+notes/papers/cacheblend.md	Gear: An efficient kv cache compression recipe for near-lossless generative inference of llm, 2024	https://arxiv.org/html/2405.16444v3#bib.bib35	unresolved citation
+notes/papers/cacheblend.md	notes/papers/pagedattention.md	https://arxiv.org/html/2405.16444v3#bib.bib36	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2202.01110	https://arxiv.org/html/2405.16444v3#bib.bib37	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2405.19888	https://arxiv.org/html/2405.16444v3#bib.bib38	citation
+notes/papers/cacheblend.md	ROUGE: A package for automatic evaluation of summaries	https://arxiv.org/html/2405.16444v3#bib.bib39	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2307.03172	https://arxiv.org/html/2405.16444v3#bib.bib40	citation
+notes/papers/cacheblend.md	Optimizing llm queries in relational workloads, 2024	https://arxiv.org/html/2405.16444v3#bib.bib41	unresolved citation
+notes/papers/cacheblend.md	notes/papers/cachegen.md	https://arxiv.org/html/2405.16444v3#bib.bib42	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2405.16444v3#bib.bib43	citation
+notes/papers/cacheblend.md	Deja vu: Contextual sparsity for efficient llms at inference time	https://arxiv.org/html/2405.16444v3#bib.bib44	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2405.16444v3#bib.bib45	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2009.08553	https://arxiv.org/html/2405.16444v3#bib.bib46	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2109.08406	https://arxiv.org/html/2405.16444v3#bib.bib47	citation
+notes/papers/cacheblend.md	In-context retrieval-augmented language models	https://arxiv.org/html/2405.16444v3#bib.bib48	unresolved citation
+notes/papers/cacheblend.md	Sentence-bert: Sentence embeddings using siamese bert-networks	https://arxiv.org/html/2405.16444v3#bib.bib49	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2405.16444v3#bib.bib50	citation
+notes/papers/cacheblend.md	Musique: Multihop questions via single-hop question composition, 2022	https://arxiv.org/html/2405.16444v3#bib.bib51	unresolved citation
+notes/papers/cacheblend.md	Attention Is All You Need, 2023	https://arxiv.org/html/2405.16444v3#bib.bib52	unresolved citation
+notes/papers/cacheblend.md	Loongserve: Efficiently serving long-context large language models with elastic sequence parallelism, 2024	https://arxiv.org/html/2405.16444v3#bib.bib53	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2310.03025	https://arxiv.org/html/2405.16444v3#bib.bib54	citation
+notes/papers/cacheblend.md	Llm as a system service on mobile devices, 2024	https://arxiv.org/html/2405.16444v3#bib.bib55	unresolved citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2403.04652	https://arxiv.org/html/2405.16444v3#bib.bib56	citation
+notes/papers/cacheblend.md	Orca: A distributed serving system for Transformer-Based generative models	https://arxiv.org/html/2405.16444v3#bib.bib57	unresolved citation
+notes/papers/cacheblend.md	H2o: Heavy-hitter oracle for efficient generative inference of large language models	https://arxiv.org/html/2405.16444v3#bib.bib58	unresolved citation
+notes/papers/cacheblend.md	notes/papers/sglang.md	https://arxiv.org/html/2405.16444v3#bib.bib59	citation
+notes/papers/cacheblend.md	https://arxiv.org/abs/2401.09670	https://arxiv.org/html/2405.16444v3#bib.bib60	citation
+notes/papers/epic.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://arxiv.org/html/2410.15332v3#bib.bib1	citation
+notes/papers/epic.md	https://gemini.google.com/	https://arxiv.org/html/2410.15332v3#bib.bib2	citation
+notes/papers/epic.md	https://ai.google.dev/gemini-api/docs/caching?lang=python	https://arxiv.org/html/2410.15332v3#bib.bib3	citation
+notes/papers/epic.md	https://platform.moonshot.cn/docs/api/caching	https://arxiv.org/html/2410.15332v3#bib.bib4	citation
+notes/papers/epic.md	https://github.com/LMCache	https://arxiv.org/html/2410.15332v3#bib.bib5	citation
+notes/papers/epic.md	LongBench: A bilingual, multitask benchmark for long context understanding	https://arxiv.org/html/2410.15332v3#bib.bib6	unresolved citation
+notes/papers/epic.md	Longformer: The long-document transformer	https://arxiv.org/html/2410.15332v3#bib.bib7	unresolved citation
+notes/papers/epic.md	ArkVale: Efficient generative LLM inference with recallable key-value eviction	https://arxiv.org/html/2410.15332v3#bib.bib8	unresolved citation
+notes/papers/epic.md	The Llama 3 herd of models	https://arxiv.org/html/2410.15332v3#bib.bib9	unresolved citation
+notes/papers/epic.md	Retrieval-augmented generation for large language models: A survey	https://arxiv.org/html/2410.15332v3#bib.bib10	unresolved citation
+notes/papers/epic.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2410.15332v3#bib.bib11	citation
+notes/papers/epic.md	MemServe: Context caching for disaggregated LLM serving with elastic memory pool	https://arxiv.org/html/2410.15332v3#bib.bib12	unresolved citation
+notes/papers/epic.md	Inference without interference: Disaggregate LLM inference for mixed downstream workloads	https://arxiv.org/html/2410.15332v3#bib.bib13	unresolved citation
+notes/papers/epic.md	Predicting compilation resources for adaptive build in an industrial setting	https://arxiv.org/html/2410.15332v3#bib.bib14	unresolved citation
+notes/papers/epic.md	Efficient long-decoding inference with reasoning-aware attention sparsity	https://arxiv.org/html/2410.15332v3#bib.bib15	unresolved citation
+notes/papers/epic.md	DeepFlow: Serverless large language model serving at scale	https://arxiv.org/html/2410.15332v3#bib.bib16	unresolved citation
+notes/papers/epic.md	Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity	https://arxiv.org/html/2410.15332v3#bib.bib17	unresolved citation
+notes/papers/epic.md	Mistral 7b	https://arxiv.org/html/2410.15332v3#bib.bib18	unresolved citation
+notes/papers/epic.md	RAGCache: Efficient knowledge caching for retrieval-augmented generation	https://arxiv.org/html/2410.15332v3#bib.bib19	unresolved citation
+notes/papers/epic.md	notes/papers/pagedattention.md	https://arxiv.org/html/2410.15332v3#bib.bib20	citation
+notes/papers/epic.md	A survey on retrieval-augmented text generation	https://arxiv.org/html/2410.15332v3#bib.bib21	unresolved citation
+notes/papers/epic.md	CaraServe: CPU-assisted and rank-aware LoRA serving for generative LLM inference	https://arxiv.org/html/2410.15332v3#bib.bib22	unresolved citation
+notes/papers/epic.md	Rouge: A package for automatic evaluation of summaries	https://arxiv.org/html/2410.15332v3#bib.bib23	unresolved citation
+notes/papers/epic.md	notes/papers/cachegen.md	https://arxiv.org/html/2410.15332v3#bib.bib24	citation
+notes/papers/epic.md	Generation-augmented retrieval for open-domain question answering	https://arxiv.org/html/2410.15332v3#bib.bib25	unresolved citation
+notes/papers/epic.md	Splitwise: Efficient generative LLM inference using phase splitting	https://arxiv.org/html/2410.15332v3#bib.bib26	unresolved citation
+notes/papers/epic.md	Mooncake: Trading more storage for less computation - A KVCache-centric architecture for serving LLM chatbot	https://arxiv.org/html/2410.15332v3#bib.bib27	unresolved citation
+notes/papers/epic.md	In-context retrieval-augmented language models	https://arxiv.org/html/2410.15332v3#bib.bib28	unresolved citation
+notes/papers/epic.md	SLoRA: Scalable serving of thousands of lora adapters	https://arxiv.org/html/2410.15332v3#bib.bib29	unresolved citation
+notes/papers/epic.md	QUEST: query-aware sparsity for efficient long-context LLM inference	https://arxiv.org/html/2410.15332v3#bib.bib30	unresolved citation
+notes/papers/epic.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2410.15332v3#bib.bib31	citation
+notes/papers/epic.md	notes/papers/cacheblend.md	https://arxiv.org/html/2410.15332v3#bib.bib32	citation
+notes/papers/epic.md	Yi: Open foundation models by 01.AI	https://arxiv.org/html/2410.15332v3#bib.bib33	unresolved citation
+notes/papers/epic.md	Orca: A distributed serving system for transformer-based generative models	https://arxiv.org/html/2410.15332v3#bib.bib34	unresolved citation
+notes/papers/epic.md	Stateful large language model serving with Pensieve	https://arxiv.org/html/2410.15332v3#bib.bib35	unresolved citation
+notes/papers/epic.md	H2O: heavy-hitter oracle for efficient generative inference of large language models	https://arxiv.org/html/2410.15332v3#bib.bib36	unresolved citation
+notes/papers/epic.md	notes/papers/sglang.md	https://arxiv.org/html/2410.15332v3#bib.bib37	citation
+notes/papers/epic.md	DistServe: Disaggregating prefill and decoding for goodput-optimized LLM serving	https://arxiv.org/html/2410.15332v3#bib.bib38	unresolved citation
+notes/papers/epic.md	A survey on efficient inference for large language models	https://arxiv.org/html/2410.15332v3#bib.bib39	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2312.10997	https://arxiv.org/html/2502.16002v4#bib.bib31	citation
+notes/papers/kvlink.md	Searching for best practices in retrieval-augmented generation	https://arxiv.org/html/2502.16002v4#bib.bib29	unresolved citation
+notes/papers/kvlink.md	Retrieval augmented generation or long-context llms? a comprehensive study and hybrid approach	https://arxiv.org/html/2502.16002v4#bib.bib30	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2502.16002v4#bib.bib32	citation
+notes/papers/kvlink.md	A dynamic llm-powered agent network for task-oriented agent collaboration	https://arxiv.org/html/2502.16002v4#bib.bib33	unresolved citation
+notes/papers/kvlink.md	notes/papers/cacheblend.md	https://arxiv.org/html/2502.16002v4#bib.bib1	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2409.15355	https://arxiv.org/html/2502.16002v4#bib.bib3	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2412.16545	https://arxiv.org/html/2502.16002v4#bib.bib2	citation
+notes/papers/kvlink.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2502.16002v4#bib.bib10	citation
+notes/papers/kvlink.md	Natural questions: a benchmark for question answering research	https://arxiv.org/html/2502.16002v4#bib.bib36	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1809.09600	https://arxiv.org/html/2502.16002v4#bib.bib37	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2403.12968	https://arxiv.org/html/2502.16002v4#bib.bib66	citation
+notes/papers/kvlink.md	Anchor-based large language models	https://arxiv.org/html/2502.16002v4#bib.bib74	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2502.16002v4#bib.bib34	citation
+notes/papers/kvlink.md	https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/	https://arxiv.org/html/2502.16002v4#bib.bib50	citation
+notes/papers/kvlink.md	Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps	https://arxiv.org/html/2502.16002v4#bib.bib5	unresolved citation
+notes/papers/kvlink.md	TriviaQA: a large scale distantly supervised challenge dataset for reading comprehension	https://arxiv.org/html/2502.16002v4#bib.bib4	unresolved citation
+notes/papers/kvlink.md	The fineweb datasets: decanting the web for the finest text data at scale	https://arxiv.org/html/2502.16002v4#bib.bib9	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2411.15124	https://arxiv.org/html/2502.16002v4#bib.bib8	citation
+notes/papers/kvlink.md	MuSiQue: multihop questions via single-hop question composition	https://arxiv.org/html/2502.16002v4#bib.bib38	unresolved citation
+notes/papers/kvlink.md	Lost in the middle: how language models use long contexts	https://arxiv.org/html/2502.16002v4#bib.bib35	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2112.09118	https://arxiv.org/html/2502.16002v4#bib.bib39	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1906.01749	https://arxiv.org/html/2502.16002v4#bib.bib40	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1911.12237	https://arxiv.org/html/2502.16002v4#bib.bib41	citation
+notes/papers/kvlink.md	Rouge: a package for automatic evaluation of summaries	https://arxiv.org/html/2502.16002v4#bib.bib55	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2311.07911	https://arxiv.org/html/2502.16002v4#bib.bib42	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2110.14168	https://arxiv.org/html/2502.16002v4#bib.bib43	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2502.16002v4#bib.bib44	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1803.05457	https://arxiv.org/html/2502.16002v4#bib.bib45	citation
+notes/papers/kvlink.md	Piqa: reasoning about physical commonsense in natural language	https://arxiv.org/html/2502.16002v4#bib.bib46	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1707.06209	https://arxiv.org/html/2502.16002v4#bib.bib47	citation
+notes/papers/kvlink.md	Winogrande: an adversarial winograd schema challenge at scale	https://arxiv.org/html/2502.16002v4#bib.bib48	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/1905.07830	https://arxiv.org/html/2502.16002v4#bib.bib49	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2410.10819	https://arxiv.org/html/2502.16002v4#bib.bib25	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2403.03853	https://arxiv.org/html/2502.16002v4#bib.bib63	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2408.11796	https://arxiv.org/html/2502.16002v4#bib.bib64	citation
+notes/papers/kvlink.md	Sheared llama: accelerating language model pre-training via structured pruning	https://arxiv.org/html/2502.16002v4#bib.bib65	unresolved citation
+notes/papers/kvlink.md	Instruction-following pruning for large language models	https://arxiv.org/html/2502.16002v4#bib.bib11	unresolved citation
+notes/papers/kvlink.md	AWQ: activation-aware weight quantization for on-device llm compression and acceleration	https://arxiv.org/html/2502.16002v4#bib.bib56	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2402.15319	https://arxiv.org/html/2502.16002v4#bib.bib60	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2502.16002v4#bib.bib12	citation
+notes/papers/kvlink.md	Smoothquant: accurate and efficient post-training quantization for large language models	https://arxiv.org/html/2502.16002v4#bib.bib13	unresolved citation
+notes/papers/kvlink.md	Zeroquant: efficient and affordable post-training quantization for large-scale transformers	https://arxiv.org/html/2502.16002v4#bib.bib14	unresolved citation
+notes/papers/kvlink.md	Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale	https://arxiv.org/html/2502.16002v4#bib.bib15	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2305.10427	https://arxiv.org/html/2502.16002v4#bib.bib16	citation
+notes/papers/kvlink.md	Speculative decoding with big little decoder	https://arxiv.org/html/2502.16002v4#bib.bib61	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2404.16710	https://arxiv.org/html/2502.16002v4#bib.bib62	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2305.09781	https://arxiv.org/html/2502.16002v4#bib.bib17	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2111.00230	https://arxiv.org/html/2502.16002v4#bib.bib18	citation
+notes/papers/kvlink.md	Accelerating inference for pretrained language models by unified multi-perspective early exiting	https://arxiv.org/html/2502.16002v4#bib.bib19	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2404.12457	https://arxiv.org/html/2502.16002v4#bib.bib20	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2403.05821	https://arxiv.org/html/2502.16002v4#bib.bib21	citation
+notes/papers/kvlink.md	Efficiently programming large language models using sglang	https://arxiv.org/html/2502.16002v4#bib.bib22	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2410.07590	https://arxiv.org/html/2502.16002v4#bib.bib75	citation
+notes/papers/kvlink.md	H2o: heavy-hitter oracle for efficient generative inference of large language models	https://arxiv.org/html/2502.16002v4#bib.bib23	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2401.06104	https://arxiv.org/html/2502.16002v4#bib.bib27	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2502.16002v4#bib.bib28	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2502.16002v4#bib.bib26	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2502.16002v4#bib.bib24	citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2502.16002v4#bib.bib57	citation
+notes/papers/kvlink.md	Atom: low-bit quantization for efficient and accurate llm serving	https://arxiv.org/html/2502.16002v4#bib.bib58	unresolved citation
+notes/papers/kvlink.md	Flexgen: high-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2502.16002v4#bib.bib59	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2012.12624	https://arxiv.org/html/2502.16002v4#bib.bib67	citation
+notes/papers/kvlink.md	The probabilistic relevance framework: bm25 and beyond	https://arxiv.org/html/2502.16002v4#bib.bib68	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2007.01282	https://arxiv.org/html/2502.16002v4#bib.bib69	citation
+notes/papers/kvlink.md	Augmenting language models with long-term memory	https://arxiv.org/html/2502.16002v4#bib.bib70	unresolved citation
+notes/papers/kvlink.md	The power of noise: redefining retrieval for rag systems	https://arxiv.org/html/2502.16002v4#bib.bib72	unresolved citation
+notes/papers/kvlink.md	Self-rag: learning to retrieve, generate, and critique through self-reflection	https://arxiv.org/html/2502.16002v4#bib.bib71	unresolved citation
+notes/papers/kvlink.md	Raft: adapting language model to domain specific rag	https://arxiv.org/html/2502.16002v4#bib.bib73	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2406.08673	https://arxiv.org/html/2502.16002v4#bib.bib6	citation
+notes/papers/kvlink.md	Don’t give me the details, just the summary! topic-aware convolutional neural networks for extreme summarization	https://arxiv.org/html/2502.16002v4#bib.bib7	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2502.16002v4#bib.bib51	citation
+notes/papers/kvlink.md	Large language models struggle to learn long-tail knowledge	https://arxiv.org/html/2502.16002v4#bib.bib52	unresolved citation
+notes/papers/kvlink.md	https://arxiv.org/abs/2212.10511	https://arxiv.org/html/2502.16002v4#bib.bib53	citation
+notes/papers/kvlink.md	https://dx.doi.org/10.5281/zenodo.12608602	https://arxiv.org/html/2502.16002v4#bib.bib54	citation
+notes/papers/droidspeak.md	Llm-coordination: Evaluating and analyzing multi-agent coordination abilities in large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib1	unresolved citation
+notes/papers/droidspeak.md	Taming throughput-latency tradeoff in llm inference with sarathi-serve, 2024	https://arxiv.org/html/2411.02820v4#bib.bib2	unresolved citation
+notes/papers/droidspeak.md	https://manus.im	https://arxiv.org/html/2411.02820v4#bib.bib3	citation
+notes/papers/droidspeak.md	https://github.com/ai-dynamo/dynamo	https://arxiv.org/html/2411.02820v4#bib.bib4	citation
+notes/papers/droidspeak.md	Llama 3 model card	https://arxiv.org/html/2411.02820v4#bib.bib5	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2305.13245	https://arxiv.org/html/2411.02820v4#bib.bib6	citation
+notes/papers/droidspeak.md	https://www.cursor.com/	https://arxiv.org/html/2411.02820v4#bib.bib7	citation
+notes/papers/droidspeak.md	Automated test generation to evaluate tool-augmented llms as conversational ai agents, 2024	https://arxiv.org/html/2411.02820v4#bib.bib8	unresolved citation
+notes/papers/droidspeak.md	Sustainable digitalization of business with multi-agent rag and llm	https://arxiv.org/html/2411.02820v4#bib.bib9	unresolved citation
+notes/papers/droidspeak.md	Longbench: A bilingual, multitask benchmark for long context understanding, 2024	https://arxiv.org/html/2411.02820v4#bib.bib10	unresolved citation
+notes/papers/droidspeak.md	The role of ai-enhanced personalization in customer experiences	https://arxiv.org/html/2411.02820v4#bib.bib11	unresolved citation
+notes/papers/droidspeak.md	Distributed inference and fine-tuning of large language models over the internet, 2023	https://arxiv.org/html/2411.02820v4#bib.bib12	unresolved citation
+notes/papers/droidspeak.md	A general survey on attention mechanisms in deep learning	https://arxiv.org/html/2411.02820v4#bib.bib13	unresolved citation
+notes/papers/droidspeak.md	Fireact: Toward language agent fine-tuning, 2023	https://arxiv.org/html/2411.02820v4#bib.bib14	unresolved citation
+notes/papers/droidspeak.md	Coder: Issue resolving with multi-agent and task graphs, 2024	https://arxiv.org/html/2411.02820v4#bib.bib15	unresolved citation
+notes/papers/droidspeak.md	S-agents: Self-organizing agents in open-ended environments, 2024	https://arxiv.org/html/2411.02820v4#bib.bib16	unresolved citation
+notes/papers/droidspeak.md	When large language models meet personalization: Perspectives of challenges and opportunities	https://arxiv.org/html/2411.02820v4#bib.bib17	unresolved citation
+notes/papers/droidspeak.md	Punica: Multi-tenant lora serving, 2023	https://arxiv.org/html/2411.02820v4#bib.bib18	unresolved citation
+notes/papers/droidspeak.md	Is bigger and deeper always better? probing llama across scales and layers, 2024	https://arxiv.org/html/2411.02820v4#bib.bib19	unresolved citation
+notes/papers/droidspeak.md	Kvdirect: Distributed disaggregated llm inference, 2024	https://arxiv.org/html/2411.02820v4#bib.bib20	unresolved citation
+notes/papers/droidspeak.md	Understanding deep architecture with reasoning layer	https://arxiv.org/html/2411.02820v4#bib.bib21	unresolved citation
+notes/papers/droidspeak.md	Agent-flan: Designing data and methods of effective agent tuning for large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib22	unresolved citation
+notes/papers/droidspeak.md	Atlas: Agent tuning via learning critical steps, 2025	https://arxiv.org/html/2411.02820v4#bib.bib23	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2409.13761	https://arxiv.org/html/2411.02820v4#bib.bib24	citation
+notes/papers/droidspeak.md	https://github.com/LMCache/LMCache	https://arxiv.org/html/2411.02820v4#bib.bib25	citation
+notes/papers/droidspeak.md	A complete survey on llm-based ai chatbots, 2024	https://arxiv.org/html/2411.02820v4#bib.bib26	unresolved citation
+notes/papers/droidspeak.md	Vall-t: Decoder-only generative transducer for robust and decoding-controllable text-to-speech, 2024	https://arxiv.org/html/2411.02820v4#bib.bib27	unresolved citation
+notes/papers/droidspeak.md	Multi-news: a large-scale multi-document summarization dataset and abstractive hierarchical model, 2019	https://arxiv.org/html/2411.02820v4#bib.bib28	unresolved citation
+notes/papers/droidspeak.md	A multi-agent conversational recommender system, 2024	https://arxiv.org/html/2411.02820v4#bib.bib29	unresolved citation
+notes/papers/droidspeak.md	A primer on the inner workings of transformer-based language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib30	unresolved citation
+notes/papers/droidspeak.md	Cost-efficient large language model serving for multi-turn conversations with cachedattention, 2024	https://arxiv.org/html/2411.02820v4#bib.bib31	unresolved citation
+notes/papers/droidspeak.md	Prompt cache: Modular attention reuse for low-latency inference, 2024	https://arxiv.org/html/2411.02820v4#bib.bib32	unresolved citation
+notes/papers/droidspeak.md	https://github.com/features/copilot	https://arxiv.org/html/2411.02820v4#bib.bib33	citation
+notes/papers/droidspeak.md	Mindagent: Emergent gaming interaction, 2023	https://arxiv.org/html/2411.02820v4#bib.bib34	unresolved citation
+notes/papers/droidspeak.md	Longcoder: A long-range pre-trained language model for code completion, 2023	https://arxiv.org/html/2411.02820v4#bib.bib35	unresolved citation
+notes/papers/droidspeak.md	Large language model based multi-agents: A survey of progress and challenges, 2024	https://arxiv.org/html/2411.02820v4#bib.bib36	unresolved citation
+notes/papers/droidspeak.md	Recent advances in generative ai and large language models: Current status, challenges, and perspectives, 2024	https://arxiv.org/html/2411.02820v4#bib.bib37	unresolved citation
+notes/papers/droidspeak.md	Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps, 2020	https://arxiv.org/html/2411.02820v4#bib.bib38	unresolved citation
+notes/papers/droidspeak.md	L2mac: Large language model automatic computer for extensive code generation, 2024	https://arxiv.org/html/2411.02820v4#bib.bib39	unresolved citation
+notes/papers/droidspeak.md	MetaGPT: Meta programming for a multi-agent collaborative framework	https://arxiv.org/html/2411.02820v4#bib.bib40	unresolved citation
+notes/papers/droidspeak.md	Cogagent: A visual language model for gui agents, 2024	https://arxiv.org/html/2411.02820v4#bib.bib41	unresolved citation
+notes/papers/droidspeak.md	Memserve: Context caching for disaggregated llm serving with elastic memory pool, 2024	https://arxiv.org/html/2411.02820v4#bib.bib42	unresolved citation
+notes/papers/droidspeak.md	Lora: Low-rank adaptation of large language models, 2021	https://arxiv.org/html/2411.02820v4#bib.bib43	unresolved citation
+notes/papers/droidspeak.md	Automated design of agentic systems, 2024	https://arxiv.org/html/2411.02820v4#bib.bib44	unresolved citation
+notes/papers/droidspeak.md	Agentcoder: Multi-agent-based code generation with iterative testing and optimisation, 2024	https://arxiv.org/html/2411.02820v4#bib.bib45	unresolved citation
+notes/papers/droidspeak.md	Alchemist: Towards the design of efficient online continual learning system, 2025	https://arxiv.org/html/2411.02820v4#bib.bib46	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2405.11403	https://arxiv.org/html/2411.02820v4#bib.bib47	citation
+notes/papers/droidspeak.md	Longrag: Enhancing retrieval-augmented generation with long-context llms, 2024	https://arxiv.org/html/2411.02820v4#bib.bib48	unresolved citation
+notes/papers/droidspeak.md	Ragcache: Efficient knowledge caching for retrieval-augmented generation, 2024	https://arxiv.org/html/2411.02820v4#bib.bib49	unresolved citation
+notes/papers/droidspeak.md	Compute or load kv cache? why not both?, 2025	https://arxiv.org/html/2411.02820v4#bib.bib50	unresolved citation
+notes/papers/droidspeak.md	Efficient memory management for large language model serving with pagedattention, 2023	https://arxiv.org/html/2411.02820v4#bib.bib51	unresolved citation
+notes/papers/droidspeak.md	InfiniGen: Efficient generative inference of large language models with dynamic KV cache management	https://arxiv.org/html/2411.02820v4#bib.bib52	unresolved citation
+notes/papers/droidspeak.md	Llm inference serving: Survey of recent advances and opportunities, 2024	https://arxiv.org/html/2411.02820v4#bib.bib53	unresolved citation
+notes/papers/droidspeak.md	More agents is all you need, 2024	https://arxiv.org/html/2411.02820v4#bib.bib54	unresolved citation
+notes/papers/droidspeak.md	Personal llm agents: Insights and survey about the capability, efficiency and security, 2024	https://arxiv.org/html/2411.02820v4#bib.bib55	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2405.19888	https://arxiv.org/html/2411.02820v4#bib.bib56	citation
+notes/papers/droidspeak.md	Awq: Activation-aware weight quantization for llm compression and acceleration, 2024	https://arxiv.org/html/2411.02820v4#bib.bib57	unresolved citation
+notes/papers/droidspeak.md	A survey of transformers	https://arxiv.org/html/2411.02820v4#bib.bib58	unresolved citation
+notes/papers/droidspeak.md	Llm-powered hierarchical language agent for real-time human-ai coordination, 2024	https://arxiv.org/html/2411.02820v4#bib.bib59	unresolved citation
+notes/papers/droidspeak.md	Repobench: Benchmarking repository-level code auto-completion systems, 2023	https://arxiv.org/html/2411.02820v4#bib.bib60	unresolved citation
+notes/papers/droidspeak.md	Cachegen: Kv cache compression and streaming for fast large language model serving, 2024	https://arxiv.org/html/2411.02820v4#bib.bib61	unresolved citation
+notes/papers/droidspeak.md	Ghostnetv3: Exploring the training strategies for compact models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib62	unresolved citation
+notes/papers/droidspeak.md	Spotserve: Serving generative large language models on preemptible instances, 2023	https://arxiv.org/html/2411.02820v4#bib.bib63	unresolved citation
+notes/papers/droidspeak.md	https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/ai-services/openai/api-version-deprecation.md	https://arxiv.org/html/2411.02820v4#bib.bib64	citation
+notes/papers/droidspeak.md	Online joint fine-tuning of multi-agent flows, 2024	https://arxiv.org/html/2411.02820v4#bib.bib65	unresolved citation
+notes/papers/droidspeak.md	Can llm-augmented autonomous agents cooperate?, an evaluation of their cooperative capabilities through melting pot, 2024	https://arxiv.org/html/2411.02820v4#bib.bib66	unresolved citation
+notes/papers/droidspeak.md	A review on the attention mechanism of deep learning	https://arxiv.org/html/2411.02820v4#bib.bib67	unresolved citation
+notes/papers/droidspeak.md	Transformers are multi-state rnns, 2024	https://arxiv.org/html/2411.02820v4#bib.bib68	unresolved citation
+notes/papers/droidspeak.md	Lisa: Layerwise importance sampling for memory-efficient large language model fine-tuning, 2024	https://arxiv.org/html/2411.02820v4#bib.bib69	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2411.02820v4#bib.bib70	citation
+notes/papers/droidspeak.md	Social simulacra: Creating populated prototypes for social computing systems	https://arxiv.org/html/2411.02820v4#bib.bib71	unresolved citation
+notes/papers/droidspeak.md	Splitwise: Efficient generative llm inference using phase splitting, 2024	https://arxiv.org/html/2411.02820v4#bib.bib72	unresolved citation
+notes/papers/droidspeak.md	https://predibase.com/customer-service-automation	https://arxiv.org/html/2411.02820v4#bib.bib73	citation
+notes/papers/droidspeak.md	Distributed Communication Package - torch.distributed, 2024	https://arxiv.org/html/2411.02820v4#bib.bib74	unresolved citation
+notes/papers/droidspeak.md	https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	https://arxiv.org/html/2411.02820v4#bib.bib75	citation
+notes/papers/droidspeak.md	Chatdev: Communicative agents for software development, 2024	https://arxiv.org/html/2411.02820v4#bib.bib76	unresolved citation
+notes/papers/droidspeak.md	Llama-nas: Efficient neural architecture search for large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib77	unresolved citation
+notes/papers/droidspeak.md	Small llms are weak tool learners: A multi-llm agent, 2024	https://arxiv.org/html/2411.02820v4#bib.bib78	unresolved citation
+notes/papers/droidspeak.md	S-lora: Serving thousands of concurrent lora adapters, 2024	https://arxiv.org/html/2411.02820v4#bib.bib79	unresolved citation
+notes/papers/droidspeak.md	Fairness in serving large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib80	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2410.07706	https://arxiv.org/html/2411.02820v4#bib.bib81	citation
+notes/papers/droidspeak.md	https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	https://arxiv.org/html/2411.02820v4#bib.bib82	citation
+notes/papers/droidspeak.md	Artificial intelligence (ai) applications	https://arxiv.org/html/2411.02820v4#bib.bib83	unresolved citation
+notes/papers/droidspeak.md	Attention is all you need, 2023	https://arxiv.org/html/2411.02820v4#bib.bib84	unresolved citation
+notes/papers/droidspeak.md	https://github.com/vllm-project/production-stack	https://arxiv.org/html/2411.02820v4#bib.bib85	citation
+notes/papers/droidspeak.md	https://github.com/vllm-project/aibrix	https://arxiv.org/html/2411.02820v4#bib.bib86	citation
+notes/papers/droidspeak.md	Fast distributed inference serving for large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib87	unresolved citation
+notes/papers/droidspeak.md	dLoRA: Dynamically orchestrating requests and adapters for LoRA LLM serving	https://arxiv.org/html/2411.02820v4#bib.bib88	unresolved citation
+notes/papers/droidspeak.md	Autogen: Enabling next-gen llm applications via multi-agent conversation framework	https://arxiv.org/html/2411.02820v4#bib.bib89	unresolved citation
+notes/papers/droidspeak.md	The rise and potential of large language model based agents: A survey, 2023	https://arxiv.org/html/2411.02820v4#bib.bib90	unresolved citation
+notes/papers/droidspeak.md	Efficient synthesis of compact deep neural networks, 2020	https://arxiv.org/html/2411.02820v4#bib.bib91	unresolved citation
+notes/papers/droidspeak.md	Efficient multi-task llm quantization and serving for multiple lora adapters	https://arxiv.org/html/2411.02820v4#bib.bib92	unresolved citation
+notes/papers/droidspeak.md	Duoattention: Efficient long-context llm inference with retrieval and streaming heads, 2024	https://arxiv.org/html/2411.02820v4#bib.bib93	unresolved citation
+notes/papers/droidspeak.md	Efficient streaming language models with attention sinks, 2024	https://arxiv.org/html/2411.02820v4#bib.bib94	unresolved citation
+notes/papers/droidspeak.md	https://arxiv.org/abs/2411.14033	https://arxiv.org/html/2411.02820v4#bib.bib95	citation
+notes/papers/droidspeak.md	Hotpotqa: A dataset for diverse, explainable multi-hop question answering, 2018	https://arxiv.org/html/2411.02820v4#bib.bib96	unresolved citation
+notes/papers/droidspeak.md	Cacheblend: Fast large language model serving for rag with cached knowledge fusion, 2024	https://arxiv.org/html/2411.02820v4#bib.bib97	unresolved citation
+notes/papers/droidspeak.md	Layer-wise importance matters: Less memory for better performance in parameter-efficient fine-tuning of large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib98	unresolved citation
+notes/papers/droidspeak.md	Attentionviz: A global view of transformer attention, 2023	https://arxiv.org/html/2411.02820v4#bib.bib99	unresolved citation
+notes/papers/droidspeak.md	amazon/MistralLite, 2023	https://arxiv.org/html/2411.02820v4#bib.bib100	unresolved citation
+notes/papers/droidspeak.md	Disc-lawllm: Fine-tuning large language models for intelligent legal services, 2023	https://arxiv.org/html/2411.02820v4#bib.bib101	unresolved citation
+notes/papers/droidspeak.md	Mammoth2: Scaling instructions from the web, 2024	https://arxiv.org/html/2411.02820v4#bib.bib102	unresolved citation
+notes/papers/droidspeak.md	Proagent: Building proactive cooperative agents with large language models	https://arxiv.org/html/2411.02820v4#bib.bib103	unresolved citation
+notes/papers/droidspeak.md	Building cooperative embodied agents modularly with large language models, 2024	https://arxiv.org/html/2411.02820v4#bib.bib104	unresolved citation
+notes/papers/droidspeak.md	H2o: Heavy-hitter oracle for efficient generative inference of large language models, 2023	https://arxiv.org/html/2411.02820v4#bib.bib105	unresolved citation
+notes/papers/droidspeak.md	Distserve: Disaggregating prefill and decoding for goodput-optimized large language model serving, 2024	https://arxiv.org/html/2411.02820v4#bib.bib106	unresolved citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2510.09665v2#bib.bib32	citation
+notes/papers/lmcache.md	https://explodingtopics.com/blog/list-of-llms	https://arxiv.org/html/2510.09665v2#bib.bib16	citation
+notes/papers/lmcache.md	https://github.com/bytedance/InfiniStore	https://arxiv.org/html/2510.09665v2#bib.bib38	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2501.14743	https://arxiv.org/html/2510.09665v2#bib.bib21	citation
+notes/papers/lmcache.md	https://www.usenix.org/conference/fast25/presentation/chen-weijian-impress	https://arxiv.org/html/2510.09665v2#bib.bib20	citation
+notes/papers/lmcache.md	https://github.com/deepseek-ai/3FS	https://arxiv.org/html/2510.09665v2#bib.bib13	citation
+notes/papers/lmcache.md	https://github.com/kserve/kserve	https://arxiv.org/html/2510.09665v2#bib.bib15	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2503.18773	https://arxiv.org/html/2510.09665v2#bib.bib4	citation
+notes/papers/lmcache.md	notes/papers/cachedattention.md	https://arxiv.org/html/2510.09665v2#bib.bib51	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2510.09665v2#bib.bib6	citation
+notes/papers/lmcache.md	https://proceedings.mlsys.org/paper%5C_files/paper/2024/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html	https://arxiv.org/html/2510.09665v2#bib.bib45	citation
+notes/papers/lmcache.md	https://www.gmicloud.ai/	https://arxiv.org/html/2510.09665v2#bib.bib29	citation
+notes/papers/lmcache.md	https://github.com/NVIDIA/kvpress	https://arxiv.org/html/2510.09665v2#bib.bib17	citation
+notes/papers/lmcache.md	https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus	https://arxiv.org/html/2510.09665v2#bib.bib1	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2404.12457	https://arxiv.org/html/2510.09665v2#bib.bib22	citation
+notes/papers/lmcache.md	https://openreview.net/forum?id=WOyOtaO6lQ	https://arxiv.org/html/2510.09665v2#bib.bib50	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2507.04786	https://arxiv.org/html/2510.09665v2#bib.bib10	citation
+notes/papers/lmcache.md	https://doi.org/10.1145/3600006.3613165	https://arxiv.org/html/2510.09665v2#bib.bib31	citation
+notes/papers/lmcache.md	https://www.usenix.org/conference/osdi24/presentation/lee	https://arxiv.org/html/2510.09665v2#bib.bib47	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2506.18879	https://arxiv.org/html/2510.09665v2#bib.bib5	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2404.14469	https://arxiv.org/html/2510.09665v2#bib.bib2	citation
+notes/papers/lmcache.md	notes/papers/cachegen.md	https://arxiv.org/html/2510.09665v2#bib.bib49	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2510.09665v2#bib.bib37	citation
+notes/papers/lmcache.md	https://github.com/llm-d/llm-d	https://arxiv.org/html/2510.09665v2#bib.bib40	citation
+notes/papers/lmcache.md	https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/	https://arxiv.org/html/2510.09665v2#bib.bib12	citation
+notes/papers/lmcache.md	https://github.com/ai-dynamo/dynamo	https://arxiv.org/html/2510.09665v2#bib.bib42	citation
+notes/papers/lmcache.md	https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	https://arxiv.org/html/2510.09665v2#bib.bib11	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2311.18677	https://arxiv.org/html/2510.09665v2#bib.bib18	citation
+notes/papers/lmcache.md	https://www.usenix.org/conference/fast25/presentation/qin	https://arxiv.org/html/2510.09665v2#bib.bib23	citation
+notes/papers/lmcache.md	notes/papers/mooncake.md	https://arxiv.org/html/2510.09665v2#bib.bib41	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2503.12491	https://arxiv.org/html/2510.09665v2#bib.bib8	citation
+notes/papers/lmcache.md	https://redis.io/docs/latest/operate/rs/references/	https://arxiv.org/html/2510.09665v2#bib.bib39	citation
+notes/papers/lmcache.md	https://doi.org/10.1145/3719330.3721230	https://arxiv.org/html/2510.09665v2#bib.bib25	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2507.06608	https://arxiv.org/html/2510.09665v2#bib.bib26	citation
+notes/papers/lmcache.md	VAX-11/780: a virtual address extension to the dec pdp-11 family	https://arxiv.org/html/2510.09665v2#bib.bib27	unresolved citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2406.10774	https://arxiv.org/html/2510.09665v2#bib.bib7	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2504.03648	https://arxiv.org/html/2510.09665v2#bib.bib33	citation
+notes/papers/lmcache.md	https://lmsys.org/blog/2025-07-08-ome/	https://arxiv.org/html/2510.09665v2#bib.bib14	citation
+notes/papers/lmcache.md	https://uccl-project.github.io/posts/kv-transfer-engine/	https://arxiv.org/html/2510.09665v2#bib.bib30	citation
+notes/papers/lmcache.md	https://github.com/vllm-project/production-stack	https://arxiv.org/html/2510.09665v2#bib.bib34	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2410.10819	https://arxiv.org/html/2510.09665v2#bib.bib35	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2510.09665v2#bib.bib36	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2508.18572	https://arxiv.org/html/2510.09665v2#bib.bib28	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2503.16525	https://arxiv.org/html/2510.09665v2#bib.bib19	citation
+notes/papers/lmcache.md	https://aclanthology.org/2024.acl-long.623/	https://arxiv.org/html/2510.09665v2#bib.bib46	citation
+notes/papers/lmcache.md	https://doi.org/10.1145/3689031.3696086	https://arxiv.org/html/2510.09665v2#bib.bib9	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2407.12820	https://arxiv.org/html/2510.09665v2#bib.bib3	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2411.16102	https://arxiv.org/html/2510.09665v2#bib.bib48	citation
+notes/papers/lmcache.md	notes/papers/sglang.md	https://arxiv.org/html/2510.09665v2#bib.bib44	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2401.09670	https://arxiv.org/html/2510.09665v2#bib.bib24	citation
+notes/papers/lmcache.md	https://arxiv.org/abs/2504.17307	https://arxiv.org/html/2510.09665v2#bib.bib43	citation
+notes/papers/tokencake.md	https://proceedings.mlr.press/v235/abhyankar24a.html	https://arxiv.org/html/2510.18586v5#bib.bib5	citation
+notes/papers/tokencake.md	https://huggingface.co/datasets/AlignmentLab-AI/agentcode	https://arxiv.org/html/2510.18586v5#bib.bib18	citation
+notes/papers/tokencake.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	https://arxiv.org/html/2510.18586v5#bib.bib17	citation
+notes/papers/tokencake.md	https://modelcontextprotocol.io/specification/2025-06-18	https://arxiv.org/html/2510.18586v5#bib.bib15	citation
+notes/papers/tokencake.md	https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	https://arxiv.org/html/2510.18586v5#bib.bib21	citation
+notes/papers/tokencake.md	https://claude.com/blog/research	https://arxiv.org/html/2510.18586v5#bib.bib25	citation
+notes/papers/tokencake.md	notes/papers/tokendance.md	https://arxiv.org/html/2510.18586v5#bib.bib65	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2608.15127	https://arxiv.org/html/2510.18586v5#bib.bib53	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2607.02911	https://arxiv.org/html/2510.18586v5#bib.bib26	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/fast25/presentation/chen-weijian-impress	https://arxiv.org/html/2510.18586v5#bib.bib35	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3767295.3803570	https://arxiv.org/html/2510.18586v5#bib.bib59	citation
+notes/papers/tokencake.md	Cost-efficient large language model serving for multi-turn conversations with cachedattention	https://arxiv.org/html/2510.18586v5#bib.bib19	unresolved citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2402.14034	https://arxiv.org/html/2510.18586v5#bib.bib16	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696072	https://arxiv.org/html/2510.18586v5#bib.bib56	citation
+notes/papers/tokencake.md	https://gemini.google/overview/deep-research/	https://arxiv.org/html/2510.18586v5#bib.bib23	citation
+notes/papers/tokencake.md	https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdcec9f5b99aa4fc8f4fb8487802d737-Abstract-Datasets_and_Benchmarks_Track.html	https://arxiv.org/html/2510.18586v5#bib.bib46	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2308.00352	https://arxiv.org/html/2510.18586v5#bib.bib6	citation
+notes/papers/tokencake.md	Pre-gated moe: an algorithm-system co-design for fast and scalable mixture-of-expert inference	https://arxiv.org/html/2510.18586v5#bib.bib30	unresolved citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716245	https://arxiv.org/html/2510.18586v5#bib.bib57	citation
+notes/papers/tokencake.md	Longllmlingua: accelerating and enhancing llms in long context scenarios via prompt compression	https://arxiv.org/html/2510.18586v5#bib.bib29	unresolved citation
+notes/papers/tokencake.md	https://proceedings.mlsys.org/paper_files/paper/2025/hash/66a026c0d17040889b50f0dfa650e5e0-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib60	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.554	https://arxiv.org/html/2510.18586v5#bib.bib44	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib42	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2602.13692	https://arxiv.org/html/2510.18586v5#bib.bib54	citation
+notes/papers/tokencake.md	https://doi.org/10.1145/3600006.3613165	https://arxiv.org/html/2510.18586v5#bib.bib11	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/osdi24/presentation/lee	https://arxiv.org/html/2510.18586v5#bib.bib33	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2511.02230	https://arxiv.org/html/2510.18586v5#bib.bib38	citation
+notes/papers/tokencake.md	https://proceedings.neurips.cc/paper_files/paper/2025/hash/ae03bdef276132fae089692445725635-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib45	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/osdi24/presentation/lin-chaofan	https://arxiv.org/html/2510.18586v5#bib.bib4	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/fast26/presentation/liu-yang	https://arxiv.org/html/2510.18586v5#bib.bib37	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2506.14851	https://arxiv.org/html/2510.18586v5#bib.bib2	citation
+notes/papers/tokencake.md	notes/papers/lmcache.md	https://arxiv.org/html/2510.18586v5#bib.bib39	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3651890.3672274	https://arxiv.org/html/2510.18586v5#bib.bib34	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/nsdi26/presentation/luo	https://arxiv.org/html/2510.18586v5#bib.bib13	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/osdi26/presentation/luo	https://arxiv.org/html/2510.18586v5#bib.bib36	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib47	citation
+notes/papers/tokencake.md	https://openai.com/index/introducing-deep-research/	https://arxiv.org/html/2510.18586v5#bib.bib24	citation
+notes/papers/tokencake.md	https://openai.com/index/introducing-the-codex-app/	https://arxiv.org/html/2510.18586v5#bib.bib22	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.52202/085713-4208	https://arxiv.org/html/2510.18586v5#bib.bib66	citation
+notes/papers/tokencake.md	Llmlingua-2: data distillation for efficient and faithful task-agnostic prompt compression	https://arxiv.org/html/2510.18586v5#bib.bib28	unresolved citation
+notes/papers/tokencake.md	https://proceedings.mlr.press/v267/patil25a.html	https://arxiv.org/html/2510.18586v5#bib.bib51	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2502.08691	https://arxiv.org/html/2510.18586v5#bib.bib10	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2307.07924	https://arxiv.org/html/2510.18586v5#bib.bib7	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/fast25/presentation/qin	https://arxiv.org/html/2510.18586v5#bib.bib14	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib50	citation
+notes/papers/tokencake.md	https://proceedings.neurips.cc/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib49	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.naacl-long.347	https://arxiv.org/html/2510.18586v5#bib.bib43	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/osdi24/presentation/sheng	https://arxiv.org/html/2510.18586v5#bib.bib32	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib61	citation
+notes/papers/tokencake.md	https://proceedings.mlr.press/v267/sun25b.html	https://arxiv.org/html/2510.18586v5#bib.bib64	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716278	https://arxiv.org/html/2510.18586v5#bib.bib1	citation
+notes/papers/tokencake.md	https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	https://arxiv.org/html/2510.18586v5#bib.bib20	citation
+notes/papers/tokencake.md	https://www.usenix.org/conference/atc25/presentation/wang-jiahao	https://arxiv.org/html/2510.18586v5#bib.bib58	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib41	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2510.18586v5#bib.bib8	citation
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib52	citation
+notes/papers/tokencake.md	https://arxiv.org/abs/2412.20138	https://arxiv.org/html/2510.18586v5#bib.bib9	citation
+notes/papers/tokencake.md	https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib40	citation
+notes/papers/tokencake.md	https://doi.org/10.1145/3689031.3696098	https://arxiv.org/html/2510.18586v5#bib.bib3	citation
+notes/papers/tokencake.md	https://openreview.net/forum?id=WE_vluYUL-X	https://arxiv.org/html/2510.18586v5#bib.bib48	citation
+notes/papers/tokencake.md	Taming latency-memory trade-off in moe-based llm serving via fine-grained expert offloading	https://arxiv.org/html/2510.18586v5#bib.bib31	unresolved citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696086	https://arxiv.org/html/2510.18586v5#bib.bib55	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764823	https://arxiv.org/html/2510.18586v5#bib.bib63	citation
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764810	https://arxiv.org/html/2510.18586v5#bib.bib62	citation
+notes/papers/tokencake.md	https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html	https://arxiv.org/html/2510.18586v5#bib.bib12	citation
+notes/papers/tokencake.md	https://openreview.net/forum?id=ylAhgNb2ak	https://arxiv.org/html/2510.18586v5#bib.bib27	citation
+notes/papers/autellix.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	https://arxiv.org/html/2502.13965v1#bib.bib1	citation
+notes/papers/autellix.md	Taming throughput-latency tradeoff in llm inference with sarathi-serve, 2024	https://arxiv.org/html/2502.13965v1#bib.bib2	unresolved citation
+notes/papers/autellix.md	Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023	https://arxiv.org/html/2502.13965v1#bib.bib3	unresolved citation
+notes/papers/autellix.md	An optimized shortest job first scheduling algorithm for cpu scheduling	https://arxiv.org/html/2502.13965v1#bib.bib4	unresolved citation
+notes/papers/autellix.md	https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	https://arxiv.org/html/2502.13965v1#bib.bib5	citation
+notes/papers/autellix.md	Digirl: Training in-the-wild device-control agents with autonomous reinforcement learning, 2024	https://arxiv.org/html/2502.13965v1#bib.bib6	unresolved citation
+notes/papers/autellix.md	Information-Agnostic flow scheduling for commodity data centers	https://arxiv.org/html/2502.13965v1#bib.bib7	unresolved citation
+notes/papers/autellix.md	Graph of thoughts: Solving elaborate problems with large language models	https://arxiv.org/html/2502.13965v1#bib.bib8	unresolved citation
+notes/papers/autellix.md	Large language monkeys: Scaling inference compute with repeated sampling, 2024	https://arxiv.org/html/2502.13965v1#bib.bib9	unresolved citation
+notes/papers/autellix.md	Language models are few-shot learners, 2020	https://arxiv.org/html/2502.13965v1#bib.bib10	unresolved citation
+notes/papers/autellix.md	Generative ai’s act i: The era of creation, 2024	https://arxiv.org/html/2502.13965v1#bib.bib11	unresolved citation
+notes/papers/autellix.md	Are more llm calls all you need? towards scaling laws of compound inference systems, 2024	https://arxiv.org/html/2502.13965v1#bib.bib12	unresolved citation
+notes/papers/autellix.md	Inference-aware fine-tuning for best-of-n sampling in large language models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib13	unresolved citation
+notes/papers/autellix.md	Efficient coflow scheduling without prior knowledge	https://arxiv.org/html/2502.13965v1#bib.bib14	unresolved citation
+notes/papers/autellix.md	https://www.langchain.com	https://arxiv.org/html/2502.13965v1#bib.bib15	citation
+notes/papers/autellix.md	Flashattention: Fast and memory-efficient exact attention with io-awareness, 2022	https://arxiv.org/html/2502.13965v1#bib.bib16	unresolved citation
+notes/papers/autellix.md	Networks of networks: Complexity class principles applied to compound ai systems design, 2024	https://arxiv.org/html/2502.13965v1#bib.bib17	unresolved citation
+notes/papers/autellix.md	https://tinyurl.com/brmnma2a	https://arxiv.org/html/2502.13965v1#bib.bib18	citation
+notes/papers/autellix.md	Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning, 2025	https://arxiv.org/html/2502.13965v1#bib.bib19	unresolved citation
+notes/papers/autellix.md	Improving factuality and reasoning in language models through multiagent debate, 2023	https://arxiv.org/html/2502.13965v1#bib.bib20	unresolved citation
+notes/papers/autellix.md	Improving factuality and reasoning in language models through multiagent debate, 2023	https://arxiv.org/html/2502.13965v1#bib.bib21	unresolved citation
+notes/papers/autellix.md	Heuristic and analytic processes in reasoning	https://arxiv.org/html/2502.13965v1#bib.bib22	unresolved citation
+notes/papers/autellix.md	Genspark: The ai agent engine, 2024	https://arxiv.org/html/2502.13965v1#bib.bib23	unresolved citation
+notes/papers/autellix.md	The llama 3 herd of models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib24	unresolved citation
+notes/papers/autellix.md	Srpt for multiserver systems	https://arxiv.org/html/2502.13965v1#bib.bib25	unresolved citation
+notes/papers/autellix.md	Tiresias: A gpu cluster manager for distributed deep learning	https://arxiv.org/html/2502.13965v1#bib.bib26	unresolved citation
+notes/papers/autellix.md	A real-world webagent with planning, long context understanding, and program synthesis, 2024	https://arxiv.org/html/2502.13965v1#bib.bib27	unresolved citation
+notes/papers/autellix.md	Mistral 7b, 2023	https://arxiv.org/html/2502.13965v1#bib.bib28	unresolved citation
+notes/papers/autellix.md	SWE-bench: Can language models resolve real-world github issues?	https://arxiv.org/html/2502.13965v1#bib.bib29	unresolved citation
+notes/papers/autellix.md	Maps of bounded rationality: Psychology for behavioral economics	https://arxiv.org/html/2502.13965v1#bib.bib30	unresolved citation
+notes/papers/autellix.md	Thinking, Fast and Slow	https://arxiv.org/html/2502.13965v1#bib.bib31	unresolved citation
+notes/papers/autellix.md	Dspy: Compiling declarative language model calls into self-improving pipelines, 2023	https://arxiv.org/html/2502.13965v1#bib.bib32	unresolved citation
+notes/papers/autellix.md	https://kubernetes.io/docs/home/	https://arxiv.org/html/2502.13965v1#bib.bib33	citation
+notes/papers/autellix.md	Training language models to self-correct via reinforcement learning, 2024	https://arxiv.org/html/2502.13965v1#bib.bib34	unresolved citation
+notes/papers/autellix.md	Leanagent: Lifelong learning for formal theorem proving, 2024	https://arxiv.org/html/2502.13965v1#bib.bib35	unresolved citation
+notes/papers/autellix.md	Efficient memory management for large language model serving with pagedattention, 2023	https://arxiv.org/html/2502.13965v1#bib.bib36	unresolved citation
+notes/papers/autellix.md	https://github.com/langchain-ai/langgraph	https://arxiv.org/html/2502.13965v1#bib.bib37	citation
+notes/papers/autellix.md	Evolving deeper llm thinking, 2025	https://arxiv.org/html/2502.13965v1#bib.bib38	unresolved citation
+notes/papers/autellix.md	Alpaserve: Statistical multiplexing with model parallelism for deep learning serving, 2023	https://arxiv.org/html/2502.13965v1#bib.bib39	unresolved citation
+notes/papers/autellix.md	Rllib: Abstractions for distributed reinforcement learning, 2018	https://arxiv.org/html/2502.13965v1#bib.bib40	unresolved citation
+notes/papers/autellix.md	Parrot: Efficient serving of llm-based applications with semantic variable, 2024	https://arxiv.org/html/2502.13965v1#bib.bib41	unresolved citation
+notes/papers/autellix.md	Stylus: Automatic adapter selection for diffusion models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib42	unresolved citation
+notes/papers/autellix.md	Aios: Llm agent operating system, 2024	https://arxiv.org/html/2502.13965v1#bib.bib43	unresolved citation
+notes/papers/autellix.md	s1: Simple test-time scaling, 2025	https://arxiv.org/html/2502.13965v1#bib.bib44	unresolved citation
+notes/papers/autellix.md	The foreground–background queue: A survey	https://arxiv.org/html/2502.13965v1#bib.bib45	unresolved citation
+notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2502.13965v1#bib.bib46	citation
+notes/papers/autellix.md	https://openai.com/index/computer-using-agent/	https://arxiv.org/html/2502.13965v1#bib.bib47	citation
+notes/papers/autellix.md	Gpt-4 technical report, 2023	https://arxiv.org/html/2502.13965v1#bib.bib48	unresolved citation
+notes/papers/autellix.md	https://platform.openai.com/docs/guides/chat-completions	https://arxiv.org/html/2502.13965v1#bib.bib49	citation
+notes/papers/autellix.md	Swarm - a github repository for swarm intelligence, 2024	https://arxiv.org/html/2502.13965v1#bib.bib50	unresolved citation
+notes/papers/autellix.md	https://platform.openai.com/docs/api-reference/chat	https://arxiv.org/html/2502.13965v1#bib.bib51	citation
+notes/papers/autellix.md	https://openai.com/o1	https://arxiv.org/html/2502.13965v1#bib.bib52	citation
+notes/papers/autellix.md	Memgpt: Towards llms as operating systems, 2024	https://arxiv.org/html/2502.13965v1#bib.bib53	unresolved citation
+notes/papers/autellix.md	Gorilla: Large language model connected with massive apis, 2023	https://arxiv.org/html/2502.13965v1#bib.bib54	unresolved citation
+notes/papers/autellix.md	Measuring and narrowing the compositionality gap in language models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib55	unresolved citation
+notes/papers/autellix.md	Agent q: Advanced reasoning and learning for autonomous ai agents, 2024	https://arxiv.org/html/2502.13965v1#bib.bib56	unresolved citation
+notes/papers/autellix.md	Mooncake: A kvcache-centric disaggregated architecture for llm serving, 2024	https://arxiv.org/html/2502.13965v1#bib.bib57	unresolved citation
+notes/papers/autellix.md	Two heads are better than one: Collaborative llm embodied agents for human-robot interaction, 2024	https://arxiv.org/html/2502.13965v1#bib.bib58	unresolved citation
+notes/papers/autellix.md	Toolformer: Language models can teach themselves to use tools, 2023	https://arxiv.org/html/2502.13965v1#bib.bib59	unresolved citation
+notes/papers/autellix.md	Lm-nav: Robotic navigation with large pre-trained models of language, vision, and action, 2022	https://arxiv.org/html/2502.13965v1#bib.bib60	unresolved citation
+notes/papers/autellix.md	Hybridflow: A flexible and efficient rlhf framework	https://arxiv.org/html/2502.13965v1#bib.bib61	unresolved citation
+notes/papers/autellix.md	S-lora: Serving thousands of concurrent lora adapters, 2024	https://arxiv.org/html/2502.13965v1#bib.bib62	unresolved citation
+notes/papers/autellix.md	Flexgen: High-throughput generative inference of large language models with a single gpu, 2023	https://arxiv.org/html/2502.13965v1#bib.bib63	unresolved citation
+notes/papers/autellix.md	Reflexion: Language agents with verbal reinforcement learning, 2023	https://arxiv.org/html/2502.13965v1#bib.bib64	unresolved citation
+notes/papers/autellix.md	Scaling llm test-time compute optimally can be more effective than scaling model parameters, 2024	https://arxiv.org/html/2502.13965v1#bib.bib65	unresolved citation
+notes/papers/autellix.md	Preble: Efficient distributed prompt scheduling for llm serving, 2024	https://arxiv.org/html/2502.13965v1#bib.bib66	unresolved citation
+notes/papers/autellix.md	Llumnix: Dynamic scheduling for large language model serving, 2024	https://arxiv.org/html/2502.13965v1#bib.bib67	unresolved citation
+notes/papers/autellix.md	Llumnix: Dynamic scheduling for large language model serving, 2024	https://arxiv.org/html/2502.13965v1#bib.bib68	unresolved citation
+notes/papers/autellix.md	Llama: Open and efficient foundation language models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib69	unresolved citation
+notes/papers/autellix.md	Llama 2: Open foundation and fine-tuned chat models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib70	unresolved citation
+notes/papers/autellix.md	Attention is all you need, 2023	https://arxiv.org/html/2502.13965v1#bib.bib71	unresolved citation
+notes/papers/autellix.md	Performance update on vllm, September 2024	https://arxiv.org/html/2502.13965v1#bib.bib72	unresolved citation
+notes/papers/autellix.md	Mixture-of-agents enhances large language model capabilities, 2024	https://arxiv.org/html/2502.13965v1#bib.bib73	unresolved citation
+notes/papers/autellix.md	Openhands: An open platform for ai software developers as generalist agents, 2024	https://arxiv.org/html/2502.13965v1#bib.bib74	unresolved citation
+notes/papers/autellix.md	Ragen: A general-purpose reasoning agent training framework, 2025	https://arxiv.org/html/2502.13965v1#bib.bib75	unresolved citation
+notes/papers/autellix.md	Chain-of-thought prompting elicits reasoning in large language models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib76	unresolved citation
+notes/papers/autellix.md	Fast distributed inference serving for large language models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib77	unresolved citation
+notes/papers/autellix.md	Autogen: Enabling next-gen llm applications via multi-agent conversation, 2023	https://arxiv.org/html/2502.13965v1#bib.bib78	unresolved citation
+notes/papers/autellix.md	Berkeley function calling leaderboard	https://arxiv.org/html/2502.13965v1#bib.bib79	unresolved citation
+notes/papers/autellix.md	Swe-agent: Agent-computer interfaces enable automated software engineering, 2024	https://arxiv.org/html/2502.13965v1#bib.bib80	unresolved citation
+notes/papers/autellix.md	Buffer of thoughts: Thought-augmented reasoning with large language models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib81	unresolved citation
+notes/papers/autellix.md	Hotpotqa: A dataset for diverse, explainable multi-hop question answering, 2018	https://arxiv.org/html/2502.13965v1#bib.bib82	unresolved citation
+notes/papers/autellix.md	Webshop: Towards scalable real-world web interaction with grounded language agents, 2023	https://arxiv.org/html/2502.13965v1#bib.bib83	unresolved citation
+notes/papers/autellix.md	Tree of thoughts: Deliberate problem solving with large language models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib84	unresolved citation
+notes/papers/autellix.md	React: Synergizing reasoning and acting in language models, 2023	https://arxiv.org/html/2502.13965v1#bib.bib85	unresolved citation
+notes/papers/autellix.md	Orca: A distributed serving system for Transformer-Based generative models	https://arxiv.org/html/2502.13965v1#bib.bib86	unresolved citation
+notes/papers/autellix.md	Exact: Teaching ai agents to explore with reflective-mcts and exploratory learning, 2024	https://arxiv.org/html/2502.13965v1#bib.bib87	unresolved citation
+notes/papers/autellix.md	Dag scheduling and analysis on multiprocessor systems: Exploitation of parallelism and dependency	https://arxiv.org/html/2502.13965v1#bib.bib88	unresolved citation
+notes/papers/autellix.md	Judging llm-as-a-judge with mt-bench and chatbot arena, 2023	https://arxiv.org/html/2502.13965v1#bib.bib89	unresolved citation
+notes/papers/autellix.md	Sglang: Efficient execution of structured language model programs, 2024	https://arxiv.org/html/2502.13965v1#bib.bib90	unresolved citation
+notes/papers/autellix.md	Language agent tree search unifies reasoning acting and planning in language models, 2024	https://arxiv.org/html/2502.13965v1#bib.bib91	unresolved citation
+notes/papers/autellix.md	Webarena: A realistic web environment for building autonomous agents, 2024	https://arxiv.org/html/2502.13965v1#bib.bib92	unresolved citation
+notes/papers/autellix.md	Llm-enhanced data management, 2024	https://arxiv.org/html/2502.13965v1#bib.bib93	unresolved citation
+notes/papers/autellix.md	Nanoflow: Towards optimal large language model serving throughput, 2024	https://arxiv.org/html/2502.13965v1#bib.bib94	unresolved citation
+notes/papers/autellix.md	Language agents as optimizable graphs, 2024	https://arxiv.org/html/2502.13965v1#bib.bib95	unresolved citation
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.466	https://arxiv.org/html/2602.01053v2#bib.bib17	citation
+notes/papers/lragent.md	https://dx.doi.org/10.52202/079017-4397	https://arxiv.org/html/2602.01053v2#bib.bib15	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2503.18893	https://arxiv.org/html/2602.01053v2#bib.bib42	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2602.01053v2#bib.bib35	citation
+notes/papers/lragent.md	https://pytorch.org/blog/flash-decoding/	https://arxiv.org/html/2602.01053v2#bib.bib36	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2412.19437	https://arxiv.org/html/2602.01053v2#bib.bib37	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2407.21783	https://arxiv.org/html/2602.01053v2#bib.bib1	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2501.01702	https://arxiv.org/html/2602.01053v2#bib.bib18	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2510.03215	https://arxiv.org/html/2602.01053v2#bib.bib29	citation
+notes/papers/lragent.md	https://developers.google.com/custom-search/v1/introduction?hl=ko	https://arxiv.org/html/2602.01053v2#bib.bib45	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2106.09685	https://arxiv.org/html/2602.01053v2#bib.bib19	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2602.01053v2#bib.bib2	citation
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.1140	https://arxiv.org/html/2602.01053v2#bib.bib25	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2508.04652	https://arxiv.org/html/2602.01053v2#bib.bib16	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2503.13444	https://arxiv.org/html/2602.01053v2#bib.bib24	citation
+notes/papers/lragent.md	notes/papers/droidspeak.md	https://arxiv.org/html/2602.01053v2#bib.bib28	citation
+notes/papers/lragent.md	Learn to explain: multimodal reasoning via thought chains for science question answering	https://arxiv.org/html/2602.01053v2#bib.bib44	unresolved citation
+notes/papers/lragent.md	https://arxiv.org/abs/2601.06305	https://arxiv.org/html/2602.01053v2#bib.bib47	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2410.21276	https://arxiv.org/html/2602.01053v2#bib.bib38	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2507.07400	https://arxiv.org/html/2602.01053v2#bib.bib31	citation
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.acl-long.165	https://arxiv.org/html/2602.01053v2#bib.bib22	citation
+notes/papers/lragent.md	ToolLLM: facilitating large language models to master 16000+ real-world apis	https://arxiv.org/html/2602.01053v2#bib.bib9	unresolved citation
+notes/papers/lragent.md	https://arxiv.org/abs/2401.01312	https://arxiv.org/html/2602.01053v2#bib.bib12	citation
+notes/papers/lragent.md	Small llms are weak tool learners: a multi-llm agent	https://arxiv.org/html/2602.01053v2#bib.bib8	unresolved citation
+notes/papers/lragent.md	Reflexion: language agents with verbal reinforcement learning	https://arxiv.org/html/2602.01053v2#bib.bib14	unresolved citation
+notes/papers/lragent.md	https://arxiv.org/abs/2408.03314	https://arxiv.org/html/2602.01053v2#bib.bib6	citation
+notes/papers/lragent.md	Model merging with SVD to tie the knots	https://arxiv.org/html/2602.01053v2#bib.bib46	unresolved citation
+notes/papers/lragent.md	https://arxiv.org/abs/2501.05707	https://arxiv.org/html/2602.01053v2#bib.bib48	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2306.03314	https://arxiv.org/html/2602.01053v2#bib.bib10	citation
+notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3738220	https://arxiv.org/html/2602.01053v2#bib.bib33	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2508.10395	https://arxiv.org/html/2602.01053v2#bib.bib41	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2602.01053v2#bib.bib39	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2311.11501	https://arxiv.org/html/2602.01053v2#bib.bib20	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2201.11903	https://arxiv.org/html/2602.01053v2#bib.bib4	citation
+notes/papers/lragent.md	https://openreview.net/forum?id=qrMo6R7lOS	https://arxiv.org/html/2602.01053v2#bib.bib26	citation
+notes/papers/lragent.md	https://openreview.net/forum?id=BAakY1hNKS	https://arxiv.org/html/2602.01053v2#bib.bib11	citation
+notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3739950	https://arxiv.org/html/2602.01053v2#bib.bib21	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2501.15383	https://arxiv.org/html/2602.01053v2#bib.bib3	citation
+notes/papers/lragent.md	notes/papers/kvlink.md	https://arxiv.org/html/2602.01053v2#bib.bib30	citation
+notes/papers/lragent.md	https://dx.doi.org/10.1609/aaai.v39i20.35509	https://arxiv.org/html/2602.01053v2#bib.bib34	citation
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/D18-1259	https://arxiv.org/html/2602.01053v2#bib.bib43	citation
+notes/papers/lragent.md	notes/papers/cacheblend.md	https://arxiv.org/html/2602.01053v2#bib.bib27	citation
+notes/papers/lragent.md	Tree of thoughts: deliberate problem solving with large language models	https://arxiv.org/html/2602.01053v2#bib.bib5	unresolved citation
+notes/papers/lragent.md	ReAct: synergizing reasoning and acting in language models	https://arxiv.org/html/2602.01053v2#bib.bib7	unresolved citation
+notes/papers/lragent.md	notes/papers/kvcomm.md	https://arxiv.org/html/2602.01053v2#bib.bib32	citation
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.697	https://arxiv.org/html/2602.01053v2#bib.bib23	citation
+notes/papers/lragent.md	https://arxiv.org/abs/2312.05821	https://arxiv.org/html/2602.01053v2#bib.bib40	citation
+notes/papers/lragent.md	https://aclanthology.org/2025.coling-main.672/	https://arxiv.org/html/2602.01053v2#bib.bib13	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2207.00032	https://arxiv.org/html/2309.06180v1#bib.bib2	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/1607.06450	https://arxiv.org/html/2309.06180v1#bib.bib3	citation
+notes/papers/pagedattention.md	A neural probabilistic language model	https://arxiv.org/html/2309.06180v1#bib.bib4	unresolved citation
+notes/papers/pagedattention.md	http://www.aclweb.org/anthology/W/W16/W16-2301	https://arxiv.org/html/2309.06180v1#bib.bib5	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2309.06180v1#bib.bib6	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2309.06180v1#bib.bib7	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/1604.06174	https://arxiv.org/html/2309.06180v1#bib.bib8	citation
+notes/papers/pagedattention.md	https://lmsys.org/blog/2023-03-30-vicuna/	https://arxiv.org/html/2309.06180v1#bib.bib9	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2309.06180v1#bib.bib10	citation
+notes/papers/pagedattention.md	InferLine: latency-aware provisioning and scaling for prediction serving pipelines. In Proceedings of the 11th ACM Symposium on Cloud Computing. 477–491	https://arxiv.org/html/2309.06180v1#bib.bib11	unresolved citation
+notes/papers/pagedattention.md	Clipper: A Low-Latency Online Prediction Serving System. In 14th USENIX Symposium on Networked Systems Design and Implementation (NSDI 17). 613–627	https://arxiv.org/html/2309.06180v1#bib.bib12	unresolved citation
+notes/papers/pagedattention.md	DVABatch: Diversity-aware Multi-Entry Multi-Exit Batching for Efficient Processing of DNN Services on GPUs. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 183–198	https://arxiv.org/html/2309.06180v1#bib.bib13	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2309.06180v1#bib.bib14	citation
+notes/papers/pagedattention.md	TurboTransformers: an efficient GPU serving system for transformer models. In Proceedings of the 26th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming. 389–402	https://arxiv.org/html/2309.06180v1#bib.bib15	unresolved citation
+notes/papers/pagedattention.md	https://github.com/tiangolo/fastapi	https://arxiv.org/html/2309.06180v1#bib.bib16	citation
+notes/papers/pagedattention.md	Low latency rnn inference with cellular batching. In Proceedings of the Thirteenth EuroSys Conference. 1–15	https://arxiv.org/html/2309.06180v1#bib.bib17	unresolved citation
+notes/papers/pagedattention.md	Ai and memory wall	https://arxiv.org/html/2309.06180v1#bib.bib18	unresolved citation
+notes/papers/pagedattention.md	[](https://github.com/features/copilot)	https://arxiv.org/html/2309.06180v1#bib.bib19	unresolved citation
+notes/papers/pagedattention.md	[](https://bard.google.com/)	https://arxiv.org/html/2309.06180v1#bib.bib20	unresolved citation
+notes/papers/pagedattention.md	Serving DNNs like Clockwork: Performance Predictability from the Bottom Up. In 14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20). 443–462	https://arxiv.org/html/2309.06180v1#bib.bib21	unresolved citation
+notes/papers/pagedattention.md	Microsecond-scale Preemption for Concurrent GPU-acceleratedDNN Inferences. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 539–558	https://arxiv.org/html/2309.06180v1#bib.bib22	unresolved citation
+notes/papers/pagedattention.md	Deep residual learning for image recognition. In Proceedings of the IEEE conference on computer vision and pattern recognition. 770–778	https://arxiv.org/html/2309.06180v1#bib.bib23	unresolved citation
+notes/papers/pagedattention.md	Swapadvisor: Pushing deep learning beyond the gpu memory limit via smart swapping. In Proceedings of the Twenty-Fifth International Conference on Architectural Support for Programming Languages and Operating Systems. 1341–1355	https://arxiv.org/html/2309.06180v1#bib.bib24	unresolved citation
+notes/papers/pagedattention.md	Checkmate: Breaking the memory wall with optimal tensor rematerialization	https://arxiv.org/html/2309.06180v1#bib.bib25	unresolved citation
+notes/papers/pagedattention.md	One-level storage system	https://arxiv.org/html/2309.06180v1#bib.bib26	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2104.08691	https://arxiv.org/html/2309.06180v1#bib.bib27	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2101.00190	https://arxiv.org/html/2309.06180v1#bib.bib28	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2302.11665	https://arxiv.org/html/2309.06180v1#bib.bib29	citation
+notes/papers/pagedattention.md	Rammer: Enabling holistic deep learning compiler optimizations with rtasks. In Proceedings of the 14th USENIX Conference on Operating Systems Design and Implementation. 881–897	https://arxiv.org/html/2309.06180v1#bib.bib30	unresolved citation
+notes/papers/pagedattention.md	https://developer.nvidia.com/nvidia-triton-inference-server	https://arxiv.org/html/2309.06180v1#bib.bib31	citation
+notes/papers/pagedattention.md	https://github.com/NVIDIA/FasterTransformer	https://arxiv.org/html/2309.06180v1#bib.bib32	citation
+notes/papers/pagedattention.md	https://developer.nvidia.com/nccl	https://arxiv.org/html/2309.06180v1#bib.bib33	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/1712.06139	https://arxiv.org/html/2309.06180v1#bib.bib34	citation
+notes/papers/pagedattention.md	[](https://openai.com/blog/openai-api)	https://arxiv.org/html/2309.06180v1#bib.bib35	unresolved citation
+notes/papers/pagedattention.md	[](https://openai.com/blog/chatgpt)	https://arxiv.org/html/2309.06180v1#bib.bib36	unresolved citation
+notes/papers/pagedattention.md	[](https://openai.com/blog/custom-instructions-for-chatgpt)	https://arxiv.org/html/2309.06180v1#bib.bib37	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2309.06180v1#bib.bib38	citation
+notes/papers/pagedattention.md	Chatbot Arena Leaderboard Week 8: Introducing MT-Bench and Vicuna-33B	https://arxiv.org/html/2309.06180v1#bib.bib39	unresolved citation
+notes/papers/pagedattention.md	Pytorch: An imperative style, high-performance deep learning library	https://arxiv.org/html/2309.06180v1#bib.bib40	unresolved citation
+notes/papers/pagedattention.md	POET: Training Neural Networks on Tiny Devices with Integrated Rematerialization and Paging. In International Conference on Machine Learning. PMLR, 17573–17583	https://arxiv.org/html/2309.06180v1#bib.bib41	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2211.05102	https://arxiv.org/html/2309.06180v1#bib.bib42	citation
+notes/papers/pagedattention.md	ZeRO-Offload: Democratizing Billion-Scale Model Training.. In USENIX Annual Technical Conference. 551–564	https://arxiv.org/html/2309.06180v1#bib.bib43	unresolved citation
+notes/papers/pagedattention.md	[](https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22/)	https://arxiv.org/html/2309.06180v1#bib.bib44	unresolved citation
+notes/papers/pagedattention.md	[](https://aws.amazon.com/bedrock/)	https://arxiv.org/html/2309.06180v1#bib.bib45	unresolved citation
+notes/papers/pagedattention.md	Nexus: A GPU cluster engine for accelerating DNN-based video analysis. In Proceedings of the 27th ACM Symposium on Operating Systems Principles. 322–337	https://arxiv.org/html/2309.06180v1#bib.bib46	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2303.06865	https://arxiv.org/html/2309.06180v1#bib.bib47	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/1909.08053	https://arxiv.org/html/2309.06180v1#bib.bib48	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2210.12924	https://arxiv.org/html/2309.06180v1#bib.bib49	citation
+notes/papers/pagedattention.md	Sequence to sequence learning with neural networks	https://arxiv.org/html/2309.06180v1#bib.bib50	unresolved citation
+notes/papers/pagedattention.md	https://github.com/tatsu-lab/stanford_alpaca	https://arxiv.org/html/2309.06180v1#bib.bib51	citation
+notes/papers/pagedattention.md	[](https://sharegpt.com/)	https://arxiv.org/html/2309.06180v1#bib.bib52	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2309.06180v1#bib.bib53	citation
+notes/papers/pagedattention.md	Attention is all you need	https://arxiv.org/html/2309.06180v1#bib.bib54	unresolved citation
+notes/papers/pagedattention.md	Pacman: An Efficient Compaction Approach for Log-StructuredKey-Value Store on Persistent Memory. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 773–788	https://arxiv.org/html/2309.06180v1#bib.bib55	unresolved citation
+notes/papers/pagedattention.md	Superneurons: Dynamic GPU memory management for training deep neural networks. In Proceedings of the 23rd ACM SIGPLAN symposium on principles and practice of parallel programming. 41–53	https://arxiv.org/html/2309.06180v1#bib.bib56	unresolved citation
+notes/papers/pagedattention.md	LightSeq: A High Performance Inference Library for Transformers. In Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies: Industry Papers. 113–120	https://arxiv.org/html/2309.06180v1#bib.bib57	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2212.10560	https://arxiv.org/html/2309.06180v1#bib.bib58	citation
+notes/papers/pagedattention.md	Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 conference on empirical methods in natural language processing: system demonstrations. 38–45	https://arxiv.org/html/2309.06180v1#bib.bib59	unresolved citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/1609.08144	https://arxiv.org/html/2309.06180v1#bib.bib60	citation
+notes/papers/pagedattention.md	Orca: A Distributed Serving System for Transformer-Based Generative Models. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 521–538	https://arxiv.org/html/2309.06180v1#bib.bib61	unresolved citation
+notes/papers/pagedattention.md	https://www.usenix.org/conference/nsdi23/presentation/zhang-hong	https://arxiv.org/html/2309.06180v1#bib.bib62	citation
+notes/papers/pagedattention.md	https://arxiv.org/abs/2205.01068	https://arxiv.org/html/2309.06180v1#bib.bib63	citation
+notes/papers/pagedattention.md	Alpa: Automating Inter-and Intra-Operator Parallelism for Distributed Deep Learning. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 559–578	https://arxiv.org/html/2309.06180v1#bib.bib64	unresolved citation
+notes/papers/pagedattention.md	PetS: A Unified Framework for Parameter-Efficient Transformers Serving. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 489–504	https://arxiv.org/html/2309.06180v1#bib.bib65	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2402.01869	https://arxiv.org/html/2312.07104v2#bib.bib1	citation
+notes/papers/sglang.md	Flamingo: a visual language model for few-shot learning	https://arxiv.org/html/2312.07104v2#bib.bib2	unresolved citation
+notes/papers/sglang.md	Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale	https://arxiv.org/html/2312.07104v2#bib.bib3	unresolved citation
+notes/papers/sglang.md	Prompting is programming: A query language for large language models	https://arxiv.org/html/2312.07104v2#bib.bib4	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2312.07104v2#bib.bib5	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2303.12712	https://arxiv.org/html/2312.07104v2#bib.bib6	citation
+notes/papers/sglang.md	Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023	https://arxiv.org/html/2312.07104v2#bib.bib7	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2403.04132	https://arxiv.org/html/2312.07104v2#bib.bib8	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2312.07104v2#bib.bib9	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2312.07104v2#bib.bib10	citation
+notes/papers/sglang.md	Model tells you what to discard: Adaptive kv cache compression for llms	https://arxiv.org/html/2312.07104v2#bib.bib11	unresolved citation
+notes/papers/sglang.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2312.07104v2#bib.bib12	citation
+notes/papers/sglang.md	https://github.com/guidance-ai/guidance	https://arxiv.org/html/2312.07104v2#bib.bib13	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2312.07104v2#bib.bib14	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2312.07104v2#bib.bib15	citation
+notes/papers/sglang.md	https://github.com/huggingface/text-generation-inference	https://arxiv.org/html/2312.07104v2#bib.bib16	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2401.04088	https://arxiv.org/html/2312.07104v2#bib.bib17	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2402.05099	https://arxiv.org/html/2312.07104v2#bib.bib18	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2312.07104v2#bib.bib19	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2310.03714	https://arxiv.org/html/2312.07104v2#bib.bib20	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2312.04511	https://arxiv.org/html/2312.07104v2#bib.bib21	citation
+notes/papers/sglang.md	Validating large language models with relm	https://arxiv.org/html/2312.07104v2#bib.bib22	unresolved citation
+notes/papers/sglang.md	notes/papers/pagedattention.md	https://arxiv.org/html/2312.07104v2#bib.bib23	citation
+notes/papers/sglang.md	https://github.com/langchain-ai/langchain	https://arxiv.org/html/2312.07104v2#bib.bib24	citation
+notes/papers/sglang.md	Competition-level code generation with alphacode	https://arxiv.org/html/2312.07104v2#bib.bib25	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2312.07104v2#bib.bib26	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2310.03744	https://arxiv.org/html/2312.07104v2#bib.bib27	citation
+notes/papers/sglang.md	Llava-next: Improved reasoning, ocr, and world knowledge, January 2024	https://arxiv.org/html/2312.07104v2#bib.bib28	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2403.05821	https://arxiv.org/html/2312.07104v2#bib.bib29	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2311.12785	https://arxiv.org/html/2312.07104v2#bib.bib30	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2312.07104v2#bib.bib31	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2312.07104v2#bib.bib32	citation
+notes/papers/sglang.md	Skeleton-of-thought: Prompting LLMs for efficient parallel generation	https://arxiv.org/html/2312.07104v2#bib.bib33	unresolved citation
+notes/papers/sglang.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2312.07104v2#bib.bib34	citation
+notes/papers/sglang.md	Gpt-4 technical report, 2023	https://arxiv.org/html/2312.07104v2#bib.bib35	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2312.07104v2#bib.bib36	citation
+notes/papers/sglang.md	Pytorch: An imperative style, high-performance deep learning library	https://arxiv.org/html/2312.07104v2#bib.bib37	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2305.15334	https://arxiv.org/html/2312.07104v2#bib.bib38	citation
+notes/papers/sglang.md	Efficiently scaling transformer inference	https://arxiv.org/html/2312.07104v2#bib.bib39	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2310.15123	https://arxiv.org/html/2312.07104v2#bib.bib40	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2302.04761	https://arxiv.org/html/2312.07104v2#bib.bib41	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2401.00588	https://arxiv.org/html/2312.07104v2#bib.bib42	citation
+notes/papers/sglang.md	Flexgen: high-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2312.07104v2#bib.bib43	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/1909.08053	https://arxiv.org/html/2312.07104v2#bib.bib44	citation
+notes/papers/sglang.md	Preble: Efficient distributed prompt scheduling for llm serving	https://arxiv.org/html/2312.07104v2#bib.bib45	unresolved citation
+notes/papers/sglang.md	Cognitive architectures for language agents	https://arxiv.org/html/2312.07104v2#bib.bib46	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2312.11805	https://arxiv.org/html/2312.07104v2#bib.bib47	citation
+notes/papers/sglang.md	Triton: an intermediate language and compiler for tiled neural network computations	https://arxiv.org/html/2312.07104v2#bib.bib48	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2312.07104v2#bib.bib49	citation
+notes/papers/sglang.md	Fast, high-fidelity llm decoding with regex constraints, 2024	https://arxiv.org/html/2312.07104v2#bib.bib50	unresolved citation
+notes/papers/sglang.md	Attention is all you need	https://arxiv.org/html/2312.07104v2#bib.bib51	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2305.16291	https://arxiv.org/html/2312.07104v2#bib.bib52	citation
+notes/papers/sglang.md	Self-consistency improves chain of thought reasoning in language models	https://arxiv.org/html/2312.07104v2#bib.bib53	unresolved citation
+notes/papers/sglang.md	Efficient guided generation for large language models	https://arxiv.org/html/2312.07104v2#bib.bib54	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2312.07104v2#bib.bib55	citation
+notes/papers/sglang.md	https://arxiv.org/abs/2305.10601	https://arxiv.org/html/2312.07104v2#bib.bib56	citation
+notes/papers/sglang.md	React: Synergizing reasoning and acting in language models	https://arxiv.org/html/2312.07104v2#bib.bib57	unresolved citation
+notes/papers/sglang.md	https://arxiv.org/abs/2402.15220	https://arxiv.org/html/2312.07104v2#bib.bib58	citation
+notes/papers/sglang.md	Accelerating self-attentions for llm serving with flashinfer, February 2024	https://arxiv.org/html/2312.07104v2#bib.bib59	unresolved citation
+notes/papers/sglang.md	Orca: A distributed serving system for Transformer-Based generative models	https://arxiv.org/html/2312.07104v2#bib.bib60	unresolved citation
+notes/papers/sglang.md	Hellaswag: Can a machine really finish your sentence?	https://arxiv.org/html/2312.07104v2#bib.bib61	unresolved citation
+notes/papers/sglang.md	Llava-next: A strong zero-shot video understanding model, April 2024	https://arxiv.org/html/2312.07104v2#bib.bib62	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2022.00051	https://arxiv.org/html/2311.04934v2#bib.bib1	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2311.04934v2#bib.bib2	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2311.04934v2#bib.bib3	citation
+notes/papers/prompt-cache.md	Prompting is programming: A query language for large language models	https://arxiv.org/html/2311.04934v2#bib.bib4	unresolved citation
+notes/papers/prompt-cache.md	Chatlaw: Open-source legal large language model with integrated external knowledge bases, 2023	https://arxiv.org/html/2311.04934v2#bib.bib5	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2311.04934v2#bib.bib6	citation
+notes/papers/prompt-cache.md	Palm-e: An embodied multimodal language model, 2023	https://arxiv.org/html/2311.04934v2#bib.bib7	unresolved citation
+notes/papers/prompt-cache.md	Position information in transformers: An overview	https://arxiv.org/html/2311.04934v2#bib.bib8	unresolved citation
+notes/papers/prompt-cache.md	Multi-news: A large-scale multi-document summarization dataset and abstractive hierarchical model	https://arxiv.org/html/2311.04934v2#bib.bib9	unresolved citation
+notes/papers/prompt-cache.md	Attmemo : Accelerating transformers with memoization on big memory systems, 2023	https://arxiv.org/html/2311.04934v2#bib.bib10	unresolved citation
+notes/papers/prompt-cache.md	https://github.com/features/copilot	https://arxiv.org/html/2311.04934v2#bib.bib11	citation
+notes/papers/prompt-cache.md	https://github.com/guidance-ai/guidance	https://arxiv.org/html/2311.04934v2#bib.bib12	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2306.14893	https://arxiv.org/html/2311.04934v2#bib.bib13	citation
+notes/papers/prompt-cache.md	Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps	https://arxiv.org/html/2311.04934v2#bib.bib14	unresolved citation
+notes/papers/prompt-cache.md	Efficient attentions for long document summarization	https://arxiv.org/html/2311.04934v2#bib.bib15	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2201.07207	https://arxiv.org/html/2311.04934v2#bib.bib16	citation
+notes/papers/prompt-cache.md	Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension	https://arxiv.org/html/2311.04934v2#bib.bib17	unresolved citation
+notes/papers/prompt-cache.md	On the computational complexity of self-attention, 2022	https://arxiv.org/html/2311.04934v2#bib.bib18	unresolved citation
+notes/papers/prompt-cache.md	The narrativeqa reading comprehension challenge	https://arxiv.org/html/2311.04934v2#bib.bib19	unresolved citation
+notes/papers/prompt-cache.md	notes/papers/pagedattention.md	https://arxiv.org/html/2311.04934v2#bib.bib20	citation
+notes/papers/prompt-cache.md	Interactivity in online chat: Conversational contingency and response latency in computer-mediated communication	https://arxiv.org/html/2311.04934v2#bib.bib21	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2306.03091	https://arxiv.org/html/2311.04934v2#bib.bib22	citation
+notes/papers/prompt-cache.md	Cachegen: Fast context loading for language model applications, 2023b	https://arxiv.org/html/2311.04934v2#bib.bib23	unresolved citation
+notes/papers/prompt-cache.md	https://www.mosaicml.com/blog/mpt-7b	https://arxiv.org/html/2311.04934v2#bib.bib24	citation
+notes/papers/prompt-cache.md	Large language models as tax attorneys: A case study in legal capabilities emergence, 2023	https://arxiv.org/html/2311.04934v2#bib.bib25	unresolved citation
+notes/papers/prompt-cache.md	http://papers.neurips.cc/paper/9015-pytorch-an-imperative-style-high-performance-deep-learning-library.pdf	https://arxiv.org/html/2311.04934v2#bib.bib26	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2306.01116	https://arxiv.org/html/2311.04934v2#bib.bib27	citation
+notes/papers/prompt-cache.md	Efficiently scaling transformer inference, 2022	https://arxiv.org/html/2311.04934v2#bib.bib28	unresolved citation
+notes/papers/prompt-cache.md	https://openreview.net/forum?id=R8sQPpGCv0	https://arxiv.org/html/2311.04934v2#bib.bib29	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2304.08354	https://arxiv.org/html/2311.04934v2#bib.bib30	citation
+notes/papers/prompt-cache.md	Improving language understanding by generative pre-training	https://arxiv.org/html/2311.04934v2#bib.bib31	unresolved citation
+notes/papers/prompt-cache.md	https://doi.org/10.1038/s41746-021-00455-y	https://arxiv.org/html/2311.04934v2#bib.bib32	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2308.12950	https://arxiv.org/html/2311.04934v2#bib.bib33	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2211.05100	https://arxiv.org/html/2311.04934v2#bib.bib34	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2106.07340	https://arxiv.org/html/2311.04934v2#bib.bib35	citation
+notes/papers/prompt-cache.md	https://proceedings.mlr.press/v202/sheng23a.html	https://arxiv.org/html/2311.04934v2#bib.bib36	citation
+notes/papers/prompt-cache.md	https://doi.org/10.1016/j.jbi.2020.103637	https://arxiv.org/html/2311.04934v2#bib.bib37	citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2311.04934v2#bib.bib38	citation
+notes/papers/prompt-cache.md	https://doi.org/10.1145/3530811	https://arxiv.org/html/2311.04934v2#bib.bib39	citation
+notes/papers/prompt-cache.md	Llama 2: Open foundation and fine-tuned chat models, 2023	https://arxiv.org/html/2311.04934v2#bib.bib40	unresolved citation
+notes/papers/prompt-cache.md	Musique: Multihop questions via single-hop question composition	https://arxiv.org/html/2311.04934v2#bib.bib41	unresolved citation
+notes/papers/prompt-cache.md	Attention is all you need, 2023	https://arxiv.org/html/2311.04934v2#bib.bib42	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2302.11382	https://arxiv.org/html/2311.04934v2#bib.bib43	citation
+notes/papers/prompt-cache.md	Huggingface’s transformers: State-of-the-art natural language processing, 2020	https://arxiv.org/html/2311.04934v2#bib.bib44	unresolved citation
+notes/papers/prompt-cache.md	https://arxiv.org/abs/2305.19860	https://arxiv.org/html/2311.04934v2#bib.bib45	citation
+notes/papers/prompt-cache.md	Hotpotqa: A dataset for diverse, explainable multi-hop question answering	https://arxiv.org/html/2311.04934v2#bib.bib46	unresolved citation
+notes/papers/prompt-cache.md	H2o: Heavy-hitter oracle for efficient generative inference of large language models, 2023	https://arxiv.org/html/2311.04934v2#bib.bib47	unresolved citation
+notes/papers/prompt-cache.md	Qmsum: A new benchmark for query-based multi-domain meeting summarization	https://arxiv.org/html/2311.04934v2#bib.bib48	unresolved citation
+notes/papers/cachegen.md	https://pusher.com/blog/how-latency-affects-user-engagement/	https://arxiv.org/html/2310.07240v6#bib.bib2	citation
+notes/papers/cachegen.md	https://medium.com/@_aigeek/best-practices-for-deploying-large-language-models-llms-in-production-fdc5bf240d6a	https://arxiv.org/html/2310.07240v6#bib.bib3	citation
+notes/papers/cachegen.md	https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1	https://arxiv.org/html/2310.07240v6#bib.bib4	citation
+notes/papers/cachegen.md	https://aws.amazon.com/bedrock/pricing/	https://arxiv.org/html/2310.07240v6#bib.bib5	citation
+notes/papers/cachegen.md	https://docs.endpoints.anyscale.com/pricing	https://arxiv.org/html/2310.07240v6#bib.bib6	citation
+notes/papers/cachegen.md	https://aws.amazon.com/s3/pricing/	https://arxiv.org/html/2310.07240v6#bib.bib7	citation
+notes/papers/cachegen.md	https://chat.openai.com/gpts	https://arxiv.org/html/2310.07240v6#bib.bib8	citation
+notes/papers/cachegen.md	https://github.com/pathwaycom/llm-app	https://arxiv.org/html/2310.07240v6#bib.bib9	citation
+notes/papers/cachegen.md	https://www.perplexity.ai/	https://arxiv.org/html/2310.07240v6#bib.bib10	citation
+notes/papers/cachegen.md	https://huggingface.co/transformers/v4.3.0/model_doc/rag.html	https://arxiv.org/html/2310.07240v6#bib.bib11	citation
+notes/papers/cachegen.md	https://replicate.com/pricing	https://arxiv.org/html/2310.07240v6#bib.bib12	citation
+notes/papers/cachegen.md	https://www.together.ai/pricing	https://arxiv.org/html/2310.07240v6#bib.bib13	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2001.09977	https://arxiv.org/html/2310.07240v6#bib.bib14	citation
+notes/papers/cachegen.md	https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	https://arxiv.org/html/2310.07240v6#bib.bib15	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2010.16248	https://arxiv.org/html/2310.07240v6#bib.bib16	citation
+notes/papers/cachegen.md	https://proceedings.mlsys.org/paper_files/paper/2022/file/773862fcc2e29f650d68960ba5bd1101-Paper.pdf	https://arxiv.org/html/2310.07240v6#bib.bib17	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2308.16369	https://arxiv.org/html/2310.07240v6#bib.bib18	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3551349.3559555	https://arxiv.org/html/2310.07240v6#bib.bib19	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2004.08483	https://arxiv.org/html/2310.07240v6#bib.bib20	citation
+notes/papers/cachegen.md	https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	https://arxiv.org/html/2310.07240v6#bib.bib21	citation
+notes/papers/cachegen.md	DeepSpeed-inference: enabling efficient inference of transformer models at unprecedented scale. In SC22: International Conference for High Performance Computing, Networking, Storage and Analysis. IEEE, 1–15	https://arxiv.org/html/2310.07240v6#bib.bib22	unresolved citation
+notes/papers/cachegen.md	https://indatalabs.com/blog/large-language-model-apps	https://arxiv.org/html/2310.07240v6#bib.bib23	citation
+notes/papers/cachegen.md	https://openreview.net/forum?id=9k27IITeAZ	https://arxiv.org/html/2310.07240v6#bib.bib24	citation
+notes/papers/cachegen.md	https://www.anthropic.com/index/100k-context-windows	https://arxiv.org/html/2310.07240v6#bib.bib25	citation
+notes/papers/cachegen.md	https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-source-leaderboard-for-llm	https://arxiv.org/html/2310.07240v6#bib.bib26	citation
+notes/papers/cachegen.md	https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	https://arxiv.org/html/2310.07240v6#bib.bib27	citation
+notes/papers/cachegen.md	https://github.com/Significant-Gravitas/Auto-GPT	https://arxiv.org/html/2310.07240v6#bib.bib28	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/860435.860505	https://arxiv.org/html/2310.07240v6#bib.bib29	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2310.07240v6#bib.bib30	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2309.12499	https://arxiv.org/html/2310.07240v6#bib.bib31	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2310.07240v6#bib.bib32	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2305.01625	https://arxiv.org/html/2310.07240v6#bib.bib33	citation
+notes/papers/cachegen.md	Site Reliability Engineering: How Google Runs Production Systems (1st ed.)	https://arxiv.org/html/2310.07240v6#bib.bib34	unresolved citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1911.11641	https://arxiv.org/html/2310.07240v6#bib.bib35	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2112.04426	https://arxiv.org/html/2310.07240v6#bib.bib36	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2112.04426	https://arxiv.org/html/2310.07240v6#bib.bib37	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2310.07240v6#bib.bib38	citation
+notes/papers/cachegen.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	https://arxiv.org/html/2310.07240v6#bib.bib39	citation
+notes/papers/cachegen.md	https://github.com/langchain-ai/langchain	https://arxiv.org/html/2310.07240v6#bib.bib40	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1704.00051	https://arxiv.org/html/2310.07240v6#bib.bib41	citation
+notes/papers/cachegen.md	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2303.01610	https://arxiv.org/html/2310.07240v6#bib.bib43	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1904.10509	https://arxiv.org/html/2310.07240v6#bib.bib44	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2310.07240v6#bib.bib45	citation
+notes/papers/cachegen.md	https://openreview.net/forum?id=HJePno0cYm	https://arxiv.org/html/2310.07240v6#bib.bib46	citation
+notes/papers/cachegen.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	https://arxiv.org/html/2310.07240v6#bib.bib47	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2310.07240v6#bib.bib48	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2208.07339	https://arxiv.org/html/2310.07240v6#bib.bib49	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1810.04805	https://arxiv.org/html/2310.07240v6#bib.bib50	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2307.02486	https://arxiv.org/html/2310.07240v6#bib.bib51	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2402.13753	https://arxiv.org/html/2310.07240v6#bib.bib52	citation
+notes/papers/cachegen.md	notes/papers/cachedattention.md	https://arxiv.org/html/2310.07240v6#bib.bib53	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2312.10997	https://arxiv.org/html/2310.07240v6#bib.bib54	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2310.07240v6#bib.bib55	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2307.06945	https://arxiv.org/html/2310.07240v6#bib.bib56	citation
+notes/papers/cachegen.md	https://openreview.net/forum?id=uREj4ZuGJE	https://arxiv.org/html/2310.07240v6#bib.bib57	citation
+notes/papers/cachegen.md	https://ggml.ai/	https://arxiv.org/html/2310.07240v6#bib.bib58	citation
+notes/papers/cachegen.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2310.07240v6#bib.bib59	citation
+notes/papers/cachegen.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2310.07240v6#bib.bib60	citation
+notes/papers/cachegen.md	https://proceedings.mlr.press/v162/hawthorne22a.html	https://arxiv.org/html/2310.07240v6#bib.bib61	citation
+notes/papers/cachegen.md	https://doi.org/10.4018/978-1-61692-831-5	https://arxiv.org/html/2310.07240v6#bib.bib62	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2310.07240v6#bib.bib63	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2404.06654	https://arxiv.org/html/2310.07240v6#bib.bib64	citation
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/index	https://arxiv.org/html/2310.07240v6#bib.bib65	citation
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/perplexity	https://arxiv.org/html/2310.07240v6#bib.bib66	citation
+notes/papers/cachegen.md	https://www.mturk.com/	https://arxiv.org/html/2310.07240v6#bib.bib67	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2007.01282	https://arxiv.org/html/2310.07240v6#bib.bib68	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2208.03299	https://arxiv.org/html/2310.07240v6#bib.bib69	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2311.14904	https://arxiv.org/html/2310.07240v6#bib.bib70	citation
+notes/papers/cachegen.md	https://www.usenix.org/conference/nsdi23/presentation/jain	https://arxiv.org/html/2310.07240v6#bib.bib71	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.05736	https://arxiv.org/html/2310.07240v6#bib.bib72	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.06839	https://arxiv.org/html/2310.07240v6#bib.bib73	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.06770	https://arxiv.org/html/2310.07240v6#bib.bib74	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2404.12457	https://arxiv.org/html/2310.07240v6#bib.bib75	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1705.03551	https://arxiv.org/html/2310.07240v6#bib.bib76	citation
+notes/papers/cachegen.md	https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	https://arxiv.org/html/2310.07240v6#bib.bib77	citation
+notes/papers/cachegen.md	https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference	https://arxiv.org/html/2310.07240v6#bib.bib78	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2310.07240v6#bib.bib79	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2004.04906	https://arxiv.org/html/2310.07240v6#bib.bib80	citation
+notes/papers/cachegen.md	https://www.usenix.org/conference/atc20/presentation/keahey	https://arxiv.org/html/2310.07240v6#bib.bib81	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1712.07040	https://arxiv.org/html/2310.07240v6#bib.bib82	citation
+notes/papers/cachegen.md	Efficient Memory Management for Large Language Model Serving with PagedAttention. In Proceedings of the ACM SIGOPS 29th Symposium on Operating Systems Principles	https://arxiv.org/html/2310.07240v6#bib.bib83	unresolved citation
+notes/papers/cachegen.md	https://github.com/langchain-ai/langchain	https://arxiv.org/html/2310.07240v6#bib.bib84	citation
+notes/papers/cachegen.md	https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db	https://arxiv.org/html/2310.07240v6#bib.bib85	citation
+notes/papers/cachegen.md	https://github.com/facebookresearch/xformers	https://arxiv.org/html/2310.07240v6#bib.bib86	citation
+notes/papers/cachegen.md	https://api.semanticscholar.org/CorpusID:254096365	https://arxiv.org/html/2310.07240v6#bib.bib87	citation
+notes/papers/cachegen.md	https://doi.org/10.1093/jcmc/zmy009	https://arxiv.org/html/2310.07240v6#bib.bib88	citation
+notes/papers/cachegen.md	Retrieval-augmented generation for knowledge-intensive nlp tasks	https://arxiv.org/html/2310.07240v6#bib.bib89	unresolved citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2005.11401	https://arxiv.org/html/2310.07240v6#bib.bib90	citation
+notes/papers/cachegen.md	https://lmsys.org/blog/2023-06-29-longchat	https://arxiv.org/html/2310.07240v6#bib.bib91	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2401.02669	https://arxiv.org/html/2310.07240v6#bib.bib92	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2106.04554	https://arxiv.org/html/2310.07240v6#bib.bib93	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2404.16283	https://arxiv.org/html/2310.07240v6#bib.bib94	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2307.03172	https://arxiv.org/html/2310.07240v6#bib.bib95	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2310.07240v6#bib.bib96	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2310.07240v6#bib.bib97	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2310.07240v6#bib.bib98	citation
+notes/papers/cachegen.md	https://github.com/ggerganov/llama.cpp/	https://arxiv.org/html/2310.07240v6#bib.bib99	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3626111.3628183	https://arxiv.org/html/2310.07240v6#bib.bib100	citation
+notes/papers/cachegen.md	https://github.com/imartinez/privateGPT	https://arxiv.org/html/2310.07240v6#bib.bib101	citation
+notes/papers/cachegen.md	Practical Full Resolution Learned Lossless Image Compression. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)	https://arxiv.org/html/2310.07240v6#bib.bib102	unresolved citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1609.07843	https://arxiv.org/html/2310.07240v6#bib.bib103	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2305.09781	https://arxiv.org/html/2310.07240v6#bib.bib104	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2304.08467	https://arxiv.org/html/2310.07240v6#bib.bib105	citation
+notes/papers/cachegen.md	https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	https://arxiv.org/html/2310.07240v6#bib.bib106	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1909.08041	https://arxiv.org/html/2310.07240v6#bib.bib107	citation
+notes/papers/cachegen.md	https://aisera.com/blog/large-language-models-in-financial-services-banking/	https://arxiv.org/html/2310.07240v6#bib.bib108	citation
+notes/papers/cachegen.md	https://openai.com/blog/gpt-4-api-general-availability	https://arxiv.org/html/2310.07240v6#bib.bib109	citation
+notes/papers/cachegen.md	https://doi.org/10.1137/090752286	https://arxiv.org/html/2310.07240v6#bib.bib110	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2310.07240v6#bib.bib111	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2311.18677	https://arxiv.org/html/2310.07240v6#bib.bib112	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2211.05102	https://arxiv.org/html/2310.07240v6#bib.bib113	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2302.00083	https://arxiv.org/html/2310.07240v6#bib.bib114	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3394486.3406703	https://arxiv.org/html/2310.07240v6#bib.bib115	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2312.04985	https://arxiv.org/html/2310.07240v6#bib.bib116	citation
+notes/papers/cachegen.md	Efficient content-based sparse attention with routing transformers	https://arxiv.org/html/2310.07240v6#bib.bib117	unresolved citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2306.13421	https://arxiv.org/html/2310.07240v6#bib.bib118	citation
+notes/papers/cachegen.md	https://datasciencedojo.com/blog/llm-for-lawyers/	https://arxiv.org/html/2310.07240v6#bib.bib119	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.09499	https://arxiv.org/html/2310.07240v6#bib.bib120	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2303.06865	https://arxiv.org/html/2310.07240v6#bib.bib121	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2312.17515	https://arxiv.org/html/2310.07240v6#bib.bib122	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1909.08053	https://arxiv.org/html/2310.07240v6#bib.bib123	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3582688	https://arxiv.org/html/2310.07240v6#bib.bib124	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2109.09115	https://arxiv.org/html/2310.07240v6#bib.bib125	citation
+notes/papers/cachegen.md	https://medium.com/jurdep/top-5-applications-of-large-language-models-llms-in-legal-practice-d29cde9c38ef	https://arxiv.org/html/2310.07240v6#bib.bib126	citation
+notes/papers/cachegen.md	https://doi.org/10.1109/TCSVT.2012.2221526	https://arxiv.org/html/2310.07240v6#bib.bib127	citation
+notes/papers/cachegen.md	https://github.com/zilliztech/GPTCache	https://arxiv.org/html/2310.07240v6#bib.bib128	citation
+notes/papers/cachegen.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	https://arxiv.org/html/2310.07240v6#bib.bib129	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2310.07240v6#bib.bib130	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2307.03170	https://arxiv.org/html/2310.07240v6#bib.bib131	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1706.03762	https://arxiv.org/html/2310.07240v6#bib.bib132	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3552326.3587451	https://arxiv.org/html/2310.07240v6#bib.bib133	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3552326.3567505	https://arxiv.org/html/2310.07240v6#bib.bib134	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2210.00185	https://arxiv.org/html/2310.07240v6#bib.bib135	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/214762.214771	https://arxiv.org/html/2310.07240v6#bib.bib136	citation
+notes/papers/cachegen.md	https://www.aclweb.org/anthology/2020.emnlp-demos.6	https://arxiv.org/html/2310.07240v6#bib.bib137	citation
+notes/papers/cachegen.md	https://www.aclweb.org/anthology/2020.emnlp-demos.6	https://arxiv.org/html/2310.07240v6#bib.bib138	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2404.09526	https://arxiv.org/html/2310.07240v6#bib.bib139	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2305.05920	https://arxiv.org/html/2310.07240v6#bib.bib140	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2312.00746	https://arxiv.org/html/2310.07240v6#bib.bib141	citation
+notes/papers/cachegen.md	https://openreview.net/forum?id=TrjbxzRcnf-	https://arxiv.org/html/2310.07240v6#bib.bib142	citation
+notes/papers/cachegen.md	Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning. PMLR, 38087–38099	https://arxiv.org/html/2310.07240v6#bib.bib143	unresolved citation
+notes/papers/cachegen.md	https://doi.org/10.18653/v1/2021.eacl-main.244	https://arxiv.org/html/2310.07240v6#bib.bib144	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2310.03025	https://arxiv.org/html/2310.07240v6#bib.bib145	citation
+notes/papers/cachegen.md	https://doi.org/10.18653/v1/n19-4013	https://arxiv.org/html/2310.07240v6#bib.bib146	citation
+notes/papers/cachegen.md	https://doi.org/10.1145/3488560.3498495	https://arxiv.org/html/2310.07240v6#bib.bib147	citation
+notes/papers/cachegen.md	notes/papers/cacheblend.md	https://arxiv.org/html/2310.07240v6#bib.bib148	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2308.14352	https://arxiv.org/html/2310.07240v6#bib.bib149	citation
+notes/papers/cachegen.md	Orca: A distributed serving system for Transformer-Based generative models. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 521–538	https://arxiv.org/html/2310.07240v6#bib.bib150	unresolved citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2007.14062	https://arxiv.org/html/2310.07240v6#bib.bib151	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1907.11065	https://arxiv.org/html/2310.07240v6#bib.bib152	citation
+notes/papers/cachegen.md	https://openreview.net/forum?id=ctPizehA9D	https://arxiv.org/html/2310.07240v6#bib.bib153	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2310.07240v6#bib.bib154	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/1606.05535	https://arxiv.org/html/2310.07240v6#bib.bib155	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2306.05685	https://arxiv.org/html/2310.07240v6#bib.bib156	citation
+notes/papers/cachegen.md	notes/papers/sglang.md	https://arxiv.org/html/2310.07240v6#bib.bib157	citation
+notes/papers/cachegen.md	https://arxiv.org/abs/2401.09670	https://arxiv.org/html/2310.07240v6#bib.bib158	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2402.01869	https://arxiv.org/html/2601.21473v1#bib.bib8	citation
+notes/papers/scalesim.md	notes/papers/sarathi-serve.md	https://arxiv.org/html/2601.21473v1#bib.bib49	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2411.00114	https://arxiv.org/html/2601.21473v1#bib.bib45	citation
+notes/papers/scalesim.md	Punica: multi-tenant lora serving	https://arxiv.org/html/2601.21473v1#bib.bib53	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2504.19413	https://arxiv.org/html/2601.21473v1#bib.bib23	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2601.21473v1#bib.bib54	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2412.05496	https://arxiv.org/html/2601.21473v1#bib.bib48	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2307.14984	https://arxiv.org/html/2601.21473v1#bib.bib18	citation
+notes/papers/scalesim.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2601.21473v1#bib.bib43	citation
+notes/papers/scalesim.md	Pie: a programmable serving system for emerging llm applications	https://arxiv.org/html/2601.21473v1#bib.bib30	unresolved citation
+notes/papers/scalesim.md	Waymax: an accelerated, data-driven simulator for large-scale autonomous driving research	https://arxiv.org/html/2601.21473v1#bib.bib32	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2307.12856	https://arxiv.org/html/2601.21473v1#bib.bib28	citation
+notes/papers/scalesim.md	HedraRAG: co-optimizing generation and retrieval for heterogeneous rag workflows	https://arxiv.org/html/2601.21473v1#bib.bib25	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2404.12457	https://arxiv.org/html/2601.21473v1#bib.bib4	citation
+notes/papers/scalesim.md	Smart-llm: smart multi-agent robot task planning using large language models	https://arxiv.org/html/2601.21473v1#bib.bib36	unresolved citation
+notes/papers/scalesim.md	notes/papers/pagedattention.md	https://arxiv.org/html/2601.21473v1#bib.bib1	citation
+notes/papers/scalesim.md	Fast inference from transformers via speculative decoding	https://arxiv.org/html/2601.21473v1#bib.bib10	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2310.10436	https://arxiv.org/html/2601.21473v1#bib.bib35	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2410.13909	https://arxiv.org/html/2601.21473v1#bib.bib39	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2503.03505	https://arxiv.org/html/2601.21473v1#bib.bib38	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2310.06500	https://arxiv.org/html/2601.21473v1#bib.bib13	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2405.19888	https://arxiv.org/html/2601.21473v1#bib.bib9	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2502.20969	https://arxiv.org/html/2601.21473v1#bib.bib26	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2310.07177	https://arxiv.org/html/2601.21473v1#bib.bib50	citation
+notes/papers/scalesim.md	notes/papers/cachegen.md	https://arxiv.org/html/2601.21473v1#bib.bib42	citation
+notes/papers/scalesim.md	Specinfer: accelerating large language model serving with tree-based speculative inference and verification	https://arxiv.org/html/2601.21473v1#bib.bib51	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2412.20505	https://arxiv.org/html/2601.21473v1#bib.bib34	citation
+notes/papers/scalesim.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2601.21473v1#bib.bib3	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2509.25140	https://arxiv.org/html/2601.21473v1#bib.bib22	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2310.08560	https://arxiv.org/html/2601.21473v1#bib.bib21	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2411.19379	https://arxiv.org/html/2601.21473v1#bib.bib41	citation
+notes/papers/scalesim.md	FastTree: optimizing attention kernel and runtime for tree-structured llm inference	https://arxiv.org/html/2601.21473v1#bib.bib29	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2507.07400	https://arxiv.org/html/2601.21473v1#bib.bib17	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2502.18439	https://arxiv.org/html/2601.21473v1#bib.bib37	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2304.03442	https://arxiv.org/html/2601.21473v1#bib.bib5	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2411.10109	https://arxiv.org/html/2601.21473v1#bib.bib11	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2502.08691	https://arxiv.org/html/2601.21473v1#bib.bib19	citation
+notes/papers/scalesim.md	Mooncake: trading more storage for less computation—a kvcache-centric architecture for serving llm chatbot	https://arxiv.org/html/2601.21473v1#bib.bib55	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2403.08251	https://arxiv.org/html/2601.21473v1#bib.bib12	citation
+notes/papers/scalesim.md	Slora: scalable serving of thousands of lora adapters	https://arxiv.org/html/2601.21473v1#bib.bib52	unresolved citation
+notes/papers/scalesim.md	Flexgen: high-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2601.21473v1#bib.bib47	unresolved citation
+notes/papers/scalesim.md	Reca: integrated acceleration for real-time and efficient cooperative embodied autonomous agents	https://arxiv.org/html/2601.21473v1#bib.bib15	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2305.16291	https://arxiv.org/html/2601.21473v1#bib.bib14	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2310.05418	https://arxiv.org/html/2601.21473v1#bib.bib44	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2411.03519	https://arxiv.org/html/2601.21473v1#bib.bib31	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2502.12110	https://arxiv.org/html/2601.21473v1#bib.bib24	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2501.01005	https://arxiv.org/html/2601.21473v1#bib.bib46	citation
+notes/papers/scalesim.md	Orca: a distributed serving system for transformer-based generative models	https://arxiv.org/html/2601.21473v1#bib.bib7	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2402.13717	https://arxiv.org/html/2601.21473v1#bib.bib20	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2505.03756	https://arxiv.org/html/2601.21473v1#bib.bib56	citation
+notes/papers/scalesim.md	Llm-aidsim: llm-enhanced agent-based influence diffusion simulation in social networks	https://arxiv.org/html/2601.21473v1#bib.bib40	unresolved citation
+notes/papers/scalesim.md	notes/papers/sglang.md	https://arxiv.org/html/2601.21473v1#bib.bib2	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2412.03594	https://arxiv.org/html/2601.21473v1#bib.bib16	citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2307.13854	https://arxiv.org/html/2601.21473v1#bib.bib6	citation
+notes/papers/scalesim.md	Behaviorgpt: smart agent simulation for autonomous driving with next-patch prediction	https://arxiv.org/html/2601.21473v1#bib.bib33	unresolved citation
+notes/papers/scalesim.md	https://arxiv.org/abs/2305.17144	https://arxiv.org/html/2601.21473v1#bib.bib27	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2308.16369	https://arxiv.org/html/2403.19708v3#bib.bib1	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2312.11514	https://arxiv.org/html/2403.19708v3#bib.bib2	citation
+notes/papers/cachedattention.md	Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale	https://arxiv.org/html/2403.19708v3#bib.bib3	unresolved citation
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/instance-types/p4/	https://arxiv.org/html/2403.19708v3#bib.bib4	citation
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/pricing/	https://arxiv.org/html/2403.19708v3#bib.bib5	citation
+notes/papers/cachedattention.md	Piqa: Reasoning about physical commonsense in natural language	https://arxiv.org/html/2403.19708v3#bib.bib6	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/1901.02860	https://arxiv.org/html/2403.19708v3#bib.bib7	citation
+notes/papers/cachedattention.md	An approximate analysis of the lru and fifo buffer replacement schemes	https://arxiv.org/html/2403.19708v3#bib.bib8	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2307.02628	https://arxiv.org/html/2403.19708v3#bib.bib9	citation
+notes/papers/cachedattention.md	Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale	https://arxiv.org/html/2403.19708v3#bib.bib10	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/1810.04805	https://arxiv.org/html/2403.19708v3#bib.bib11	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2403.19708v3#bib.bib12	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2212.04037	https://arxiv.org/html/2403.19708v3#bib.bib13	citation
+notes/papers/cachedattention.md	Frage: Frequency-agnostic word representation	https://arxiv.org/html/2403.19708v3#bib.bib14	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2308.16137	https://arxiv.org/html/2403.19708v3#bib.bib15	citation
+notes/papers/cachedattention.md	Transformer in transformer	https://arxiv.org/html/2403.19708v3#bib.bib16	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2403.19708v3#bib.bib17	citation
+notes/papers/cachedattention.md	https://github.com/InternLM/lmdeploy	https://arxiv.org/html/2403.19708v3#bib.bib18	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2403.19708v3#bib.bib19	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2401.04088	https://arxiv.org/html/2403.19708v3#bib.bib20	citation
+notes/papers/cachedattention.md	notes/papers/pagedattention.md	https://arxiv.org/html/2403.19708v3#bib.bib21	citation
+notes/papers/cachedattention.md	How long can context length of open-source llms truly promise?	https://arxiv.org/html/2403.19708v3#bib.bib22	unresolved citation
+notes/papers/cachedattention.md	Accelerating distributed moe training and inference with lina	https://arxiv.org/html/2403.19708v3#bib.bib23	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2403.19708v3#bib.bib24	citation
+notes/papers/cachedattention.md	Deja vu: Contextual sparsity for efficient llms at inference time	https://arxiv.org/html/2403.19708v3#bib.bib25	unresolved citation
+notes/papers/cachedattention.md	Building a large annotated corpus of english: The penn treebank	https://arxiv.org/html/2403.19708v3#bib.bib26	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2310.04564	https://arxiv.org/html/2403.19708v3#bib.bib27	citation
+notes/papers/cachedattention.md	https://github.com/NVIDIA/FasterTransformer	https://arxiv.org/html/2403.19708v3#bib.bib28	citation
+notes/papers/cachedattention.md	https://openai.com/blog/chatgpt	https://arxiv.org/html/2403.19708v3#bib.bib29	citation
+notes/papers/cachedattention.md	https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages	https://arxiv.org/html/2403.19708v3#bib.bib30	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2311.18677	https://arxiv.org/html/2403.19708v3#bib.bib31	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2306.01116	https://arxiv.org/html/2403.19708v3#bib.bib32	citation
+notes/papers/cachedattention.md	https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	https://arxiv.org/html/2403.19708v3#bib.bib33	citation
+notes/papers/cachedattention.md	Efficiently scaling transformer inference	https://arxiv.org/html/2403.19708v3#bib.bib34	unresolved citation
+notes/papers/cachedattention.md	Exploring the limits of transfer learning with a unified text-to-text transformer	https://arxiv.org/html/2403.19708v3#bib.bib35	unresolved citation
+notes/papers/cachedattention.md	Deepspeed-moe: Advancing mixture-of-experts inference and training to power next-generation ai scale	https://arxiv.org/html/2403.19708v3#bib.bib36	unresolved citation
+notes/papers/cachedattention.md	Zero-infinity: Breaking the gpu memory wall for extreme scale deep learning	https://arxiv.org/html/2403.19708v3#bib.bib37	unresolved citation
+notes/papers/cachedattention.md	https://sharegpt.com/	https://arxiv.org/html/2403.19708v3#bib.bib38	citation
+notes/papers/cachedattention.md	Flexgen: High-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2403.19708v3#bib.bib39	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2312.12456	https://arxiv.org/html/2403.19708v3#bib.bib40	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2308.04623	https://arxiv.org/html/2403.19708v3#bib.bib41	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2403.19708v3#bib.bib42	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2312.11805	https://arxiv.org/html/2403.19708v3#bib.bib43	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2403.19708v3#bib.bib44	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2403.19708v3#bib.bib45	citation
+notes/papers/cachedattention.md	Fast and exact analysis for lru caches	https://arxiv.org/html/2403.19708v3#bib.bib46	unresolved citation
+notes/papers/cachedattention.md	Attention is all you need	https://arxiv.org/html/2403.19708v3#bib.bib47	unresolved citation
+notes/papers/cachedattention.md	https://github.com/vllm-project/vllm/	https://arxiv.org/html/2403.19708v3#bib.bib48	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2309.10691	https://arxiv.org/html/2403.19708v3#bib.bib49	citation
+notes/papers/cachedattention.md	Tabi: An efficient multi-level inference system for large language models	https://arxiv.org/html/2403.19708v3#bib.bib50	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/1910.03771	https://arxiv.org/html/2403.19708v3#bib.bib51	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2305.05920	https://arxiv.org/html/2403.19708v3#bib.bib52	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2308.08155	https://arxiv.org/html/2403.19708v3#bib.bib53	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2403.19708v3#bib.bib54	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2010.11934	https://arxiv.org/html/2403.19708v3#bib.bib55	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2402.15220	https://arxiv.org/html/2403.19708v3#bib.bib56	citation
+notes/papers/cachedattention.md	Orca: A distributed serving system for transformer-based generative models	https://arxiv.org/html/2403.19708v3#bib.bib57	unresolved citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2312.05516	https://arxiv.org/html/2403.19708v3#bib.bib58	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2205.01068	https://arxiv.org/html/2403.19708v3#bib.bib59	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/1905.07129	https://arxiv.org/html/2403.19708v3#bib.bib60	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2403.19708v3#bib.bib61	citation
+notes/papers/cachedattention.md	https://arxiv.org/abs/2306.05685	https://arxiv.org/html/2403.19708v3#bib.bib62	citation
+notes/papers/cachedattention.md	notes/papers/sglang.md	https://arxiv.org/html/2403.19708v3#bib.bib63	citation
+notes/papers/sarathi-serve.md	https://aws.amazon.com/codewhisperer/	https://arxiv.org/html/2403.02310v3#bib.bib1	citation
+notes/papers/sarathi-serve.md	https://claude.ai	https://arxiv.org/html/2403.02310v3#bib.bib2	citation
+notes/papers/sarathi-serve.md	https://arxiv.org/	https://arxiv.org/html/2403.02310v3#bib.bib3	citation
+notes/papers/sarathi-serve.md	https://www.bing.com/chat	https://arxiv.org/html/2403.02310v3#bib.bib4	citation
+notes/papers/sarathi-serve.md	https://character.ai	https://arxiv.org/html/2403.02310v3#bib.bib5	citation
+notes/papers/sarathi-serve.md	https://chat.openai.com	https://arxiv.org/html/2403.02310v3#bib.bib6	unresolved citation
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/FasterTransformer	https://arxiv.org/html/2403.02310v3#bib.bib7	citation
+notes/papers/sarathi-serve.md	https://github.com/features/copilot	https://arxiv.org/html/2403.02310v3#bib.bib8	citation
+notes/papers/sarathi-serve.md	https://bard.google.com	https://arxiv.org/html/2403.02310v3#bib.bib9	citation
+notes/papers/sarathi-serve.md	https://workspace.google.com/solutions/ai/	https://arxiv.org/html/2403.02310v3#bib.bib10	citation
+notes/papers/sarathi-serve.md	https://komo.ai/	https://arxiv.org/html/2403.02310v3#bib.bib11	citation
+notes/papers/sarathi-serve.md	https://github.com/ModelTC/lightllm	https://arxiv.org/html/2403.02310v3#bib.bib12	citation
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	https://arxiv.org/html/2403.02310v3#bib.bib13	citation
+notes/papers/sarathi-serve.md	https://www.microsoft.com/en-us/microsoft-copilot	https://arxiv.org/html/2403.02310v3#bib.bib14	citation
+notes/papers/sarathi-serve.md	https://developer.nvidia.com/nccl	https://arxiv.org/html/2403.02310v3#bib.bib15	citation
+notes/papers/sarathi-serve.md	https://www.nvidia.com/en-us/data-center/dgx-platform/	https://arxiv.org/html/2403.02310v3#bib.bib16	citation
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html#dynamic-batcher	https://arxiv.org/html/2403.02310v3#bib.bib17	citation
+notes/papers/sarathi-serve.md	https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	https://arxiv.org/html/2403.02310v3#bib.bib18	citation
+notes/papers/sarathi-serve.md	https://www.perplexity.ai/	https://arxiv.org/html/2403.02310v3#bib.bib19	citation
+notes/papers/sarathi-serve.md	https://replit.com/site/ghostwriter	https://arxiv.org/html/2403.02310v3#bib.bib20	citation
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2403.02310v3#bib.bib21	citation
+notes/papers/sarathi-serve.md	https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	https://arxiv.org/html/2403.02310v3#bib.bib22	citation
+notes/papers/sarathi-serve.md	https://github.com/vllm-project/vllm	https://arxiv.org/html/2403.02310v3#bib.bib23	citation
+notes/papers/sarathi-serve.md	https://huggingface.co/01-ai/Yi-34B-200K	https://arxiv.org/html/2403.02310v3#bib.bib24	citation
+notes/papers/sarathi-serve.md	https://you.com/	https://arxiv.org/html/2403.02310v3#bib.bib25	citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2402.01869	https://arxiv.org/html/2403.02310v3#bib.bib26	citation
+notes/papers/sarathi-serve.md	Deep learning using rectified linear units (relu), 2019	https://arxiv.org/html/2403.02310v3#bib.bib27	unresolved citation
+notes/papers/sarathi-serve.md	Vidur: A large-scale simulation framework for llm inference	https://arxiv.org/html/2403.02310v3#bib.bib28	unresolved citation
+notes/papers/sarathi-serve.md	Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023	https://arxiv.org/html/2403.02310v3#bib.bib29	unresolved citation
+notes/papers/sarathi-serve.md	Gqa: Training generalized multi-query transformer models from multi-head checkpoints, 2023	https://arxiv.org/html/2403.02310v3#bib.bib30	unresolved citation
+notes/papers/sarathi-serve.md	The falcon series of open language models, 2023	https://arxiv.org/html/2403.02310v3#bib.bib31	unresolved citation
+notes/papers/sarathi-serve.md	Efficient large scale language modeling with mixtures of experts, 2022	https://arxiv.org/html/2403.02310v3#bib.bib32	unresolved citation
+notes/papers/sarathi-serve.md	Varuna: scalable, low-cost training of massive deep learning models	https://arxiv.org/html/2403.02310v3#bib.bib33	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2005.14165	https://arxiv.org/html/2403.02310v3#bib.bib34	citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2204.02311	https://arxiv.org/html/2403.02310v3#bib.bib35	citation
+notes/papers/sarathi-serve.md	A discourse-aware attention model for abstractive summarization of long documents	https://arxiv.org/html/2403.02310v3#bib.bib36	unresolved citation
+notes/papers/sarathi-serve.md	Clipper: A Low-Latency online prediction serving system	https://arxiv.org/html/2403.02310v3#bib.bib37	unresolved citation
+notes/papers/sarathi-serve.md	Flashattention-2: Faster attention with better parallelism and work partitioning, 2023	https://arxiv.org/html/2403.02310v3#bib.bib38	unresolved citation
+notes/papers/sarathi-serve.md	Flashattention: Fast and memory-efficient exact attention with io-awareness, 2022	https://arxiv.org/html/2403.02310v3#bib.bib39	unresolved citation
+notes/papers/sarathi-serve.md	Llm.int8(): 8-bit matrix multiplication for transformers at scale, 2022	https://arxiv.org/html/2403.02310v3#bib.bib40	unresolved citation
+notes/papers/sarathi-serve.md	Qlora: Efficient finetuning of quantized llms, 2023	https://arxiv.org/html/2403.02310v3#bib.bib41	unresolved citation
+notes/papers/sarathi-serve.md	Turbotransformers: an efficient GPU serving system for transformer models	https://arxiv.org/html/2403.02310v3#bib.bib42	unresolved citation
+notes/papers/sarathi-serve.md	Gptq: Accurate post-training quantization for generative pre-trained transformers, 2023	https://arxiv.org/html/2403.02310v3#bib.bib43	unresolved citation
+notes/papers/sarathi-serve.md	Low latency rnn inference with cellular batching	https://arxiv.org/html/2403.02310v3#bib.bib44	unresolved citation
+notes/papers/sarathi-serve.md	Serving DNNs like clockwork: Performance predictability from the bottom up	https://arxiv.org/html/2403.02310v3#bib.bib45	unresolved citation
+notes/papers/sarathi-serve.md	Gaussian error linear units (gelus), 2023	https://arxiv.org/html/2403.02310v3#bib.bib46	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2401.11181	https://arxiv.org/html/2403.02310v3#bib.bib47	citation
+notes/papers/sarathi-serve.md	Towards moe deployment: Mitigating inefficiencies in mixture-of-expert (moe) inference, 2023	https://arxiv.org/html/2403.02310v3#bib.bib48	unresolved citation
+notes/papers/sarathi-serve.md	Gpipe: Efficient training of giant neural networks using pipeline parallelism	https://arxiv.org/html/2403.02310v3#bib.bib49	unresolved citation
+notes/papers/sarathi-serve.md	Breaking the computation and communication abstraction barrier in distributed machine learning workloads	https://arxiv.org/html/2403.02310v3#bib.bib50	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2403.02310v3#bib.bib51	citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2403.02310v3#bib.bib52	citation
+notes/papers/sarathi-serve.md	notes/papers/pagedattention.md	https://arxiv.org/html/2403.02310v3#bib.bib53	citation
+notes/papers/sarathi-serve.md	Accelerating distributed MoE training and inference with lina	https://arxiv.org/html/2403.02310v3#bib.bib54	unresolved citation
+notes/papers/sarathi-serve.md	Pipedream: generalized pipeline parallelism for dnn training	https://arxiv.org/html/2403.02310v3#bib.bib55	unresolved citation
+notes/papers/sarathi-serve.md	Tensorflow-serving: Flexible, high-performance ml serving, 2017	https://arxiv.org/html/2403.02310v3#bib.bib56	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2403.02310v3#bib.bib57	citation
+notes/papers/sarathi-serve.md	Splitwise: Efficient generative llm inference using phase splitting, 2023	https://arxiv.org/html/2403.02310v3#bib.bib58	unresolved citation
+notes/papers/sarathi-serve.md	Efficiently scaling transformer inference, 2022	https://arxiv.org/html/2403.02310v3#bib.bib59	unresolved citation
+notes/papers/sarathi-serve.md	Self-attention does not need o⁡(n2) memory, 2022	https://arxiv.org/html/2403.02310v3#bib.bib60	unresolved citation
+notes/papers/sarathi-serve.md	Fast transformer decoding: One write-head is all you need, 2019	https://arxiv.org/html/2403.02310v3#bib.bib61	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/2401.00588	https://arxiv.org/html/2403.02310v3#bib.bib62	citation
+notes/papers/sarathi-serve.md	Flexgen: High-throughput generative inference of large language models with a single gpu, 2023	https://arxiv.org/html/2403.02310v3#bib.bib63	unresolved citation
+notes/papers/sarathi-serve.md	https://arxiv.org/abs/1909.08053	https://arxiv.org/html/2403.02310v3#bib.bib64	citation
+notes/papers/sarathi-serve.md	Retentive network: A successor to transformer for large language models, 2023	https://arxiv.org/html/2403.02310v3#bib.bib65	unresolved citation
+notes/papers/sarathi-serve.md	Llama 2: Open foundation and fine-tuned chat models, 2023	https://arxiv.org/html/2403.02310v3#bib.bib66	unresolved citation
+notes/papers/sarathi-serve.md	Attention is all you need	https://arxiv.org/html/2403.02310v3#bib.bib67	unresolved citation
+notes/papers/sarathi-serve.md	Openchat: Advancing open-source language models with mixed-quality data, 2023	https://arxiv.org/html/2403.02310v3#bib.bib68	unresolved citation
+notes/papers/sarathi-serve.md	Overlap communication with dependent computation via decomposition in large deep learning models	https://arxiv.org/html/2403.02310v3#bib.bib69	unresolved citation
+notes/papers/sarathi-serve.md	LightSeq: A high performance inference library for transformers	https://arxiv.org/html/2403.02310v3#bib.bib70	unresolved citation
+notes/papers/sarathi-serve.md	Emergent abilities of large language models	https://arxiv.org/html/2403.02310v3#bib.bib71	unresolved citation
+notes/papers/sarathi-serve.md	Fast distributed inference serving for large language models, 2023	https://arxiv.org/html/2403.02310v3#bib.bib72	unresolved citation
+notes/papers/sarathi-serve.md	Smoothquant: Accurate and efficient post-training quantization for large language models, 2023	https://arxiv.org/html/2403.02310v3#bib.bib73	unresolved citation
+notes/papers/sarathi-serve.md	Accelerating self-attentions for llm serving with flashinfer, February 2024	https://arxiv.org/html/2403.02310v3#bib.bib74	unresolved citation
+notes/papers/sarathi-serve.md	Orca: A distributed serving system for Transformer-Based generative models	https://arxiv.org/html/2403.02310v3#bib.bib75	unresolved citation
+notes/papers/sarathi-serve.md	Lmsys-chat-1m: A large-scale real-world llm conversation dataset, 2023	https://arxiv.org/html/2403.02310v3#bib.bib76	unresolved citation
+notes/papers/sarathi-serve.md	Distserve: Disaggregating prefill and decoding for goodput-optimized large language model serving, 2024	https://arxiv.org/html/2403.02310v3#bib.bib77	unresolved citation
+notes/papers/mooncake.md	https://openai.com/blog/chatgpt	https://arxiv.org/html/2407.00079v5#bib.bib20	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2407.00079v5#bib.bib27	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2407.00079v5#bib.bib26	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2310.08560	https://arxiv.org/html/2407.00079v5#bib.bib28	citation
+notes/papers/mooncake.md	https://kimi.moonshot.cn	https://arxiv.org/html/2407.00079v5#bib.bib29	citation
+notes/papers/mooncake.md	https://resources.nvidia.com/en-us-tensor-core	https://arxiv.org/html/2407.00079v5#bib.bib58	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2311.18677	https://arxiv.org/html/2407.00079v5#bib.bib14	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2401.09670	https://arxiv.org/html/2407.00079v5#bib.bib15	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2401.11181	https://arxiv.org/html/2407.00079v5#bib.bib16	citation
+notes/papers/mooncake.md	Language models are unsupervised multitask learners	https://arxiv.org/html/2407.00079v5#bib.bib21	unresolved citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2407.00079v5#bib.bib22	citation
+notes/papers/mooncake.md	Orca: a distributed serving system for transformer-based generative models	https://arxiv.org/html/2407.00079v5#bib.bib9	unresolved citation
+notes/papers/mooncake.md	notes/papers/pagedattention.md	https://arxiv.org/html/2407.00079v5#bib.bib10	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2404.09526	https://arxiv.org/html/2407.00079v5#bib.bib23	citation
+notes/papers/mooncake.md	notes/papers/sarathi-serve.md	https://arxiv.org/html/2407.00079v5#bib.bib12	citation
+notes/papers/mooncake.md	https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://arxiv.org/html/2407.00079v5#bib.bib59	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2309.14509	https://arxiv.org/html/2407.00079v5#bib.bib61	citation
+notes/papers/mooncake.md	Ring attention with blockwise transformers for near-infinite context	https://arxiv.org/html/2407.00079v5#bib.bib62	unresolved citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2311.09431	https://arxiv.org/html/2407.00079v5#bib.bib63	citation
+notes/papers/mooncake.md	LightSeq:: sequence level parallelism for distributed training of long context transformers	https://arxiv.org/html/2407.00079v5#bib.bib64	unresolved citation
+notes/papers/mooncake.md	Reducing activation recomputation in large transformer models	https://arxiv.org/html/2407.00079v5#bib.bib65	unresolved citation
+notes/papers/mooncake.md	Sequence parallelism: long sequence training from system perspective	https://arxiv.org/html/2407.00079v5#bib.bib66	unresolved citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.07719	https://arxiv.org/html/2407.00079v5#bib.bib69	citation
+notes/papers/mooncake.md	Terapipe: token-level pipeline parallelism for training large-scale language models	https://arxiv.org/html/2407.00079v5#bib.bib67	unresolved citation
+notes/papers/mooncake.md	https://platform.openai.com/docs/guides/batch	https://arxiv.org/html/2407.00079v5#bib.bib68	citation
+notes/papers/mooncake.md	A discourse-aware attention model for abstractive summarization of long documents	https://arxiv.org/html/2407.00079v5#bib.bib24	unresolved citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2307.11088	https://arxiv.org/html/2407.00079v5#bib.bib25	citation
+notes/papers/mooncake.md	https://github.com/NVIDIA/FasterTransformer	https://arxiv.org/html/2407.00079v5#bib.bib1	citation
+notes/papers/mooncake.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2407.00079v5#bib.bib2	citation
+notes/papers/mooncake.md	Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale	https://arxiv.org/html/2407.00079v5#bib.bib8	unresolved citation
+notes/papers/mooncake.md	Flexgen: high-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2407.00079v5#bib.bib11	unresolved citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2305.05920	https://arxiv.org/html/2407.00079v5#bib.bib13	citation
+notes/papers/mooncake.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2407.00079v5#bib.bib17	citation
+notes/papers/mooncake.md	notes/papers/sglang.md	https://arxiv.org/html/2407.00079v5#bib.bib18	citation
+notes/papers/mooncake.md	notes/papers/cachedattention.md	https://arxiv.org/html/2407.00079v5#bib.bib19	citation
+notes/papers/mooncake.md	https://escholarship.org/uc/item/1bm0k1w0	https://arxiv.org/html/2407.00079v5#bib.bib60	citation
+notes/papers/mooncake.md	https://doi.org/10.1145/3400302.3415640	https://arxiv.org/html/2407.00079v5#bib.bib3	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.23919/DATE51398.2021.9474146	https://arxiv.org/html/2407.00079v5#bib.bib4	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3299509	https://arxiv.org/html/2407.00079v5#bib.bib5	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3282046	https://arxiv.org/html/2407.00079v5#bib.bib6	citation
+notes/papers/mooncake.md	https://doi.org/10.1145/3639038	https://arxiv.org/html/2407.00079v5#bib.bib7	citation
+notes/papers/mooncake.md	https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016	https://arxiv.org/html/2407.00079v5#bib.bib31	citation
+notes/papers/mooncake.md	https://doi.org/10.1145/2541228.2541231	https://arxiv.org/html/2407.00079v5#bib.bib37	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/MDAT.2015.2463282	https://arxiv.org/html/2407.00079v5#bib.bib38	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/ISCA.2016.41	https://arxiv.org/html/2407.00079v5#bib.bib39	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.01814	https://arxiv.org/html/2407.00079v5#bib.bib40	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.04434	https://arxiv.org/html/2407.00079v5#bib.bib57	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2406.07056	https://arxiv.org/html/2407.00079v5#bib.bib54	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2406.02069	https://arxiv.org/html/2407.00079v5#bib.bib53	citation
+notes/papers/mooncake.md	https://dx.doi.org/10.13140/RG.2.2.28167.37282	https://arxiv.org/html/2407.00079v5#bib.bib52	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.14256	https://arxiv.org/html/2407.00079v5#bib.bib51	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2403.01241	https://arxiv.org/html/2407.00079v5#bib.bib47	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.14366	https://arxiv.org/html/2407.00079v5#bib.bib45	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2406.12335	https://arxiv.org/html/2407.00079v5#bib.bib41	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2406.11430	https://arxiv.org/html/2407.00079v5#bib.bib56	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.12528	https://arxiv.org/html/2407.00079v5#bib.bib50	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.12532	https://arxiv.org/html/2407.00079v5#bib.bib49	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2403.09054	https://arxiv.org/html/2407.00079v5#bib.bib44	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2404.14469	https://arxiv.org/html/2407.00079v5#bib.bib43	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2407.00079v5#bib.bib42	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2406.09297	https://arxiv.org/html/2407.00079v5#bib.bib55	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.10637	https://arxiv.org/html/2407.00079v5#bib.bib46	citation
+notes/papers/mooncake.md	https://research.character.ai/optimizing-inference/	https://arxiv.org/html/2407.00079v5#bib.bib30	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.05254	https://arxiv.org/html/2407.00079v5#bib.bib48	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2312.00752	https://arxiv.org/html/2407.00079v5#bib.bib36	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2305.13048	https://arxiv.org/html/2407.00079v5#bib.bib35	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2405.21060	https://arxiv.org/html/2407.00079v5#bib.bib34	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2403.19887	https://arxiv.org/html/2407.00079v5#bib.bib33	citation
+notes/papers/mooncake.md	https://arxiv.org/abs/2404.07839	https://arxiv.org/html/2407.00079v5#bib.bib32	citation

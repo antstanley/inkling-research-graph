@@ -1,0 +1,89 @@
+"""Rebuild the bibliography edge list, visual overview and OKF bundle index."""
+import csv
+import json
+import re
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+papers = ROOT / "notes/papers"
+graph = ROOT / "graph"
+notes = {}
+for path in sorted((ROOT / 'notes').rglob('*.md')):
+    source = path.read_text()
+    title = re.search(r'^title: (.+)$', source, re.M)
+    if title and path.stem != 'frontier':
+        notes[str(path.relative_to(ROOT))] = title[1].strip('"')
+
+edges = []
+def add(source, target, evidence, label):
+    edges.append((source, target, evidence, label))
+
+article = 'notes/article/inkling-ikv.md'
+engine = 'notes/github/erisinky.md'
+for target in [engine, 'notes/papers/kvcomm.md', 'notes/papers/tokendance.md']:
+    add(article, target, 'https://eriskii.net/research/inkling-ikv', 'links to')
+
+repo = 'https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md'
+companion = 'notes/github/inkling-ikv.md'
+for target in [article, companion]:
+    add(engine, target, repo, 'links to')
+# Keep project membership distinct from an explicit bibliography citation.
+for base, children in [(engine, ['technical-report']), (companion, ['harness-design', 'research-notes', 'benchmark-matrix'])]:
+    for child in children:
+        target = f'notes/github/{child}.md'
+        evidence = re.search(r'^resource: (.+)$', (ROOT/target).read_text(), re.M)[1]
+        add(base, target, evidence, 'contains document')
+for name in ['research-notes','harness-design','benchmark-matrix']:
+    path = ROOT/'notes/github'/f'{name}.md'
+    contents = path.read_text()
+    evidence = re.search(r'^resource: (.+)$', contents, re.M)[1]
+    for line in contents.splitlines():
+        if 'unverified' in line: continue
+        for title,target in re.findall(r'\[([^\]]+)\]\(([^)]+)\)',line):
+            if target == evidence: continue
+            if not target.startswith('https://'):
+                target = str((path.parent/target).resolve().relative_to(ROOT))
+            add(str(path.relative_to(ROOT)),target,evidence,'named reference')
+for line in (papers/'frontier.md').read_text().splitlines():
+    if line.startswith('## '):
+        parent = 'notes/papers/' + line[3:].strip() + '.md'
+    if line.startswith('- [') and ') — ' in line:
+        locator, item = line.split(') — ', 1)
+        evidence = locator.split('](')[-1]
+        link = re.fullmatch(r'\[(.+)\]\((.+)\)', item)
+        target = link[2] if link else item
+        if target.endswith('.md') and not target.startswith('http'):
+            target = str((papers/target).resolve().relative_to(ROOT))
+        add(parent, target, evidence, 'citation' if link else 'unresolved citation')
+
+with (graph/'citations.tsv').open('w') as out:
+    writer = csv.writer(out, delimiter='\t', lineterminator='\n')
+    writer.writerow(['citing_note','target','source_locator','relation'])
+    writer.writerows(edges)
+
+dot = ['digraph references {','rankdir=LR; bgcolor="white"; pad=0.3;',
+       'node [shape=box style="rounded,filled" fillcolor="#e8f3f0" fontname="Helvetica"];',
+       'edge [color="#778995" arrowsize=0.7];']
+pairs = sorted({(a,b) for a,b,_,_ in edges if a in notes and b in notes})
+for key in sorted({n for pair in pairs for n in pair}):
+    short = Path(key).stem
+    label = {'kvcomm':'KVComm', 'tokendance':'TokenDance'}.get(short,short)
+    if key == article: label = 'Cartridges & sparse paging'
+    dot.append(f'{json.dumps(key)} [label={json.dumps(label)}];')
+for a,b in pairs:
+    dot.append(f'{json.dumps(a)} -> {json.dumps(b)};')
+dot.append('}')
+subprocess.run(['dot','-Tsvg','-o',str(graph/'overview.svg')],input='\n'.join(dot),text=True,check=True)
+index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
+         'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
+         '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
+         'Arrows connect sources to referenced works or documents they contain. The diagram shows recorded relationships with summaries at both ends. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
+for folder, heading in [('article','Research article'),('github','Repository documents'),('papers','Research papers'), ('expanded','Further reading'), ('web','Web documents')]:
+    if not any(path.startswith('notes/'+folder+'/') for path in notes): continue
+    index += ['## '+heading,'']
+    for path,title in notes.items():
+        if path.startswith('notes/'+folder+'/'):
+            index.append(f'- [{title}]({path})')
+    index.append('')
+(ROOT/'index.md').write_text('\n'.join(index))
