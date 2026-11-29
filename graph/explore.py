@@ -6,11 +6,16 @@ import json
 from pathlib import Path
 import re
 import sqlite3
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
 db = sqlite3.connect(':memory:')
-db.deserialize(gzip.decompress((ROOT/'crawl/citations-snapshot.sqlite.gz').read_bytes()))
+snapshot = ROOT/'crawl/citations-snapshot.sqlite.zst'
+if snapshot.is_file():
+    db.deserialize(subprocess.check_output(['zstd', '-qdc', str(snapshot)]))
+else:
+    db.deserialize(gzip.decompress((ROOT/'crawl/citations-snapshot.sqlite.gz').read_bytes()))
 notes = {}
 for note in (ROOT/'notes').rglob('*.md'):
     text = note.read_text()
@@ -35,7 +40,10 @@ def node(key):
         nodes.append([key,titles.get(key,key)])
     return ids[key]
 
-for source,target in db.execute('SELECT DISTINCT citing,cited FROM citations'):
+for source,target in db.execute('''SELECT DISTINCT coalesce(a.canonical_id,a.id), coalesce(b.canonical_id,b.id)
+    FROM citations c JOIN sources s ON s.id=c.source_id
+    JOIN works a ON a.id=c.citing JOIN works b ON b.id=c.cited
+    WHERE s.url LIKE 'https://api.openalex.org/%' '''):
     edges.add((node(source),node(target),1))
 with (PAGE/'citations.tsv').open() as file:
     for row in csv.DictReader(file,delimiter='\t'):

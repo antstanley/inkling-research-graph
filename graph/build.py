@@ -97,6 +97,13 @@ if web.exists():
             source = resources.get(resource_key(row['source']), row['source'])
             add(source, row['target'], row['source'], row['relation'])
 
+extracted = ROOT/'webcrawl/extracted/links.tsv'
+if extracted.exists():
+    with extracted.open() as data:
+        for row in csv.DictReader(data, delimiter='\t'):
+            source = resources.get(resource_key(row['source']), row['source'])
+            add(source, row['target'], row['source'], 'document hyperlink')
+
 with (graph/'citations.tsv').open('w') as out:
     writer = csv.writer(out, delimiter='\t', lineterminator='\n')
     writer.writerow(['citing_note','target','source_locator','relation'])
@@ -105,14 +112,22 @@ with (graph/'citations.tsv').open('w') as out:
 dot = ['digraph references {','rankdir=LR; bgcolor="white"; pad=0.3;',
        'node [shape=box style="rounded,filled" fillcolor="#e8f3f0" fontname="Helvetica"];',
        'edge [color="#778995" arrowsize=0.7];']
-pairs = sorted({(a,b) for a,b,_,_ in edges if a in notes and b in notes})
+# Keep the landing-page map readable as the complete graph grows.
+focus = {article, engine}
+for a,b,_,_ in edges:
+    if a in (article,engine,companion) and b in notes:
+        focus.add(b)
+pairs = sorted({(a,b) for a,b,_,_ in edges if a in focus and b in focus})
 for key in sorted({n for pair in pairs for n in pair}):
     short = Path(key).stem
-    label = {'kvcomm':'KVComm', 'tokendance':'TokenDance'}.get(short,short)
+    label = {'kvcomm':'KVComm', 'tokendance':'TokenDance', 'cacheblend':'CacheBlend',
+             'epic':'EPIC', 'research-notes':'Prior-art notes', 'benchmark-matrix':'Benchmark matrix',
+             'technical-report':'Engine report','harness-design':'Harness design'}.get(short,short)
     if key == article: label = 'Cartridges & sparse paging'
     if re.fullmatch(r'W\d+', short):
         label = notes[key].split(':')[0][:55]
-    dot.append(f'{json.dumps(key)} [label={json.dumps(label)}];')
+    color = '#c0decf' if key in {article,engine} else ('#e9e3d6' if '/github/' in key else '#edf1f6')
+    dot.append(f'{json.dumps(key)} [label={json.dumps(label)} fillcolor="{color}"];')
 for a,b in pairs:
     dot.append(f'{json.dumps(a)} -> {json.dumps(b)};')
 dot.append('}')
@@ -120,7 +135,7 @@ subprocess.run(['dot','-Tsvg','-o',str(graph/'overview.svg')],input='\n'.join(do
 index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
          'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
          '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
-         'Arrows connect sources to referenced works or documents they contain. The diagram shows recorded relationships with summaries at both ends. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
+         'Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
 for folder, heading in [('article','Research article'),('github','Repository documents'),('papers','Serving and cache reuse'), ('quantization','Cache quantization'), ('expanded','Further reading'), ('web','Web documents')]:
     if not any(path.startswith('notes/'+folder+'/') for path in notes): continue
     index += ['## '+heading,'']

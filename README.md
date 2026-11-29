@@ -21,4 +21,4 @@ The [offline graph explorer](graph/explorer.html) lets you search for a document
 - [Crossref title matches](graph/title-matches.tsv) suggest identifiers for citations printed without a URL. They match titles after normalizing punctuation and case. Author lists and publication versions still require verification.
 - The [academic queue](crawl/README.md) supplements the authors' bibliographies with OpenAlex metadata. The [web queue](webcrawl/queue.tsv) tracks other document URLs and their review status.
 
-The two starting documents have depth 0. The requested traversal limit is 32. Discovery and reading are in progress. A record in a queue can precede a full-text read and an individual summary.
+The two starting documents have depth 0. The requested traversal limit is 32. Discovery and reading are in progress. A record in a queue can precede source review and an individual summary. Worker-generated notes record the scope of the read and link each finding to a paragraph or PDF page.
