@@ -15,6 +15,7 @@ import subprocess
 import tempfile
 import time
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from uuid import uuid4
 
@@ -26,7 +27,15 @@ RESOURCE = re.compile(
 )
 MAX_HTML = 8_000_000
 MAX_TEXT = 45_000
+MAX_PDF = 40_000_000
 TIMEOUT = 100
+PARTIAL_SCOPE = "Selected passages from the source"
+PUBLISHER_HOSTS = {
+    "arxiv.org", "aclanthology.org", "www.aclweb.org", "openaccess.thecvf.com", "proceedings.mlr.press",
+    "www.usenix.org", "proceedings.neurips.cc", "papers.nips.cc", "www.vldb.org",
+    "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
+    "drops.dagstuhl.de", "proceedings.iclr.cc", "www.proceedings.com",
+}
 SCHEMA = {
     "type": "object",
     "additionalProperties": False,
@@ -121,6 +130,23 @@ class SameOrigin(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def pdf_url(value):
+    if not isinstance(value, str):
+        return None
+    parsed = urlsplit(value)
+    if (parsed.scheme == "https" and parsed.netloc in PUBLISHER_HOSTS
+            and not parsed.fragment and not re.search(r"[\s<>]", value)):
+        return value
+    return None
+
+
+class PublisherRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if pdf_url(newurl) is None:
+            raise ValueError("Publisher redirected outside allowed primary-source hosts")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def open_db(path):
     db = sqlite3.connect(path, timeout=30)
     db.row_factory = sqlite3.Row
@@ -142,17 +168,18 @@ def prepare(db):
     """)
 
 
-def claim(db, max_depth, work_ids):
+def claim(db, max_depth, work_ids, published):
     db.execute("BEGIN IMMEDIATE")
     try:
         now = time.time()
         eligible = "" if not work_ids else f" AND w.id IN ({','.join('?' for _ in work_ids)})"
+        if not published:
+            eligible += " AND lower(json_extract(w.metadata,'$.doi')) LIKE 'https://doi.org/10.48550/arxiv.%'"
         row = db.execute("""
             SELECT w.id, w.metadata FROM works w
             LEFT JOIN summary_jobs j ON j.work_id=w.id
             WHERE w.state='fetched' AND w.depth<=?
               AND w.reading_state='unread'
-              AND lower(json_extract(w.metadata,'$.doi')) LIKE 'https://doi.org/10.48550/arxiv.%'
               AND (j.status IS NULL OR (j.status='retry' AND j.retry_at<=?)
                    OR (j.status='running' AND j.lease_until<=?))
             """ + eligible + " ORDER BY w.depth, w.id LIMIT 1", (max_depth, now, now, *work_ids)).fetchone()
@@ -189,7 +216,7 @@ def register_existing_notes(db, notes):
         """, ((path, doi, time.time()) for doi, path in known.items()))
 
 
-def source(meta, source_directory, fetch):
+def html_source(meta, source_directory, fetch):
     match = ARXIV.fullmatch(meta.get("doi", ""))
     if not match:
         raise ValueError("Unsupported arXiv DOI")
@@ -246,6 +273,86 @@ def source(meta, source_directory, fetch):
         source_directory.mkdir(parents=True, exist_ok=True)
         atomic_write(cached, raw)
     return url, title, raw, parsed.paragraphs
+
+
+def candidate_pdf_url(work_id, meta, manual_locations):
+    if work_id in manual_locations:
+        return pdf_url(manual_locations[work_id])
+    match = ARXIV.fullmatch(meta.get("doi") or "")
+    if match:
+        return "https://arxiv.org/pdf/" + match[1]
+    for entry in (meta.get("best_oa_location"), meta.get("primary_location")):
+        if not entry or not entry.get("is_oa"):
+            continue
+        approved = pdf_url(entry.get("pdf_url"))
+        if approved:
+            return approved
+    return None
+
+
+def pdf_source(work_id, meta, source_directory, fetch, manual_locations):
+    url = candidate_pdf_url(work_id, meta, manual_locations)
+    if not url:
+        raise ValueError("No primary OA PDF URL in the work or local manifest")
+    cached = source_directory / f"{work_id}.pdf"
+    from_cache = cached.is_file()
+    if from_cache:
+        with cached.open("rb") as file:
+            raw = file.read(MAX_PDF + 1)
+    elif fetch:
+        request = Request(url, headers={"User-Agent": "academic-evidence-worker/1.0"})
+        with build_opener(PublisherRedirect()).open(request, timeout=20) as response:
+            raw = response.read(MAX_PDF + 1)
+            url = response.geturl()
+    else:
+        raise FileNotFoundError("Primary PDF is missing from the source cache")
+    if len(raw) > MAX_PDF or not raw.startswith(b"%PDF-"):
+        raise ValueError("Primary PDF exceeds size limit or is invalid")
+    with tempfile.TemporaryDirectory(prefix="arxiv-pdf-") as directory:
+        path = Path(directory) / "source.pdf"
+        path.write_bytes(raw)
+        command = ["pdftotext", "-f", "1", "-l", "60", str(path), "-"]
+        extracted = subprocess.run(command, capture_output=True, timeout=25, check=False)
+    if extracted.returncode or len(extracted.stdout) > 1_500_000:
+        raise ValueError("Primary PDF text extraction failed or exceeded its size limit")
+    pages = extracted.stdout.decode("utf-8", errors="replace").split("\f")
+    first_lines = "\n".join(pages[0].splitlines()[:45])
+    arxiv_pdf = re.fullmatch(r"https://arxiv\.org/pdf/(\d{4}\.\d{4,5})(v\d+)?", url)
+    if arxiv_pdf is not None:
+        version = re.search(r"arXiv:\s*" + re.escape(arxiv_pdf[1]) + r"(v\d+)\b", pages[0])
+        if version and arxiv_pdf[2] not in (None, version[1]):
+            raise ValueError("Primary PDF revision does not match its arXiv URL")
+        if version:
+            url = f"https://arxiv.org/pdf/{arxiv_pdf[1]}{version[1]}"
+
+    def normalize(value):
+        return re.sub(r"[^a-z0-9]+", "", value.lower())
+
+    title = " ".join(meta["title"].split())
+    expected = normalize(title)
+    if not expected or expected not in normalize(first_lines):
+        raise ValueError("Primary PDF first page does not match the citation index title")
+    paragraphs = [
+        (f"page={number}", compact)
+        for number, text in enumerate(pages, 1)
+        for body in text.splitlines()
+        if len(compact := " ".join(body.split())) > 65
+    ]
+    if sum(len(body) for _, body in paragraphs) < 1000:
+        raise ValueError("Primary PDF does not contain readable full text")
+    if not from_cache:
+        source_directory.mkdir(parents=True, exist_ok=True)
+        atomic_write(cached, raw)
+    return url, title, raw, paragraphs
+
+
+def source(work_id, meta, directory, fetch, manual_locations):
+    if work_id in manual_locations or not ARXIV.fullmatch(meta.get("doi") or ""):
+        return pdf_source(work_id, meta, directory, fetch, manual_locations)
+    try:
+        return html_source(meta, directory, fetch)
+    except (FileNotFoundError, HTTPError, URLError):
+        return pdf_source(work_id, meta, directory, fetch, manual_locations)
 
 
 def select_paragraphs(paragraphs):
@@ -315,7 +422,7 @@ def parse_events(stdout):
     return json.loads(messages[0])["findings"]
 
 
-def markdown(title, url, digest, findings, paragraphs):
+def markdown(title, url, digest, findings, paragraphs, scope):
     if not isinstance(findings, list) or not 2 <= len(findings) <= 4:
         raise ValueError("Summary must have two to four findings")
     output = []
@@ -341,6 +448,7 @@ title: {json.dumps(title, ensure_ascii=False)}
 description: Source-grounded findings from the cited paper.
 resource: {url}
 tags: [academic, literature-review]
+review_scope: {scope}
 source_sha256: {digest}
 sources:
 """
@@ -409,7 +517,7 @@ def failure_reason(error):
 
 def process_one(args):
     with closing(open_db(args.database)) as db:
-        job = claim(db, args.depth, args.id)
+        job = claim(db, args.depth, args.id, args.published)
         if job is None:
             return None
         work_id, metadata, token = job
@@ -419,7 +527,8 @@ def process_one(args):
         note = None
         error = None
         try:
-            url, title, raw, paragraphs = source(metadata, args.sources, args.fetch)
+            url, title, raw, paragraphs = source(work_id, metadata, args.sources,
+                                                 args.fetch, args.locations)
             evidence = select_paragraphs(paragraphs)
             if args.stage:
                 directory = Path(tempfile.mkdtemp(prefix=f"arxiv-summary-{work_id}-"))
@@ -431,7 +540,8 @@ def process_one(args):
                 command = shlex.join(sol_command(directory))
                 return work_id, f"{command} < {directory / 'source.json'} > {directory / 'output.jsonl'}"
             findings = summarize(evidence)
-            note = markdown(title, url, sha256(raw).hexdigest(), findings, evidence)
+            scope = PARTIAL_SCOPE if evidence != paragraphs else "All extracted prose from this source"
+            note = markdown(title, url, sha256(raw).hexdigest(), findings, evidence, scope)
         except (FileNotFoundError, HTTPError, URLError, ValueError, KeyError, TypeError,
                 RuntimeError, subprocess.TimeoutExpired) as failure:
             error = failure_reason(failure)
@@ -446,6 +556,9 @@ def main():
     parser.add_argument("--sources", type=Path, default=Path("workers/sources"))
     parser.add_argument("--id", action="append", default=[], help="Limit to a canonical OpenAlex work ID")
     parser.add_argument("--fetch", action="store_true", help="Fetch missing HTML from arxiv.org")
+    parser.add_argument("--published", action="store_true", help="Also claim non-arXiv publications")
+    parser.add_argument("--pdf-locations", type=Path, metavar="JSON",
+                        help="Verified primary PDF HTTPS URLs keyed by OpenAlex work IDs")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--stage", action="store_true", help="Stage claims for an external Sol runner")
     modes.add_argument("--collect", type=Path, metavar="JOB_DIRECTORY",
@@ -460,6 +573,14 @@ def main():
         parser.error("jobs, limit, and depth must be positive")
     if not args.database.is_file():
         parser.error("citation database is missing")
+    args.locations = {}
+    if args.pdf_locations:
+        args.locations = json.loads(args.pdf_locations.read_text(encoding="utf-8"))
+        if not isinstance(args.locations, dict) or any(
+            not WORK.fullmatch(key) or not pdf_url(url) for key, url in args.locations.items()
+        ):
+            parser.error("Invalid work ID or unrecognized primary publisher in PDF locations")
+        args.published = True
     args.output.mkdir(parents=True, exist_ok=True)
     with closing(open_db(args.database)) as db:
         prepare(db)
@@ -473,7 +594,8 @@ def main():
             try:
                 events = (args.collect / "output.jsonl").read_text(encoding="utf-8")
                 findings = parse_events(events)
-                note = markdown(job["title"], job["url"], job["digest"], findings, job["evidence"])
+                note = markdown(job["title"], job["url"], job["digest"], findings,
+                                job["evidence"], PARTIAL_SCOPE)
             except (OSError, ValueError, KeyError, TypeError) as failure:
                 error = failure_reason(failure)
             if not finish(db, work_id, job["token"], args.output / f"{work_id}.md", note, error):
