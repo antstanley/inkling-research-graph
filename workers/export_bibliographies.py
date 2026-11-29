@@ -22,7 +22,7 @@ from webcrawl.citation_table import citation_rows, manifest_path, publish_table
 VERSIONED_URL = re.compile(r"^resource: (https://arxiv\.org/html/(\d{4}\.\d{4,5})v\d+)$", re.M)
 BIB_ITEM = re.compile(r'<li id="([A-Za-z0-9_.:-]+)" class="ltx_bibitem\b[^"]*">(.*?)</li>', re.S)
 PMC_BIB_ITEM = re.compile(r'<li\s+id="([A-Za-z0-9_.:-]+)"[^>]*>\s*<span class="label">(.*?)</span>\s*<cite>(.*?)</cite>(.*?)</li>', re.S)
-ARXIV_ID = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
+ARXIV_ID = re.compile(r"\b(\d{2}(?:0[1-9]|1[0-2])\.\d{4,5})(?:v\d+)?\b")
 HREF = re.compile(r'href="(https?://[^"]+)"')
 RESOURCE = re.compile(r"^resource: (https://[^\s]+)$", re.M)
 SOURCE_HASH = re.compile(r"^source_sha256: ([a-f0-9]{64})$", re.M)

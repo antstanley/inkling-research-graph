@@ -2442,6 +2442,7 @@
 - [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](W4410357454.md) - Complete extracted-text review.
 - [Jailbreaking Black Box Large Language Models in Twenty Queries](W4410609100.md) - Selected abstract passages.
 - [Corrective Retrieval Augmented Generation](W4410705984.md) - Complete extracted-text review.
+- [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](W4410823254-d41255702702.md) - Complete extracted-text review.
 - [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](W4410823254.md) - Complete extracted-text review.
 - [Ground Every Sentence: Improving Retrieval-Augmented LLMs with Interleaved Reference-Claim Generation](W4411113017.md) - Complete extracted-text review.
 - [Evaluating Cultural and Social Awareness of LLM Web Agents](W4411113099.md) - Complete extracted-text review.
@@ -2825,6 +2826,7 @@
 - [Hierarchically Gated Recurrent Neural Network for Sequence Modeling](source-04c69d66a9bcf2f519685b56acf90f817060476259d1f273ce8f38c0b9433293.md) - Complete extracted-text review.
 - [QAConv: Question Answering on Informative Conversations](source-0711ef062f85b200997df74acdec70513d01c3088ed15db20eb07a181e60c529.md) - Complete extracted-text review.
 - [Search-in-the-Chain: Towards Accurate, Credible and Traceable Large Language Models for Knowledge-intensive Tasks](source-086a6ec9f1432dbcc5fce23fe8af5396803b3dbc509ca552ba8315ce83998b5c.md) - Complete extracted-text review.
+- [Unifying Visual-Semantic Embeddings with Multimodal Neural Language Models](source-09820cacc4bed1eeeb004e8d6e515cb5a78bc32e9f403c5da4e2790976e843e8.md) - Complete extracted-text review.
 - [Improved Transition-Based Parsing by Modeling Characters instead of Words with LSTMs](source-0a687125e34848049d49d9b7d2f9642c418c8ee2e3ed033d6e4293521d9338d8.md) - Complete extracted-text review.
 - [A Drop of Ink Makes a Million Think: The Spread of False Information in Large Language Models](source-0a80822f333f4e1730ce03b22a5bfa4c6889be3cd112e4ee5690e3b85bef0615.md) - Complete extracted-text review.
 - [MLQA: Evaluating Cross-lingual Extractive Question Answering](source-0bed9f1639bf89fb93e145adfc05cfb8f183bcdb6f95d98d9b2fb0380f6f73b0.md) - Complete extracted-text review.
@@ -2838,6 +2840,7 @@
 - [LongGenBench: Long-context Generation Benchmark](source-1899f1c0a882480e84d464cedd56238f5bba4ffdbd8fc4b64c8a77d945eaad55.md) - Complete extracted-text review.
 - [ACECODER: Acing Coder RL via Automated Test-Case Synthesis](source-18e05b0def60bb6055800ca549ed6ba51eb8148868ddcd7c56e5b0c770d639fa.md) - Complete extracted-text review.
 - [The Mamba in the Llama: Distilling and Accelerating Hybrid Models](source-1a7cbe811e72675ba96e470a9459465e823bf9a704b05a6d1be9c15b442a1b7b.md) - Complete extracted-text review.
+- [Fractional Max-Pooling](source-1eb15fb4c6cc72d77abf00351b556eeab0aa7bd756a1c3884e4108cd7bcb9b17.md) - Complete extracted-text review.
 - [ClimateBert: A Pretrained Language Model for Climate-Related Text](source-203e2a05ec5e152bd734e36219b9cab7bc6ce589255604b6211393fbccc28fe9.md) - Complete extracted-text review.
 - [Hierarchical Transformers Are More Efficient Language Models](source-2070860d6b0cad2034465a6b2370fcd2ee8b13d3fb5b03300762f41b10f878a2.md) - Complete extracted-text review.
 - [PAQ: 65 Million Probably-Asked Questions and What You Can Do With Them](source-21ca912e619b888bc7539c6904d57c252b43048b5b44250b0666dc847f10efa0.md) - Complete extracted-text review.
@@ -2876,6 +2879,7 @@
 - [Turning Tables: Generating Examples from Semi-structured Tables for Endowing Language Models with Reasoning Skills](source-44debf3291b66296138f296c47162ef93062d0d4df9178b3d059a689455ff67c.md) - Complete extracted-text review.
 - [Serving Models, Fast and Slow: Optimizing Heterogeneous LLM Inferencing Workloads at Scale](source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224.md) - Complete extracted-text review.
 - [StableToolBench: Towards Stable Large-Scale Benchmarking on Tool Learning of Large Language Models](source-45f4ec5b58caa0653cbad1b88514f2dd18624bba85c477c94b0e2c355d1489be.md) - Complete extracted-text review.
+- [Recurrent Neural Network Regularization](source-47b510219724615888b2c7ca19daef9f2d0da75a380122e0bd0eed0b021a5f33.md) - Complete extracted-text review.
 - [Make Your LLM Fully Utilize the Context](source-48b7a4b93a210ef475da26785352db68b22f5877d662184824223baf09b1fd76.md) - Complete extracted-text review.
 - [Sampling Methods for Inner Product Sketching](source-4a99821056875fb711c877e85c4a87871f35372e01e3fff41329d86cb669791a.md) - Complete extracted-text review.
 - [HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models](source-4c7ceb99d8bd11672be20f3c2d0feddb9b930230e7df0bf27a078d275a67938c.md) - Complete extracted-text review.
@@ -2904,6 +2908,7 @@
 - [Long-CLIP: Unlocking the Long-Text Capability of CLIP](source-6d347a76e21b879c5e3dc5469844063aed08e0623cfb71aaa7f28ac17752ac77.md) - Complete extracted-text review.
 - [TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation](source-6e823a911ee3311b76486b39fbeb129d788471913cac85d2e3cc7a49d919b974.md) - Complete extracted-text review.
 - [In-Context Learning Creates Task Vectors](source-7024a25d7a089181188d71bf8ed83f0b715dcb5c2e6feaa16c02facba50a1e20.md) - Complete extracted-text review.
+- [Explain Images with Multimodal Recurrent Neural Networks](source-70ed2e85f359caba476c69af3c9377ba557181f40cb8b6f2f167ff46fac66dc8.md) - Complete extracted-text review.
 - [MART: Memory-Augmented Recurrent Transformer for Coherent Video Paragraph Captioning](source-7208fbdefab4026d0a537b4cfc21624c2811a377d3c2de7f79a7dfb12bbd67e0.md) - Complete extracted-text review.
 - [Understanding Adversarial Training: Increasing Local Stability of Neural Nets through Robust Optimization](source-72ef236eb7a62eeb579e1c643c8bdbc911b3cf5b7da470e35fe586f8f7d4db4d.md) - Complete extracted-text review.
 - [Scaling Laws for Data Filtering--Data Curation cannot be Compute Agnostic](source-73617f26b261ee260ddc52a850b9c677d6270993ad90b7ba1b756d1ffaf8a45c.md) - Complete extracted-text review.
@@ -2925,6 +2930,7 @@
 - [From Captions to Visual Concepts and Back](source-818c49720f66d7ce851424323d2e59f24c670ac425f38db4c4584d60212b8745.md) - Complete extracted-text review.
 - [From Pixels to Torques: Policy Learning with Deep Dynamical Models](source-8201ae490c62da429eb0dda69d1fe71eb6b010ff20b6e556d7c3aa9ab33c7084.md) - Complete extracted-text review.
 - [SafetyBench: Evaluating the Safety of Large Language Models with Multiple Choice Questions](source-83651d90fe96f137266f662a9c9e740ee6c8082dded93cae49e111fb97d9a406.md) - Selected abstract passages.
+- [UCF101: A Dataset of 101 Human Actions Classes From Videos in The Wild](source-8496879000ff76b0504b968d4de2f9b99b4b7f4838ae409cbddd2ba63c3f5a09.md) - Complete extracted-text review.
 - [WebArena: A Realistic Web Environment for Building Autonomous Agents](source-8716973baaefcc9dd93a57c5f258d8ecb7f8c43e6d1f53217ef833269cd5e917.md) - Complete extracted-text review.
 - [Compactor: Calibrated KV Cache Compression with Approximate Leverage Scores](source-87e65dffc9ecc4a4e537376f5cc403d04a361954dc0a3bd321533e4122f830bf.md) - Complete extracted-text review.
 - [One-Shot Sensitivity-Aware Mixed Sparsity Pruning for Large Language Models](source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6.md) - Complete extracted-text review.
@@ -2937,18 +2943,23 @@
 - [Character-Aware Neural Language Models](source-91228590d07f783446a8f73de227307276a712eabac134d9c79152eea9cdcc50.md) - Complete extracted-text review.
 - [Controllable Abstractive Dialogue Summarization with Sketch Supervision](source-920ce84b1a188d5a2c512f98773c62572cf99daa4cafc435ce6e9149c0736f30.md) - Complete extracted-text review.
 - [Are ChatGPT and GPT-4 General-Purpose Solvers for Financial Text Analytics? An Examination on Several Typical Tasks](source-931b9ad230be98c906a4e6703160856775e65fdef6a37c1b059367a487cef9ae.md) - Complete extracted-text review.
+- [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](source-940ac7f8afac7c81e5d00ae294d6ae812839b5938d9d5a8a4ae0a63bf178c143.md) - Complete extracted-text review.
 - [Memory-Efficient Fine-Tuning of Compressed Large Language Models via sub-4-bit Integer Quantization](source-960ac57302b04942dfde0240db9bd6e69bd7274d37fef10b6d4491fe1a35e960.md) - Complete extracted-text review.
+- [Network In Network](source-9aa495affd981726bfc4236ac905c9512fd78a4b1d2cbf8a504d29ce02a1a8ec.md) - Complete extracted-text review.
+- [Deep Fragment Embeddings for Bidirectional Image Sentence Mapping](source-9cc38f8ce86aef8e881fadb8f50dc501d09f7f1a6d1fa8d366a96a80a920fabb.md) - Complete extracted-text review.
 - [A Systematic Analysis of Chunking Strategies for Reliable Question Answering](source-9d779aaff8f64bdaa2e218613445eb5cd4a49c5daef5075b119f8abdb425b7ef.md) - Complete extracted-text review.
 - [Beyond Goldfish Memory: Long-Term Open-Domain Conversation](source-9d8f339b8e3a84a655d4bb30f8b859d5e7c9b8845e84f300fdb47669f28229a1.md) - Complete extracted-text review.
 - [Reasoning Over Semantic-Level Graph for Fact Checking](source-9fd0d4d4fbe21511b9960af1135304745efe6cbbae1e894d211e77b2941116b7.md) - Complete extracted-text review.
 - [Assessing levels of endangerment in the Catalogue of Endangered Languages (ELCat) using the Language Endangerment Index (LEI)](source-a17974cf8f633e4a29521b5bdb98a8278f57011333977767c4c38f477c53d8d3.md) - Complete extracted-text review.
 - [Highway Long Short-Term Memory RNNs for Distant Speech Recognition](source-a34914147112c2e750a8c56820f8094a06b7ede8a0baedaa807fb33abd5e537b.md) - Complete extracted-text review.
+- [How to Construct Deep Recurrent Neural Networks](source-a4f96b500e8104117a55c20a9d9b930ee8020149c715bf13d96efc75bb9a9f35.md) - Complete extracted-text review.
 - [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG](source-a618d0ab4f691dab696d02d5389ac90a2d13b01152265745e1afbd160f80ecbf.md) - Complete extracted-text review.
 - [Deep Networks with Stochastic Depth](source-a6447adca35137d6df251b844146e5660cae56b7f172a748481123e0dfd51556.md) - Complete extracted-text review.
 - [Edinburgh Neural Machine Translation Systems for WMT 16](source-a6c13bc1411498279528f4a03f99dcc60cab668cf08b6603d659d26987eb7806.md) - Complete extracted-text review.
 - [Clustering is Efficient for Approximate Maximum Inner Product Search](source-a75296d7b3576109f83570c5b3cbadad01c6f7b54122f94a36e6f5a744f4c3b4.md) - Complete extracted-text review.
 - [Accelerating Inference for Pretrained Language Models by Unified Multi-Perspective Early Exiting](source-a82725582f3e3b07798d63757b841c027313458396c6b410eeac4feb7b80de65.md) - Complete extracted-text review.
 - [Combining Language and Vision with a Multimodal Skip-gram Model](source-a8336dfc115a2b9f0aed23cf9588776392ba2c5dc78d0c992652846503798939.md) - Complete extracted-text review.
+- [CNN Features off-the-shelf: an Astounding Baseline for Recognition](source-aa129ab3b37276eea2aa80614db38834788e5f41f29500d963ea07b4cf67ed16.md) - Complete extracted-text review.
 - [KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction](source-aa4bccd57803bf3992aa42aed98c6ae1a02e913af36b381ea2c54cca150d12a2.md) - Complete extracted-text review.
 - [N-Gram Nearest Neighbor Machine Translation](source-ab0345db153ad1fa3d7ea9734c4be0875e861989a9fce2e6857595556a68e920.md) - Complete extracted-text review.
 - [When Do LLMs Need Retrieval Augmentation? Mitigating LLMs' Overconfidence Helps Retrieval Augmentation](source-ad205f2536af7f9b0f2389ceeec7239d7003bb067a82818da8c4c26499f451c1.md) - Complete extracted-text review.
@@ -2982,6 +2993,7 @@
 - [Genius: A Generalizable and Purely Unsupervised Self-Training Framework for Advanced Reasoning](source-c622d2578b48343df8a105e06be6b883378055fc6d6c9804edfd66bb01e60b44.md) - Complete extracted-text review.
 - [Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity](source-c8a2fda6a795b47f6d8dd6b4910e6554137753d88ae9134f8e5683721823d42f.md) - Complete extracted-text review.
 - [Multilingual Language Processing From Bytes](source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3.md) - Complete extracted-text review.
+- [Highway Networks](source-ce3fa0dc0ad009a9992e935d14a85b58b047f6b7136f61e522fbec29492af3d4.md) - Complete extracted-text review.
 - [RSG: Beating SGD without Smoothness and/or Strong Convexity](source-d01134b56c4227c4c5c41371a1cbb121714d4ccd91c17cae3589f6f41e0a2dcf.md) - Complete extracted-text review.
 - [A corrective agentic hybrid RAG and an operations-grounded evaluation for a scientific facility](source-d2c55bacb05c05105f88cc3e235b9e3e289d34f9e8ba90295e03fb4f5c7cba88.md) - Complete extracted-text review.
 - [An overview of gradient descent optimization algorithms](source-d3f31f44c8f9924dd2f59d09b100b919a9a1f8ebdf68daad45036a187d816b61.md) - Complete extracted-text review.
@@ -3006,6 +3018,7 @@
 - [Dynamic Neural Turing Machine with Soft and Hard Addressing Schemes](source-ea83c07b9944ffe847a932c257eec395098effdbc2c82406cb06861e7167ddd3.md) - Complete extracted-text review.
 - [An Adaptive Placement and Parallelism Framework for Accelerating RLHF Training](source-edb88fe5452aa28f5b468854acb3a30ba9a882b783dd47b0a834652002765779.md) - Complete extracted-text review.
 - [Continual Learning of Large Language Models: A Comprehensive Survey](source-f0d9c79495203293f97fef2ecfafa8e9ec9dfc65d34de27dbd1a9b5a9ea5f1b2.md) - Complete extracted-text review.
+- [Going Deeper with Convolutions](source-f1283a14dec6feeb08bd15a84159bcbe98940ca2916bdd04ae0a7d59118a8e02.md) - Complete extracted-text review.
 - [Llama2Vec: Unsupervised Adaptation of Large Language Models for Dense Retrieval](source-f1b4b3f419a15d513e9c80bc9316d1b33b5325a863af80ebfc752c10e05810cf.md) - Complete extracted-text review.
 - [AgentEval: DAG-Structured Step-Level Evaluation for Agentic Workflows with Error Propagation Tracking](source-f1f45c2ece939a43682d84f189c4f5f6bf7d038b862824dd4654f015080f34fb.md) - Complete extracted-text review.
 - [Compressing Context to Enhance Inference Efficiency of Large Language Models](source-f3108e1d241466318cf00ee0182451bdc9cb5b5469126ebc0ae1d075eb5fcea2.md) - Complete extracted-text review.
