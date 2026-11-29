@@ -2,7 +2,7 @@
 
 import argparse
 import csv
-from collections import defaultdict, deque
+from collections import Counter, defaultdict, deque
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -46,6 +46,7 @@ NAVIGATION_ANCHOR = re.compile(r"^(?:back to top|edit this page)$", re.I)
 WIKIMEDIA_DOMAINS = ("wikipedia.org", "wikimedia.org", "wikimediafoundation.org", "wikidata.org",
                      "mediawiki.org", "wiktionary.org", "wikibooks.org", "wikinews.org",
                      "wikiquote.org", "wikisource.org", "wikiversity.org", "wikivoyage.org")
+EXTRA_REQUESTS_BY_HOST = {"github.com": 3, "wikimedia.org": 0}
 
 
 def open_database(path):
@@ -103,7 +104,7 @@ def pending_urls(db, count, focus, spread_hosts):
     chosen = []
     spares = []
     hosts = set()
-    spare_hosts = set()
+    extras_per_host = Counter()
     shallowest = None
     for url, depth in db.execute("""
         SELECT url, depth FROM documents WHERE status IN ('pending', 'retry')
@@ -117,9 +118,9 @@ def pending_urls(db, count, focus, spread_hosts):
         if host in cooling:
             continue
         if spread_hosts and host in hosts:
-            if host != "wikimedia.org" and host not in spare_hosts:
+            if extras_per_host[host] < EXTRA_REQUESTS_BY_HOST.get(host, 1):
                 spares.append(url)
-                spare_hosts.add(host)
+                extras_per_host[host] += 1
             continue
         chosen.append(url)
         shallowest = depth
