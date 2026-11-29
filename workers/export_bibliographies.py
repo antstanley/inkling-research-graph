@@ -30,6 +30,11 @@ SCOPE = re.compile(r"^review_scope: (.+)$", re.M)
 TITLE = re.compile(r"^title: (.+)$", re.M)
 PDF_REF = re.compile(r"https://(?:doi\.org/\s*10\.\d{4,9}/[^\s,;]+|arxiv\.org/(?:abs|pdf)/\d{4}\.\d{4,5}(?:v\d+)?)")
 PDF_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\b", re.I)
+PDF_ARXIV_DOI_FRAGMENT = re.compile(
+    r"https://doi\.org/10\.48550/arxiv(?:\.\d{1,4}(?:\.\d{1,3})?|\.\d{4}\.\d{4,5}(?:v\d+)?-[a-z-]+)?",
+    re.I,
+)
+PDF_WRAPPED_ARXIV_DOI = re.compile(r"https://doi\.org/\s*10\.48550/arxiv\s*\.\s*(\d{4})\s*\.\s*(\d{4,5})(v\d+)?(?!\d)", re.I)
 PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
 PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
@@ -224,8 +229,7 @@ def extract_pdf(source, layout=False, resource=""):
                     assigned.add(target)
                 yield page, "", target, entry
         targets = dict.fromkeys(
-            [re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
-             for match in PDF_REF.finditer(flattened)]
+            [target for match in PDF_REF.finditer(flattened) if (target := pdf_reference_target(match))]
             + ["https://arxiv.org/abs/" + match[1] for match in PDF_ARXIV.finditer(flattened)]
         )
         for target in targets:
@@ -233,10 +237,20 @@ def extract_pdf(source, layout=False, resource=""):
                 yield page, "", target, target
 
 
+def pdf_reference_target(match):
+    target = re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
+    if not PDF_ARXIV_DOI_FRAGMENT.fullmatch(target):
+        return target
+    wrapped = PDF_WRAPPED_ARXIV_DOI.match(match.string, match.start())
+    if wrapped is None:
+        return ""
+    return f"https://arxiv.org/abs/{wrapped[1]}.{wrapped[2]}{(wrapped[3] or '').lower()}"
+
+
 def identifier(entry):
-    match = PDF_REF.search(entry)
-    if match:
-        return re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
+    for match in PDF_REF.finditer(entry):
+        if target := pdf_reference_target(match):
+            return target
     match = PDF_ARXIV.search(entry)
     return "https://arxiv.org/abs/" + match[1] if match else ""
 

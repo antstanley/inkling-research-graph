@@ -32,6 +32,8 @@ The [PDF page corrections](../notes/expanded/pdf-page-corrections.tsv) record ca
 
 The [proceedings footer audit](../notes/expanded/proceedings-footer-audit.tsv) records hash-matched PDFs whose publisher DOI footer was previously exported as a citation. The preferred bibliography retains verified citation targets and links back to the archived source records through the audit's commit column.
 
+The [arXiv DOI fragment audit](../notes/expanded/arxiv-doi-fragments.tsv) records repaired PDF links, the complete printed identifiers and the original source locators. Links without a version suffix refer to the arXiv work family.
+
 ```sh
 python3 workers/full_text_worker.py prepare W4399252473 --fetch
 python3 workers/full_text_worker.py run W4399252473 --limit 8
