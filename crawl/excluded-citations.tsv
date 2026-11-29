@@ -1,0 +1,3 @@
+citing_note	target	source_locator	relation	reason
+notes/expanded/W4387835442.md	https://doi.org/10.1007/11550617_5	https://arxiv.org/html/2304.03442v2#bib.bib87	citation	The printed DOI identifies Traum et al. The printed title and authors identify Riedl and Young, DOI 10.1007/11550617_24. See https://link.springer.com/chapter/10.1007/11550617_24 and https://link.springer.com/chapter/10.1007/11550617_5.
+notes/expanded/W4387835442.md	https://doi.org/10.1007/11550617_5	https://arxiv.org/pdf/2304.03442#page=20	citation	The PDF extraction associates the same DOI with an adjacent reference. The versioned HTML identifies the intended Riedl and Young reference at https://arxiv.org/html/2304.03442v2#bib.bib87.

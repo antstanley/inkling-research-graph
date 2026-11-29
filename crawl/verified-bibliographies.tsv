@@ -1,4 +1,7 @@
 citing_note	target	source_locator	relation
+W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12#ref-CR2	citation verified against publisher bibliography
+W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
+W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1502.03167	https://arxiv.org/html/1806.08804v4#bib.bib18	citation verified against author preprint
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.05493	https://arxiv.org/html/1806.08804v4#bib.bib26	citation verified against author preprint
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.06391	https://arxiv.org/html/1806.08804v4#bib.bib39	citation verified against author preprint
@@ -258,6 +261,7 @@ notes/expanded/W4387321091.md	https://doi.org/10.1145/3373376.3378530	https://ar
 notes/expanded/W4387321091.md	https://doi.org/10.1145/3419111.3421285	https://arxiv.org/html/2309.06180v1#bib.bib11	citation verified against publication
 notes/expanded/W4387321091.md	https://doi.org/10.18653/v1/2020.emnlp-demos.6	https://arxiv.org/html/2309.06180v1#bib.bib59	citation verified against publication
 notes/expanded/W4387321091.md	https://doi.org/10.18653/v1/2021.naacl-industry.15	https://arxiv.org/html/2309.06180v1#bib.bib57	citation verified against publication
+notes/expanded/W4387835442.md	https://doi.org/10.1007/11550617_24	https://arxiv.org/html/2304.03442v2#bib.bib87	citation verified against publication by title and authors
 notes/expanded/W4388514131.md	https://doi.org/10.1016/j.aiopen.2023.08.012	https://arxiv.org/pdf/2311.03285v3#page=12	citation verified from complete bibliography identifier
 notes/expanded/W4388584589.md	https://doi.org/10.1038/s41746-021-00455-y	https://arxiv.org/pdf/2311.04934v2#page=13	citation verified from complete bibliography identifier
 notes/expanded/W4388584589.md	https://doi.org/10.1109/sc41404.2022.00051	https://arxiv.org/pdf/2311.04934v2#page=11	citation verified from complete bibliography identifier

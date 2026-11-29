@@ -248,6 +248,13 @@ def import_graph(db, filename, root, seeds):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "webcrawl"))
     from citation_table import citation_rows
 
+    def edge_key(edge):
+        return (edge["citing_note"], edge["target"], edge["source_locator"], edge["relation"])
+
+    exclusions = {
+        edge_key(edge)
+        for edge in citation_rows(Path(__file__).with_name("excluded-citations.tsv"))
+    }
     resources = {
         path.relative_to(root).as_posix(): value
         for path in (root / "notes").rglob("*.md")
@@ -275,7 +282,8 @@ def import_graph(db, filename, root, seeds):
 
     outgoing = defaultdict(list)
     for edge in edges:
-        outgoing[normalized(edge["citing_note"])].append(normalized(edge["target"]))
+        if edge_key(edge) not in exclusions:
+            outgoing[normalized(edge["citing_note"])].append(normalized(edge["target"]))
 
     # Walk documented links from the original web seeds and known indexed work paths.
     depths = {normalized(value): 0 for value in seeds}
@@ -308,6 +316,16 @@ def import_graph(db, filename, root, seeds):
                 queue.append(cited)
 
     with db:
+        for citing, target, evidence, relation in sorted(exclusions):
+            db.execute("""
+                UPDATE graph_edges SET state = 'suppressed', cited_work = NULL
+                WHERE citing_note = ? AND target = ? AND source_locator = ? AND relation = ?
+            """, (citing, target, evidence, relation))
+            db.execute("""
+                DELETE FROM citations WHERE citing = ? AND cited = ?
+                AND source_id = (SELECT id FROM sources WHERE url = ?)
+            """, (academic_id(normalized(citing)), academic_id(normalized(target)), evidence))
+
         for path, resource in resources.items():
             key = academic_id(normalized(path))
             if key is None or key not in depths:
@@ -322,14 +340,14 @@ def import_graph(db, filename, root, seeds):
             """, (path, key, key))
 
         for edge in edges:
-            citing = edge["citing_note"]
-            target = edge["target"]
-            evidence = edge["source_locator"]
-            relation = edge["relation"]
+            citing, target, evidence, relation = edge_key(edge)
             depth = depths.get(normalized(citing))
             cited_id = academic_id(normalized(target))
             state = "external" if target.startswith(("https://", "http://", "notes/")) else "unresolved"
-            if cited_id and depth is not None:
+            if (citing, target, evidence, relation) in exclusions:
+                cited_id = None
+                state = "suppressed"
+            elif cited_id and depth is not None:
                 add_work(db, cited_id, depth + 1)
                 state = "enqueued"
                 citing_id = academic_id(normalized(citing))
