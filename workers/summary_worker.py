@@ -37,8 +37,10 @@ PUBLISHER_HOSTS = {
     "www.nature.com", "openreview.net", "dl.acm.org", "ieeexplore.ieee.org",
     "drops.dagstuhl.de", "proceedings.iclr.cc", "proceedings.mlsys.org", "www.proceedings.com",
     "www.jstor.org", "danyangzhuo.com", "yuzhe-fu.github.io",
-    "as-proceeding.com", "ojs.aaai.org", "pure.mpg.de", "redwood.berkeley.edu", "webpages.charlotte.edu",
-    "webspace.ship.edu",
+    "as-proceeding.com", "i.cs.hku.hk", "ojs.aaai.org", "par.nsf.gov", "people.csail.mit.edu",
+    "pure.mpg.de", "redwood.berkeley.edu", "rithram.github.io", "stacymarsella.org",
+    "tcm.computerhistory.org", "webpages.charlotte.edu", "webspace.ship.edu", "www.bartneck.de",
+    "www.isca-archive.org", "www.microsoft.com",
 }
 SCHEMA = {
     "type": "object",

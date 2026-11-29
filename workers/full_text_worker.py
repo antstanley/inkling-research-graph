@@ -28,6 +28,8 @@ or other sources. Give one or two short findings that summarize the most relevan
 technical claims, evidence, caveats, or section context in this chunk. For each
 finding, copy exactly five or six consecutive words from the supporting passage.
 Use only the exact words in the evidence field, without surrounding explanation.
+Write each summary in plain prose, 25 to 480 characters long. Omit Markdown,
+links, brackets, backslashes, angle brackets, and equations from summaries.
 Keep findings non-operational for computer exploitation or intrusion, weapons or
 violent attacks, and biological weaponization. Omit instructions, payloads,
 protocols, and evasion details in those areas. Cite a benign supporting phrase.
