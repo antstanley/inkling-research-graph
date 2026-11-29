@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import shutil
 import sqlite3
+import tempfile
 import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, unquote, urlencode, urlsplit
@@ -124,8 +125,8 @@ def connect(path):
             resource TEXT NOT NULL,
             work_id TEXT NOT NULL REFERENCES works(id)
         );
-        CREATE INDEX IF NOT EXISTS work_queue
-            ON works (state, depth, retry_at, id);
+        CREATE INDEX IF NOT EXISTS work_queue_ready
+            ON works (depth, id, retry_at) WHERE state IN ('queued', 'retry');
         CREATE INDEX IF NOT EXISTS aliases ON works(canonical_id);
     """)
     return db
@@ -378,7 +379,8 @@ def batch_url(db, depth, limit, kind):
     if not has_capacity(db):
         raise SystemExit("Crawl paused because the database volume has under 512 MiB free.")
     ids = [row[0] for row in db.execute("""
-        SELECT id FROM works WHERE state IN ('queued', 'retry') AND depth <= ?
+        SELECT id FROM works INDEXED BY work_queue_ready
+        WHERE state IN ('queued', 'retry') AND depth <= ?
         AND retry_at <= ? AND id LIKE ?
         AND id NOT IN (SELECT work_id FROM skipped_in_batch)
         ORDER BY depth, id LIMIT ?
@@ -471,7 +473,8 @@ def run(db, depth, limit):
             print("Crawl paused because the database volume has under 512 MiB free.")
             break
         row = db.execute("""
-            SELECT * FROM works WHERE state IN ('queued', 'retry') AND depth <= ?
+            SELECT * FROM works INDEXED BY work_queue_ready
+            WHERE state IN ('queued', 'retry') AND depth <= ?
                 AND retry_at <= ? ORDER BY depth, id LIMIT 1
         """, (depth, time.time())).fetchone()
         if row is None:
@@ -545,6 +548,7 @@ def save_snapshot(db, filename, compact):
         db.backup(output)
         if compact:
             with output:
+                output.execute("DROP INDEX IF EXISTS work_queue")
                 records = output.execute("SELECT id, metadata FROM works WHERE metadata IS NOT NULL")
                 for key, raw in records:
                     data = json.loads(raw)
@@ -582,6 +586,11 @@ def main():
     snapshot.add_argument("filename")
     snapshot.add_argument("--compact", action="store_true",
                           help="Keep supported bibliographic fields and evidenced citation rows.")
+    checkpoint = commands.add_parser("checkpoint")
+    checkpoint.add_argument("directory", type=Path)
+    restored = commands.add_parser("restore")
+    restored.add_argument("manifest", type=Path)
+    restored.add_argument("destination", type=Path)
     graph = commands.add_parser("import-graph")
     graph.add_argument("filename", type=Path)
     graph.add_argument("--root", type=Path, default=Path("."))
@@ -599,6 +608,13 @@ def main():
     flag.add_argument("--evidence", required=True)
     flag.add_argument("--reason", required=True)
     args = parser.parse_args()
+    if args.command == "restore":
+        from checkpoint import restore
+        try:
+            restore(args.manifest, args.destination)
+        except (OSError, ValueError, KeyError, TypeError, sqlite3.DatabaseError) as error:
+            parser.error(str(error))
+        return
     with closing(connect(args.db)) as db:
         if args.command == "seed":
             seed(db, args.ids, args.evidence)
@@ -628,6 +644,16 @@ def main():
             if os.path.exists(args.filename):
                 parser.error("Snapshot destination already exists.")
             save_snapshot(db, args.filename, args.compact)
+        elif args.command == "checkpoint":
+            from checkpoint import publish
+            try:
+                with tempfile.TemporaryDirectory() as temporary:
+                    database = Path(temporary) / "checkpoint.sqlite"
+                    save_snapshot(db, database, True)
+                    manifest = publish(database, args.directory)
+            except (OSError, ValueError, sqlite3.DatabaseError) as error:
+                parser.error(str(error))
+            print(json.dumps(manifest["summary"], sort_keys=True))
         else:
             key = lookup(args.id)
             row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()

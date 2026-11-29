@@ -1,0 +1,69 @@
+{
+  "compression": "zstd",
+  "database": {
+    "bytes": 62009344,
+    "sha256": "db3e204ae69c6eafa102c69186585eb4ebae73a0ba6262a68d73eb21578f860c"
+  },
+  "format": "inkling-citation-checkpoint-v1",
+  "parts": [
+    {
+      "bytes": 1207295,
+      "path": "part-fe1c97e491036fafde26558dccb3337467f79d3739090b3bd3f2209abecb14e5.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "fe1c97e491036fafde26558dccb3337467f79d3739090b3bd3f2209abecb14e5"
+    },
+    {
+      "bytes": 1408684,
+      "path": "part-7b812e7118490f94b86f013f447d538be1229f874e1bd54f521a90b5e13ce732.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "7b812e7118490f94b86f013f447d538be1229f874e1bd54f521a90b5e13ce732"
+    },
+    {
+      "bytes": 2216796,
+      "path": "part-5fd56e593bc740f4866f2f62e332373237e6ff96c26472a34ee66f1790fc63f6.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "5fd56e593bc740f4866f2f62e332373237e6ff96c26472a34ee66f1790fc63f6"
+    },
+    {
+      "bytes": 2061185,
+      "path": "part-5b542a74736855671025798e4eebdc47f7c84ea08f92a0354e269c134a0bb399.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "5b542a74736855671025798e4eebdc47f7c84ea08f92a0354e269c134a0bb399"
+    },
+    {
+      "bytes": 2113349,
+      "path": "part-57c9b36f646292aa95cf17fca92acc332dd185ff1aeba142130684bc30f03fed.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "57c9b36f646292aa95cf17fca92acc332dd185ff1aeba142130684bc30f03fed"
+    },
+    {
+      "bytes": 2146906,
+      "path": "part-801492a8b3baaf4b89881ddb6adb9a69df54362066211e8b77e938fcd429a4c7.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "801492a8b3baaf4b89881ddb6adb9a69df54362066211e8b77e938fcd429a4c7"
+    },
+    {
+      "bytes": 1920107,
+      "path": "part-27e3ff6e9b3ccf1c3c6f89067e22e5119df5b517dfade116e758c2caadc7474b.sqlite.zst",
+      "raw_bytes": 8388608,
+      "sha256": "27e3ff6e9b3ccf1c3c6f89067e22e5119df5b517dfade116e758c2caadc7474b"
+    },
+    {
+      "bytes": 507874,
+      "path": "part-2c5e8ca1b15800bb3750ed39af61ede3f29592301d3a68e0a3f6d7adb8b408fa.sqlite.zst",
+      "raw_bytes": 3289088,
+      "sha256": "2c5e8ca1b15800bb3750ed39af61ede3f29592301d3a68e0a3f6d7adb8b408fa"
+    }
+  ],
+  "summary": {
+    "citation_pairs": 418583,
+    "fetched": 11505,
+    "max_fetched_depth": 4,
+    "max_queue_depth": 5,
+    "queued": 160648,
+    "resolved": 1347,
+    "source_rows": 5219,
+    "summarized": 161,
+    "unavailable": 14
+  }
+}

@@ -1,3 +1,4 @@
 *.sqlite
 *.sqlite-*
 __pycache__/
+checkpoint/.staging-*/
