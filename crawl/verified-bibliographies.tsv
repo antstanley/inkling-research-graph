@@ -68,6 +68,10 @@ W4401043863	https://github.com/jinlanfu/GPTScore	https://aclanthology.org/2024.n
 W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
 W4402671766	source-d5be6af3f94e88e471f19af54fc22ed7af9698112c30160e946b71563c9cba80	https://aclanthology.org/2024.acl-long.172.pdf#page=11	cited arXiv 2304.13343v1 verified by title and author list
+W4404340748	https://arxiv.org/abs/2404.14688	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W4404340748	https://arxiv.org/abs/2410.20290	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W4404340748	source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv 2408.10130v1 verified by sole registered revision and full byline
+W4404340748	source-f3108e1d241466318cf00ee0182451bdc9cb5b5469126ebc0ae1d075eb5fcea2	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv 2310.06201v1 verified by sole registered revision and full byline
 W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp-main.924.pdf#page=6	arXiv work verified by registered metadata and author list, exact revision unresolved
 W4414427923	source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6	https://arxiv.org/html/2507.17135v1#bib.bib7	cited arXiv 2406.01125v1 verified by title and author list
 W4415330307	source-77e68c647dd448b124a5acfa45bc5cbc2e6069f4cb092a558e9a3389f4c7f555	https://arxiv.org/html/2506.02281v1#bib.bib10	cited arXiv 2501.03262v1 verified by title and sole author
@@ -85,6 +89,14 @@ W4415798551	https://doi.org/10.5167/uzh-139426	https://proceedings.neurips.cc/pa
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/html/2506.06266v3#bib.bib39	cited arXiv 2502.14617v1 verified by title and byline
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/pdf/2506.06266v3#page=15	cited arXiv 2502.14617v1 verified by title and byline
 W7133214447	https://arxiv.org/abs/1910.07475	https://arxiv.org/pdf/2302.04761v1#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/html/2505.17694v2#bib.bib20	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2212.04088	https://arxiv.org/html/2505.17694v2#bib.bib3	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2212.04088	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/html/2505.17694v2#bib.bib25	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2307.02046	https://arxiv.org/pdf/2505.17694v2#page=27	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/html/2505.17694v2#bib.bib19	arXiv family verified by printed ID and title, exact revision unresolved
+W7161581731	https://arxiv.org/abs/2403.07714	https://arxiv.org/pdf/2505.17694v2#page=25	arXiv family verified by printed ID and title, exact revision unresolved
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	dataset URL printed in the coauthor manuscript
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1502.03167	https://arxiv.org/html/1806.08804v4#bib.bib18	citation verified against author preprint
 notes/expanded/W2811124557.md	https://arxiv.org/abs/1511.05493	https://arxiv.org/html/1806.08804v4#bib.bib26	citation verified against author preprint
