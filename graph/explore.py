@@ -7,15 +7,26 @@ from pathlib import Path
 import re
 import sqlite3
 import subprocess
+import shutil
+import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
-db = sqlite3.connect(':memory:')
+temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-')
+database = Path(temporary.name) / 'graph.sqlite'
+manifest = ROOT/'crawl/checkpoint/manifest.json'
 snapshot = ROOT/'crawl/citations-snapshot.sqlite.zst'
-if snapshot.is_file():
-    db.deserialize(subprocess.check_output(['zstd', '-qdc', str(snapshot)]))
+if manifest.exists():
+    subprocess.run([sys.executable, str(ROOT/'crawl/citations.py'), 'restore',
+                    str(manifest), str(database)], check=True)
+elif snapshot.exists():
+    with database.open('wb') as destination:
+        subprocess.run(['zstd','-qdc',str(snapshot)],stdout=destination,check=True)
 else:
-    db.deserialize(gzip.decompress((ROOT/'crawl/citations-snapshot.sqlite.gz').read_bytes()))
+    with gzip.open(ROOT/'crawl/citations-snapshot.sqlite.gz','rb') as source, database.open('wb') as destination:
+        shutil.copyfileobj(source,destination)
+db = sqlite3.connect(database)
 notes = {}
 for note in (ROOT/'notes').rglob('*.md'):
     text = note.read_text()
@@ -53,3 +64,5 @@ encoded = base64.b64encode(gzip.compress(payload,mtime=0)).decode()
 template = (PAGE/'explorer.template').read_text()
 (PAGE/'explorer.html').write_text(template.replace('__DATA__',encoded))
 print(f'{len(nodes):,} nodes and {len(edges):,} directed records')
+db.close()
+temporary.cleanup()
