@@ -22,7 +22,7 @@ from uuid import uuid4
 ARXIV = re.compile(r"^https://doi\.org/10\.48550/arxiv\.(\d{4}\.\d{4,5})$", re.I)
 WORK = re.compile(r"W\d+")
 RESOURCE = re.compile(
-    r"^resource:\s+https://arxiv\.org/(?:abs|html)/(\d{4}\.\d{4,5})(?:v\d+)?\s*$",
+    r"^resource:\s+https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?\s*$",
     re.M,
 )
 MAX_HTML = 8_000_000
@@ -540,7 +540,13 @@ def process_one(args):
                 command = shlex.join(sol_command(directory))
                 return work_id, f"{command} < {directory / 'source.json'} > {directory / 'output.jsonl'}"
             findings = summarize(evidence)
-            scope = PARTIAL_SCOPE if evidence != paragraphs else "All extracted prose from this source"
+            scope = PARTIAL_SCOPE
+            if evidence == paragraphs:
+                scope = (
+                    "All extracted prose from the first 60 PDF pages"
+                    if paragraphs[0][0].startswith("page=")
+                    else "All extracted HTML prose before references"
+                )
             note = markdown(title, url, sha256(raw).hexdigest(), findings, evidence, scope)
         except (FileNotFoundError, HTTPError, URLError, ValueError, KeyError, TypeError,
                 RuntimeError, subprocess.TimeoutExpired) as failure:

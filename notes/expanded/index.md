@@ -8,6 +8,7 @@
 - [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
 - [The Lipschitz Constant of Self-Attention](W3169537799.md) - Source-linked findings.
 - [Evaluating Large Language Models Trained on Code](W3177813494.md) - Source-linked findings.
+- [ReACC: A Retrieval-Augmented Code Completion Framework](W4226350810.md) - Source-linked findings.
 - [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Source-linked findings.
 - [GPT-4 Technical Report](W4327810158.md) - Source-linked findings.
 - [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Source-linked findings.
@@ -19,6 +20,7 @@
 - [Generative Agents: Interactive Simulacra of Human Behavior](W4387835442.md) - Source-linked findings.
 - [LLM Augmented Hierarchical Agents](W4388585638.md) - Source-linked findings.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Source-linked findings.
+- [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Source-linked findings.
 - [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Source-linked findings.
 - [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Source-linked findings.
 - [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md) - Source-linked findings.
@@ -31,8 +33,10 @@
 - [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](W4399794499.md) - Source-linked findings.
 - [InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management](W4400222625.md) - Source-linked findings.
 - [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md) - Source-linked findings.
+- [Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity](W4401042753.md) - Source-linked findings.
 - [The Llama 3 Herd of Models](W4401306886.md) - Source-linked findings.
 - [AgentTuning: Enabling Generalized Agent Abilities for LLMs](W4402670718.md) - Source-linked findings.
+- [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](W4402683949.md) - Source-linked findings.
 - [ChatDev: Communicative Agents for Software Development](W4402684050.md) - Source-linked findings.
 - [Qwen2.5-Coder Technical Report](W4403796339.md) - Source-linked findings.
 - [Block-Attention for Efficient Prefilling](W4403851196.md) - Source-linked findings.
@@ -42,16 +46,23 @@
 - [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](W4404340748.md) - Source-linked findings.
 - [LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism](W4404401017.md) - Source-linked findings.
 - [PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU](W4404401018.md) - Source-linked findings.
+- [Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP](W4404781952.md) - Source-linked findings.
+- [One Thousand and One Pairs: A “novel” challenge for long-context language models](W4404783080.md) - Source-linked findings.
 - [StructuredRAG: JSON Response Formatting with Large Language Models](W4405425153.md) - Source-linked findings.
 - [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](W4406032994.md) - Source-linked findings.
 - [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](W4407209161.md) - Source-linked findings.
 - [Fast State Restoration in LLM Serving with HCache](W4408844835.md) - Source-linked findings.
+- [In-Context Learning with Long-Context Models: An In-Depth Exploration](W4411119282.md) - Source-linked findings.
 - [LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks](W4412886690.md) - Source-linked findings.
+- [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](W4412944812.md) - Source-linked findings.
 - [Dolphin: Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback](W4412944985.md) - Source-linked findings.
 - [SURVEYFORGE : On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing](W4412945309.md) - Source-linked findings.
+- [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](W4414281281.md) - Source-linked findings.
 - [SADA: Stability-guided Adaptive Diffusion Acceleration](W4414427923.md) - Source-linked findings.
 - [Qwen3 Technical Report](W4414939355.md) - Source-linked findings.
 - [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Source-linked findings.
+- [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Source-linked findings.
+- [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Source-linked findings.
 - [GraphAgent: Agentic Graph Language Assistant](W4416035597.md) - Source-linked findings.
 - [TurboRAG: Accelerating Retrieval-Augmented Generation with Precomputed KV Caches for Chunked Text](W4416037017.md) - Source-linked findings.
 - [Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](W4416048624.md) - Source-linked findings.
@@ -61,6 +72,7 @@
 - [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Source-linked findings.
 - [Gemma 3 Technical Report](W6947991961.md) - Source-linked findings.
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Source-linked findings.
+- [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](W7124316512.md) - Source-linked findings.
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](W7133227460.md) - Source-linked findings.
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](W7133244816.md) - Source-linked findings.
 - [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
