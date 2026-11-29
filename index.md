@@ -14,14 +14,14 @@ The [documented 32-hop trail](notes/web/depth-first-path.md) records the referri
 
 ## Reading and discovery
 
-This index links 796 summary files. A source can have both a short note and a detailed review.
+This index links 798 summary files. A source can have both a short note and a detailed review.
 
 | Checkpoint | Recorded coverage |
 | --- | ---: |
-| Scientific notes reporting complete extracted-text or full-paper review | 150 |
-| Web notes reporting complete extracted-body review | 396 |
-| Academic metadata records fetched | 41,664 |
-| Academic work IDs awaiting lookup | 554,413 |
+| Scientific notes reporting complete extracted-text or full-paper review | 181 |
+| Web notes reporting complete extracted-body review | 397 |
+| Academic metadata records fetched | 48,046 |
+| Academic work IDs awaiting lookup | 617,384 |
 
 A full extracted-text review covers the text available to the reader. Figures, layout and scanned pages may carry additional evidence. The academic and web checkpoints record discovery and reading separately. [Academic checkpoint](crawl/checkpoint/manifest.json) · [Web review coverage](webcrawl/extracted/coverage.json)
 
@@ -123,6 +123,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [A Survey on Retrieval-Augmented Text Generation](notes/expanded/W4226069413.md)
 - [Improving language models by retrieving from trillions of tokens](notes/expanded/W4226082499.md)
 - [ReACC: A Retrieval-Augmented Code Completion Framework](notes/expanded/W4226350810.md)
+- [∞-former: Infinite Memory Transformer](notes/expanded/W4285272557.md)
 - [In-context Learning and Induction Heads](notes/expanded/W4297412003.md)
 - [Atlas: Few-shot Learning with Retrieval Augmented Language Models](notes/expanded/W4301243929.md)
 - [Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them](notes/expanded/W4306808908.md)
@@ -600,6 +601,7 @@ A full extracted-text review covers the text available to the reader. Figures, l
 - [Dataset boost: 32 resources for data science skills](notes/web/sol/source-70e82b1628a73a6e.md)
 - [Duo Blog: Discover Security Insights and News | Cisco Duo](notes/web/sol/source-71faba6319121b78.md)
 - [How I got here in the end: my non-tech autobiography - Charlie's Diary](notes/web/sol/source-7207136b0f103b95.md)
+- [accept - JSON for Modern C++](notes/web/sol/source-729ca163f3d613b9.md)
 - [Configuration reference - OpenClaw](notes/web/sol/source-72a9508ca90ab51d.md)
 - [Birthday attack - Wikipedia](notes/web/sol/source-7308021bf11f9af9.md)
 - [Univerzálně unikátní identifikátor – Wikipedie](notes/web/sol/source-741567cfa3e884e4.md)
