@@ -1,0 +1,354 @@
+"""Persist an OpenAlex outgoing-citation crawl in SQLite."""
+
+import argparse
+from contextlib import closing
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sqlite3
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import parse_qs, quote, urlencode, urlsplit
+from urllib.request import Request, urlopen
+
+API = "https://api.openalex.org/works/"
+WORK = re.compile(r"W[0-9]+")
+ARXIV = re.compile(r"\d{4}\.\d{4,5}(?:v\d+)?")
+MIN_FREE = 512 * 1024 * 1024
+
+
+def lookup(value):
+    if ARXIV.fullmatch(value):
+        return "doi:10.48550/arXiv." + value.split("v")[0]
+    return work_id(value)
+
+
+def work_id(url):
+    value = url.removeprefix("https://openalex.org/")
+    if not WORK.fullmatch(value):
+        raise ValueError(f"Invalid OpenAlex work ID: {url!r}")
+    return value
+
+
+def connect(path):
+    db = sqlite3.connect(path)
+    db.row_factory = sqlite3.Row
+    db.execute("PRAGMA foreign_keys=ON")
+    db.executescript("""
+        CREATE TABLE IF NOT EXISTS works (
+            id TEXT PRIMARY KEY,
+            depth INTEGER NOT NULL,
+            state TEXT NOT NULL DEFAULT 'queued',
+            attempts INTEGER NOT NULL DEFAULT 0,
+            retry_at REAL NOT NULL DEFAULT 0,
+            error TEXT,
+            canonical_id TEXT REFERENCES works(id),
+            metadata TEXT,
+            fetched_at TEXT,
+            reading_state TEXT NOT NULL DEFAULT 'unread',
+            reading_evidence TEXT
+        );
+        CREATE TABLE IF NOT EXISTS seeds (
+            work_id TEXT NOT NULL REFERENCES works(id),
+            evidence TEXT NOT NULL,
+            PRIMARY KEY (work_id, evidence)
+        );
+        CREATE TABLE IF NOT EXISTS sources (
+            id INTEGER PRIMARY KEY,
+            url TEXT NOT NULL UNIQUE
+        );
+        CREATE TABLE IF NOT EXISTS citations (
+            citing TEXT NOT NULL REFERENCES works(id),
+            cited TEXT NOT NULL REFERENCES works(id),
+            source_id INTEGER NOT NULL REFERENCES sources(id),
+            PRIMARY KEY (citing, cited, source_id)
+        );
+        CREATE TABLE IF NOT EXISTS skipped_in_batch (
+            work_id TEXT PRIMARY KEY REFERENCES works(id),
+            evidence TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS work_queue
+            ON works (state, depth, retry_at, id);
+        CREATE INDEX IF NOT EXISTS aliases ON works(canonical_id);
+    """)
+    return db
+
+
+def add_work(db, key, depth):
+    db.execute("""
+        INSERT INTO works (id, depth) VALUES (?, ?)
+        ON CONFLICT(id) DO UPDATE SET depth = excluded.depth
+        WHERE excluded.depth < works.depth
+    """, (key, depth))
+
+
+def propagate_depths(db):
+    # Recompute downward after adding seeds or resolving an alias to a known work.
+    while True:
+        changed = db.execute("""
+            WITH proposals AS (
+                SELECT cited AS id, depth + 1 AS depth
+                FROM citations JOIN works ON id = citing
+                UNION ALL
+                SELECT canonical_id, depth FROM works WHERE canonical_id IS NOT NULL
+            ), minimums AS (
+                SELECT id, min(depth) AS depth FROM proposals GROUP BY id
+            )
+            UPDATE works SET depth = minimums.depth
+            FROM minimums WHERE works.id = minimums.id AND minimums.depth < works.depth
+        """).rowcount
+        # SQLite does not supply rowcount for a statement starting with WITH.
+        if changed <= 0 and db.execute("SELECT changes()").fetchone()[0] == 0:
+            return
+
+
+def seed(db, values, evidence):
+    with db:
+        for value in values:
+            key = lookup(value)
+            add_work(db, key, 1)
+            db.execute("INSERT OR IGNORE INTO seeds VALUES (?, ?)", (key, evidence))
+        propagate_depths(db)
+
+
+def ingest(db, row, data, evidence=None):
+    key = work_id(data["id"])
+    references = {work_id(url) for url in data["referenced_works"]}
+    if WORK.fullmatch(row["id"]) and row["id"] != key:
+        # OpenAlex may redirect obsolete identifiers after merging records.
+        references.discard(row["id"])
+    with db:
+        add_work(db, key, row["depth"])
+        db.execute("""
+            UPDATE works SET state = 'fetched', metadata = ?, fetched_at = ?,
+                error = NULL, retry_at = 0, canonical_id = NULL WHERE id = ?
+        """, (json.dumps(data), datetime.now(timezone.utc).isoformat(), key))
+        if key != row["id"]:
+            db.execute("""
+                UPDATE works SET canonical_id = ?, state = 'resolved', error = NULL,
+                    retry_at = 0 WHERE id = ?
+            """, (key, row["id"]))
+        evidence = evidence or API + row["id"]
+        db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
+        source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
+        shorter_path = key != row["id"]
+        for reference in references:
+            prior = db.execute("SELECT depth, state FROM works WHERE id = ?",
+                               (reference,)).fetchone()
+            if prior and prior["depth"] > row["depth"] + 1:
+                shorter_path |= prior["state"] in ("fetched", "resolved")
+            add_work(db, reference, row["depth"] + 1)
+            db.execute("INSERT OR IGNORE INTO citations VALUES (?, ?, ?)",
+                       (key, reference, source_id))
+        if shorter_path:
+            propagate_depths(db)
+
+
+def has_capacity(db):
+    path = db.execute("PRAGMA database_list").fetchone()["file"]
+    return shutil.disk_usage(Path(path).parent or Path.cwd()).free >= MIN_FREE
+
+
+def batch_url(db, depth, limit):
+    if not has_capacity(db):
+        raise SystemExit("Crawl paused because the database volume has under 512 MiB free.")
+    ids = [row[0] for row in db.execute("""
+        SELECT id FROM works WHERE state IN ('queued', 'retry') AND depth <= ?
+        AND retry_at <= ? AND id LIKE 'W%'
+        AND id NOT IN (SELECT work_id FROM skipped_in_batch)
+        ORDER BY depth, id LIMIT ?
+    """, (depth, time.time(), limit))]
+    if ids:
+        filters = {
+            "per_page": limit,
+            "filter": "openalex:" + "|".join(ids),
+            "select": "id,doi,title,publication_year,referenced_works,referenced_works_count",
+        }
+        print(f"{API.rstrip('/')}?{urlencode(filters)}")
+
+
+def fetch(key, api_key):
+    url = API + quote(key, safe=":/")
+    headers = {"User-Agent": "academic-citation-crawl/1.0"}
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+    request = Request(url, headers=headers)
+    with urlopen(request, timeout=20) as response:
+        return json.load(response)
+
+
+def retry_delay(attempt, retry_after):
+    if retry_after:
+        try:
+            return max(1, float(retry_after))
+        except ValueError:
+            try:
+                return max(1, parsedate_to_datetime(retry_after).timestamp() - time.time())
+            except (ValueError, TypeError):
+                pass
+    return min(86400, 30 * 2 ** min(12, attempt - 1))
+
+
+def run(db, depth, limit):
+    api_key = os.environ.get("OPENALEX_API_KEY")
+    fetched = 0
+    attempted = 0
+    next_request = 0
+    while limit is None or attempted < limit:
+        if not has_capacity(db):
+            print("Crawl paused because the database volume has under 512 MiB free.")
+            break
+        row = db.execute("""
+            SELECT * FROM works WHERE state IN ('queued', 'retry') AND depth <= ?
+                AND retry_at <= ? ORDER BY depth, id LIMIT 1
+        """, (depth, time.time())).fetchone()
+        if row is None:
+            break
+        time.sleep(max(0, next_request - time.monotonic()))
+        next_request = time.monotonic() + 0.25
+        with db:
+            db.execute("UPDATE works SET attempts = attempts + 1 WHERE id = ?", (row["id"],))
+        attempted += 1
+        retry_after = None
+        stop = False
+        try:
+            ingest(db, row, fetch(row["id"], api_key))
+            fetched += 1
+            continue
+        except HTTPError as error:
+            detail = f"HTTP {error.code}"
+            state = "unavailable" if error.code in (404, 410) else "retry"
+            retry_after = error.headers.get("Retry-After")
+            stop = error.code in (401, 403, 429) or error.code >= 500
+        except (URLError, TimeoutError, ValueError, KeyError, TypeError) as error:
+            detail = type(error).__name__
+            state = "retry"
+            stop = True
+        when = time.time() + retry_delay(row["attempts"] + 1, retry_after)
+        with db:
+            db.execute("UPDATE works SET state = ?, error = ?, retry_at = ? WHERE id = ?",
+                       (state, detail, when, row["id"]))
+        if stop:
+            print(f"Stopped after {row['id']} returned {detail}. The queue is saved.")
+            break
+    print(f"Attempted {attempted}, fetched {fetched}.")
+
+
+def status(db):
+    for row in db.execute("""
+        SELECT state, reading_state, count(*) AS total, min(depth) AS min_depth,
+            max(depth) AS max_depth
+        FROM works GROUP BY state, reading_state ORDER BY state, reading_state
+    """):
+        print(json.dumps(dict(row)))
+    print("Citation edges:", db.execute("""
+        SELECT count(*) FROM (SELECT DISTINCT citing, cited FROM citations)
+    """).fetchone()[0])
+    print("Works needing an individual lookup:",
+          db.execute("SELECT count(*) FROM skipped_in_batch JOIN works ON id = work_id "
+                     "WHERE state IN ('queued', 'retry')").fetchone()[0])
+    print("Queue by depth:")
+    for row in db.execute("""
+        SELECT depth, state, count(*) AS total FROM works
+        WHERE state IN ('queued', 'retry', 'unavailable')
+        GROUP BY depth, state ORDER BY depth, state
+    """):
+        print(json.dumps(dict(row)))
+    for row in db.execute("""
+        SELECT seeds.work_id, evidence, state, canonical_id, error
+        FROM seeds JOIN works ON id = seeds.work_id ORDER BY seeds.work_id
+    """):
+        print(json.dumps(dict(row)))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--db", default="crawl/citations.sqlite")
+    commands = parser.add_subparsers(dest="command", required=True)
+    add = commands.add_parser("seed")
+    add.add_argument("ids", nargs="+")
+    add.add_argument("--evidence", required=True)
+    crawl = commands.add_parser("run")
+    crawl.add_argument("--max-depth", type=int, default=32, choices=range(33), metavar="0..32")
+    crawl.add_argument("--max-fetches", type=int)
+    commands.add_parser("status")
+    imported = commands.add_parser("import-record")
+    imported.add_argument("id")
+    imported.add_argument("filename", type=argparse.FileType())
+    batch = commands.add_parser("batch-url")
+    batch.add_argument("--max-depth", type=int, default=32, choices=range(1, 33),
+                       metavar="1..32")
+    batch.add_argument("--limit", type=int, default=100, choices=range(1, 101),
+                       metavar="1..100")
+    batch_import = commands.add_parser("import-batch")
+    batch_import.add_argument("filename", type=argparse.FileType())
+    batch_import.add_argument("--evidence", required=True)
+    snapshot = commands.add_parser("snapshot")
+    snapshot.add_argument("filename")
+    mark = commands.add_parser("mark")
+    mark.add_argument("id")
+    mark.add_argument("state", choices=("read", "summarized"))
+    mark.add_argument("--evidence", required=True)
+    args = parser.parse_args()
+    with closing(connect(args.db)) as db:
+        if args.command == "seed":
+            seed(db, args.ids, args.evidence)
+        elif args.command == "run":
+            run(db, args.max_depth, args.max_fetches)
+        elif args.command == "status":
+            status(db)
+        elif args.command == "batch-url":
+            batch_url(db, args.max_depth, args.limit)
+        elif args.command == "import-batch":
+            with args.filename:
+                records = json.load(args.filename)["results"]
+            evidence_url = urlsplit(args.evidence)
+            query = parse_qs(evidence_url.query)
+            if (evidence_url.scheme, evidence_url.netloc, evidence_url.path) != (
+                "https", "api.openalex.org", "/works"
+            ) or query.keys() - {"per_page", "filter", "select"}:
+                parser.error("Batch evidence must be an OpenAlex works URL without credentials.")
+            filters = query.get("filter", [""])[0]
+            if not filters.startswith("openalex:"):
+                parser.error("Batch evidence must include the OpenAlex ID filter.")
+            requested = {work_id(key) for key in filters.removeprefix("openalex:").split("|")}
+            received = {work_id(record["id"]) for record in records}
+            if received - requested:
+                parser.error("Batch response includes works outside the URL filter.")
+            for record in records:
+                key = work_id(record["id"])
+                row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
+                if row is None:
+                    parser.error(f"Batch work is not in the queue: {key}")
+                ingest(db, row, record, args.evidence)
+            with db:
+                db.executemany("INSERT OR REPLACE INTO skipped_in_batch VALUES (?, ?)",
+                               ((key, args.evidence) for key in requested - received))
+            print(f"Imported {len(records)} works. {len(requested - received)} "
+                  "IDs need individual lookup.")
+        elif args.command == "snapshot":
+            if os.path.exists(args.filename):
+                parser.error("Snapshot destination already exists.")
+            with closing(sqlite3.connect(args.filename)) as output:
+                db.backup(output)
+        else:
+            key = lookup(args.id)
+            row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
+            if row is None:
+                parser.error(f"Unknown work: {args.id}")
+            if args.command == "import-record":
+                with args.filename:
+                    ingest(db, row, json.load(args.filename))
+            else:
+                with db:
+                    db.execute("""
+                        UPDATE works SET reading_state = ?, reading_evidence = ? WHERE id = ?
+                    """, (args.state, args.evidence, row["canonical_id"] or key))
+
+
+if __name__ == "__main__":
+    main()

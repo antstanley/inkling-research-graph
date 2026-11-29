@@ -1,0 +1,53 @@
+# Academic citation crawl
+
+The crawler records OpenAlex work metadata and outgoing citations in SQLite. The article seeds start at depth 1. Each citation adds one hop, and work IDs and aliases are deduplicated. The default lookup limit is depth 32. A fetched work may expose children beyond the lookup limit, so the frontier can contain depth 33 even if every eligible work has been looked up.
+
+Start a new local queue from the repository root.
+
+```sh
+python3 crawl/citations.py seed 2510.12872 2604.03143 \
+  --evidence https://eriskii.net/research/inkling-ikv
+python3 crawl/citations.py run --max-depth 32
+python3 crawl/citations.py status
+```
+
+Run the same command to resume. Lookups retry after network errors, rate limits and service errors. HTTP 404 and 410 become unavailable. Supply `OPENALEX_API_KEY` if your access requires authentication. A run can stop with pending work when a request fails or when retry timestamps are in the future. Inspect `status` for the remaining frontier.
+
+The singleton runner starts at most four requests per second. The batch loop sends one request at a time and stops on an HTTP error, including a rate limit or exhausted daily budget. Both check that the database volume has at least 512 MiB free before requesting more data. See the [OpenAlex authentication and rate limit reference](https://help.openalex.org/api/authentication/).
+
+## Batch imports
+
+After the initial seed records are resolved, fetch up to 100 OpenAlex IDs at a time. This loop uses an anonymous OpenAlex URL. A batch can omit IDs that should be queried individually. The crawler preserves those records for the singleton `run` command.
+
+```sh
+batch_file=$(mktemp)
+while batch_url=$(python3 crawl/citations.py batch-url --max-depth 32) && [ -n "$batch_url" ]; do
+  curl -L --fail --max-time 30 -o "$batch_file" "$batch_url" || break
+  python3 crawl/citations.py import-batch "$batch_file" --evidence "$batch_url" || break
+  sleep 1
+done
+rm -f "$batch_file"
+python3 crawl/citations.py status
+```
+
+When working with an already-fetched, complete OpenAlex work response, use `import-record ARXIV_ID FILE` or `import-record OPENALEX_ID FILE`. The result must contain its canonical OpenAlex ID and `referenced_works`.
+
+## Evidence and reading progress
+
+- `seeds` records the source that links each starting work.
+- `works` stores each lookup, its shortest observed depth, retry time, canonical ID when resolved, fetched metadata, and review progress.
+- `citations` connects citing and cited IDs. Its `source_id` joins `sources` to identify the exact metadata endpoint that reported the edge.
+- `skipped_in_batch` records IDs omitted in batch responses for which an individual lookup is still useful.
+
+The OpenAlex graph reflects that index's historical coverage. An indexed edge is metadata evidence. A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
+
+## Transfer
+
+Create a consistent, independently resumable copy with `python3 crawl/citations.py snapshot PATH`. Pass `--db PATH` before a command to use the copied state.
+
+The included snapshot contains 1,879 fetched work records and 89,460 distinct citation edges. It has a partially processed depth-3 queue and a discovered frontier at depth 4. Two papers are marked summarized. Nine IDs omitted in batch results still need singleton lookups.
+
+```sh
+gzip -dc crawl/citations-snapshot.sqlite.gz > crawl/restored.sqlite
+python3 crawl/citations.py --db crawl/restored.sqlite status
+```
