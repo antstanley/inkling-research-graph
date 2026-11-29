@@ -1,4 +1,74 @@
 citing_note	target	source_locator	relation
+notes/expanded/W4394778349.md	https://aclanthology.org/C69-7001/	https://arxiv.org/html/2404.06654v3#bib.bib40	citation verified against publication
+notes/expanded/W4394778349.md	https://aclanthology.org/P10-1142/	https://arxiv.org/html/2404.06654v3#bib.bib58	citation verified against publication
+notes/expanded/W4394778349.md	https://arxiv.org/abs/1706.03762	https://arxiv.org/html/2404.06654v3#bib.bib81	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2108.12409	https://arxiv.org/html/2404.06654v3#bib.bib64	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2111.00396	https://arxiv.org/html/2404.06654v3#bib.bib30	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2111.12763	https://arxiv.org/html/2404.06654v3#bib.bib35	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2404.06654v3#bib.bib18	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2212.14052	https://arxiv.org/html/2404.06654v3#bib.bib23	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2305.16300	https://arxiv.org/html/2404.06654v3#bib.bib57	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2306.07174	https://arxiv.org/html/2404.06654v3#bib.bib82	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2306.15595	https://arxiv.org/html/2404.06654v3#bib.bib13	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2307.03170	https://arxiv.org/html/2404.06654v3#bib.bib79	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2307.11088	https://arxiv.org/html/2404.06654v3#bib.bib4	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2309.00071	https://arxiv.org/html/2404.06654v3#bib.bib62	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2309.10400	https://arxiv.org/html/2404.06654v3#bib.bib97	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2309.12307	https://arxiv.org/html/2404.06654v3#bib.bib14	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2309.16575	https://arxiv.org/html/2404.06654v3#bib.bib74	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2404.06654v3#bib.bib87	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2310.01889	https://arxiv.org/html/2404.06654v3#bib.bib48	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2310.03025	https://arxiv.org/html/2404.06654v3#bib.bib89	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2312.04927	https://arxiv.org/html/2404.06654v3#bib.bib7	citation verified against author preprint
+notes/expanded/W4394778349.md	https://arxiv.org/abs/2406.12793	https://arxiv.org/html/2404.06654v3#bib.bib26	citation verified against author preprint
+notes/expanded/W4394778349.md	https://discourses.org/wp-content/uploads/2022/06/Teun-A-van-Dijk-Walter-Kintsch-1983-Strategies-Of-Discourse-Comprehension.pdf	https://arxiv.org/html/2404.06654v3#bib.bib80	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.1073/pnas.79.8.2554	https://arxiv.org/html/2404.06654v3#bib.bib32	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.1145/3600006.3613165	https://arxiv.org/html/2404.06654v3#bib.bib43	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.1162/tacl_a_00475	https://arxiv.org/html/2404.06654v3#bib.bib78	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.1162/tacl_a_00547	https://arxiv.org/html/2404.06654v3#bib.bib33	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.1162/tacl_a_00638	https://arxiv.org/html/2404.06654v3#bib.bib52	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2020.acl-main.442	https://arxiv.org/html/2404.06654v3#bib.bib67	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2022.acl-long.375	https://arxiv.org/html/2404.06654v3#bib.bib53	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2022.findings-aacl.29	https://arxiv.org/html/2404.06654v3#bib.bib84	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2022.naacl-main.271	https://arxiv.org/html/2404.06654v3#bib.bib70	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2023.acl-long.816	https://arxiv.org/html/2404.06654v3#bib.bib72	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2023.findings-emnlp.536	https://arxiv.org/html/2404.06654v3#bib.bib68	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/2023.findings-emnlp.936	https://arxiv.org/html/2404.06654v3#bib.bib61	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/D18-1259	https://arxiv.org/html/2404.06654v3#bib.bib92	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.18653/v1/P18-2124	https://arxiv.org/html/2404.06654v3#bib.bib65	citation verified against publication
+notes/expanded/W4394778349.md	https://doi.org/10.4159/harvard.9780674434929	https://arxiv.org/html/2404.06654v3#bib.bib41	citation verified against publication
+notes/expanded/W4394778349.md	https://proceedings.mlr.press/v202/fu23a.html	https://arxiv.org/html/2404.06654v3#bib.bib24	citation verified against publication
+notes/expanded/W4394778349.md	https://proceedings.mlr.press/v202/poli23a.html	https://arxiv.org/html/2404.06654v3#bib.bib63	citation verified against publication
+notes/expanded/W4394778349.md	https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html	https://arxiv.org/html/2404.06654v3#bib.bib59	citation verified against publication
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2406.10774v2#bib.bib21	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2205.14135	https://arxiv.org/html/2406.10774v2#bib.bib3	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2406.10774v2#bib.bib22	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2406.10774v2#bib.bib28	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2307.03170	https://arxiv.org/html/2406.10774v2#bib.bib23	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2406.10774v2#bib.bib2	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2309.00071	https://arxiv.org/html/2406.10774v2#bib.bib18	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2406.10774v2#bib.bib24	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2406.10774v2#bib.bib5	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2310.05209	https://arxiv.org/html/2406.10774v2#bib.bib12	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2310.19102	https://arxiv.org/html/2406.10774v2#bib.bib29	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2312.04985	https://arxiv.org/html/2406.10774v2#bib.bib20	citation verified against author preprint
+notes/expanded/W4399794499.md	https://arxiv.org/abs/2402.08268	https://arxiv.org/html/2406.10774v2#bib.bib11	citation verified against author preprint
+notes/expanded/W4399794499.md	https://doi.org/10.1145/3600006.3613165	https://arxiv.org/html/2406.10774v2#bib.bib9	citation verified against publication
+notes/expanded/W4399794499.md	https://doi.org/10.18653/v1/2021.naacl-main.365	https://arxiv.org/html/2406.10774v2#bib.bib4	citation verified against publication
+notes/expanded/W4399794499.md	https://doi.org/10.18653/v1/D18-1259	https://arxiv.org/html/2406.10774v2#bib.bib25	citation verified against publication
+notes/expanded/W4403851196.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2409.15355v5#bib.bib12	citation verified against author preprint
+notes/expanded/W4403851196.md	https://arxiv.org/abs/2103.03874	https://arxiv.org/html/2409.15355v5#bib.bib13	citation verified against author preprint
+notes/expanded/W4403851196.md	https://arxiv.org/abs/2107.03374	https://arxiv.org/html/2409.15355v5#bib.bib5	citation verified against author preprint
+notes/expanded/W4403851196.md	https://doi.org/10.1038/s41586-019-1724-z	https://arxiv.org/html/2409.15355v5#bib.bib35	citation verified against publication
+notes/expanded/W4416037017.md	https://arxiv.org/abs/2005.11401	https://arxiv.org/html/2410.07590v1#bib.bib15	citation verified against author preprint
+notes/expanded/W4416037017.md	https://doi.org/10.1016/j.neucom.2023.127063	https://arxiv.org/html/2410.07590v1#bib.bib24	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.1145/3651890.3672274	https://arxiv.org/html/2410.07590v1#bib.bib17	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.1162/tacl_a_00530	https://arxiv.org/html/2410.07590v1#bib.bib23	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.1162/tacl_a_00605	https://arxiv.org/html/2410.07590v1#bib.bib22	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.1609/aaai.v38i16.29728	https://arxiv.org/html/2410.07590v1#bib.bib4	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.52202/075280-1506	https://arxiv.org/html/2410.07590v1#bib.bib30	citation verified against publication
+notes/expanded/W4416037017.md	https://doi.org/10.59287/icaens.1127	https://arxiv.org/html/2410.07590v1#bib.bib25	citation verified against publication
+notes/expanded/W4416037017.md	https://proceedings.mlr.press/v162/borgeaud22a.html	https://arxiv.org/html/2410.07590v1#bib.bib2	citation verified against publication
 notes/papers/cacheblend.md	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2405.16444v3#bib.bib39	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/1702.08734v1	https://arxiv.org/html/2405.16444v3#bib.bib34	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/1706.03762v7	https://arxiv.org/html/2405.16444v3#bib.bib52	citation verified against publication
@@ -14,9 +84,15 @@ notes/papers/cacheblend.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/ht
 notes/papers/cacheblend.md	https://arxiv.org/abs/2403.05821v1	https://arxiv.org/html/2405.16444v3#bib.bib41	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/2403.11805v1	https://arxiv.org/html/2405.16444v3#bib.bib55	citation verified against publication
 notes/papers/cacheblend.md	https://arxiv.org/abs/2403.19708v1	https://arxiv.org/html/2405.16444v3#bib.bib21	citation verified against publication
+notes/papers/cacheblend.md	https://arxiv.org/abs/2404.09526	https://arxiv.org/html/2405.16444v3#bib.bib53	citation verified against author preprint
+notes/papers/cacheblend.md	https://doi.org/10.1145/1327452.1327492	https://arxiv.org/html/2405.16444v3#bib.bib18	citation verified against publication
+notes/papers/cacheblend.md	https://doi.org/10.1162/tacl_a_00475	https://arxiv.org/html/2405.16444v3#bib.bib51	citation verified against publication
+notes/papers/cacheblend.md	https://doi.org/10.1162/tacl_a_00605	https://arxiv.org/html/2405.16444v3#bib.bib48	citation verified against publication
+notes/papers/cacheblend.md	https://doi.org/10.18653/v1/D19-1410	https://arxiv.org/html/2405.16444v3#bib.bib49	citation verified against publication
 notes/papers/cacheblend.md	https://proceedings.neurips.cc/paper/2021/hash/9185f3ec501c674c7c788464a36e7fb3-Abstract.html	https://arxiv.org/html/2405.16444v3#bib.bib14	citation verified against publication
 notes/papers/cacheblend.md	https://www.usenix.org/conference/osdi22/presentation/yu	https://arxiv.org/html/2405.16444v3#bib.bib57	citation verified against publication
 notes/papers/epic.md	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2410.15332v3#bib.bib23	citation verified against publication
+notes/papers/epic.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2410.15332v3#bib.bib7	citation verified against author preprint
 notes/papers/epic.md	https://arxiv.org/abs/2202.01110	https://arxiv.org/html/2410.15332v3#bib.bib21	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2410.15332v3#bib.bib18	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2311.03285	https://arxiv.org/html/2410.15332v3#bib.bib29	citation verified against publication
@@ -24,23 +100,38 @@ notes/papers/epic.md	https://arxiv.org/abs/2311.18677	https://arxiv.org/html/241
 notes/papers/epic.md	https://arxiv.org/abs/2312.10997v2	https://arxiv.org/html/2410.15332v3#bib.bib10	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2401.11181v1	https://arxiv.org/html/2410.15332v3#bib.bib13	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2401.11240	https://arxiv.org/html/2410.15332v3#bib.bib22	citation verified against publication
+notes/papers/epic.md	https://arxiv.org/abs/2403.04652	https://arxiv.org/html/2410.15332v3#bib.bib33	citation verified against author preprint
 notes/papers/epic.md	https://arxiv.org/abs/2404.12457v1	https://arxiv.org/html/2410.15332v3#bib.bib19	citation verified against publication
+notes/papers/epic.md	https://arxiv.org/abs/2404.14294	https://arxiv.org/html/2410.15332v3#bib.bib39	citation verified against author preprint
 notes/papers/epic.md	https://arxiv.org/abs/2406.10774	https://arxiv.org/html/2410.15332v3#bib.bib30	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2406.17565v1	https://arxiv.org/html/2410.15332v3#bib.bib12	citation verified against publication
+notes/papers/epic.md	https://arxiv.org/abs/2407.21783v1	https://arxiv.org/html/2410.15332v3#bib.bib9	citation verified against author preprint
 notes/papers/epic.md	https://arxiv.org/abs/2501.14417v2	https://arxiv.org/html/2410.15332v3#bib.bib16	citation verified against publication
 notes/papers/epic.md	https://arxiv.org/abs/2502.11147v1	https://arxiv.org/html/2410.15332v3#bib.bib15	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.1162/tacl_a_00605	https://arxiv.org/html/2410.15332v3#bib.bib28	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.18653/v1/2021.acl-long.316	https://arxiv.org/html/2410.15332v3#bib.bib25	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.18653/v1/2024.acl-long.172	https://arxiv.org/html/2410.15332v3#bib.bib6	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.18653/v1/2024.naacl-long.389	https://arxiv.org/html/2410.15332v3#bib.bib17	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.52202/075280-1506	https://arxiv.org/html/2410.15332v3#bib.bib36	citation verified against publication
+notes/papers/epic.md	https://doi.org/10.52202/079017-3595	https://arxiv.org/html/2410.15332v3#bib.bib8	citation verified against publication
 notes/papers/epic.md	https://www.usenix.org/conference/fast25/presentation/qin	https://arxiv.org/html/2410.15332v3#bib.bib27	citation verified against publication
+notes/papers/epic.md	https://www.usenix.org/conference/osdi22/presentation/yu	https://arxiv.org/html/2410.15332v3#bib.bib34	citation verified against publication
+notes/papers/epic.md	https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin	https://arxiv.org/html/2410.15332v3#bib.bib38	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/1806.08804	https://arxiv.org/html/2510.12872v2#bib.bib61	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2006.04710	https://arxiv.org/html/2510.12872v2#bib.bib20	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2010.11418	https://arxiv.org/html/2510.12872v2#bib.bib29	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2309.11268	https://arxiv.org/html/2510.12872v2#bib.bib51	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2311.05596	https://arxiv.org/html/2510.12872v2#bib.bib32	citation verified against publication
+notes/papers/kvcomm.md	https://arxiv.org/abs/2404.09526	https://arxiv.org/html/2510.12872v2#bib.bib46	citation verified against author preprint
 notes/papers/kvcomm.md	https://arxiv.org/abs/2410.02506	https://arxiv.org/html/2510.12872v2#bib.bib65	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2502.05957	https://arxiv.org/html/2510.12872v2#bib.bib17	citation verified against publication
 notes/papers/kvcomm.md	https://arxiv.org/abs/2509.25541v1	https://arxiv.org/html/2510.12872v2#bib.bib42	citation verified against publication
 notes/papers/kvcomm.md	https://doi.org/10.1145/3698364.3705347	https://arxiv.org/html/2510.12872v2#bib.bib3	citation verified against publication
 notes/papers/kvcomm.md	https://doi.org/10.1609/aaaiss.v5i1.35586	https://arxiv.org/html/2510.12872v2#bib.bib30	citation verified against publication
+notes/papers/kvcomm.md	https://doi.org/10.18653/v1/2024.findings-acl.181	https://arxiv.org/html/2510.12872v2#bib.bib63	citation verified against publication
 notes/papers/kvcomm.md	https://doi.org/10.2307/1422689	https://arxiv.org/html/2510.12872v2#bib.bib36	citation verified against publication
+notes/papers/kvcomm.md	https://doi.org/10.52202/075280-0242	https://arxiv.org/html/2510.12872v2#bib.bib9	citation verified against publication
+notes/papers/kvcomm.md	https://doi.org/10.52202/079017-0010	https://arxiv.org/html/2510.12872v2#bib.bib60	citation verified against publication
 notes/papers/kvcomm.md	https://github.com/Significant-Gravitas/AutoGPT	https://arxiv.org/html/2510.12872v2#bib.bib35	citation verified against publication
 notes/papers/kvlink.md	https://aclanthology.org/2022.coling-1.414/	https://arxiv.org/html/2502.16002v4#bib.bib19	citation verified against publication
 notes/papers/kvlink.md	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2502.16002v4#bib.bib55	citation verified against publication
