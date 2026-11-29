@@ -109,22 +109,22 @@ https://containertoolbx.org/	reviewed	notes/web/sol/source-2809e24613306698.md	1
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	insufficient source	Insufficient publisher prose	1795944749
 https://coveralls.io/	reviewed	notes/web/sol/source-561cb1b5833c081a.md	1795947584
 https://cppcheck.sourceforge.io/	reviewed	notes/web/sol/source-fabd876dda07ec48.md	1795947584
-https://cppreference.com/	partial review	Summary run produced a tool or other unexpected action	1795947613
+https://cppreference.com/	partial review	Finding lacks a valid consecutive source excerpt	1795947864
 https://creativecommons.org/publicdomain/zero/1.0	reviewed	notes/web/sol/source-f96234b795f3267e.md	1795947584
 https://crfm.stanford.edu/2023/03/13/alpaca.html	reviewed	notes/web/sol/source-d5b0a6f60e225bc9.md	1795944766
 https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	reviewed	notes/web/sol/source-dfc26e2f8a7a7788.md	1795947584
-https://cs.wikipedia.org/wiki/Univerz%C3%A1ln%C4%9B_unik%C3%A1tn%C3%AD_identifik%C3%A1tor	partial review	Summary run produced a tool or other unexpected action	1795947613
+https://cs.wikipedia.org/wiki/Univerz%C3%A1ln%C4%9B_unik%C3%A1tn%C3%AD_identifik%C3%A1tor	reviewed	notes/web/sol/source-741567cfa3e884e4.md	1795947805
 https://curl.se/	reviewed	notes/web/sol/source-e0820a6e4fb395da.md	1795944766
 https://datasciencedojo.com/agentic-ai-bootcamp	reviewed	notes/web/sol/source-05133b9fd795725d.md	1795944779
 https://datasciencedojo.com/blog/a-guide-to-llm-evaluation	reviewed	notes/web/sol/source-76a2192fecd3f4ad.md	1795944779
 https://datasciencedojo.com/blog/ai-hallucinations	reviewed	notes/web/sol/source-9026b5daf148c478.md	1795944779
-https://datasciencedojo.com/blog/best-large-language-models	partial review	Summary run produced a tool or other unexpected action	1795947613
+https://datasciencedojo.com/blog/best-large-language-models	reviewed	notes/web/sol/source-c3308282d6c9eb98.md	1795947805
 https://datasciencedojo.com/blog/claude-fable-5-1-performance-and-safety	reviewed	notes/web/sol/source-1433ed20f6fe1493.md	1795944780
 https://datasciencedojo.com/blog/datasets-data-science-skills	reviewed	notes/web/sol/source-70e82b1628a73a6e.md	1795944780
-https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation	partial review	Summary run produced a tool or other unexpected action	1795947613
+https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation	partial review	Unexpected finding count	1795947880
 https://datasciencedojo.com/blog/large-language-models-modern-data-engineering	reviewed	notes/web/sol/source-5a0437c0eaaf38b5.md	1795944780
-https://datasciencedojo.com/blog/llama-2-fine-tuning	partial review	Summary run produced a tool or other unexpected action	1795947614
-https://datasciencedojo.com/blog/llm	reviewed	notes/web/sol/source-7a512f572a098530.md	1795944794
+https://datasciencedojo.com/blog/llama-2-fine-tuning	reviewed	notes/web/sol/source-7c6889124af3cb8b.md	1795947880
+https://datasciencedojo.com/blog/llm	reviewed	notes/web/sol/source-7a512f572a098530.md	1795947880
 https://datasciencedojo.com/blog/llm-for-lawyers	reviewed	notes/web/sol/source-be811cfb17ce0101.md	1795944794
 https://datasciencedojo.com/blog/model-gateway-ai-agents	reviewed	notes/web/sol/source-76e6ced57782075d.md	1795944794
 https://datasciencedojo.com/blog/nlp-techniques-and-tasks	reviewed	notes/web/sol/source-3066b835a4a9aad9.md	1795944794
@@ -133,11 +133,16 @@ https://datasciencedojo.com/blog/orchestration-frameworks	reviewed	notes/web/sol
 https://datasciencedojo.com/blog/rag	reviewed	notes/web/sol/source-ed12b69aa28152ea.md	1795944795
 https://datasciencedojo.com/blog/rag-with-llamaindex	reviewed	notes/web/sol/source-1ae56d8b58cd5d79.md	1795945671
 https://datasciencedojo.com/llm-bootcamp	reviewed	notes/web/sol/source-a0233efd1a08b7b3.md	1795944809
-https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01	reviewed	notes/web/sol/source-7b8e70e60caaeb35.md	1795944809
+https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01	reviewed	notes/web/sol/source-7b8e70e60caaeb35.md	1795947881
+https://datatracker.ietf.org/person/michael@verisignlabs.com	reviewed	notes/web/sol/source-80ace173ff5a9a54.md	1795947881
+https://datatracker.ietf.org/person/paulle@microsoft.com	reviewed	notes/web/sol/source-3401f6ebc4e7def4.md	1795947881
 https://dawn.googlesource.com/dawn	reviewed	notes/web/sol/source-5b169a3884b3a1da.md	1795944809
 https://dawn.googlesource.com/dawn/+/refs/heads/main/docs/quickstart-cmake.md	reviewed	notes/web/sol/source-da106dd2eaae0bdc.md	1795944810
 https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	reviewed	notes/web/sol/source-446c8119a005bd23.md	1795944810
+https://de.wikipedia.org/wiki/Liste_der_ISO-639-Sprachcodes	reviewed	notes/web/sol/source-d13f3aec0db5b957.md	1795947895
+https://de.wikipedia.org/wiki/Universally_Unique_Identifier	reviewed	notes/web/sol/source-74eac053293194ef.md	1795947895
 https://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	notes/web/sol/source-1adacd3e828d1c19.md	1795944810
+https://developer.android.com/ndk	reviewed	notes/web/sol/source-2d6ebf43a21e5b6c.md	1795947895
 https://developer.android.com/ndk/guides/stable_apis	reviewed	notes/web/sol/source-30ee82246a210bef.md	1795944810
 https://developer.apple.com/library/mac	insufficient source	Insufficient publisher prose	1795944795
 https://developer.mthreads.com/musa/musa-sdk	invalid response	Finding lacks a valid consecutive source excerpt	1795944810
@@ -146,14 +151,14 @@ https://developer.nvidia.com/cuda-downloads	insufficient source	Insufficient pub
 https://developer.nvidia.com/cuda-gpus	reviewed	notes/web/sol/source-a6f673b3c44ce8cb.md	1795944827
 https://developer.nvidia.com/cuda-toolkit	reviewed	notes/web/sol/source-ff768ad9d0a5d958.md	1795944827
 https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count	reviewed	notes/web/sol/source-bcafc4b5bcea1b0b.md	1795944827
-https://docs.anthropic.com/en/docs/claude-code/skills	reviewed	notes/web/sol/source-542f21c1085b8849.md	1795944827
+https://docs.anthropic.com/en/docs/claude-code/skills	reviewed	notes/web/sol/source-542f21c1085b8849.md	1795947971
 https://docs.google.com/presentation/d/15JEdEBjm32qBbqeYM6DK6G-3mUJd7FAJu-qEzj8IYLQ/edit?usp=sharing	insufficient source	Insufficient publisher prose	1795944811
-https://docs.langchain.com/	reviewed	notes/web/sol/source-2ce72577cffa015a.md	1795944827
+https://docs.langchain.com/	reviewed	notes/web/sol/source-2ce72577cffa015a.md	1795948017
 https://docs.langchain.com/langsmith/agent-server	reviewed	notes/web/sol/source-3237467a980657f5.md	1795944827
 https://docs.langchain.com/langsmith/engine	reviewed	notes/web/sol/source-ae2a753794c1f761.md	1795944827
-https://docs.langchain.com/langsmith/observability	reviewed	notes/web/sol/source-dc33f6d564123a07.md	1795944840
+https://docs.langchain.com/langsmith/observability	reviewed	notes/web/sol/source-dc33f6d564123a07.md	1795948018
 https://docs.langchain.com/langsmith/python/managed-deep-agents-overview	reviewed	notes/web/sol/source-4f5d10bc520b97bc.md	1795944840
-https://docs.langchain.com/langsmith/trace-with-langchain	reviewed	notes/web/sol/source-b1345a2b3d46f6b8.md	1795944840
+https://docs.langchain.com/langsmith/trace-with-langchain	partial review	1/2 chunks verified	1795948018
 https://docs.langchain.com/oss/python/deepagents/overview	reviewed	notes/web/sol/source-6f3fda49171ef15f.md	1795944840
 https://docs.langchain.com/oss/python/integrations/providers/overview	reviewed	notes/web/sol/source-504901d1b0e7153e.md	1795944841
 https://docs.langchain.com/oss/python/langchain/agents	reviewed	notes/web/sol/source-f11ebc5c64e4c893.md	1795944841

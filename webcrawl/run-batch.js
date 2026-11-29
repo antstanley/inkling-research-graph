@@ -9,18 +9,21 @@
     max_output_tokens: 5000,
   });
   const verb = ["python3", "webcrawl/extract.py", "--db", database];
-  const queue = await execute([...verb, "pending", "--count", count, ...focus.flatMap(url => ["--focus", url])]);
+  const queue = await execute([
+    ...verb, "pending", "--count", count, "--spread-hosts", ...focus.flatMap(url => ["--focus", url]),
+  ]);
   if (queue.exit_code !== 0) throw new Error(queue.output);
   const urls = JSON.parse(queue.output);
   const temporary = await execute(["mktemp", "-d", "/tmp/inkling-citations.XXXXXX"]);
   if (temporary.exit_code !== 0) throw new Error(temporary.output);
   const directory = temporary.output.trim();
   const transport = [
-    "curl", "-L", "--fail", "-sS", "--noproxy", "*", "--proto", "=http,https",
+    "curl", "-L", "--fail", "-sS", "--globoff", "--noproxy", "*", "--proto", "=http,https",
     "--proto-redir", "=http,https", "--max-redirs", "0", "--no-netrc",
     "--disallow-username-in-url", "--header", "Authorization:", "--header", "Cookie:",
     "--max-time", "15",
   ];
+  const userAgent = "InklingResearchBot/1.0 (https://github.com/antstanley/inkling-research-graph)";
   const config = await execute(["python3", "webcrawl/public_fetch.py", "--check-config"]);
   if (config.exit_code !== 0) throw new Error(config.output);
   const dns = new Map();
@@ -55,14 +58,28 @@
         return { exitcode: 2, blocked: true, errormsg: validation.output.trim(), redirects };
       }
       const destination = JSON.parse(validation.output);
+      if (hop > 0) {
+        const cooldown = await execute([...verb, "host-cooldown", destination.host]);
+        if (cooldown.exit_code !== 0) throw new Error("Host cooldown unavailable");
+        const deferred_until = Number(cooldown.output.trim());
+        if (deferred_until > Date.now() / 1000) {
+          return {
+            exitcode: 1, deferred_until, redirects, url_effective: destination.url,
+            errormsg: "Redirect destination is in publisher cooldown",
+          };
+        }
+      }
       const resolved = await resolve(destination);
       if (!resolved.pin) {
-        return { exitcode: 6, blocked: resolved.blocked, errormsg: resolved.error, redirects };
+        return {
+          exitcode: 6, blocked: resolved.blocked, errormsg: resolved.error, redirects,
+          url_effective: destination.url,
+        };
       }
-      const writeOut = "%{http_code}\\n%{exitcode}\\n%{content_type}\\n%{redirect_url}\\n%{errormsg}\\n";
+      const writeOut = "%{http_code}\\n%{exitcode}\\n%{content_type}\\n%{redirect_url}\\n%{errormsg}\\n%header{retry-after}\\n";
       const response = await execute([
         ...transport, "--resolve", resolved.pin, "--max-filesize", "2500000",
-        "-o", body, "-w", writeOut, "--", destination.url,
+        "--user-agent", userAgent, "-o", body, "-w", writeOut, "--", destination.url,
       ]);
       const lines = response.output.split("\n");
       const start = lines.findIndex((line) => /^\d{3}$/.test(line));
@@ -71,18 +88,30 @@
       }
       const http_code = Number(lines[start]);
       const exitcode = Number(lines[start + 1]);
-      const [content_type, redirect_url, errormsg] = lines.slice(start + 2, start + 5);
+      const [content_type, redirect_url, errormsg, retryHeader] = lines.slice(start + 2, start + 6);
       const url_effective = destination.url;
+      const retry_after = /^\d+$/.test(retryHeader || "")
+        ? Number(retryHeader)
+        : Math.max(0, Math.ceil((Date.parse(retryHeader) - Date.now()) / 1000));
       if (http_code >= 300 && http_code < 400 && redirect_url) {
         const next = await execute(["python3", "webcrawl/public_fetch.py", redirect_url]);
         if (next.exit_code !== 0) {
-          return { exitcode: 2, blocked: true, http_code, errormsg: "Redirect destination is disallowed", redirects };
+          let blocked_redirect_host = "";
+          try {
+            blocked_redirect_host = new URL(redirect_url).hostname;
+          } catch {
+            // The referral was malformed and has no hostname to retain.
+          }
+          return {
+            exitcode: 2, blocked: true, http_code, blocked_redirect_host, redirects,
+            url_effective, errormsg: next.output.trim() || "Redirect destination is disallowed",
+          };
         }
         current = JSON.parse(next.output).url;
         redirects.push({ source: destination.url, target: current, status: http_code });
         continue;
       }
-      return { url_effective, content_type, http_code, exitcode, errormsg, redirects };
+      return { url_effective, content_type, http_code, exitcode, errormsg, retry_after, redirects };
     }
     return { exitcode: 47, blocked: true, errormsg: "Redirect limit reached", redirects };
   };

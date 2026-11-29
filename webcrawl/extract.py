@@ -26,6 +26,7 @@ SNAPSHOT_TABLES = (
     ("readings", "url"),
     ("reading_chunks", "url, fingerprint, ordinal"),
     ("blocked_referrals", "source, target_host, anchor, locator"),
+    ("host_cooldowns", "host"),
 )
 ASSET_EXTENSIONS = {
     ".avif", ".css", ".gif", ".ico", ".jpeg", ".jpg", ".mp3", ".mp4", ".otf", ".png",
@@ -38,6 +39,9 @@ VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
 IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
 NAVIGATION_ANCHOR = re.compile(r"^(?:back to top|edit this page)$", re.I)
+WIKIMEDIA_DOMAINS = ("wikipedia.org", "wikimedia.org", "wikimediafoundation.org", "wikidata.org",
+                     "mediawiki.org", "wiktionary.org", "wikibooks.org", "wikinews.org",
+                     "wikiquote.org", "wikisource.org", "wikiversity.org", "wikivoyage.org")
 
 
 def open_database(path):
@@ -73,9 +77,43 @@ def open_database(path):
     CREATE TABLE IF NOT EXISTS local_bodies (
         fingerprint TEXT PRIMARY KEY, path TEXT UNIQUE NOT NULL
     );
+    CREATE TABLE IF NOT EXISTS host_cooldowns (
+        host TEXT PRIMARY KEY, retry_at REAL NOT NULL
+    );
     CREATE INDEX IF NOT EXISTS queue_order ON documents (status, depth, retry_at);
     """)
     return db
+
+
+def crawl_host(host):
+    if host and any(host == domain or host.endswith("." + domain) for domain in WIKIMEDIA_DOMAINS):
+        return "wikimedia.org"
+    return host
+
+
+def pending_urls(db, count, focus, spread_hosts):
+    now = time.time()
+    cooling = {row["host"] for row in db.execute(
+        "SELECT host FROM host_cooldowns WHERE retry_at>?", (now,)
+    )}
+    chosen = []
+    hosts = set()
+    shallowest = None
+    for url, depth in db.execute("""
+        SELECT url, depth FROM documents WHERE status IN ('pending', 'retry')
+        AND depth <= ? AND retry_at <= ? ORDER BY depth, attempts, url
+    """, (MAX_DEPTH, now)):
+        if len(chosen) >= count or (spread_hosts and shallowest is not None and depth != shallowest):
+            break
+        if focus and url not in focus:
+            continue
+        host = crawl_host(urlsplit(url).hostname)
+        if host in cooling or (spread_hosts and host in hosts):
+            continue
+        chosen.append(url)
+        shallowest = depth
+        hosts.add(host)
+    return chosen
 
 
 def enqueue(db, url, depth):
@@ -253,14 +291,27 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     effective = metadata.get("url_effective") or url
     http_status = metadata.get("http_code", 0)
     mime = (metadata.get("content_type") or "").split(";")[0].lower()
+    if blocked_host := metadata.get("blocked_redirect_host"):
+        record_blocked_referral(db, url, f"https://{blocked_host}/", "", "",
+                                metadata.get("errormsg") or "Blocked redirect")
+    now = time.time()
+    backoff = min(3600, 60 * 2 ** (record["attempts"] + 1))
+    host = crawl_host(urlsplit(effective).hostname)
+    retry_after = metadata.get("retry_after") or 0
+    if host and (http_status == 429 or http_status == 503 and retry_after):
+        db.execute("""
+            INSERT INTO host_cooldowns VALUES (?, ?)
+            ON CONFLICT(host) DO UPDATE SET retry_at=max(retry_at, excluded.retry_at)
+        """, (host, now + max(backoff, retry_after)))
     if metadata.get("exitcode", 0) or not body_path.is_file():
-        attempts = record["attempts"] + 1
+        deferred_until = metadata.get("deferred_until") or 0
+        attempts = record["attempts"] + (0 if deferred_until else 1)
         retry = not metadata.get("blocked") and (http_status in {0, 408, 425, 429} or http_status >= 500)
         status = "retry" if retry and attempts < MAX_ATTEMPTS else "unavailable"
         error = metadata.get("errormsg") or f"HTTP {http_status}"
         db.execute("""
             UPDATE documents SET status=?, attempts=?, retry_at=?, effective_url=?, error=? WHERE url=?
-        """, (status, attempts, time.time() + min(3600, 60 * 2 ** attempts), effective, error, url))
+        """, (status, attempts, max(deferred_until, now + max(backoff, retry_after)), effective, error, url))
         return
     data = body_path.read_bytes()
     digest = sha256(data).hexdigest()
@@ -501,7 +552,7 @@ def restore_snapshot(db, directory, refetch_unreviewed):
     for table, _ in SNAPSHOT_TABLES:
         columns = db.execute(f"PRAGMA table_info({table})").fetchall()
         path = directory / f"{table}.tsv"
-        if table in {"reading_chunks", "blocked_referrals"} and not path.exists():
+        if table in {"reading_chunks", "blocked_referrals", "host_cooldowns"} and not path.exists():
             continue
         with path.open(newline="") as source:
             rows = csv.reader(source, delimiter="\t")
@@ -544,6 +595,9 @@ def main():
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
     pending.add_argument("--focus", action="append", default=[])
+    pending.add_argument("--spread-hosts", action="store_true")
+    cooldown = command.add_parser("host-cooldown")
+    cooldown.add_argument("host")
     receive = command.add_parser("ingest")
     receive.add_argument("url")
     receive.add_argument("body", type=Path)
@@ -568,13 +622,11 @@ def main():
         elif options.command == "refresh-traversal":
             refresh_traversal(db)
         elif options.command == "pending":
-            flags = (" AND url IN (" + ",".join("?" for _ in options.focus) + ")") if options.focus else ""
-            rows = db.execute("""
-                SELECT url FROM documents WHERE status IN ('pending', 'retry')
-                AND depth <= ? AND retry_at <= ?
-            """ + flags + " ORDER BY depth, attempts, url LIMIT ?",
-               (MAX_DEPTH, time.time(), *options.focus, options.count))
-            print(json.dumps([row["url"] for row in rows]))
+            print(json.dumps(pending_urls(db, options.count, set(options.focus), options.spread_hosts)))
+        elif options.command == "host-cooldown":
+            delay = db.execute("SELECT retry_at FROM host_cooldowns WHERE host=? AND retry_at>?",
+                               (crawl_host(options.host), time.time())).fetchone()
+            print(delay["retry_at"] if delay else 0)
         elif options.command == "ingest":
             ingest(db, options.url, options.body, json.loads(options.metadata))
         elif options.command == "snapshot":
