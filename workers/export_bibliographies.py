@@ -28,6 +28,8 @@ PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$
 PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
 PDF_DOTTED_NUMBER = re.compile(r"(?<!\S)([1-9]\d{0,3})\.\s+(?=[A-Z][\w'’ -]{1,60},\s*[A-Z]\.)")
+PDF_LINE_DOTTED_NUMBER = re.compile(r"^([1-9]\d{0,3})\.[ \t]+(?=[A-Z])", re.M)
+PDF_DOTTED_END = re.compile(r"^(?:Supplement\.|Acknowledg(?:e)?ments[.:])(?:\s|$)", re.I)
 PDF_AUTHOR_YEAR = re.compile(r"^[A-Z][^\n]{3,360}?\b(?:19|20)\d{2}[a-z]?\s*[.)]\s+\w")
 
 
@@ -85,6 +87,14 @@ def layout_author_year_entries(source, page):
     return [" ".join(lines[start:end]) for start, end in zip(starts, starts[1:] + [len(lines)])]
 
 
+def sequential_labels(matches, start):
+    entries = []
+    for match in matches:
+        if int(match[1]) == start + len(entries):
+            entries.append(match)
+    return entries
+
+
 def extract_pdf(source, layout=False):
     text = pdf_text(source, *(["-layout"] if layout else []))
     if text is None:
@@ -113,21 +123,27 @@ def extract_pdf(source, layout=False):
             break
         page = f"page={number}"
         flattened = " ".join(lines)
+        entry_source = flattened
         numbered = list(PDF_NUMBER.finditer(flattened))
         dotted = False
         if not numbered:
-            dotted_entries = []
-            for match in PDF_DOTTED_NUMBER.finditer(flattened):
-                if int(match[1]) == next_dotted_label + len(dotted_entries):
-                    dotted_entries.append(match)
+            dotted_entries = sequential_labels(PDF_DOTTED_NUMBER.finditer(flattened), next_dotted_label)
+            end = next((index for index, line in enumerate(lines) if PDF_DOTTED_END.match(line)), len(lines))
+            dotted_lines = lines[:end]
+            if dotted_lines and dotted_lines[-1].isdigit():
+                dotted_lines.pop()
+            line_source = "\n".join(dotted_lines)
+            line_entries = sequential_labels(PDF_LINE_DOTTED_NUMBER.finditer(line_source), next_dotted_label)
+            if len(line_entries) > len(dotted_entries) and (next_dotted_label > 1 or len(line_entries) >= 3):
+                dotted_entries, entry_source = line_entries, line_source
             if dotted_entries and (next_dotted_label > 1 or len(dotted_entries) > 1):
                 numbered = dotted_entries
                 next_dotted_label += len(dotted_entries)
                 dotted = True
         assigned = set()
         for index, item in enumerate(numbered):
-            end = numbered[index + 1].start() if index + 1 < len(numbered) else len(flattened)
-            entry = flattened[item.end():end].strip()
+            end = numbered[index + 1].start() if index + 1 < len(numbered) else len(entry_source)
+            entry = " ".join(entry_source[item.end():end].split())
             if len(entry) > 30:
                 target = identifier(entry)
                 if target:
@@ -288,8 +304,12 @@ def notes_index(notes, bibliography):
             continue
         name = json.loads(title[1]) if title[1].startswith('"') else title[1]
         name = name.replace("[", "\\[").replace("]", "\\]")
-        if "\nreviewed_chunks:" in raw or "\nreview_scope: Full " in raw:
+        review_scope = SCOPE.search(raw)
+        recorded_scope = review_scope[1].strip('"') if review_scope else ""
+        if "\nreviewed_chunks:" in raw or recorded_scope.startswith("Full "):
             scope = "Complete extracted-text review."
+        elif recorded_scope.startswith("Selected "):
+            scope = "Selected abstract passages." if "abstract" in recorded_scope else "Selected source passages."
         else:
             scope = "Source-linked findings."
         items.append(f"- [{name}]({note.name}) - {scope}")
