@@ -8,13 +8,13 @@ notes/github/erisinky.md	notes/github/technical-report.md	https://github.com/Eri
 notes/github/inkling-ikv.md	notes/github/harness-design.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	contains document
 notes/github/inkling-ikv.md	notes/github/research-notes.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	contains document
 notes/github/inkling-ikv.md	notes/github/benchmark-matrix.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	contains document
-notes/github/research-notes.md	https://arxiv.org/abs/2404.00456	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2405.16406	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2406.03482	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2502.02617	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2504.19874	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2402.02750	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2401.18079	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/quarot.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/spinquant.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/qjl.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/polarquant.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/turboquant.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/kivi.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/quantization/kvquant.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2303.06865	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2312.17238	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2401.14361	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
@@ -25,19 +25,19 @@ notes/github/research-notes.md	https://arxiv.org/abs/2406.19707	https://github.c
 notes/github/research-notes.md	https://arxiv.org/abs/2410.16179	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2505.02922	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd4b49379efac6e84186a3ffce108c37-Abstract.html	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2311.04934	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2405.16444	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2410.15332	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/prompt-cache.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/cacheblend.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/epic.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2410.07590	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2409.15355	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2502.16002	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://arxiv.org/abs/2510.09665	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/kvlink.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/papers/lmcache.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2506.06266	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	notes/papers/kvcomm.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	notes/papers/tokendance.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://dev.meta.ai/llama/models/llama-4	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://docs.cohere.com/v1/docs/command-a	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
-notes/github/research-notes.md	https://huggingface.co/docs/transformers/model_doc/smollm3	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/web/llama-4.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/web/command-a.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
+notes/github/research-notes.md	notes/web/smollm3.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2503.19786	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2505.09388	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
 notes/github/research-notes.md	https://arxiv.org/abs/2404.06654	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	named reference
@@ -138,7 +138,7 @@ notes/papers/tokendance.md	https://arxiv.org/abs/2405.19888	https://arxiv.org/ht
 notes/papers/tokendance.md	notes/papers/droidspeak.md	https://arxiv.org/html/2604.03143v1#bib.bib33	citation
 notes/papers/tokendance.md	notes/papers/cachegen.md	https://arxiv.org/html/2604.03143v1#bib.bib19	citation
 notes/papers/tokendance.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2604.03143v1#bib.bib36	citation
-notes/papers/tokendance.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2604.03143v1#bib.bib38	citation
+notes/papers/tokendance.md	notes/quantization/kivi.md	https://arxiv.org/html/2604.03143v1#bib.bib38	citation
 notes/papers/tokendance.md	notes/papers/autellix.md	https://arxiv.org/html/2604.03143v1#bib.bib22	citation
 notes/papers/tokendance.md	https://www.moltbook.com/	https://arxiv.org/html/2604.03143v1#bib.bib25	citation
 notes/papers/tokendance.md	https://github.com/openclaw/openclaw	https://arxiv.org/html/2604.03143v1#bib.bib24	citation
@@ -185,7 +185,7 @@ notes/papers/cacheblend.md	Prompt cache: Modular attention reuse for low-latency
 notes/papers/cacheblend.md	https://arxiv.org/abs/1911.12237	https://arxiv.org/html/2405.16444v3#bib.bib25	citation
 notes/papers/cacheblend.md	Mamba: Linear-time sequence modeling with selective state spaces, 2023	https://arxiv.org/html/2405.16444v3#bib.bib26	unresolved citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2011.01060	https://arxiv.org/html/2405.16444v3#bib.bib27	citation
-notes/papers/cacheblend.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2405.16444v3#bib.bib28	citation
+notes/papers/cacheblend.md	notes/quantization/kvquant.md	https://arxiv.org/html/2405.16444v3#bib.bib28	citation
 notes/papers/cacheblend.md	https://datasciencedojo.com/blog/rag-with-llamaindex/	https://arxiv.org/html/2405.16444v3#bib.bib29	citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2405.16444v3#bib.bib30	citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2310.05736	https://arxiv.org/html/2405.16444v3#bib.bib31	citation
@@ -202,7 +202,7 @@ notes/papers/cacheblend.md	Optimizing llm queries in relational workloads, 2024	
 notes/papers/cacheblend.md	notes/papers/cachegen.md	https://arxiv.org/html/2405.16444v3#bib.bib42	citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2405.16444v3#bib.bib43	citation
 notes/papers/cacheblend.md	Deja vu: Contextual sparsity for efficient llms at inference time	https://arxiv.org/html/2405.16444v3#bib.bib44	unresolved citation
-notes/papers/cacheblend.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2405.16444v3#bib.bib45	citation
+notes/papers/cacheblend.md	notes/quantization/kivi.md	https://arxiv.org/html/2405.16444v3#bib.bib45	citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2009.08553	https://arxiv.org/html/2405.16444v3#bib.bib46	citation
 notes/papers/cacheblend.md	https://arxiv.org/abs/2109.08406	https://arxiv.org/html/2405.16444v3#bib.bib47	citation
 notes/papers/cacheblend.md	In-context retrieval-augmented language models	https://arxiv.org/html/2405.16444v3#bib.bib48	unresolved citation
@@ -315,7 +315,7 @@ notes/papers/kvlink.md	H2o: heavy-hitter oracle for efficient generative inferen
 notes/papers/kvlink.md	https://arxiv.org/abs/2401.06104	https://arxiv.org/html/2502.16002v4#bib.bib27	citation
 notes/papers/kvlink.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2502.16002v4#bib.bib28	citation
 notes/papers/kvlink.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2502.16002v4#bib.bib26	citation
-notes/papers/kvlink.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2502.16002v4#bib.bib24	citation
+notes/papers/kvlink.md	notes/quantization/kivi.md	https://arxiv.org/html/2502.16002v4#bib.bib24	citation
 notes/papers/kvlink.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2502.16002v4#bib.bib57	citation
 notes/papers/kvlink.md	Atom: low-bit quantization for efficient and accurate llm serving	https://arxiv.org/html/2502.16002v4#bib.bib58	unresolved citation
 notes/papers/kvlink.md	Flexgen: high-throughput generative inference of large language models with a single gpu	https://arxiv.org/html/2502.16002v4#bib.bib59	unresolved citation
@@ -460,7 +460,7 @@ notes/papers/lmcache.md	https://www.usenix.org/conference/osdi24/presentation/le
 notes/papers/lmcache.md	https://arxiv.org/abs/2506.18879	https://arxiv.org/html/2510.09665v2#bib.bib5	citation
 notes/papers/lmcache.md	https://arxiv.org/abs/2404.14469	https://arxiv.org/html/2510.09665v2#bib.bib2	citation
 notes/papers/lmcache.md	notes/papers/cachegen.md	https://arxiv.org/html/2510.09665v2#bib.bib49	citation
-notes/papers/lmcache.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2510.09665v2#bib.bib37	citation
+notes/papers/lmcache.md	notes/quantization/kivi.md	https://arxiv.org/html/2510.09665v2#bib.bib37	citation
 notes/papers/lmcache.md	https://github.com/llm-d/llm-d	https://arxiv.org/html/2510.09665v2#bib.bib40	citation
 notes/papers/lmcache.md	https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/	https://arxiv.org/html/2510.09665v2#bib.bib12	citation
 notes/papers/lmcache.md	https://github.com/ai-dynamo/dynamo	https://arxiv.org/html/2510.09665v2#bib.bib42	citation
@@ -776,7 +776,7 @@ notes/papers/sglang.md	Model tells you what to discard: Adaptive kv cache compre
 notes/papers/sglang.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2312.07104v2#bib.bib12	citation
 notes/papers/sglang.md	https://github.com/guidance-ai/guidance	https://arxiv.org/html/2312.07104v2#bib.bib13	citation
 notes/papers/sglang.md	https://arxiv.org/abs/2009.03300	https://arxiv.org/html/2312.07104v2#bib.bib14	citation
-notes/papers/sglang.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2312.07104v2#bib.bib15	citation
+notes/papers/sglang.md	notes/quantization/kvquant.md	https://arxiv.org/html/2312.07104v2#bib.bib15	citation
 notes/papers/sglang.md	https://github.com/huggingface/text-generation-inference	https://arxiv.org/html/2312.07104v2#bib.bib16	citation
 notes/papers/sglang.md	https://arxiv.org/abs/2401.04088	https://arxiv.org/html/2312.07104v2#bib.bib17	citation
 notes/papers/sglang.md	https://arxiv.org/abs/2402.05099	https://arxiv.org/html/2312.07104v2#bib.bib18	citation
@@ -793,7 +793,7 @@ notes/papers/sglang.md	Llava-next: Improved reasoning, ocr, and world knowledge,
 notes/papers/sglang.md	https://arxiv.org/abs/2403.05821	https://arxiv.org/html/2312.07104v2#bib.bib29	citation
 notes/papers/sglang.md	https://arxiv.org/abs/2311.12785	https://arxiv.org/html/2312.07104v2#bib.bib30	citation
 notes/papers/sglang.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2312.07104v2#bib.bib31	citation
-notes/papers/sglang.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2312.07104v2#bib.bib32	citation
+notes/papers/sglang.md	notes/quantization/kivi.md	https://arxiv.org/html/2312.07104v2#bib.bib32	citation
 notes/papers/sglang.md	Skeleton-of-thought: Prompting LLMs for efficient parallel generation	https://arxiv.org/html/2312.07104v2#bib.bib33	unresolved citation
 notes/papers/sglang.md	https://github.com/NVIDIA/TensorRT-LLM	https://arxiv.org/html/2312.07104v2#bib.bib34	citation
 notes/papers/sglang.md	Gpt-4 technical report, 2023	https://arxiv.org/html/2312.07104v2#bib.bib35	unresolved citation
@@ -933,7 +933,7 @@ notes/papers/cachegen.md	notes/papers/prompt-cache.md	https://arxiv.org/html/231
 notes/papers/cachegen.md	notes/papers/prompt-cache.md	https://arxiv.org/html/2310.07240v6#bib.bib60	citation
 notes/papers/cachegen.md	https://proceedings.mlr.press/v162/hawthorne22a.html	https://arxiv.org/html/2310.07240v6#bib.bib61	citation
 notes/papers/cachegen.md	https://doi.org/10.4018/978-1-61692-831-5	https://arxiv.org/html/2310.07240v6#bib.bib62	citation
-notes/papers/cachegen.md	https://arxiv.org/abs/2401.18079	https://arxiv.org/html/2310.07240v6#bib.bib63	citation
+notes/papers/cachegen.md	notes/quantization/kvquant.md	https://arxiv.org/html/2310.07240v6#bib.bib63	citation
 notes/papers/cachegen.md	https://arxiv.org/abs/2404.06654	https://arxiv.org/html/2310.07240v6#bib.bib64	citation
 notes/papers/cachegen.md	https://huggingface.co/docs/transformers/index	https://arxiv.org/html/2310.07240v6#bib.bib65	citation
 notes/papers/cachegen.md	https://huggingface.co/docs/transformers/perplexity	https://arxiv.org/html/2310.07240v6#bib.bib66	citation
@@ -968,7 +968,7 @@ notes/papers/cachegen.md	https://arxiv.org/abs/2404.16283	https://arxiv.org/html
 notes/papers/cachegen.md	https://arxiv.org/abs/2307.03172	https://arxiv.org/html/2310.07240v6#bib.bib95	citation
 notes/papers/cachegen.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2310.07240v6#bib.bib96	citation
 notes/papers/cachegen.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2310.07240v6#bib.bib97	citation
-notes/papers/cachegen.md	https://arxiv.org/abs/2402.02750	https://arxiv.org/html/2310.07240v6#bib.bib98	citation
+notes/papers/cachegen.md	notes/quantization/kivi.md	https://arxiv.org/html/2310.07240v6#bib.bib98	citation
 notes/papers/cachegen.md	https://github.com/ggerganov/llama.cpp/	https://arxiv.org/html/2310.07240v6#bib.bib99	citation
 notes/papers/cachegen.md	https://doi.org/10.1145/3626111.3628183	https://arxiv.org/html/2310.07240v6#bib.bib100	citation
 notes/papers/cachegen.md	https://github.com/imartinez/privateGPT	https://arxiv.org/html/2310.07240v6#bib.bib101	citation
@@ -1294,3 +1294,318 @@ notes/papers/mooncake.md	https://arxiv.org/abs/2305.13048	https://arxiv.org/html
 notes/papers/mooncake.md	https://arxiv.org/abs/2405.21060	https://arxiv.org/html/2407.00079v5#bib.bib34	citation
 notes/papers/mooncake.md	https://arxiv.org/abs/2403.19887	https://arxiv.org/html/2407.00079v5#bib.bib33	citation
 notes/papers/mooncake.md	https://arxiv.org/abs/2404.07839	https://arxiv.org/html/2407.00079v5#bib.bib32	citation
+notes/quantization/kvquant.md	[1] AI@Meta. Llama 3 model card. 2024.	https://arxiv.org/html/2401.18079#bib.bib1	unresolved citation
+notes/quantization/kvquant.md	[2] Anthropic. Introducing claude 2.1, Nov 2023.	https://arxiv.org/html/2401.18079#bib.bib2	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2401.18079#bib.bib3	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2109.12948	https://arxiv.org/html/2401.18079#bib.bib4	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2306.15595	https://arxiv.org/html/2401.18079#bib.bib5	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2309.12307	https://arxiv.org/html/2401.18079#bib.bib6	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2208.07339	https://arxiv.org/html/2401.18079#bib.bib7	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2305.14314	https://arxiv.org/html/2401.18079#bib.bib8	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2306.03078	https://arxiv.org/html/2401.18079#bib.bib9	citation
+notes/quantization/kvquant.md	[10] Goran Flegar and Enrique S Quintana-Ortí. Balanced csr sparse matrix-vector product on graphics processors. In Euro-Par 2017: Parallel Processing: 23rd International Conference on Parallel and Distributed Computing, Santiago de Compostela, Spain, August 28–September 1, 2017, Proceedings 23 , pages 697–709. Springer, 2017.	https://arxiv.org/html/2401.18079#bib.bib10	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2310.01801	https://arxiv.org/html/2401.18079#bib.bib11	citation
+notes/quantization/kvquant.md	[12] Amir Gholami, Zhewei Yao, Sehoon Kim, Michael Mahoney, and Kurt Keutzer. Ai and memory wall. RiseLab Medium Post , 2021.	https://arxiv.org/html/2401.18079#bib.bib12	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2308.16137	https://arxiv.org/html/2401.18079#bib.bib13	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2309.15531	https://arxiv.org/html/2401.18079#bib.bib14	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2404.06654	https://arxiv.org/html/2401.18079#bib.bib15	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2401.18079#bib.bib16	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2401.18079#bib.bib17	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2302.14017	https://arxiv.org/html/2401.18079#bib.bib18	citation
+notes/quantization/kvquant.md	[19] Dacheng Li, Rulin Shao, Anze Xie, Ying Sheng, Lianmin Zheng, Joseph Gonzalez, Ion Stoica, Xuezhe Ma, and Hao Zhang. How long can context length of open-source llms truly promise? In NeurIPS 2023 Workshop on Instruction Tuning and Instruction Following , 2023.	https://arxiv.org/html/2401.18079#bib.bib19	unresolved citation
+notes/quantization/kvquant.md	[20] Yuhong Li, Yingbing Huang, Bowen Yang, Bharat Venkitesh, Acyr Locatelli, Hanchen Ye, Tianle Cai, Patrick Lewis, and Deming Chen. Snapkv: Llm knows what you are looking for before generation, 2024.	https://arxiv.org/html/2401.18079#bib.bib20	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2401.18079#bib.bib21	citation
+notes/quantization/kvquant.md	[22] Hao Liu, Wilson Yan, Matei Zaharia, and Pieter Abbeel. World model on million-length video and language with blockwise ringattention, 2024.	https://arxiv.org/html/2401.18079#bib.bib22	unresolved citation
+notes/quantization/kvquant.md	[23] Ruikang Liu, Haoli Bai, Haokun Lin, Yuening Li, Han Gao, Zhengzhuo Xu, Lu Hou, Jun Yao, and Chun Yuan. Intactkv: Improving large language model quantization by keeping pivot tokens intact, 2024.	https://arxiv.org/html/2401.18079#bib.bib23	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2305.17888	https://arxiv.org/html/2401.18079#bib.bib24	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2305.17118	https://arxiv.org/html/2401.18079#bib.bib25	citation
+notes/quantization/kvquant.md	[26] Zirui Liu, Jiayi Yuan, Hongye Jin, Shaochen Zhong, Zhaozhuo Xu, Vladimir Braverman, Beidi Chen, and Xia Hu. Kivi: Plug-and-play 2bit kv cache quantization with streaming asymmetric quantization. 2023.	https://arxiv.org/html/2401.18079#bib.bib26	unresolved citation
+notes/quantization/kvquant.md	[27] Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher. Pointer sentinel mixture models, 2016.	https://arxiv.org/html/2401.18079#bib.bib27	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2305.16300	https://arxiv.org/html/2401.18079#bib.bib28	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/1802.08760	https://arxiv.org/html/2401.18079#bib.bib29	citation
+notes/quantization/kvquant.md	[30] OpenAI. New models and developer products announced at devday 2023, Nov 2023.	https://arxiv.org/html/2401.18079#bib.bib30	unresolved citation
+notes/quantization/kvquant.md	[31] Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J. Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. arXiv e-prints , 2019.	https://arxiv.org/html/2401.18079#bib.bib31	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2312.04985	https://arxiv.org/html/2401.18079#bib.bib32	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2308.13137	https://arxiv.org/html/2401.18079#bib.bib33	citation
+notes/quantization/kvquant.md	[34] Ying Sheng, Lianmin Zheng, Binhang Yuan, Zhuohan Li, Max Ryabinin, Beidi Chen, Percy Liang, Christopher Ré, Ion Stoica, and Ce Zhang. Flexgen: High-throughput generative inference of large language models with a single gpu. In International Conference on Machine Learning , pages 31094–31116. PMLR, 2023.	https://arxiv.org/html/2401.18079#bib.bib34	unresolved citation
+notes/quantization/kvquant.md	[35] Jianlin Su, Murtadha Ahmed, Yu Lu, Shengfeng Pan, Wen Bo, and Yunfeng Liu. Roformer: Enhanced transformer with rotary position embedding. Neurocomputing , 568:127063, 2024.	https://arxiv.org/html/2401.18079#bib.bib35	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2401.18079#bib.bib36	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2401.18079#bib.bib37	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2304.09145	https://arxiv.org/html/2401.18079#bib.bib38	citation
+notes/quantization/kvquant.md	[39] Xiuying Wei, Yunchen Zhang, Xiangguo Zhang, Ruihao Gong, Shanghang Zhang, Qi Zhang, Fengwei Yu, and Xianglong Liu. Outlier suppression: Pushing the limit of low-bit transformer language models. Advances in Neural Information Processing Systems , 35:17402–17414, 2022.	https://arxiv.org/html/2401.18079#bib.bib39	unresolved citation
+notes/quantization/kvquant.md	[40] Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Rémi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, and Alexander M. Rush. Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations , pages 38–45, Online, October 2020. Association for Computational Linguistics.	https://arxiv.org/html/2401.18079#bib.bib40	unresolved citation
+notes/quantization/kvquant.md	[41] Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning , pages 38087–38099. PMLR, 2023.	https://arxiv.org/html/2401.18079#bib.bib41	unresolved citation
+notes/quantization/kvquant.md	[42] Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, and Mike Lewis. Efficient streaming language models with attention sinks, 2023.	https://arxiv.org/html/2401.18079#bib.bib42	unresolved citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2401.18079#bib.bib43	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2310.19102	https://arxiv.org/html/2401.18079#bib.bib44	citation
+notes/quantization/kvquant.md	https://arxiv.org/abs/2309.10400	https://arxiv.org/html/2401.18079#bib.bib45	citation
+notes/quantization/kivi.md	https://sharegpt.com/	https://arxiv.org/html/2402.02750#bib.bib1	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2305.13245	https://arxiv.org/html/2402.02750#bib.bib2	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2402.02750#bib.bib3	citation
+notes/quantization/kivi.md	Brown et al. [2020] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. Advances in neural information processing systems , 33:1877–1901, 2020.	https://arxiv.org/html/2402.02750#bib.bib4	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2406.14045	https://arxiv.org/html/2402.02750#bib.bib5	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2208.07339	https://arxiv.org/html/2402.02750#bib.bib6	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2402.02750#bib.bib7	citation
+notes/quantization/kivi.md	Gao et al. [2021] Leo Gao, Jonathan Tow, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence Golding, Jeffrey Hsu, Kyle McDonell, Niklas Muennighoff, et al. A framework for few-shot language model evaluation. Version v0. 0.1. Sept , page 8, 2021.	https://arxiv.org/html/2402.02750#bib.bib8	unresolved citation
+notes/quantization/kivi.md	notes/quantization/kvquant.md	https://arxiv.org/html/2402.02750#bib.bib9	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2402.02750#bib.bib10	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2306.06000	https://arxiv.org/html/2402.02750#bib.bib11	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2402.02750#bib.bib12	citation
+notes/quantization/kivi.md	Kwon et al. [2023] Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph Gonzalez, Hao Zhang, and Ion Stoica. Efficient memory management for large language model serving with pagedattention. In Proceedings of the 29th Symposium on Operating Systems Principles , pages 611–626, 2023.	https://arxiv.org/html/2402.02750#bib.bib13	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2402.02750#bib.bib14	citation
+notes/quantization/kivi.md	Liu et al. [2024] Zichang Liu, Aditya Desai, Fangshuo Liao, Weitao Wang, Victor Xie, Zhaozhuo Xu, Anastasios Kyrillidis, and Anshumali Shrivastava. Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time. Advances in Neural Information Processing Systems , 36, 2024.	https://arxiv.org/html/2402.02750#bib.bib15	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2305.16300	https://arxiv.org/html/2402.02750#bib.bib16	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2306.01116	https://arxiv.org/html/2402.02750#bib.bib17	citation
+notes/quantization/kivi.md	Pope et al. [2023] Reiner Pope, Sholto Douglas, Aakanksha Chowdhery, Jacob Devlin, James Bradbury, Jonathan Heek, Kefan Xiao, Shivani Agrawal, and Jeff Dean. Efficiently scaling transformer inference. Proceedings of Machine Learning and Systems , 5, 2023.	https://arxiv.org/html/2402.02750#bib.bib18	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2403.05530	https://arxiv.org/html/2402.02750#bib.bib19	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/1911.02150	https://arxiv.org/html/2402.02750#bib.bib20	citation
+notes/quantization/kivi.md	Sheng et al. [2023] Ying Sheng, Lianmin Zheng, Binhang Yuan, Zhuohan Li, Max Ryabinin, Beidi Chen, Percy Liang, Christopher Ré, Ion Stoica, and Ce Zhang. Flexgen: High-throughput generative inference of large language models with a single gpu. In International Conference on Machine Learning , pages 31094–31116. PMLR, 2023.	https://arxiv.org/html/2402.02750#bib.bib21	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2211.09085	https://arxiv.org/html/2402.02750#bib.bib22	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2305.16380	https://arxiv.org/html/2402.02750#bib.bib23	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2402.02750#bib.bib24	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2402.02750#bib.bib25	citation
+notes/quantization/kivi.md	Xiao et al. [2023a] Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning , pages 38087–38099. PMLR, 2023a.	https://arxiv.org/html/2402.02750#bib.bib26	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2402.02750#bib.bib27	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2305.11186	https://arxiv.org/html/2402.02750#bib.bib28	citation
+notes/quantization/kivi.md	Yuan et al. [2023] Jiayi Yuan, Ruixiang Tang, Xiaoqian Jiang, and Xia Hu. Large language models for healthcare data augmentation: An example on patient-trial matching. In AMIA Annual Symposium Proceedings , volume 2023, page 1324. American Medical Informatics Association, 2023.	https://arxiv.org/html/2402.02750#bib.bib29	unresolved citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2407.01527	https://arxiv.org/html/2402.02750#bib.bib30	citation
+notes/quantization/kivi.md	https://arxiv.org/abs/2306.14048	https://arxiv.org/html/2402.02750#bib.bib31	citation
+notes/quantization/kivi.md	Zhao et al. [2024] Yilong Zhao, Chien-Yu Lin, Kan Zhu, Zihao Ye, Lequn Chen, Size Zheng, Luis Ceze, Arvind Krishnamurthy, Tianqi Chen, and Baris Kasikci. Atom: Low-bit quantization for efficient and accurate llm serving. Proceedings of Machine Learning and Systems , 6:196–209, 2024.	https://arxiv.org/html/2402.02750#bib.bib32	unresolved citation
+notes/quantization/quarot.md	Abdin et al. (2024) Marah Abdin, Sam Ade Jacobs, Ammar Ahmad Awan, Jyoti Aneja, Ahmed Awadallah, Hany Awadalla, Nguyen Bach, Amit Bahree, Arash Bakhtiari, Harkirat Behl, Alon Benhaim, Misha Bilenko, Johan Bjorck, Sébastien Bubeck, Martin Cai, Caio César Teodoro Mendes, Weizhu Chen, Vishrav Chaudhary, Parul Chopra, Allie Del Giorno, Gustavo de Rosa, Matthew Dixon, Ronen Eldan, Dan Iter, Amit Garg, Abhishek Goswami, Suriya Gunasekar, Emman Haider, Junheng Hao, Russell J. Hewett, Jamie Huynh, Mojan Javaheripi, Xin Jin, Piero Kauffmann, Nikos Karampatziakis, Dongwoo Kim, Mahoud Khademi, Lev Kurilenko, James R. Lee, Yin Tat Lee, Yuanzhi Li, Chen Liang, Weishung Liu, Eric Lin, Zeqi Lin, Piyush Madan, Arindam Mitra, Hardik Modi, Anh Nguyen, Brandon Norick, Barun Patra, Daniel Perez-Becker, Thomas Portet, Reid Pryzant, Heyang Qin, Marko Radmilac, Corby Rosset, Sambudha Roy, Olatunji Ruwase, Olli Saarikivi, Amin Saied, Adil Salim, Michael Santacroce, Shital Shah, Ning Shang, Hiteshi Sharma, Xia Song, Masahiro Tanaka, Xin Wang, Rachel Ward, Guanhua Wang, Philipp Witte, Michael Wyatt, Can Xu, Jiahang Xu, Sonali Yadav, Fan Yang, Ziyi Yang, Donghan Yu, Chengruidong Zhang, Cyril Zhang, Jianwen Zhang, Li Lyna Zhang, Yi Zhang, Yue Zhang, Yunan Zhang, and Xiren Zhou. Phi-3 technical report: A highly capable language model locally on your phone, 2024.	https://arxiv.org/html/2404.00456#bib.bib1	unresolved citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2305.13245	https://arxiv.org/html/2404.00456#bib.bib2	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2310.09259	https://arxiv.org/html/2404.00456#bib.bib3	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2401.15024	https://arxiv.org/html/2404.00456#bib.bib4	citation
+notes/quantization/quarot.md	Bisk et al. (2020) Yonatan Bisk, Rowan Zellers, Ronan Le Bras, Jianfeng Gao, and Yejin Choi. Piqa: Reasoning about physical commonsense in natural language. In Thirty-Fourth AAAI Conference on Artificial Intelligence , 2020.	https://arxiv.org/html/2404.00456#bib.bib5	unresolved citation
+notes/quantization/quarot.md	Chee et al. (2024) Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, and Christopher M De Sa. Quip: 2-bit quantization of large language models with guarantees. Advances in Neural Information Processing Systems , 36, 2024.	https://arxiv.org/html/2404.00456#bib.bib6	unresolved citation
+notes/quantization/quarot.md	https://api.semanticscholar.org/CorpusID:3922816	https://arxiv.org/html/2404.00456#bib.bib7	citation
+notes/quantization/quarot.md	Dao et al. (2022) Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Ré. FlashAttention: Fast and memory-efficient exact attention with IO-awareness. In Advances in Neural Information Processing Systems , 2022.	https://arxiv.org/html/2404.00456#bib.bib8	unresolved citation
+notes/quantization/quarot.md	Dettmers et al. (2022) Tim Dettmers, Mike Lewis, Younes Belkada, and Luke Zettlemoyer. Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale. Advances in Neural Information Processing Systems , 35:30318–30332, 2022.	https://arxiv.org/html/2404.00456#bib.bib9	unresolved citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2306.03078	https://arxiv.org/html/2404.00456#bib.bib10	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2401.06118	https://arxiv.org/html/2404.00456#bib.bib11	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2404.00456#bib.bib12	citation
+notes/quantization/quarot.md	Gao et al. (2021) Leo Gao, Jonathan Tow, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence Golding, Jeffrey Hsu, Kyle McDonell, Niklas Muennighoff, et al. A framework for few-shot language model evaluation. Version v0. 0.1. Sept , 2021.	https://arxiv.org/html/2404.00456#bib.bib13	unresolved citation
+notes/quantization/quarot.md	notes/quantization/kvquant.md	https://arxiv.org/html/2404.00456#bib.bib14	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2404.00456#bib.bib15	citation
+notes/quantization/quarot.md	notes/quantization/kivi.md	https://arxiv.org/html/2404.00456#bib.bib16	citation
+notes/quantization/quarot.md	Merity et al. (2016) Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher. Pointer sentinel mixture models, 2016.	https://arxiv.org/html/2404.00456#bib.bib17	unresolved citation
+notes/quantization/quarot.md	https://github.com/NVIDIA/cutlass/	https://arxiv.org/html/2404.00456#bib.bib18	citation
+notes/quantization/quarot.md	Paszke et al. (2019) Adam Paszke, Sam Gross, Francisco Massa, Adam Lerer, James Bradbury, Gregory Chanan, Trevor Killeen, Zeming Lin, Natalia Gimelshein, Luca Antiga, et al. PyTorch: An imperative style, high-performance deep learning library. Advances in neural information processing systems , 32, 2019.	https://arxiv.org/html/2404.00456#bib.bib19	unresolved citation
+notes/quantization/quarot.md	Radford et al. (2019) Alec Radford, Jeff Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. Language models are unsupervised multitask learners. 2019.	https://arxiv.org/html/2404.00456#bib.bib20	unresolved citation
+notes/quantization/quarot.md	Sakaguchi et al. (2021) Keisuke Sakaguchi, Ronan Le Bras, Chandra Bhagavatula, and Yejin Choi. Winogrande: An adversarial winograd schema challenge at scale. Communications of the ACM , 64(9):99–106, 2021.	https://arxiv.org/html/2404.00456#bib.bib21	unresolved citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2308.13137	https://arxiv.org/html/2404.00456#bib.bib22	citation
+notes/quantization/quarot.md	Sheng et al. (2023) Ying Sheng, Lianmin Zheng, Binhang Yuan, Zhuohan Li, Max Ryabinin, Beidi Chen, Percy Liang, Christopher Ré, Ion Stoica, and Ce Zhang. Flexgen: High-throughput generative inference of large language models with a single gpu. In International Conference on Machine Learning , pages 31094–31116. PMLR, 2023.	https://arxiv.org/html/2404.00456#bib.bib23	unresolved citation
+notes/quantization/quarot.md	http://neilsloane.com/hadamard/	https://arxiv.org/html/2404.00456#bib.bib24	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2104.09864	https://arxiv.org/html/2404.00456#bib.bib25	citation
+notes/quantization/quarot.md	Touvron et al. (2023) Hugo Touvron, Louis Martin, Kevin Stone, Peter Albert, Amjad Almahairi, Yasmine Babaei, Nikolay Bashlykov, Soumya Batra, Prajjwal Bhargava, Shruti Bhosale, Dan Bikel, Lukas Blecher, Cristian Canton Ferrer, Moya Chen, Guillem Cucurull, David Esiobu, Jude Fernandes, Jeremy Fu, Wenyin Fu, Brian Fuller, Cynthia Gao, Vedanuj Goswami, Naman Goyal, Anthony Hartshorn, Saghar Hosseini, Rui Hou, Hakan Inan, Marcin Kardas, Viktor Kerkez, Madian Khabsa, Isabel Kloumann, Artem Korenev, Punit Singh Koura, Marie-Anne Lachaux, Thibaut Lavril, Jenya Lee, Diana Liskovich, Yinghai Lu, Yuning Mao, Xavier Martinet, Todor Mihaylov, Pushkar Mishra, Igor Molybog, Yixin Nie, Andrew Poulton, Jeremy Reizenstein, Rashi Rungta, Kalyan Saladi, Alan Schelten, Ruan Silva, Eric Michael Smith, Ranjan Subramanian, Xiaoqing Ellen Tan, Binh Tang, Ross Taylor, Adina Williams, Jian Xiang Kuan, Puxin Xu, Zheng Yan, Iliyan Zarov, Yuchen Zhang, Angela Fan, Melanie Kambadur, Sharan Narang, Aurelien Rodriguez, Robert Stojnic, Sergey Edunov, and Thomas Scialom. Llama 2: Open foundation and fine-tuned chat models, 2023.	https://arxiv.org/html/2404.00456#bib.bib26	unresolved citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2402.04396	https://arxiv.org/html/2404.00456#bib.bib27	citation
+notes/quantization/quarot.md	Wei et al. (2022) Xiuying Wei, Yunchen Zhang, Xiangguo Zhang, Ruihao Gong, Shanghang Zhang, Qi Zhang, Fengwei Yu, and Xianglong Liu. Outlier suppression: Pushing the limit of low-bit transformer language models. Advances in Neural Information Processing Systems , 35:17402–17414, 2022.	https://arxiv.org/html/2404.00456#bib.bib28	unresolved citation
+notes/quantization/quarot.md	https://arxiv.org/abs/1910.03771	https://arxiv.org/html/2404.00456#bib.bib29	citation
+notes/quantization/quarot.md	Xi et al. (2023) Haocheng Xi, Changhao Li, Jianfei Chen, and Jun Zhu. Training transformers with 4-bit integers. Advances in Neural Information Processing Systems , 36:49146–49168, 2023.	https://arxiv.org/html/2404.00456#bib.bib30	unresolved citation
+notes/quantization/quarot.md	Xiao et al. (2023) Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning , pages 38087–38099. PMLR, 2023.	https://arxiv.org/html/2404.00456#bib.bib31	unresolved citation
+notes/quantization/quarot.md	https://github.com/flashinfer-ai/flashinfer	https://arxiv.org/html/2404.00456#bib.bib32	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/1905.07830	https://arxiv.org/html/2404.00456#bib.bib33	citation
+notes/quantization/quarot.md	https://arxiv.org/abs/2310.19102	https://arxiv.org/html/2404.00456#bib.bib34	citation
+notes/quantization/spinquant.md	Absil and Malick (2012) P-A Absil and Jérôme Malick. Projection-like retractions on matrix manifolds. SIAM Journal on Optimization , 22(1):135–158, 2012.	https://arxiv.org/html/2405.16406#bib.bib1	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2405.16406#bib.bib2	citation
+notes/quantization/spinquant.md	https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md	https://arxiv.org/html/2405.16406#bib.bib3	citation
+notes/quantization/spinquant.md	Ashkboos et al. (2023a) Saleh Ashkboos, Maximilian L Croci, Marcelo Gennari do Nascimento, Torsten Hoefler, and James Hensman. Slicegpt: Compress large language models by deleting rows and columns. In The Twelfth International Conference on Learning Representations , 2023a.	https://arxiv.org/html/2405.16406#bib.bib4	unresolved citation
+notes/quantization/spinquant.md	Ashkboos et al. (2023b) Saleh Ashkboos, Amirkeivan Mohtashami, Maximilian L. Croci, Bo Li, Martin Jaggi, Dan Alistarh, Torsten Hoefler, and James Hensman. Quarot: Outlier-free 4-bit inference in rotated llms. 2023b.	https://arxiv.org/html/2405.16406#bib.bib5	unresolved citation
+notes/quantization/spinquant.md	Bisk et al. (2020) Yonatan Bisk, Rowan Zellers, Jianfeng Gao, Yejin Choi, et al. Piqa: Reasoning about physical commonsense in natural language. In Proceedings of the AAAI conference on artificial intelligence , volume 34, pages 7432–7439, 2020.	https://arxiv.org/html/2405.16406#bib.bib6	unresolved citation
+notes/quantization/spinquant.md	Chee et al. (2024) Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, and Christopher M De Sa. Quip: 2-bit quantization of large language models with guarantees. Advances in Neural Information Processing Systems , 36, 2024.	https://arxiv.org/html/2405.16406#bib.bib7	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1905.10044	https://arxiv.org/html/2405.16406#bib.bib8	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1803.05457	https://arxiv.org/html/2405.16406#bib.bib9	citation
+notes/quantization/spinquant.md	Cox and Ooi (2023) Samuel Rhys Cox and Wei Tsang Ooi. Conversational interactions with npcs in llm-driven gaming: Guidelines from a content analysis of player feedback. In International Workshop on Chatbot Research and Design , pages 167–184. Springer, 2023.	https://arxiv.org/html/2405.16406#bib.bib10	unresolved citation
+notes/quantization/spinquant.md	Dettmers et al. (2022) Tim Dettmers, Mike Lewis, Younes Belkada, and Luke Zettlemoyer. Llm.int8(): 8-bit matrix multiplication for transformers at scale. 2022.	https://arxiv.org/html/2405.16406#bib.bib11	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2401.06118	https://arxiv.org/html/2405.16406#bib.bib12	citation
+notes/quantization/spinquant.md	Elhage et al. (2023) Nelson Elhage, Robert Lasenby, and Christopher Olah. Privileged bases in the transformer residual stream. Transformer Circuits Thread , 2023.	https://arxiv.org/html/2405.16406#bib.bib13	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2405.16406#bib.bib14	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2405.14917	https://arxiv.org/html/2405.16406#bib.bib15	citation
+notes/quantization/spinquant.md	James (1976) Ioan Mackenzie James. The topology of Stiefel manifolds , volume 24. Cambridge University Press, 1976.	https://arxiv.org/html/2405.16406#bib.bib16	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.06825	https://arxiv.org/html/2405.16406#bib.bib17	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2405.16406#bib.bib18	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1806.08342	https://arxiv.org/html/2405.16406#bib.bib19	citation
+notes/quantization/spinquant.md	Lezcano-Casado and Martinez-Rubio (2019) Mario Lezcano-Casado and David Martinez-Rubio. Cheap orthogonal constraints in neural networks: A simple parametrization of the orthogonal and unitary group. 2019.	https://arxiv.org/html/2405.16406#bib.bib20	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2002.01113	https://arxiv.org/html/2405.16406#bib.bib21	citation
+notes/quantization/spinquant.md	Li et al. (2021) Yuhang Li, Ruihao Gong, Xu Tan, Yang Yang, Peng Hu, Qi Zhang, Fengwei Yu, Wei Wang, and Shi Gu. Brecq: Pushing the limit of post-training quantization by block reconstruction. In International Conference on Learning Representations (ICLR) , 2021.	https://arxiv.org/html/2405.16406#bib.bib22	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2405.16406#bib.bib23	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.08041	https://arxiv.org/html/2405.16406#bib.bib24	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.16836	https://arxiv.org/html/2405.16406#bib.bib25	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2305.17888	https://arxiv.org/html/2405.16406#bib.bib26	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2402.14905	https://arxiv.org/html/2405.16406#bib.bib27	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1609.07843	https://arxiv.org/html/2405.16406#bib.bib28	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1809.02789	https://arxiv.org/html/2405.16406#bib.bib29	citation
+notes/quantization/spinquant.md	Nagel et al. (2019) Markus Nagel, Mart van Baalen, Tijmen Blankevoort, and Max Welling. Data-free quantization through weight equalization and bias correction. In Proceedings of the IEEE/CVF International Conference on Computer Vision , pages 1325–1334, 2019.	https://arxiv.org/html/2405.16406#bib.bib30	unresolved citation
+notes/quantization/spinquant.md	Nagel et al. (2020) Markus Nagel, Rana Ali Amjad, Mart Van Baalen, Christos Louizos, and Tijmen Blankevoort. Up or down? Adaptive rounding for post-training quantization. In International Conference on Machine Learning (ICML) , 2020.	https://arxiv.org/html/2405.16406#bib.bib31	unresolved citation
+notes/quantization/spinquant.md	Nishimori and Akaho (2005) Yasunori Nishimori and Shotaro Akaho. Learning algorithms utilizing quasi-geodesic flows on the stiefel manifold. Neurocomputing , 67:106–135, 2005.	https://arxiv.org/html/2405.16406#bib.bib32	unresolved citation
+notes/quantization/spinquant.md	Raffel et al. (2020) Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, and Peter J Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. The Journal of Machine Learning Research , 21(1):5485–5551, 2020.	https://arxiv.org/html/2405.16406#bib.bib33	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2308.12950	https://arxiv.org/html/2405.16406#bib.bib34	citation
+notes/quantization/spinquant.md	Sakaguchi et al. (2021) Keisuke Sakaguchi, Ronan Le Bras, Chandra Bhagavatula, and Yejin Choi. Winogrande: An adversarial winograd schema challenge at scale. Communications of the ACM , 64(9):99–106, 2021.	https://arxiv.org/html/2405.16406#bib.bib35	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1904.09728	https://arxiv.org/html/2405.16406#bib.bib36	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2308.13137	https://arxiv.org/html/2405.16406#bib.bib37	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2312.11805	https://arxiv.org/html/2405.16406#bib.bib38	citation
+notes/quantization/spinquant.md	Thirunavukarasu et al. (2023) Arun James Thirunavukarasu, Darren Shu Jeng Ting, Kabilan Elangovan, Laura Gutierrez, Ting Fang Tan, and Daniel Shu Wei Ting. Large language models in medicine. Nature medicine , 29(8):1930–1940, 2023.	https://arxiv.org/html/2405.16406#bib.bib39	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2302.13971	https://arxiv.org/html/2405.16406#bib.bib40	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2405.16406#bib.bib41	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2402.04396	https://arxiv.org/html/2405.16406#bib.bib42	citation
+notes/quantization/spinquant.md	van Baalen et al. (2023) Mart van Baalen, Markus Nagel Andrey Kuzmin, Peter Couperus, Cedric Bastoul, Eric Mahurin, Tijmen Blankevoort, and Paul Whatmough. Gptvq: The blessing of dimensionality for llm quantization. 2023.	https://arxiv.org/html/2405.16406#bib.bib43	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2209.13325	https://arxiv.org/html/2405.16406#bib.bib44	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2304.09145	https://arxiv.org/html/2405.16406#bib.bib45	citation
+notes/quantization/spinquant.md	Xiao et al. (2022) Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In CVPR , 2022.	https://arxiv.org/html/2405.16406#bib.bib46	unresolved citation
+notes/quantization/spinquant.md	Xiao et al. (2023) Guangxuan Xiao, Ji Lin, Mickael Seznec, Hao Wu, Julien Demouth, and Song Han. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning , pages 38087–38099. PMLR, 2023.	https://arxiv.org/html/2405.16406#bib.bib47	unresolved citation
+notes/quantization/spinquant.md	Yelysei Bondarenko (2023) Tijmen Blankevoort Yelysei Bondarenko, Markus Nagel. Quantizable transformers: Removing outliers by helping attention heads do nothing. 2023.	https://arxiv.org/html/2405.16406#bib.bib48	unresolved citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/1905.07830	https://arxiv.org/html/2405.16406#bib.bib49	citation
+notes/quantization/spinquant.md	https://arxiv.org/abs/2310.19102	https://arxiv.org/html/2405.16406#bib.bib50	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2406.03482#bib.bib1	citation
+notes/quantization/qjl.md	[2] Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebron, and Sumit Sanghai. Gqa: Training generalized multi-query transformer models from multi-head checkpoints. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing , pages 4895–4901, 2023.	https://arxiv.org/html/2406.03482#bib.bib2	unresolved citation
+notes/quantization/qjl.md	https://www.anthropic.com/news/claude-3-family	https://arxiv.org/html/2406.03482#bib.bib3	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2406.03482#bib.bib4	citation
+notes/quantization/qjl.md	[5] Stéphane Boucheron, Gábor Lugosi, and Olivier Bousquet. Concentration inequalities. In Summer school on machine learning , pages 208–240. Springer, 2003.	https://arxiv.org/html/2406.03482#bib.bib5	unresolved citation
+notes/quantization/qjl.md	[6] Moses S Charikar. Similarity estimation techniques from rounding algorithms. In Proceedings of the thiry-fourth annual ACM symposium on Theory of computing , pages 380–388, 2002.	https://arxiv.org/html/2406.03482#bib.bib6	unresolved citation
+notes/quantization/qjl.md	https://github.com/features/copilot	https://arxiv.org/html/2406.03482#bib.bib7	citation
+notes/quantization/qjl.md	[8] Sanjoy Dasgupta and Anupam Gupta. An elementary proof of a theorem of johnson and lindenstrauss. Random Structures & Algorithms , 22(1):60–65, 2003.	https://arxiv.org/html/2406.03482#bib.bib8	unresolved citation
+notes/quantization/qjl.md	[9] Tim Dettmers, Mike Lewis, Younes Belkada, and Luke Zettlemoyer. Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale. Advances in Neural Information Processing Systems , 35:30318–30332, 2022.	https://arxiv.org/html/2406.03482#bib.bib9	unresolved citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2403.04643	https://arxiv.org/html/2406.03482#bib.bib10	citation
+notes/quantization/qjl.md	https://firefly.adobe.com/	https://arxiv.org/html/2406.03482#bib.bib11	citation
+notes/quantization/qjl.md	https://github.com/EleutherAI/lm-evaluation-harness	https://arxiv.org/html/2406.03482#bib.bib12	citation
+notes/quantization/qjl.md	notes/quantization/kvquant.md	https://arxiv.org/html/2406.03482#bib.bib13	citation
+notes/quantization/qjl.md	[14] Jianqiu Ji, Jianmin Li, Shuicheng Yan, Bo Zhang, and Qi Tian. Super-bit locality-sensitive hashing. Advances in neural information processing systems , 25, 2012.	https://arxiv.org/html/2406.03482#bib.bib14	unresolved citation
+notes/quantization/qjl.md	https://link.springer.com/content/pdf/10.1007/BF02764938.pdf	https://arxiv.org/html/2406.03482#bib.bib15	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2406.03482#bib.bib16	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2406.03482#bib.bib17	citation
+notes/quantization/qjl.md	[18] Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph Gonzalez, Hao Zhang, and Ion Stoica. Efficient memory management for large language model serving with pagedattention. In Proceedings of the 29th Symposium on Operating Systems Principles , pages 611–626, 2023.	https://arxiv.org/html/2406.03482#bib.bib18	unresolved citation
+notes/quantization/qjl.md	https://huggingface.co/lmsys/longchat-7b-v1.5-32k	https://arxiv.org/html/2406.03482#bib.bib19	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2306.00978	https://arxiv.org/html/2406.03482#bib.bib20	citation
+notes/quantization/qjl.md	[21] Zichang Liu, Aditya Desai, Fangshuo Liao, Weitao Wang, Victor Xie, Zhaozhuo Xu, Anastasios Kyrillidis, and Anshumali Shrivastava. Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time. Advances in Neural Information Processing Systems , 36, 2024.	https://arxiv.org/html/2406.03482#bib.bib21	unresolved citation
+notes/quantization/qjl.md	notes/quantization/kivi.md	https://arxiv.org/html/2406.03482#bib.bib22	citation
+notes/quantization/qjl.md	https://github.com/meta-llama/llama3	https://arxiv.org/html/2406.03482#bib.bib23	citation
+notes/quantization/qjl.md	https://www.midjourney.com/home	https://arxiv.org/html/2406.03482#bib.bib24	citation
+notes/quantization/qjl.md	https://openai.com/index/hello-gpt-4o/	https://arxiv.org/html/2406.03482#bib.bib25	citation
+notes/quantization/qjl.md	https://openai.com/index/sora/	https://arxiv.org/html/2406.03482#bib.bib26	citation
+notes/quantization/qjl.md	[27] Reiner Pope, Sholto Douglas, Aakanksha Chowdhery, Jacob Devlin, James Bradbury, Jonathan Heek, Kefan Xiao, Shivani Agrawal, and Jeff Dean. Efficiently scaling transformer inference. Proceedings of Machine Learning and Systems , 5, 2023.	https://arxiv.org/html/2406.03482#bib.bib27	unresolved citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2204.06125	https://arxiv.org/html/2406.03482#bib.bib28	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/1911.02150	https://arxiv.org/html/2406.03482#bib.bib29	citation
+notes/quantization/qjl.md	[30] Ying Sheng, Lianmin Zheng, Binhang Yuan, Zhuohan Li, Max Ryabinin, Beidi Chen, Percy Liang, Christopher Ré, Ion Stoica, and Ce Zhang. Flexgen: High-throughput generative inference of large language models with a single gpu. In International Conference on Machine Learning , pages 31094–31116. PMLR, 2023.	https://arxiv.org/html/2406.03482#bib.bib30	unresolved citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2307.09288	https://arxiv.org/html/2406.03482#bib.bib31	citation
+notes/quantization/qjl.md	[32] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser, and Illia Polosukhin. Attention is all you need. 2017.	https://arxiv.org/html/2406.03482#bib.bib32	unresolved citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2406.03482#bib.bib33	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2402.18096	https://arxiv.org/html/2406.03482#bib.bib34	citation
+notes/quantization/qjl.md	[35] Felix Xinnan X Yu, Ananda Theertha Suresh, Krzysztof M Choromanski, Daniel N Holtmann-Rice, and Sanjiv Kumar. Orthogonal random features. Advances in neural information processing systems , 29, 2016.	https://arxiv.org/html/2406.03482#bib.bib35	unresolved citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2402.12065	https://arxiv.org/html/2406.03482#bib.bib36	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2402.06082	https://arxiv.org/html/2406.03482#bib.bib37	citation
+notes/quantization/qjl.md	https://arxiv.org/abs/2405.03917	https://arxiv.org/html/2406.03482#bib.bib38	citation
+notes/quantization/qjl.md	[39] Zhenyu Zhang, Ying Sheng, Tianyi Zhou, Tianlong Chen, Lianmin Zheng, Ruisi Cai, Zhao Song, Yuandong Tian, Christopher Ré, Clark Barrett, et al. H2o: Heavy-hitter oracle for efficient generative inference of large language models. Advances in Neural Information Processing Systems , 36, 2024.	https://arxiv.org/html/2406.03482#bib.bib39	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2502.02617#bib.bib1	citation
+notes/quantization/polarquant.md	[2] Ainslie, J., Lee-Thorp, J., de Jong, M., Zemlyanskiy, Y., Lebron, F., and Sanghai, S. Gqa: Training generalized multi-query transformer models from multi-head checkpoints. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing , pp. 4895–4901, 2023.	https://arxiv.org/html/2502.02617#bib.bib2	unresolved citation
+notes/quantization/polarquant.md	https://www.anthropic.com/news/claude-3-family	https://arxiv.org/html/2502.02617#bib.bib3	citation
+notes/quantization/polarquant.md	notes/quantization/quarot.md	https://arxiv.org/html/2502.02617#bib.bib4	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2502.02617#bib.bib5	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2502.02617#bib.bib6	citation
+notes/quantization/polarquant.md	https://arxiv.org/pdf/1704.05232	https://arxiv.org/html/2502.02617#bib.bib7	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2406.02069	https://arxiv.org/html/2502.02617#bib.bib8	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2401.06066	https://arxiv.org/html/2502.02617#bib.bib9	citation
+notes/quantization/polarquant.md	[10] Dasgupta, S. and Gupta, A. An elementary proof of a theorem of johnson and lindenstrauss. Random Structures & Algorithms , 22(1):60–65, 2003.	https://arxiv.org/html/2502.02617#bib.bib10	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2403.04643	https://arxiv.org/html/2502.02617#bib.bib11	citation
+notes/quantization/polarquant.md	https://firefly.adobe.com/	https://arxiv.org/html/2502.02617#bib.bib12	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2410.19258	https://arxiv.org/html/2502.02617#bib.bib13	citation
+notes/quantization/polarquant.md	https://%7Bhttps://github.com/FranxYao/Long-Context-Data-Engineering%7D	https://arxiv.org/html/2502.02617#bib.bib14	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2403.05530	https://arxiv.org/html/2502.02617#bib.bib15	citation
+notes/quantization/polarquant.md	https://deepmind.google/technologies/veo/veo-2/	https://arxiv.org/html/2502.02617#bib.bib16	citation
+notes/quantization/polarquant.md	notes/quantization/kvquant.md	https://arxiv.org/html/2502.02617#bib.bib17	citation
+notes/quantization/polarquant.md	[18] Jiang, H., LI, Y., Zhang, C., Wu, Q., Luo, X., Ahn, S., Han, Z., Abdi, A. H., Li, D., Lin, C.-Y., et al. Minference 1.0: Accelerating pre-filling for long-context llms via dynamic sparse attention. In The Thirty-eighth Annual Conference on Neural Information Processing Systems , 2024.	https://arxiv.org/html/2502.02617#bib.bib18	unresolved citation
+notes/quantization/polarquant.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://arxiv.org/html/2502.02617#bib.bib19	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2502.02617#bib.bib20	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2502.02617#bib.bib21	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2412.08890	https://arxiv.org/html/2502.02617#bib.bib22	citation
+notes/quantization/polarquant.md	[23] Kwon, W., Li, Z., Zhuang, S., Sheng, Y., Zheng, L., Yu, C. H., Gonzalez, J., Zhang, H., and Stoica, I. Efficient memory management for large language model serving with pagedattention. In Proceedings of the 29th Symposium on Operating Systems Principles , pp. 611–626, 2023.	https://arxiv.org/html/2502.02617#bib.bib23	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2404.14469	https://arxiv.org/html/2502.02617#bib.bib24	citation
+notes/quantization/polarquant.md	[25] Liu, Z., Desai, A., Liao, F., Wang, W., Xie, V., Xu, Z., Kyrillidis, A., and Shrivastava, A. Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time. Advances in Neural Information Processing Systems , 36, 2024a.	https://arxiv.org/html/2502.02617#bib.bib25	unresolved citation
+notes/quantization/polarquant.md	notes/quantization/kivi.md	https://arxiv.org/html/2502.02617#bib.bib26	citation
+notes/quantization/polarquant.md	https://github.com/features/copilot	https://arxiv.org/html/2502.02617#bib.bib27	citation
+notes/quantization/polarquant.md	https://www.midjourney.com/home	https://arxiv.org/html/2502.02617#bib.bib28	citation
+notes/quantization/polarquant.md	https://openai.com/index/hello-gpt-4o/	https://arxiv.org/html/2502.02617#bib.bib29	citation
+notes/quantization/polarquant.md	https://openai.com/index/sora/	https://arxiv.org/html/2502.02617#bib.bib30	citation
+notes/quantization/polarquant.md	[31] Paszke, A., Gross, S., Massa, F., Lerer, A., Bradbury, J., Chanan, G., Killeen, T., Lin, Z., Gimelshein, N., Antiga, L., et al. Pytorch: An imperative style, high-performance deep learning library. Advances in neural information processing systems , 32, 2019.	https://arxiv.org/html/2502.02617#bib.bib31	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2204.06125	https://arxiv.org/html/2502.02617#bib.bib32	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2407.08608	https://arxiv.org/html/2502.02617#bib.bib33	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/1911.02150	https://arxiv.org/html/2502.02617#bib.bib34	citation
+notes/quantization/polarquant.md	[35] Sheng, Y., Zheng, L., Yuan, B., Li, Z., Ryabinin, M., Chen, B., Liang, P., Ré, C., Stoica, I., and Zhang, C. Flexgen: High-throughput generative inference of large language models with a single gpu. In International Conference on Machine Learning , pp. 31094–31116. PMLR, 2023.	https://arxiv.org/html/2502.02617#bib.bib35	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2410.21465	https://arxiv.org/html/2502.02617#bib.bib36	citation
+notes/quantization/polarquant.md	[37] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is all you need. NeurIPS , 2017.	https://arxiv.org/html/2502.02617#bib.bib37	unresolved citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2502.02617#bib.bib38	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2402.18096	https://arxiv.org/html/2502.02617#bib.bib39	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2402.12065	https://arxiv.org/html/2502.02617#bib.bib40	citation
+notes/quantization/polarquant.md	notes/quantization/qjl.md	https://arxiv.org/html/2502.02617#bib.bib41	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2402.06082	https://arxiv.org/html/2502.02617#bib.bib42	citation
+notes/quantization/polarquant.md	https://arxiv.org/abs/2405.03917	https://arxiv.org/html/2502.02617#bib.bib43	citation
+notes/quantization/polarquant.md	[44] Zhang, Z., Sheng, Y., Zhou, T., Chen, T., Zheng, L., Cai, R., Song, Z., Tian, Y., Ré, C., Barrett, C., et al. H2o: Heavy-hitter oracle for efficient generative inference of large language models. Advances in Neural Information Processing Systems , 36, 2024b.	https://arxiv.org/html/2502.02617#bib.bib44	unresolved citation
+notes/quantization/turboquant.md	https://www.elastic.co/enterprise-search/vector-search	https://arxiv.org/html/2504.19874#bib.bib1	citation
+notes/quantization/turboquant.md	https://qdrant.tech/	https://arxiv.org/html/2504.19874#bib.bib2	citation
+notes/quantization/turboquant.md	https://github.com/pgvector/pgvector/	https://arxiv.org/html/2504.19874#bib.bib3	citation
+notes/quantization/turboquant.md	https://www.pinecone.io/	https://arxiv.org/html/2504.19874#bib.bib4	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2303.08774	https://arxiv.org/html/2504.19874#bib.bib5	citation
+notes/quantization/turboquant.md	[6] Ainslie, J., Lee-Thorp, J., de Jong, M., Zemlyanskiy, Y., Lebron, F., and Sanghai, S. Gqa: Training generalized multi-query transformer models from multi-head checkpoints. In Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing , pp. 4895–4901, 2023.	https://arxiv.org/html/2504.19874#bib.bib6	unresolved citation
+notes/quantization/turboquant.md	https://www.anthropic.com/news/claude-3-family	https://arxiv.org/html/2504.19874#bib.bib7	citation
+notes/quantization/turboquant.md	notes/quantization/quarot.md	https://arxiv.org/html/2504.19874#bib.bib8	citation
+notes/quantization/turboquant.md	[9] Babenko, A. and Lempitsky, V. Additive quantization for extreme vector compression. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition , pp. 931–938, 2014.	https://arxiv.org/html/2504.19874#bib.bib9	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2308.14508	https://arxiv.org/html/2504.19874#bib.bib10	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2004.05150	https://arxiv.org/html/2504.19874#bib.bib11	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2406.02069	https://arxiv.org/html/2504.19874#bib.bib12	citation
+notes/quantization/turboquant.md	[13] Chee, J., Cai, Y., Kuleshov, V., and De Sa, C. M. Quip: 2-bit quantization of large language models with guarantees. Advances in Neural Information Processing Systems , 36:4396–4429, 2023.	https://arxiv.org/html/2504.19874#bib.bib13	unresolved citation
+notes/quantization/turboquant.md	[14] Cover, T. M. Elements of information theory . John Wiley & Sons, 1999.	https://arxiv.org/html/2504.19874#bib.bib14	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2401.06066	https://arxiv.org/html/2504.19874#bib.bib15	citation
+notes/quantization/turboquant.md	[16] Dettmers, T., Lewis, M., Belkada, Y., and Zettlemoyer, L. Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale. Advances in Neural Information Processing Systems , 35:30318–30332, 2022.	https://arxiv.org/html/2504.19874#bib.bib16	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2403.04643	https://arxiv.org/html/2504.19874#bib.bib17	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2407.21783	https://arxiv.org/html/2504.19874#bib.bib18	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2404.16130	https://arxiv.org/html/2504.19874#bib.bib19	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2210.17323	https://arxiv.org/html/2504.19874#bib.bib20	citation
+notes/quantization/turboquant.md	https://%7Bhttps://github.com/FranxYao/Long-Context-Data-Engineering%7D	https://arxiv.org/html/2504.19874#bib.bib21	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2409.09913	https://arxiv.org/html/2504.19874#bib.bib22	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2312.10997	https://arxiv.org/html/2504.19874#bib.bib23	citation
+notes/quantization/turboquant.md	[24] Ge, T., He, K., Ke, Q., and Sun, J. Optimized product quantization for approximate nearest neighbor search. In Proceedings of the IEEE conference on computer vision and pattern recognition , pp. 2946–2953, 2013.	https://arxiv.org/html/2504.19874#bib.bib24	unresolved citation
+notes/quantization/turboquant.md	[25] Gersho, A. Asymptotically optimal block quantization. IEEE Transactions on information theory , 25(4):373–380, 1979.	https://arxiv.org/html/2504.19874#bib.bib25	unresolved citation
+notes/quantization/turboquant.md	[26] Gersho, A. On the structure of vector quantizers. IEEE Transactions on Information Theory , 28(2):157–166, 1982.	https://arxiv.org/html/2504.19874#bib.bib26	unresolved citation
+notes/quantization/turboquant.md	[27] Guo, R., Sun, P., Lindgren, E., Geng, Q., Simcha, D., Chern, F., and Kumar, S. Accelerating large-scale inference with anisotropic vector quantization. In International Conference on Machine Learning , pp. 3887–3896. PMLR, 2020.	https://arxiv.org/html/2504.19874#bib.bib27	unresolved citation
+notes/quantization/turboquant.md	notes/quantization/polarquant.md	https://arxiv.org/html/2504.19874#bib.bib28	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2502.07861	https://arxiv.org/html/2504.19874#bib.bib29	citation
+notes/quantization/turboquant.md	notes/quantization/kvquant.md	https://arxiv.org/html/2504.19874#bib.bib30	citation
+notes/quantization/turboquant.md	[31] Jegou, H., Douze, M., and Schmid, C. Product quantization for nearest neighbor search. IEEE transactions on pattern analysis and machine intelligence , 33(1):117–128, 2010.	https://arxiv.org/html/2504.19874#bib.bib31	unresolved citation
+notes/quantization/turboquant.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://arxiv.org/html/2504.19874#bib.bib32	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2403.05527	https://arxiv.org/html/2504.19874#bib.bib33	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2001.08361	https://arxiv.org/html/2504.19874#bib.bib34	citation
+notes/quantization/turboquant.md	[35] Khattab, O. and Zaharia, M. Colbert: Efficient and effective passage search via contextualized late interaction over bert. In Proceedings of the 43rd International ACM SIGIR conference on research and development in Information Retrieval , pp. 39–48, 2020.	https://arxiv.org/html/2504.19874#bib.bib35	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2412.08890	https://arxiv.org/html/2504.19874#bib.bib36	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2306.07629	https://arxiv.org/html/2504.19874#bib.bib37	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2404.14469	https://arxiv.org/html/2504.19874#bib.bib38	citation
+notes/quantization/turboquant.md	[39] Lin, J., Tang, J., Tang, H., Yang, S., Chen, W.-M., Wang, W.-C., Xiao, G., Dang, X., Gan, C., and Han, S. Awq: Activation-aware weight quantization for on-device llm compression and acceleration. Proceedings of Machine Learning and Systems , 6:87–100, 2024.	https://arxiv.org/html/2504.19874#bib.bib39	unresolved citation
+notes/quantization/turboquant.md	[40] Liu, Z., Desai, A., Liao, F., Wang, W., Xie, V., Xu, Z., Kyrillidis, A., and Shrivastava, A. Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time. Advances in Neural Information Processing Systems , 36, 2024a.	https://arxiv.org/html/2504.19874#bib.bib40	unresolved citation
+notes/quantization/turboquant.md	notes/quantization/kivi.md	https://arxiv.org/html/2504.19874#bib.bib41	citation
+notes/quantization/turboquant.md	[42] Lloyd, S. Least squares quantization in pcm. IEEE transactions on information theory , 28(2):129–137, 1982.	https://arxiv.org/html/2504.19874#bib.bib42	unresolved citation
+notes/quantization/turboquant.md	[43] Max, J. Quantizing for minimum distortion. IRE Transactions on Information Theory , 6(1):7–12, 1960.	https://arxiv.org/html/2504.19874#bib.bib43	unresolved citation
+notes/quantization/turboquant.md	[44] Panter, P. and Dite, W. Quantization distortion in pulse-count modulation with nonuniform spacing of levels. Proceedings of the IRE , 39(1):44–48, 1951.	https://arxiv.org/html/2504.19874#bib.bib44	unresolved citation
+notes/quantization/turboquant.md	https://aclanthology.org/D14-1162/	https://arxiv.org/html/2504.19874#bib.bib45	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2112.01488	https://arxiv.org/html/2504.19874#bib.bib46	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2407.08608	https://arxiv.org/html/2504.19874#bib.bib47	citation
+notes/quantization/turboquant.md	[48] Shannon, C. E. A mathematical theory of communication. The Bell system technical journal , 27(3):379–423, 1948.	https://arxiv.org/html/2504.19874#bib.bib48	unresolved citation
+notes/quantization/turboquant.md	[49] Shannon, C. E. et al. Coding theorems for a discrete source with a fidelity criterion. IRE Nat. Conv. Rec , 4(142-163):1, 1959.	https://arxiv.org/html/2504.19874#bib.bib49	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/1911.02150	https://arxiv.org/html/2504.19874#bib.bib50	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2501.16383	https://arxiv.org/html/2504.19874#bib.bib51	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2403.05530	https://arxiv.org/html/2504.19874#bib.bib52	citation
+notes/quantization/turboquant.md	https://openreview.net/forum?id=wCu6T5xFjeJ	https://arxiv.org/html/2504.19874#bib.bib53	citation
+notes/quantization/turboquant.md	[54] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., and Polosukhin, I. Attention is all you need. NeurIPS , 2017.	https://arxiv.org/html/2504.19874#bib.bib54	unresolved citation
+notes/quantization/turboquant.md	[55] Vershynin, R. High-dimensional probability: An introduction with applications in data science , volume 47. Cambridge university press, 2018.	https://arxiv.org/html/2504.19874#bib.bib55	unresolved citation
+notes/quantization/turboquant.md	[56] Wang, J., Zhang, T., Sebe, N., Shen, H. T., et al. A survey on learning to hash. IEEE transactions on pattern analysis and machine intelligence , 40(4):769–790, 2017.	https://arxiv.org/html/2504.19874#bib.bib56	unresolved citation
+notes/quantization/turboquant.md	[57] Xiao, G., Lin, J., Seznec, M., Wu, H., Demouth, J., and Han, S. Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning , pp. 38087–38099. PMLR, 2023a.	https://arxiv.org/html/2504.19874#bib.bib57	unresolved citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2309.17453	https://arxiv.org/html/2504.19874#bib.bib58	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.18096	https://arxiv.org/html/2504.19874#bib.bib59	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.12065	https://arxiv.org/html/2504.19874#bib.bib60	citation
+notes/quantization/turboquant.md	[61] Zador, P. L. Development and evaluation of procedures for quantizing multivariate distributions . Stanford University, 1964.	https://arxiv.org/html/2504.19874#bib.bib61	unresolved citation
+notes/quantization/turboquant.md	notes/quantization/qjl.md	https://arxiv.org/html/2504.19874#bib.bib62	citation
+notes/quantization/turboquant.md	notes/quantization/qjl.md	https://arxiv.org/html/2504.19874#bib.bib63	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2402.06082	https://arxiv.org/html/2504.19874#bib.bib64	citation
+notes/quantization/turboquant.md	https://arxiv.org/abs/2405.03917	https://arxiv.org/html/2504.19874#bib.bib65	citation
+notes/quantization/turboquant.md	[66] Zhang, Z., Sheng, Y., Zhou, T., Chen, T., Zheng, L., Cai, R., Song, Z., Tian, Y., Ré, C., Barrett, C., et al. H2o: Heavy-hitter oracle for efficient generative inference of large language models. Advances in Neural Information Processing Systems , 36, 2024b.	https://arxiv.org/html/2504.19874#bib.bib66	unresolved citation
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	README companion link
+https://github.com/Eriskii/erisinky	notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky	README research write-up link
+https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README engine link
+https://github.com/Eriskii/inkling-ikv	notes/article/inkling-ikv.md	https://github.com/Eriskii/inkling-ikv	README research write-up link
+notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	article engine link

@@ -15,9 +15,19 @@ for path in sorted((ROOT / 'notes').rglob('*.md')):
     if title and path.stem != 'frontier':
         notes[str(path.relative_to(ROOT))] = title[1].strip('"')
 
+def resource_key(url):
+    match = re.match(r'https?://arxiv.org/(abs|html|pdf)/(\d{4}\.\d{4,5})', url)
+    return ('arxiv:' + match[2]) if match else url.rstrip('/')
+
+resources = {}
+for path in notes:
+    match = re.search(r'^resource: (.+)$', (ROOT / path).read_text(), re.M)
+    if match:
+        resources[resource_key(match[1].strip('"'))] = path
+
 edges = []
 def add(source, target, evidence, label):
-    edges.append((source, target, evidence, label))
+    edges.append((source, resources.get(resource_key(target),target), evidence, label))
 
 article = 'notes/article/inkling-ikv.md'
 engine = 'notes/github/erisinky.md'
@@ -57,6 +67,19 @@ for line in (papers/'frontier.md').read_text().splitlines():
             target = str((papers/target).resolve().relative_to(ROOT))
         add(parent, target, evidence, 'citation' if link else 'unresolved citation')
 
+with (graph/'quantization-citations.tsv').open() as data:
+    for row in csv.DictReader(data, delimiter='\t'):
+        target = row['target']
+        add(row['citing_note'], target or row['bibliography_entry'], row['source_locator'],
+            'citation' if target else 'unresolved citation')
+
+web = ROOT/'webcrawl/references.tsv'
+if web.exists():
+    with web.open() as data:
+        for row in csv.DictReader(data, delimiter='\t'):
+            source = resources.get(resource_key(row['source']), row['source'])
+            add(source, row['target'], row['source'], row['relation'])
+
 with (graph/'citations.tsv').open('w') as out:
     writer = csv.writer(out, delimiter='\t', lineterminator='\n')
     writer.writerow(['citing_note','target','source_locator','relation'])
@@ -79,7 +102,7 @@ index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
          'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
          '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
          'Arrows connect sources to referenced works or documents they contain. The diagram shows recorded relationships with summaries at both ends. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
-for folder, heading in [('article','Research article'),('github','Repository documents'),('papers','Research papers'), ('expanded','Further reading'), ('web','Web documents')]:
+for folder, heading in [('article','Research article'),('github','Repository documents'),('papers','Serving and cache reuse'), ('quantization','Cache quantization'), ('expanded','Further reading'), ('web','Web documents')]:
     if not any(path.startswith('notes/'+folder+'/') for path in notes): continue
     index += ['## '+heading,'']
     for path,title in notes.items():
