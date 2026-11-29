@@ -1,6 +1,7 @@
 source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 https://arxiv.org/pdf/2006.08381v1	https://pubmed.ncbi.nlm.nih.gov/37271169	linked from note
+https://arxiv.org/pdf/2207.00032v1	https://www.microsoft.com/en-us/research/publication/deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale	linked from note
 https://arxiv.org/pdf/2304.01926v1	https://machinelearning.apple.com/research/high-throughput-vector	linked from note
 https://arxiv.org/pdf/2304.13343v1	https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12	linked from note
 https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
