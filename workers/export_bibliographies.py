@@ -2,6 +2,8 @@
 
 import argparse
 import csv
+import fcntl
+import tempfile
 from hashlib import sha256
 from html import unescape
 from pathlib import Path
@@ -14,6 +16,7 @@ ARXIV_ID = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
 HREF = re.compile(r'href="(https?://[^"]+)"')
 RESOURCE = re.compile(r"^resource: (https://[^\s]+)$", re.M)
 SOURCE_HASH = re.compile(r"^source_sha256: ([a-f0-9]{64})$", re.M)
+SCOPE = re.compile(r"^review_scope: (.+)$", re.M)
 PDF_REF = re.compile(r"https://(?:doi\.org/\s*10\.\d{4,9}/[^\s,;]+|arxiv\.org/(?:abs|pdf)/\d{4}\.\d{4,5}(?:v\d+)?)")
 PDF_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5})(?:v\d+)?\b", re.I)
 PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
@@ -103,40 +106,84 @@ def identifier(entry):
     return "https://arxiv.org/abs/" + match[1] if match else ""
 
 
-def export(notes, sources, output):
-    with output.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
-        writer.writerow(("citing_work", "source_anchor", "citation_label", "target", "bibliography_entry"))
-        seen = set()
-        for note in sorted(notes.glob("W*.md")):
-            content = note.read_text(encoding="utf-8")
-            digest = SOURCE_HASH.search(content)
-            match = VERSIONED_URL.search(content)
-            if match:
-                url, arxiv_id = match.groups()
-                source = sources / f"{arxiv_id}.html"
-                if not source.is_file():
-                    continue
-                raw = source.read_bytes()
-                if digest and sha256(raw).hexdigest() != digest[1]:
-                    continue
-                entries = extract(raw.decode("utf-8", errors="replace"))
-            else:
-                match = RESOURCE.search(content)
-                source = sources / f"{note.stem}.pdf"
-                if not match or not source.is_file():
-                    continue
-                if digest and sha256(source.read_bytes()).hexdigest() != digest[1]:
-                    continue
-                url = match[1]
-                entries = extract_pdf(source)
+FIELDS = (
+    "citing_work", "source_anchor", "citation_label", "target",
+    "bibliography_entry", "source_sha256", "review_scope",
+)
+
+
+def export(notes, sources, output, prune=False):
+    sources.mkdir(parents=True, exist_ok=True)
+    with (sources / ".bibliographies.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        export_locked(notes, sources, output, prune)
+
+
+def export_locked(notes, sources, output, prune):
+    rows = {}
+    if output.is_file():
+        with output.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                key = row["citing_work"], row["source_anchor"].split("#", 1)[0]
+                rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
+    release = []
+    for note in sorted(notes.glob("W*.md")):
+        content = note.read_text(encoding="utf-8")
+        digest = SOURCE_HASH.search(content)
+        scope = SCOPE.search(content)
+        match = RESOURCE.search(content)
+        if not match:
+            continue
+        url = match[1]
+        key = note.stem, url
+        version = VERSIONED_URL.search(content)
+        source = sources / (f"{version[2]}.html" if version else f"{note.stem}.pdf")
+        previous = rows.get(key, [])
+        if previous and digest and all(row[5] in ("", digest[1]) for row in previous):
+            for row in previous:
+                row[5] = digest[1]
+                row[6] = scope[1] if scope else row[6]
+        else:
+            previous = []
+        if not digest or not source.is_file() or source.is_symlink():
+            continue
+        try:
+            raw = source.read_bytes()
+        except FileNotFoundError:
+            continue
+        if sha256(raw).hexdigest() != digest[1]:
+            continue
+        if not previous or any(not row[5] for row in previous):
+            entries = extract(raw.decode("utf-8", errors="replace")) if version else extract_pdf(source)
+            items = {}
             for anchor, label, target, rendered in entries:
-                key = note.stem, url, anchor, label, target or rendered
-                if key in seen:
-                    continue
-                seen.add(key)
-                writer.writerow((note.stem, f"{url}#{anchor}", label, target, rendered))
-    print(f"Exported {len(seen)} bibliography entries")
+                identity = anchor, label, target or rendered
+                items.setdefault(identity, [
+                    note.stem, f"{url}#{anchor}", label, target, rendered,
+                    digest[1], scope[1] if scope else "",
+                ])
+            if not items:
+                continue
+            rows[key] = list(items.values())
+        release.append(source)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8", newline="", dir=output.parent, delete=False,
+    ) as stream:
+        staging = Path(stream.name)
+        writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
+        writer.writerow(FIELDS)
+        for group in sorted(rows):
+            writer.writerows(rows[group])
+    try:
+        staging.replace(output)
+    finally:
+        staging.unlink(missing_ok=True)
+    if prune:
+        for source in sorted(set(release)):
+            source.unlink(missing_ok=True)
+    print(f"Exported {sum(map(len, rows.values()))} bibliography records. "
+          f"Released {len(set(release)) if prune else 0} verified source files.")
 
 
 def main():
@@ -144,8 +191,10 @@ def main():
     parser.add_argument("--notes", type=Path, default=Path("notes/expanded"))
     parser.add_argument("--sources", type=Path, default=Path("workers/sources"))
     parser.add_argument("--output", type=Path, default=Path("notes/expanded/citations.tsv"))
+    parser.add_argument("--prune-cache", action="store_true",
+                        help="Remove verified source cache files after persisting their bibliography")
     args = parser.parse_args()
-    export(args.notes, args.sources, args.output)
+    export(args.notes, args.sources, args.output, args.prune_cache)
 
 
 if __name__ == "__main__":

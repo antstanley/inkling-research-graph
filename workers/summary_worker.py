@@ -574,9 +574,11 @@ def main():
     parser.add_argument("--depth", type=int, default=32)
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--limit", type=int, default=10)
+    parser.add_argument("--cache-max-mib", type=int, default=256,
+                        help="Prune verified completed sources when fetching above this cache size")
     args = parser.parse_args()
-    if args.jobs < 1 or args.limit < 1 or args.depth < 1:
-        parser.error("jobs, limit, and depth must be positive")
+    if min(args.jobs, args.limit, args.depth, args.cache_max_mib) < 1:
+        parser.error("jobs, limit, depth, and cache size must be positive")
     if not args.database.is_file():
         parser.error("citation database is missing")
     args.locations = {}
@@ -611,6 +613,8 @@ def main():
         register_existing_notes(db, args.notes)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
         for start in range(0, args.limit, args.jobs):
+            if args.fetch and not enforce_cache_budget(args):
+                break
             size = min(args.jobs, args.limit - start)
             results = list(pool.map(process_one, [args] * size))
             for result in results:
@@ -618,6 +622,33 @@ def main():
                     print(result[0], result[1] or "summarized", flush=True)
             if all(result is None for result in results):
                 break
+    if args.fetch:
+        enforce_cache_budget(args)
+
+
+def enforce_cache_budget(args):
+    def size():
+        total = 0
+        if args.sources.exists():
+            for path in args.sources.iterdir():
+                try:
+                    if path.is_file() and not path.is_symlink():
+                        total += path.stat().st_size
+                except FileNotFoundError:
+                    continue
+        return total
+
+    budget = args.cache_max_mib * (1024 * 1024)
+    if size() <= budget:
+        return True
+    from export_bibliographies import export
+
+    export(args.output, args.sources, args.output / "citations.tsv", prune=True)
+    if size() <= budget:
+        return True
+    print("Cache limit reached. Existing jobs and unmatched source files were retained.",
+          flush=True)
+    return False
 
 
 if __name__ == "__main__":

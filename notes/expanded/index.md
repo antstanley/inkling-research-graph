@@ -69,9 +69,27 @@
 - [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Source-linked findings.
 - [Zoology: Measuring and Improving Recall in Efficient Language Models](W4389599535.md) - Source-linked findings.
 - [SparQ Attention: Bandwidth-Efficient LLM Inference](W4389600390.md) - Source-linked findings.
+- [Retrieval-Augmented Generation for Large Language Models: A Survey](W4389984066.md) - Source-linked findings.
 - [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Source-linked findings.
+- [Long Context Compression with Activation Beacon](W4390722419.md) - Source-linked findings.
+- [Mixtral of Experts](W4390723197.md) - Source-linked findings.
+- [E^2-LLM: Efficient and Extreme Length Extension of Large Language Models](W4390961274.md) - Source-linked findings.
+- [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](W4391045969.md) - Source-linked findings.
+- [CaraServe: CPU-Assisted and Rank-Aware LoRA Serving for Generative LLM Inference](W4391157563.md) - Source-linked findings.
 - [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Source-linked findings.
+- [LV-Eval: A Balanced Long-Context Benchmark with 5 Length Levels Up to 256K](W4391709268.md) - Source-linked findings.
+- [World Model on Million-Length Video And Language With Blockwise RingAttention](W4391833450.md) - Source-linked findings.
+- [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](W4391871644.md) - Source-linked findings.
+- [Data Engineering for Scaling Language Models to 128K Context](W4391901300.md) - Source-linked findings.
+- [LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens](W4392090070.md) - Source-linked findings.
 - [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md) - Source-linked findings.
+- [Retrieval is Accurate Generation](W4392271287.md) - Source-linked findings.
+- [Yi: Open Foundation Models by 01.AI](W4392617597.md) - Source-linked findings.
+- [GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM](W4392678657.md) - Source-linked findings.
+- [Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](W4392679398.md) - Source-linked findings.
+- [Optimizing LLM Queries in Relational Data Analytics Workloads](W4392736881.md) - Source-linked findings.
+- [LLM as a System Service on Mobile Devices](W4392971568.md) - Source-linked findings.
+- [Superposition Prompting: Improving and Accelerating Retrieval-Augmented Generation](W4394736693.md) - Source-linked findings.
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](W4394778349.md) - Source-linked findings.
 - [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](W4394866620.md) - Source-linked findings.
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](W4396815229.md) - Source-linked findings.
