@@ -187,44 +187,44 @@ https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	3	summa
 https://docs.nvidia.com/dynamo/dev/recipes/browse	3	summarized	notes/web/sol/source-0484e0556daed31f.md	
 https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	3	summarized	notes/web/sol/source-a2f2dbef2ae37117.md	
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	2	summarized	notes/web/inkling-dynamo.md	https://thinkingmachines.ai/model-card/inkling-2-mini
-https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	
+https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/channels	3	summarized	notes/web/sol/source-6569d3b4860a9428.md	
-https://docs.openclaw.ai/cli	3	summarized	notes/web/sol/source-1c94e041aa129be8.md	
+https://docs.openclaw.ai/cli	3	summarized	notes/web/sol/source-1c94e041aa129be8.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/concepts/architecture	3	summarized	notes/web/sol/source-5b5d95decb12eedd.md	
-https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	
-https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	
-https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	
-https://docs.openclaw.ai/gateway/config-agents	4	summarized	notes/web/sol/source-024ad0831f3fb04f.md	
-https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	5	summarized	notes/web/sol/source-57a4f5253b5c6550.md	
+https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/config-agents	4	summarized	notes/web/sol/source-024ad0831f3fb04f.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	5	summarized	notes/web/sol/source-57a4f5253b5c6550.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-agents/sandbox	4	summarized	notes/web/sol/source-c26733d6d8158be5.md	
-https://docs.openclaw.ai/gateway/config-gateway	4	summarized	notes/web/sol/source-fd021eada97d6985.md	
-https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	5	summarized	notes/web/sol/source-38e48706e031da4c.md	
-https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	
-https://docs.openclaw.ai/gateway/configuration-reference	4	summarized	notes/web/sol/source-72a9508ca90ab51d.md	
-https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	
+https://docs.openclaw.ai/gateway/config-gateway	4	summarized	notes/web/sol/source-fd021eada97d6985.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	5	summarized	notes/web/sol/source-38e48706e031da4c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/configuration-reference	4	summarized	notes/web/sol/source-72a9508ca90ab51d.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/secrets/runtime-model	5	summarized	notes/web/sol/source-cf72974c9483e072.md	
-https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5eec5af2980a4a.md	
-https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	
-https://docs.openclaw.ai/gateway/security/tool-permissions	4	summarized	notes/web/sol/source-a042b1b170b173c7.md	
-https://docs.openclaw.ai/gateway/security/trust-model	4	summarized	notes/web/sol/source-113b0aba40266606.md	
+https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5eec5af2980a4a.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/security/tool-permissions	4	summarized	notes/web/sol/source-a042b1b170b173c7.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway/security/trust-model	4	summarized	notes/web/sol/source-113b0aba40266606.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/telemetry	3	summarized	notes/web/sol/source-b696ad79ed09b919.md	
 https://docs.openclaw.ai/help/faq	3	summarized	notes/web/sol/source-5b41c8e8fb4e00db.md	
-https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	
+https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/install/development-channels	3	summarized	notes/web/sol/source-7655cfde797a1541.md	
 https://docs.openclaw.ai/install/updating	3	summarized	notes/web/sol/source-e349b00d0a8e624e.md	
 https://docs.openclaw.ai/nodes	3	summarized	notes/web/sol/source-a9670aeff73813a5.md	
-https://docs.openclaw.ai/platforms	3	summarized	notes/web/sol/source-9eb6584637ccdec6.md	
+https://docs.openclaw.ai/platforms	3	summarized	notes/web/sol/source-9eb6584637ccdec6.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/plugins/building-plugins	3	summarized	notes/web/sol/source-64fc592ba4cc4a64.md	
-https://docs.openclaw.ai/start/getting-started	3	summarized	notes/web/sol/source-35378b853faa8921.md	
+https://docs.openclaw.ai/start/getting-started	3	summarized	notes/web/sol/source-35378b853faa8921.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/start/lore	3	summarized	notes/web/sol/source-2a6b735a7a2bdf11.md	
-https://docs.openclaw.ai/start/multiplayer	3	summarized	notes/web/sol/source-2e90764bba74c387.md	
-https://docs.openclaw.ai/start/setup	3	summarized	notes/web/sol/source-fc9c2b37ae09ccc5.md	
-https://docs.openclaw.ai/start/why-openclaw	3	summarized	notes/web/sol/source-eccfa9f3aecf3033.md	
-https://docs.openclaw.ai/tools	3	summarized	notes/web/sol/source-9d5922c2ac060c5c.md	
-https://docs.openclaw.ai/tools/skills	3	summarized	notes/web/sol/source-7b31737420ddc694.md	
-https://docs.openclaw.ai/tools/slash-commands	3	summarized	notes/web/sol/source-f4da0defa401e7f6.md	
-https://docs.openclaw.ai/web/control-ui	3	summarized	notes/web/sol/source-843f34d68c365501.md	
-https://docs.openclaw.ai/web/tui	3	summarized	notes/web/sol/source-d0e8bd20ee421ec7.md	
+https://docs.openclaw.ai/start/multiplayer	3	summarized	notes/web/sol/source-2e90764bba74c387.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/start/setup	3	summarized	notes/web/sol/source-fc9c2b37ae09ccc5.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/start/why-openclaw	3	summarized	notes/web/sol/source-eccfa9f3aecf3033.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/tools	3	summarized	notes/web/sol/source-9d5922c2ac060c5c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/tools/skills	3	summarized	notes/web/sol/source-7b31737420ddc694.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/tools/slash-commands	3	summarized	notes/web/sol/source-f4da0defa401e7f6.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/web/control-ui	3	summarized	notes/web/sol/source-843f34d68c365501.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/web/tui	3	summarized	notes/web/sol/source-d0e8bd20ee421ec7.md	notes/web/depth-first-path.md
 https://docs.openvino.ai/2026/index.html		summarized	notes/web/sol/source-60802c7bdfe4809b.md	
 https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	3	summarized	notes/web/sol/source-3b068d0fe938e17f.md	
 https://docs.python.org/3/whatsnew/2.5.html	3	summarized	notes/web/sol/source-7eac001d88959465.md	
@@ -262,7 +262,6 @@ https://en.wikipedia.org/wiki/Afar_language	3	summarized	notes/web/sol/source-48
 https://en.wikipedia.org/wiki/Afrikaans_language	3	summarized	notes/web/sol/source-cd86f86e35820a08.md	
 https://en.wikipedia.org/wiki/Akan_language	3	summarized	notes/web/sol/source-520a1db8f9f5d5c4.md	
 https://en.wikipedia.org/wiki/Albanian_language	3	summarized	notes/web/sol/source-20d17d494372c28d.md	
-https://en.wikipedia.org/wiki/Alexandre_François_(linguist	4	pending		https://en.wikipedia.org/wiki/Alexandre_François_(linguist)
 https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	3	summarized	notes/web/sol/source-8793461a940d77ae.md	
 https://en.wikipedia.org/wiki/Amharic_language	3	summarized	notes/web/sol/source-58055dec3086486d.md	
 https://en.wikipedia.org/wiki/Ancient_Greek	3	summarized	notes/web/sol/source-01ce92bb49158d41.md	
@@ -297,7 +296,6 @@ https://en.wikipedia.org/wiki/Catalan_language	3	summarized	notes/web/sol/source
 https://en.wikipedia.org/wiki/Category:1996_establishments	3	summarized	notes/web/sol/source-52c33a3d410c0874.md	
 https://en.wikipedia.org/wiki/Category:Articles_containing_Abkhaz-language_text	3	summarized	notes/web/sol/source-b6b8da3a60747571.md	
 https://en.wikipedia.org/wiki/Category:Articles_with_short_description	3	summarized	notes/web/sol/source-6eefd3e60ded9f15.md	
-https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr	4	pending		https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)
 https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)	3	summarized	notes/web/sol/source-85ecf35fd72d956a.md	
 https://en.wikipedia.org/wiki/Category:ISO_639	3	summarized	notes/web/sol/source-3efbd4bcd3d761b7.md	
 https://en.wikipedia.org/wiki/Category:Language_identifiers	3	summarized	notes/web/sol/source-3c371bc1c6415fe4.md	
@@ -315,7 +313,13 @@ https://en.wikipedia.org/wiki/Chinese_language	3	summarized	notes/web/sol/source
 https://en.wikipedia.org/wiki/Church_Slavonic	3	summarized	notes/web/sol/source-6cdb34cced7fd6e6.md	
 https://en.wikipedia.org/wiki/Chuvash_language	3	summarized	notes/web/sol/source-8244beed972cf197.md	
 https://en.wikipedia.org/wiki/Classical_Armenian	3	summarized	notes/web/sol/source-3df90a50ae0c2f6f.md	
+https://en.wikipedia.org/wiki/Code_point	3	summarized	notes/web/sol/source-a55eedfdf760b4ac.md	
+https://en.wikipedia.org/wiki/Component_Object_Model	3	summarized	notes/web/sol/source-ef6de6374ed24a0d.md	
+https://en.wikipedia.org/wiki/Constructed_language	3	summarized	notes/web/sol/source-9521d313afe0ade3.md	
 https://en.wikipedia.org/wiki/Coordinated_Universal_Time	3	summarized	notes/web/sol/source-026e24187e5aa514.md	
+https://en.wikipedia.org/wiki/Cornish_language	3	summarized	notes/web/sol/source-9dc24e5ddcd90e69.md	
+https://en.wikipedia.org/wiki/Corsican_language	3	summarized	notes/web/sol/source-7806465fd6406142.md	
+https://en.wikipedia.org/wiki/Cree_language	3	summarized	notes/web/sol/source-8721328cfe3462c1.md	
 https://en.wikipedia.org/wiki/Croatian_language	3	summarized	notes/web/sol/source-e0ca2b8b8ee46d9a.md	
 https://en.wikipedia.org/wiki/Cryptographic_hash_function	3	summarized	notes/web/sol/source-d41ad28444dcb487.md	
 https://en.wikipedia.org/wiki/Czech_language	3	summarized	notes/web/sol/source-ea1b2200c0869e84.md	
@@ -323,53 +327,75 @@ https://en.wikipedia.org/wiki/Danish_language	3	summarized	notes/web/sol/source-
 https://en.wikipedia.org/wiki/Data_Distribution_Service	3	summarized	notes/web/sol/source-c7c6492a0c2d8238.md	
 https://en.wikipedia.org/wiki/Data_mining	3	summarized	notes/web/sol/source-a0da5be056782942.md	
 https://en.wikipedia.org/wiki/Database	3	summarized	notes/web/sol/source-be10e69809dd000f.md	
+https://en.wikipedia.org/wiki/Decentralized_identifier	3	summarized	notes/web/sol/source-692fef9045ae0977.md	
 https://en.wikipedia.org/wiki/Dhivehi_language	3	summarized	notes/web/sol/source-838ea9af6828ca6c.md	
 https://en.wikipedia.org/wiki/Digor_Ossetian	3	summarized	notes/web/sol/source-d62f0aee926cfb89.md	
-https://en.wikipedia.org/wiki/Doi_(identifier	4	pending		https://en.wikipedia.org/wiki/Doi_(identifier)
+https://en.wikipedia.org/wiki/Distributed_Computing_Environment	3	summarized	notes/web/sol/source-263e835ad943cf60.md	
 https://en.wikipedia.org/wiki/Doi_(identifier)	3	summarized	notes/web/sol/source-e85d72f7d26369e3.md	
+https://en.wikipedia.org/wiki/Domain/OS	3	summarized	notes/web/sol/source-750e67f483749ca6.md	
+https://en.wikipedia.org/wiki/Dutch_language	3	summarized	notes/web/sol/source-82e8598150ad84a3.md	
+https://en.wikipedia.org/wiki/Dzongkha_language	3	summarized	notes/web/sol/source-db3f1379eb2f5884.md	
+https://en.wikipedia.org/wiki/EFI_system_partition	3	summarized	notes/web/sol/source-00a5092ea2fbed15.md	
 https://en.wikipedia.org/wiki/Eastern_Armenian	3	summarized	notes/web/sol/source-46ea4e7bc80faf6a.md	
 https://en.wikipedia.org/wiki/Eastern_Orthodox_Church	3	summarized	notes/web/sol/source-daac652bf2d24f3d.md	
+https://en.wikipedia.org/wiki/Endonym_and_exonym	3	summarized	notes/web/sol/source-e36ebfefa233b2e2.md	
 https://en.wikipedia.org/wiki/English_language	3	summarized	notes/web/sol/source-ac089f994f4a7534.md	
 https://en.wikipedia.org/wiki/Esperanto	3	summarized	notes/web/sol/source-5fa66a2f405493fa.md	
 https://en.wikipedia.org/wiki/Estonian_language	3	summarized	notes/web/sol/source-8b68870241c02e70.md	
 https://en.wikipedia.org/wiki/Ewe_language	3	summarized	notes/web/sol/source-df81325d931816d3.md	
+https://en.wikipedia.org/wiki/Exabyte	3	summarized	notes/web/sol/source-398e33d060b9a468.md	
+https://en.wikipedia.org/wiki/Exbibyte	3	summarized	notes/web/sol/source-423da4b02a49a78c.md	
+https://en.wikipedia.org/wiki/Ext4	3	summarized	notes/web/sol/source-f71979fc91b8e606.md	
 https://en.wikipedia.org/wiki/FAT32	3	summarized	notes/web/sol/source-4a886e0bca198847.md	
 https://en.wikipedia.org/wiki/Fante_dialect	3	summarized	notes/web/sol/source-b53f30f01589426f.md	
 https://en.wikipedia.org/wiki/Faroese_language	3	summarized	notes/web/sol/source-b3a8a229840d117f.md	
 https://en.wikipedia.org/wiki/Fijian_language	3	summarized	notes/web/sol/source-6627530b6de0a0cc.md	
+https://en.wikipedia.org/wiki/Filipino_language	3	summarized	notes/web/sol/source-88946be6504bee8d.md	
+https://en.wikipedia.org/wiki/Finnish_language	3	summarized	notes/web/sol/source-7c48093530295fe8.md	
 https://en.wikipedia.org/wiki/Flemish_dialects	3	summarized	notes/web/sol/source-ff32655d29de8659.md	
 https://en.wikipedia.org/wiki/Formal_grammar	3	summarized	notes/web/sol/source-338411d67b83057f.md	
 https://en.wikipedia.org/wiki/French_Polynesia	3	summarized	notes/web/sol/source-e141f76efe6f3944.md	
+https://en.wikipedia.org/wiki/French_language	3	summarized	notes/web/sol/source-ca588acacbb0b7de.md	
+https://en.wikipedia.org/wiki/Fulah_language	3	summarized	notes/web/sol/source-ff512dd6ba6a7e32.md	
 https://en.wikipedia.org/wiki/Fully_qualified_domain_name	3	summarized	notes/web/sol/source-0bfada3fc382181e.md	
+https://en.wikipedia.org/wiki/GUID_Partition_Table	3	summarized	notes/web/sol/source-db55a4bb318c0ba3.md	
 https://en.wikipedia.org/wiki/Galician_language	3	summarized	notes/web/sol/source-2057045dab6cdcc2.md	
 https://en.wikipedia.org/wiki/Ganda_language	3	summarized	notes/web/sol/source-419c8af1d768e3bd.md	
+https://en.wikipedia.org/wiki/Georgian_language	3	summarized	notes/web/sol/source-aab40944d3af3eeb.md	
 https://en.wikipedia.org/wiki/German_language	3	summarized	notes/web/sol/source-b9c2f4f56964aa4b.md	
 https://en.wikipedia.org/wiki/Gikuyu_language	3	summarized	notes/web/sol/source-a0407652db5c5799.md	
-https://en.wikipedia.org/wiki/Glasshouse_(novel	4	pending		https://en.wikipedia.org/wiki/Glasshouse_(novel)
 https://en.wikipedia.org/wiki/Glasshouse_(novel)	3	summarized	notes/web/sol/source-fbb2a997d7fb1415.md	
+https://en.wikipedia.org/wiki/Greek_language	3	summarized	notes/web/sol/source-683534242af00285.md	
+https://en.wikipedia.org/wiki/Greenlandic_language	3	summarized	notes/web/sol/source-1c458ab03b738ff2.md	
 https://en.wikipedia.org/wiki/Gregorian_calendar	3	summarized	notes/web/sol/source-642277bf8e63dff3.md	
 https://en.wikipedia.org/wiki/Group_identifier	3	summarized	notes/web/sol/source-001350b3cd7616b1.md	
 https://en.wikipedia.org/wiki/Guarani_language	3	summarized	notes/web/sol/source-7b3b6bfe4adc005b.md	
 https://en.wikipedia.org/wiki/Gujarati_language	3	summarized	notes/web/sol/source-32094778f54f4960.md	
-https://en.wikipedia.org/wiki/H2_(DBMS	4	pending		https://en.wikipedia.org/wiki/H2_(DBMS)
 https://en.wikipedia.org/wiki/H2_(DBMS)	3	summarized	notes/web/sol/source-4eda9ae11ad54c6e.md	
 https://en.wikipedia.org/wiki/Haitian_Creole_language	3	summarized	notes/web/sol/source-3bd955c12d1e6d86.md	
 https://en.wikipedia.org/wiki/Hash_collision	3	summarized	notes/web/sol/source-7bf49395a03d3c9a.md	
+https://en.wikipedia.org/wiki/Hausa_language	3	summarized	notes/web/sol/source-e3858b49aff3a6cc.md	
+https://en.wikipedia.org/wiki/Hebrew_language	3	summarized	notes/web/sol/source-f23a2f0f4b97a821.md	
+https://en.wikipedia.org/wiki/Help:Category	3	summarized	notes/web/sol/source-9f2724b8bb282fff.md	
 https://en.wikipedia.org/wiki/Herero_language	3	summarized	notes/web/sol/source-4a7ae736706d12d1.md	
 https://en.wikipedia.org/wiki/Hewlett-Packard	3	summarized	notes/web/sol/source-1aea9bfec1f45888.md	
 https://en.wikipedia.org/wiki/Hindi	3	summarized	notes/web/sol/source-c1f93fdffeb2d41b.md	
+https://en.wikipedia.org/wiki/Hiri_Motu_language	3	summarized	notes/web/sol/source-aea793378b691236.md	
 https://en.wikipedia.org/wiki/Historical_language	3	summarized	notes/web/sol/source-05512e888173e6e3.md	
+https://en.wikipedia.org/wiki/Hungarian_language	3	summarized	notes/web/sol/source-369dfb3dc0cf425c.md	
 https://en.wikipedia.org/wiki/Hypervisor	3	summarized	notes/web/sol/source-38347247d4f62cbf.md	
 https://en.wikipedia.org/wiki/IANA	3	summarized	notes/web/sol/source-4a83c286acc86437.md	
-https://en.wikipedia.org/wiki/ISBN_(identifier	4	pending		https://en.wikipedia.org/wiki/ISBN_(identifier)
+https://en.wikipedia.org/wiki/IEEE	3	summarized	notes/web/sol/source-cc785455b4c57eed.md	
+https://en.wikipedia.org/wiki/IEEE_Standards_Association	3	summarized	notes/web/sol/source-937c50ff40a8bf73.md	
 https://en.wikipedia.org/wiki/ISBN_(identifier)	3	summarized	notes/web/sol/source-ba44abc578b824b2.md	
 https://en.wikipedia.org/wiki/ISO_639	3	summarized	notes/web/sol/source-cd0a06aeb55f75a3.md	
 https://en.wikipedia.org/wiki/ISO_639-1	3	summarized	notes/web/sol/source-d42b2a3bbca323de.md	
+https://en.wikipedia.org/wiki/ISO_639-2	3	summarized	notes/web/sol/source-23d3f2ac280805e5.md	
+https://en.wikipedia.org/wiki/ISO_639-3	3	summarized	notes/web/sol/source-bd972a8c359e396e.md	
 https://en.wikipedia.org/wiki/ISO_639_macrolanguage	3	summarized	notes/web/sol/source-ed08e1909a3e9099.md	
-https://en.wikipedia.org/wiki/ISSN_(identifier	4	pending		https://en.wikipedia.org/wiki/ISSN_(identifier)
 https://en.wikipedia.org/wiki/ISSN_(identifier)	3	summarized	notes/web/sol/source-46e3f522fce3d6d2.md	
+https://en.wikipedia.org/wiki/ITU	3	summarized	notes/web/sol/source-5e223de9b56f39c0.md	
 https://en.wikipedia.org/wiki/Icelandic_language	3	summarized	notes/web/sol/source-838af7270b2b8980.md	
-https://en.wikipedia.org/wiki/Ido_(language	4	pending		https://en.wikipedia.org/wiki/Ido_(language)
 https://en.wikipedia.org/wiki/Ido_(language)	3	summarized	notes/web/sol/source-e783eb5c5225ceb8.md	
 https://en.wikipedia.org/wiki/Igbo_language	3	summarized	notes/web/sol/source-b6536985ad86af95.md	
 https://en.wikipedia.org/wiki/Indonesian_language	3	summarized	notes/web/sol/source-a0e74a200d078bd5.md	
@@ -382,7 +408,6 @@ https://en.wikipedia.org/wiki/Inuktitut	3	summarized	notes/web/sol/source-ee0d19
 https://en.wikipedia.org/wiki/Inupiaq_language	3	summarized	notes/web/sol/source-cd76d15aa96431fa.md	
 https://en.wikipedia.org/wiki/Irish_language	3	summarized	notes/web/sol/source-ff94c150d0bd943d.md	
 https://en.wikipedia.org/wiki/Iron_Ossetian	3	summarized	notes/web/sol/source-7e616c7a1bcaf9b3.md	
-https://en.wikipedia.org/wiki/JSTOR_(identifier	4	pending		https://en.wikipedia.org/wiki/JSTOR_(identifier)
 https://en.wikipedia.org/wiki/JSTOR_(identifier)	3	summarized	notes/web/sol/source-aea317a250ef25d2.md	
 https://en.wikipedia.org/wiki/Kannada_language	3	summarized	notes/web/sol/source-1c059ca7bc543718.md	
 https://en.wikipedia.org/wiki/Kanuri_language	3	summarized	notes/web/sol/source-01045282ba61c136.md	
@@ -426,7 +451,6 @@ https://en.wikipedia.org/wiki/North_Ndebele_language	3	summarized	notes/web/sol/
 https://en.wikipedia.org/wiki/Northern_Sami	3	summarized	notes/web/sol/source-bb28589eadfe70f1.md	
 https://en.wikipedia.org/wiki/Norwegian_language	3	summarized	notes/web/sol/source-23859893e744fc3a.md	
 https://en.wikipedia.org/wiki/Nynorsk	3	summarized	notes/web/sol/source-c358654d6947aa26.md	
-https://en.wikipedia.org/wiki/OCLC_(identifier	4	pending		https://en.wikipedia.org/wiki/OCLC_(identifier)
 https://en.wikipedia.org/wiki/OCLC_(identifier)	3	summarized	notes/web/sol/source-36888585b155a770.md	
 https://en.wikipedia.org/wiki/Object_identifier	3	summarized	notes/web/sol/source-437b49bebea746d3.md	
 https://en.wikipedia.org/wiki/Occitan_language	3	summarized	notes/web/sol/source-acba77c1b5ffc253.md	
@@ -458,7 +482,6 @@ https://en.wikipedia.org/wiki/Special:BookSources/0-89791-081-8	3	summarized	not
 https://en.wikipedia.org/wiki/Special:BookSources/978-0-13-611674-5	3	summarized	notes/web/sol/source-f7e643dfef9d1022.md	
 https://en.wikipedia.org/wiki/Standard_Arabic	3	summarized	notes/web/sol/source-5fd6275dbdf2f29a.md	
 https://en.wikipedia.org/wiki/Standard_Tibetan	3	summarized	notes/web/sol/source-f2208a1f41f6dc83.md	
-https://en.wikipedia.org/wiki/Stub_(distributed_computing	4	pending		https://en.wikipedia.org/wiki/Stub_(distributed_computing)
 https://en.wikipedia.org/wiki/Stub_(distributed_computing)	3	summarized	notes/web/sol/source-06e304b4d09b266c.md	
 https://en.wikipedia.org/wiki/Sundanese_language	3	summarized	notes/web/sol/source-fd4446cdc7abfd98.md	
 https://en.wikipedia.org/wiki/Swahili_language	3	summarized	notes/web/sol/source-8f89eb3f6c766cb8.md	
@@ -474,41 +497,94 @@ https://en.wikipedia.org/wiki/Twi	3	summarized	notes/web/sol/source-7ec41ea30051
 https://en.wikipedia.org/wiki/Twi_language	3	summarized	notes/web/sol/source-a7fc7541bfdb13cc.md	
 https://en.wikipedia.org/wiki/UEFI	3	summarized	notes/web/sol/source-729aec92f461e71b.md	
 https://en.wikipedia.org/wiki/URL	3	summarized	notes/web/sol/source-516a40f5c8d1e482.md	
+https://en.wikipedia.org/wiki/URN	3	summarized	notes/web/sol/source-f0885416016edf8b.md	
+https://en.wikipedia.org/wiki/Uighur_language	3	summarized	notes/web/sol/source-7df07a7fb4c4c447.md	
+https://en.wikipedia.org/wiki/Ukrainian_language	3	summarized	notes/web/sol/source-7327b33266e5a7ff.md	
+https://en.wikipedia.org/wiki/Unicast	3	summarized	notes/web/sol/source-12c3f29f061273ce.md	
+https://en.wikipedia.org/wiki/Uniform_Resource_Identifier	3	summarized	notes/web/sol/source-f3607b0aa001e9dc.md	
+https://en.wikipedia.org/wiki/Unique_key	3	summarized	notes/web/sol/source-8039cbbf76a8913e.md	
 https://en.wikipedia.org/wiki/Universally_unique_identifier	2	summarized	notes/web/sol/source-e918fa738f8adcf8.md	
-https://en.wikiversity.org/wiki/ISO_639-1_language_matrix		summarized	notes/web/sol/source-f4ce0e40575adbac.md	
+https://en.wikipedia.org/wiki/Unix_time	3	summarized	notes/web/sol/source-ffb5edf2bf5fa14b.md	
+https://en.wikipedia.org/wiki/Urdu	3	summarized	notes/web/sol/source-a9241291ac9a5ea4.md	
+https://en.wikipedia.org/wiki/User_identifier	3	summarized	notes/web/sol/source-2780198df440d00e.md	
+https://en.wikipedia.org/wiki/Uzbek_language	3	summarized	notes/web/sol/source-4dd6366e2a7e9d94.md	
+https://en.wikipedia.org/wiki/Valencian_language	3	summarized	notes/web/sol/source-2ea67e0aa656bc70.md	
+https://en.wikipedia.org/wiki/Venda_language	3	summarized	notes/web/sol/source-f303544774b094a4.md	
+https://en.wikipedia.org/wiki/Vietnamese_language	3	summarized	notes/web/sol/source-feb121852a1c7153.md	
+https://en.wikipedia.org/wiki/Volapük	3	summarized	notes/web/sol/source-06e18eed611de5ec.md	
+https://en.wikipedia.org/wiki/Walloon_language	3	summarized	notes/web/sol/source-a6d823458e0a44c5.md	
+https://en.wikipedia.org/wiki/Welsh_language	3	summarized	notes/web/sol/source-7c3d6f4d7d353700.md	
+https://en.wikipedia.org/wiki/West_Flemish	3	summarized	notes/web/sol/source-2e937b7e027a011f.md	
+https://en.wikipedia.org/wiki/West_Frisian_language	3	summarized	notes/web/sol/source-4925a6bc791a73f4.md	
+https://en.wikipedia.org/wiki/Western_Armenian	3	summarized	notes/web/sol/source-f0dc4573f24f3bb7.md	
+https://en.wikipedia.org/wiki/Windows_Registry	3	summarized	notes/web/sol/source-00761793fc9d9c84.md	
+https://en.wikipedia.org/wiki/Wolof_language	3	summarized	notes/web/sol/source-9749d8dc9b4a7d71.md	
+https://en.wikipedia.org/wiki/Word_processing	3	summarized	notes/web/sol/source-0b9a28a3155b22b8.md	
+https://en.wikipedia.org/wiki/World_Wide_Name	3	summarized	notes/web/sol/source-972aae1f79553975.md	
+https://en.wikipedia.org/wiki/X.509	3	summarized	notes/web/sol/source-8031808c6f5e0d5a.md	
+https://en.wikipedia.org/wiki/Xhosa_language	3	summarized	notes/web/sol/source-840f01e54e1fbae3.md	
+https://en.wikipedia.org/wiki/Yi_language	3	summarized	notes/web/sol/source-f27310276ca04163.md	
+https://en.wikipedia.org/wiki/Yiddish_language	3	summarized	notes/web/sol/source-d373d84e351525c0.md	
+https://en.wikipedia.org/wiki/Yoruba_language	3	summarized	notes/web/sol/source-7335a788a3fa0236.md	
+https://en.wikipedia.org/wiki/ZDNet	3	summarized	notes/web/sol/source-a63e83835d635f66.md	
+https://en.wikipedia.org/wiki/Zhuang_language	3	summarized	notes/web/sol/source-7492f2091f2c8b2d.md	
+https://en.wikipedia.org/wiki/Zulu_language	3	summarized	notes/web/sol/source-1d8a525ad4b015ed.md	
+https://en.wikiversity.org/wiki/ISO_639-1_language_matrix	4	summarized	notes/web/sol/source-f4ce0e40575adbac.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/meta-roce.md	notes/papers/lmcache.md
+https://eo.wikipedia.org/wiki/Listo_de_kodoj_de_ISO_639-1	3	summarized	notes/web/sol/source-0affa31aea732f80.md	
 https://eriskii.net/	1	summarized	notes/web/sol/source-60ec68185978f562.md	
 https://eriskii.net/lists/books	2	summarized	notes/web/sol/source-0cc8ffdc125a22f0.md	
+https://eriskii.net/lists/books/llms.txt	3	summarized	notes/web/sol/source-ca15731ff1ac3db7.md	
 https://eriskii.net/lists/games	2	summarized	notes/web/sol/source-d3291a06f6131d99.md	
+https://eriskii.net/lists/games/llms.txt	3	summarized	notes/web/sol/source-a3bd2ed323ccb1eb.md	
+https://eriskii.net/lists/llms.txt	3	summarized	notes/web/sol/source-421670abfff9181e.md	
 https://eriskii.net/llms.txt	2	summarized	notes/web/sol/source-e24249485562f939.md	
+https://eriskii.net/photography/llms.txt	3	summarized	notes/web/sol/source-0f50dfc5ab2f86c8.md	
 https://eriskii.net/projects/atreeshake	2	summarized	notes/web/sol/source-c91842407cfce933.md	
+https://eriskii.net/projects/atreeshake/llms.txt	3	summarized	notes/web/sol/source-057a126d2e4b519b.md	
 https://eriskii.net/projects/blockstream	2	summarized	notes/web/sol/source-a9ff7ca64b0c3185.md	
+https://eriskii.net/projects/blockstream/llms.txt	3	summarized	notes/web/sol/source-607db3a4d1ef9f21.md	
 https://eriskii.net/projects/claude-faces	2	summarized	notes/web/sol/source-a219f7b0b1c773a2.md	
+https://eriskii.net/projects/claude-faces/llms.txt	3	summarized	notes/web/sol/source-45f012e75918a80f.md	
 https://eriskii.net/projects/dollcode	2	summarized	notes/web/sol/source-7cea7a61bd9cec64.md	
+https://eriskii.net/projects/dollcode/llms.txt	3	summarized	notes/web/sol/source-3b4d1bf50cba6e93.md	
+https://eriskii.net/projects/fishslider/llms.txt	3	summarized	notes/web/sol/source-62d4df97ca901006.md	
 https://eriskii.net/projects/flower-test	2	summarized	notes/web/sol/source-48b6bef8f87bb57c.md	
+https://eriskii.net/projects/flower-test/llms.txt	3	summarized	notes/web/sol/source-5f7f3373cd7a5ae8.md	
 https://eriskii.net/projects/telephone	2	summarized	notes/web/sol/source-6407cce6aaf2c1c4.md	
-https://eriskii.net/research/inkling-ikv	0	summarized	notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky | https://github.com/Eriskii/inkling-ikv
+https://eriskii.net/projects/telephone/llms.txt	3	summarized	notes/web/sol/source-b050cab8522bb8ad.md	
+https://eriskii.net/research/inkling-ikv	0	summarized	notes/article/inkling-ikv.md	https://github.com/Eriskii/erisinky | https://github.com/Eriskii/inkling-ikv | notes/web/depth-first-path.md
 https://eriskii.net/research/inkling-ikv/llms.txt	1	summarized	notes/web/sol/source-d7c313045aaf33d8.md	
 https://eriskii.net/research/instruct-vectors	2	summarized	notes/web/sol/source-13ed245342199891.md	
+https://eriskii.net/research/instruct-vectors/llms.txt	3	summarized	notes/web/sol/source-f4015ad388002e15.md	
+https://eriskii.net/things/llms.txt	3	summarized	notes/web/sol/source-df16390f1abf8851.md	
 https://eriskii.net/things?filter=blog	2	summarized	notes/web/sol/source-7f87d7206e280329.md	
 https://eriskii.net/things?filter=projects	2	summarized	notes/web/sol/source-af46af9a39172534.md	
 https://eriskii.net/things?filter=research	2	summarized	notes/web/sol/source-fbb70dbcfab26ab7.md	
+https://es.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	3	summarized	notes/web/sol/source-6b1d528797431764.md	
 https://escholarship.org/uc/item/1bm0k1w0	3	pending		notes/papers/mooncake.md
+https://et.wikipedia.org/wiki/Universaalne_unikaalne_identifikaator	3	summarized	notes/web/sol/source-c510e0c2d9c8e480.md	
 https://explodingtopics.com/blog/list-of-llms	3	summarized	notes/web/sol/source-8b243deddae5a1da.md	notes/papers/lmcache.md
+https://fa.wikipedia.org/wiki/%D8%B4%D9%86%D8%A7%D8%B3%D9%87_%D9%85%D9%86%D8%AD%D8%B5%D8%B1%D8%A8%D9%87%E2%80%8C%D9%81%D8%B1%D8%AF_%D8%AC%D9%87%D8%A7%D9%86%DB%8C	3	summarized	notes/web/sol/source-996d6b8c2cdcaa87.md	
+https://fa.wikipedia.org/wiki/%D9%81%D9%87%D8%B1%D8%B3%D8%AA_%DA%A9%D8%AF%D9%87%D8%A7%DB%8C_%D8%A7%DB%8C%D8%B2%D9%88_%DB%B1%E2%80%93%DB%B6%DB%B3%DB%B9	3	summarized	notes/web/sol/source-a8e6bd3f58c28ca1.md	
+https://fbinfer.com/	3	summarized	notes/web/sol/source-cc4bda45b70c4ca9.md	
 https://fedoramagazine.org/announcing-fedora-linux-42-beta	3	summarized	notes/web/sol/source-6c482734b6ac39b9.md	
 https://fedoraproject.org/atomic-desktops	3	summarized	notes/web/sol/source-6efb6439cdd43fa9.md	
 https://fedoraproject.org/atomic-desktops/kinoite	3	summarized	notes/web/sol/source-aae063983bb1fd12.md	
+https://fedoraproject.org/atomic-desktops/silverblue	3	summarized	notes/web/sol/source-99a81d85846904fa.md	
+https://fedoraproject.org/workstation	3	summarized	notes/web/sol/source-34c15d507288ebf8.md	
+https://fi.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-1418056834f564ff.md	
 https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	3	pending		notes/papers/lmcache.md
 https://gemini.google.com/	2	pending		https://bard.google.com/ | notes/papers/epic.md
 https://gemini.google/overview/deep-research	3	pending		notes/papers/tokencake.md
 https://ggml.ai/	3	pending		notes/papers/cachegen.md
 https://github.com/DachengLi1/LongChat/tree/longeval	3	summarized	notes/web/sol/source-bf7361022b4c0612.md	
 https://github.com/Eriskii/LinuxMagicForce	2	summarized	notes/web/sol/source-0f6e62bfbf843a9d.md	
-https://github.com/Eriskii/erisinky	0	summarized	notes/github/erisinky.md	https://eriskii.net/research/inkling-ikv | https://github.com/Eriskii/inkling-ikv
+https://github.com/Eriskii/erisinky	0	summarized	notes/github/erisinky.md	https://eriskii.net/research/inkling-ikv | https://github.com/Eriskii/inkling-ikv | notes/web/depth-first-path.md
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	1	summarized	notes/github/erisinky.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/docs/technical_report.html	1	summarized	notes/github/technical-report.md	
 https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	0	summarized	notes/github/erisinky.md	
-https://github.com/Eriskii/inkling-ikv	1	summarized	notes/github/inkling-ikv.md	https://github.com/Eriskii/erisinky
+https://github.com/Eriskii/inkling-ikv	1	summarized	notes/github/inkling-ikv.md	https://github.com/Eriskii/erisinky | notes/web/depth-first-path.md
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/DESIGN.md	2	summarized	notes/github/harness-design.md	
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	2	summarized	notes/github/inkling-ikv.md	https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	2	summarized	notes/github/research-notes.md	
@@ -570,7 +646,7 @@ https://github.com/meta-llama/llama-models	4	summarized	notes/web/llama-models.m
 https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	5	summarized	notes/web/llama4-card.md	https://github.com/meta-llama/llama-models
 https://github.com/nlohmann/json	2	summarized	notes/web/sol/source-0aa6c8de225b4322.md	
 https://github.com/nothings/stb	2	summarized	notes/web/sol/source-9b8fd6a503afbd5c.md	
-https://github.com/openclaw/openclaw	2	summarized	notes/web/openclaw.md	notes/papers/tokendance.md
+https://github.com/openclaw/openclaw	2	summarized	notes/web/openclaw.md	notes/papers/tokendance.md | notes/web/depth-first-path.md
 https://github.com/pathwaycom/llm-app	3	summarized	notes/web/pathway-serviette.md	notes/papers/cachegen.md
 https://github.com/pathwaycom/serviette	4	pending		https://github.com/pathwaycom/llm-app
 https://github.com/sheredom/subprocess.h	2	summarized	notes/web/sol/source-07cd9c5d62a67674.md	

@@ -14,7 +14,7 @@ REFERENCES = ROOT / "webcrawl/references.tsv"
 EDGES = ROOT / "webcrawl/edges.tsv"
 FIELDS = ("url", "depth", "status", "summary", "cited_by")
 SEEDS = ("https://github.com/Eriskii/erisinky", "https://eriskii.net/research/inkling-ikv")
-LINK = re.compile(r"\]\((https?://[^\s)]+)\)")
+LINK = re.compile(r"\]\((?=<?https?://)")
 URL_LINE = re.compile(r"^resource: ['\"]?(https?://[^\s'\"]+)", re.M)
 ACADEMIC_HOSTS = {
     "arxiv.org", "aclanthology.org", "openreview.net", "doi.org", "dx.doi.org", "dl.acm.org",
@@ -56,6 +56,28 @@ def read_rows(path):
         return list(csv.DictReader(source, delimiter="\t"))
 
 
+def inline_destination(text, start):
+    depth = 1
+    for position in range(start, len(text)):
+        character = text[position]
+        if character in "\r\n":
+            return None
+        if character == "(":
+            depth += 1
+        elif character == ")":
+            depth -= 1
+            if depth == 0:
+                destination = text[start:position].strip()
+                return destination.split()[0].strip("<>") if destination else None
+    return None
+
+
+def note_urls(text):
+    for match in LINK.finditer(text):
+        if url := inline_destination(text, match.end()):
+            yield url
+
+
 def main():
     rows = {row["url"]: row for row in read_rows(QUEUE) if canonical_url(row["url"])}
     discovered = {}
@@ -92,10 +114,10 @@ def main():
                     source = f"notes/papers/{line[3:].strip()}.md"
                 if line.startswith("- [") and ") — " in line:
                     _, target = line.split(") — ", 1)
-                    for raw_url in LINK.findall(target):
+                    for raw_url in note_urls(target):
                         add_reference(source, raw_url, "bibliography")
             continue
-        for raw_url in LINK.findall(document):
+        for raw_url in note_urls(document):
             add_reference(source, raw_url, "linked from note")
         for target in re.findall(r"\]\(([^\s:)]+\.md)\)", document):
             linked = (note.parent / target).resolve()

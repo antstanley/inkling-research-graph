@@ -11,17 +11,6 @@ https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-u
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
 https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
 https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
-https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	https://en.wikipedia.org/wiki/Alexandre_François_(linguist	linked from note
-https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr)	https://en.wikipedia.org/wiki/Category:CS1_French-language_sources_(fr	linked from note
-https://en.wikipedia.org/wiki/Doi_(identifier)	https://en.wikipedia.org/wiki/Doi_(identifier	linked from note
-https://en.wikipedia.org/wiki/Glasshouse_(novel)	https://en.wikipedia.org/wiki/Glasshouse_(novel	linked from note
-https://en.wikipedia.org/wiki/H2_(DBMS)	https://en.wikipedia.org/wiki/H2_(DBMS	linked from note
-https://en.wikipedia.org/wiki/ISBN_(identifier)	https://en.wikipedia.org/wiki/ISBN_(identifier	linked from note
-https://en.wikipedia.org/wiki/ISSN_(identifier)	https://en.wikipedia.org/wiki/ISSN_(identifier	linked from note
-https://en.wikipedia.org/wiki/Ido_(language)	https://en.wikipedia.org/wiki/Ido_(language	linked from note
-https://en.wikipedia.org/wiki/JSTOR_(identifier)	https://en.wikipedia.org/wiki/JSTOR_(identifier	linked from note
-https://en.wikipedia.org/wiki/OCLC_(identifier)	https://en.wikipedia.org/wiki/OCLC_(identifier	linked from note
-https://en.wikipedia.org/wiki/Stub_(distributed_computing)	https://en.wikipedia.org/wiki/Stub_(distributed_computing	linked from note
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
@@ -291,3 +280,34 @@ notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2026/has
 notes/papers/tokencake.md	https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	bibliography
 notes/papers/tokendance.md	https://github.com/openclaw/openclaw	bibliography
 notes/papers/tokendance.md	https://www.moltbook.com/	bibliography
+notes/web/depth-first-path.md	https://docs.openclaw.ai/	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/cli	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/concepts/model-providers	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/concepts/models	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-agents	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-gateway	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/configuration	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/configuration-reference	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/sandboxing	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/exposure-runbook	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/tool-permissions	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/trust-model	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/install	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/platforms	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/getting-started	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/multiplayer	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/setup	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/why-openclaw	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools/skills	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools/slash-commands	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/web/control-ui	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/web/tui	linked from note
+notes/web/depth-first-path.md	https://eriskii.net/research/inkling-ikv	linked from note
+notes/web/depth-first-path.md	https://github.com/Eriskii/erisinky	linked from note
+notes/web/depth-first-path.md	https://github.com/Eriskii/inkling-ikv	linked from note
+notes/web/depth-first-path.md	https://github.com/openclaw/openclaw	linked from note

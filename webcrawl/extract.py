@@ -17,7 +17,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 from docx_text import DOCX_MIME, docx_content
 from pdf_text import annotation_links, pdf_pages, printed_links
 from public_fetch import referral_restriction, strip_tracking, validate_url
-from update import QUEUE, canonical_url
+from update import QUEUE, canonical_url, inline_destination
 
 MAX_DEPTH = 32
 MAX_ATTEMPTS = 4
@@ -217,19 +217,8 @@ def markdown_links(text):
             definitions[definition[1].casefold()] = definition[2]
             continue
         for link in re.finditer(r"(?<!!)\[([^]]+)\]\(", line):
-            cursor = link.end()
-            balance = 1
-            while cursor < len(line) and balance:
-                character = line[cursor]
-                if character == "(":
-                    balance += 1
-                elif character == ")":
-                    balance -= 1
-                cursor += 1
-            if balance == 0:
-                destination = line[link.end():cursor - 1].strip()
-                if destination:
-                    yield destination.split()[0].strip("<>"), link[1], heading
+            if destination := inline_destination(line, link.end()):
+                yield destination, link[1], heading
         for link in re.finditer(r"(?<!!)\[([^]]+)\]\[([^]]*)\]", line):
             references.append(((link[2] or link[1]).casefold(), link[1], heading))
         for link in re.finditer(r"<(https?://[^\s>]+)>", line):
