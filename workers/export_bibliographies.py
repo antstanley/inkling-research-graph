@@ -109,14 +109,18 @@ def proceedings_reference_lines(source, page, text, doi, footer):
     if layout.count(doi) != 1:
         return lines
     layout_lines = pdf_lines(layout)
-    if len(pdf_lines(layout, footer)) < len(layout_lines) or any(
+    positioned = len(pdf_lines(layout, footer)) < len(layout_lines) or any(
         footer.fullmatch(line) and str(page) in line.split()
         for line in layout_lines
     ) or any(
         footer.fullmatch(column)
         for line in layout_lines[-12:] if doi in line and line != doi
         for column in re.split(r"[ \t]{16,}", line)
-    ):
+    )
+    if not positioned:
+        ordered = pdf_text(source, "-raw", "-f", str(page), "-l", str(page)) or ""
+        positioned = ordered.count(doi) == 1 and len(pdf_lines(ordered, footer)) < len(pdf_lines(ordered))
+    if positioned:
         return [part for line in lines if (part := line.replace(doi, "").strip())]
     return lines
 
