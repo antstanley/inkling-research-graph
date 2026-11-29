@@ -54,6 +54,11 @@ for path, key in db.execute('''SELECT n.path,coalesce(w.canonical_id,w.id)
         WHERE NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=coalesce(w.canonical_id,w.id))'''):
     if path in notes:
         works[key] = path
+for key, path in db.execute('''SELECT id, reading_evidence FROM works w
+        WHERE id LIKE 'W%' AND reading_state='summarized'
+        AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
+    if path in notes:
+        works[key] = path
 for key, path, title, url in db.execute('''SELECT id, reading_evidence,
         json_extract(metadata,'$.title'), json_extract(metadata,'$.primary_location.pdf_url')
         FROM works WHERE state='source_only' '''):
