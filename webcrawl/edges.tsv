@@ -1,4 +1,5 @@
 source	target	relation
+https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
