@@ -1,5 +1,4 @@
-"""Package the local citation table and academic checkpoint into a standalone HTML view."""
-import base64
+"""Package the local citation table and academic checkpoint for the offline explorer."""
 import gzip
 from pathlib import Path
 import re
@@ -114,9 +113,8 @@ for row in citation_rows(PAGE/'citations.tsv'):
     if citation_key(row) not in excluded_rows:
         edges.add((node(row['citing_note']),node(row['target']),0))
 payload = serialize_graph(nodes, edges)
-encoded = base64.b64encode(gzip.compress(payload,mtime=0)).decode()
-template = (PAGE/'explorer.template').read_text()
-(PAGE/'explorer.html').write_text(template.replace('__DATA__',encoded))
+(PAGE/'explorer-data.gz').write_bytes(gzip.compress(payload,mtime=0))
+shutil.copyfile(PAGE/'explorer.template', PAGE/'explorer.html')
 print(f'{len(nodes):,} nodes and {len(edges):,} directed records')
 db.close()
 temporary.cleanup()

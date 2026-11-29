@@ -27,6 +27,6 @@ with tempfile.TemporaryDirectory(prefix='inkling-graph-') as directory:
         index.write_text(index.read_text().replace(
             f']({relative_table})', f']({published})',
         ))
-    for relative in ['graph/explorer.html', 'graph/overview.svg', 'index.md']:
+    for relative in ['graph/explorer-data.gz', 'graph/explorer.html', 'graph/overview.svg', 'index.md']:
         publish_artifact(workspace / relative, ROOT / relative)
 print('Graph source revision', revision)
