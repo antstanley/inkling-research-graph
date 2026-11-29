@@ -23,3 +23,7 @@ The [offline graph explorer](graph/explorer.html) lets you search for a document
 - The [academic queue](crawl/README.md) supplements the authors' bibliographies with OpenAlex metadata. The [web queue](webcrawl/queue.tsv) tracks other document URLs and their review status.
 
 The two starting documents have depth 0. The requested traversal limit is 32. Discovery and reading are in progress. A record in a queue can precede source review and an individual summary. Worker-generated notes record the scope of the read and link each finding to a paragraph or PDF page.
+
+## Refresh the published map
+
+In the shared workspace, run `python3 graph/refresh.py` to rebuild the index, overview and explorer from a single committed revision of `main`. Each worker checkpoints only its owned paths with `swarm/publish.py`. The final Git push sends the exported `main` bookmark from the local jj Git store. [Academic queue](crawl/README.md) · [Paper reviews](workers/README.md) · [Web queue](webcrawl/README.md)

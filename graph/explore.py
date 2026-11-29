@@ -41,10 +41,26 @@ for key, title in db.execute("SELECT id, json_extract(metadata,'$.title') FROM w
 for path, key in db.execute('SELECT n.path,coalesce(w.canonical_id,w.id) FROM note_links n JOIN works w ON w.id=n.work_id'):
     if path in notes:
         works[key] = path
+# The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
+# Retain flagged metadata conflicts and distinct local edition notes separately.
+scholarly = {}
+for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
+        WHERE w.id LIKE 'doi:%' AND w.canonical_id IS NOT NULL
+        AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.canonical_id)
+        UNION ALL
+        SELECT json_extract(metadata,'$.doi'),id FROM works w WHERE metadata IS NOT NULL
+        AND json_extract(metadata,'$.doi') IS NOT NULL
+        AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
+    doi = alias.lower().removeprefix('doi:').removeprefix('https://doi.org/')
+    scholarly['https://doi.org/' + doi] = key
+    if doi.startswith('10.48550/arxiv.'):
+        scholarly['https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]] = key
 nodes = []
 ids = {}
 edges = set()
 def node(key):
+    if key.startswith(('https://doi.org/', 'https://arxiv.org/abs/')):
+        key = scholarly.get(key.lower().rstrip('/'), key)
     key = works.get(key,key)
     if key not in ids:
         ids[key] = len(nodes)
