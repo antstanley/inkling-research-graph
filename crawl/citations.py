@@ -655,15 +655,15 @@ def main():
     add.add_argument("ids", nargs="+")
     add.add_argument("--evidence", required=True)
     crawl = commands.add_parser("run")
-    crawl.add_argument("--max-depth", type=int, default=32, choices=range(33), metavar="0..32")
+    crawl.add_argument("--max-depth", type=int, default=128, choices=range(129), metavar="0..128")
     crawl.add_argument("--max-fetches", type=int)
     commands.add_parser("status")
     imported = commands.add_parser("import-record")
     imported.add_argument("id")
     imported.add_argument("filename", type=argparse.FileType())
     batch = commands.add_parser("batch-url")
-    batch.add_argument("--max-depth", type=int, default=32, choices=range(1, 33),
-                       metavar="1..32")
+    batch.add_argument("--max-depth", type=int, default=128, choices=range(1, 129),
+                       metavar="1..128")
     batch.add_argument("--limit", type=int, default=100, choices=range(1, 101),
                        metavar="1..100")
     batch.add_argument("--kind", choices=("openalex", "doi"), default="openalex")

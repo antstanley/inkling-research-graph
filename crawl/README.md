@@ -5,14 +5,14 @@ title: Academic citation crawl
 
 # Academic citation crawl
 
-The crawler records OpenAlex work metadata and outgoing citations in SQLite. The article seeds start at depth 1. Each citation adds one hop, and work IDs and aliases are deduplicated. The default lookup limit is depth 32. A fetched work may expose children beyond the lookup limit, so the frontier can contain depth 33 even if every eligible work has been looked up.
+The crawler records OpenAlex work metadata and outgoing citations in SQLite. The article seeds start at depth 1. Each citation adds one hop, and work IDs and aliases are deduplicated. The default lookup limit is depth 128. A fetched work may expose children beyond the lookup limit, so the frontier can contain depth 129 even if every eligible work has been looked up.
 
 Start a new local queue from the repository root.
 
 ```sh
 python3 crawl/citations.py seed 2510.12872 2604.03143 \
   --evidence https://eriskii.net/research/inkling-ikv
-python3 crawl/citations.py run --max-depth 32
+python3 crawl/citations.py run --max-depth 128
 python3 crawl/citations.py status
 ```
 
@@ -33,7 +33,7 @@ Fetch up to 100 indexed works or DOIs at a time. The loop uses anonymous OpenAle
 ```sh
 batch_file=$(mktemp)
 for kind in doi openalex; do
-  while batch_url=$(python3 crawl/citations.py batch-url --max-depth 32 --kind "$kind") &&
+  while batch_url=$(python3 crawl/citations.py batch-url --max-depth 128 --kind "$kind") &&
     [ -n "$batch_url" ]; do
     curl -L --fail --max-time 30 -o "$batch_file" "$batch_url" || break 2
     python3 crawl/citations.py import-batch "$batch_file" --evidence "$batch_url" || break 2
