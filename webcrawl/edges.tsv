@@ -1,0 +1,255 @@
+source	target	relation
+https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	linked from note
+https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
+https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
+https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
+https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
+https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
+https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README companion link
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/ggml-org/llama.cpp	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://github.com/Eriskii/inkling-ikv	https://eriskii.net/research/inkling-ikv	README research write-up link
+https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	README engine link
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://dev.meta.ai/llama/models/llama-4	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://docs.cohere.com/v1/docs/command-a	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/BATCH1_AUDIT.md	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/pagoda_baseline_dense/REPORT.md	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	linked from note
+https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	linked from note
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/llama.cpp	linked from note
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://github.com/ggml-org/ggml	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	linked from note
+https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	linked from note
+https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
+https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
+https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/ggml-org/llama.cpp	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	linked from note
+notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/autellix.md	https://github.com/langchain-ai/langgraph	bibliography
+notes/papers/autellix.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	bibliography
+notes/papers/autellix.md	https://kubernetes.io/docs/home	bibliography
+notes/papers/autellix.md	https://openai.com/index/computer-using-agent	bibliography
+notes/papers/autellix.md	https://openai.com/o1	bibliography
+notes/papers/autellix.md	https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	bibliography
+notes/papers/autellix.md	https://platform.openai.com/docs/api-reference/chat	bibliography
+notes/papers/autellix.md	https://platform.openai.com/docs/guides/chat-completions	bibliography
+notes/papers/autellix.md	https://tinyurl.com/brmnma2a	bibliography
+notes/papers/autellix.md	https://www.langchain.com/	bibliography
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	bibliography
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	bibliography
+notes/papers/cacheblend.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	bibliography
+notes/papers/cacheblend.md	https://datasciencedojo.com/blog/rag-with-llamaindex	bibliography
+notes/papers/cacheblend.md	https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	bibliography
+notes/papers/cacheblend.md	https://indatalabs.com/blog/large-language-model-apps	bibliography
+notes/papers/cacheblend.md	https://python.langchain.com/docs/modules/chains	bibliography
+notes/papers/cacheblend.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	bibliography
+notes/papers/cacheblend.md	https://www.runpod.io/	bibliography
+notes/papers/cacheblend.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	bibliography
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/instance-types/p4	bibliography
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/pricing	bibliography
+notes/papers/cachedattention.md	https://github.com/InternLM/lmdeploy	bibliography
+notes/papers/cachedattention.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/cachedattention.md	https://github.com/vllm-project/vllm	bibliography
+notes/papers/cachedattention.md	https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	bibliography
+notes/papers/cachedattention.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/cachedattention.md	https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages	bibliography
+notes/papers/cachedattention.md	https://sharegpt.com/	bibliography
+notes/papers/cachegen.md	https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	bibliography
+notes/papers/cachegen.md	https://aisera.com/blog/large-language-models-in-financial-services-banking	bibliography
+notes/papers/cachegen.md	https://aws.amazon.com/bedrock/pricing	bibliography
+notes/papers/cachegen.md	https://aws.amazon.com/s3/pricing	bibliography
+notes/papers/cachegen.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	bibliography
+notes/papers/cachegen.md	https://chat.openai.com/gpts	bibliography
+notes/papers/cachegen.md	https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	bibliography
+notes/papers/cachegen.md	https://datasciencedojo.com/blog/llm-for-lawyers	bibliography
+notes/papers/cachegen.md	https://docs.endpoints.anyscale.com/pricing	bibliography
+notes/papers/cachegen.md	https://ggml.ai/	bibliography
+notes/papers/cachegen.md	https://github.com/Significant-Gravitas/Auto-GPT	bibliography
+notes/papers/cachegen.md	https://github.com/facebookresearch/xformers	bibliography
+notes/papers/cachegen.md	https://github.com/ggerganov/llama.cpp	bibliography
+notes/papers/cachegen.md	https://github.com/imartinez/privateGPT	bibliography
+notes/papers/cachegen.md	https://github.com/langchain-ai/langchain	bibliography
+notes/papers/cachegen.md	https://github.com/pathwaycom/llm-app	bibliography
+notes/papers/cachegen.md	https://github.com/zilliztech/GPTCache	bibliography
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/index	bibliography
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/perplexity	bibliography
+notes/papers/cachegen.md	https://huggingface.co/transformers/v4.3.0/model_doc/rag.html	bibliography
+notes/papers/cachegen.md	https://indatalabs.com/blog/large-language-model-apps	bibliography
+notes/papers/cachegen.md	https://lmsys.org/blog/2023-06-29-longchat	bibliography
+notes/papers/cachegen.md	https://medium.com/@_aigeek/best-practices-for-deploying-large-language-models-llms-in-production-fdc5bf240d6a	bibliography
+notes/papers/cachegen.md	https://medium.com/jurdep/top-5-applications-of-large-language-models-llms-in-legal-practice-d29cde9c38ef	bibliography
+notes/papers/cachegen.md	https://openai.com/blog/gpt-4-api-general-availability	bibliography
+notes/papers/cachegen.md	https://pusher.com/blog/how-latency-affects-user-engagement	bibliography
+notes/papers/cachegen.md	https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db	bibliography
+notes/papers/cachegen.md	https://replicate.com/pricing	bibliography
+notes/papers/cachegen.md	https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	bibliography
+notes/papers/cachegen.md	https://www.aclweb.org/anthology/2020.emnlp-demos.6	bibliography
+notes/papers/cachegen.md	https://www.anthropic.com/index/100k-context-windows	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-source-leaderboard-for-llm	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference	bibliography
+notes/papers/cachegen.md	https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	bibliography
+notes/papers/cachegen.md	https://www.mturk.com/	bibliography
+notes/papers/cachegen.md	https://www.perplexity.ai/	bibliography
+notes/papers/cachegen.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	bibliography
+notes/papers/cachegen.md	https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	bibliography
+notes/papers/cachegen.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	bibliography
+notes/papers/cachegen.md	https://www.together.ai/pricing	bibliography
+notes/papers/droidspeak.md	https://github.com/LMCache/LMCache	bibliography
+notes/papers/droidspeak.md	https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/ai-services/openai/api-version-deprecation.md	bibliography
+notes/papers/droidspeak.md	https://github.com/ai-dynamo/dynamo	bibliography
+notes/papers/droidspeak.md	https://github.com/features/copilot	bibliography
+notes/papers/droidspeak.md	https://github.com/vllm-project/aibrix	bibliography
+notes/papers/droidspeak.md	https://github.com/vllm-project/production-stack	bibliography
+notes/papers/droidspeak.md	https://manus.im/	bibliography
+notes/papers/droidspeak.md	https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	bibliography
+notes/papers/droidspeak.md	https://predibase.com/customer-service-automation	bibliography
+notes/papers/droidspeak.md	https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	bibliography
+notes/papers/droidspeak.md	https://www.cursor.com/	bibliography
+notes/papers/epic.md	https://ai.google.dev/gemini-api/docs/caching?lang=python	bibliography
+notes/papers/epic.md	https://gemini.google.com/	bibliography
+notes/papers/epic.md	https://github.com/LMCache	bibliography
+notes/papers/epic.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	bibliography
+notes/papers/epic.md	https://platform.moonshot.cn/docs/api/caching	bibliography
+notes/papers/kvcomm.md	https://huggingface.co/datasets/ChuGyouk/AIME-22-25	bibliography
+notes/papers/kvlink.md	https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	bibliography
+notes/papers/kvlink.md	https://dx.doi.org/10.5281/zenodo.12608602	bibliography
+notes/papers/lmcache.md	https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	bibliography
+notes/papers/lmcache.md	https://explodingtopics.com/blog/list-of-llms	bibliography
+notes/papers/lmcache.md	https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	bibliography
+notes/papers/lmcache.md	https://github.com/NVIDIA/kvpress	bibliography
+notes/papers/lmcache.md	https://github.com/ai-dynamo/dynamo	bibliography
+notes/papers/lmcache.md	https://github.com/bytedance/InfiniStore	bibliography
+notes/papers/lmcache.md	https://github.com/deepseek-ai/3FS	bibliography
+notes/papers/lmcache.md	https://github.com/kserve/kserve	bibliography
+notes/papers/lmcache.md	https://github.com/llm-d/llm-d	bibliography
+notes/papers/lmcache.md	https://github.com/vllm-project/production-stack	bibliography
+notes/papers/lmcache.md	https://lmsys.org/blog/2025-07-08-ome	bibliography
+notes/papers/lmcache.md	https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus	bibliography
+notes/papers/lmcache.md	https://redis.io/docs/latest/operate/rs/references	bibliography
+notes/papers/lmcache.md	https://uccl-project.github.io/posts/kv-transfer-engine	bibliography
+notes/papers/lmcache.md	https://www.gmicloud.ai/	bibliography
+notes/papers/lragent.md	https://developers.google.com/custom-search/v1/introduction?hl=ko	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.1609/aaai.v39i20.35509	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.acl-long.165	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.697	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.1140	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/2025.acl-long.466	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.18653/v1/D18-1259	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.52202/079017-4397	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3738220	bibliography
+notes/papers/lragent.md	https://dx.doi.org/10.5555/3737916.3739950	bibliography
+notes/papers/lragent.md	https://pytorch.org/blog/flash-decoding	bibliography
+notes/papers/mooncake.md	https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/ISCA.2016.41	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/MDAT.2015.2463282	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3282046	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.1109/TVLSI.2023.3299509	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.13140/RG.2.2.28167.37282	bibliography
+notes/papers/mooncake.md	https://dx.doi.org/10.23919/DATE51398.2021.9474146	bibliography
+notes/papers/mooncake.md	https://escholarship.org/uc/item/1bm0k1w0	bibliography
+notes/papers/mooncake.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/mooncake.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/mooncake.md	https://kimi.moonshot.cn/	bibliography
+notes/papers/mooncake.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/mooncake.md	https://platform.openai.com/docs/guides/batch	bibliography
+notes/papers/mooncake.md	https://research.character.ai/optimizing-inference	bibliography
+notes/papers/mooncake.md	https://resources.nvidia.com/en-us-tensor-core	bibliography
+notes/papers/mooncake.md	https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016	bibliography
+notes/papers/pagedattention.md	https://aws.amazon.com/bedrock	bibliography
+notes/papers/pagedattention.md	https://bard.google.com/	bibliography
+notes/papers/pagedattention.md	https://developer.nvidia.com/nccl	bibliography
+notes/papers/pagedattention.md	https://developer.nvidia.com/nvidia-triton-inference-server	bibliography
+notes/papers/pagedattention.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/pagedattention.md	https://github.com/features/copilot	bibliography
+notes/papers/pagedattention.md	https://github.com/tatsu-lab/stanford_alpaca	bibliography
+notes/papers/pagedattention.md	https://github.com/tiangolo/fastapi	bibliography
+notes/papers/pagedattention.md	https://lmsys.org/blog/2023-03-30-vicuna	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/custom-instructions-for-chatgpt	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/openai-api	bibliography
+notes/papers/pagedattention.md	https://sharegpt.com/	bibliography
+notes/papers/pagedattention.md	https://www.aclweb.org/anthology/W/W16/W16-2301	bibliography
+notes/papers/pagedattention.md	https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	bibliography
+notes/papers/prompt-cache.md	https://github.com/features/copilot	bibliography
+notes/papers/prompt-cache.md	https://github.com/guidance-ai/guidance	bibliography
+notes/papers/prompt-cache.md	https://www.mosaicml.com/blog/mpt-7b	bibliography
+notes/papers/sarathi-serve.md	https://aws.amazon.com/codewhisperer	bibliography
+notes/papers/sarathi-serve.md	https://bard.google.com/	bibliography
+notes/papers/sarathi-serve.md	https://character.ai/	bibliography
+notes/papers/sarathi-serve.md	https://claude.ai/	bibliography
+notes/papers/sarathi-serve.md	https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	bibliography
+notes/papers/sarathi-serve.md	https://developer.nvidia.com/nccl	bibliography
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	bibliography
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	bibliography
+notes/papers/sarathi-serve.md	https://github.com/ModelTC/lightllm	bibliography
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sarathi-serve.md	https://github.com/features/copilot	bibliography
+notes/papers/sarathi-serve.md	https://github.com/vllm-project/vllm	bibliography
+notes/papers/sarathi-serve.md	https://huggingface.co/01-ai/Yi-34B-200K	bibliography
+notes/papers/sarathi-serve.md	https://komo.ai/	bibliography
+notes/papers/sarathi-serve.md	https://replit.com/site/ghostwriter	bibliography
+notes/papers/sarathi-serve.md	https://workspace.google.com/solutions/ai	bibliography
+notes/papers/sarathi-serve.md	https://www.bing.com/chat	bibliography
+notes/papers/sarathi-serve.md	https://www.microsoft.com/en-us/microsoft-copilot	bibliography
+notes/papers/sarathi-serve.md	https://www.nvidia.com/en-us/data-center/dgx-platform	bibliography
+notes/papers/sarathi-serve.md	https://www.perplexity.ai/	bibliography
+notes/papers/sarathi-serve.md	https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	bibliography
+notes/papers/sarathi-serve.md	https://you.com/	bibliography
+notes/papers/scalesim.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sglang.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sglang.md	https://github.com/guidance-ai/guidance	bibliography
+notes/papers/sglang.md	https://github.com/huggingface/text-generation-inference	bibliography
+notes/papers/sglang.md	https://github.com/langchain-ai/langchain	bibliography
+notes/papers/tokencake.md	https://claude.com/blog/research	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3651890.3672274	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716245	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3676641.3716278	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696072	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3689031.3696086	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764810	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3731569.3764823	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.1145/3767295.3803570	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.emnlp-main.554	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.18653/v1/2024.naacl-long.347	bibliography
+notes/papers/tokencake.md	https://dx.doi.org/10.52202/085713-4208	bibliography
+notes/papers/tokencake.md	https://gemini.google/overview/deep-research	bibliography
+notes/papers/tokencake.md	https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	bibliography
+notes/papers/tokencake.md	https://huggingface.co/datasets/AlignmentLab-AI/agentcode	bibliography
+notes/papers/tokencake.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	bibliography
+notes/papers/tokencake.md	https://modelcontextprotocol.io/specification/2025-06-18	bibliography
+notes/papers/tokencake.md	https://openai.com/index/introducing-deep-research	bibliography
+notes/papers/tokencake.md	https://openai.com/index/introducing-the-codex-app	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	bibliography
+notes/papers/tokendance.md	https://dx.doi.org/10.52202/079017-0040	bibliography
+notes/papers/tokendance.md	https://github.com/openclaw/openclaw	bibliography
+notes/papers/tokendance.md	https://www.moltbook.com/	bibliography

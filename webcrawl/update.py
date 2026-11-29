@@ -1,0 +1,127 @@
+"""Refresh the nonacademic citation queue while preserving reviewed sources."""
+
+import csv
+from collections import defaultdict, deque
+import re
+from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+QUEUE = ROOT / "webcrawl/queue.tsv"
+REFERENCES = ROOT / "webcrawl/references.tsv"
+EDGES = ROOT / "webcrawl/edges.tsv"
+FIELDS = ("url", "depth", "status", "summary", "cited_by")
+SEEDS = ("https://github.com/Eriskii/erisinky", "https://eriskii.net/research/inkling-ikv")
+LINK = re.compile(r"\]\((https?://[^\s)]+)\)")
+URL_LINE = re.compile(r"^resource: ['\"]?(https?://[^\s'\"]+)", re.M)
+ACADEMIC_HOSTS = {
+    "arxiv.org", "aclanthology.org", "openreview.net", "doi.org", "dl.acm.org",
+    "proceedings.neurips.cc", "papers.neurips.cc", "proceedings.mlsys.org",
+    "proceedings.mlr.press", "ieeexplore.ieee.org", "usenix.org", "www.usenix.org",
+    "pmlr.org", "semanticscholar.org", "api.semanticscholar.org",
+}
+
+
+def canonical_url(url):
+    parts = urlsplit(url.rstrip(".,;"))
+    if not parts.hostname or parts.scheme not in {"http", "https"}:
+        return None
+    host = parts.hostname.lower()
+    if host in ACADEMIC_HOSTS or host.endswith(".acm.org"):
+        return None
+    query = urlencode([
+        (key, value) for key, value in parse_qsl(parts.query, keep_blank_values=True)
+        if not key.startswith("utm_") and key != "trk"
+    ])
+    path = parts.path.rstrip("/") or "/"
+    if host == "github.com":
+        path = path.removesuffix(".git")
+    return urlunsplit(("https", host, path, query, ""))
+
+
+def read_rows(path):
+    if not path.is_file():
+        return []
+    with path.open(newline="") as source:
+        return list(csv.DictReader(source, delimiter="\t"))
+
+
+def main():
+    rows = {row["url"]: row for row in read_rows(QUEUE)}
+    discovered = {}
+    summaries = {}
+    edges = set()
+    adjacency = defaultdict(set)
+
+    def alias(left, right):
+        adjacency[left].add((right, 0))
+        adjacency[right].add((left, 0))
+
+    def add_reference(source, raw_url, relation):
+        url = canonical_url(raw_url)
+        if url is not None and source != url:
+            discovered.setdefault(url, set()).add(source)
+            edges.add((source, url, relation))
+            adjacency[source].add((url, 1))
+
+    for note in sorted((ROOT / "notes").rglob("*.md")):
+        document = note.read_text()
+        note_path = str(note.relative_to(ROOT))
+        resource = URL_LINE.search(document)
+        source = resource.group(1) if resource else note_path
+        if resource and (url := canonical_url(source)):
+            summaries[url] = note_path
+            source = url
+        if resource:
+            alias(source, note_path)
+            if "/tree/" in source and source.startswith("https://github.com/"):
+                alias(source.split("/tree/")[0], source)
+        if note_path == "notes/papers/frontier.md":
+            for line in document.splitlines():
+                if line.startswith("## "):
+                    source = f"notes/papers/{line[3:].strip()}.md"
+                if line.startswith("- [") and ") — " in line:
+                    _, target = line.split(") — ", 1)
+                    for raw_url in LINK.findall(target):
+                        add_reference(source, raw_url, "bibliography")
+            continue
+        for raw_url in LINK.findall(document):
+            add_reference(source, raw_url, "linked from note")
+        for target in re.findall(r"\]\(([^\s:)]+\.md)\)", document):
+            linked = (note.parent / target).resolve()
+            if linked.is_file() and linked.is_relative_to(ROOT):
+                adjacency[source].add((str(linked.relative_to(ROOT)), 1))
+    for row in read_rows(REFERENCES):
+        add_reference(row["source"], row["target"], row["relation"])
+    for row in read_rows(ROOT / "graph/citations.tsv"):
+        if "citing_note" in row and row.get("target") and row.get("relation") != "unresolved citation":
+            target = row["target"]
+            adjacency[row["citing_note"]].add((canonical_url(target) or target, 1))
+    depths = dict.fromkeys(SEEDS, 0)
+    pending = deque(SEEDS)
+    while pending:
+        source = pending.popleft()
+        for target, distance in adjacency[source]:
+            depth = depths[source] + distance
+            if target not in depths or depth < depths[target]:
+                depths[target] = depth
+                pending.append(target)
+    with EDGES.open("w", newline="") as output:
+        writer = csv.writer(output, delimiter="\t", lineterminator="\n")
+        writer.writerow(("source", "target", "relation"))
+        writer.writerows(sorted(edges))
+    for url in sorted(discovered.keys() | summaries.keys()):
+        row = rows.setdefault(url, dict(url=url, status="pending", summary="", cited_by=""))
+        row["depth"] = depths.get(url, row.get("depth", ""))
+        row["cited_by"] = " | ".join(sorted(discovered.get(url, ())))
+        if url in summaries:
+            row["status"] = "summarized"
+            row["summary"] = summaries[url]
+    with QUEUE.open("w", newline="") as output:
+        writer = csv.DictWriter(output, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows[url] for url in sorted(rows))
+
+
+if __name__ == "__main__":
+    main()
