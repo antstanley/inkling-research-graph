@@ -36,7 +36,11 @@ Use `prepare WORK_ID --arxiv ARXIV_ID` for a verified arXiv counterpart of a pub
 
 `stage-batch WORK_ID` stages up to four chunks of one pinned edition for a single tool-disabled Sol reader. Run the printed command in an approved shell and then call `collect-batch JOB_DIRECTORY`. The collector checks each result against its own chunk and retains valid results if another chunk needs a retry.
 
-Use `prepare WORK_ID --pdf-url URL --file FILE` for an independently verified copy from a public publisher, institution, or author archive. The worker validates the PDF and its title locally, keeps the public URL as the source locator, and records the file’s SHA-256.
+Use `prepare WORK_ID --pdf-url URL --file FILE` for an independently verified copy from a public publisher, institution, or author archive. The worker validates the PDF and its title locally, keeps the public URL as the source locator, and records the file’s SHA-256. Add `--title-page N` if a repository cover sheet comes before the paper’s title page.
+
+Add `--pdf-layout` for a PDF whose default extraction garbles text order or embeds equation image metadata. The review records this layout and retains page locators. Use the same option when restoring its source packets.
+
+Use `prepare WORK_ID --pmc-url URL --file FILE` for an official PubMed Central HTML article. The worker checks the canonical article URL, title and DOI before freezing the source. It reviews the article body and exports the bibliography with its HTML anchors.
 
 Public crawl checkpoints omit queued source packets. After restoring a checkpoint, run `prepare WORK_ID --arxiv ARXIV_IDvN --fetch` or `prepare WORK_ID --pdf-url URL --fetch` with the pinned resource reported by the review. Add `--primary-title` when the pinned source has an independently verified title that differs from the index. When the source and chunk hashes match, the worker recreates the pending packets and retains verified findings. Separate reviewed editions appear as separate linked notes under the same work. The summary prompts restrict security, weapons and biological-risk findings to non-operational descriptions.
 

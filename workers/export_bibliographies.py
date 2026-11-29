@@ -11,8 +11,11 @@ from pathlib import Path
 import re
 import subprocess
 
+from summary_worker import PMC_ARTICLE
+
 VERSIONED_URL = re.compile(r"^resource: (https://arxiv\.org/html/(\d{4}\.\d{4,5})v\d+)$", re.M)
 BIB_ITEM = re.compile(r'<li id="([A-Za-z0-9_.:-]+)" class="ltx_bibitem\b[^"]*">(.*?)</li>', re.S)
+PMC_BIB_ITEM = re.compile(r'<li\s+id="([A-Za-z0-9_.:-]+)"[^>]*>\s*<span class="label">(.*?)</span>\s*<cite>(.*?)</cite>(.*?)</li>', re.S)
 ARXIV_ID = re.compile(r"\b(\d{4}\.\d{4,5})(?:v\d+)?\b")
 HREF = re.compile(r'href="(https?://[^"]+)"')
 RESOURCE = re.compile(r"^resource: (https://[^\s]+)$", re.M)
@@ -49,15 +52,38 @@ def extract(html):
         yield anchor, label, target, rendered
 
 
-def extract_pdf(source):
+def extract_pmc(html):
+    for anchor, label, entry, links in PMC_BIB_ITEM.findall(html):
+        rendered = plain(entry)
+        urls = [unescape(url) for url in HREF.findall(entry + links)]
+        target = next((url for url in urls if url.startswith("https://doi.org/")), "")
+        yield anchor, plain(label), target or identifier(rendered), rendered
+
+
+def pdf_text(source, *options):
     result = subprocess.run(
-        ["pdftotext", "-enc", "UTF-8", str(source), "-"],
+        ["pdftotext", "-enc", "UTF-8", *options, str(source), "-"],
         capture_output=True, timeout=30, check=False,
     )
-    if result.returncode or len(result.stdout) > 3_000_000:
+    if result.returncode == 0 and len(result.stdout) <= 3_000_000:
+        return result.stdout.decode("utf-8", errors="replace")
+
+
+def extract_pdf(source, layout=False):
+    text = pdf_text(source, *(["-layout"] if layout else []))
+    if text is None:
         return
+    if layout:
+        # Read each physical page in reading order so references in separate
+        # columns do not merge and form-feed glyphs do not create extra pages.
+        page_count = len(re.findall(r"(?m)^\f", text))
+        pages = (pdf_text(source, "-f", str(page), "-l", str(page)) for page in range(1, page_count + 1))
+    else:
+        pages = text.split("\f")
     bibliography = False
-    for number, body in enumerate(result.stdout.decode("utf-8", errors="replace").split("\f"), 1):
+    for number, body in enumerate(pages, 1):
+        if body is None:
+            return
         heading = PDF_HEADING.search(body)
         if heading:
             bibliography = True
@@ -144,11 +170,14 @@ def export_locked(notes, sources, output, prune):
         work = direct[0] if direct else note.stem.split("-", 1)[0]
         key = work, url
         version = VERSIONED_URL.search(content)
+        pmc = PMC_ARTICLE.fullmatch(url)
         source = sources / (f"{version[2]}.html" if version else f"{work}.pdf")
         if version:
             pinned = sources / (url.rsplit("/", 1)[-1] + ".html")
             if pinned.is_file():
                 source = pinned
+        elif pmc:
+            source = sources / f"{pmc[1]}.html"
         previous = rows.get(key, [])
         if previous and digest and all(row[5] in ("", digest[1]) for row in previous):
             for row in previous:
@@ -165,7 +194,11 @@ def export_locked(notes, sources, output, prune):
         if sha256(raw).hexdigest() != digest[1]:
             continue
         if not previous or any(not row[5] for row in previous):
-            entries = extract(raw.decode("utf-8", errors="replace")) if version else extract_pdf(source)
+            if version or pmc:
+                extract_html = extract_pmc if pmc else extract
+                entries = extract_html(raw.decode("utf-8", errors="replace"))
+            else:
+                entries = extract_pdf(source, "Text was extracted in page layout order." in scope)
             items = {}
             for anchor, label, target, rendered in entries:
                 identity = anchor, label, target or rendered

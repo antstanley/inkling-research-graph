@@ -23,11 +23,20 @@
 - [Listen, Attend and Spell](W1855892484.md) - Complete extracted-text review.
 - [Microsoft COCO Captions: Data Collection and Evaluation Server](W1889081078.md) - Complete extracted-text review.
 - [Effective Approaches to Attention-based Neural Machine Translation](W1902237438.md) - Complete extracted-text review.
+- [An Introduction to Multi-Agent Systems](W1903683453.md) - Complete extracted-text review.
 - [Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling](W1924770834.md) - Complete extracted-text review.
 - [Auto-Encoding Variational Bayes](W1959608418.md) - Complete extracted-text review.
 - [Alignment-Based Compositional Semantics for Instruction Following](W1962416794.md) - Complete extracted-text review.
+- [Investigating the relationship between language model perplexity and IR precision-recall measures](W1975570633.md) - Complete extracted-text review.
+- [Optimizing GPU energy efficiency with 3D die-stacking graphics memory and reconfigurable memory interface](W1990962327.md) - Complete extracted-text review.
+- [The role of emotion in believable agents](W1993584577.md) - Complete extracted-text review.
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
+- [MARS: Mobile Application Relaunching Speed-Up through Flash-Aware Page Swapping](W2005697616.md) - Complete extracted-text review.
+- [Reproducible Research in Computational Science](W2008985174.md) - Complete extracted-text review.
+- [Similarity estimation techniques from rounding algorithms](W2012833704.md) - Complete extracted-text review.
+- [CloneCloud: elastic execution between mobile device and cloud](W2023380813.md) - Complete extracted-text review.
 - [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
+- [Spark SQL: Relational Data Processing in Spark](W2038412523.md) - Complete extracted-text review.
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
 - [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](W2126209950.md) - Complete extracted-text review.
@@ -164,6 +173,7 @@
 - [Large scale distributed neural network training through online distillation](W2787017828.md) - Complete extracted-text review.
 - [Generating Wikipedia by Summarizing Long Sequences](W2787214294.md) - Complete extracted-text review.
 - [Deep Contextualized Word Representations](W2787560479.md) - Complete extracted-text review.
+- [Emergence of Linguistic Communication from Referential Games with Symbolic and Pixel Input](W2787615430.md) - Complete extracted-text review.
 - [Horovod: fast and easy distributed deep learning in TensorFlow](W2787998955.md) - Complete extracted-text review.
 - [Diversity is All You Need: Learning Skills without a Reward Function](W2788741142.md) - Complete extracted-text review.
 - [Efficient Neural Audio Synthesis](W2788851830.md) - Complete extracted-text review.
@@ -207,17 +217,179 @@
 - [GamePad: A Learning Environment for Theorem Proving](W2807324060.md) - Complete extracted-text review.
 - [The Natural Language Decathlon: Multitask Learning as Question Answering](W2809324505.md) - Complete extracted-text review.
 - [Quantizing deep convolutional networks for efficient inference: A whitepaper](W2809624076.md) - Complete extracted-text review.
+- [DARTS: Differentiable Architecture Search](W2810075754.md) - Complete extracted-text review.
 - [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Complete extracted-text review.
+- [APPROXIMATE NEAREST NEIGHBOR SEARCH IN HIGH DIMENSIONS](W2811318564.md) - Complete extracted-text review.
+- [SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing](W2885185669.md) - Complete extracted-text review.
+- [code2seq: Generating Sequences from Structured Representations of Code](W2887364112.md) - Complete extracted-text review.
+- [QuAC: Question Answering in Context](W2888302696.md) - Complete extracted-text review.
+- [Don’t Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization](W2888482885.md) - Complete extracted-text review.
+- [Meta-Learning for Low-Resource Neural Machine Translation](W2888541716.md) - Complete extracted-text review.
+- [Collecting Diverse Natural Language Inference Problems for Sentence Representation Evaluation](W2889468083.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Complete extracted-text review.
+- [Texar: A Modularized, Versatile, and Extensible Toolkit for Text Generation](W2889862754.md) - Complete extracted-text review.
+- [Simple Recurrent Units for Highly Parallelizable Recurrence](W2890177507.md) - Complete extracted-text review.
+- [Training Millions of Personalized Dialogue Agents](W2890394457.md) - Complete extracted-text review.
+- [Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering](W2890894339.md) - Complete extracted-text review.
+- [A Dataset for Document Grounded Conversations](W2891826200.md) - Complete extracted-text review.
+- [Large Scale GAN Training for High Fidelity Natural Image Synthesis](W2893749619.md) - Complete extracted-text review.
+- [Adaptive Input Representations for Neural Language Modeling](W2894175714.md) - Complete extracted-text review.
+- [SNIP: Single-shot Network Pruning based on Connection Sensitivity](W2894740066.md) - Complete extracted-text review.
+- [Rethinking the Value of Network Pruning](W2896409484.md) - Complete extracted-text review.
 - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2896457183.md) - Complete extracted-text review.
+- [Trellis Networks for Sequence Modeling](W2896528354.md) - Complete extracted-text review.
+- [Model Cards for Model Reporting](W2897042519.md) - Complete extracted-text review.
+- [U-Net: Machine Reading Comprehension with Unanswerable Questions](W2897076808.md) - Complete extracted-text review.
+- [A Span-Extraction Dataset for Chinese Machine Reading Comprehension](W2897356710.md) - Complete extracted-text review.
+- [Three Mechanisms of Weight Decay Regularization](W2898564876.md) - Complete extracted-text review.
+- [ReCoRD: Bridging the Gap between Human and Machine Commonsense Reading Comprehension](W2898662126.md) - Complete extracted-text review.
+- [CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge](W2898695519.md) - Complete extracted-text review.
+- [Sentence Encoders on STILTs: Supplementary Training on Intermediate Labeled-data Tasks](W2898700502.md) - Complete extracted-text review.
+- [Wizard of Wikipedia: Knowledge-Powered Conversational Agents](W2898875342.md) - Complete extracted-text review.
+- [Gaussian Error Linear Units (GELUs)](W2899663614.md) - Complete extracted-text review.
+- [A simple yet effective baseline for non-attributed graph classification](W2899886700.md) - Complete extracted-text review.
+- [Pitfalls of Graph Neural Network Evaluation](W2900470550.md) - Complete extracted-text review.
+- [GPipe: Easy Scaling with Micro-Batch Pipeline Parallelism](W2901299405.md) - Complete extracted-text review.
+- [Generating High Fidelity Images with Subscale Pixel Networks and Multidimensional Upscaling](W2902630600.md) - Complete extracted-text review.
+- [An Empirical Model of Large-Batch Training](W2903697572.md) - Complete extracted-text review.
+- [Pay Less Attention with Lightweight and Dynamic Convolutions](W2908336025.md) - Complete extracted-text review.
+- [Paired Open-Ended Trailblazer (POET): Endlessly Generating Increasingly Complex and Diverse Learning Environments and Their Solutions](W2908460759.md) - Complete extracted-text review.
 - [Decoupled Weight Decay Regularization](W2908510526.md) - Complete extracted-text review.
+- [Passage Re-ranking with BERT](W2909544278.md) - Complete extracted-text review.
+- [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](W2911109671.md) - Complete extracted-text review.
+- [Learning and Evaluating General Linguistic Intelligence](W2911681509.md) - Complete extracted-text review.
+- [Analysing Mathematical Reasoning Abilities of Neural Models](W2912007050.md) - Complete extracted-text review.
+- [End-to-End Open-Domain Question Answering with BERTserini](W2912817604.md) - Complete extracted-text review.
+- [Go-Explore: a New Approach for Hard-Exploration Problems](W2914261249.md) - Complete extracted-text review.
+- [The State of Sparsity in Deep Neural Networks](W2915589364.md) - Complete extracted-text review.
+- [Pretraining-Based Natural Language Generation for Text Summarization](W2917166349.md) - Complete extracted-text review.
+- [Fast Graph Representation Learning with PyTorch Geometric](W2918342466.md) - Complete extracted-text review.
+- [Massively Multilingual Neural Machine Translation](W2919290281.md) - Complete extracted-text review.
 - [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](W2919420119.md) - Complete extracted-text review.
+- [Non-Parametric Adaptation for Neural Machine Translation](W2920195923.md) - Complete extracted-text review.
+- [On Measuring Social Biases in Sentence Encoders](W2922862135.md) - Complete extracted-text review.
+- [GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding](W2923014074.md) - Complete extracted-text review.
+- [Neural Speed Reading with Structural-Jump-LSTM](W2924461378.md) - Complete extracted-text review.
+- [Distilling Task-Specific Knowledge from BERT into Simple Neural Networks](W2924902521.md) - Complete extracted-text review.
+- [PAWS: Paraphrase Adversaries from Word Scrambling](W2932893307.md) - Complete extracted-text review.
+- [fairseq: A Fast, Extensible Toolkit for Sequence Modeling](W2933138175.md) - Complete extracted-text review.
+- [Social IQa: Commonsense Reasoning about Social Interactions](W2936262349.md) - Complete extracted-text review.
+- [Dynamic Evaluation of Transformer Language Models](W2936652946.md) - Complete extracted-text review.
+- [BERTScore: Evaluating Text Generation with BERT](W2936695845.md) - Complete extracted-text review.
+- [Improving Multi-Task Deep Neural Networks via Knowledge Distillation for Natural Language Understanding](W2937297214.md) - Complete extracted-text review.
+- [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](W2937808806.md) - Complete extracted-text review.
+- [Understanding the Behaviors of BERT in Ranking](W2938224028.md) - Complete extracted-text review.
+- [The Curious Case of Neural Text Degeneration](W2938704169.md) - Complete extracted-text review.
 - [Generating Long Sequences with Sparse Transformers](W2940744433.md) - Complete extracted-text review.
+- [NeurIPS 2019 Competition: The MineRL Competition on Sample Efficient Reinforcement Learning using Human Priors](W2941355526.md) - Complete extracted-text review.
+- [Similarity of Neural Network Representations Revisited](W2942810103.md) - Complete extracted-text review.
+- [Are Powerful Graph Neural Nets Necessary? A Dissection on Graph Classification](W2944538680.md) - Complete extracted-text review.
+- [MASS: Masked Sequence to Sequence Pre-training for Language Generation](W2944815030.md) - Complete extracted-text review.
+- [Unified Language Model Pre-training for Natural Language Understanding and Generation](W2945260553.md) - Complete extracted-text review.
+- [Are Sixteen Heads Really Better than One?](W2945767825.md) - Complete extracted-text review.
+- [Revisiting Graph Neural Networks: All We Have is Low-Pass Filters](W2945848398.md) - Complete extracted-text review.
+- [Adaptive Attention Span in Transformers](W2946567085.md) - Complete extracted-text review.
+- [HellaSwag: Can a Machine Really Finish Your Sentence?](W2946609015.md) - Complete extracted-text review.
+- [BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions](W2946659172.md) - Complete extracted-text review.
+- [Analyzing Multi-Head Self-Attention: Specialized Heads Do the Heavy Lifting, the Rest Can Be Pruned](W2946794439.md) - Complete extracted-text review.
+- [Learning Compositional Neural Programs with Recursive Tree Search and Planning](W2947096529.md) - Complete extracted-text review.
+- [Latent Retrieval for Weakly Supervised Open Domain Question Answering](W2947497897.md) - Complete extracted-text review.
+- [Defending Against Neural Fake News](W2947813521.md) - Complete extracted-text review.
 - [Retrieval-Augmented Convolutional Neural Networks Against Adversarial Examples](W2948066818.md) - Complete extracted-text review.
 - [Multi-News: A Large-Scale Multi-Document Summarization Dataset and Abstractive Hierarchical Model](W2948120406.md) - Complete extracted-text review.
+- [Energy and Policy Considerations for Deep Learning in NLP](W2948223045.md) - Complete extracted-text review.
+- [Stabilizing the Lottery Ticket Hypothesis](W2948635472.md) - Complete extracted-text review.
+- [GLTR: Statistical Detection and Visualization of Generated Text](W2949028947.md) - Complete extracted-text review.
+- [Multi-hop Reading Comprehension through Question Decomposition and Rescoring](W2949134692.md) - Complete extracted-text review.
+- [A Multiscale Visualization of Attention in the Transformer Model](W2949202705.md) - Complete extracted-text review.
+- [Effective Approaches to Attention-based Neural Machine Translation](W2949335953.md) - Complete extracted-text review.
+- [Adaptive Attention Span in Transformers](W2949680561.md) - Complete extracted-text review.
+- [Retrieval-Based Neural Code Generation](W2949734169.md) - Complete extracted-text review.
+- [AutoAugment: Learning Augmentation Strategies From Data](W2949736877.md) - Complete extracted-text review.
+- [NewsQA: A Machine Comprehension Dataset](W2949776890.md) - Complete extracted-text review.
+- [ChID: A Large-scale Chinese IDiom Dataset for Cloze Test](W2949884065.md) - Complete extracted-text review.
+- [Beyond Convexity: Stochastic Quasi-Convex Optimization](W2949979820.md) - Complete extracted-text review.
+- [Retrieve and Refine: Improved Sequence Generation Models For Dialogue](W2950179609.md) - Complete extracted-text review.
+- [ELI5: Long Form Question Answering](W2950681488.md) - Complete extracted-text review.
+- [HellaSwag: Can a Machine Really Finish Your Sentence?](W2950700477.md) - Complete extracted-text review.
+- [Real-Time Open-Domain Question Answering with Dense-Sparse Phrase Index](W2950729111.md) - Complete extracted-text review.
+- [XLNet: Generalized Autoregressive Pretraining for Language Understanding](W2950813464.md) - Complete extracted-text review.
+- [Speeding up Convolutional Neural Networks with Low Rank Expansions](W2950967261.md) - Complete extracted-text review.
+- [HOList: An Environment for Machine Learning of Higher-Order Theorem Proving](W2951286161.md) - Complete extracted-text review.
+- [Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference](W2951286828.md) - Complete extracted-text review.
+- [Unsupervised Feature Learning via Non-Parametric Instance Discrimination](W2951292523.md) - Complete extracted-text review.
+- [A Diagram Is Worth A Dozen Images](W2951298542.md) - Complete extracted-text review.
+- [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](W2951365061.md) - Complete extracted-text review.
+- [Massively Multilingual Neural Machine Translation](W2951451051.md) - Complete extracted-text review.
+- [MS MARCO: A Human Generated MAchine Reading COmprehension Dataset](W2951534261.md) - Complete extracted-text review.
+- [Xception: Deep Learning with Depthwise Separable Convolutions](W2951583185.md) - Complete extracted-text review.
+- [QuAC : Question Answering in Context](W2951831170.md) - Complete extracted-text review.
+- [Revisiting Network Support for RDMA](W2951897082.md) - Complete extracted-text review.
+- [MathQA: Towards Interpretable Math Word Problem Solving with Operation-Based Formalisms](W2951939640.md) - Complete extracted-text review.
+- [Unsupervised Semantic Parsing of Video Collections](W2951949033.md) - Complete extracted-text review.
+- [Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task](W2952380375.md) - Complete extracted-text review.
+- [Write, Execute, Assess: Program Synthesis with a REPL](W2952403248.md) - Complete extracted-text review.
+- [Quasi-Recurrent Neural Networks](W2952436057.md) - Complete extracted-text review.
+- [Understanding Back-Translation at Scale](W2952444318.md) - Complete extracted-text review.
+- [fairseq: A Fast, Extensible Toolkit for Sequence Modeling](W2952509486.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Complete extracted-text review.
+- [Get To The Point: Summarization with Pointer-Generator Networks](W2952913664.md) - Complete extracted-text review.
+- [Don't Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization](W2952942550.md) - Complete extracted-text review.
+- [Probing Neural Network Comprehension of Natural Language Arguments](W2952984539.md) - Complete extracted-text review.
+- [BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions](W2953271402.md) - Complete extracted-text review.
+- [BIGPATENT: A Large-Scale Dataset for Abstractive and Coherent Summarization](W2953280096.md) - Complete extracted-text review.
+- [What Does BERT Look at? An Analysis of BERT’s Attention](W2953337107.md) - Complete extracted-text review.
+- [ERNIE: Enhanced Language Representation with Informative Entities](W2953356739.md) - Complete extracted-text review.
+- [Enhancing the Locality and Breaking the Memory Bottleneck of Transformer on Time Series Forecasting](W2954731415.md) - Complete extracted-text review.
+- [WiC: the Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations](W2956105246.md) - Complete extracted-text review.
+- [An Information Retrieval Approach to Short Text Conversation](W295828404.md) - Complete extracted-text review.
+- [Generative Modeling by Estimating Gradients of the Data Distribution](W2959300817.md) - Complete extracted-text review.
+- [Program Induction by Rationale Generation: Learning to Solve and Explain Algebraic Word Problems](W2962800603.md) - Complete extracted-text review.
+- [Target-driven visual navigation in indoor scenes using deep reinforcement learning](W2962887844.md) - Complete extracted-text review.
+- [Visualizing the Loss Landscape of Neural Nets](W2962933129.md) - Complete extracted-text review.
+- [Reading Wikipedia to Answer Open-Domain Questions](W2962985038.md) - Complete extracted-text review.
+- [Learning Fast Algorithms for Linear Transforms Using Butterfly Factorizations](W2963061092.md) - Complete extracted-text review.
+- [Building Generalizable Agents with a Realistic and Rich 3D Environment](W2963088756.md) - Complete extracted-text review.
+- [Hierarchical Neural Story Generation](W2963096510.md) - Complete extracted-text review.
+- [The Marginal Value of Adaptive Gradient Methods in Machine Learning](W2963208657.md) - Complete extracted-text review.
 - [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Complete extracted-text review.
+- [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](W2963341956.md) - Complete extracted-text review.
+- [Studying the Inductive Biases of RNNs with Synthetic Variations of Natural Languages](W2963351454.md) - Complete extracted-text review.
+- [Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them](W2963381846.md) - Complete extracted-text review.
+- [Conditional Generation and Snapshot Learning in Neural Dialogue Systems](W2963412005.md) - Complete extracted-text review.
+- [Reducing Gender Bias in Word-Level Language Models with a Gender-Equalizing Loss Function](W2963524349.md) - Complete extracted-text review.
+- [TVQA: Localized, Compositional Video Question Answering](W2963541336.md) - Complete extracted-text review.
+- [A Syntactic Neural Model for General-Purpose Code Generation](W2963617989.md) - Complete extracted-text review.
+- [Semantically-Aligned Equation Generation for Solving and Reasoning Math Word Problems](W2963705839.md) - Complete extracted-text review.
+- [Sequence-Level Knowledge Distillation](W2963736842.md) - Complete extracted-text review.
+- [DropAttention: A Regularization Method for Fully-Connected Self-Attention Networks](W2963744496.md) - Complete extracted-text review.
+- [SQuAD: 100,000+ Questions for Machine Comprehension of Text](W2963748441.md) - Complete extracted-text review.
+- [Improving Exploration in Evolution Strategies for Deep Reinforcement Learning via a Population of Novelty-Seeking Agents](W2963790038.md) - Complete extracted-text review.
+- [Personalizing Dialogue Agents: I have a dog, do you have pets too?](W2963825865.md) - Complete extracted-text review.
+- [Multi-Task Deep Neural Networks for Natural Language Understanding](W2963854351.md) - Complete extracted-text review.
+- [Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond](W2963929190.md) - Complete extracted-text review.
+- [Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context](W2963951265.md) - Complete extracted-text review.
+- [Adversarial Examples for Evaluating Reading Comprehension Systems](W2963969878.md) - Complete extracted-text review.
+- [GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium](W2963981733.md) - Complete extracted-text review.
+- [CondenseNet: An Efficient DenseNet Using Learned Group Convolutions](W2963993763.md) - Complete extracted-text review.
+- [CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge](W2963995027.md) - Complete extracted-text review.
+- [Clipper: A Low-Latency Online Prediction Serving System](W2964108773.md) - Complete extracted-text review.
+- [Transformer-XL: Attentive Language Models beyond a Fixed-Length Context](W2964110616.md) - Complete extracted-text review.
+- [Wide Residual Networks](W2964137095.md) - Complete extracted-text review.
+- [On the Properties of Neural Machine Translation: Encoder–Decoder Approaches](W2964199361.md) - Complete extracted-text review.
+- [Latent Predictor Networks for Code Generation](W2964325845.md) - Complete extracted-text review.
+- [Toward Understanding Catastrophic Forgetting in Continual Learning](W2964790801.md) - Complete extracted-text review.
+- [RoBERTa: A Robustly Optimized BERT Pretraining Approach](W2965373594.md) - Complete extracted-text review.
+- [On the Variance of the Adaptive Learning Rate and Beyond](W2968917279.md) - Complete extracted-text review.
+- [Poly-encoders: architectures and pre-training strategies for fast and accurate multi-sentence scoring](W2969574947.md) - Complete extracted-text review.
+- [Revealing the Dark Secrets of BERT](W2969624041.md) - Complete extracted-text review.
+- [Release Strategies and the Social Impacts of Language Models](W2969958763.md) - Complete extracted-text review.
+- [Transformer Dissection: An Unified Understanding for Transformer’s Attention via the Lens of Kernel](W2970100546.md) - Complete extracted-text review.
+- [Large Memory Layers with Product Keys](W2970401203.md) - Complete extracted-text review.
+- [FinBERT: Financial Sentiment Analysis with Pre-trained Language Models](W2970636124.md) - Complete extracted-text review.
 - [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](W2970641574.md) - Complete extracted-text review.
+- [Adaptively Sparse Transformers](W2970777192.md) - Complete extracted-text review.
+- [NumNet: Machine Reading Comprehension with Numerical Reasoning](W2970900584.md) - Complete extracted-text review.
 - [Transformers: State-of-the-Art Natural Language Processing](W2980282514.md) - Complete extracted-text review.
 - [Nexus: a GPU cluster engine for accelerating DNN-based video analysis](W2982157693.md) - Complete extracted-text review.
 - [Grandmaster level in StarCraft II using multi-agent reinforcement learning](W2982316857.md) - Complete extracted-text review.
