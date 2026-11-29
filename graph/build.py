@@ -17,7 +17,10 @@ for path in sorted((ROOT / 'notes').rglob('*.md')):
 
 def resource_key(url):
     match = re.match(r'https?://arxiv.org/(abs|html|pdf)/(\d{4}\.\d{4,5})', url)
-    return ('arxiv:' + match[2]) if match else url.rstrip('/')
+    if match:
+        return 'arxiv:' + match[2]
+    github = re.fullmatch(r'https://github.com/([^/]+/[^/]+)/(?:tree/[0-9a-f]{40}|blob/[0-9a-f]{40}/README.md)', url)
+    return 'https://github.com/' + github[1] if github else url.rstrip('/')
 
 resources = {}
 for path in notes:
@@ -33,6 +36,9 @@ article = 'notes/article/inkling-ikv.md'
 engine = 'notes/github/erisinky.md'
 for target in [engine, 'notes/papers/kvcomm.md', 'notes/papers/tokendance.md']:
     add(article, target, 'https://eriskii.net/research/inkling-ikv', 'links to')
+
+for target in ['2405.16444','2410.15332','2410.07590','2409.15355','2406.10774','2404.06654']:
+    add(article, 'https://arxiv.org/abs/' + target, 'https://eriskii.net/research/inkling-ikv', 'named reference')
 
 repo = 'https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md'
 companion = 'notes/github/inkling-ikv.md'
@@ -73,10 +79,21 @@ with (graph/'quantization-citations.tsv').open() as data:
         add(row['citing_note'], target or row['bibliography_entry'], row['source_locator'],
             'citation' if target else 'unresolved citation')
 
-web = ROOT/'webcrawl/references.tsv'
+expanded = ROOT/'notes/expanded/citations.tsv'
+if expanded.exists():
+    with expanded.open() as data:
+        for row in csv.DictReader(data, delimiter='\t'):
+            target = row['target']
+            add('notes/expanded/' + row['citing_work'] + '.md',
+                target or row['bibliography_entry'], row['source_anchor'],
+                'citation' if target else 'unresolved citation')
+
+web = ROOT/'webcrawl/edges.tsv'
 if web.exists():
     with web.open() as data:
         for row in csv.DictReader(data, delimiter='\t'):
+            if row['relation'] == 'linked from note':
+                continue
             source = resources.get(resource_key(row['source']), row['source'])
             add(source, row['target'], row['source'], row['relation'])
 
@@ -93,6 +110,8 @@ for key in sorted({n for pair in pairs for n in pair}):
     short = Path(key).stem
     label = {'kvcomm':'KVComm', 'tokendance':'TokenDance'}.get(short,short)
     if key == article: label = 'Cartridges & sparse paging'
+    if re.fullmatch(r'W\d+', short):
+        label = notes[key].split(':')[0][:55]
     dot.append(f'{json.dumps(key)} [label={json.dumps(label)}];')
 for a,b in pairs:
     dot.append(f'{json.dumps(a)} -> {json.dumps(b)};')
