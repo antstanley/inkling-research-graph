@@ -6,8 +6,11 @@ https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
 https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
+https://arxiv.org/pdf/1503.02364v1	https://www.aclweb.org/anthology/D16-1128.pdf	linked from note
 https://arxiv.org/pdf/1506.01497v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
+https://arxiv.org/pdf/1508.00305v1	https://www.proceedings.com/content/079/079017-0047open.pdf	linked from note
 https://arxiv.org/pdf/1511.02799v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
+https://arxiv.org/pdf/1606.02891v1	https://www.aclweb.org/anthology/E17-2025.pdf	linked from note
 https://arxiv.org/pdf/1607.00036v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
 https://arxiv.org/pdf/1607.00036v2	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
 https://arxiv.org/pdf/1710.03368v1	https://par.nsf.gov/servlets/purl/10245792	linked from note
@@ -42,11 +45,15 @@ https://arxiv.org/pdf/2310.15916v1	https://www.proceedings.com/content/079/07901
 https://arxiv.org/pdf/2311.05437v1	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf	linked from note
 https://arxiv.org/pdf/2312.03818v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2312.09542v1	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
+https://arxiv.org/pdf/2312.11819v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
+https://arxiv.org/pdf/2312.13236v1	https://www.proceedings.com/content/079/079017-4135open.pdf	linked from note
+https://arxiv.org/pdf/2312.15503v2	https://huggingface.co/papers/2312.15503	linked from note
 https://arxiv.org/pdf/2401.05965v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
 https://arxiv.org/pdf/2401.10744v1	https://www.proceedings.com/content/079/079017-1097open.pdf	linked from note
 https://arxiv.org/pdf/2402.13499v1	https://www.proceedings.com/content/079/079017-2193open.pdf	linked from note
 https://arxiv.org/pdf/2402.14658v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
 https://arxiv.org/pdf/2402.15637v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2403.13805v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2403.15378v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2404.06480v2	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
 https://arxiv.org/pdf/2405.13226v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
@@ -70,6 +77,7 @@ https://arxiv.org/pdf/2507.08143v2	https://github.com/NVIDIA/kvpress/blob/5ae296
 https://arxiv.org/pdf/2601.14123v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2601.14123v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
 https://arxiv.org/pdf/2604.01733v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2604.23581v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2606.22728v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2607.24663v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2608.19235v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
@@ -77,6 +85,7 @@ https://arxiv.org/pdf/2608.22228v2	https://www.projectpro.io/article/agentic-rag
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
+https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
@@ -157,11 +166,17 @@ https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/tran
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/saso-neg-final.pdf	linked from note
+https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
 https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
 https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
 https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
+https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
@@ -205,6 +220,9 @@ https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/
 https://unsloth.ai/docs/models/inkling-2-mini.md	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
 https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://github.com/unslothai/unsloth	source link
 https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
+https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
+https://www.aqiri.org/assets/library/creating-standards.pdf	https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325	linked from note
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
 https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	https://www.doi.org/the-identifier/resources/handbook	linked from note
 https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook

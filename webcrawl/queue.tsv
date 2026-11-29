@@ -1276,6 +1276,19 @@ http://www.antipope.org/charlie/blog-static/2024/01	4	summarized	notes/web/sol/s
 http://www.antipope.org/charlie/blog-static/2024/02	4	summarized	notes/web/sol/source-b2777403764396f9.md	
 http://www.antipope.org/charlie/blog-static/2024/03	4	summarized	notes/web/sol/source-0d073cbc987abc3b.md	
 http://www.antipope.org/charlie/blog-static/2024/04	4	summarized	notes/web/sol/source-29cb933872ab5bda.md	
+http://www.antipope.org/charlie/blog-static/2024/05	4	summarized	notes/web/sol/source-4b4ea6fc6223095d.md	
+http://www.antipope.org/charlie/blog-static/2024/06	4	summarized	notes/web/sol/source-a2207111443d6b1e.md	
+http://www.antipope.org/charlie/blog-static/2024/07	4	summarized	notes/web/sol/source-e50b5960b78fa9b9.md	
+http://www.antipope.org/charlie/blog-static/2024/08	4	summarized	notes/web/sol/source-08fbce88109083a7.md	
+http://www.antipope.org/charlie/blog-static/2024/09	4	summarized	notes/web/sol/source-b46c04bd30f2e8aa.md	
+http://www.antipope.org/charlie/blog-static/2024/10	4	summarized	notes/web/sol/source-2f6c4bd118dfa4df.md	
+http://www.antipope.org/charlie/blog-static/2024/11	4	summarized	notes/web/sol/source-c758512196895fae.md	
+http://www.antipope.org/charlie/blog-static/2024/12	4	summarized	notes/web/sol/source-5b63d57413eab199.md	
+http://www.antipope.org/charlie/blog-static/2025/01	4	summarized	notes/web/sol/source-d35354eaf5e19529.md	
+http://www.antipope.org/charlie/blog-static/2025/02	4	summarized	notes/web/sol/source-3ba7497f6854056d.md	
+http://www.antipope.org/charlie/blog-static/2025/04	4	summarized	notes/web/sol/source-f18cd9b9377378b4.md	
+http://www.antipope.org/charlie/blog-static/2025/05	4	summarized	notes/web/sol/source-02b43f6e94c9afd2.md	
+http://www.antipope.org/charlie/blog-static/2025/06	4	summarized	notes/web/sol/source-1630ee046cc78ba4.md	
 http://www.antipope.org/charlie/blog-static/administrative	3	summarized	notes/web/sol/source-19b3f2c97adbbdd8.md	
 http://www.antipope.org/charlie/blog-static/archives.html	3	summarized	notes/web/sol/source-4ed5a7bcef1a3a64.md	
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-de.html	3	summarized	notes/web/sol/source-bda6bd637fe89173.md	
@@ -2243,6 +2256,7 @@ https://af.wikipedia.org/wiki/Wolof	4	summarized	notes/web/sol/source-6c5611a9a5
 https://af.wikipedia.org/wiki/Woordverwerker	4	summarized	notes/web/sol/source-fffda2c02afeb0ea.md	
 https://af.wikipedia.org/wiki/Xhosa	4	summarized	notes/web/sol/source-7b376ff263561c38.md	
 https://af.wikipedia.org/wiki/Yslands	4	summarized	notes/web/sol/source-645c642547d9da52.md	
+https://af.wikipedia.org/wiki/Zoeloe	4	summarized	notes/web/sol/source-a46bc47d807b9494.md	
 https://aflang.humanities.ucla.edu/language-materials/chadic-languages/hausa/hausa-language-variation-dialects	4	summarized	notes/web/sol/source-6a38c8d3017e7630.md	
 https://aflang.humanities.ucla.edu/language-materials/chadic-languages/hausa/hausa-online-grammar/verb-forms		summarized	notes/web/sol/source-720163b2a3ca8fe9.md	
 https://aflang.humanities.ucla.edu/language-materials/chadic-languages/hausa/hausa-online-grammar/verb-tense		summarized	notes/web/sol/source-ddf0e102fd2d5531.md	
@@ -2439,11 +2453,121 @@ https://aistudio.google.com/api-reference/files/register-files.md?api-version=v1
 https://aistudio.google.com/api-reference/generate-content.md	4	summarized	notes/web/sol/source-18dca8ab3ed55e96.md	
 https://aistudio.google.com/api-reference/generate-content.md?api-version=v1	4	summarized	notes/web/sol/source-00bdebc0c4611316.md	
 https://aistudio.google.com/api-reference/generate-content/create-token.md	4	summarized	notes/web/sol/source-cb884096cbb5416d.md	
+https://aistudio.google.com/api-reference/generate-content/generate-content.md	4	summarized	notes/web/sol/source-4dfdbf21df297149.md	
+https://aistudio.google.com/api-reference/generate-content/generate-content.md?api-version=v1	4	summarized	notes/web/sol/source-8ce3df33e5734d39.md	
+https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md	4	summarized	notes/web/sol/source-076819587da17906.md	
 https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md?api-version=v1	4	summarized	notes/web/sol/source-b4d04ee1f93a1af0.md	
 https://aistudio.google.com/api-reference/interactions-api.md	4	summarized	notes/web/sol/source-616ce0ba457c0559.md	
 https://aistudio.google.com/api-reference/interactions-api.md?api-version=v1	4	summarized	notes/web/sol/source-d20ce5b9348dc95f.md	
+https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md	4	summarized	notes/web/sol/source-b8c490efe7e9f8c8.md	
+https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md?api-version=v1	4	summarized	notes/web/sol/source-de5f0357071436ba.md	
+https://aistudio.google.com/api-reference/interactions-api/create-interaction.md	4	summarized	notes/web/sol/source-d38a036f13028cb2.md	
+https://aistudio.google.com/api-reference/interactions-api/create-interaction.md?api-version=v1	4	summarized	notes/web/sol/source-0fb59a65fdad811b.md	
+https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md	4	summarized	notes/web/sol/source-9049b1539e78e668.md	
+https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md?api-version=v1	4	summarized	notes/web/sol/source-16ff3b4dceec138f.md	
+https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md	4	summarized	notes/web/sol/source-dcd2df5818505848.md	
+https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md?api-version=v1	4	summarized	notes/web/sol/source-b85f94fe10ad21de.md	
+https://aistudio.google.com/api-reference/live-music.md	4	summarized	notes/web/sol/source-366174cf5b77f3f2.md	
+https://aistudio.google.com/api-reference/live-music/bidi-generate-music.md	4	summarized	notes/web/sol/source-efacdb8675152e27.md	
+https://aistudio.google.com/api-reference/live.md	4	summarized	notes/web/sol/source-33ba329834405290.md	
+https://aistudio.google.com/api-reference/live/bidi-generate-content.md	4	summarized	notes/web/sol/source-d311981d2e98d532.md	
+https://aistudio.google.com/api-reference/models.md	4	summarized	notes/web/sol/source-c0e554ca5dce674d.md	
+https://aistudio.google.com/api-reference/models.md?api-version=v1	4	summarized	notes/web/sol/source-055a423143662c72.md	
+https://aistudio.google.com/api-reference/models/get-model.md	4	summarized	notes/web/sol/source-29bfd8400da45acb.md	
+https://aistudio.google.com/api-reference/models/get-model.md?api-version=v1	4	summarized	notes/web/sol/source-3e025a03b22b0922.md	
+https://aistudio.google.com/api-reference/models/list-models.md	4	summarized	notes/web/sol/source-e57d6ec6de2023e5.md	
+https://aistudio.google.com/api-reference/models/list-models.md?api-version=v1	4	summarized	notes/web/sol/source-91e74c0da934f02e.md	
+https://aistudio.google.com/api-reference/tokens.md	4	summarized	notes/web/sol/source-35c5aa2ec02c77e2.md	
+https://aistudio.google.com/api-reference/tokens.md?api-version=v1	4	summarized	notes/web/sol/source-67db7e17cbf11a65.md	
+https://aistudio.google.com/api-reference/tokens/count-tokens.md	4	summarized	notes/web/sol/source-5ad2c21d6a792f57.md	
+https://aistudio.google.com/api-reference/tokens/count-tokens.md?api-version=v1	4	summarized	notes/web/sol/source-957b37fc19b21121.md	
+https://aistudio.google.com/api-reference/triggers.md	4	summarized	notes/web/sol/source-f11e00b172c414b2.md	
+https://aistudio.google.com/api-reference/triggers/create-trigger.md	4	summarized	notes/web/sol/source-bcfceaf3ead8bd10.md	
+https://aistudio.google.com/api-reference/triggers/delete-trigger.md	4	summarized	notes/web/sol/source-3d858b16e19c5c97.md	
+https://aistudio.google.com/api-reference/triggers/get-trigger.md	4	summarized	notes/web/sol/source-4942c19e14aa67c7.md	
+https://aistudio.google.com/api-reference/triggers/list-trigger-executions.md	4	summarized	notes/web/sol/source-e1dea9409c6198bc.md	
+https://aistudio.google.com/api-reference/triggers/list-triggers.md	4	summarized	notes/web/sol/source-b661837a10825ecc.md	
+https://aistudio.google.com/api-reference/triggers/run-trigger.md	4	summarized	notes/web/sol/source-1d1b62eb18a84f09.md	
+https://aistudio.google.com/api-reference/triggers/update-trigger.md	4	summarized	notes/web/sol/source-50a2dcf32f0529ea.md	
+https://aistudio.google.com/api-reference/voices.md	4	summarized	notes/web/sol/source-d221f34ac57d2b20.md	
+https://aistudio.google.com/api-reference/voices/create-voice.md	4	summarized	notes/web/sol/source-07e20efb4ce56949.md	
+https://aistudio.google.com/api-reference/voices/delete-voice.md	4	summarized	notes/web/sol/source-2d320c60c3d845bf.md	
+https://aistudio.google.com/api-reference/voices/get-voice.md	4	summarized	notes/web/sol/source-3887d5758d0f60a3.md	
+https://aistudio.google.com/api-reference/voices/list-voices.md	4	summarized	notes/web/sol/source-75da74e28f33ece8.md	
+https://aistudio.google.com/api-reference/webhooks.md	4	summarized	notes/web/sol/source-47b1488f571142b7.md	
+https://aistudio.google.com/api-reference/webhooks/create-webhook.md	4	summarized	notes/web/sol/source-60643edd3b6e16ac.md	
+https://aistudio.google.com/api-reference/webhooks/delete-webhook.md	4	summarized	notes/web/sol/source-d5272498666fefd5.md	
+https://aistudio.google.com/api-reference/webhooks/get-webhook.md	4	summarized	notes/web/sol/source-52044c36bac40c89.md	
+https://aistudio.google.com/api-reference/webhooks/list-webhooks.md	4	summarized	notes/web/sol/source-fe3c99f36d0b2f53.md	
+https://aistudio.google.com/api-reference/webhooks/ping-webhook.md	4	summarized	notes/web/sol/source-e25f7012d99d07ca.md	
+https://aistudio.google.com/api-reference/webhooks/rotate-signing-secret.md	4	summarized	notes/web/sol/source-30097d2f6ec6d748.md	
+https://aistudio.google.com/api-reference/webhooks/update-webhook.md	4	summarized	notes/web/sol/source-5b0c64fbdf5d427f.md	
+https://aistudio.google.com/docs.md	4	summarized	notes/web/sol/source-f70af93a67a7fe94.md	
+https://aistudio.google.com/docs.md?generate-content=true	4	summarized	notes/web/sol/source-8d244db1801a4372.md	
+https://aistudio.google.com/docs/agent-credentials.md	4	summarized	notes/web/sol/source-e527e5d6f24ccb77.md	
+https://aistudio.google.com/docs/agent-environment.md	4	summarized	notes/web/sol/source-d9baf5c7caf12196.md	
+https://aistudio.google.com/docs/agent-hooks.md	4	summarized	notes/web/sol/source-2476dbd91fd4b63c.md	
+https://aistudio.google.com/docs/agents.md	4	summarized	notes/web/sol/source-d8e9cb85bc929001.md	
+https://aistudio.google.com/docs/ai-studio-quickstart.md	4	summarized	notes/web/sol/source-113f00efa7268d4f.md	
+https://aistudio.google.com/docs/aistudio-agents.md	4	summarized	notes/web/sol/source-1317878f273d14d0.md	
+https://aistudio.google.com/docs/aistudio-android.md	4	summarized	notes/web/sol/source-6d40cd8ca2568145.md	
+https://aistudio.google.com/docs/aistudio-build-mode.md	4	summarized	notes/web/sol/source-8d554bcdc3b19074.md	
+https://aistudio.google.com/docs/aistudio-custom-domains.md	4	summarized	notes/web/sol/source-aff7d9035d7b874e.md	
+https://aistudio.google.com/docs/aistudio-deploying.md	4	summarized	notes/web/sol/source-9c79b56cabf88844.md	
+https://aistudio.google.com/docs/aistudio-fullstack.md	4	summarized	notes/web/sol/source-9a5ebb5edf8394b0.md	
+https://aistudio.google.com/docs/antigravity-agent.md	4	summarized	notes/web/sol/source-096395d95b91a76c.md	
+https://aistudio.google.com/docs/api-errors.md	4	summarized	notes/web/sol/source-61f4cc6f5225d33c.md	
+https://aistudio.google.com/docs/api-errors.md?generate-content=true	4	summarized	notes/web/sol/source-0ef832e26c7cf96b.md	
+https://aistudio.google.com/docs/api-key.md	4	summarized	notes/web/sol/source-69297f643104597a.md	
+https://aistudio.google.com/docs/api-key.md?generate-content=true	4	summarized	notes/web/sol/source-cd59109bfd9821a5.md	
+https://aistudio.google.com/docs/audio.md	4	summarized	notes/web/sol/source-6f553aad92daf393.md	
+https://aistudio.google.com/docs/audio.md?generate-content=true	4	summarized	notes/web/sol/source-b19af9020afac9cd.md	
+https://aistudio.google.com/docs/available-regions.md	4	summarized	notes/web/sol/source-ef153b581090224f.md	
+https://aistudio.google.com/docs/background-execution.md	4	summarized	notes/web/sol/source-66b62c4276b3c4e5.md	
+https://aistudio.google.com/docs/batch-api.md	4	summarized	notes/web/sol/source-caad12ea259659c5.md	
+https://aistudio.google.com/docs/billing.md	4	summarized	notes/web/sol/source-625dd0e6081af566.md	
+https://aistudio.google.com/docs/caching.md	4	summarized	notes/web/sol/source-98ae8352d486fe45.md	
+https://aistudio.google.com/docs/caching.md?generate-content=true	4	summarized	notes/web/sol/source-92d5c40af979376d.md	
 https://aistudio.google.com/docs/caching?generate-content=true	3	summarized	notes/web/sol/source-76221bdc913c57b4.md	
+https://aistudio.google.com/docs/changelog.md	4	summarized	notes/web/sol/source-1a380e8d09fdbca3.md	
+https://aistudio.google.com/docs/choosing-a-model.md	4	summarized	notes/web/sol/source-3b5d7c031ca5ebc2.md	
+https://aistudio.google.com/docs/cli.md	4	summarized	notes/web/sol/source-1a452714d5d35251.md	
+https://aistudio.google.com/docs/code-execution.md	4	summarized	notes/web/sol/source-9286689eabbb12d2.md	
+https://aistudio.google.com/docs/code-execution.md?generate-content=true	4	summarized	notes/web/sol/source-9b90f83010c000c7.md	
 https://aistudio.google.com/docs/coding-agents.md	3	summarized	notes/web/sol/source-792aaac573e3cd96.md	
+https://aistudio.google.com/docs/computer-use.md	4	summarized	notes/web/sol/source-9f8be82314a81e81.md	
+https://aistudio.google.com/docs/computer-use.md?generate-content=true	4	summarized	notes/web/sol/source-0774342484fbb16e.md	
+https://aistudio.google.com/docs/crewai-example.md	4	summarized	notes/web/sol/source-c6e49df205c4837e.md	
+https://aistudio.google.com/docs/custom-agents.md	4	summarized	notes/web/sol/source-81488aa670cf7151.md	
+https://aistudio.google.com/docs/decisions-api.md	4	summarized	notes/web/sol/source-8a1742ed7efb1551.md	
+https://aistudio.google.com/docs/deep-research.md	4	summarized	notes/web/sol/source-7d40194071ee2108.md	
+https://aistudio.google.com/docs/deprecations.md	4	summarized	notes/web/sol/source-426f0cdd7537904c.md	
+https://aistudio.google.com/docs/document-processing.md	4	summarized	notes/web/sol/source-2b99eeadd94ed047.md	
+https://aistudio.google.com/docs/document-processing.md?generate-content=true	4	summarized	notes/web/sol/source-bca31715cc141e5a.md	
+https://aistudio.google.com/docs/documentation-policy.md	4	summarized	notes/web/sol/source-307842d690127bce.md	
+https://aistudio.google.com/docs/embeddings.md	4	summarized	notes/web/sol/source-f2f11c051df41ed1.md	
+https://aistudio.google.com/docs/feedback-policies.md	4	summarized	notes/web/sol/source-e247527519d8babf.md	
+https://aistudio.google.com/docs/file-input-methods.md	4	summarized	notes/web/sol/source-c2bf93daaf5bea34.md	
+https://aistudio.google.com/docs/file-input-methods.md?generate-content=true	4	summarized	notes/web/sol/source-8a19d15a0abb6b52.md	
+https://aistudio.google.com/docs/file-search.md	4	summarized	notes/web/sol/source-e938df2af13f6744.md	
+https://aistudio.google.com/docs/file-search.md?generate-content=true	4	summarized	notes/web/sol/source-45384183fae4323c.md	
+https://aistudio.google.com/docs/files.md	4	summarized	notes/web/sol/source-4bec7c1fa8bf7f9c.md	
+https://aistudio.google.com/docs/files.md?generate-content=true	4	summarized	notes/web/sol/source-7eb73755d9f97645.md	
+https://aistudio.google.com/docs/flex-inference.md	4	summarized	notes/web/sol/source-b95f7e7c23af3062.md	
+https://aistudio.google.com/docs/flex-inference.md?generate-content=true	4	summarized	notes/web/sol/source-e39368e96ee5d9bf.md	
+https://aistudio.google.com/docs/function-calling.md	4	summarized	notes/web/sol/source-624f1a3351fb8e86.md	
+https://aistudio.google.com/docs/function-calling.md?generate-content=true	4	summarized	notes/web/sol/source-e40e6600151758bc.md	
+https://aistudio.google.com/docs/genie-prompting.md	4	summarized	notes/web/sol/source-6309e6eac0232bf5.md	
+https://aistudio.google.com/docs/genie.md	4	summarized	notes/web/sol/source-c153c5e660769512.md	
+https://aistudio.google.com/docs/get-started.md	4	summarized	notes/web/sol/source-6bd99adc5f727b2f.md	
+https://aistudio.google.com/docs/get-started.md?generate-content=true	4	summarized	notes/web/sol/source-9e5061736bfe3382.md	
+https://aistudio.google.com/docs/google-ai-plans.md	4	summarized	notes/web/sol/source-06f953c60ff78959.md	
+https://aistudio.google.com/docs/google-search.md	4	summarized	notes/web/sol/source-83d64a49c8942cb1.md	
+https://aistudio.google.com/docs/google-search.md?generate-content=true	4	summarized	notes/web/sol/source-9e19556213ab9315.md	
+https://aistudio.google.com/docs/image-generation.md	4	summarized	notes/web/sol/source-65dd4403063933d1.md	
+https://aistudio.google.com/docs/image-generation.md?generate-content=true	4	summarized	notes/web/sol/source-9b2b61ffc25e3c6c.md	
+https://aistudio.google.com/docs/image-understanding.md	4	summarized	notes/web/sol/source-3bd61f4520b0cf47.md	
+https://aistudio.google.com/docs/image-understanding.md?generate-content=true	4	summarized	notes/web/sol/source-9030c38b6b39d10d.md	
 https://aistudio.google.com/docs/text-generation	3	summarized	notes/web/sol/source-e061122aca746470.md	
 https://aistudio.google.com/llms.txt	3	summarized	notes/web/sol/source-58a515a8bcea15ae.md	
 https://akkamath.github.io/files/ASPLOS25_POD.pdf		summarized	notes/expanded/W4408903522.md	
@@ -2583,6 +2707,7 @@ https://boskone.org/		summarized	notes/web/sol/source-4ac5a33efb0a9112.md
 https://bosworthtoller.com/009427		summarized	notes/web/sol/source-c298dcc577b2e5e2.md	
 https://botan.randombit.net/security.html		summarized	notes/web/sol/source-f4a7d6602d642e9f.md	
 https://boywithletters.blogspot.com/2017/08/resena-el-archivo-de-atrocidades.html		summarized	notes/web/sol/source-2afa289376f181cd.md	
+https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf		summarized	notes/expanded/source-a17974cf8f633e4a29521b5bdb98a8278f57011333977767c4c38f477c53d8d3.md	
 https://br.wikipedia.org/wiki/Listenn_glok_kodo%C3%B9_ISO_639-1	3	summarized	notes/web/sol/source-52f96e835f255e45.md	
 https://bravenewgeek.com/so-you-wanna-go-fast		summarized	notes/web/sol/source-2f8b6b3caddcde20.md	
 https://breathesbooks.com/2017/06/21/review-saturns-children		summarized	notes/web/sol/source-4cbccd3165c1ff10.md	
@@ -2615,6 +2740,7 @@ https://catalogue.bnf.fr/rechercher.do?motRecherche=9783110260359		summarized	no
 https://catless.ncl.ac.uk/Risks/21.69.html		summarized	notes/web/sol/source-922e3320be78304d.md	
 https://cbor.io/	3	summarized	notes/web/sol/source-b2ff9c97faf02493.md	
 https://ccache.dev/	3	summarized	notes/web/sol/source-e060bd6297dbf623.md	
+https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf		pending		https://link.springer.com/chapter/10.1007/11550617_5
 https://cdn.aaai.org/ojs/21386/21386-13-25399-1-2-20220628.pdf		summarized	notes/expanded/W4283792669.md	
 https://cdn.aaai.org/ojs/21429/21429-13-25442-1-2-20220628.pdf		summarized	notes/expanded/source-fe6e2075e6b29db072195e2adb00f3ca32ca279a19ebacbb8028b3611eb8b36c.md	
 https://cdn.aaai.org/ojs/4182/4182-13-7236-1-10-20190705.pdf		summarized	notes/expanded/W2886490473.md	
@@ -3199,7 +3325,9 @@ https://en.cppreference.com/cpp/numeric/fenv/fetestexcept		summarized	notes/web/
 https://en.cppreference.com/cpp/thread/future_errc		summarized	notes/web/sol/source-0000fc31b05f502c.md	
 https://en.cppreference.com/cpp/utility/functional/equal_to_void		summarized	notes/web/sol/source-d707ce2daf281787.md	
 https://en.fit-ift.org/		summarized	notes/web/sol/source-7dca3d453a1ec32c.md	
+https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325	4	pending		https://www.aqiri.org/assets/library/creating-standards.pdf
 https://en.wikipedia.org/w/index.php?title=List_of_ISO_639_language_codes&oldid=1386830289	3	summarized	notes/web/sol/source-a141e35a8ec1255f.md	
+https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	4	pending		https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf
 https://en.wikipedia.org/w/index.php?title=Universally_unique_identifier&oldid=1388654690	3	summarized	notes/web/sol/source-9bbc4d1592467106.md	
 https://en.wikipedia.org/wiki//etc/fstab	3	summarized	notes/web/sol/source-8b24ab9c9d8ca8f9.md	
 https://en.wikipedia.org/wiki/12-step_program		summarized	notes/web/sol/source-838d785cebb7e348.md	
@@ -4640,7 +4768,7 @@ https://huggingface.co/models?pipeline_tag=text-classification	3	summarized	note
 https://huggingface.co/n4ze3m/tiny-voca	3	summarized	notes/web/sol/source-aa761416b31101fe.md	
 https://huggingface.co/openbmb/MiniCPM-2B-dpo-bf16	3	summarized	notes/web/sol/source-5a21c25f6b9bdf2a.md	
 https://huggingface.co/openbmb/VoxCPM2	3	summarized	notes/web/sol/source-aae45b7399b0b3ab.md	
-https://huggingface.co/papers/2312.15503	3	summarized	notes/web/sol/source-2b0dcd0883a699bf.md	
+https://huggingface.co/papers/2312.15503	3	summarized	notes/web/sol/source-2b0dcd0883a699bf.md	https://arxiv.org/pdf/2312.15503v2
 https://huggingface.co/papers/2402.03216	3	summarized	notes/web/sol/source-104867b1093613b6.md	
 https://huggingface.co/pcuenq	3	summarized	notes/web/sol/source-9473b34ae3f78405.md	
 https://huggingface.co/prithivMLmods	3	summarized	notes/web/sol/source-4c01922ccb4e3829.md	
@@ -4670,7 +4798,7 @@ https://huggingface.co/zai-org/chatglm2-6b		summarized	notes/web/sol/source-19dd
 https://huia.co.nz/		summarized	notes/web/sol/source-6081479002e40a96.md	
 https://humanities.uoregon.edu/linguistics		summarized	notes/web/sol/source-86dc064125af782b.md	
 https://hypertextbook.com/facts/1999/StephanieStern.shtml		summarized	notes/web/sol/source-468941aacf901cd2.md	
-https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf		summarized	notes/expanded/W4403883066.md	https://arxiv.org/pdf/2401.05965v1
+https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf		summarized	notes/expanded/W4403883066.md	https://arxiv.org/pdf/2312.11819v1 | https://arxiv.org/pdf/2401.05965v1
 https://i2p.net/en		summarized	notes/web/sol/source-0f0ad79239569ce6.md	
 https://ice.ht.lu.se/		summarized	notes/web/sol/source-4a870c4155fba949.md	
 https://idpf.org/epub/30/spec/epub30-publications.html		summarized	notes/web/sol/source-98ebdec6cdcc6b1e.md	
@@ -5114,7 +5242,10 @@ https://linguistics.ucla.edu/people/schuh/lx001/Discussion/d02.html		summarized	
 https://lingvakritiko.com/2014/01/21/duonvokaloj-kaj-diftongoj		summarized	notes/web/sol/source-bc7fa0cca4b53862.md	
 https://link.springer.com/article/10.1007/s11263-026-02871-7		pending		https://arxiv.org/pdf/2406.01125v1
 https://link.springer.com/chapter/10.1007/11550617_24		pending		https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf
+https://link.springer.com/chapter/10.1007/11550617_5		summarized	notes/expanded/W1497503445.md	
+https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12		pending		https://link.springer.com/chapter/10.1007/11550617_5
 https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12		pending		https://arxiv.org/pdf/2304.13343v1
+https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link		summarized	notes/expanded/source-bd30a93dd40cb48004278fdc11c6854771ef98ecda0ed46f71fb74236f4c105f.md	
 https://link.springer.com/content/pdf/10.1007/s10791-009-9112-1.pdf		summarized	notes/expanded/W2162059449.md	
 https://link.springer.com/content/pdf/10.1007/s11280-024-01276-1.pdf		summarized	notes/expanded/W4400118952.md	
 https://linux.die.net/man/5/fstab	4	summarized	notes/web/sol/source-e55757cbebbc248e.md	
@@ -5252,6 +5383,7 @@ https://monastic.org/orth/ography.html	5	summarized	notes/web/sol/source-3966bb3
 https://monctonpubliclibrary.ca/		summarized	notes/web/sol/source-9f88df3138c85a51.md	
 https://monkey.org/~jose/presentations/czech-rubicon02.d		summarized	notes/web/sol/source-b31b1a27d84d6b7d.md	
 https://morganalley.com/		summarized	notes/web/sol/source-1c60a55e96e5ab5e.md	
+https://mproctor.net/docs/hussain17_punjabicoronals.pdf		summarized	notes/expanded/source-7c9d0d230fca2bf81dfb3237800abf82bcdd0ba1d2fd4e1abac0e2d5e4c94b32.md	
 https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	3	summarized	notes/web/sol/source-bdb3bb70d32ab6c4.md	
 https://msgpack.org/	3	summarized	notes/web/sol/source-4eacc3b745c41f5e.md	
 https://msgpax.hexdocs.pm/Msgpax.Bin.html	5	summarized	notes/web/sol/source-64b0a821ec7f9fca.md	
@@ -5981,7 +6113,7 @@ https://wals.info/languoid/lect/wals_code_bul	5	summarized	notes/web/sol/source-
 https://wals.info/languoid/lect/wals_code_geo	5	summarized	notes/web/sol/source-23ad6721f097f261.md	
 https://wals.info/languoid/lect/wals_code_kik	5	summarized	notes/web/sol/source-96b1bbe639647d69.md	
 https://wals.info/languoid/lect/wals_code_mhi		summarized	notes/web/sol/source-8f78fa2385778ca2.md	
-https://wals.info/languoid/lect/wals_code_mym		summarized	notes/web/sol/source-d3cf84d52350152a.md	
+https://wals.info/languoid/lect/wals_code_mym	5	summarized	notes/web/sol/source-d3cf84d52350152a.md	
 https://wals.info/languoid/lect/wals_code_qaf	5	summarized	notes/web/sol/source-ded5978d52b67395.md	
 https://wals.info/languoid/lect/wals_code_tml		summarized	notes/web/sol/source-500bbc10be923f87.md	
 https://wals.info/languoid/lect/wals_code_zul		summarized	notes/web/sol/source-73e7f75d1892285a.md	
@@ -6051,6 +6183,7 @@ https://wiki.freedesktop.org/Specifications/DiscoverablePartitionsSpec		summariz
 https://wiki.postgresql.org/wiki/20140220securityrelease		summarized	notes/web/sol/source-0cda63a68aba700c.md	
 https://williamhertling.com/2014/02/the-singularity-is-still-closer-than-it-appears		summarized	notes/web/sol/source-a6f8be20ffb52d26.md	
 https://wizkids.com/		summarized	notes/web/sol/source-f22dc9c16865de33.md	
+https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content		summarized	notes/expanded/source-376db5c5b3b0ffe9cd3d0017cdcdd1c96aa54e6d20cafab176e3042e009533c6.md	https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf | https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link
 https://wol.jw.org/tl/wol/h/r27/lp-tg		summarized	notes/web/sol/source-62b1e20f8437d2fb.md	
 https://wold.clld.org/language/5		summarized	notes/web/sol/source-340f41a9b506d1d3.md	
 https://wolofonline.com/		summarized	notes/web/sol/source-a9b689fc30c7a29f.md	
@@ -6104,7 +6237,7 @@ https://www.aclweb.org/anthology/2020.sustainlp-1.17.pdf		summarized	notes/expan
 https://www.aclweb.org/anthology/2020.sustainlp-1.20.pdf		summarized	notes/expanded/W3094085917.md	
 https://www.aclweb.org/anthology/D15-1138.pdf		summarized	notes/expanded/W1962416794.md	
 https://www.aclweb.org/anthology/D15-1202.pdf		summarized	notes/expanded/W2251935656.md	
-https://www.aclweb.org/anthology/D16-1128.pdf		summarized	notes/expanded/W2523790121.md	
+https://www.aclweb.org/anthology/D16-1128.pdf		summarized	notes/expanded/W2523790121.md	https://arxiv.org/pdf/1503.02364v1
 https://www.aclweb.org/anthology/D16-1233.pdf		summarized	notes/expanded/W2963412005.md	
 https://www.aclweb.org/anthology/D17-1040.pdf		summarized	notes/expanded/W2724346673.md	
 https://www.aclweb.org/anthology/D17-1082.pdf		summarized	notes/expanded/W2606964149.md	
@@ -6116,7 +6249,7 @@ https://www.aclweb.org/anthology/D18-2012.pdf		summarized	notes/expanded/W288518
 https://www.aclweb.org/anthology/D19-1443.pdf		summarized	notes/expanded/W2970100546.md	
 https://www.aclweb.org/anthology/D19-1445.pdf		summarized	notes/expanded/W2969624041.md	
 https://www.aclweb.org/anthology/D19-1633.pdf		summarized	notes/expanded/W2937808806.md	
-https://www.aclweb.org/anthology/E17-2025.pdf		summarized	notes/expanded/W2514713644.md	
+https://www.aclweb.org/anthology/E17-2025.pdf		summarized	notes/expanded/W2514713644.md	https://arxiv.org/pdf/1606.02891v1
 https://www.aclweb.org/anthology/K16-1028.pdf		summarized	notes/expanded/W2963929190.md	
 https://www.aclweb.org/anthology/K17-1034.pdf		summarized	notes/expanded/W2624677889.md	
 https://www.aclweb.org/anthology/N16-1101.pdf	5	summarized	notes/expanded/W2229833550.md	
@@ -6218,6 +6351,7 @@ https://www.apache.org/licenses/LICENSE-2.0	4	summarized	notes/web/sol/source-f2
 https://www.apachecon.com/	5	summarized	notes/web/sol/source-6fcaec161878c1a7.md	
 https://www.apple.com/os/macos		summarized	notes/web/sol/source-1703a52ec43dc57e.md	
 https://www.appveyor.com/	3	summarized	notes/web/sol/source-08a9dd5cebcd54a2.md	
+https://www.aqiri.org/assets/library/creating-standards.pdf		summarized	notes/expanded/source-f4e7f9f44fa2ac9f0d5a681485dd7d2b89696a4d34696dc8ee6f00e2fe1f58fc.md	
 https://www.arkko.com/tools/allstats		summarized	notes/web/sol/source-3668adbc2f10a2d2.md	
 https://www.armenian-genocide.org/hitler.html		summarized	notes/web/sol/source-a7811fad5ebb1d02.md	
 https://www.artsrn.ualberta.ca/		summarized	notes/web/sol/source-35be45ff35345230.md	
@@ -6280,6 +6414,7 @@ https://www.businessinsider.com/whatever-happened-to-oracles-founders-in-this-ic
 https://www.c3.hu/~nyelvor/period/1233/123306.htm		summarized	notes/web/sol/source-811c26d745cb4fb7.md	
 https://www.caidongqi.com/pdf/CSUR25-llm-survey.pdf		summarized	notes/expanded/W4404862388.md	
 https://www.cambridge.org/core/redirect-support		summarized	notes/web/sol/source-025e0755542dfdf3.md	
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf		summarized	notes/expanded/source-310a634c926aa3754934af27adc77baf93de69ab86ca823c08ba9681644381bb.md	https://mproctor.net/docs/hussain17_punjabicoronals.pdf
 https://www.carbon60.com/		summarized	notes/web/sol/source-3f3f3d7336c82fc7.md	
 https://www.carmeq.de/		summarized	notes/web/sol/source-33fbe0a41f7a28ee.md	
 https://www.catalog.slsa.sa.gov.au/search/i?SEARCH=0897910818		summarized	notes/web/sol/source-fd9e21cf328afaac.md	
@@ -7649,7 +7784,7 @@ https://www.proceedings.com/content/075/075280-3147open.pdf		summarized	notes/ex
 https://www.proceedings.com/content/075/075280-3268open.pdf		summarized	notes/expanded/W7133221203.md	
 https://www.proceedings.com/content/075/075280-3414open.pdf		summarized	notes/expanded/W7133209743.md	
 https://www.proceedings.com/content/079/079017-0037open.pdf		summarized	notes/expanded/W4415799237.md	
-https://www.proceedings.com/content/079/079017-0047open.pdf		summarized	notes/expanded/W4415799187.md	
+https://www.proceedings.com/content/079/079017-0047open.pdf		summarized	notes/expanded/W4415799187.md	https://arxiv.org/pdf/1508.00305v1
 https://www.proceedings.com/content/079/079017-0109open.pdf		summarized	notes/expanded/W4415799038.md	
 https://www.proceedings.com/content/079/079017-0397open.pdf		summarized	notes/expanded/W4415798734.md	
 https://www.proceedings.com/content/079/079017-0455open.pdf		summarized	notes/expanded/W4415798713.md	https://arxiv.org/pdf/2402.14658v1 | https://arxiv.org/pdf/2405.13226v1
@@ -7661,7 +7796,7 @@ https://www.proceedings.com/content/079/079017-0764open.pdf		summarized	notes/ex
 https://www.proceedings.com/content/079/079017-0970open.pdf		summarized	notes/expanded/W4415798387.md	
 https://www.proceedings.com/content/079/079017-1035open.pdf		summarized	notes/expanded/W4415797923.md	
 https://www.proceedings.com/content/079/079017-1097open.pdf		summarized	notes/expanded/W4415798094.md	https://arxiv.org/pdf/2401.10744v1
-https://www.proceedings.com/content/079/079017-1348open.pdf		summarized	notes/expanded/W4415798003.md	https://arxiv.org/pdf/2312.03818v1 | https://arxiv.org/pdf/2403.15378v1
+https://www.proceedings.com/content/079/079017-1348open.pdf		summarized	notes/expanded/W4415798003.md	https://arxiv.org/pdf/2312.03818v1 | https://arxiv.org/pdf/2403.13805v1 | https://arxiv.org/pdf/2403.15378v1
 https://www.proceedings.com/content/079/079017-1601open.pdf		summarized	notes/expanded/W7103754783.md	
 https://www.proceedings.com/content/079/079017-1663open.pdf		summarized	notes/expanded/W4415797534.md	
 https://www.proceedings.com/content/079/079017-1805open.pdf		summarized	notes/expanded/W4415797573.md	
@@ -7694,7 +7829,7 @@ https://www.proceedings.com/content/079/079017-3801open.pdf		summarized	notes/ex
 https://www.proceedings.com/content/079/079017-3860open.pdf		summarized	notes/expanded/W4415795395.md	
 https://www.proceedings.com/content/079/079017-3978open.pdf		summarized	notes/expanded/W4415795339.md	
 https://www.proceedings.com/content/079/079017-4020open.pdf		summarized	notes/expanded/W4415795271.md	https://arxiv.org/pdf/2306.05392v1
-https://www.proceedings.com/content/079/079017-4135open.pdf		summarized	notes/expanded/W4415800813.md	
+https://www.proceedings.com/content/079/079017-4135open.pdf		summarized	notes/expanded/W4415800813.md	https://arxiv.org/pdf/2312.13236v1
 https://www.proceedings.com/content/079/079017-4145open.pdf		summarized	notes/expanded/W4415795206.md	
 https://www.proceedings.com/content/079/079017-4224open.pdf		summarized	notes/expanded/W4415800738.md	https://arxiv.org/pdf/2104.07644v1
 https://www.proceedings.com/content/079/079017-4239open.pdf		summarized	notes/expanded/W4415800710.md	
@@ -7717,7 +7852,7 @@ https://www.projectpro.io/	3	summarized	notes/web/sol/source-01e06b822d692c7c.md
 https://www.projectpro.io/article/-python-nlp-libraries/767	3	summarized	notes/web/sol/source-2c429325a9e36e3d.md	
 https://www.projectpro.io/article/10-nlp-techniques-every-data-scientist-should-know/415	3	summarized	notes/web/sol/source-1a929cf04d327ca3.md	
 https://www.projectpro.io/article/agentic-ai-developer/1180	3	summarized	notes/web/sol/source-1fd13c607b066803.md	
-https://www.projectpro.io/article/agentic-rag/1185	3	summarized	notes/web/sol/source-c2fda0d4e782895c.md	https://arxiv.org/pdf/2501.09136v4 | https://arxiv.org/pdf/2601.14123v1 | https://arxiv.org/pdf/2606.22728v1 | https://arxiv.org/pdf/2607.24663v1 | https://arxiv.org/pdf/2608.19235v1 | https://arxiv.org/pdf/2608.22228v2
+https://www.projectpro.io/article/agentic-rag/1185	3	summarized	notes/web/sol/source-c2fda0d4e782895c.md	https://arxiv.org/pdf/2501.09136v4 | https://arxiv.org/pdf/2601.14123v1 | https://arxiv.org/pdf/2604.23581v1 | https://arxiv.org/pdf/2606.22728v1 | https://arxiv.org/pdf/2607.24663v1 | https://arxiv.org/pdf/2608.19235v1 | https://arxiv.org/pdf/2608.22228v2
 https://www.projectpro.io/article/artificial-intelligence-project-ideas/461	3	summarized	notes/web/sol/source-55d7ad15392da7cf.md	
 https://www.projectpro.io/article/azure-devops-interview-questions/888	3	summarized	notes/web/sol/source-5b18e984fbb4401c.md	
 https://www.projectpro.io/article/bert-nlp-model-explained/558	3	summarized	notes/web/sol/source-a78b651d2471d9ae.md	
@@ -7918,6 +8053,8 @@ https://www.sqlite.org/	4	summarized	notes/web/sol/source-62671a25f564977d.md
 https://www.sqlite.org/copyright.html	4	summarized	notes/web/sol/source-75d0574743b504ca.md	
 https://www.sqlite.org/mostdeployed.html	5	summarized	notes/web/sol/source-98e7eaa7b1ba7c51.md	
 https://www.st-andrews.ac.uk/library		summarized	notes/web/sol/source-04ef9aee44908168.md	
+https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf		pending		https://link.springer.com/chapter/10.1007/11550617_5
+https://www.stacymarsella.org/publications/pdf/saso-neg-final.pdf		pending		https://link.springer.com/chapter/10.1007/11550617_5
 https://www.stamfordadvocate.com/news/world/article/South-Africa-Protesting-students-torch-6853287.php		summarized	notes/web/sol/source-37ad38ae497e3c76.md	
 https://www.star-history.com/	3	summarized	notes/web/sol/source-2426c78ce2d3a306.md	
 https://www.stat.si/Popis2002/en/rezultati/rezultati_red.asp?ter=SLO&st=7		summarized	notes/web/sol/source-b2c4ab94eefe6696.md	

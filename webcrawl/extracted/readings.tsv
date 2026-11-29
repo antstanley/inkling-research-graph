@@ -2734,6 +2734,19 @@ http://www.antipope.org/charlie/blog-static/2024/01	reviewed	notes/web/sol/sourc
 http://www.antipope.org/charlie/blog-static/2024/02	reviewed	notes/web/sol/source-b2777403764396f9.md	1795985948
 http://www.antipope.org/charlie/blog-static/2024/03	reviewed	notes/web/sol/source-0d073cbc987abc3b.md	1795985966
 http://www.antipope.org/charlie/blog-static/2024/04	reviewed	notes/web/sol/source-29cb933872ab5bda.md	1795985982
+http://www.antipope.org/charlie/blog-static/2024/05	reviewed	notes/web/sol/source-4b4ea6fc6223095d.md	1795990489
+http://www.antipope.org/charlie/blog-static/2024/06	reviewed	notes/web/sol/source-a2207111443d6b1e.md	1795990503
+http://www.antipope.org/charlie/blog-static/2024/07	reviewed	notes/web/sol/source-e50b5960b78fa9b9.md	1795990536
+http://www.antipope.org/charlie/blog-static/2024/08	reviewed	notes/web/sol/source-08fbce88109083a7.md	1795990567
+http://www.antipope.org/charlie/blog-static/2024/09	reviewed	notes/web/sol/source-b46c04bd30f2e8aa.md	1795990596
+http://www.antipope.org/charlie/blog-static/2024/10	reviewed	notes/web/sol/source-2f6c4bd118dfa4df.md	1795990617
+http://www.antipope.org/charlie/blog-static/2024/11	reviewed	notes/web/sol/source-c758512196895fae.md	1795990628
+http://www.antipope.org/charlie/blog-static/2024/12	reviewed	notes/web/sol/source-5b63d57413eab199.md	1795990650
+http://www.antipope.org/charlie/blog-static/2025/01	reviewed	notes/web/sol/source-d35354eaf5e19529.md	1795990664
+http://www.antipope.org/charlie/blog-static/2025/02	reviewed	notes/web/sol/source-3ba7497f6854056d.md	1795990676
+http://www.antipope.org/charlie/blog-static/2025/04	reviewed	notes/web/sol/source-f18cd9b9377378b4.md	1795990686
+http://www.antipope.org/charlie/blog-static/2025/05	reviewed	notes/web/sol/source-02b43f6e94c9afd2.md	1795990697
+http://www.antipope.org/charlie/blog-static/2025/06	reviewed	notes/web/sol/source-1630ee046cc78ba4.md	1795990715
 http://www.antipope.org/charlie/blog-static/administrative	reviewed	notes/web/sol/source-19b3f2c97adbbdd8.md	1795947254
 http://www.antipope.org/charlie/blog-static/archives.html	reviewed	notes/web/sol/source-4ed5a7bcef1a3a64.md	1795948528
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-de.html	reviewed	notes/web/sol/source-bda6bd637fe89173.md	1795947254
@@ -5141,6 +5154,7 @@ https://af.wikipedia.org/wiki/Wolof	reviewed	notes/web/sol/source-6c5611a9a5f4b0
 https://af.wikipedia.org/wiki/Woordverwerker	reviewed	notes/web/sol/source-fffda2c02afeb0ea.md	1795985954
 https://af.wikipedia.org/wiki/Xhosa	reviewed	notes/web/sol/source-7b376ff263561c38.md	1795985968
 https://af.wikipedia.org/wiki/Yslands	reviewed	notes/web/sol/source-645c642547d9da52.md	1795985983
+https://af.wikipedia.org/wiki/Zoeloe	reviewed	notes/web/sol/source-a46bc47d807b9494.md	1795990489
 https://afranaphproject.afranaphdatabase.com/images/stories/downloads/casefiles/YorubaGS.pdf	reviewed	notes/web/sol/source-f7ae4a5f3a7000fd.md	1795983187
 https://africa-facts.org/top-10-most-spoken-languages-in-africa	reviewed	notes/web/sol/source-4597c326bd5ee2ad.md	1795983193
 https://africa.businessinsider.com/local/lifestyle/niger-downgrades-french-as-it-distances-from-its-colonial-past-with-a-new-official/xl6ldbr	reviewed	notes/web/sol/source-f54d0163514f60e9.md	1795983205
@@ -5351,16 +5365,132 @@ https://aistudio.google.com/api-reference/files/register-files.md?api-version=v1
 https://aistudio.google.com/api-reference/generate-content.md	reviewed	notes/web/sol/source-18dca8ab3ed55e96.md	1795986010
 https://aistudio.google.com/api-reference/generate-content.md?api-version=v1	reviewed	notes/web/sol/source-00bdebc0c4611316.md	1795986036
 https://aistudio.google.com/api-reference/generate-content/create-token.md	reviewed	notes/web/sol/source-cb884096cbb5416d.md	1795986037
-https://aistudio.google.com/api-reference/generate-content/generate-content.md	reviewing chunks		1795986957
-https://aistudio.google.com/api-reference/generate-content/generate-content.md?api-version=v1	reviewing chunks		1795986957
-https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md	partial review	6/8 chunks verified	1795987342
+https://aistudio.google.com/api-reference/generate-content/generate-content.md	reviewed	notes/web/sol/source-4dfdbf21df297149.md	1795990486
+https://aistudio.google.com/api-reference/generate-content/generate-content.md?api-version=v1	reviewed	notes/web/sol/source-8ce3df33e5734d39.md	1795990472
+https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md	reviewed	notes/web/sol/source-076819587da17906.md	1795990451
 https://aistudio.google.com/api-reference/generate-content/stream-generate-content.md?api-version=v1	reviewed	notes/web/sol/source-b4d04ee1f93a1af0.md	1795987342
 https://aistudio.google.com/api-reference/interactions-api	insufficient source	Insufficient publisher prose	1795987331
 https://aistudio.google.com/api-reference/interactions-api.md	reviewed	notes/web/sol/source-616ce0ba457c0559.md	1795987367
 https://aistudio.google.com/api-reference/interactions-api.md?api-version=v1	reviewed	notes/web/sol/source-d20ce5b9348dc95f.md	1795987392
-https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md	partial review	3/11 chunks verified	1795987392
+https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md	reviewed	notes/web/sol/source-b8c490efe7e9f8c8.md	1795990488
+https://aistudio.google.com/api-reference/interactions-api/cancel-interaction-by-id.md?api-version=v1	reviewed	notes/web/sol/source-de5f0357071436ba.md	1795990504
+https://aistudio.google.com/api-reference/interactions-api/create-interaction.md	reviewed	notes/web/sol/source-d38a036f13028cb2.md	1795990537
+https://aistudio.google.com/api-reference/interactions-api/create-interaction.md?api-version=v1	reviewed	notes/web/sol/source-0fb59a65fdad811b.md	1795990550
+https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md	reviewed	notes/web/sol/source-9049b1539e78e668.md	1795990549
+https://aistudio.google.com/api-reference/interactions-api/delete-interaction.md?api-version=v1	reviewed	notes/web/sol/source-16ff3b4dceec138f.md	1795990548
+https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md	reviewed	notes/web/sol/source-dcd2df5818505848.md	1795990570
+https://aistudio.google.com/api-reference/interactions-api/get-interaction-by-id.md?api-version=v1	reviewed	notes/web/sol/source-b85f94fe10ad21de.md	1795990594
+https://aistudio.google.com/api-reference/live-music.md	reviewed	notes/web/sol/source-366174cf5b77f3f2.md	1795990586
+https://aistudio.google.com/api-reference/live-music/bidi-generate-music.md	reviewed	notes/web/sol/source-efacdb8675152e27.md	1795990582
+https://aistudio.google.com/api-reference/live.md	reviewed	notes/web/sol/source-33ba329834405290.md	1795990583
+https://aistudio.google.com/api-reference/live/bidi-generate-content.md	reviewed	notes/web/sol/source-d311981d2e98d532.md	1795990582
+https://aistudio.google.com/api-reference/models.md	reviewed	notes/web/sol/source-c0e554ca5dce674d.md	1795990584
+https://aistudio.google.com/api-reference/models.md?api-version=v1	reviewed	notes/web/sol/source-055a423143662c72.md	1795990585
+https://aistudio.google.com/api-reference/models/get-model.md	reviewed	notes/web/sol/source-29bfd8400da45acb.md	1795990585
+https://aistudio.google.com/api-reference/models/get-model.md?api-version=v1	reviewed	notes/web/sol/source-3e025a03b22b0922.md	1795990596
+https://aistudio.google.com/api-reference/models/list-models.md	reviewed	notes/web/sol/source-e57d6ec6de2023e5.md	1795990600
+https://aistudio.google.com/api-reference/models/list-models.md?api-version=v1	reviewed	notes/web/sol/source-91e74c0da934f02e.md	1795990596
+https://aistudio.google.com/api-reference/tokens.md	reviewed	notes/web/sol/source-35c5aa2ec02c77e2.md	1795990598
+https://aistudio.google.com/api-reference/tokens.md?api-version=v1	reviewed	notes/web/sol/source-67db7e17cbf11a65.md	1795990599
+https://aistudio.google.com/api-reference/tokens/count-tokens.md	reviewed	notes/web/sol/source-5ad2c21d6a792f57.md	1795990617
+https://aistudio.google.com/api-reference/tokens/count-tokens.md?api-version=v1	reviewed	notes/web/sol/source-957b37fc19b21121.md	1795990618
+https://aistudio.google.com/api-reference/triggers.md	reviewed	notes/web/sol/source-f11e00b172c414b2.md	1795990617
+https://aistudio.google.com/api-reference/triggers/create-trigger.md	reviewed	notes/web/sol/source-bcfceaf3ead8bd10.md	1795990627
+https://aistudio.google.com/api-reference/triggers/delete-trigger.md	reviewed	notes/web/sol/source-3d858b16e19c5c97.md	1795990627
+https://aistudio.google.com/api-reference/triggers/get-trigger.md	reviewed	notes/web/sol/source-4942c19e14aa67c7.md	1795990628
+https://aistudio.google.com/api-reference/triggers/list-trigger-executions.md	reviewed	notes/web/sol/source-e1dea9409c6198bc.md	1795990628
+https://aistudio.google.com/api-reference/triggers/list-triggers.md	reviewed	notes/web/sol/source-b661837a10825ecc.md	1795990628
+https://aistudio.google.com/api-reference/triggers/run-trigger.md	reviewed	notes/web/sol/source-1d1b62eb18a84f09.md	1795990628
+https://aistudio.google.com/api-reference/triggers/update-trigger.md	reviewed	notes/web/sol/source-50a2dcf32f0529ea.md	1795990640
+https://aistudio.google.com/api-reference/voices.md	reviewed	notes/web/sol/source-d221f34ac57d2b20.md	1795990639
+https://aistudio.google.com/api-reference/voices/create-voice.md	reviewed	notes/web/sol/source-07e20efb4ce56949.md	1795990650
+https://aistudio.google.com/api-reference/voices/delete-voice.md	reviewed	notes/web/sol/source-2d320c60c3d845bf.md	1795990663
+https://aistudio.google.com/api-reference/voices/get-voice.md	reviewed	notes/web/sol/source-3887d5758d0f60a3.md	1795990649
+https://aistudio.google.com/api-reference/voices/list-voices.md	reviewed	notes/web/sol/source-75da74e28f33ece8.md	1795990652
+https://aistudio.google.com/api-reference/webhooks.md	reviewed	notes/web/sol/source-47b1488f571142b7.md	1795990650
+https://aistudio.google.com/api-reference/webhooks/create-webhook.md	reviewed	notes/web/sol/source-60643edd3b6e16ac.md	1795990653
+https://aistudio.google.com/api-reference/webhooks/delete-webhook.md	reviewed	notes/web/sol/source-d5272498666fefd5.md	1795990649
+https://aistudio.google.com/api-reference/webhooks/get-webhook.md	reviewed	notes/web/sol/source-52044c36bac40c89.md	1795990649
+https://aistudio.google.com/api-reference/webhooks/list-webhooks.md	reviewed	notes/web/sol/source-fe3c99f36d0b2f53.md	1795990650
+https://aistudio.google.com/api-reference/webhooks/ping-webhook.md	reviewed	notes/web/sol/source-e25f7012d99d07ca.md	1795990650
+https://aistudio.google.com/api-reference/webhooks/rotate-signing-secret.md	reviewed	notes/web/sol/source-30097d2f6ec6d748.md	1795990649
+https://aistudio.google.com/api-reference/webhooks/update-webhook.md	reviewed	notes/web/sol/source-5b0c64fbdf5d427f.md	1795990663
+https://aistudio.google.com/docs.md	reviewed	notes/web/sol/source-f70af93a67a7fe94.md	1795990664
+https://aistudio.google.com/docs.md?generate-content=true	reviewed	notes/web/sol/source-8d244db1801a4372.md	1795990663
+https://aistudio.google.com/docs/agent-credentials.md	reviewed	notes/web/sol/source-e527e5d6f24ccb77.md	1795990664
+https://aistudio.google.com/docs/agent-environment.md	reviewed	notes/web/sol/source-d9baf5c7caf12196.md	1795990676
+https://aistudio.google.com/docs/agent-hooks.md	reviewed	notes/web/sol/source-2476dbd91fd4b63c.md	1795990675
+https://aistudio.google.com/docs/agents	insufficient source	Insufficient publisher prose	1795990665
+https://aistudio.google.com/docs/agents.md	reviewed	notes/web/sol/source-d8e9cb85bc929001.md	1795990675
+https://aistudio.google.com/docs/ai-studio-quickstart.md	reviewed	notes/web/sol/source-113f00efa7268d4f.md	1795990675
+https://aistudio.google.com/docs/aistudio-agents.md	reviewed	notes/web/sol/source-1317878f273d14d0.md	1795990675
+https://aistudio.google.com/docs/aistudio-android.md	reviewed	notes/web/sol/source-6d40cd8ca2568145.md	1795990685
+https://aistudio.google.com/docs/aistudio-build-mode.md	reviewed	notes/web/sol/source-8d554bcdc3b19074.md	1795990686
+https://aistudio.google.com/docs/aistudio-custom-domains.md	reviewed	notes/web/sol/source-aff7d9035d7b874e.md	1795990686
+https://aistudio.google.com/docs/aistudio-deploying.md	reviewed	notes/web/sol/source-9c79b56cabf88844.md	1795990685
+https://aistudio.google.com/docs/aistudio-fullstack.md	reviewed	notes/web/sol/source-9a5ebb5edf8394b0.md	1795990686
+https://aistudio.google.com/docs/antigravity-agent.md	reviewed	notes/web/sol/source-096395d95b91a76c.md	1795990687
+https://aistudio.google.com/docs/api-errors.md	reviewed	notes/web/sol/source-61f4cc6f5225d33c.md	1795990697
+https://aistudio.google.com/docs/api-errors.md?generate-content=true	reviewed	notes/web/sol/source-0ef832e26c7cf96b.md	1795990701
+https://aistudio.google.com/docs/api-key.md	reviewed	notes/web/sol/source-69297f643104597a.md	1795990703
+https://aistudio.google.com/docs/api-key.md?generate-content=true	reviewed	notes/web/sol/source-cd59109bfd9821a5.md	1795990701
+https://aistudio.google.com/docs/audio	insufficient source	Insufficient publisher prose	1795990688
+https://aistudio.google.com/docs/audio.md	reviewed	notes/web/sol/source-6f553aad92daf393.md	1795990702
+https://aistudio.google.com/docs/audio.md?generate-content=true	reviewed	notes/web/sol/source-b19af9020afac9cd.md	1795990703
+https://aistudio.google.com/docs/available-regions.md	reviewed	notes/web/sol/source-ef153b581090224f.md	1795990702
+https://aistudio.google.com/docs/background-execution.md	reviewed	notes/web/sol/source-66b62c4276b3c4e5.md	1795990702
+https://aistudio.google.com/docs/batch-api.md	reviewed	notes/web/sol/source-caad12ea259659c5.md	1795990716
+https://aistudio.google.com/docs/billing.md	reviewed	notes/web/sol/source-625dd0e6081af566.md	1795990716
+https://aistudio.google.com/docs/caching	insufficient source	Insufficient publisher prose	1795990706
+https://aistudio.google.com/docs/caching.md	reviewed	notes/web/sol/source-98ae8352d486fe45.md	1795990716
+https://aistudio.google.com/docs/caching.md?generate-content=true	reviewed	notes/web/sol/source-92d5c40af979376d.md	1795990716
 https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
+https://aistudio.google.com/docs/changelog.md	reviewed	notes/web/sol/source-1a380e8d09fdbca3.md	1795990728
+https://aistudio.google.com/docs/choosing-a-model	insufficient source	Insufficient publisher prose	1795990717
+https://aistudio.google.com/docs/choosing-a-model.md	reviewed	notes/web/sol/source-3b5d7c031ca5ebc2.md	1795990728
+https://aistudio.google.com/docs/cli	insufficient source	Insufficient publisher prose	1795990717
+https://aistudio.google.com/docs/cli.md	reviewed	notes/web/sol/source-1a452714d5d35251.md	1795990728
+https://aistudio.google.com/docs/code-execution.md	reviewed	notes/web/sol/source-9286689eabbb12d2.md	1795990728
+https://aistudio.google.com/docs/code-execution.md?generate-content=true	reviewed	notes/web/sol/source-9b90f83010c000c7.md	1795990727
+https://aistudio.google.com/docs/coding-agents	insufficient source	Insufficient publisher prose	1795990717
 https://aistudio.google.com/docs/coding-agents.md	reviewed	notes/web/sol/source-792aaac573e3cd96.md	1795965150
+https://aistudio.google.com/docs/computer-use.md	reviewed	notes/web/sol/source-9f8be82314a81e81.md	1795990740
+https://aistudio.google.com/docs/computer-use.md?generate-content=true	reviewed	notes/web/sol/source-0774342484fbb16e.md	1795990740
+https://aistudio.google.com/docs/crewai-example.md	reviewed	notes/web/sol/source-c6e49df205c4837e.md	1795990740
+https://aistudio.google.com/docs/custom-agents.md	reviewed	notes/web/sol/source-81488aa670cf7151.md	1795990750
+https://aistudio.google.com/docs/decisions-api.md	reviewed	notes/web/sol/source-8a1742ed7efb1551.md	1795990750
+https://aistudio.google.com/docs/deep-research.md	reviewed	notes/web/sol/source-7d40194071ee2108.md	1795990762
+https://aistudio.google.com/docs/deprecations.md	reviewed	notes/web/sol/source-426f0cdd7537904c.md	1795990762
+https://aistudio.google.com/docs/document-processing	insufficient source	Insufficient publisher prose	1795990741
+https://aistudio.google.com/docs/document-processing.md	reviewed	notes/web/sol/source-2b99eeadd94ed047.md	1795990774
+https://aistudio.google.com/docs/document-processing.md?generate-content=true	reviewed	notes/web/sol/source-bca31715cc141e5a.md	1795990780
+https://aistudio.google.com/docs/documentation-policy.md	reviewed	notes/web/sol/source-307842d690127bce.md	1795990772
+https://aistudio.google.com/docs/embeddings.md	reviewed	notes/web/sol/source-f2f11c051df41ed1.md	1795990774
+https://aistudio.google.com/docs/feedback-policies.md	reviewed	notes/web/sol/source-e247527519d8babf.md	1795990774
+https://aistudio.google.com/docs/file-input-methods.md	reviewed	notes/web/sol/source-c2bf93daaf5bea34.md	1795990791
+https://aistudio.google.com/docs/file-input-methods.md?generate-content=true	reviewed	notes/web/sol/source-8a19d15a0abb6b52.md	1795990792
+https://aistudio.google.com/docs/file-search.md	reviewed	notes/web/sol/source-e938df2af13f6744.md	1795990793
+https://aistudio.google.com/docs/file-search.md?generate-content=true	reviewed	notes/web/sol/source-45384183fae4323c.md	1795990793
+https://aistudio.google.com/docs/files	insufficient source	Insufficient publisher prose	1795990783
+https://aistudio.google.com/docs/files.md	reviewed	notes/web/sol/source-4bec7c1fa8bf7f9c.md	1795990803
+https://aistudio.google.com/docs/files.md?generate-content=true	reviewed	notes/web/sol/source-7eb73755d9f97645.md	1795990803
+https://aistudio.google.com/docs/flex-inference.md	reviewed	notes/web/sol/source-b95f7e7c23af3062.md	1795990804
+https://aistudio.google.com/docs/flex-inference.md?generate-content=true	reviewed	notes/web/sol/source-e39368e96ee5d9bf.md	1795990804
+https://aistudio.google.com/docs/function-calling.md	reviewed	notes/web/sol/source-624f1a3351fb8e86.md	1795990861
+https://aistudio.google.com/docs/function-calling.md?generate-content=true	reviewed	notes/web/sol/source-e40e6600151758bc.md	1795990823
+https://aistudio.google.com/docs/genie-prompting.md	reviewed	notes/web/sol/source-6309e6eac0232bf5.md	1795990816
+https://aistudio.google.com/docs/genie.md	reviewed	notes/web/sol/source-c153c5e660769512.md	1795990824
+https://aistudio.google.com/docs/get-started	insufficient source	Insufficient publisher prose	1795990864
+https://aistudio.google.com/docs/get-started.md	reviewed	notes/web/sol/source-6bd99adc5f727b2f.md	1795990873
+https://aistudio.google.com/docs/get-started.md?generate-content=true	reviewed	notes/web/sol/source-9e5061736bfe3382.md	1795990874
+https://aistudio.google.com/docs/google-ai-plans.md	reviewed	notes/web/sol/source-06f953c60ff78959.md	1795990872
+https://aistudio.google.com/docs/google-search.md	reviewed	notes/web/sol/source-83d64a49c8942cb1.md	1795990884
+https://aistudio.google.com/docs/google-search.md?generate-content=true	reviewed	notes/web/sol/source-9e19556213ab9315.md	1795990874
+https://aistudio.google.com/docs/image-generation.md	reviewed	notes/web/sol/source-65dd4403063933d1.md	1795990888
+https://aistudio.google.com/docs/image-generation.md?generate-content=true	reviewed	notes/web/sol/source-9b2b61ffc25e3c6c.md	1795990899
+https://aistudio.google.com/docs/image-understanding	insufficient source	Insufficient publisher prose	1795990889
+https://aistudio.google.com/docs/image-understanding.md	reviewed	notes/web/sol/source-3bd61f4520b0cf47.md	1795990899
+https://aistudio.google.com/docs/image-understanding.md?generate-content=true	reviewed	notes/web/sol/source-9030c38b6b39d10d.md	1795990899
 https://aistudio.google.com/docs/text-generation	reviewed	notes/web/sol/source-e061122aca746470.md	1795948269
 https://aistudio.google.com/llms.txt	reviewed	notes/web/sol/source-58a515a8bcea15ae.md	1795965151
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600

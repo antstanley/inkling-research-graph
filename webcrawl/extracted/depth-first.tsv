@@ -41,8 +41,8 @@ technical-13	38	https://docs.openclaw.ai/providers/openai/runtimes	4	https://doc
 technical-13	39	https://docs.openclaw.ai/concepts/agent-runtimes	4	https://docs.openclaw.ai/providers/openai/runtimes	implicit-agent-runtime	Runtime selection	notes/web/sol/source-f742d2171c70545d.md
 technical-13	40	https://docs.openclaw.ai/agent-runtime-architecture	5	https://docs.openclaw.ai/concepts/agent-runtimes	related	Agent runtime architecture	notes/web/sol/source-7149fafac1aedf20.md
 technical-13	41	https://docs.openclaw.ai/openclaw-agent-runtime	6	https://docs.openclaw.ai/agent-runtime-architecture	related	OpenClaw agent runtime workflow	notes/web/sol/source-e11193093e84d800.md
-technical-13	42	https://docs.openclaw.ai/help/testing	7	https://docs.openclaw.ai/openclaw-agent-runtime	related	Testing	notes/web/sol/source-d2a5ca92e05cc607.md
-technical-13	43	https://docs.openclaw.ai/help/testing/suites	8	https://docs.openclaw.ai/help/testing	Testing	Test suites and commands	notes/web/sol/source-a5a54f8e8efc1808.md
+technical-13	42	https://docs.openclaw.ai/help/testing	5	https://docs.openclaw.ai/openclaw-agent-runtime	related	Testing	notes/web/sol/source-d2a5ca92e05cc607.md
+technical-13	43	https://docs.openclaw.ai/help/testing/suites	6	https://docs.openclaw.ai/help/testing	Testing	Test suites and commands	notes/web/sol/source-a5a54f8e8efc1808.md
 technical-13	44	https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress	5	https://docs.openclaw.ai/help/testing/suites	network-isolated-local-e2e	secret egress proxy	notes/web/sol/source-bb76d16c68a5b2d1.md
 technical-13	45	https://docs.openclaw.ai/plugins/sdk-runtime	4	https://docs.openclaw.ai/gateway/secrets/secret-store-and-egress	job-scoped-setup-grants	SDK runtime contract	notes/web/sol/source-156ee1044a60f11b.md
 technical-13	46	https://docs.openclaw.ai/plugins/sdk-runtime/models	5	https://docs.openclaw.ai/plugins/sdk-runtime	Plugin runtime helpers	requester-admitted model catalog	notes/web/sol/source-f613395898178f7f.md
