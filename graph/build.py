@@ -148,6 +148,26 @@ index = ['---','okf_version: "0.2"','---','','# Inkling research graph','',
          'Start with the two seed documents to trace the engine, its cartridge experiments and their research references. The crawl is in progress.','',
          '![Links among summarized works in the seed and academic bibliographies](graph/overview.svg)','',
          'Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).','']
+manifest = ROOT/'crawl/checkpoint/manifest.json'
+web_coverage = ROOT/'webcrawl/extracted/coverage.json'
+if manifest.exists() and web_coverage.exists():
+    academic = json.loads(manifest.read_text())['summary']
+    web = json.loads(web_coverage.read_text())
+    scientific_full = 0
+    for path in (ROOT/'notes/expanded').glob('*.md'):
+        document = path.read_text()
+        if re.search(r'^reviewed_chunks: [1-9]',document,re.M) or re.search(r'^review_scope: "?Full arXiv',document,re.M):
+            scientific_full += 1
+    index.extend([
+        '## Reading and discovery', '',
+        f'This index links {len(notes):,} summary files. A source can have both a short note and a detailed review.', '',
+        '| Checkpoint | Recorded coverage |', '| --- | ---: |',
+        f'| Scientific notes reporting complete extracted-text or full-paper review | {scientific_full:,} |',
+        f'| Web notes reporting complete extracted-body review | {web["single_pass_full_extracted_prose"] + web["chunked_full_extracted_body"]:,} |',
+        f'| Academic metadata records fetched | {academic["fetched"]:,} |',
+        f'| Academic work IDs awaiting lookup | {academic["queued"]:,} |', '',
+        'A full extracted-text review covers the text available to the reader. Figures, layout and scanned pages may carry additional evidence. The academic and web checkpoints record discovery and reading separately. [Academic checkpoint](crawl/checkpoint/manifest.json) · [Web review coverage](webcrawl/extracted/coverage.json)', ''
+    ])
 for folder, heading in [('article','Research article'),('github','Repository documents'),('papers','Serving and cache reuse'), ('quantization','Cache quantization'), ('expanded','Further reading'), ('web','Web documents')]:
     if not any(path.startswith('notes/'+folder+'/') for path in notes): continue
     index += ['## '+heading,'']

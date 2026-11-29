@@ -10,6 +10,19 @@ Start with the two seed documents to trace the engine, its cartridge experiments
 
 Arrows connect sources to referenced works or documents they contain. The overview shows the seed documents, the companion repository and their immediate summarized references. The [offline explorer](graph/explorer.html) includes the wider graph. The [edge list](graph/citations.tsv) includes external targets and unresolved citations from the [paper bibliographies](notes/papers/frontier.md).
 
+## Reading and discovery
+
+This index links 540 summary files. A source can have both a short note and a detailed review.
+
+| Checkpoint | Recorded coverage |
+| --- | ---: |
+| Scientific notes reporting complete extracted-text or full-paper review | 51 |
+| Web notes reporting complete extracted-body review | 158 |
+| Academic metadata records fetched | 32,052 |
+| Academic work IDs awaiting lookup | 456,494 |
+
+A full extracted-text review covers the text available to the reader. Figures, layout and scanned pages may carry additional evidence. The academic and web checkpoints record discovery and reading separately. [Academic checkpoint](crawl/checkpoint/manifest.json) · [Web review coverage](webcrawl/extracted/coverage.json)
+
 ## Research article
 
 - [Pre-processed KV cartridges & sparse paging](notes/article/inkling-ikv.md)
@@ -140,6 +153,7 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [Generative Agents: Interactive Simulacra of Human Behavior](notes/expanded/W4387835442.md)
 - [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](notes/expanded/W4387995158.md)
 - [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](notes/expanded/W4388093177.md)
+- [S-LoRA: Serving Thousands of Concurrent LoRA Adapters](notes/expanded/W4388514131.md)
 - [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](notes/expanded/W4388584589.md)
 - [LLM Augmented Hierarchical Agents](notes/expanded/W4388585638.md)
 - [Instruction-Following Evaluation for Large Language Models](notes/expanded/W4388718089.md)
@@ -166,11 +180,13 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens](notes/expanded/W4392090070.md)
 - [GPTSwarm: Language Agents as Optimizable Graphs](notes/expanded/W4392270477.md)
 - [Retrieval is Accurate Generation](notes/expanded/W4392271287.md)
+- [Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](notes/expanded/W4392489911.md)
 - [Yi: Open Foundation Models by 01.AI](notes/expanded/W4392617597.md)
 - [GEAR: An Efficient KV Cache Compression Recipe for Near-Lossless Generative Inference of LLM](notes/expanded/W4392678657.md)
 - [Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context](notes/expanded/W4392679398.md)
 - [Optimizing LLM Queries in Relational Data Analytics Workloads](notes/expanded/W4392736881.md)
 - [LLM as a System Service on Mobile Devices](notes/expanded/W4392971568.md)
+- [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](notes/expanded/W4393853379.md)
 - [Superposition Prompting: Improving and Accelerating Retrieval-Augmented Generation](notes/expanded/W4394736693.md)
 - [RULER: What's the Real Context Size of Your Long-Context Language Models?](notes/expanded/W4394778349.md)
 - [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](notes/expanded/W4394866620.md)
@@ -184,7 +200,7 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [RepoQA: Evaluating Long Context Code Understanding](notes/expanded/W4399553998.md)
 - [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](notes/expanded/W4399794499.md)
 - [Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and More?](notes/expanded/W4399912398.md)
-- [MemServe: Flexible Mem Pool for Building Disaggregated LLM Serving with Caching](notes/expanded/W4400104234.md)
+- [MemServe: Context Caching for Disaggregated LLM Serving with Elastic Memory Pool](notes/expanded/W4400104234.md)
 - [InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management](notes/expanded/W4400222625.md)
 - [Teola: Towards End-to-End Optimization of LLM-based Applications](notes/expanded/W4400267284.md)
 - [Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting](notes/expanded/W4400611538.md)
@@ -193,6 +209,7 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity](notes/expanded/W4401042753.md)
 - [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](notes/expanded/W4401042914.md)
 - [CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving](notes/expanded/W4401176373.md)
+- [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](notes/expanded/W4401211704.md)
 - [The Llama 3 Herd of Models](notes/expanded/W4401306886.md)
 - [Qwen2 Technical Report](notes/expanded/W4401660192.md)
 - [AgentTuning: Enabling Generalized Agent Abilities for LLMs](notes/expanded/W4402670718.md)
@@ -231,6 +248,7 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](notes/expanded/W4407800405.md)
 - [Fast State Restoration in LLM Serving with HCache](notes/expanded/W4408844835.md)
 - [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](notes/expanded/W4408848702.md)
+- [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](notes/expanded/W4410823254.md)
 - [In-Context Learning with Long-Context Models: An In-Depth Exploration](notes/expanded/W4411119282.md)
 - [Demystifying LLM-Based Software Engineering Agents](notes/expanded/W4411449940.md)
 - [AgentFM: Role-Aware Failure Management for Distributed Databases with LLM-Driven Multi-Agents](notes/expanded/W4412703894.md)
@@ -241,6 +259,7 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [SURVEYFORGE : On the Outline Heuristics, Memory-Driven Generation, and Multi-dimensional Evaluation for Automated Survey Writing](notes/expanded/W4412945309.md)
 - [Attention Entropy is a Key Factor: An Analysis of Parallel Context Encoding with Full-attention-based Pre-trained Language Models](notes/expanded/W4412945494.md)
 - [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](notes/expanded/W4414281281.md)
+- [RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation](notes/expanded/W4414371540.md)
 - [SADA: Stability-guided Adaptive Diffusion Acceleration](notes/expanded/W4414427923.md)
 - [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](notes/expanded/W4414836780.md)
 - [Qwen3 Technical Report](notes/expanded/W4414939355.md)
@@ -267,11 +286,15 @@ Arrows connect sources to referenced works or documents they contain. The overvi
 - [Gemma 3 Technical Report](notes/expanded/W6947991961.md)
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](notes/expanded/W7084090962.md)
 - [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](notes/expanded/W7124316512.md)
+- [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](notes/expanded/W7126190474.md)
 - [LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents](notes/expanded/W7127353950.md)
+- [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](notes/expanded/W7133224090.md)
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](notes/expanded/W7133227460.md)
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](notes/expanded/W7133244816.md)
 - [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](notes/expanded/W7133359141.md)
+- [StructChart: On the Schema, Metric, and Augmentation for Visual Chart Understanding](notes/expanded/W7133362448.md)
 - [TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing](notes/expanded/W7150785606.md)
+- [AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents](notes/expanded/W7166831912.md)
 - [Sparse is Enough in Scaling Transformers](notes/expanded/W7212343481.md)
 
 ## Web documents
