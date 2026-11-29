@@ -59,25 +59,47 @@ http://www.antipope.org/charlie/old	reviewed	notes/web/sol/source-001f42d9db28f0
 http://www.antipope.org/charlie/old/blog-old	reviewed	notes/web/sol/source-f4e9c723fab4167b.md	1795947390
 http://www.antipope.org/charlie/old/index.html	reviewed	notes/web/sol/source-430032967fb19901.md	1795947390
 http://www.antipope.org/charlie/who_am_i/foo.cgi	reviewed	notes/web/sol/source-069d24c9ef57da3a.md	1795947402
-http://www.h2database.com/html/advanced.html	partial review	Finding lacks a valid consecutive source excerpt	1795947403
+http://www.h2database.com/html/advanced.html	partial review	Finding lacks a valid consecutive source excerpt	1795947514
 http://www.opengroup.org/onlinepubs/9629399/apdxa.htm	reviewed	notes/web/sol/source-702c3f74932e027c.md	1795947403
 http://www.sf-encyclopedia.com/entry/stross_charles	reviewed	notes/web/sol/source-a9d889d076ef4bc6.md	1795947404
+http://www.sfbc.com/	reviewed	notes/web/sol/source-db8563b55e7251ee.md	1795947486
 https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
 https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
 https://aistudio.google.com/docs/text-generation	invalid response	Finding lacks a valid consecutive source excerpt	1795944701
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
-https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	queued		0
+https://app.codacy.com/gh/nlohmann/json/dashboard	insufficient source	Insufficient publisher prose	1795947474
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	reviewed	notes/web/sol/source-fa86f94192a96f7a.md	1795947487
+https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	reviewed	notes/web/sol/source-68acdd596888f7c7.md	1795947487
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	reviewed	notes/web/sol/source-246825721aa69fdf.md	1795944701
 https://archlinux.org/	reviewed	notes/web/sol/source-4f1c7487b30817cc.md	1795944701
+https://arcraiders.com/	reviewed	notes/web/sol/source-8e0837a65e4bbace.md	1795947487
+https://astyle.sourceforge.net/	reviewed	notes/web/sol/source-a83698f28b5fe5e8.md	1795947487
+https://az.wikipedia.org/wiki/Global_unikal_identifikator	reviewed	notes/web/sol/source-a53e2a64da3a3831.md	1795947487
 https://bard.google.com/	insufficient source	Insufficient publisher prose	1795944688
+https://bjoern.hoehrmann.de/	reviewed	notes/web/sol/source-5c0ee980757c6d1f.md	1795947501
+https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	reviewed	notes/web/sol/source-179b7685a6d3a69e.md	1795947501
+https://books.apple.com/us/book/isbn9781922240040	reviewed	notes/web/sol/source-7759f28b984822e8.md	1795947501
+https://books.apple.com/us/book/isbn9781922240187	reviewed	notes/web/sol/source-bfa7f66f894e043a.md	1795947502
+https://br.wikipedia.org/wiki/Listenn_glok_kodo%C3%B9_ISO_639-1	reviewed	notes/web/sol/source-52f96e835f255e45.md	1795947502
+https://bsky.app/profile/isolyth.dev	insufficient source	Insufficient publisher prose	1795947488
+https://bsonspec.org/	reviewed	notes/web/sol/source-6c903d3faa74069c.md	1795947514
 https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu	reviewed	notes/web/sol/source-b207746552965c02.md	1795944702
+https://ca.wikipedia.org/wiki/Identificador_%C3%BAnic_universal	reviewed	notes/web/sol/source-e9a947a7cb82089b.md	1795947502
+https://ca.wikipedia.org/wiki/Llista_de_codis_d%27idioma_ISO_639	reviewed	notes/web/sol/source-e1d4d09a551c8aca.md	1795947514
+https://cbor.io/	reviewed	notes/web/sol/source-b2ff9c97faf02493.md	1795947515
 https://ccache.dev/	reviewed	notes/web/sol/source-e060bd6297dbf623.md	1795944702
 https://chat.openai.com/	insufficient source	Insufficient publisher prose	1795944749
 https://chat.openai.com/gpts	insufficient source	Insufficient publisher prose	1795944749
+https://ci.appveyor.com/project/nlohmann/json	insufficient source	Insufficient publisher prose	1795947503
+https://clang.llvm.org/	reviewed	notes/web/sol/source-a0bc46964834db5b.md	1795947515
+https://clang.llvm.org/docs/index.html	reviewed	notes/web/sol/source-2987fddbabc0de89.md	1795947515
+https://clang.llvm.org/extra/clang-tidy	partial review	Finding lacks a valid consecutive source excerpt	1795947515
 https://clawhub.ai/	reviewed	notes/web/sol/source-84ef71d44783e259.md	1795944765
+https://cmake.org/	reviewed	notes/web/sol/source-69f39c3383e9cb8d.md	1795947515
 https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html	reviewed	notes/web/sol/source-61ef74fabb882d75.md	1795944765
 https://cmake.org/cmake/help/latest/module/FindBLAS.html	reviewed	notes/web/sol/source-9a02317895b5e236.md	1795944766
+https://cmake.org/cmake/help/v3.14/module/FetchContent.html	partial review	1/2 chunks verified	1795947516
 https://cmake.org/download	reviewed	notes/web/sol/source-c0d2dff415e40d05.md	1795944766
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	reviewed	notes/web/sol/source-f27007270a392d14.md	1795944766
 https://containertoolbx.org/	reviewed	notes/web/sol/source-2809e24613306698.md	1795944766

@@ -56,8 +56,12 @@ https://aisera.com/blog/large-language-models-in-financial-services-banking	3	pe
 https://aistudio.google.com/docs/caching?generate-content=true	3	summarized	notes/web/sol/source-76221bdc913c57b4.md	
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	2	redirects to reference index		notes/papers/cacheblend.md
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	2	pending		notes/papers/cacheblend.md
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	3	summarized	notes/web/sol/source-fa86f94192a96f7a.md	
+https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	3	summarized	notes/web/sol/source-68acdd596888f7c7.md	
 https://archive.org/details/networkcomputing0000zahn/mode/1up		summarized	notes/web/sol/source-246825721aa69fdf.md	
 https://archlinux.org/	3	summarized	notes/web/sol/source-4f1c7487b30817cc.md	
+https://arcraiders.com/	3	summarized	notes/web/sol/source-8e0837a65e4bbace.md	
+https://astyle.sourceforge.net/	3	summarized	notes/web/sol/source-a83698f28b5fe5e8.md	
 https://aws.amazon.com/bedrock	3	summarized	notes/web/bedrock.md	notes/papers/pagedattention.md
 https://aws.amazon.com/bedrock/pricing	3	summarized	notes/web/bedrock-pricing.md	notes/papers/cachegen.md
 https://aws.amazon.com/codewhisperer	3	summarized	notes/web/aws-codewhisperer.md	notes/papers/sarathi-serve.md
@@ -65,19 +69,32 @@ https://aws.amazon.com/ec2/instance-types/p4	3	summarized	notes/web/aws-ec2-p4.m
 https://aws.amazon.com/ec2/pricing	3	summarized	notes/web/aws-ec2-pricing.md	notes/papers/cachedattention.md
 https://aws.amazon.com/q/developer	4	pending		https://aws.amazon.com/codewhisperer
 https://aws.amazon.com/s3/pricing	3	summarized	notes/web/aws-s3-pricing.md	notes/papers/cachegen.md
+https://az.wikipedia.org/wiki/Global_unikal_identifikator	3	summarized	notes/web/sol/source-a53e2a64da3a3831.md	
 https://bard.google.com/	3	redirect target has no readable public content		notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
+https://bjoern.hoehrmann.de/	3	summarized	notes/web/sol/source-5c0ee980757c6d1f.md	
 https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	4	pending		https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	3	summarized	notes/web/gemini-fifteen.md	notes/papers/mooncake.md
+https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	3	summarized	notes/web/sol/source-179b7685a6d3a69e.md	
+https://books.apple.com/us/book/diaspora-multimedia-edition/id673540743		summarized	notes/web/sol/source-bfa7f66f894e043a.md	
+https://books.apple.com/us/book/diaspora/id673500234	4	summarized	notes/web/sol/source-7759f28b984822e8.md	
+https://br.wikipedia.org/wiki/Listenn_glok_kodo%C3%B9_ISO_639-1	3	summarized	notes/web/sol/source-52f96e835f255e45.md	
+https://bsonspec.org/	3	summarized	notes/web/sol/source-6c903d3faa74069c.md	
 https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu	3	summarized	notes/web/sol/source-b207746552965c02.md	
+https://ca.wikipedia.org/wiki/Identificador_%C3%BAnic_universal	3	summarized	notes/web/sol/source-e9a947a7cb82089b.md	
+https://ca.wikipedia.org/wiki/Llista_de_codis_d%27idioma_ISO_639	3	summarized	notes/web/sol/source-e1d4d09a551c8aca.md	
+https://cbor.io/	3	summarized	notes/web/sol/source-b2ff9c97faf02493.md	
 https://ccache.dev/	3	summarized	notes/web/sol/source-e060bd6297dbf623.md	
 https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://character.ai/	3	summarized	notes/web/character-ai.md	notes/papers/sarathi-serve.md
 https://chat.openai.com/gpts	3	redirect target has no readable public content		notes/papers/cachegen.md
 https://chatgpt.com/gpts	4	pending		https://chat.openai.com/gpts
+https://clang.llvm.org/	3	summarized	notes/web/sol/source-a0bc46964834db5b.md	
+https://clang.llvm.org/docs/index.html	3	summarized	notes/web/sol/source-2987fddbabc0de89.md	
 https://claude.ai/	3	summarized	notes/web/anthropic-claude.md	notes/papers/sarathi-serve.md
 https://claude.com/blog/research	3	summarized	notes/web/anthropic-research.md	notes/papers/tokencake.md
 https://claude.com/resources/articles/research	4	pending		https://claude.com/blog/research
 https://clawhub.ai/	3	summarized	notes/web/sol/source-84ef71d44783e259.md	
+https://cmake.org/	3	summarized	notes/web/sol/source-69f39c3383e9cb8d.md	
 https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html	3	summarized	notes/web/sol/source-61ef74fabb882d75.md	
 https://cmake.org/cmake/help/latest/module/FindBLAS.html	3	summarized	notes/web/sol/source-9a02317895b5e236.md	
 https://cmake.org/download	3	summarized	notes/web/sol/source-c0d2dff415e40d05.md	
@@ -456,6 +473,7 @@ https://www.projectpro.io/article/large-language-model-use-cases-and-application
 https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	3	pending		notes/papers/cachegen.md
 https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	3	pending		notes/papers/pagedattention.md
 https://www.runpod.io/	2	summarized	notes/web/sol/source-b5a578b0056a0146.md	notes/papers/cacheblend.md
+https://www.sfbc.com/		summarized	notes/web/sol/source-db8563b55e7251ee.md	
 https://www.techopedia.com/12-practical-large-language-model-llm-applications	2	pending		notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	3	pending		notes/papers/sarathi-serve.md
 https://www.together.ai/pricing	3	pending		notes/papers/cachegen.md
