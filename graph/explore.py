@@ -88,7 +88,7 @@ source_corrections = list(citation_rows(correction_file)) if correction_file.is_
 unresolved_editions = {
     row['target'].lower().rstrip('/') for row in citation_rows(verified)
     if row['target'].startswith('https://arxiv.org/abs/')
-    and row['relation'].endswith('exact revision unresolved')
+    and row['relation'].endswith('revision unresolved')
 } if verified.is_file() else set()
 unresolved_editions.update(
     row['verified_target'] for row in source_corrections
