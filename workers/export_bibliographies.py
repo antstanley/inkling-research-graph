@@ -29,6 +29,7 @@ PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additiona
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
 PDF_DOTTED_NUMBER = re.compile(r"(?<!\S)([1-9]\d{0,3})\.\s+(?=[A-Z][\w'’ -]{1,60},\s*[A-Z]\.)")
 PDF_LINK = re.compile(r"https?://[^\s<>()]+")
+PDF_LINK_LIGATURES = str.maketrans({"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st"})
 PDF_LINK_SEQUENCE = re.compile(r"\s*1\.\s+https?://\S+\s+2\.\s+https?://\S+\s+3\.\s+https?://")
 PDF_LINE_DOTTED_NUMBER = re.compile(r"^([1-9]\d{0,3})\.[ \t]+(?=[A-Z]|https?://)", re.M)
 PDF_DOTTED_END = re.compile(r"^(?:Supplement\.|Acknowledg(?:e)?ments[.:]|Publisher['’]s Note)(?:\s|$)", re.I)
@@ -155,7 +156,7 @@ def extract_pdf(source, layout=False):
             entry = " ".join(entry_source[item.end():end].split())
             standalone_link = dotted and PDF_LINK.fullmatch(entry)
             if len(entry) > 30 or standalone_link:
-                target = entry.rstrip(".:") if standalone_link else identifier(entry)
+                target = entry.translate(PDF_LINK_LIGATURES).rstrip(".:") if standalone_link else identifier(entry)
                 if target:
                     assigned.add(target)
                 label = f"{item[1]}." if dotted else f"[{item[1]}]"
