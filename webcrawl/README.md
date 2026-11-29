@@ -28,3 +28,7 @@ Stage a reading batch with `python3 webcrawl/read.py --db /tmp/inkling-web.sqlit
 The worker submits source text as untrusted input, disables shell and web search, and rejects completed responses that contain tool activity or lack matching source excerpts. Successful reviews produce OKF notes in `notes/web/sol`. Source passages and verification excerpts stay in local job files. The resulting note records its source fingerprint and whether the reader received all extracted prose or selected passages.
 
 The Codex tool-loop function in `run-read-batch.js` orchestrates the same stage, execute and collect steps for repeated batches.
+
+Restore a published checkpoint into a new database with `python3 webcrawl/extract.py --db /tmp/inkling-web.sqlite restore webcrawl/extracted`. Raw bodies are kept locally. Use `--refetch-unreviewed` after restoring on a machine without the original cache if the reader needs primary prose for previously retrieved documents. Parsed links, redirect chains and prior review outcomes survive a restore.
+
+Use `refresh-traversal` after updating the source queue or link classification. It recomputes reachable depths and keeps body cross-references and navigation in the snapshot as `kind=navigation` without fetching them. Wikipedia article cross-links and community, sponsorship and platform navigation are examples. Citations to nonacademic documents have `kind=web` and academic referrals have `kind=academic`.

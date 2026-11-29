@@ -29,19 +29,62 @@ https://claude.ai/	3	summarized	notes/web/anthropic-claude.md	notes/papers/sarat
 https://claude.ai/login	4	pending		https://claude.ai/
 https://claude.com/blog/research	3	summarized	notes/web/anthropic-research.md	notes/papers/tokencake.md
 https://claude.com/resources/articles/research	4	pending		https://claude.com/blog/research
+https://clawhub.ai/	3	summarized	notes/web/sol/source-84ef71d44783e259.md	
+https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html	3	summarized	notes/web/sol/source-61ef74fabb882d75.md	
+https://cmake.org/cmake/help/latest/module/FindBLAS.html	3	summarized	notes/web/sol/source-9a02317895b5e236.md	
+https://cmake.org/download	3	summarized	notes/web/sol/source-c0d2dff415e40d05.md	
+https://code.claude.com/docs/en/skills		summarized	notes/web/sol/source-542f21c1085b8849.md	
 https://cohere.com/research/papers/command-a-technical-report.pdf	4	pending		https://docs.cohere.com/v1/docs/command-a
-https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	3	pending		notes/papers/cachegen.md
+https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	3	summarized	notes/web/sol/source-f27007270a392d14.md	notes/papers/cachegen.md
+https://containertoolbx.org/	3	summarized	notes/web/sol/source-2809e24613306698.md	
 https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	3	pending		notes/papers/sarathi-serve.md
-https://datasciencedojo.com/blog/llm-for-lawyers	3	pending		notes/papers/cachegen.md
-https://datasciencedojo.com/blog/rag-application-with-llamaindex		summarized	notes/web/sol/source-1ae56d8b58cd5d79.md	
+https://crfm.stanford.edu/2023/03/13/alpaca.html	3	summarized	notes/web/sol/source-d5b0a6f60e225bc9.md	
+https://curl.se/	3	summarized	notes/web/sol/source-e0820a6e4fb395da.md	
+https://datasciencedojo.com/agentic-ai-bootcamp	3	summarized	notes/web/sol/source-05133b9fd795725d.md	
+https://datasciencedojo.com/blog/a-guide-to-llm-evaluation	3	summarized	notes/web/sol/source-76a2192fecd3f4ad.md	
+https://datasciencedojo.com/blog/ai-hallucinations	3	summarized	notes/web/sol/source-9026b5daf148c478.md	
+https://datasciencedojo.com/blog/best-large-language-models	3	summarized	notes/web/sol/source-c3308282d6c9eb98.md	
+https://datasciencedojo.com/blog/claude-fable-5-1-performance-and-safety	3	summarized	notes/web/sol/source-1433ed20f6fe1493.md	
+https://datasciencedojo.com/blog/datasets-data-science-skills	3	summarized	notes/web/sol/source-70e82b1628a73a6e.md	
+https://datasciencedojo.com/blog/guide-to-retrieval-augmented-generation	3	summarized	notes/web/sol/source-ad882fb8bb4f2612.md	
+https://datasciencedojo.com/blog/large-language-models-modern-data-engineering	3	summarized	notes/web/sol/source-5a0437c0eaaf38b5.md	
+https://datasciencedojo.com/blog/llama-2-fine-tuning	3	summarized	notes/web/sol/source-7c6889124af3cb8b.md	
+https://datasciencedojo.com/blog/llm	3	summarized	notes/web/sol/source-7a512f572a098530.md	
+https://datasciencedojo.com/blog/llm-for-lawyers	3	summarized	notes/web/sol/source-be811cfb17ce0101.md	notes/papers/cachegen.md
+https://datasciencedojo.com/blog/model-gateway-ai-agents	3	summarized	notes/web/sol/source-76e6ced57782075d.md	
+https://datasciencedojo.com/blog/nlp-techniques-and-tasks	3	summarized	notes/web/sol/source-3066b835a4a9aad9.md	
+https://datasciencedojo.com/blog/openai-and-mobile-app-development	3	summarized	notes/web/sol/source-b175b146da459536.md	
+https://datasciencedojo.com/blog/orchestration-frameworks	3	summarized	notes/web/sol/source-4a06a2e1e545b75c.md	
+https://datasciencedojo.com/blog/rag	3	summarized	notes/web/sol/source-ed12b69aa28152ea.md	
+https://datasciencedojo.com/blog/rag-application-with-llamaindex	4	summarized	notes/web/sol/source-1ae56d8b58cd5d79.md	
 https://datasciencedojo.com/blog/rag-with-llamaindex	2	pending		notes/papers/cacheblend.md
+https://datasciencedojo.com/llm-bootcamp	3	summarized	notes/web/sol/source-a0233efd1a08b7b3.md	
+https://datatracker.ietf.org/doc/html/draft-leach-uuids-guids-01	3	summarized	notes/web/sol/source-7b8e70e60caaeb35.md	
+https://dawn.googlesource.com/dawn	3	summarized	notes/web/sol/source-5b169a3884b3a1da.md	
+https://dawn.googlesource.com/dawn/+/refs/heads/main/docs/quickstart-cmake.md	3	summarized	notes/web/sol/source-da106dd2eaae0bdc.md	
+https://dawn.googlesource.com/dawn/+/refs/heads/main/src/emdawnwebgpu	3	summarized	notes/web/sol/source-446c8119a005bd23.md	
 https://dev.meta.ai/llama/models/llama-4	3	summarized	notes/web/llama-4.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md
+https://dev.mysql.com/doc/refman/9.7/en/miscellaneous-functions.html		summarized	notes/web/sol/source-1adacd3e828d1c19.md	
+https://developer.android.com/ndk/guides/stable_apis	3	summarized	notes/web/sol/source-30ee82246a210bef.md	
+https://developer.nvidia.com/cuda/gpus		summarized	notes/web/sol/source-a6f673b3c44ce8cb.md	
+https://developer.nvidia.com/cuda/toolkit		summarized	notes/web/sol/source-ff768ad9d0a5d958.md	
 https://developer.nvidia.com/nccl	3	summarized	notes/web/nccl.md	notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
 https://developer.nvidia.com/nvidia-triton-inference-server	3	summarized	notes/web/triton.md	notes/papers/pagedattention.md
 https://developers.google.com/custom-search/v1/introduction?hl=ko	3	summarized	notes/web/google-custom-search.md	notes/papers/lragent.md
+https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count	3	summarized	notes/web/sol/source-bcafc4b5bcea1b0b.md	
 https://docs.cohere.com/v1/docs/command-a	3	summarized	notes/web/command-a.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md
 https://docs.cohere.com/v1/docs/tool-use	4	pending		https://docs.cohere.com/v1/docs/command-a
 https://docs.endpoints.anyscale.com/pricing	3	source unavailable		notes/papers/cachegen.md
+https://docs.langchain.com/	3	summarized	notes/web/sol/source-2ce72577cffa015a.md	
+https://docs.langchain.com/langsmith/agent-server	3	summarized	notes/web/sol/source-3237467a980657f5.md	
+https://docs.langchain.com/langsmith/engine	3	summarized	notes/web/sol/source-ae2a753794c1f761.md	
+https://docs.langchain.com/langsmith/observability	3	summarized	notes/web/sol/source-dc33f6d564123a07.md	
+https://docs.langchain.com/langsmith/python/managed-deep-agents-overview	3	summarized	notes/web/sol/source-4f5d10bc520b97bc.md	
+https://docs.langchain.com/langsmith/trace-with-langchain	3	summarized	notes/web/sol/source-b1345a2b3d46f6b8.md	
+https://docs.langchain.com/oss/python/deepagents/overview	3	summarized	notes/web/sol/source-6f3fda49171ef15f.md	
+https://docs.langchain.com/oss/python/integrations/providers/overview	3	summarized	notes/web/sol/source-504901d1b0e7153e.md	
+https://docs.langchain.com/oss/python/langchain/agents	3	summarized	notes/web/sol/source-f11ebc5c64e4c893.md	
+https://docs.langchain.com/oss/python/langchain/install	3	summarized	notes/web/sol/source-31f57808c635aea0.md	
 https://docs.langchain.com/oss/python/langchain/overview		summarized	notes/web/sol/source-872e37cc4ce02887.md	
 https://docs.lmcache.ai/	4	summarized	notes/web/lmcache-docs.md	https://github.com/LMCache/LMCache
 https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	3	summarized	notes/web/nvidia-matmul.md	notes/papers/sarathi-serve.md
@@ -251,6 +294,7 @@ https://www.mturk.com/	3	pending		notes/papers/cachegen.md
 https://www.nature.com/articles/s41586-025-09422-z.pdf		summarized	notes/expanded/W4414281281.md	
 https://www.nvidia.com/en-us/data-center/dgx-platform	3	pending		notes/papers/sarathi-serve.md
 https://www.perplexity.ai/	3	pending		notes/papers/cachegen.md | notes/papers/sarathi-serve.md
+https://www.proceedings.com/content/085/085713-2914open.pdf		summarized	notes/expanded/W4415330307.md	
 https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	2	summarized	notes/web/sol/source-209ae3204219e5f8.md	notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	3	pending		notes/papers/cachegen.md
 https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	3	pending		notes/papers/pagedattention.md

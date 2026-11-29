@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from collections import defaultdict, deque
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -16,6 +17,12 @@ from update import QUEUE, canonical_url
 
 MAX_DEPTH = 32
 MAX_ATTEMPTS = 4
+SNAPSHOT_TABLES = (
+    ("documents", "depth, url"),
+    ("links", "source, target, locator"),
+    ("redirects", "document, source, target"),
+    ("readings", "url"),
+)
 DOCUMENT_EXTENSIONS = {".html", ".htm", ".md", ".txt", ".pdf", ".rst", ".mdx", ".json"}
 IGNORED_REGIONS = {"nav", "footer", "aside", "header", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
@@ -61,6 +68,9 @@ def enqueue(db, url, depth):
         ON CONFLICT (url) DO UPDATE SET depth = excluded.depth
         WHERE excluded.depth < documents.depth
     """, (url, depth))
+    db.execute("""
+        UPDATE documents SET status='pending' WHERE url=? AND status='outside citation traversal'
+    """, (url,))
 
 
 class BodyParser(HTMLParser):
@@ -160,6 +170,21 @@ def usable_target(base, raw_url, anchor):
     return target, parts.fragment, is_academic
 
 
+def navigation_link(source, target, anchor, locator):
+    section = locator.replace("_", " ")
+    if NON_REFERENCE_SECTION.fullmatch(section) or NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")):
+        return True
+    source_host = urlsplit(source).hostname or ""
+    target_parts = urlsplit(target)
+    if source_host.endswith(".wikipedia.org"):
+        if target_parts.hostname and target_parts.hostname.endswith(".wikipedia.org"):
+            return True
+        return not bool(re.search(r"references|notes|sources|further reading|bibliography|external links", section, re.I))
+    if target_parts.hostname and target_parts.hostname.endswith(".wikipedia.org"):
+        return bool(re.match(r"^/wiki/(?:Category|File|Special|Template|Portal|Help|Wikipedia|User|Talk):", target_parts.path))
+    return False
+
+
 def propagate_depth(db, url, depth):
     frontier = [(url, depth)]
     while frontier:
@@ -168,8 +193,9 @@ def propagate_depth(db, url, depth):
             continue
         for row in db.execute("SELECT DISTINCT target FROM links WHERE source = ? AND kind = 'web'", (source,)):
             target = row["target"]
-            known = db.execute("SELECT depth FROM documents WHERE url = ?", (target,)).fetchone()
-            if known is None or known["depth"] > source_depth + 1:
+            known = db.execute("SELECT depth, status FROM documents WHERE url = ?", (target,)).fetchone()
+            if (known is None or known["depth"] > source_depth + 1
+                    or known["status"] == "outside citation traversal"):
                 enqueue(db, target, source_depth + 1)
                 frontier.append((target, source_depth + 1))
 
@@ -194,7 +220,7 @@ def ingest(db, url, body_path, metadata):
         """, (status, attempts, time.time() + min(3600, 60 * 2 ** attempts), effective, error, url))
         return
     data = body_path.read_bytes()
-    text = data.decode("utf-8", errors="replace")
+    text = data.decode("utf-8", errors="replace").replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
         regions = {"article"} if host == "github.com" else CONTENT_REGIONS
@@ -224,13 +250,93 @@ def ingest(db, url, body_path, metadata):
       fingerprint=?, error=NULL WHERE url=?
     """, (status, effective, mime, title, sha256(data).hexdigest(), url))
     for href, anchor, locator in links:
-        if NON_REFERENCE_SECTION.fullmatch(locator.replace("_", " ")) or NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")):
-            continue
         target, fragment, is_academic = usable_target(effective, href, anchor)
         if target and target != url and target != canonical_url(effective):
+            kind = "academic" if is_academic else "web"
+            if navigation_link(effective, target, anchor, locator):
+                kind = "navigation"
             db.execute("INSERT OR IGNORE INTO links VALUES (?, ?, ?, ?, ?, ?)",
-                       (url, target, fragment, anchor, locator, "academic" if is_academic else "web"))
+                       (url, target, fragment, anchor, locator, kind))
     propagate_depth(db, url, record["depth"])
+
+
+def refresh_traversal(db):
+    db.execute("BEGIN IMMEDIATE")
+    adjacency = defaultdict(set)
+    links = db.execute("SELECT rowid, * FROM links").fetchall()
+    for row in links:
+        anchor = row["anchor"].replace("\x00", "")
+        locator = row["locator"].replace("\x00", "")
+        if row["kind"] == "navigation" or navigation_link(row["source"], row["target"], anchor, locator):
+            db.execute("UPDATE OR IGNORE links SET kind='navigation', anchor=?, locator=? WHERE rowid=?",
+                       (anchor, locator, row["rowid"]))
+        else:
+            db.execute("UPDATE OR IGNORE links SET anchor=?, locator=? WHERE rowid=?",
+                       (anchor, locator, row["rowid"]))
+            if row["kind"] == "web":
+                adjacency[row["source"]].add(row["target"])
+    db.execute("DELETE FROM links WHERE instr(anchor, char(0)) OR instr(locator, char(0))")
+    depths = {}
+    with QUEUE.open(newline="") as source:
+        for row in csv.DictReader(source, delimiter="\t"):
+            if row["depth"] and int(row["depth"]) <= MAX_DEPTH:
+                depths[row["url"]] = int(row["depth"])
+    frontier = deque(depths)
+    while frontier:
+        source = frontier.popleft()
+        depth = depths[source] + 1
+        if depth > MAX_DEPTH:
+            continue
+        for target in adjacency[source]:
+            if depth < depths.get(target, MAX_DEPTH + 1):
+                depths[target] = depth
+                frontier.append(target)
+    for row in db.execute("SELECT url, status FROM documents").fetchall():
+        url = row["url"]
+        if url in depths:
+            status = "pending" if row["status"] == "outside citation traversal" else row["status"]
+            db.execute("UPDATE documents SET depth=?, status=? WHERE url=?", (depths[url], status, url))
+        elif row["status"] in {"pending", "retry"}:
+            db.execute("UPDATE documents SET status='outside citation traversal' WHERE url=?", (url,))
+    for url, depth in depths.items():
+        enqueue(db, url, depth)
+
+
+def write_snapshot(db, directory):
+    db.execute("BEGIN")
+    directory.mkdir(parents=True, exist_ok=True)
+    for table, order in SNAPSHOT_TABLES:
+        rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
+        with (directory / f"{table}.tsv").open("w", newline="") as output:
+            writer = csv.writer(output, delimiter="\t", lineterminator="\n")
+            writer.writerow([column[0] for column in rows.description])
+            writer.writerows(rows)
+
+
+def restore_snapshot(db, directory, refetch_unreviewed):
+    db.execute("BEGIN IMMEDIATE")
+    if any(db.execute(f"SELECT 1 FROM {table} LIMIT 1").fetchone() for table, _ in SNAPSHOT_TABLES):
+        raise ValueError("Restore requires a new or empty database")
+    for table, _ in SNAPSHOT_TABLES:
+        columns = db.execute(f"PRAGMA table_info({table})").fetchall()
+        with (directory / f"{table}.tsv").open(newline="") as source:
+            rows = csv.reader(source, delimiter="\t")
+            if next(rows, None) != [column["name"] for column in columns]:
+                raise ValueError(f"Snapshot column mismatch in {table}")
+            placeholders = ", ".join("?" for _ in columns)
+            db.executemany(f"INSERT INTO {table} VALUES ({placeholders})", rows)
+    db.execute("UPDATE readings SET state='queued', updated_at=0 WHERE state='staged'")
+    if refetch_unreviewed:
+        with QUEUE.open(newline="") as queue:
+            already_read = [(row["url"],) for row in csv.DictReader(queue, delimiter="\t")
+                            if row["status"] == "summarized"]
+        db.execute("CREATE TEMP TABLE existing_summaries (url TEXT PRIMARY KEY)")
+        db.executemany("INSERT OR IGNORE INTO existing_summaries VALUES (?)", already_read)
+        db.execute("""
+            UPDATE documents SET status='pending', attempts=0, retry_at=0
+            WHERE status='extracted' AND url NOT IN (SELECT url FROM existing_summaries)
+              AND url NOT IN (SELECT url FROM readings WHERE state='reviewed')
+        """)
 
 
 def main():
@@ -238,6 +344,7 @@ def main():
     parser.add_argument("--db", required=True, type=Path)
     command = parser.add_subparsers(dest="command", required=True)
     command.add_parser("seed")
+    command.add_parser("refresh-traversal")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
     receive = command.add_parser("ingest")
@@ -246,6 +353,9 @@ def main():
     receive.add_argument("metadata")
     dump = command.add_parser("snapshot")
     dump.add_argument("output", type=Path)
+    restore = command.add_parser("restore")
+    restore.add_argument("directory", type=Path)
+    restore.add_argument("--refetch-unreviewed", action="store_true")
     options = parser.parse_args()
     with open_database(options.db) as db:
         if options.command == "seed":
@@ -254,6 +364,8 @@ def main():
                     if row["depth"] and int(row["depth"]) <= MAX_DEPTH:
                         enqueue(db, row["url"], int(row["depth"]))
                         propagate_depth(db, row["url"], int(row["depth"]))
+        elif options.command == "refresh-traversal":
+            refresh_traversal(db)
         elif options.command == "pending":
             rows = db.execute("""
                 SELECT url FROM documents WHERE status IN ('pending', 'retry')
@@ -263,15 +375,11 @@ def main():
             print(json.dumps([row["url"] for row in rows]))
         elif options.command == "ingest":
             ingest(db, options.url, options.body, json.loads(options.metadata))
+        elif options.command == "snapshot":
+            write_snapshot(db, options.output)
         else:
-            db.execute("BEGIN")
-            options.output.mkdir(parents=True, exist_ok=True)
-            for table, order in (("documents", "depth, url"), ("links", "source, target, locator"), ("redirects", "document, source, target"), ("readings", "url")):
-                rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
-                with (options.output / f"{table}.tsv").open("w", newline="") as output:
-                    writer = csv.writer(output, delimiter="\t", lineterminator="\n")
-                    writer.writerow([column[0] for column in rows.description])
-                    writer.writerows(rows)
+            restore_snapshot(db, options.directory, options.refetch_unreviewed)
+
 
 
 if __name__ == "__main__":
