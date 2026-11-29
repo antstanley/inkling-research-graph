@@ -174,13 +174,28 @@ def normalize_title(value):
     return re.sub(r"[^a-z0-9]+", "", decomposed)
 
 
-def claim(db, max_depth, work_ids, published):
+def claim(db, max_depth, work_ids, published, manual_locations):
     db.execute("BEGIN IMMEDIATE")
     try:
         now = time.time()
         eligible = "" if not work_ids else f" AND w.id IN ({','.join('?' for _ in work_ids)})"
+        parameters = [max_depth, now, now, *work_ids]
+        arxiv = "lower(json_extract(w.metadata,'$.doi')) LIKE 'https://doi.org/10.48550/arxiv.%'"
         if not published:
-            eligible += " AND lower(json_extract(w.metadata,'$.doi')) LIKE 'https://doi.org/10.48550/arxiv.%'"
+            eligible += f" AND {arxiv}"
+        elif not work_ids:
+            alternatives = [
+                arxiv,
+                "lower(json_extract(w.metadata,'$.doi')) LIKE 'https://doi.org/10.18653/v1/%'",
+                "(json_extract(w.metadata,'$.best_oa_location.is_oa')"
+                " AND json_extract(w.metadata,'$.best_oa_location.pdf_url') IS NOT NULL)",
+                "(json_extract(w.metadata,'$.primary_location.is_oa')"
+                " AND json_extract(w.metadata,'$.primary_location.pdf_url') IS NOT NULL)",
+            ]
+            if manual_locations:
+                alternatives.append(f"w.id IN ({','.join('?' for _ in manual_locations)})")
+                parameters.extend(manual_locations)
+            eligible += f" AND ({' OR '.join(alternatives)})"
         row = db.execute("""
             SELECT w.id, w.metadata FROM works w
             LEFT JOIN summary_jobs j ON j.work_id=w.id
@@ -188,7 +203,7 @@ def claim(db, max_depth, work_ids, published):
               AND w.reading_state='unread'
               AND (j.status IS NULL OR (j.status='retry' AND j.retry_at<=?)
                    OR (j.status='running' AND j.lease_until<=?))
-            """ + eligible + " ORDER BY w.depth, w.id LIMIT 1", (max_depth, now, now, *work_ids)).fetchone()
+            """ + eligible + " ORDER BY w.depth, w.id LIMIT 1", parameters).fetchone()
         if row is None:
             return None
         token = uuid4().hex
@@ -290,6 +305,12 @@ def candidate_pdf_url(work_id, meta, manual_locations):
         approved = pdf_url(entry.get("pdf_url"))
         if approved:
             return approved
+    anthology = re.fullmatch(r"https://doi\.org/10\.18653/v1/([a-z0-9.-]+)", meta.get("doi") or "", re.I)
+    if anthology:
+        identifier = anthology[1]
+        if re.fullmatch(r"[a-z]\d{2}-\d+", identifier, re.I):
+            identifier = identifier.upper()
+        return f"https://aclanthology.org/{identifier}.pdf"
     return None
 
 
@@ -517,7 +538,7 @@ def failure_reason(error):
 
 def process_one(args):
     with closing(open_db(args.database)) as db:
-        job = claim(db, args.depth, args.id, args.published)
+        job = claim(db, args.depth, args.id, args.published, args.locations)
         if job is None:
             return None
         work_id, metadata, token = job
