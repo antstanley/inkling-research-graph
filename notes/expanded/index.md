@@ -178,6 +178,7 @@
 - [MEMEN: Multi-layer Embedding with Memory Networks for Machine Comprehension](W2739749670.md) - Complete extracted-text review.
 - [Learned in Translation: Contextualized Word Vectors](W2740711318.md) - Complete extracted-text review.
 - [A Downsampled Variant of ImageNet as an Alternative to the CIFAR datasets](W2741430497.md) - Complete extracted-text review.
+- [Android Apps and User Feedback: A Dataset for Software Evolution and Quality Improvement](W2741764761.md) - Selected source passages.
 - [Skip RNN: Learning to Skip State Updates in Recurrent Neural Networks](W2749590927.md) - Complete extracted-text review.
 - [StarCraft II: A New Challenge for Reinforcement Learning](W2749807327.md) - Complete extracted-text review.
 - [Intelligent probing for locality sensitive hashing: multi-probe LSH and beyond](W2752074276.md) - Complete extracted-text review.
@@ -648,6 +649,7 @@
 - [MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers](W3101045333.md) - Complete extracted-text review.
 - [Emergent Complexity and Zero-shot Transfer via Unsupervised Environment Design](W3101966195.md) - Complete extracted-text review.
 - [Understanding the Difficulty of Training Transformers](W3103334733.md) - Complete extracted-text review.
+- [End-to-End Synthetic Data Generation for Domain Adaptation of Question Answering Systems](W3103420681.md) - Complete extracted-text review.
 - [Long Range Arena: A Benchmark for Efficient Transformers](W3103682594.md) - Complete extracted-text review.
 - [EXAMS: A Multi-subject High School Examinations Dataset for Cross-lingual and Multilingual Question Answering](W3103858937.md) - Complete extracted-text review.
 - [ETC: Encoding Long and Structured Inputs in Transformers](W3105238007.md) - Complete extracted-text review.
@@ -2232,14 +2234,52 @@
 - [HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly](W4403885223.md) - Complete extracted-text review.
 - [Compute Or Load KV Cache? Why Not Both?](W4403885583.md) - Complete extracted-text review.
 - [LoRC: Low-Rank Compression for LLMs KV Cache with a Progressive Compression Strategy](W4403885701.md) - Complete extracted-text review.
+- [BLINK: Multimodal Large Language Models Can See but Not Perceive](W4403923795.md) - Complete extracted-text review.
+- [FreestyleRet: Retrieving Images from Style-Diversified Queries](W4403924524.md) - Complete extracted-text review.
+- [AdaDiff: Accelerating Diffusion Models Through Step-Wise Adaptive Computation](W4403990583.md) - Complete extracted-text review.
+- [MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training](W4404002404.md) - Complete extracted-text review.
 - [EPIC: Efficient Position-Independent Caching for Serving Large Language Models](W4404088579.md) - Complete extracted-text review.
+- [Multi-IF: Benchmarking LLMs on Multi-Turn and Multilingual Instructions Following](W4404088778.md) - Complete extracted-text review.
+- [When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs](W4404131920.md) - Complete extracted-text review.
+- [Sparse Refinement for Efficient High-Resolution Semantic Segmentation](W4404166222.md) - Complete extracted-text review.
+- [Chat2Data: An Interactive Data Analysis System with RAG, Vector Databases and LLMs](W4404181035.md) - Complete extracted-text review.
+- [SingleStore-V: An Integrated Vector Database System in SingleStore](W4404181049.md) - Complete extracted-text review.
+- [spade: Synthesizing Data Quality Assertions for Large Language Model Pipelines](W4404181169.md) - Complete extracted-text review.
+- [LeanStore: A High-Performance Storage Engine for NVMe SSDs](W4404181328.md) - Complete extracted-text review.
 - [CoreInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation](W4404306441.md) - Complete extracted-text review.
+- [Scaling Diffusion Language Models via Adaptation from Autoregressive Models](W4404307915.md) - Complete extracted-text review.
+- [Make LLMs better zero-shot reasoners: Structure-orientated autonomous reasoning](W4404310860.md) - Complete extracted-text review.
+- [Nova: An Iterative Planning and Search Approach to Enhance Novelty and Diversity of LLM Generated Ideas](W4404312776.md) - Complete extracted-text review.
 - [MagicPIG: LSH Sampling for Efficient LLM Generation](W4404312786.md) - Complete extracted-text review.
+- [GPT-4o System Card](W4404330874.md) - Complete extracted-text review.
+- [Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning](W4404340302.md) - Complete extracted-text review.
+- [OpenCity: A Scalable Platform to Simulate Urban Activities with Massive LLM Agents](W4404340614.md) - Complete extracted-text review.
+- [Energy-Based Diffusion Language Models for Text Generation](W4404340687.md) - Complete extracted-text review.
 - [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](W4404340748.md) - Complete extracted-text review.
+- [Beyond Text: Optimizing RAG with Multimodal Inputs for Industrial Applications](W4404341467.md) - Complete extracted-text review.
 - [BUZZ: Beehive-structured Sparse KV Cache with Segmented Heavy Hitters for Efficient LLM Inference](W4404343019.md) - Complete extracted-text review.
+- [SciPIP: An LLM-based Scientific Paper Idea Proposer](W4404343152.md) - Complete extracted-text review.
+- [Project Sid: Many-agent simulations toward AI civilization](W4404344685.md) - Complete extracted-text review.
+- [Social Science Meets LLMs: How Reliable Are Large Language Models in Social Simulations?](W4404346614.md) - Complete extracted-text review.
+- [AutoKaggle: A Multi-Agent Framework for Autonomous Data Science Competitions](W4404354143.md) - Complete extracted-text review.
+- [ElectionSim: Massive Population Election Simulation Powered by Large Language Model Driven Agents](W4404354182.md) - Complete extracted-text review.
+- [AI Metropolis: Scaling Large Language Model-based Multi-Agent Simulation with Out-of-order Execution](W4404354770.md) - Complete extracted-text review.
+- [Long Context RAG Performance of Large Language Models](W4404354805.md) - Complete extracted-text review.
+- [MdEval: Massively Multilingual Code Debugging](W4404355202.md) - Complete extracted-text review.
+- [Combining Induction and Transduction for Abstract Reasoning](W4404355267.md) - Complete extracted-text review.
+- [The Surprising Effectiveness of Test-Time Training for Few-Shot Learning](W4404392017.md) - Complete extracted-text review.
 - [LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism](W4404401017.md) - Complete extracted-text review.
 - [PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU](W4404401018.md) - Complete extracted-text review.
 - [DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving](W4404432441.md) - Complete extracted-text review.
+- [A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions](W4404534210.md) - Complete extracted-text review.
+- [AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion](W4404569548.md) - Complete extracted-text review.
+- [OASIS: Open Agent Social Interaction Simulations with One Million Agents](W4404571155.md) - Complete extracted-text review.
+- [ShareGPT4V: Improving Large Multi-modal Models with Better Captions](W4404575065.md) - Complete extracted-text review.
+- [When Precision Meets Position: BFloat16 Breaks Down RoPE in Long-Context Training](W4404649698.md) - Complete extracted-text review.
+- [BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games](W4404649840.md) - Complete extracted-text review.
+- [LLM-based Multi-Agent Systems: Techniques and Business Perspectives](W4404652670.md) - Complete extracted-text review.
+- [Can’t Remember Details in Long Documents? You Need Some R&R](W4404781042.md) - Complete extracted-text review.
+- [Eigen Attention: Attention in Low-Rank Space for KV Cache Compression](W4404781139.md) - Complete extracted-text review.
 - [Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP](W4404781952.md) - Complete extracted-text review.
 - [Transformers are Multi-State RNNs](W4404782921.md) - Complete extracted-text review.
 - [One Thousand and One Pairs: A “novel” challenge for long-context language models](W4404783080.md) - Complete extracted-text review.
