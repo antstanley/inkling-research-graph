@@ -5,6 +5,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import urldefrag
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'webcrawl'))
@@ -112,7 +113,8 @@ if web.exists():
         for row in csv.DictReader(data, delimiter='\t'):
             if row['relation'] == 'linked from note':
                 continue
-            source = resources.get(resource_key(row['source']), row['source'])
+            document, _ = urldefrag(row['source'])
+            source = resources.get(resource_key(document), row['source'])
             add(source, row['target'], row['source'], row['relation'])
 
 extracted = ROOT/'webcrawl/extracted/links.tsv'
