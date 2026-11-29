@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_rows, manifest_path
+from printed_refs import PRINTED_REFERENCE_LABELS
 from public_fetch import referral_restriction
 
 papers = ROOT / "notes/papers"
@@ -119,7 +120,8 @@ if extracted.is_file() or manifest_path(extracted).is_file():
     for row in citation_rows(extracted):
         source = resources.get(resource_key(row['source']), row['source'])
         if row['kind'] in {'web', 'academic'}:
-            add(source, row['target'], row['source'], 'document hyperlink')
+            relation = 'printed document reference' if row['anchor'] in PRINTED_REFERENCE_LABELS else 'document hyperlink'
+            add(source, row['target'], row['source'], relation)
 
 verified = ROOT/'crawl/verified-bibliographies.tsv'
 if verified.is_file():
