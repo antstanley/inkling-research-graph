@@ -1,7 +1,24 @@
 citing_note	target	source_locator	relation
+W1514535095	https://arxiv.org/abs/1411.4952	https://arxiv.org/pdf/1502.03044v1#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W1514535095	https://arxiv.org/abs/1411.4952	https://arxiv.org/pdf/1502.03044v3#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W1514535095	https://arxiv.org/abs/1412.2306	https://arxiv.org/pdf/1502.03044v3#page=9	arXiv family verified by printed ID and title, exact revision unresolved
+W1514535095	source-3c2fb262438efce301a3ec87f52ec691949d756d3eb8717b758bb1e2a6e4b1b4	https://arxiv.org/pdf/1502.03044v1#page=9	arXiv 1412.2306v1 identified by printed title and byline and submission dates
+W1514535095	source-dbc7510c49429556dc5d020e07bb999230544803a7dc21ea6f7f93141acefa38	https://arxiv.org/pdf/1502.03044v1#page=8	arXiv 1411.4389v2 printed explicitly in the bibliography
+W1514535095	source-dbc7510c49429556dc5d020e07bb999230544803a7dc21ea6f7f93141acefa38	https://arxiv.org/pdf/1502.03044v3#page=9	arXiv 1411.4389v2 printed explicitly in the bibliography
+W1889081078	https://arxiv.org/abs/1411.4389	https://arxiv.org/pdf/1504.00325v2#page=7	arXiv family verified by printed ID and title, exact revision unresolved
+W1889081078	https://arxiv.org/abs/1411.4952	https://arxiv.org/pdf/1504.00325v2#page=7	arXiv family verified by printed ID and title, exact revision unresolved
+W1889081078	https://arxiv.org/abs/1501.02598	https://arxiv.org/pdf/1504.00325v2#page=7	arXiv family verified by printed ID and title, exact revision unresolved
+W1889081078	source-3c2fb262438efce301a3ec87f52ec691949d756d3eb8717b758bb1e2a6e4b1b4	https://arxiv.org/pdf/1504.00325v2#page=7	arXiv 1412.2306v1 identified by printed title and byline and submission dates
 W1920532145	W1497503445	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12#ref-CR2	citation verified against publisher bibliography
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	citation verified against proceedings bibliography
+W2173097616	https://arxiv.org/abs/1510.06664	https://arxiv.org/pdf/1511.05946v5#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2173097616	source-546ab2174876ca041faf0ee8e18fe87e361f6dd67b0200a635749f3f1eb763e2	https://arxiv.org/pdf/1511.05946v5#page=11	arXiv 1504.07488v1 verified by sole registered revision and printed title and byline
+W2173097616	source-e50c2bddec81365571163d679dc53c6a42e48809f0d6a465518ed57d0f7fd123	https://arxiv.org/pdf/1511.05946v5#page=12	arXiv 1408.5093v1 verified by sole registered revision and printed title and byline
+W2173520492	https://arxiv.org/abs/1302.4389	https://arxiv.org/pdf/1511.06434v2#page=12	arXiv family verified by printed ID and title, exact revision unresolved
+W2173520492	https://arxiv.org/abs/1411.5928	https://arxiv.org/pdf/1511.06434v2#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2173520492	https://arxiv.org/abs/1506.02351	https://arxiv.org/pdf/1511.06434v2#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W2173520492	https://arxiv.org/abs/1507.02672	https://arxiv.org/pdf/1511.06434v2#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W2259472270	https://arxiv.org/abs/1508.00657	https://arxiv.org/pdf/1602.02410v1#page=9	arXiv family verified by printed ID and title, exact revision unresolved
 W2259472270	https://arxiv.org/abs/1508.00657	https://arxiv.org/pdf/1602.02410v2#page=9	arXiv family verified by printed ID and title, exact revision unresolved
 W2259472270	https://arxiv.org/abs/1508.06615	https://arxiv.org/pdf/1602.02410v1#page=10	arXiv family verified by printed ID and title, exact revision unresolved
@@ -12,6 +29,8 @@ W2259472270	https://arxiv.org/abs/1511.03729	https://arxiv.org/pdf/1602.02410v1#
 W2259472270	https://arxiv.org/abs/1511.03729	https://arxiv.org/pdf/1602.02410v2#page=11	arXiv family verified by printed ID and title, exact revision unresolved
 W2259472270	source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3	https://arxiv.org/pdf/1602.02410v1#page=9	arXiv 1512.00103v1 identified by matching 2015 byline and the submission history through the citing editions
 W2259472270	source-ca17644c3933ba76c8f95f00492598428e1dc9eadbd59174bad1664c8f48bcb3	https://arxiv.org/pdf/1602.02410v2#page=9	arXiv 1512.00103v1 identified by matching 2015 byline and the submission history through the citing editions
+W2493916176	W2078483536	https://aclanthology.org/Q17-1010.pdf#page=12	original 1904 Spearman bibliographic reference with volume, issue and pages
+W2493916176	W2078483536	https://aclanthology.org/Q17-1010.pdf#page=4	1904 Spearman in-text attribution matched to the bibliography on PDF page 12
 W2510842514	https://arxiv.org/abs/1301.5650	https://arxiv.org/pdf/1609.01704v1#page=15	arXiv family verified by printed ID and title, exact revision unresolved
 W2510842514	https://arxiv.org/abs/1301.5650	https://arxiv.org/pdf/1609.01704v7#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W2510842514	https://arxiv.org/abs/1408.5882	https://arxiv.org/pdf/1609.01704v1#page=14	arXiv family verified by printed ID and title, exact revision unresolved
@@ -29,6 +48,10 @@ W2518108298	https://arxiv.org/abs/1703.05051	https://arxiv.org/pdf/1608.03983v5#
 W2518108298	source-6583dc91bb0fe13119eb0e9b73427b4c3a75aae223b0ff83efba7de67e6cb372	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv 1608.06993v1 identified by the three-author byline
 W2518108298	source-76fe78cfff61674e9caab73ceb35094934e66638e2078a975ad69836aa4891dd	https://arxiv.org/pdf/1608.03983v5#page=12	arXiv 1204.3982v1 verified by sole registered revision and printed title and byline
 W2518108298	source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9	https://arxiv.org/pdf/1608.03983v5#page=13	arXiv 1212.5701v1 verified by sole registered revision and printed title and author
+W2523060838	https://arxiv.org/abs/1511.05432	https://arxiv.org/pdf/1609.04836v2#page=11	arXiv family verified by printed ID and title, exact revision unresolved
+W2523060838	https://arxiv.org/abs/1611.01838	https://arxiv.org/pdf/1609.04836v2#page=10	arXiv family verified by printed ID and title, exact revision unresolved
+W2523060838	source-e127bbc6c0e6b702ff0df2794128bf5eb4090baf0872c6e213f180e51545dbcb	https://arxiv.org/pdf/1609.04836v2#page=10	arXiv 1606.04838v1 identified by printed title and byline and submission dates
+W2523060838	source-fb8c9781e59521580e55796b52dae4bb7f5c891b8265bd27563686cc61d44fe3	https://arxiv.org/pdf/1609.04836v2#page=12	arXiv 1604.04326v1 verified by sole registered revision and printed title and byline
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
 W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
