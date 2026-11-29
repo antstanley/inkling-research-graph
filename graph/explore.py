@@ -8,6 +8,8 @@ import subprocess
 import shutil
 import sys
 import tempfile
+from collections import defaultdict
+from urllib.parse import urldefrag, urlsplit
 
 from explorer_format import serialize_graph
 
@@ -35,17 +37,24 @@ else:
 db = sqlite3.connect(database)
 notes = {}
 direct_notes = {}
+note_resources = {}
+reviewed_editions = {}
 for note in (ROOT/'notes').rglob('*.md'):
     text = note.read_text()
     title = re.search(r'^title: (.+)$',text,re.M)
     if title:
         path = str(note.relative_to(ROOT))
         notes[path] = title[1].strip('"')
+        resource = re.search(r'^resource: (.+)$', text, re.M)
+        if resource:
+            url = resource[1].strip('"\'')
+            note_resources[path] = url
+            digest = re.search(r'^source_sha256: ([0-9a-f]{64})$', text, re.M)
+            if digest:
+                reviewed_editions[(url, digest[1])] = path
         edition = re.search(r'^source_id: (source-[0-9a-f]{64})$', text, re.M)
-        if edition and note.stem == edition[1]:
-            resource = re.search(r'^resource: (.+)$', text, re.M)
-            if resource:
-                direct_notes[(edition[1], resource[1].strip('"\''))] = path
+        if resource and edition and note.stem == edition[1]:
+            direct_notes[(edition[1], url)] = path
 works = {}
 titles = dict(notes)
 for key, title in db.execute("SELECT id, json_extract(metadata,'$.title') FROM works WHERE id LIKE 'W%'"):
@@ -74,11 +83,17 @@ for key, path, title, url in db.execute('''SELECT id, reading_evidence,
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
 # Retain flagged metadata conflicts and distinct local edition notes separately.
 verified = ROOT/'crawl/verified-bibliographies.tsv'
+correction_file = ROOT/'notes/expanded/source-target-corrections.tsv'
+source_corrections = list(citation_rows(correction_file)) if correction_file.is_file() else []
 unresolved_editions = {
     row['target'].lower().rstrip('/') for row in citation_rows(verified)
     if row['target'].startswith('https://arxiv.org/abs/')
     and row['relation'].endswith('exact revision unresolved')
 } if verified.is_file() else set()
+unresolved_editions.update(
+    row['verified_target'] for row in source_corrections
+    if row['edition_scope'] == 'arXiv family, cited revision unresolved'
+)
 doi_fragments = ROOT/'notes/expanded/arxiv-doi-fragments.tsv'
 if doi_fragments.is_file():
     unresolved_editions.update(
@@ -100,6 +115,50 @@ for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
             key = arxiv
         scholarly[arxiv] = key
     scholarly['https://doi.org/' + doi] = key
+
+
+def correction_target(key):
+    resource = works.get(key, key)
+    resource = note_resources.get(resource, resource)
+    arxiv = re.fullmatch(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?/?', resource)
+    if arxiv:
+        return 'https://arxiv.org/abs/' + arxiv[1]
+    return resource.lower() if resource.lower().startswith('https://doi.org/') else resource
+
+
+# HTML and PDF locators can refer to the same immutable arXiv edition.
+reviewed_corrections = defaultdict(set)
+for row in source_corrections:
+    resource, _ = urldefrag(row['source_anchor'])
+    path = reviewed_editions.get((resource, row['source_sha256']))
+    if path:
+        reviewed_corrections[(row['citing_work'], resource)].add(path)
+
+citing_editions = {}
+editions_by_work = defaultdict(set)
+for row in source_corrections:
+    locator = row['source_anchor']
+    resource, _ = urldefrag(locator)
+    path = reviewed_editions.get((resource, row['source_sha256']))
+    html_edition = re.fullmatch(r'https://arxiv\.org/html/(\d{4}\.\d{4,5}v\d+)', resource)
+    if not path and html_edition:
+        pdf = 'https://arxiv.org/pdf/' + html_edition[1]
+        matching = reviewed_corrections.get((row['citing_work'], pdf), ())
+        if len(matching) == 1:
+            path = next(iter(matching))
+    if path:
+        work = row['citing_work']
+        citing_editions[(work, locator, correction_target(row['verified_target']))] = path
+        editions_by_work[work].add(path)
+corrected_locators = {locator for _, locator, _ in citing_editions}
+for editions in editions_by_work.values():
+    if len(editions) > 1:
+        for path in editions:
+            resource = urlsplit(note_resources[path])
+            identifier = resource.path.rsplit('/', 1)[-1]
+            label = f'arXiv {identifier}' if resource.hostname == 'arxiv.org' else resource.hostname
+            titles[path] = f'{notes[path]} · {label}'
+
 nodes = []
 ids = {}
 edges = set()
@@ -120,7 +179,11 @@ for source,target in db.execute('''SELECT DISTINCT coalesce(a.canonical_id,a.id)
 excluded_rows = citation_exclusions(ROOT/'crawl/excluded-citations.tsv')
 for row in citation_rows(PAGE/'citations.tsv'):
     if citation_key(row) not in excluded_rows:
-        edges.add((node(row['citing_note']),node(row['target']),0))
+        source, target, locator = (row[key] for key in ('citing_note', 'target', 'source_locator'))
+        if locator in corrected_locators:
+            work = Path(source).stem if source.startswith('notes/') else source
+            source = citing_editions.get((work, locator, correction_target(target)), source)
+        edges.add((node(source),node(target),0))
 payload = serialize_graph(nodes, edges)
 (PAGE/'explorer-data.gz').write_bytes(gzip.compress(payload,mtime=0))
 shutil.copyfile(PAGE/'explorer.template', PAGE/'explorer.html')
