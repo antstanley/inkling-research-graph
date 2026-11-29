@@ -212,7 +212,10 @@ def source(meta, source_directory, fetch):
         raise ValueError("HTML exceeds size limit")
     parsed = PaperHTML()
     html = raw.decode("utf-8", errors="replace")
-    version = re.search(r'<div id="watermark-tr">\s*arXiv:(' + re.escape(paper_id) + r'v\d+)\s', html)
+    id_pattern = re.escape(paper_id) + r"v\d+"
+    version = re.search(r'<div id="watermark-tr">\s*arXiv:(' + id_pattern + r')\s', html)
+    if not version:
+        version = re.search(r'<base href="/html/(' + id_pattern + r')/"', html[:20_000])
     if not version:
         raise ValueError("Source lacks the expected arXiv version marker")
     url = f"https://arxiv.org/html/{version[1]}"
@@ -224,9 +227,19 @@ def source(meta, source_directory, fetch):
     expected = normalize(meta["title"])
     candidates = [parsed.title, "".join(parsed.page_title)]
     candidates.extend(body for _, body in parsed.paragraphs[:20] if len(body) <= 250)
+    # Some LaTeXML conversions emit an unresolved macro as the document title.
+    if parsed.page_title and "".join(parsed.page_title).strip().startswith("\\"):
+        metadata_path = source_directory / f"{version[1]}.abs.html"
+        if metadata_path.is_file():
+            landing_page = PaperHTML()
+            with metadata_path.open(encoding="utf-8") as file:
+                landing_page.feed(file.read(MAX_HTML))
+            candidates.append(landing_page.title)
     title = max(candidates, key=lambda value: SequenceMatcher(None, normalize(value), expected).ratio())
     if SequenceMatcher(None, normalize(title), expected).ratio() < 0.85:
         raise ValueError("Source title does not match the citation index")
+    if normalize(title) == expected:
+        title = " ".join(meta["title"].split())
     if sum(len(body) for _, body in parsed.paragraphs) < 1000:
         raise ValueError("Source does not contain readable full text")
     if not from_cache:

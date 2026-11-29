@@ -1,25 +1,53 @@
 # Expanded academic notes
 
-- [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md)
-- [Language Models are Few-Shot Learners](W3030163527.md)
-- [Measuring Massive MultitaskLanguage Understanding](W3083410900.md)
-- [Rethinking pooling in graph neural networks](W3094309150.md)
-- [Measuring Mathematical Problem Solving With theMATH Dataset](W3134642945.md)
-- [The Lipschitz Constant of Self-Attention](W3169537799.md)
-- [Evaluating Large Language Models Trained on Code](W3177813494.md)
-- [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md)
-- [GPT-4 Technical Report](W4327810158.md)
-- [Voyager: An Open-Ended Embodied Agentwith Large Language Models](W4378505261.md)
-- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md)
-- [MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework](W4385963839.md)
-- [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md)
-- [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](W4387355950.md)
-- [LLM Augmented Hierarchical Agents](W4388585638.md)
-- [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md)
-- [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md)
-- [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md)
-- [Parrot: Efficient Serving of LLM-based Applications with Semantic Variable](W4399252473.md)
-- [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md)
-- [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](W4406032994.md)
+- [Hierarchical Graph Representation Learning with Differentiable Pooling](W2811124557.md) - Source-linked findings.
+- [Language Models are Few-Shot Learners](W3030163527.md) - Source-linked findings.
+- [Measuring Massive Multitask Language Understanding](W3083410900.md) - Source-linked findings.
+- [Rethinking pooling in graph neural networks](W3094309150.md) - Source-linked findings.
+- [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
+- [The Lipschitz Constant of Self-Attention](W3169537799.md) - Source-linked findings.
+- [Evaluating Large Language Models Trained on Code](W3177813494.md) - Source-linked findings.
+- [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](W4324297016.md) - Source-linked findings.
+- [GPT-4 Technical Report](W4327810158.md) - Source-linked findings.
+- [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Source-linked findings.
+- [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Source-linked findings.
+- [MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework](W4385963839.md) - Source-linked findings.
+- [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](W4385965642.md) - Source-linked findings.
+- [Efficient Streaming Language Models with Attention Sinks](W4387294617.md) - Source-linked findings.
+- [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](W4387355950.md) - Source-linked findings.
+- [LLM Augmented Hierarchical Agents](W4388585638.md) - Source-linked findings.
+- [Fast Inference of Mixture-of-Experts Language Models with Offloading](W4390438324.md) - Source-linked findings.
+- [MoE-Infinity: Efficient MoE Inference on Personal Machines with Sparsity-Aware Expert Cache](W4391272939.md) - Source-linked findings.
+- [GPTSwarm: Language Agents as Optimizable Graphs](W4392270477.md) - Source-linked findings.
+- [RULER: What's the Real Context Size of Your Long-Context Language Models?](W4394778349.md) - Source-linked findings.
+- [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](W4394866620.md) - Source-linked findings.
+- [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](W4396815229.md) - Source-linked findings.
+- [Parrot: Efficient Serving of LLM-based Applications with Semantic Variable](W4399252473.md) - Source-linked findings.
+- [Conveyor: Efficient Tool-aware LLM Serving with Tool Partial Execution](W4399354023.md) - Source-linked findings.
+- [RepoQA: Evaluating Long Context Code Understanding](W4399553998.md) - Source-linked findings.
+- [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](W4399794499.md) - Source-linked findings.
+- [InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management](W4400222625.md) - Source-linked findings.
+- [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md) - Source-linked findings.
+- [The Llama 3 Herd of Models](W4401306886.md) - Source-linked findings.
+- [Qwen2.5-Coder Technical Report](W4403796339.md) - Source-linked findings.
+- [Block-Attention for Efficient Prefilling](W4403851196.md) - Source-linked findings.
+- [Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](W4403884021.md) - Source-linked findings.
+- [CoreInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation](W4404306441.md) - Source-linked findings.
+- [MagicPIG: LSH Sampling for Efficient LLM Generation](W4404312786.md) - Source-linked findings.
+- [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](W4404340748.md) - Source-linked findings.
+- [StructuredRAG: JSON Response Formatting with Large Language Models](W4405425153.md) - Source-linked findings.
+- [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](W4406032994.md) - Source-linked findings.
+- [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](W4407209161.md) - Source-linked findings.
+- [SADA: Stability-guided Adaptive Diffusion Acceleration](W4414427923.md) - Source-linked findings.
+- [Qwen3 Technical Report](W4414939355.md) - Source-linked findings.
+- [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Source-linked findings.
+- [Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](W4416048624.md) - Source-linked findings.
+- [HippoMM: Hippocampal-inspired Multimodal Memory for Long Audiovisual Event Understanding](W4416053912.md) - Source-linked findings.
+- [Cartridges: Lightweight and general-purpose long context representations via self-study](W4417114725.md) - Source-linked findings.
+- [CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models](W6891872946.md) - Source-linked findings.
+- [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Source-linked findings.
+- [Gemma 3 Technical Report](W6947991961.md) - Source-linked findings.
+- [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Source-linked findings.
+- [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
 
 [Primary-source bibliography records](citations.tsv)
