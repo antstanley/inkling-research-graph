@@ -5,6 +5,7 @@ http://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	not
 http://en.wikipedia.org/wiki/Charles_Stross	reviewed	notes/web/sol/source-5540d0b749241942.md	1795945475
 http://ftp.gnu.org/gnu/bash	reviewed	notes/web/sol/source-974e1f742cf27186.md	1795952676
 http://handle.itu.int/11.1002/1000/11746	reviewed	notes/web/sol/source-7ad8d590ccccc0b1.md	1795945475
+http://incompleteideas.net/book/the-book-2nd.html	reviewed	notes/web/sol/source-22a4b156923e139f.md	1795953764
 http://io9.com/5957073/10-science-fiction-novels-that-will-definitely-never-be-movies	reviewed	notes/web/sol/source-a1f84aae78463eb6.md	1795945475
 http://msdn.microsoft.com/en-us/library/ms189786.aspx	reviewed	notes/web/sol/source-c1ae107d5831968a.md	1795945475
 http://msdn.microsoft.com/en-us/library/ms691424(VS.85).aspx	reviewed	notes/web/sol/source-1a124ecfe817ce6b.md	1795945488
@@ -72,6 +73,11 @@ https://aistudio.google.com/docs/text-generation	reviewed	notes/web/sol/source-e
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
 https://app.codacy.com/gh/nlohmann/json/dashboard	insufficient source	Insufficient publisher prose	1795947474
+https://app.primeintellect.ai/dashboard/environments	reviewed	notes/web/sol/source-9c527451bcbb9312.md	1795953762
+https://app.primeintellect.ai/dashboard/environments/primeintellect/alphabet-sort	reviewed	notes/web/sol/source-243ed6864fa98032.md	1795953764
+https://app.primeintellect.ai/dashboard/environments/primeintellect/math-python	reviewed	notes/web/sol/source-d51277636cb023bb.md	1795953763
+https://app.primeintellect.ai/dashboard/environments/primeintellect/reverse-text	reviewed	notes/web/sol/source-219a83fb17dce1a2.md	1795953762
+https://app.primeintellect.ai/dashboard/environments/will/wordle	reviewed	notes/web/sol/source-e9621af62531281a.md	1795953778
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	reviewed	notes/web/sol/source-fa86f94192a96f7a.md	1795947487
 https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	reviewed	notes/web/sol/source-68acdd596888f7c7.md	1795947487
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	reviewed	notes/web/sol/source-246825721aa69fdf.md	1795944701
@@ -80,6 +86,10 @@ https://arcraiders.com/	reviewed	notes/web/sol/source-8e0837a65e4bbace.md	179594
 https://astyle.sourceforge.net/	reviewed	notes/web/sol/source-a83698f28b5fe5e8.md	1795947487
 https://aws.amazon.com/marketplace/seller-profile?id=seller-stch2ludm6vgy	reviewed	notes/web/sol/source-80f7279373698f75.md	1795952674
 https://az.wikipedia.org/wiki/Global_unikal_identifikator	reviewed	notes/web/sol/source-a53e2a64da3a3831.md	1795947487
+https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/fine-tuning-models	reviewed	notes/web/sol/source-0593c3d21d37513c.md	1795954676
+https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/model-router	reviewed	notes/web/sol/source-a754666db350078f.md	1795954698
+https://azure.microsoft.com/en-us/pricing/details/phi-3	reviewed	notes/web/sol/source-b04c569ac1823bd4.md	1795954657
+https://azure.microsoft.com/products/ai-model-catalog	reviewed	notes/web/sol/source-968be53ab2cfca6d.md	1795954633
 https://bard.google.com/	insufficient source	Insufficient publisher prose	1795944688
 https://bestpractices.coreinfrastructure.org/projects/63	reviewed	notes/web/sol/source-7b411e91308dee1c.md	1795952686
 https://bjoern.hoehrmann.de/	reviewed	notes/web/sol/source-5c0ee980757c6d1f.md	1795947501
@@ -96,6 +106,9 @@ https://ca.wikipedia.org/wiki/Llista_de_codis_d%27idioma_ISO_639	reviewed	notes/
 https://calendar.google.com/calendar/embed?src=info%40json-schema.org	insufficient source	Insufficient publisher prose	1795951305
 https://cbor.io/	reviewed	notes/web/sol/source-b2ff9c97faf02493.md	1795947515
 https://ccache.dev/	reviewed	notes/web/sol/source-e060bd6297dbf623.md	1795944702
+https://cdn.openai.com/API/docs/omni_moderation_information_for_developers.pdf	reviewed	notes/web/sol/source-fe3d8eefc16ad907.md	1795954279
+https://cdn.openai.com/papers/joint-recommendation-for-language-model-deployment.pdf	reviewed	notes/web/sol/source-754812003533b52a.md	1795954338
+https://cdn.openai.com/spec/model-spec-2024-05-08.html	reviewed	notes/web/sol/source-cc5506e8bb64f2c7.md	1795953729
 https://chat.openai.com/	insufficient source	Insufficient publisher prose	1795944749
 https://chat.openai.com/gpts	insufficient source	Insufficient publisher prose	1795944749
 https://ci.appveyor.com/project/nlohmann/json	insufficient source	Insufficient publisher prose	1795947503
@@ -112,6 +125,19 @@ https://cmake.org/download	reviewed	notes/web/sol/source-c0d2dff415e40d05.md	179
 https://code.visualstudio.com/docs/copilot/chat/mcp-servers	reviewed	notes/web/sol/source-0cba3ec2128dc212.md	1795952690
 https://codeberg.org/ember-ana/dollcode.rs	reviewed	notes/web/sol/source-bc5f7d401b945016.md	1795947583
 https://codeql.github.com/	reviewed	notes/web/sol/source-4b211f106b3063a8.md	1795947583
+https://cohere.ai/	reviewed	notes/web/sol/source-f7a59c043f8227ec.md	1795954353
+https://cohere.com/blog	reviewed	notes/web/sol/source-c6b8a33e7fa162cc.md	1795954449
+https://cohere.com/blog/command-a	reviewed	notes/web/sol/source-76ee44e203c67e25.md	1795954433
+https://cohere.com/blog/inside-cohere-model-vault-building-verifiable-confidential-ai-inference	reviewed	notes/web/sol/source-f8cf633b9ff6be2d.md	1795954480
+https://cohere.com/blog/meet-north	reviewed	notes/web/sol/source-5f0b32e347ffe969.md	1795954529
+https://cohere.com/blog/north-eap	reviewed	notes/web/sol/source-3cd9f5ebf437b557.md	1795954498
+https://cohere.com/command	reviewed	notes/web/sol/source-8e3aac8ac98390ba.md	1795954417
+https://cohere.com/compass	reviewed	notes/web/sol/source-2c9a5d75db2f35a3.md	1795954601
+https://cohere.com/customer-stories/ada	reviewed	notes/web/sol/source-29d33ce89c8d8565.md	1795954564
+https://cohere.com/customer-stories/draftwise	reviewed	notes/web/sol/source-bc89bbb513fe4236.md	1795954617
+https://cohere.com/models-overview	reviewed	notes/web/sol/source-5f480fa30d5dbbab.md	1795954382
+https://cohere.com/north/agents	reviewed	notes/web/sol/source-5a1595991eead040.md	1795954396
+https://cohere.com/solutions/model-vault	reviewed	notes/web/sol/source-0aedd28b53eff040.md	1795954367
 https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	reviewed	notes/web/sol/source-f27007270a392d14.md	1795944766
 https://community.openclaw.ai/	reviewed	notes/web/sol/source-2f31da1a8ddbf3c4.md	1795947583
 https://community.openclaw.ai/c/troubleshooting/2	reviewed	notes/web/sol/source-bcbefb97cec5c961.md	1795952791
@@ -189,13 +215,32 @@ https://developer.mthreads.com/sdk/download/musa	reviewed	notes/web/sol/source-1
 https://developer.nvidia.com/cuda-downloads	insufficient source	Insufficient publisher prose	1795944811
 https://developer.nvidia.com/cuda-gpus	reviewed	notes/web/sol/source-a6f673b3c44ce8cb.md	1795944827
 https://developer.nvidia.com/cuda-toolkit	reviewed	notes/web/sol/source-ff768ad9d0a5d958.md	1795944827
+https://developers.openai.com/	reviewed	notes/web/sol/source-3183bfc53aafd063.md	1795953810
 https://developers.openai.com/api/docs	reviewed	notes/web/sol/source-6ae940f234d4c4d3.md	1795952718
+https://developers.openai.com/api/docs/api-reference/webhook-events	reviewed	notes/web/sol/source-1d3fb636d187f5f0.md	1795954157
+https://developers.openai.com/api/docs/api-reference/webhook-events/response/completed	reviewed	notes/web/sol/source-1d3fb636d187f5f0.md	1795954176
 https://developers.openai.com/api/docs/guides/agents	reviewed	notes/web/sol/source-a86f932d47108584.md	1795952732
+https://developers.openai.com/api/docs/guides/agents-api/architecture	reviewed	notes/web/sol/source-12a3744b8b1dd42d.md	1795953825
+https://developers.openai.com/api/docs/guides/agents-api/configuration	reviewed	notes/web/sol/source-6a29b6f26c43daf5.md	1795953872
 https://developers.openai.com/api/docs/guides/agents-api/environments/lifecycle	reviewed	notes/web/sol/source-4258e3b994c238a4.md	1795953360
+https://developers.openai.com/api/docs/guides/agents-api/environments/openai-hosted	reviewed	notes/web/sol/source-139157ca238da6b1.md	1795953997
+https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed	reviewed	notes/web/sol/source-40350646577c9f46.md	1795954027
+https://developers.openai.com/api/docs/guides/agents-api/environments/providers/aws	reviewed	notes/web/sol/source-937974cb0d7793e7.md	1795954111
+https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted	reviewed	notes/web/sol/source-40b33a32d1032366.md	1795954096
+https://developers.openai.com/api/docs/guides/agents-api/errors	reviewed	notes/web/sol/source-8f8d43cca11e2f90.md	1795953980
+https://developers.openai.com/api/docs/guides/agents-api/multi-agent	reviewed	notes/web/sol/source-b40addc7bdb9ddb0.md	1795953888
+https://developers.openai.com/api/docs/guides/agents-api/quickstart	reviewed	notes/web/sol/source-9ac6a559562b43b8.md	1795954075
+https://developers.openai.com/api/docs/guides/agents-api/sessions	reviewed	notes/web/sol/source-79183796774805bd.md	1795953859
+https://developers.openai.com/api/docs/guides/agents-api/sessions/events	reviewed	notes/web/sol/source-af7809e5bd2f2e3f.md	1795953918
 https://developers.openai.com/api/docs/guides/agents-api/sessions/manage	reviewed	notes/web/sol/source-fdc74d9b52268728.md	1795953391
+https://developers.openai.com/api/docs/guides/agents-api/sessions/webhooks	reviewed	notes/web/sol/source-81d6dd3760074dad.md	1795954125
+https://developers.openai.com/api/docs/guides/agents-api/tools/computer-use	reviewed	notes/web/sol/source-25183e2b01dde1f5.md	1795954048
 https://developers.openai.com/api/docs/guides/agents-api/tools/functions	reviewed	notes/web/sol/source-e38c5b77073a0dbb.md	1795952731
 https://developers.openai.com/api/docs/guides/audio	reviewed	notes/web/sol/source-6ae1805e43e6ca7b.md	1795952730
+https://developers.openai.com/api/docs/guides/background	reviewed	notes/web/sol/source-856dcffa48e58be2.md	1795954207
 https://developers.openai.com/api/docs/guides/conversation-state	reviewed	notes/web/sol/source-18c811ff8c6b4b11.md	1795952746
+https://developers.openai.com/api/docs/guides/csam-classifier	reviewed	notes/web/sol/source-8b9c547f34dbdc53.md	1795954222
+https://developers.openai.com/api/docs/guides/csam-guidance	reviewed	notes/web/sol/source-ab2f8f8529957f53.md	1795954237
 https://developers.openai.com/api/docs/guides/embeddings	reviewed	notes/web/sol/source-61b10465fc6a55f4.md	1795952746
 https://developers.openai.com/api/docs/guides/file-inputs	reviewed	notes/web/sol/source-cdd3b88683a3daeb.md	1795952763
 https://developers.openai.com/api/docs/guides/fine-tuning	reviewed	notes/web/sol/source-bfbca7d9a55b04a0.md	1795952761
@@ -214,13 +259,17 @@ https://developers.openai.com/api/docs/guides/tools-code-interpreter	reviewed	no
 https://developers.openai.com/api/docs/guides/tools-remote-mcp	reviewed	notes/web/sol/source-8f086a24d994e466.md	1795952877
 https://developers.openai.com/api/docs/guides/tools-tool-search	reviewed	notes/web/sol/source-666b02e52f00adad.md	1795952890
 https://developers.openai.com/api/docs/guides/tools-web-search	reviewed	notes/web/sol/source-796bc2909a195564.md	1795952891
+https://developers.openai.com/api/docs/guides/webhooks	reviewed	notes/web/sol/source-b76ba177074dda3d.md	1795954139
 https://developers.openai.com/api/docs/guides/your-data	reviewed	notes/web/sol/source-2aca780af5aa59ce.md	1795952890
 https://developers.openai.com/api/docs/mcp	reviewed	notes/web/sol/source-4f1e9f071c6e63f5.md	1795952903
 https://developers.openai.com/api/docs/models	reviewed	notes/web/sol/source-0e5ba6524c75ab00.md	1795952904
+https://developers.openai.com/api/docs/models/omni-moderation-latest	reviewed	notes/web/sol/source-7297a8ee1937cbac.md	1795954256
 https://developers.openai.com/api/reference/overview	reviewed	notes/web/sol/source-e9461e64934401b6.md	1795952904
 https://developers.openai.com/api/reference/python/resources/responses	reviewed	notes/web/sol/source-26d36b3111373e1e.md	1795952904
 https://developers.openai.com/api/reference/python/resources/responses/subresources/input_tokens/methods/count	reviewed	notes/web/sol/source-bcafc4b5bcea1b0b.md	1795944827
 https://developers.openai.com/api/reference/resources/$shared	reviewed	notes/web/sol/source-9d4d6bf579971509.md	1795952905
+https://developers.openai.com/api/reference/resources/beta/subresources/agents/subresources/sessions/subresources/subagents/subresources/items/methods/list	reviewed	notes/web/sol/source-58749cba2579afc5.md	1795953935
+https://developers.openai.com/api/reference/resources/beta/subresources/agents/subresources/sessions/subresources/subagents/subresources/turns/subresources/items/methods/list	reviewed	notes/web/sol/source-97da85ba46ed7fd9.md	1795953957
 https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create	reviewed	notes/web/sol/source-2113248b8b9823c1.md	1795952918
 https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/delete	reviewed	notes/web/sol/source-8e5ffa0de619e6f5.md	1795952916
 https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/list	reviewed	notes/web/sol/source-6aa8aa905af5198e.md	1795952918
@@ -259,6 +308,7 @@ https://docs.langchain.com/oss/python/langchain/quickstart	reviewed	notes/web/so
 https://docs.langchain.com/oss/python/langgraph/overview	reviewed	notes/web/sol/source-399cf6369bd3204c.md	1795945020
 https://docs.langchain.com/use-these-docs	reviewed	notes/web/sol/source-3831ba1a2b57527d.md	1795945020
 https://docs.mcpjam.com/getting-started	reviewed	notes/web/sol/source-9d12296b3e5eba4b.md	1795952877
+https://docs.microsoft.com/en-us/azure/ai-foundry/openai/concepts/provisioned-throughput?context=%2Fazure%2Fai-foundry%2Fcontext%2Fcontext&tabs=global-ptum	reviewed	notes/web/sol/source-b6b9971c5506736a.md	1795954714
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	reviewed	notes/web/sol/source-6f4e1e3029a27a15.md	1795945020
 https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html	reviewed	notes/web/sol/source-d3bfa64db7cf3f24.md	1795945020
 https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	reviewed	notes/web/sol/source-b74dc440fe15bfe3.md	1795945020
@@ -1192,6 +1242,7 @@ https://github.com/huggingface/transformers/blob/main/docs/source/en/chat_templa
 https://github.com/hum4nBeing	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ibireme/yyjson	reviewed	notes/web/sol/source-16dd6563445e17ab.md	1795950981
 https://github.com/iboB	insufficient source	Insufficient publisher prose	1795950970
+https://github.com/idanshen/Self-Distillation	reviewed	notes/web/sol/source-bba0a56205c22d5b.md	1795953767
 https://github.com/ilqvya	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/intelmatt	insufficient source	Insufficient publisher prose	1795950970
 https://github.com/ivanovmp	insufficient source	Insufficient publisher prose	1795950970
@@ -1372,6 +1423,7 @@ https://github.com/ollama/ollama-python	reviewed	notes/web/sol/source-9571133bf0
 https://github.com/ongjunjie	insufficient source	Insufficient publisher prose	1795951409
 https://github.com/onqtam	reviewed	notes/web/sol/source-5f25634f1ed8c851.md	1795951421
 https://github.com/oobabooga/text-generation-webui/pull/5677	insufficient source	Insufficient publisher prose	1795951409
+https://github.com/openai/model_spec/blob/main/CHANGELOG.md	reviewed	notes/web/sol/source-8ebd122e483d0231.md	1795953745
 https://github.com/openai/openai-dotnet	reviewed	notes/web/sol/source-86b185ffa4dcb32a.md	1795953036
 https://github.com/openai/openai-go	reviewed	notes/web/sol/source-a670c4b9f36b0607.md	1795953037
 https://github.com/openai/openai-java	reviewed	notes/web/sol/source-1f59889a964cea1a.md	1795953037
@@ -1412,6 +1464,7 @@ https://github.com/pjkundert	insufficient source	Insufficient publisher prose	17
 https://github.com/pketelsen	insufficient source	Insufficient publisher prose	1795951435
 https://github.com/podsvirov	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/pratikpc	insufficient source	Insufficient publisher prose	1795951618
+https://github.com/primeintellect-ai/verifiers	reviewed	notes/web/sol/source-ff7689272cfe1064.md	1795953764
 https://github.com/prncoprs	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/puffetto	insufficient source	Insufficient publisher prose	1795951618
 https://github.com/pvleuven	insufficient source	Insufficient publisher prose	1795951618
@@ -1486,6 +1539,7 @@ https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbo
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes	reviewed	notes/web/sol/source-a30a9121a043987e.md	1795951644
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/README.md	reviewed	notes/web/sol/source-bb5046e3d3407c2e.md	1795951644
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio	reviewed	notes/web/sol/source-5d359aadeaa24a77.md	1795951644
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio/README.md	reviewed	notes/web/sol/source-4d34a2bfbea2e033.md	1795953764
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio/asr	reviewed	notes/web/sol/source-84cab1fe496a94ab.md	1795953064
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio/data.py	insufficient source	Insufficient publisher prose	1795953038
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/audio/emotion	reviewed	notes/web/sol/source-9f161aae8aaed391.md	1795953065
@@ -1503,15 +1557,23 @@ https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbo
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/multiplayer_rl/guess_number	reviewed	notes/web/sol/source-20cecc5656dbdeaa.md	1795953077
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/multiplayer_rl/text_arena	reviewed	notes/web/sol/source-d7c54080e4ca7c37.md	1795953077
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/multiplayer_rl/twenty_questions	reviewed	notes/web/sol/source-492fbb42dbe2bb23.md	1795953078
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/multiplayer_rl/twenty_questions/env.py	insufficient source	Insufficient publisher prose	1795953752
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/preference	reviewed	notes/web/sol/source-eb4516307cf42aad.md	1795951645
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/preference/dpo	reviewed	notes/web/sol/source-4e52be7847de472b.md	1795953080
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/preference/rlhf	reviewed	notes/web/sol/source-4a89e44242757637.md	1795953080
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/preference/shorter	reviewed	notes/web/sol/source-e12478ade189b349.md	1795953077
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/prompt_distillation	reviewed	notes/web/sol/source-9c4679121609ca10.md	1795953078
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/prompt_distillation/create_data.py	insufficient source	Insufficient publisher prose	1795953752
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/prompt_distillation/train.py	insufficient source	Insufficient publisher prose	1795953752
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rl_basic.py	insufficient source	Insufficient publisher prose	1795951632
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rl_loop.py	insufficient source	Insufficient publisher prose	1795951632
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rl_numerics_check	reviewed	notes/web/sol/source-3b809a7f2e216606.md	1795953092
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric	reviewed	notes/web/sol/source-d660e23d0f5333bc.md	1795953091
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric/data.py	insufficient source	Insufficient publisher prose	1795953752
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric/env.py	insufficient source	Insufficient publisher prose	1795953752
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric/generate_data.py	insufficient source	Insufficient publisher prose	1795953768
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric/prometheus_experimental.py	insufficient source	Insufficient publisher prose	1795953768
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/rubric/train.py	insufficient source	Insufficient publisher prose	1795953768
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/sdft	reviewed	notes/web/sol/source-9de3a62e9256b614.md	1795953092
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/search_tool	reviewed	notes/web/sol/source-bcd826dd36409632.md	1795951645
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/sl_basic.py	insufficient source	Insufficient publisher prose	1795951632
@@ -1520,6 +1582,8 @@ https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbo
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/verifiers_rl	reviewed	notes/web/sol/source-b50f3fc1a15eb9bb.md	1795953091
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/recipes/vlm_classifier	reviewed	notes/web/sol/source-6f65a5f201469e32.md	1795951646
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/renderers	reviewed	notes/web/sol/source-f7e72ad6f8569cfe.md	1795951644
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/renderers/glm5_3.py	insufficient source	Insufficient publisher prose	1795953768
+https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/renderers/qwen3_8.py	insufficient source	Insufficient publisher prose	1795953768
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/scripts/inkling	reviewed	notes/web/sol/source-1801d2de5c80b70b.md	1795953092
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tinker_cookbook/supervised/data.py	insufficient source	Insufficient publisher prose	1795953080
 https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/tutorials	reviewed	notes/web/sol/source-7638c6a55cfd5437.md	1795951644
@@ -1666,6 +1730,7 @@ https://huggingface.co/Mr-DS-ML-85	reviewed	notes/web/sol/source-5bb09031f46658d
 https://huggingface.co/NousResearch/Nous-Hermes-13b	reviewed	notes/web/sol/source-689d728e69d20fe4.md	1795951131
 https://huggingface.co/Qwen/Qwen3-8B	reviewed	notes/web/sol/source-3527d355ea6aed6c.md	1795953361
 https://huggingface.co/Qwen/Qwen3.5-35B-A3B	reviewed	notes/web/sol/source-e1dfb292d55fb73a.md	1795953360
+https://huggingface.co/Qwen/Qwen3.8-27B-FP8/discussions/8	reviewed	notes/web/sol/source-39033e55ad0a351d.md	1795953764
 https://huggingface.co/ResembleAI/chatterbox	reviewed	notes/web/sol/source-38af13def4ce790c.md	1795951145
 https://huggingface.co/ResembleAI/chatterbox-turbo	reviewed	notes/web/sol/source-c4fdb3af71ae18b3.md	1795951145
 https://huggingface.co/THUDM/chatglm2-6b	reviewed	notes/web/sol/source-19dd72b4869e0c7d.md	1795951161
@@ -1697,6 +1762,7 @@ https://huggingface.co/datasets/ChuGyouk/AIME-22-25/tree/refs%2Fconvert%2Fparque
 https://huggingface.co/datasets/ChuGyouk/AIME-22-25/viewer	reviewed	notes/web/sol/source-ac270cf05e7b82ea.md	1795951187
 https://huggingface.co/datasets/ChuGyouk/AIME-22-25/viewer/default/train	reviewed	notes/web/sol/source-2def0b931c6ff56f.md	1795951190
 https://huggingface.co/datasets/ChuGyouk/AIME-22-25?duplicate=true	reviewed	notes/web/sol/source-39c7b7da22415804.md	1795951302
+https://huggingface.co/datasets/HuggingFaceH4/no_robots	reviewed	notes/web/sol/source-1c88a3ba8eb79834.md	1795953766
 https://huggingface.co/datasets/MMMU/MMMU_Pro	reviewed	notes/web/sol/source-e184b8b2a6c06bd2.md	1795951291
 https://huggingface.co/datasets/MMMU/MMMU_Pro?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=mmmu_pro_standard_10_options	reviewed	notes/web/sol/source-f3f8547ceae8196a.md	1795951291
 https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual	reviewed	notes/web/sol/source-7dbb2c8af079a67e.md	1795951303
@@ -1709,12 +1775,15 @@ https://huggingface.co/datasets/Shitao/bge-m3-data	reviewed	notes/web/sol/source
 https://huggingface.co/datasets/allenai/tulu-3-sft-mixture	reviewed	notes/web/sol/source-94d9bb9dd7bbdab8.md	1795951337
 https://huggingface.co/datasets/datacurve/deep-swe	reviewed	notes/web/sol/source-7f9ff0a4f06f3ead.md	1795951330
 https://huggingface.co/datasets/datacurve/deep-swe?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=deep_swe	reviewed	notes/web/sol/source-aff5e23d800153d1.md	1795951332
+https://huggingface.co/datasets/ekacare/eka-medical-asr-evaluation-dataset	reviewed	notes/web/sol/source-c2eb6b545ce5f796.md	1795953780
 https://huggingface.co/datasets/google/IFEval	reviewed	notes/web/sol/source-b887eddbe2f718d5.md	1795953391
 https://huggingface.co/datasets/harborframework/terminal-bench	reviewed	notes/web/sol/source-c673b180959106bd.md	1795951348
 https://huggingface.co/datasets/harborframework/terminal-bench-2.1	reviewed	notes/web/sol/source-668451e4276e289d.md	1795951363
 https://huggingface.co/datasets/harborframework/terminal-bench-2.1?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=terminalbench_2_1	reviewed	notes/web/sol/source-94169f1612ce4d7f.md	1795951365
 https://huggingface.co/datasets/harborframework/terminal-bench?eval_result=thinkingmachines%2FInkling-2-Mini&leaderboard_task_id=terminalbench_4	reviewed	notes/web/sol/source-1ddd335cf888fac0.md	1795951376
 https://huggingface.co/datasets/open-thoughts/OpenThoughts3-1.2M	reviewed	notes/web/sol/source-eb4162412eade5cd.md	1795953375
+https://huggingface.co/datasets/prometheus-eval/Feedback-Collection	reviewed	notes/web/sol/source-ba7612e599b82faf.md	1795953796
+https://huggingface.co/datasets/prophetarena/Prophet-Arena-Subset-1200	reviewed	notes/web/sol/source-9effb122c85eaa11.md	1795953796
 https://huggingface.co/datasets/quora	reviewed	notes/web/sol/source-426f5579656c9a0f.md	1795953373
 https://huggingface.co/datasets/tianyi-thinks/2018-wiki-index/blob/main/chroma_db.tar.xz	reviewed	notes/web/sol/source-9ac4db7dafe2f48d.md	1795953374
 https://huggingface.co/datasets/ylecun/mnist	reviewed	notes/web/sol/source-c45f46bcc9ff2a9a.md	1795951377
@@ -1860,7 +1929,6 @@ https://jakarta.apache.org/commons/sandbox/id/uuid.html	reviewed	notes/web/sol/s
 https://jev-skills.github.io/openjev-multimodal/api	reviewed	notes/web/sol/source-48afa4ad4ec4d30b.md	1795951911
 https://jina.ai/api-dashboard	reviewed	notes/web/sol/source-0b19036bc561faca.md	1795953416
 https://jina.ai/api-dashboard/rate-limit	reviewed	notes/web/sol/source-a1beda5de717c7f4.md	1795953418
-https://jina.ai/contact-sales	reviewed	notes/web/sol/source-43ae5793cb5d39d7.md	1795953418
 https://jina.ai/embeddings	reviewed	notes/web/sol/source-1c1522a7f09c3afb.md	1795953419
 https://jina.ai/news/emnlp2026-bof-embeddings-rerankers-smalllm-for-better-search	reviewed	notes/web/sol/source-a7324d5847ab4f90.md	1795953418
 https://jina.ai/news/jina-reranker-m0-multilingual-multimodal-document-reranker	reviewed	notes/web/sol/source-1ce0f50f452dbb48.md	1795953429
@@ -2052,26 +2120,336 @@ https://ms.wikipedia.org/wiki/Senarai_kod_ISO_639-1	reviewed	notes/web/sol/sourc
 https://msdn.microsoft.com/en-us/library/windows/desktop/ms221610(v=vs.85).aspx	reviewed	notes/web/sol/source-b44bf2ed0cbd9183.md	1795953466
 https://msdn.microsoft.com/en-us/library/windows/desktop/ms682451(v=vs.85).aspx	reviewed	notes/web/sol/source-86500952ed1fdc8c.md	1795953465
 https://msdn.microsoft.com/en-us/library/windows/desktop/ms688484(v=vs.85).aspx	reviewed	notes/web/sol/source-3364a6e0dad6f204.md	1795953466
-https://msgpack.org/	partial review	14/35 chunks verified	1795953479
+https://msgpack.org/	reviewed	notes/web/sol/source-4eacc3b745c41f5e.md	1795953749
+https://mstdn.social/@cstross	insufficient source	Insufficient publisher prose	1795953720
+https://my.fsf.org/donate?mtm_campaign=fall26&mtm_source=banner	reviewed	notes/web/sol/source-6c0bd821afbedf99.md	1795953733
+https://ndif.us/	reviewed	notes/web/sol/source-2b9f835cd9624dcf.md	1795953732
+https://nemequ.github.io/hedley	reviewed	notes/web/sol/source-9ab083e4b6ff5257.md	1795953734
+https://neurojson.org/bjdata	reviewed	notes/web/sol/source-f83403aefa37fd60.md	1795953733
+https://news.ycombinator.com/item?id=3912149	reviewed	notes/web/sol/source-f87648de15d76320.md	1795953751
+https://nigeltao.github.io/blog/2021/json-with-commas-comments.html	reviewed	notes/web/sol/source-cf38582ed5d3178b.md	1795953751
+https://nl.wikipedia.org/wiki/Lijst_van_ISO_639-codes	reviewed	notes/web/sol/source-964a9ddb99031a57.md	1795953750
+https://nl.wikipedia.org/wiki/Universally_unique_identifier	reviewed	notes/web/sol/source-826474c5414974b0.md	1795953748
+https://nlohmann.me/	reviewed	notes/web/sol/source-7537054558303510.md	1795953751
+https://no.wikipedia.org/wiki/Liste_over_ISO_639-1-koder	reviewed	notes/web/sol/source-5fbeea0911b01474.md	1795953749
+https://no.wikipedia.org/wiki/Universell_unik_identifikator	reviewed	notes/web/sol/source-958a3639c209f095.md	1795953750
+https://noe.sh/dollcode	insufficient source	Insufficient publisher prose	1795953738
+https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	reviewed	notes/web/sol/source-a66ee56c4614d02f.md	1795953750
+https://ollama.com/library/inkling-2-mini/tags	reviewed	notes/web/sol/source-bea4649e6979e69c.md	1795953750
+https://ollama.com/library/inkling-2-mini:26b-a5b	reviewed	notes/web/sol/source-9cb4da147301ea0f.md	1795953750
+https://ollama.com/library/inkling-2-mini:26b-a5b-iq4_NL	reviewed	notes/web/sol/source-5ff24cf40968c801.md	1795953749
+https://ollama.com/library/inkling-2-mini:26b-a5b-nvfp4	reviewed	notes/web/sol/source-299a355332a2e5ec.md	1795953812
+https://ollama.com/library/inkling-2-mini:latest	reviewed	notes/web/sol/source-cb3f1c9ba8d64a00.md	1795953810
+https://openai.com/blog/chatgpt	reviewed	notes/web/sol/source-60cfe5fed32e34e8.md	1795953812
+https://openai.com/blog/custom-instructions-for-chatgpt	reviewed	notes/web/sol/source-bee6f50be667dd94.md	1795953810
+https://openai.com/blog/gpt-4-api-general-availability	reviewed	notes/web/sol/source-b021ff40f52f6f2f.md	1795953811
+https://openai.com/blog/openai-api	reviewed	notes/web/sol/source-609dd05a6b18eecb.md	1795953807
+https://openai.com/business/workspace-agents	reviewed	notes/web/sol/source-506b25bf134dc027.md	1795953776
+https://openai.com/index/best-practices-for-deploying-language-models	reviewed	notes/web/sol/source-1151b1e9481fafeb.md	1795954325
+https://openai.com/index/computer-using-agent	reviewed	notes/web/sol/source-7bcecf59e56dbf93.md	1795953813
+https://openai.com/index/introducing-chatgpt-agent	reviewed	notes/web/sol/source-d83da36ac7616de8.md	1795953761
+https://openai.com/index/introducing-deep-research	reviewed	notes/web/sol/source-8fec3ef3a97d447c.md	1795953811
+https://openai.com/index/introducing-the-codex-app	reviewed	notes/web/sol/source-95c4bda555e0bea3.md	1795953811
+https://openai.com/index/new-and-improved-content-moderation-tooling	reviewed	notes/web/sol/source-0171bc8d7e7557b0.md	1795954311
+https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model	reviewed	notes/web/sol/source-34bbf7d2ebef8941.md	1795954295
+https://openai.com/o1	reviewed	notes/web/sol/source-90b3a9520ffec0d7.md	1795953809
+https://openai.com/solutions/use-case/agents	reviewed	notes/web/sol/source-1c49969f78029faf.md	1795953795
+https://openclaw.ai/	reviewed	notes/web/sol/source-a80910fb45445bc7.md	1795953812
+https://openclaw.org/	reviewed	notes/web/sol/source-8137d65105f91d88.md	1795953824
+https://opencollective.com/json-schema	reviewed	notes/web/sol/source-4f65cd333814c37b.md	1795953828
+https://openrouter.ai/thinkingmachines/inkling-2-mini	reviewed	notes/web/sol/source-2b43827f7a94f632.md	1795953824
+https://openslr.org/12	reviewed	notes/web/sol/source-532f4b4451c9bc92.md	1795953825
+https://opensource.org/licenses/Apache-2.0	reviewed	notes/web/sol/source-7c75c9068448b390.md	1795953825
+https://opensource.org/licenses/MIT	reviewed	notes/web/sol/source-91364d39846cffe4.md	1795953824
+https://openwrt.org/docs/guide-developer/mac.address	reviewed	notes/web/sol/source-187b177b7b61a8a8.md	1795953826
 https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	reviewed	notes/web/sol/source-2c30aab3e1040803.md	1795948382
+https://percona.com/blog/2014/12/19/store-uuid-optimized-way	reviewed	notes/web/sol/source-aa0432032a119d57.md	1795953824
+https://platform.kimi.com/	reviewed	notes/web/sol/source-537a17c6196b83ad.md	1795953841
+https://platform.kimi.com/console/api-keys	insufficient source	Insufficient publisher prose	1795953813
+https://platform.kimi.com/docs/api/chat	reviewed	notes/web/sol/source-1246916fdab90ccb.md	1795953829
+https://platform.kimi.com/docs/api/join-the-community	reviewed	notes/web/sol/source-e9eac9a8442994d1.md	1795953824
+https://platform.kimi.com/docs/api/messages	reviewed	notes/web/sol/source-9e2f72a245bdff62.md	1795953827
+https://platform.kimi.com/docs/api/models-overview	reviewed	notes/web/sol/source-19aecd95ff0e5586.md	1795953825
+https://platform.kimi.com/docs/api/responses	reviewed	notes/web/sol/source-536a668d5aa57c99.md	1795953841
+https://platform.kimi.com/docs/guide/claude-code-kimi	reviewed	notes/web/sol/source-a5e98acd109b2dbe.md	1795953840
+https://platform.kimi.com/docs/guide/codex-kimi	reviewed	notes/web/sol/source-d973734ebee3d4c3.md	1795953840
+https://platform.kimi.com/docs/guide/kimi-code-cli	reviewed	notes/web/sol/source-7cb3317e9134ce09.md	1795953856
+https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart	reviewed	notes/web/sol/source-26f7ffe0843cbba5.md	1795953847
 https://platform.moonshot.cn/docs/api/caching	reviewed	notes/web/sol/source-e6e7ad81af998bc3.md	1795944674
 https://platform.openai.com/docs/api-reference/chat	reviewed	notes/web/sol/source-ef63818ccfcba9a0.md	1795952635
 https://platform.openai.com/docs/api-reference/completions	reviewed	notes/web/sol/source-10fe8028e76ea501.md	1795952633
 https://platform.openai.com/docs/api-reference/embeddings	reviewed	notes/web/sol/source-f28688a03c39d96c.md	1795952633
 https://platform.openai.com/docs/api-reference/models	reviewed	notes/web/sol/source-b2f4f4765c11f856.md	1795952634
+https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages	reviewed	notes/web/sol/source-687146f8d4a10a88.md	1795953855
+https://platform.openai.com/docs/guides/batch	reviewed	notes/web/sol/source-54da17a685ad05ed.md	1795953855
 https://platform.openai.com/docs/guides/function-calling	reviewed	notes/web/sol/source-90f2bf11e4fb71c8.md	1795952651
+https://platform.openai.com/playground	insufficient source	Insufficient publisher prose	1795953829
+https://play.google.com/store/apps/details?id=com.arm.aichat	reviewed	notes/web/sol/source-cb4ab038097c9ee1.md	1795953840
+https://play.google.com/store/books/details?id=PctFEAAAQBAJ	reviewed	notes/web/sol/source-ea2619be6517c862.md	1795953840
+https://play.jqlang.org/	reviewed	notes/web/sol/source-ddff347fe1e757c9.md	1795953839
+https://pretty-radio-b75.notion.site/DeepCoder-A-Fully-Open-Source-14B-Coder-at-O3-mini-Level-1cf81902c14680b3bee5eb349a512a51	reviewed	notes/web/sol/source-0eec529f04ae0b44.md	1795953868
+https://probot.github.io/	reviewed	notes/web/sol/source-c29251abfe5c0677.md	1795953867
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html	reviewed	notes/web/sol/source-8bb9bfcef4264762.md	1795953868
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html	reviewed	notes/web/sol/source-a9e2ea0259bd9d9e.md	1795953868
+https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html	reviewed	notes/web/sol/source-aed2552030b5dcff.md	1795953869
+https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html	reviewed	notes/web/sol/source-a832c29b0857414e.md	1795953870
+https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	reviewed	notes/web/sol/source-38f692bea6d5261b.md	1795953869
+https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	reviewed	notes/web/sol/source-1cc349d8b5f46499.md	1795953870
+https://pt.wikipedia.org/wiki/Identificador_%C3%BAnico_universal	reviewed	notes/web/sol/source-4dfc12da4cb5e6e8.md	1795953868
+https://pt.wikipedia.org/wiki/Lista_de_c%C3%B3digos_de_idioma_ISO_639	reviewed	notes/web/sol/source-3b1922569c7c84a6.md	1795953868
+https://pusher.com/blog/how-latency-affects-user-engagement	reviewed	notes/web/sol/source-7b5e8cdc4ce17551.md	1795953869
+https://pydantic.dev/	reviewed	notes/web/sol/source-e90df200d5b6f20e.md	1795953870
 https://python.langchain.com/docs/modules/chains	reviewed	notes/web/sol/source-872e37cc4ce02887.md	1795944674
+https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db	reviewed	notes/web/sol/source-5e7a28e523801688.md	1795953881
+https://pytorch.org/blog/flash-decoding	reviewed	notes/web/sol/source-ff121b570cdbfa42.md	1795953881
+https://raw.githubusercontent.com/yhirose/cpp-httplib/refs/heads/master/httplib.h	reviewed	notes/web/sol/source-59708b3553ff333e.md	1795953951
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.md	reviewed	notes/web/sol/source-7ed44eff3cfdfe0f.md	1795953950
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Small	reviewed	notes/web/sol/source-da2fbd6ba87d2db4.md	1795953951
+https://redis.io/docs/latest/operate/rs/references	reviewed	notes/web/sol/source-007e05849678aeef.md	1795953948
+https://replicate.com/pricing	reviewed	notes/web/sol/source-8964e0a6241276f5.md	1795953951
+https://replit.com/site/ghostwriter	reviewed	notes/web/sol/source-974a16d902d5ef42.md	1795953950
+https://research.character.ai/optimizing-inference	reviewed	notes/web/sol/source-15c1256fd77e565f.md	1795953951
+https://resources.nvidia.com/en-us-tensor-core	reviewed	notes/web/sol/source-35089228616a9ec8.md	1795953951
+https://reuse.software/	reviewed	notes/web/sol/source-80f768d9235e7f35.md	1795953949
+https://rfc-editor.org/	reviewed	notes/web/sol/source-56bf964244c09aee.md	1795953979
+https://rimworldgame.com/	reviewed	notes/web/sol/source-f3e30a4f300092df.md	1795953978
+https://ro.wikipedia.org/wiki/Lista_codurilor_ISO_639-1	reviewed	notes/web/sol/source-2f7d14dc9d385b23.md	1795953978
+https://rocm.docs.amd.com/projects/install-on-linux/en/latest/tutorial/quick-start.html	reviewed	notes/web/sol/source-f272194b1ca906bf.md	1795953990
+https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2_ISO_639-1	reviewed	notes/web/sol/source-925c0718bd084b8d.md	1795953978
+https://ru.wikipedia.org/wiki/UUID	reviewed	notes/web/sol/source-d8122483b0968c12.md	1795953979
+https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	reviewed	notes/web/sol/source-05fa3d7847820dcc.md	1795954007
+https://savannah.gnu.org/	reviewed	notes/web/sol/source-30434d422ab693fd.md	1795954006
+https://savannah.gnu.org/projects/bash	reviewed	notes/web/sol/source-f834ed6de88d884e.md	1795954004
+https://scalingintelligence.stanford.edu/	reviewed	notes/web/sol/source-11fd69d2e12e88d2.md	1795954007
+https://scan.coverity.com/	reviewed	notes/web/sol/source-c70ccc66de057560.md	1795954006
+https://scan.coverity.com/projects/nlohmann-json	reviewed	notes/web/sol/source-cc3de3f3aa7017d7.md	1795954006
+https://search.worldcat.org/issn/0036-1445	insufficient source	Insufficient publisher prose	1795953994
+https://segment.com/blog/a-brief-history-of-the-uuid	reviewed	notes/web/sol/source-7b6e64bb97ce3006.md	1795954007
+https://semgrep.dev/	reviewed	notes/web/sol/source-e5277db834ecc4d3.md	1795954034
+https://semver.org/	reviewed	notes/web/sol/source-0d609346646c6e83.md	1795954035
+https://sharegpt.com/	reviewed	notes/web/sol/source-ddfd289081da9625.md	1795954033
+https://shop.fsf.org/	reviewed	notes/web/sol/source-05d8b14b7550049d.md	1795954036
+https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	reviewed	notes/web/sol/source-fa7e06bbdf8e420d.md	1795954056
+https://soul.md/	reviewed	notes/web/sol/source-489c95aa3c41b200.md	1795954034
+https://spacestation13.com/	reviewed	notes/web/sol/source-247967f45d26601d.md	1795954034
+https://spack.io/	reviewed	notes/web/sol/source-5a09f34b6fcea549.md	1795954034
 https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions	insufficient source	Insufficient publisher prose	1795944675
+https://spdx.github.io/spdx-spec/v2.3.1/SPDX-license-expressions	reviewed	notes/web/sol/source-9ad7283c72a2f231.md	1795954036
+https://squidfunk.github.io/mkdocs-material	reviewed	notes/web/sol/source-d4963b40185ea72f.md	1795954035
+https://sr.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%B0%D0%BA_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B0	reviewed	notes/web/sol/source-d6a4a5e8030a144f.md	1795954035
+https://standards.iso.org/iso/639/ed-2/en/Access%20to%20the%20databases%20of%20the%20ISO%20639%20Language%20Code.pdf	reviewed	notes/web/sol/source-9a1a616e74b43859.md	1795954035
+https://status.jina.ai/	reviewed	notes/web/sol/source-6e1a7bf0bd42455c.md	1795954057
+https://steamcommunity.com/id/isolyth	reviewed	notes/web/sol/source-efc021ee79588aa0.md	1795954056
+https://steipete.me/	reviewed	notes/web/sol/source-83db8d1ada113c68.md	1795954055
+https://store.steampowered.com/app/1161580/Hardspace_Shipbreaker	reviewed	notes/web/sol/source-5b74365243b2134b.md	1795954056
+https://store.steampowered.com/app/1162750/Songs_of_Syx	reviewed	notes/web/sol/source-0fb9e7b89ec335fa.md	1795954055
+https://store.steampowered.com/app/1262350/SIGNALIS	reviewed	notes/web/sol/source-5986779781f036c0.md	1795954055
+https://store.steampowered.com/app/206190/Gunpoint	reviewed	notes/web/sol/source-eaf8fccfda279d54.md	1795954055
+https://store.steampowered.com/app/220200/Kerbal_Space_Program	reviewed	notes/web/sol/source-a30913f35fabe76e.md	1795954056
+https://store.steampowered.com/app/223830/Xenonauts	reviewed	notes/web/sol/source-90966fa2c26eb1d4.md	1795954054
+https://store.steampowered.com/app/233450/Prison_Architect	reviewed	notes/web/sol/source-6295519eefc85def.md	1795954055
+https://store.steampowered.com/app/268130/Heat_Signature	reviewed	notes/web/sol/source-3f4d39032eb8b543.md	1795954056
+https://store.steampowered.com/app/323190/Frostpunk	reviewed	notes/web/sol/source-ed04c90af0934f33.md	1795954055
+https://store.steampowered.com/app/362620/Software_Inc	reviewed	notes/web/sol/source-cdb91d2115b59349.md	1795954069
+https://store.steampowered.com/app/378540/The_Surge	reviewed	notes/web/sol/source-1a62ef151422d938.md	1795954069
+https://store.steampowered.com/app/480490/Prey	reviewed	notes/web/sol/source-f6c4188b704928dc.md	1795954069
+https://store.steampowered.com/app/558990/Opus_Magnum	reviewed	notes/web/sol/source-d4069f05a0f87eb9.md	1795954067
+https://store.steampowered.com/app/753640/Outer_Wilds	reviewed	notes/web/sol/source-90bba89bdaed0714.md	1795954069
+https://store.steampowered.com/app/846030/V_Rings_of_Saturn	reviewed	notes/web/sol/source-4757df23528da0b6.md	1795954068
+https://store.steampowered.com/app/870780/Control_Ultimate_Edition	reviewed	notes/web/sol/source-b0d05b0ac4bdcf03.md	1795954070
+https://substack.com/ccpa	reviewed	notes/web/sol/source-7c0825c896c2b324.md	1795954069
+https://substack.com/privacy	reviewed	notes/web/sol/source-9bf9371aab052e92.md	1795954070
+https://substack.com/tos	reviewed	notes/web/sol/source-ceee1029992373b5.md	1795954071
+https://support.elastic.co/	insufficient source	Insufficient publisher prose	1795954071
+https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_spr%C3%A5kkoder_i_ISO_639	reviewed	notes/web/sol/source-828037d672c699ba.md	1795954082
+https://ta.wikipedia.org/wiki/%E0%AE%90.%E0%AE%8E%E0%AE%9A%E0%AF%81.%E0%AE%93_639-1_%E0%AE%95%E0%AF%81%E0%AE%B1%E0%AE%BF%E0%AE%AF%E0%AF%80%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D	reviewed	notes/web/sol/source-cf512617423cf987.md	1795954100
+https://te.wikipedia.org/wiki/ISO_639_%E0%B0%AD%E0%B0%BE%E0%B0%B7%E0%B0%BE_%E0%B0%95%E0%B1%8B%E0%B0%A1%E0%B1%8D%E2%80%8C%E0%B0%B2_%E0%B0%9C%E0%B0%BE%E0%B0%AC%E0%B0%BF%E0%B0%A4%E0%B0%BE	reviewed	notes/web/sol/source-54d2f8b359a16467.md	1795954099
+https://termux.dev/en	reviewed	notes/web/sol/source-9b3f7b1999995336.md	1795954098
+https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A3%E0%B8%AB%E0%B8%B1%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2_ISO_639-1	reviewed	notes/web/sol/source-6fb82405d6de7d85.md	1795954098
+https://thinkingmachines.ai/blog/end-to-end-4-bit-training	reviewed	notes/web/sol/source-811406bb47719439.md	1795954100
+https://thinkingmachines.ai/blog/on-policy-distillation	reviewed	notes/web/sol/source-1a957e0698f58c78.md	1795954101
+https://thinkingmachines.ai/blog/the-future-worth-building-is-human	reviewed	notes/web/sol/source-d29670f349f266c8.md	1795954098
 https://thinkingmachines.ai/documents/inkling-2-small-public-summary-training-content.docx	reviewed	notes/web/sol/source-3a6fb11c001733bd.md	1795949950
 https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf	reviewed	notes/web/sol/source-529d90277850c29b.md	1795948409
 https://thinkingmachines.ai/documents/inkling-small-public-summary-training-content.pdf	reviewed	notes/web/sol/source-0e147bb5e1c1980c.md	1795948409
+https://thinkingmachines.ai/legal/terms	reviewed	notes/web/sol/source-9ba2e3e36e52ad55.md	1795954115
 https://thinkingmachines.ai/model-acceptable-use-policy	reviewed	notes/web/sol/source-2a0680eb27eebd43.md	1795944687
+https://thinkingmachines.ai/model-card/tml-d24-varloop-research	reviewed	notes/web/sol/source-ce380b4fb3d278b1.md	1795954113
+https://thinkingmachines.ai/news/inkling-2-small	reviewed	notes/web/sol/source-e5707d4ca802e66e.md	1795954114
+https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent	reviewed	notes/web/sol/source-e72c6917a99671aa.md	1795954115
 https://thinkingmachines.ai/training-data-documentation	reviewed	notes/web/sol/source-2deffce3d3b1109e.md	1795944687
+https://tinker-docs.thinkingmachines.ai/	reviewed	notes/web/sol/source-ad73001a6aca368f.md	1795954128
+https://tinker-docs.thinkingmachines.ai/cookbook/inkling	reviewed	notes/web/sol/source-1669453f84027ee5.md	1795954115
+https://tinker-docs.thinkingmachines.ai/cookbook/inkling/audio	reviewed	notes/web/sol/source-1af9920f5c3dd21d.md	1795954127
+https://tinker-docs.thinkingmachines.ai/cookbook/inkling/images	reviewed	notes/web/sol/source-c24b7393e1b1d7ec.md	1795954126
+https://tinker-docs.thinkingmachines.ai/cookbook/inkling/thinking-effort	reviewed	notes/web/sol/source-bcd8fa9e28d07e7c.md	1795954128
+https://tinker-docs.thinkingmachines.ai/cookbook/preferences/dpo-guide	reviewed	notes/web/sol/source-e105e285d876eb03.md	1795954127
+https://tinker-docs.thinkingmachines.ai/tinker/api-reference/samplingclient	reviewed	notes/web/sol/source-d30d33076468f7dc.md	1795954129
+https://tinker-docs.thinkingmachines.ai/tinker/api-reference/serviceclient	reviewed	notes/web/sol/source-205ba0ccd35b80de.md	1795954129
+https://tinker-docs.thinkingmachines.ai/tinker/losses	reviewed	notes/web/sol/source-e3198f7548874e9c.md	1795954127
+https://tinker-docs.thinkingmachines.ai/tinker/models	reviewed	notes/web/sol/source-4814bdfa586d672d.md	1795954126
+https://tinker-docs.thinkingmachines.ai/tinker/quickstart	reviewed	notes/web/sol/source-d5c1e3a9a2cb8105.md	1795954128
+https://tinker-docs.thinkingmachines.ai/tutorials	reviewed	notes/web/sol/source-633b6f02164506e7.md	1795954128
+https://tinker-docs.thinkingmachines.ai/tutorials/advanced/sequence-extension	reviewed	notes/web/sol/source-a0e6f3ade713fa57.md	1795954128
+https://tinker-docs.thinkingmachines.ai/tutorials/core-concepts/rendering	reviewed	notes/web/sol/source-95a27b90395f6bc8.md	1795954170
+https://tinyurl.com/brmnma2a	reviewed	notes/web/sol/source-4487619628e14410.md	1795954142
+https://tiswww.case.edu/php/chet/bash/bashtop.html	reviewed	notes/web/sol/source-2bdcba0cf39346a7.md	1795954141
+https://tools.ietf.org/html/draft-iab-protocol-maintenance-01	reviewed	notes/web/sol/source-ba62d61369e7eb29.md	1795954158
+https://tools.ietf.org/html/rfc6901	reviewed	notes/web/sol/source-e447c98b9082cad1.md	1795954157
+https://tools.ietf.org/html/rfc6902	reviewed	notes/web/sol/source-88c2f0add11568bf.md	1795954158
+https://tools.ietf.org/html/rfc7396	reviewed	notes/web/sol/source-90e7a2a653027911.md	1795954158
+https://tools.ietf.org/html/rfc8259	reviewed	notes/web/sol/source-3185ebd63f004c32.md	1795954158
+https://tr.wikipedia.org/wiki/Evrensel_olarak_benzersiz_tan%C4%B1mlay%C4%B1c%C4%B1	reviewed	notes/web/sol/source-1a31bdde4b6c3f15.md	1795954158
+https://translationproject.org/domain/bash.html	reviewed	notes/web/sol/source-ec3c4448d971231b.md	1795954157
+https://translationproject.org/html/welcome.html	reviewed	notes/web/sol/source-979a28c1c14705ee.md	1795954156
+https://twitter.com/DimitrisPapail/status/1658091355632189440	reviewed	notes/web/sol/source-b563280670dfd61a.md	1795954169
+https://twitter.com/GregKamradt/status/1722386725635580292	reviewed	notes/web/sol/source-12fb29126a5c7bc9.md	1795954171
+https://twitter.com/GregKamradt/status/1727018183608193393	reviewed	notes/web/sol/source-252d8182f203b4fb.md	1795954170
+https://twitter.com/GregKamradt/status/1729573848893579488	reviewed	notes/web/sol/source-c8195cd1191aa4fe.md	1795954170
+https://ubuntu.com/download	reviewed	notes/web/sol/source-640d06af9e270b69.md	1795954170
+https://uccl-project.github.io/posts/kv-transfer-engine	reviewed	notes/web/sol/source-99ba603ddb4b815e.md	1795954172
+https://ui.endpoints.huggingface.co/	reviewed	notes/web/sol/source-f227af3a1e19f529.md	1795954174
+https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BC%D0%BE%D0%B2%D0%BD%D0%B8%D1%85_%D0%BA%D0%BE%D0%B4%D1%96%D0%B2_ISO_639	reviewed	notes/web/sol/source-4f94a62164bf5247.md	1795954173
+https://uk.wikipedia.org/wiki/UUID	reviewed	notes/web/sol/source-4fc64d1d65c4ebe7.md	1795954173
+https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	reviewed	notes/web/sol/source-1d39ae09dee39446.md	1795954172
+https://ur.wikipedia.org/wiki/%D8%A2%DB%8C%D8%B2%D9%88_639-1_%D8%B1%D9%85%D9%88%D8%B2_%DA%A9%DB%8C_%D9%81%DB%81%D8%B1%D8%B3%D8%AA	reviewed	notes/web/sol/source-5fc0d28f6aa34be5.md	1795954170
+https://url.spec.whatwg.org/	reviewed	notes/web/sol/source-3d0da7a961d5fb1a.md	1795954188
+https://valgrind.org/	reviewed	notes/web/sol/source-327c867742cfddcf.md	1795954185
+https://visualstudio.microsoft.com/	reviewed	notes/web/sol/source-f4f391a6f13d6863.md	1795954186
+https://visualstudio.microsoft.com/vs/community	reviewed	notes/web/sol/source-8c3781ac65917082.md	1795954186
+https://vllm.ai/blog/2026-11-20-inkling2-mini	reviewed	notes/web/sol/source-227c0cb62bf0dc78.md	1795954186
+https://vulkan.lunarg.com/doc/sdk/latest/linux/getting_started.html	reviewed	notes/web/sol/source-be4c54723cfb90b3.md	1795954186
+https://vulkan.lunarg.com/doc/sdk/latest/mac/getting_started.html	reviewed	notes/web/sol/source-2615a4e6f6e38a6b.md	1795954186
+https://vulkan.lunarg.com/sdk/home	reviewed	notes/web/sol/source-8ab37c52ac808f1a.md	1795954185
+https://web.archive.org/web/20060709042853/http://www.h2database.com/html/advanced.html	reviewed	notes/web/sol/source-5067059418394054.md	1795954218
+https://web.archive.org/web/20100606190843/http://msdn.microsoft.com/en-us/library/ms189786.aspx	reviewed	notes/web/sol/source-0dbe84791df77b54.md	1795954215
+https://web.archive.org/web/20100707054658/http://www.opengroup.org/onlinepubs/9629399/apdxa.htm	reviewed	notes/web/sol/source-8f368f56d98c0d7b.md	1795954219
+https://web.archive.org/web/20101207164330/http://www.opengroup.org/onlinepubs/9696989899/chap5.htm	reviewed	notes/web/sol/source-39d62e38f2125a74.md	1795954231
+https://web.archive.org/web/20110404225440/http://standards.ieee.org/develop/regauth	reviewed	notes/web/sol/source-b0618ae6367f8839.md	1795954218
+https://web.archive.org/web/20170706124947/https://msdn.microsoft.com/en-us/library/windows/desktop/ms688484(v=vs.85).aspx	reviewed	notes/web/sol/source-b8099565ce541b0c.md	1795954217
+https://web.archive.org/web/20170928193238/https://msdn.microsoft.com/en-us/library/windows/desktop/ms221610(v=vs.85).aspx	reviewed	notes/web/sol/source-76c223f9af93c37f.md	1795954215
+https://web.archive.org/web/20171122153553/https://msdn.microsoft.com/en-us/library/windows/desktop/ms682451(v=vs.85).aspx	reviewed	notes/web/sol/source-f70c29ff4823d1f0.md	1795954230
+https://web.archive.org/web/20180309050713/https://www.postgresql.org/docs/9.4/static/datatype-uuid.html	reviewed	notes/web/sol/source-13a3480960c7af15.md	1795954231
+https://web.archive.org/web/20180309054754/https://www.postgresql.org/docs/9.6/static/uuid-ossp.html	reviewed	notes/web/sol/source-17b61de218d87f21.md	1795954230
+https://web.archive.org/web/20180309054803/https://www.postgresql.org/docs/9.6/static/pgcrypto.html	reviewed	notes/web/sol/source-1fcf9aa01d1350a3.md	1795954231
+https://web.archive.org/web/20180404143824/https://xml.coverpages.org/iso639a.html	reviewed	notes/web/sol/source-5820a121de5b24fc.md	1795954231
+https://web.archive.org/web/20190428235442/https://www.loc.gov/standards/iso639-2/php/code_changes.php	reviewed	notes/web/sol/source-cb7448c5e8c8832d.md	1795954232
+https://web.archive.org/web/20200126111529/https://www.zdnet.com/article/tracking-melissas-alter-egos	reviewed	notes/web/sol/source-3c58e391ee320060.md	1795954231
+https://web.archive.org/web/20201129230946/https://www.percona.com/blog/2014/12/19/store-uuid-optimized-way	reviewed	notes/web/sol/source-2e01ab372d12a0d6.md	1795954232
+https://web.archive.org/web/20210207161900/https://docs.python.org/3/whatsnew/2.5.html	reviewed	notes/web/sol/source-21e7e84ca5853e36.md	1795954249
+https://web.archive.org/web/20210224032334/https://opensource.apple.com/source/CF/CF-299.35/Base.subproj/uuid.c.auto.html	reviewed	notes/web/sol/source-3f3498599cb62025.md	1795954248
+https://web.archive.org/web/20210604064347/https://www.uuidtools.com/uuid-versions-explained	reviewed	notes/web/sol/source-23362f1ad79ca26e.md	1795954249
+https://web.archive.org/web/20210604064356/https://duo.com/labs/tech-notes/breaking-down-uuids	reviewed	notes/web/sol/source-8cf65363b237cd07.md	1795954247
+https://web.archive.org/web/20220408125855/http://upnp.org/resources/draft-leach-uuids-guids-00.txt	reviewed	notes/web/sol/source-e4be3682b031a0e1.md	1795954249
+https://web.archive.org/web/20221017151756/http://repositorium.sdum.uminho.pt/bitstream/1822/36065/1/1159.pdf	reviewed	notes/web/sol/source-f20df5a778064473.md	1795954262
+https://web.archive.org/web/20221017154834/https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	reviewed	notes/web/sol/source-1d5165668db5093a.md	1795954261
+https://web.archive.org/web/20221018104430/https://openwrt.org/docs/guide-developer/mac.address	reviewed	notes/web/sol/source-2dc44f3259f954f9.md	1795954261
+https://web.archive.org/web/20221106211455/https://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	notes/web/sol/source-7bdbcb056db7792c.md	1795954262
+https://web.archive.org/web/20240809153155/https://superuser.com/questions/932651/mac-addresses-for-virtual-machines	reviewed	notes/web/sol/source-90e71f0de276e3a7.md	1795954261
+https://web.archive.org/web/20250722215149/https://learn.microsoft.com/en-us/dotnet/api/system.guid.tobytearray?view=net-9.0	reviewed	notes/web/sol/source-f573cfd1b3fa75aa.md	1795954276
+https://web.archive.org/web/20251107001604/https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.667-201210-I%21%21PDF-E&lang=e	reviewed	notes/web/sol/source-b3cd901f97741a3c.md	1795954276
+https://web.archive.org/web/20251118193654/https://uefi.org/htmlspecs/ACPI_Spec_6_4_html/21_ACPI_Data_Tables_and_Table_Def_Language/ACPI_Data_Tables.html	reviewed	notes/web/sol/source-60fd85682d73544c.md	1795954289
+https://web.archive.org/web/20251228060548/https://lwn.net/Articles/895444	reviewed	notes/web/sol/source-ed357b16e1175dc0.md	1795954290
+https://web.archive.org/web/20260508193148/https://www.rfc-editor.org	reviewed	notes/web/sol/source-69d96372cce506dd.md	1795954287
+https://web.libera.chat/	insufficient source	Insufficient publisher prose	1795954277
+https://workspace.google.com/solutions/ai	reviewed	notes/web/sol/source-f008d72d63f402a0.md	1795954289
+https://www.aclweb.org/anthology/2020.emnlp-demos.6	reviewed	notes/web/sol/source-6513d59a59f645a9.md	1795954290
+https://www.aclweb.org/anthology/W/W16/W16-2301	reviewed	notes/web/sol/source-ffca4b9ae6368db2.md	1795954291
+https://www.anthropic.com/index/100k-context-windows	reviewed	notes/web/sol/source-b1525886b462dbfa.md	1795954291
+https://www.anthropic.com/index/introducing-claude	reviewed	notes/web/sol/source-f5041642fb213c07.md	1795954290
+https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	reviewed	notes/web/sol/source-270c90d14572851f.md	1795954291
+https://www.antipope.org/charlie/blog-static/2020/10/the-laundry-files-an-updated-c.html	reviewed	notes/web/sol/source-f599b12c177ea75e.md	1795954318
 https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html	reviewed	notes/web/sol/source-86bf3c47dd869ca9.md	1795945462
+https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando.html	reviewed	notes/web/sol/source-5ac920f21bfcf763.md	1795954454
+https://www.antipope.org/charlie/blog-static/fiction/accelerando/toughguide.html	reviewed	notes/web/sol/source-1c05fcc047c2f51b.md	1795954476
+https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1	reviewed	notes/web/sol/source-7a1dd3b9bcc14d05.md	1795954481
+https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-source-leaderboard-for-llm	reviewed	notes/web/sol/source-f55ed20cc057a43d.md	1795954474
+https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference	reviewed	notes/web/sol/source-95c361d38048bd83.md	1795954481
+https://www.appveyor.com/	reviewed	notes/web/sol/source-08a9dd5cebcd54a2.md	1795954476
+https://www.barnesandnoble.com/w/diaspora-greg-egan/1103660671?ean=2940154009611	reviewed	notes/web/sol/source-7aedc4ace033710e.md	1795954480
+https://www.bestpractices.dev/projects/289	reviewed	notes/web/sol/source-3826d3265958a1a5.md	1795954493
+https://www.bing.com/chat	reviewed	notes/web/sol/source-8464b249ed367e9f.md	1795954494
+https://www.clickssl.net/blog/best-ssl-certificate-providers	reviewed	notes/web/sol/source-01cc4e660bd3c6e5.md	1795954493
+https://www.codacy.com/	reviewed	notes/web/sol/source-206a62a840213c63.md	1795954493
+https://www.cursor.com/	reviewed	notes/web/sol/source-bbba856f6f338511.md	1795954493
+https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	reviewed	notes/web/sol/source-9da4da0ac3db1acb.md	1795954495
 https://www.doi.org/	reviewed	notes/web/sol/source-770d35522c1668bf.md	1795944687
+https://www.doi.org/the-community/what-are-registration-agencies	reviewed	notes/web/sol/source-317fca7f915a498f.md	1795954494
+https://www.doi.org/the-foundation/about-us	reviewed	notes/web/sol/source-ec690794162f547c.md	1795954494
+https://www.doi.org/the-identifier/what-is-a-doi	reviewed	notes/web/sol/source-ab54ae58b4d7d8ff.md	1795954505
+https://www.elastic.co/contact	reviewed	notes/web/sol/source-57ac561f56672cfe.md	1795954506
+https://www.factorio.com/	reviewed	notes/web/sol/source-0685bc7f9533b71d.md	1795954506
+https://www.fsf.org/about/dmca-notice	reviewed	notes/web/sol/source-082481a0d774d1ee.md	1795954506
+https://www.fsf.org/appeal?mtm_campaign=fall26&mtm_source=banner	reviewed	notes/web/sol/source-bd9ce69b2800f97c.md	1795954506
+https://www.fsf.org/associate/support_freedom?referrer=4052	reviewed	notes/web/sol/source-b23fc47c9aa2f6bb.md	1795954510
+https://www.github.com/nlohmann/json/issues/958	insufficient source	Insufficient publisher prose	1795954495
+https://www.gmicloud.ai/	reviewed	notes/web/sol/source-01b4c965c505771c.md	1795954508
+https://www.gnu.org/contact	reviewed	notes/web/sol/source-db40550a1e5f83e4.md	1795954509
+https://www.gnu.org/help	reviewed	notes/web/sol/source-8acd22bac2a0321b.md	1795954507
+https://www.gnu.org/licenses/gpl.html	reviewed	notes/web/sol/source-8ea2921c3e997b33.md	1795954510
+https://www.gnu.org/manual	reviewed	notes/web/sol/source-862e43185791b1a2.md	1795954536
+https://www.gnu.org/prep/ftp.html	reviewed	notes/web/sol/source-ac6de29d78492fe3.md	1795954536
+https://www.gnu.org/server/standards/README.translations.html	reviewed	notes/web/sol/source-50626d39084c08f9.md	1795954538
 https://www.gnu.org/software/bash	reviewed	notes/web/sol/source-3e773d2e2d27f5c2.md	1795952647
+https://www.gnu.org/software/bash/manual	reviewed	notes/web/sol/source-1fbf04fb25ea0db5.md	1795954537
+https://www.goodfire.com/	reviewed	notes/web/sol/source-dcd57e3366fdcb21.md	1795954537
+https://www.goodfire.com/research/interpreting-inkling-2-mini	reviewed	notes/web/sol/source-b3a23517ad094991.md	1795954538
+https://www.goodreads.com/author/show/15241440.Exurb1a	reviewed	notes/web/sol/source-d598e108995ff13b.md	1795954537
+https://www.goodreads.com/book/17866/questions	reviewed	notes/web/sol/source-7df5180ab20c319f.md	1795954538
+https://www.goodreads.com/book/58245377/questions	reviewed	notes/web/sol/source-7a467a140e1c2498.md	1795954537
 https://www.goodreads.com/book/show/17866.Glasshouse	reviewed	notes/web/sol/source-a5cafb668862226c.md	1795946097
+https://www.goodreads.com/book/show/17866/reviews?reviewFilters=eyJhZnRlciI6Ik16SXpMREV6TlRFeE56YzRNekl3TURBIn0%3D	reviewed	notes/web/sol/source-94092e64347d310c.md	1795954564
 https://www.goodreads.com/book/show/58245377-geometry-for-ocelots	reviewed	notes/web/sol/source-b6a63e5e30ff1023.md	1795946098
+https://www.goodreads.com/book/show/58245377/reviews?reviewFilters=eyJhZnRlciI6Ik1qTXdMREUyTkRrNE5ETTJPRGcxTkRBIn0%3D	reviewed	notes/web/sol/source-2b50feb2f24975d5.md	1795954552
+https://www.goodreads.com/genres/audiobook	reviewed	notes/web/sol/source-3a1ecfdc0fc58f7e.md	1795954551
+https://www.goodreads.com/genres/contemporary	reviewed	notes/web/sol/source-645b78c402d23ea8.md	1795954550
+https://www.goodreads.com/genres/cyberpunk	reviewed	notes/web/sol/source-f20215bc5e5555be.md	1795954551
+https://www.goodreads.com/genres/dystopia	reviewed	notes/web/sol/source-bb351f815b11a570.md	1795954551
+https://www.goodreads.com/genres/fantasy	reviewed	notes/web/sol/source-6ce76539bfb31c1d.md	1795954552
+https://www.goodreads.com/genres/fiction	reviewed	notes/web/sol/source-69201d4289307529.md	1795954550
+https://www.goodreads.com/genres/novels	reviewed	notes/web/sol/source-fd48e91d7ef5ca36.md	1795954551
+https://www.goodreads.com/genres/philosophy	reviewed	notes/web/sol/source-962a17318c13ab70.md	1795954552
+https://www.goodreads.com/genres/science-fiction	reviewed	notes/web/sol/source-6645867446f68fcd.md	1795954564
+https://www.goodreads.com/genres/science-fiction-fantasy	reviewed	notes/web/sol/source-85f5dc4f0426252a.md	1795954566
+https://www.goodreads.com/review/list/113980?shelf=english-lit	reviewed	notes/web/sol/source-1fda72aed8101f99.md	1795954566
+https://www.goodreads.com/review/list/113980?shelf=genderfuck	reviewed	notes/web/sol/source-c1997b49f73efa96.md	1795954563
+https://www.goodreads.com/review/list/113980?shelf=queerlit	reviewed	notes/web/sol/source-5e97089b1630e9db.md	1795954567
+https://www.goodreads.com/review/list/117544?shelf=2007hugonominees	reviewed	notes/web/sol/source-820b90a58befdb9b.md	1795954564
+https://www.goodreads.com/review/list/1188122?shelf=2022-read	reviewed	notes/web/sol/source-4367efbf9e7de555.md	1795954564
+https://www.goodreads.com/review/list/1188122?shelf=posthuman	reviewed	notes/web/sol/source-c59d2f467dc5dbb7.md	1795954565
+https://www.goodreads.com/review/list/1188122?shelf=science-fiction	reviewed	notes/web/sol/source-be8cdfff80513b29.md	1795954566
+https://www.goodreads.com/review/list/127629111?shelf=rat-book-club	reviewed	notes/web/sol/source-af7c7dc242c1acd5.md	1795954567
+https://www.goodreads.com/review/list/1433865?shelf=sf	reviewed	notes/web/sol/source-4c951398ffb089a2.md	1795954567
+https://www.goodreads.com/review/list/14596076?shelf=especially-recommended	reviewed	notes/web/sol/source-588aece6c5c1dd40.md	1795954566
+https://www.goodreads.com/review/list/155095615?shelf=fantasy	reviewed	notes/web/sol/source-bddce004bbc72561.md	1795954564
+https://www.goodreads.com/review/list/155095615?shelf=fiction	reviewed	notes/web/sol/source-468be3f90c71da5d.md	1795954596
+https://www.goodreads.com/review/list/162988742?shelf=fiction	reviewed	notes/web/sol/source-b67935a5692b1547.md	1795954595
+https://www.goodreads.com/review/list/162988742?shelf=rat-book-club	reviewed	notes/web/sol/source-028c7801df1fe545.md	1795954595
+https://www.goodreads.com/review/list/162988742?shelf=science-fiction	reviewed	notes/web/sol/source-d6cd64d3af6ba248.md	1795954593
+https://www.goodreads.com/review/list/1718619?shelf=cyber-punk	reviewed	notes/web/sol/source-b30b43ceac6d9b0c.md	1795954595
+https://www.goodreads.com/review/list/1718619?shelf=own	reviewed	notes/web/sol/source-f7009db532453d1e.md	1795954595
+https://www.goodreads.com/review/list/1718619?shelf=science-fiction	reviewed	notes/web/sol/source-15a39ec5a36740e2.md	1795954596
+https://www.goodreads.com/review/list/19694853?shelf=2024	reviewed	notes/web/sol/source-07e37e558148d2df.md	1795954596
+https://www.goodreads.com/review/list/2210010?shelf=books-i-own	reviewed	notes/web/sol/source-bb24723eca14d465.md	1795954594
+https://www.goodreads.com/review/list/2210010?shelf=read-in-2012	reviewed	notes/web/sol/source-cb0f43e8c00e4f03.md	1795954597
+https://www.goodreads.com/review/list/22458371?shelf=fantasy	reviewed	notes/web/sol/source-baa2c69641a59226.md	1795954596
+https://www.goodreads.com/review/list/22458371?shelf=sci-fi	reviewed	notes/web/sol/source-c49957145fc71d7d.md	1795954596
+https://www.goodreads.com/review/list/22458371?shelf=self-pub	reviewed	notes/web/sol/source-3f4ad9f16e4eb526.md	1795954597
+https://www.goodreads.com/review/list/2457095?shelf=favorites	reviewed	notes/web/sol/source-084da1a86995bb1d.md	1795954599
+https://www.goodreads.com/review/list/2670408?shelf=acquired%E3%85%A1library	reviewed	notes/web/sol/source-f9f9474d9faf3065.md	1795954612
+https://www.goodreads.com/review/list/2670408?shelf=author%E3%85%A1male	reviewed	notes/web/sol/source-01d93eb2eebbfd49.md	1795954613
+https://www.goodreads.com/review/list/2670408?shelf=book-club	reviewed	notes/web/sol/source-d02bac0e1f6254dd.md	1795954611
+https://www.goodreads.com/review/list/2945070?shelf=fiction	reviewed	notes/web/sol/source-66c7a0955f80a80e.md	1795954613
+https://www.goodreads.com/review/list/2945070?shelf=sci-fi-fantasy	reviewed	notes/web/sol/source-17d1162314383577.md	1795954611
+https://www.goodreads.com/review/list/2989778?shelf=audiobook	reviewed	notes/web/sol/source-a376084c96917dbd.md	1795954612
+https://www.goodreads.com/review/list/2989778?shelf=fiction	reviewed	notes/web/sol/source-8e088b56ff1f276e.md	1795954611
+https://www.goodreads.com/review/list/2989778?shelf=library-copy	reviewed	notes/web/sol/source-a9959c6c7143309c.md	1795954611
+https://www.goodreads.com/review/list/30662308?shelf=2014	reviewed	notes/web/sol/source-cf93ac21784c2fd2.md	1795954613
+https://www.goodreads.com/review/list/30662308?shelf=2020	reviewed	notes/web/sol/source-52fed38809d9f48f.md	1795954612
+https://www.goodreads.com/review/list/30662308?shelf=cerebral-sci-fi	reviewed	notes/web/sol/source-2f2fef6fd1bca28e.md	1795954610
+https://www.goodreads.com/review/list/3335221?shelf=2017	reviewed	notes/web/sol/source-a47835d2ad58b27e.md	1795954612
+https://www.goodreads.com/review/list/3335221?shelf=cyberpunk	reviewed	notes/web/sol/source-1f3900c3660f0ae4.md	1795954612
+https://www.goodreads.com/review/list/3335221?shelf=dream-sequences	reviewed	notes/web/sol/source-dc1ae5b68e74dc2f.md	1795954613
 https://www.gregegan.net/DIASPORA/DIASPORA.html	reviewed	notes/web/sol/source-54a6959c36bc0280.md	1795945474
 https://www.nealstephenson.com/anathem.html	reviewed	notes/web/sol/source-6bf6f26ecef3d907.md	1795945474
 https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	reviewed	notes/web/sol/source-209ae3204219e5f8.md	1795946098

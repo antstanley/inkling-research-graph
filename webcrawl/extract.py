@@ -270,6 +270,13 @@ def navigation_link(target, anchor, locator):
             or location.path.startswith(("/c/", "/tags/"))
         ):
             return True
+    if location.hostname in {"cohere.com", "www.cohere.com"}:
+        if (
+            location.path in {"/blog", "/blog/"}
+            or location.path.startswith(("/blog/tag/", "/blog/authors/"))
+            or locator.casefold() == "read this next"
+        ):
+            return True
     return (
         locator.replace("_", " ").casefold() == "table of contents"
         or bool(NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")))
@@ -465,6 +472,15 @@ def scrub_referrals(db):
                 if updated[0] != updated[1]:
                     db.execute("INSERT OR IGNORE INTO redirects VALUES (?, ?, ?, ?)",
                                (row["document"], *updated, row["http_status"]))
+    for row in db.execute("SELECT rowid, source FROM blocked_referrals").fetchall():
+        source = row["source"]
+        if referral_restriction(source):
+            db.execute("DELETE FROM blocked_referrals WHERE rowid=?", (row["rowid"],))
+        elif (redacted := strip_tracking(source)) != source:
+            db.execute("UPDATE OR IGNORE blocked_referrals SET source=? WHERE rowid=?",
+                       (redacted, row["rowid"]))
+            db.execute("DELETE FROM blocked_referrals WHERE rowid=? AND source=?",
+                       (row["rowid"], source))
     for url, action in affected.items():
         db.execute("DELETE FROM readings WHERE url=?", (url,))
         db.execute("DELETE FROM reading_chunks WHERE url=?", (url,))

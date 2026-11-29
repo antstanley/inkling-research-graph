@@ -16,7 +16,7 @@ from urllib.parse import urlsplit
 from docx_text import DOCX_MIME, docx_content
 from extract import BodyParser, CONTENT_REGIONS, IGNORED_REGIONS, READABLE_MIMES, open_database, scan_sources
 from pdf_text import pdf_pages
-from public_fetch import validate_url
+from public_fetch import referral_restriction, validate_url
 from update import QUEUE, canonical_url
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "workers"))
@@ -325,6 +325,9 @@ def coverage(db, directory):
     counts = Counter()
     for note in directory.glob("*.md"):
         source = note.read_text(encoding="utf-8")
+        resource = re.search(r"^resource: (.+)$", source, re.M)
+        if resource and referral_restriction(resource[1]):
+            continue
         scope = re.search(r"^reading_scope: (.+)$", source, re.M)
         if scope:
             counts[scope[1]] += 1

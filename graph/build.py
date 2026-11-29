@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_rows, manifest_path
+from public_fetch import referral_restriction
 
 papers = ROOT / "notes/papers"
 graph = ROOT / "graph"
@@ -16,7 +17,8 @@ notes = {}
 for path in sorted((ROOT / 'notes').rglob('*.md')):
     source = path.read_text()
     title = re.search(r'^title: (.+)$', source, re.M)
-    if title and re.search(r'^resource: ', source, re.M):
+    resource = re.search(r'^resource: (.+)$', source, re.M)
+    if title and resource and not referral_restriction(resource[1].strip('"\'')):
         notes[str(path.relative_to(ROOT))] = title[1].strip('"')
 
 def resource_key(url):

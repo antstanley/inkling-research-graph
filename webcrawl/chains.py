@@ -9,7 +9,7 @@ import re
 from urllib.parse import urlsplit
 
 from extract import MAX_DEPTH, crawl_host, navigation_link, open_database
-from public_fetch import validate_url
+from public_fetch import referral_restriction, validate_url
 from update import ROOT, canonical_url
 
 TRACK = ROOT / "webcrawl/extracted/depth-first.tsv"
@@ -65,12 +65,16 @@ def archive_branch(chain):
         writer = csv.DictWriter(output, fieldnames=FIELDS, delimiter="\t", lineterminator="\n")
         if add_header:
             writer.writeheader()
-        writer.writerows(chain)
+        writer.writerows(
+            dict(row) | {"review_note": ""} if referral_restriction(row["url"]) else row
+            for row in chain
+        )
 
 
 def citation_prefix(chain):
     for position, row in enumerate(chain[1:], 1):
-        if navigation_link(row["url"], row["anchor"], row["locator"]):
+        if (referral_restriction(row["url"])
+                or navigation_link(row["url"], row["anchor"], row["locator"])):
             archive_branch(chain)
             name = f"technical-{len(prior_paths()) + 1}"
             return [dict(item) | {"chain": name} for item in chain[:position]]
@@ -172,7 +176,11 @@ def outgoing(db, url):
         SELECT target, fragment, anchor, locator FROM links WHERE source=? AND kind IN ('web','academic')
         ORDER BY target, locator, anchor
     """, (url,))
-    return [row for row in rows if not navigation_link(row["target"], row["anchor"], row["locator"])]
+    return [
+        row for row in rows
+        if not referral_restriction(row["target"])
+        and not navigation_link(row["target"], row["anchor"], row["locator"])
+    ]
 
 
 def append(db, chain, notes, edge):
@@ -195,10 +203,11 @@ def append(db, chain, notes, edge):
 
 def technical_rank(edge):
     target = edge["target"]
-    host = urlsplit(target).hostname or ""
+    location = urlsplit(target)
     terms = f"{target} {edge['anchor']}".lower()
     preferred = len(re.findall(r"architecture|config|cache|model|gateway|provider|session|agent|pipeline|memory|context|inference|runtime|sandbox|protocol", terms))
-    return (host != "docs.openclaw.ai", -preferred, target)
+    endpoint_reference = location.path.startswith(("/api/reference/", "/api/docs/api-reference/"))
+    return (location.hostname != "docs.openclaw.ai", endpoint_reference, -preferred, target)
 
 
 def extend_reviewed(db, chain, notes):

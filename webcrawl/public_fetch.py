@@ -25,7 +25,7 @@ AUTH_FIELDS = {
 }
 ACTION_SEGMENTS = {
     "authorize", "authenticate", "callback", "confirm-unsubscribe", "delete-account", "email-optout",
-    "invitation", "invite", "login", "logout", "opt-out", "optout", "password-reset", "register",
+    "contact-sales", "invitation", "invite", "login", "logout", "opt-out", "optout", "password-reset", "register",
     "reset-password", "sign-in", "sign-up", "signin", "signup", "unsubscribe", "verify-email",
     "privacy-opt-out", "do-not-sell", "manage-subscriptions", "preference-center",
 }
