@@ -247,6 +247,8 @@ def export_locked(notes, sources, output, prune):
             for row in previous:
                 row[5] = digest[1]
                 row[6] = scope or row[6]
+            if not prune:
+                continue
         else:
             previous = []
         if not digest or not source.is_file() or source.is_symlink():
