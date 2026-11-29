@@ -314,15 +314,20 @@ def import_graph(db, filename, root, seeds):
     print(f"Imported {len(edges)} source citation rows.")
 
 
-def ingest(db, row, data, evidence=None):
-    key = work_id(data["id"])
-    references = {work_id(url) for url in data["referenced_works"]}
+def project_metadata(data):
     metadata = {field: data[field] for field in METADATA_FIELDS if field in data}
     for field in ("best_oa_location", "primary_location"):
         location = metadata.get(field)
         if isinstance(location, dict):
             metadata[field] = {name: location[name] for name in LOCATION_FIELDS
                                if name in location}
+    return metadata
+
+
+def ingest(db, row, data, evidence=None):
+    key = work_id(data["id"])
+    references = {work_id(url) for url in data["referenced_works"]}
+    metadata = project_metadata(data)
     if WORK.fullmatch(row["id"]) and row["id"] != key:
         # OpenAlex may redirect obsolete identifiers after merging records.
         references.discard(row["id"])
@@ -535,6 +540,21 @@ def status(db):
         print(json.dumps(dict(row)))
 
 
+def save_snapshot(db, filename, compact):
+    with closing(sqlite3.connect(filename)) as output:
+        db.backup(output)
+        if compact:
+            with output:
+                records = output.execute("SELECT id, metadata FROM works WHERE metadata IS NOT NULL")
+                for key, raw in records:
+                    data = json.loads(raw)
+                    projected = project_metadata(data)
+                    if data != projected:
+                        output.execute("UPDATE works SET metadata = ? WHERE id = ?",
+                                       (json.dumps(projected), key))
+            output.execute("VACUUM")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", default="crawl/citations.sqlite")
@@ -560,6 +580,8 @@ def main():
     batch_import.add_argument("--evidence", required=True)
     snapshot = commands.add_parser("snapshot")
     snapshot.add_argument("filename")
+    snapshot.add_argument("--compact", action="store_true",
+                          help="Keep supported bibliographic fields and evidenced citation rows.")
     graph = commands.add_parser("import-graph")
     graph.add_argument("filename", type=Path)
     graph.add_argument("--root", type=Path, default=Path("."))
@@ -583,7 +605,9 @@ def main():
         elif args.command == "run":
             run(db, args.max_depth, args.max_fetches)
         elif args.command == "status":
-            status(db)
+            with db:
+                db.execute("BEGIN")
+                status(db)
         elif args.command == "import-graph":
             seeds = args.root_locator or [
                 "https://eriskii.net/research/inkling-ikv",
@@ -603,8 +627,7 @@ def main():
         elif args.command == "snapshot":
             if os.path.exists(args.filename):
                 parser.error("Snapshot destination already exists.")
-            with closing(sqlite3.connect(args.filename)) as output:
-                db.backup(output)
+            save_snapshot(db, args.filename, args.compact)
         else:
             key = lookup(args.id)
             row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()

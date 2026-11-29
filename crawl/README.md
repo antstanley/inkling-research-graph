@@ -67,11 +67,11 @@ A fetched record stays `unread` until someone reviews its source. Record a read 
 
 ## Transfer
 
-Create a consistent, independently resumable copy with `python3 crawl/citations.py snapshot PATH`. Pass `--db PATH` before a command to use the copied state.
+Create a consistent, independently resumable copy with `python3 crawl/citations.py snapshot PATH`. Add `--compact` to keep the supported bibliographic fields and deduplicated graph evidence while dropping older duplicated response fields from the copy. Pass `--db PATH` before a command to use the copied state.
 
-The included snapshot contains 3,656 fetched work records, 186,057 distinct citing/cited identifier pairs and 74 summarized records. Its discovered frontier reaches depth 4 and includes pending lookups at depths 2, 3 and 4. It stores 5,219 historical source citation rows, including 1,978 with title or bibliography text alone.
+The included snapshot contains 6,555 fetched work records, 308,619 distinct citing/cited identifier pairs and 101 summarized records. Its indexed queue was processed through depth 3, with 14 records marked unavailable. It leaves 95,356 indexed lookups queued at depth 4 and stores 5,219 historical source citation rows, including 1,978 with title or bibliography text alone.
 
 ```sh
-gzip -dc crawl/citations-snapshot.sqlite.gz > crawl/restored.sqlite
+zstd -d crawl/citations-snapshot.sqlite.zst -o crawl/restored.sqlite
 python3 crawl/citations.py --db crawl/restored.sqlite status
 ```
