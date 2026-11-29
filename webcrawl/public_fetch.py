@@ -47,9 +47,13 @@ def referral_restriction(url):
     if host == "api.workos.com":
         return "account or authentication service"
     pairs = parse_qsl(parts.query, keep_blank_values=True)
-    fields = {re.sub(r"[^a-z0-9]", "", key.casefold()) for key, _ in pairs}
+    fragment_fields = parse_qsl(unquote(parts.fragment), keep_blank_values=True) if "=" in unquote(parts.fragment) else []
+    fields = {re.sub(r"[^a-z0-9]", "", key.casefold()) for key, _ in pairs + fragment_fields}
     if fields & AUTH_FIELDS:
         return "account, authentication or individualized query parameters"
+    if any(key.casefold().startswith("utm_") or key.casefold() in TRACKING_QUERY_FIELDS
+           for key, _ in fragment_fields):
+        return "individualized tracking fragment"
     segments = set(unquote(parts.path).casefold().split("/"))
     if segments & ACTION_SEGMENTS and not segments & {"docs", "documentation", "guides", "reference"}:
         return "account or consent action"

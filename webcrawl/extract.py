@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import sqlite3
 import time
+import tempfile
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
 from public_fetch import referral_restriction, strip_tracking, validate_url
@@ -316,12 +317,17 @@ def ingest(db, url, body_path, metadata, *, cached=False):
 def record_blocked_referral(db, source, target, anchor, locator, reason):
     if referral_restriction(source):
         return
+    source = strip_tracking(source)
     try:
         host = urlsplit(target).hostname or ""
     except ValueError:
         host = ""
-    anchor = "" if re.search(r"https?://", anchor) else " ".join(anchor.split())[:180]
-    locator = "" if re.search(r"https?://", locator) else " ".join(locator.split())[:180]
+    host = ".".join(label for label in host.split(".") if len(label) <= 32 and not re.fullmatch(r"[a-f0-9]{16,}", label))
+    def safe_label(value):
+        if re.search(r"https?://", value):
+            return ""
+        return re.sub(r"\b[A-Za-z0-9_-]{36,}\b", "[redacted]", " ".join(value.split()))[:180]
+    anchor, locator = safe_label(anchor), safe_label(locator)
     db.execute("INSERT OR IGNORE INTO blocked_referrals VALUES (?, ?, ?, ?, ?)",
                (source, host, anchor, locator, reason))
 
@@ -345,7 +351,7 @@ def scrub_referrals(db):
     for row in db.execute("SELECT rowid, * FROM links").fetchall():
         if row["source"] in affected or referral_restriction(row["source"]):
             db.execute("DELETE FROM links WHERE rowid=?", (row["rowid"],))
-        elif reason := referral_restriction(row["target"]):
+        elif reason := referral_restriction(row["target"] + ("#" + row["fragment"] if row["fragment"] else "")):
             record_blocked_referral(db, row["source"], row["target"], row["anchor"], row["locator"], reason)
             db.execute("DELETE FROM links WHERE rowid=?", (row["rowid"],))
         elif strip_tracking(row["target"]) != row["target"]:
@@ -469,12 +475,23 @@ def refresh_traversal(db):
 def write_snapshot(db, directory):
     db.execute("BEGIN")
     directory.mkdir(parents=True, exist_ok=True)
-    for table, order in SNAPSHOT_TABLES:
-        rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
-        with (directory / f"{table}.tsv").open("w", newline="") as output:
-            writer = csv.writer(output, delimiter="\t", lineterminator="\n")
-            writer.writerow([column[0] for column in rows.description])
-            writer.writerows(rows)
+    with tempfile.TemporaryDirectory(prefix=".webcrawl-snapshot-", dir=directory.parent) as staging:
+        staged = Path(staging)
+        for table, order in SNAPSHOT_TABLES:
+            rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
+            with (staged / f"{table}.tsv").open("w", newline="") as output:
+                writer = csv.writer(output, delimiter="\t", lineterminator="\n")
+                writer.writerow([column[0] for column in rows.description])
+                for row in rows:
+                    urls = [row[key] for key in ("url", "source", "target", "effective_url", "document")
+                            if key in row.keys() and row[key]]
+                    if table == "links" and row["fragment"]:
+                        urls.append(row["target"] + "#" + row["fragment"])
+                    if any(referral_restriction(url) or strip_tracking(url) != url for url in urls):
+                        raise ValueError(f"Unsafe referral in {table}. Run scrub-referrals before publishing.")
+                    writer.writerow(row)
+        for snapshot in staged.iterdir():
+            snapshot.replace(directory / snapshot.name)
 
 
 def restore_snapshot(db, directory, refetch_unreviewed):

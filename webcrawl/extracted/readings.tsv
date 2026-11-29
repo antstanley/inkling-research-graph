@@ -1,5 +1,6 @@
 url	state	detail	updated_at
-http://craphound.com/unwirer	reviewed	notes/web/sol/source-8f4d1d5ed3d7bcfa.md	1795945475
+http://craphound.com/unwirer	partial review	6/7 chunks verified	1795946111
+http://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	notes/web/sol/source-1adacd3e828d1c19.md	1795946112
 http://en.wikipedia.org/wiki/Charles_Stross	reviewed	notes/web/sol/source-5540d0b749241942.md	1795945475
 http://handle.itu.int/11.1002/1000/11746	reviewed	notes/web/sol/source-7ad8d590ccccc0b1.md	1795945475
 http://io9.com/5957073/10-science-fiction-novels-that-will-definitely-never-be-movies	reviewed	notes/web/sol/source-a1f84aae78463eb6.md	1795945475
@@ -205,9 +206,9 @@ https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md	reviewed	notes/web
 https://github.com/ggml-org/llama.cpp/blob/master/docs/release.md	reviewed	notes/web/sol/source-2bdcbb0784021823.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/docs/xcframework.md	reviewed	notes/web/sol/source-79b61bb6b5242a48.md	1795944512
 https://github.com/ggml-org/llama.cpp/blob/master/grammars/README.md	reviewed	notes/web/sol/source-972a5e3857aec86a.md	1795944512
-https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	reviewed	notes/web/sol/source-573e697b3778a0d8.md	1795944512
-https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	reviewed	notes/web/sol/source-40b4e19ae94e74e4.md	1795944513
-https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	reviewed	notes/web/sol/source-bc5113a3aad94858.md	1795944654
+https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md	reviewed	notes/web/sol/source-573e697b3778a0d8.md	1795946029
+https://github.com/ggml-org/llama.cpp/blob/master/tools/completion/README.md	reviewed	notes/web/sol/source-40b4e19ae94e74e4.md	1795946043
+https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md	reviewed	notes/web/sol/source-bc5113a3aad94858.md	1795946056
 https://github.com/ggml-org/llama.cpp/issues/9289	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/ggml-org/llama.cpp/issues/9291	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+draft%3AFalse+%28author%3Asanmai+OR+author%3Argerganov+OR+author%3AKitaitiMakoto+OR+author%3Adanbev+OR+author%3Aaldehir+OR+author%3Amax-krasnyansky+OR+author%3ACISC+OR+author%3Aggerganov+OR+author%3Aam17an+OR+author%3Ajhen0409+OR+author%3Abartowski1182+OR+author%3Anikwen+OR+author%3Ahipudding+OR+author%3Aravi9+OR+author%3AServeurpersoCom+OR+author%3Athelittlefireman+OR+author%3Apwilkin+OR+author%3Areeselevine+OR+author%3Angxson+OR+author%3Ajeffbolznv+OR+author%3Amarty1885+OR+author%3A0cc4m+OR+author%3ATitaniumtown+OR+author%3Aangt+OR+author%3AIMbackK+OR+author%3Aarthw+OR+author%3AJohannesGaessler+OR+author%3AORippler+OR+author%3Aruixiang63+OR+author%3Axctan+OR+author%3AmasterFoad+OR+author%3Aallozaur+OR+author%3AAndreas-Krebbel+OR+author%3Ayomaytk+OR+author%3Aaendk+OR+author%3Awine99+OR+author%3Agaugarg-nv+OR+author%3Ataronaeo+OR+author%3Aforforever73+OR+author%3Achaxu01+OR+author%3Alhez+OR+author%3AAlekseiNikiforovIBM+OR+author%3Anetrunnereve+OR+author%3Afairydreaming+OR+author%3Aynankani%29+sort%3Aupdated-desc	insufficient source	Insufficient publisher prose	1795945420
@@ -215,13 +216,13 @@ https://github.com/ggml-org/llama.cpp/releases	insufficient source	Insufficient 
 https://github.com/ggml-org/llama.cpp/wiki/GGML-Tips-&-Tricks	insufficient source	Insufficient publisher prose	1795944655
 https://github.com/mackron/miniaudio	reviewed	notes/web/sol/source-67e39cdc7e9d4cd4.md	1795945432
 https://github.com/mishig25	insufficient source	Insufficient publisher prose	1795944655
-https://github.com/nlohmann/json	reviewed	notes/web/sol/source-0aa6c8de225b4322.md	1795945432
+https://github.com/nlohmann/json	reviewed	notes/web/sol/source-0aa6c8de225b4322.md	1795946070
 https://github.com/nothings/stb	reviewed	notes/web/sol/source-9b8fd6a503afbd5c.md	1795945432
 https://github.com/sheredom/subprocess.h	reviewed	notes/web/sol/source-07cd9c5d62a67674.md	1795945432
-https://github.com/yhirose/cpp-httplib	reviewed	notes/web/sol/source-80fd4477a0248b06.md	1795945433
+https://github.com/yhirose/cpp-httplib	reviewed	notes/web/sol/source-80fd4477a0248b06.md	1795946071
 https://huggingface.co/blog/ggml-org/llama-cpp-v1	reviewed	notes/web/sol/source-6841e619fcd7e8d9.md	1795944673
 https://huggingface.co/docs/transformers/main/en/chat_templating	reviewed	notes/web/sol/source-709a63231528c9eb.md	1795944674
-https://indatalabs.com/blog/large-language-model-apps	reviewed	notes/web/sol/source-0a92c1ca8c3f6313.md	1795944674
+https://indatalabs.com/blog/large-language-model-apps	reviewed	notes/web/sol/source-0a92c1ca8c3f6313.md	1795946084
 https://llama.app/	reviewed	notes/web/sol/source-9a8a4ecaeb9d9098.md	1795944674
 https://platform.moonshot.cn/docs/api/caching	reviewed	notes/web/sol/source-e6e7ad81af998bc3.md	1795944674
 https://python.langchain.com/docs/modules/chains	reviewed	notes/web/sol/source-872e37cc4ce02887.md	1795944674
@@ -230,9 +231,9 @@ https://thinkingmachines.ai/model-acceptable-use-policy	reviewed	notes/web/sol/s
 https://thinkingmachines.ai/training-data-documentation	reviewed	notes/web/sol/source-2deffce3d3b1109e.md	1795944687
 https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html	reviewed	notes/web/sol/source-86bf3c47dd869ca9.md	1795945462
 https://www.doi.org/	reviewed	notes/web/sol/source-770d35522c1668bf.md	1795944687
-https://www.goodreads.com/book/show/17866.Glasshouse	reviewed	notes/web/sol/source-a5cafb668862226c.md	1795945462
-https://www.goodreads.com/book/show/58245377-geometry-for-ocelots	reviewed	notes/web/sol/source-b6a63e5e30ff1023.md	1795945474
+https://www.goodreads.com/book/show/17866.Glasshouse	reviewed	notes/web/sol/source-a5cafb668862226c.md	1795946097
+https://www.goodreads.com/book/show/58245377-geometry-for-ocelots	reviewed	notes/web/sol/source-b6a63e5e30ff1023.md	1795946098
 https://www.gregegan.net/DIASPORA/DIASPORA.html	reviewed	notes/web/sol/source-54a6959c36bc0280.md	1795945474
 https://www.nealstephenson.com/anathem.html	reviewed	notes/web/sol/source-6bf6f26ecef3d907.md	1795945474
-https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	reviewed	notes/web/sol/source-209ae3204219e5f8.md	1795944687
+https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	reviewed	notes/web/sol/source-209ae3204219e5f8.md	1795946098
 https://www.runpod.io/	reviewed	notes/web/sol/source-b5a578b0056a0146.md	1795944687
