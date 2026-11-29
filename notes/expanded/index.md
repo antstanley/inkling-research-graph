@@ -71,6 +71,7 @@
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
 - [Adaptive Mixtures of Local Experts](W2150884987.md) - Complete extracted-text review.
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
+- [Runtime compilation techniques for data partitioning and communication schedule reuse](W2155266510.md) - Complete extracted-text review.
 - [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
@@ -480,6 +481,7 @@
 - [Fast Transformer Decoding: One Write-Head is All You Need](W2988394319.md) - Complete extracted-text review.
 - [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Complete extracted-text review.
 - [Knowledge Guided Text Retrieval and Reading for Open Domain Question Answering](W2989312920.md) - Complete extracted-text review.
+- [PIQA: Reasoning about Physical Commonsense in Natural Language](W2989588035.md) - Complete extracted-text review.
 - [SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization](W2989743967.md) - Complete extracted-text review.
 - [Learning to Reuse Translations: Guiding Neural Machine Translation with Examples](W2990391280.md) - Complete extracted-text review.
 - [SuperGLUE: A Stickier Benchmark for General-Purpose Language Understanding Systems](W2990704537.md) - Complete extracted-text review.
@@ -503,8 +505,10 @@
 - [Pre-training Tasks for Embedding-based Large-scale Retrieval](W2996064239.md) - Complete extracted-text review.
 - [A Constructive Prediction of the Generalization Error Across Scales](W2996151541.md) - Complete extracted-text review.
 - [Kaleidoscope: An Efficient, Learnable Representation For All Structured Linear Maps](W2996641029.md) - Complete extracted-text review.
+- [WinoGrande: An Adversarial Winograd Schema Challenge at Scale](W2996908057.md) - Complete extracted-text review.
 - [Efficient Content-Based Sparse Attention with Routing Transformers](W2997517014.md) - Complete extracted-text review.
 - [Axial Attention in Multidimensional Transformers](W2998108143.md) - Complete extracted-text review.
+- [Interactive Fiction Games: A Colossal Adventure](W2998557583.md) - Complete extracted-text review.
 - [oLMpics-On What Language Model Pre-training Captures](W2998696444.md) - Complete extracted-text review.
 - [Interactive Gibson Benchmark (iGibson 0.5): A Benchmark for Interactive Navigation in Cluttered Environments](W2998903229.md) - Complete extracted-text review.
 - [Towards a Human-like Open-Domain Chatbot](W3000779003.md) - Complete extracted-text review.
@@ -520,6 +524,7 @@
 - [How Much Knowledge Can You Pack Into the Parameters of a Language Model?](W3008686018.md) - Complete extracted-text review.
 - [Train Large, Then Compress: Rethinking Model Size for Efficient Training and Inference of Transformers](W3008851394.md) - Complete extracted-text review.
 - [jiant: A Software Toolkit for Research on General-Purpose Text Understanding Models](W3009352632.md) - Complete extracted-text review.
+- [ProGen: Language Modeling for Protein Generation](W3010387158.md) - Source-linked findings.
 - [Enhanced POET: Open-Ended Reinforcement Learning through Unbounded Invention of Learning Challenges and their Solutions](W3010756906.md) - Complete extracted-text review.
 - [Stanza: A Python Natural Language Processing Toolkit for Many Human Languages](W3011573503.md) - Complete extracted-text review.
 - [TTTTTackling WinoGrande Schemas](W3012157893.md) - Complete extracted-text review.
@@ -775,6 +780,7 @@
 - [CodeT5: Identifier-aware Unified Pre-trained Encoder-Decoder Models for Code Understanding and Generation](W3198685994.md) - Complete extracted-text review.
 - [mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset](W3198713493.md) - Complete extracted-text review.
 - [Hi, my name is Martha: Using names to measure and mitigate bias in generative dialogue models](W3198805641.md) - Complete extracted-text review.
+- [MWPToolkit: An Open-Source Framework for Deep Learning-Based Math Word Problem Solvers](W3198845875.md) - Complete extracted-text review.
 - [Reframing Instructional Prompts to GPTk’s Language](W3198963017.md) - Complete extracted-text review.
 - [CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review](W3199367723.md) - Complete extracted-text review.
 - [Sequence Length is a Domain: Length-based Overfitting in Transformer Models](W3199418160.md) - Complete extracted-text review.
@@ -1056,6 +1062,7 @@
 - [In-context Learning Distillation: Transferring Few-shot Learning Ability of Pre-trained Language Models](W4312107430.md) - Complete extracted-text review.
 - [OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization](W4312205996.md) - Complete extracted-text review.
 - [Deep Latent State Space Models for Time-Series Generation](W4312226146.md) - Complete extracted-text review.
+- [Manu: a cloud native vector database management system](W4312285477.md) - Complete extracted-text review.
 - [Not All Tokens Are Equal: Human-centric Visual Analysis via Token Clustering Transformer](W4312530435.md) - Complete extracted-text review.
 - [MaxViT: Multi-axis Vision Transformer](W4312847199.md) - Complete extracted-text review.
 - [Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP](W4313304293.md) - Complete extracted-text review.
@@ -1167,15 +1174,80 @@
 - [StarCoder: may the source be with you!](W4376167329.md) - Complete extracted-text review.
 - [C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models](W4376653782.md) - Complete extracted-text review.
 - [Toward Highly Efficient and Private Submodular Maximization via Matrix-Based Acceleration](W4376653859.md) - Complete extracted-text review.
+- [PaLM 2 Technical Report](W4377121468.md) - Complete extracted-text review.
+- [Instruct2Act: Mapping Multi-modality Instructions to Robotic Actions with Large Language Model](W4377164392.md) - Complete extracted-text review.
+- [Efficient Prompting via Dynamic In-Context Learning](W4377164416.md) - Complete extracted-text review.
+- [How to Prompt LLMs for Text-to-SQL: A Study in Zero-shot, Single-domain, and Cross-domain Settings](W4377372223.md) - Complete extracted-text review.
+- [RWKV: Reinventing RNNs for the Transformer Era](W4377865076.md) - Complete extracted-text review.
+- [Chain-of-Knowledge: Grounding Large Language Models via Dynamic Knowledge Adapting over Heterogeneous Sources](W4377865924.md) - Complete extracted-text review.
+- [RecurrentGPT: Interactive Generation of (Arbitrarily) Long Text](W4377865938.md) - Complete extracted-text review.
+- [Scaling Speech Technology to 1,000+ Languages](W4378105483.md) - Complete extracted-text review.
+- [Evaluating the Performance of Large Language Models on GAOKAO Benchmark](W4378464464.md) - Complete extracted-text review.
+- [SAIL: Search-Augmented Instruction Learning](W4378474184.md) - Complete extracted-text review.
+- [Model evaluation for extreme risks](W4378474292.md) - Complete extracted-text review.
+- [SPRING: Studying the Paper and Reasoning to Play Games](W4378498695.md) - Complete extracted-text review.
+- [The False Promise of Imitating Proprietary LLMs](W4378499145.md) - Complete extracted-text review.
 - [Voyager: An Open-Ended Embodied Agent with Large Language Models](W4378505261.md) - Complete extracted-text review.
 - [Random-Access Infinite Context Length for Transformers](W4378505330.md) - Complete extracted-text review.
+- [Improving Factuality and Reasoning in Language Models through Multiagent Debate](W4378509427.md) - Complete extracted-text review.
+- [PandaGPT: One Model To Instruction-Follow Them All](W4378711593.md) - Complete extracted-text review.
+- [On the Tool Manipulation Capability of Open-source Large Language Models](W4378713418.md) - Complete extracted-text review.
+- [Training Socially Aligned Language Models on Simulated Social Interactions](W4378718328.md) - Complete extracted-text review.
+- [Learning and Leveraging Verifiers to Improve Planning Capabilities of Pre-trained Language Models](W4378718493.md) - Complete extracted-text review.
+- [Large Language Models as Tool Makers](W4378718568.md) - Complete extracted-text review.
+- [Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory](W4378768661.md) - Complete extracted-text review.
+- [LLM-QAT: Data-Free Quantization Aware Training for Large Language Models](W4378770729.md) - Complete extracted-text review.
+- [ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models](W4378942217.md) - Complete extracted-text review.
+- [Knowledge Graph-Augmented Language Models for Knowledge-Grounded Dialogue Generation](W4378945185.md) - Complete extracted-text review.
+- [Harnessing Explanations: LLM-to-LM Interpreter for Enhanced Text-Attributed Graph Representation Learning](W4379087246.md) - Complete extracted-text review.
+- [Let's Verify Step by Step](W4379089709.md) - Complete extracted-text review.
+- [AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration](W4379260375.md) - Complete extracted-text review.
+- [The RefinedWeb Dataset for Falcon LLM: Outperforming Curated Corpora with Web Data, and Web Data Only](W4379468930.md) - Complete extracted-text review.
+- [Faster Causal Attention Over Large Sequences Through Sparse Flash Attention](W4379469208.md) - Complete extracted-text review.
+- [MathChat: Converse to Tackle Challenging Math Problems with LLM Agents](W4379473918.md) - Complete extracted-text review.
+- [On Optimal Caching and Model Multiplexing for Large Model Inference](W4379538751.md) - Complete extracted-text review.
+- [Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions](W4379539325.md) - Complete extracted-text review.
+- [A Mathematical Abstraction for Balancing the Trade-off Between Creativity and Reality in Large Language Models](W4379539416.md) - Complete extracted-text review.
+- [RepoBench: Benchmarking Repository-Level Code Auto-Completion Systems](W4379548473.md) - Complete extracted-text review.
+- [SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression](W4379548477.md) - Complete extracted-text review.
+- [Video-LLaMA: An Instruction-tuned Audio-Visual Language Model for Video Understanding](W4379918953.md) - Complete extracted-text review.
+- [Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents](W4379919478.md) - Complete extracted-text review.
+- [ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases](W4380136738.md) - Complete extracted-text review.
+- [Evaluating the Social Impact of Generative AI Systems in Systems and Society](W4380551079.md) - Complete extracted-text review.
+- [RestGPT: Connecting Large Language Models with Real-World RESTful APIs](W4380552023.md) - Complete extracted-text review.
+- [SqueezeLLM: Dense-and-Sparse Quantization](W4380714727.md) - Complete extracted-text review.
+- [WizardCoder: Empowering Code Large Language Models with Evol-Instruct](W4380993527.md) - Complete extracted-text review.
+- [Block-State Transformers](W4381245784.md) - Complete extracted-text review.
+- [Measuring Attribution in Natural Language Generation Models](W4381432831.md) - Complete extracted-text review.
+- [LoSparse: Structured Compression of Large Language Models based on Low-Rank and Sparse Approximation](W4381573231.md) - Complete extracted-text review.
+- [Lipschitz Singularities in Diffusion Models](W4381573345.md) - Complete extracted-text review.
+- [Textbooks Are All You Need](W4381586770.md) - Complete extracted-text review.
+- [A Simple and Effective Pruning Approach for Large Language Models](W4381586827.md) - Complete extracted-text review.
+- [GIO: Gradient Information Optimization for Training Dataset Selection](W4381587265.md) - Complete extracted-text review.
+- [Towards Efficient Index Construction and Approximate Nearest Neighbor Search in High-Dimensional Spaces](W4381610063.md) - Complete extracted-text review.
+- [On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes](W4382173266.md) - Complete extracted-text review.
+- [FiTs: Fine-Grained Two-Stage Training for Knowledge-Aware Question Answering](W4382202590.md) - Complete extracted-text review.
+- [LongCoder: A Long-Range Pre-trained Language Model for Code Completion](W4382334332.md) - Complete extracted-text review.
 - [Extending Context Window of Large Language Models via Position Interpolation](W4382603041.md) - Complete extracted-text review.
+- [FLuRKA: Fast and accurate unified Low-Rank & Kernel Attention](W4382603205.md) - Complete extracted-text review.
+- [LLaVAR: Enhanced Visual Instruction Tuning for Text-Rich Image Understanding](W4382766522.md) - Complete extracted-text review.
+- [Large Language Models are Effective Text Rankers with Pairwise Ranking Prompting](W4383046915.md) - Complete extracted-text review.
+- [Code as Policies: Language Model Programs for Embodied Control](W4383097638.md) - Complete extracted-text review.
+- [ProgPrompt: Generating Situated Robot Task Plans using Large Language Models](W4383108457.md) - Complete extracted-text review.
+- [TensorGPT: Efficient Compression of Large Language Models based on Tensor-Train Decomposition](W4383174296.md) - Complete extracted-text review.
+- [Trainable Transformer in Transformer](W4383180694.md) - Complete extracted-text review.
+- [Building Cooperative Embodied Agents Modularly with Large Language Models](W4383473935.md) - Complete extracted-text review.
 - [LongNet: Scaling Transformers to 1,000,000,000 Tokens](W4383473945.md) - Complete extracted-text review.
+- [SkipDecode: Autoregressive Skip Decoding with Batching and Caching for Efficient LLM Inference](W4383604511.md) - Complete extracted-text review.
+- [Enhancing LLM with Evolutionary Fine Tuning for News Summary Generation](W4383604808.md) - Complete extracted-text review.
+- [Large Language Models for Supply Chain Optimization](W4383987374.md) - Complete extracted-text review.
+- [InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation](W4384392955.md) - Complete extracted-text review.
 - [Copy Is All You Need](W4384613834.md) - Complete extracted-text review.
 - [Retentive Network: A Successor to Transformer for Large Language Models](W4384648484.md) - Complete extracted-text review.
 - [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](W4384648639.md) - Complete extracted-text review.
 - [Llama 2: Open Foundation and Fine-Tuned Chat Models](W4384918448.md) - Complete extracted-text review.
 - [Creating Large Language Model Applications Utilizing LangChain: A Primer on Developing LLM Apps Fast](W4385287322.md) - Complete extracted-text review.
+- [Universal and Transferable Adversarial Attacks on Aligned Language Models](W4385374425.md) - Source-linked findings.
 - [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](W4385474529.md) - Complete extracted-text review.
 - [Parallel Context Windows for Large Language Models](W4385570090.md) - Complete extracted-text review.
 - [A Length-Extrapolatable Transformer](W4385570645.md) - Complete extracted-text review.
@@ -1375,6 +1447,7 @@
 - [Gemma 3 Technical Report](W6947991961.md) - Complete extracted-text review.
 - [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](W6966825443.md) - Complete extracted-text review.
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Complete extracted-text review.
+- [Large Language Models on Wikipedia-Style Survey Generation: an Evaluation in NLP Concepts](W7103464303-84db15ae42ac.md) - Complete extracted-text review.
 - [Evaluating Large Language Models on Wikipedia-Style Survey Generation](W7103464303.md) - Complete extracted-text review.
 - [LLM-Powered Hierarchical Language Agent for Real-time Human-AI Coordination](W7124316512.md) - Complete extracted-text review.
 - [ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management](W7126190474.md) - Complete extracted-text review.
