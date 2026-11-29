@@ -2,6 +2,7 @@ source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
+https://arxiv.org/html/2101.02388v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
@@ -13,6 +14,8 @@ https://arxiv.org/pdf/1511.02799v2	https://par.nsf.gov/servlets/purl/10245792	li
 https://arxiv.org/pdf/1606.02891v1	https://www.aclweb.org/anthology/E17-2025.pdf	linked from note
 https://arxiv.org/pdf/1607.00036v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
 https://arxiv.org/pdf/1607.00036v2	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
+https://arxiv.org/pdf/1611.01578v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/1704.04861v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/1710.03368v1	https://par.nsf.gov/servlets/purl/10245792	linked from note
 https://arxiv.org/pdf/1811.00706v1	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
 https://arxiv.org/pdf/2002.00837v2	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
@@ -29,6 +32,7 @@ https://arxiv.org/pdf/2207.00032v1	https://www.microsoft.com/en-us/research/publ
 https://arxiv.org/pdf/2209.15099v1	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf	linked from note
 https://arxiv.org/pdf/2210.12517v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2302.04023v4	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250	linked from note
+https://arxiv.org/pdf/2303.08999v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2304.01196v4	https://huggingface.co/project-baize/baize-v2-13b	linked from note
 https://arxiv.org/pdf/2304.01926v1	https://machinelearning.apple.com/research/high-throughput-vector	linked from note
 https://arxiv.org/pdf/2304.13343v1	https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12	linked from note
@@ -40,30 +44,48 @@ https://arxiv.org/pdf/2305.16938v2	https://www.proceedings.com/content/079/07901
 https://arxiv.org/pdf/2306.05392v1	https://www.proceedings.com/content/079/079017-4020open.pdf	linked from note
 https://arxiv.org/pdf/2308.15022v1	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
 https://arxiv.org/pdf/2309.07423v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2309.10285v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2309.16157v4	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928	linked from note
+https://arxiv.org/pdf/2310.11453v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2310.15916v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2311.05437v1	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf	linked from note
 https://arxiv.org/pdf/2312.03818v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2312.09542v1	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
+https://arxiv.org/pdf/2312.11716v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2312.11819v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
 https://arxiv.org/pdf/2312.13236v1	https://www.proceedings.com/content/079/079017-4135open.pdf	linked from note
 https://arxiv.org/pdf/2312.15503v2	https://huggingface.co/papers/2312.15503	linked from note
 https://arxiv.org/pdf/2401.05965v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
 https://arxiv.org/pdf/2401.10744v1	https://www.proceedings.com/content/079/079017-1097open.pdf	linked from note
+https://arxiv.org/pdf/2401.16818v2	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.10787v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.11295v6	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2402.13499v1	https://www.proceedings.com/content/079/079017-2193open.pdf	linked from note
 https://arxiv.org/pdf/2402.14658v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
 https://arxiv.org/pdf/2402.15637v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2403.12844v4	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2403.13805v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2403.15378v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
 https://arxiv.org/pdf/2404.06480v2	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
+https://arxiv.org/pdf/2404.10838v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2405.13226v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
 https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
 https://arxiv.org/pdf/2407.19794v2	https://www.projectpro.io/article/what-is-rag/1183	linked from note
 https://arxiv.org/pdf/2409.09913v1	https://repository.hkust.edu.hk/ir/Record/1783.1-149733	linked from note
 https://arxiv.org/pdf/2410.04199v3	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
+https://arxiv.org/pdf/2410.07265v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2410.13056v3	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2410.16942v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.01628v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.12523v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.17712v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.19146v3	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2501.01880v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2501.02342v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
+https://arxiv.org/pdf/2501.05680v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2501.09136v4	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2501.09464v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2502.01718v1	https://www.proceedings.com/content/085/085713-3534open.pdf	linked from note
 https://arxiv.org/pdf/2503.05132v1	https://www.proceedings.com/content/085/085713-4126open.pdf	linked from note
 https://arxiv.org/pdf/2503.09516v5	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/search_tool/README.md	linked from note
