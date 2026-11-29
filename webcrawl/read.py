@@ -165,7 +165,7 @@ def make_job(row, url, passages, scope, *, ordinal=None, total=1):
         "scope": scope, "ordinal": ordinal, "total": total,
     }), encoding="utf-8")
     invocation = sol_command(directory)
-    source_json = json.dumps(passages).replace("'", r"\u0027")
+    source_json = json.dumps(passages, ensure_ascii=False).replace("'", r"\u0027")
     finding_count = 1 if sum(len(passage.split()) for passage in passages) < 40 else 2
     invocation[-1] = (
         f"{INSTRUCTIONS.format(finding_count=finding_count)}\n\n"

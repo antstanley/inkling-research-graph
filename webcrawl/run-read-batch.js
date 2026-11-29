@@ -20,7 +20,7 @@
   const stage = await runCommand([...reader, "--count", count, "--manifest", list, ...(fullBody ? ["--full-body"] : []), ...focus.flatMap(url => ["--focus", url])]);
   if (stage.exit_code !== 0) throw new Error(stage.output);
   const jobCount = Number(stage.output.trim());
-  const readManifest = "import json, sys; print(json.dumps(json.load(open(sys.argv[1]))[int(sys.argv[2])]))";
+  const readManifest = "import json, sys; print(json.dumps(json.load(open(sys.argv[1]))[int(sys.argv[2])], ensure_ascii=False))";
   const fetched = await Promise.allSettled(Array.from({length: jobCount}, async (_, index) => {
     const result = await runCommand(["python3", "-c", readManifest, list, index],
       {max_output_tokens: 18000});

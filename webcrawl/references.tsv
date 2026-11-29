@@ -86,3 +86,4 @@ https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	ht
 http://myscale.com/	https://www.myscale.com/docs/en/overview/	publisher documentation for cited project		
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography	2	596632f4e690f8eb9d7a86ed0795335ffa4e9cdb:W3177813494
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62	3	dd101969f4df0341ad74309362f47bb7909e5bdc:W4384304728
+https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1	3	7f677e0132833263e9f1844be1b0f435ab506457:W4401043863

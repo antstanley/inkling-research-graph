@@ -1,5 +1,6 @@
 source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
+https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
 https://arxiv.org/pdf/2006.08381v1	https://pubmed.ncbi.nlm.nih.gov/37271169	linked from note
 https://arxiv.org/pdf/2207.00032v1	https://www.microsoft.com/en-us/research/publication/deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale	linked from note
