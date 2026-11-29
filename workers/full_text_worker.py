@@ -402,6 +402,21 @@ def collect(db, directory, output):
 
 
 def status(db, work_id):
+    if work_id is None:
+        for row in db.execute("""
+            WITH coverage AS (
+                SELECT r.state AS state, r.total_chunks, r.total_characters,
+                       sum(c.state='reviewed') AS reviewed_chunks
+                FROM full_reviews r JOIN full_review_chunks c USING(work_id,source_sha256)
+                GROUP BY r.work_id,r.source_sha256
+            )
+            SELECT state,count(*) AS documents,sum(total_chunks) AS total_chunks,
+                   sum(reviewed_chunks) AS reviewed_chunks,
+                   sum(total_characters) AS total_characters
+            FROM coverage GROUP BY state ORDER BY state
+        """):
+            print(json.dumps(dict(row)))
+        return
     for row in db.execute("""
         SELECT r.work_id,r.source_sha256,r.state,r.total_chunks,r.total_characters,
                sum(c.state='reviewed') AS reviewed_chunks,r.note
@@ -423,8 +438,8 @@ def main():
     alternate.add_argument("--pdf-url")
     alternate.add_argument("--arxiv", help="Verified arXiv counterpart of the indexed work")
     setup.add_argument("--fetch", action="store_true")
-    for op in ("stage", "status"):
-        modes.add_parser(op).add_argument("id")
+    modes.add_parser("stage").add_argument("id")
+    modes.add_parser("status").add_argument("id", nargs="?")
     run = modes.add_parser("run")
     run.add_argument("id")
     run.add_argument("--limit", type=int, default=8)
@@ -432,7 +447,7 @@ def main():
     args = parser.parse_args()
     if not args.database.is_file():
         parser.error("citation database is missing")
-    if hasattr(args, "id") and not WORK.fullmatch(args.id):
+    if getattr(args, "id", None) is not None and not WORK.fullmatch(args.id):
         parser.error("invalid OpenAlex work ID")
     if getattr(args, "limit", 1) < 1:
         parser.error("limit must be positive")

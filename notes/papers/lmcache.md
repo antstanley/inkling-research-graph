@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2510.09665v2"
 ---
 
+See the [full extracted-text review](../expanded/W4417150458.md) for chunk-level findings and coverage.
+
 # Finding
 
 LMCache connects to engines such as vLLM and SGLang and uses batched data movement and overlapping I/O to transfer state across GPUs, CPU memory, storage and networks. Its documented use cases include prefix caching and prefill/decode disaggregation. The paper reports up to 15× throughput with vLLM on its workloads, and observes that context truncation can halve prefix hit rates. The latter is directly relevant to orchestration policies that prune or rewrite the beginning of a prompt.[^paper]

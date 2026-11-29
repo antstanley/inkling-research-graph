@@ -130,7 +130,7 @@ def export_locked(notes, sources, output, prune):
                 rows.setdefault(key, []).append([row.get(field, "") for field in FIELDS])
     release = []
     for note in sorted(notes.glob("W*.md")):
-        content = note.read_text(encoding="utf-8")
+        content = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
         digest = SOURCE_HASH.search(content)
         scope_match = SCOPE.search(content)
         scope = scope_match[1] if scope_match else ""
@@ -215,7 +215,7 @@ def notes_index(notes, bibliography):
 
     items = ["# Expanded academic notes", ""]
     for note in sorted(notes.glob("W*.md")):
-        raw = note.read_text(encoding="utf-8")
+        raw = note.read_text(encoding="utf-8").split("\n---\n", 1)[0]
         title = TITLE.search(raw)
         if not title:
             continue

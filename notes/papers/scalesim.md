@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2601.21473v1"
 ---
 
+See the [full extracted-text review](../expanded/W7126190474.md) for chunk-level findings and coverage.
+
 # Finding
 
 ScaleSim observes that only some simulation agents run at once and that invocation order is often predictable. It exploits estimated distance to an agent's next invocation to prefetch or evict state, including private prefixes, models and adapters. It reports up to 1.74× speedup compared with SGLang on simulation benchmarks.[^paper]

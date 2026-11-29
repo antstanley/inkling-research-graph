@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2502.16002v4"
 ---
 
+See the [full extracted-text review](../expanded/W4414836780.md) for chunk-level findings and coverage.
+
 # Finding
 
 KVLink precomputes a cache per document, adjusts the positions after concatenation, and uses trainable linking tokens to recover cross-document attention. The authors report up to 96% lower TTFT versus standard inference in their setup. The trained tokens distinguish it from a training-free adaptation of an existing prompt layout.[^paper]

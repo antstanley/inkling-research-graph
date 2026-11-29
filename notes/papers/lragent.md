@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2602.01053v2"
 ---
 
+See the [full extracted-text review](../expanded/W7127353950.md) for chunk-level findings and coverage.
+
 # Finding
 
 LRAgent exploits agents that share a model backbone and differ through LoRA adapters. It splits cache states into a common component and a compact adapter contribution. Its attention kernel consumes low-rank contributions without expanding them into a dense cache. The authors report performance close to fully shared caching with answer quality near the nonsharing baseline on their agentic QA tasks. The shared adapter architecture and serving-engine changes limit direct transfer to commercial text APIs.[^paper]

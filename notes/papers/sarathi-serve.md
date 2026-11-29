@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2403.02310v3"
 ---
 
+See the [full extracted-text review](../expanded/W4392489911.md) for chunk-level findings and coverage.
+
 # Finding
 
 Sarathi-Serve divides large prefills into chunks that can run alongside ongoing decodes. It aims to preserve interactive tail latency while increasing serving capacity. This is useful as a control when interpreting parallel-agent tests because scheduler contention can change TTFT even if the cache hit rate is constant.[^paper]
