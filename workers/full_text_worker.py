@@ -169,19 +169,23 @@ def prepare_schema(db):
     """)
 
 
-def extracted_text(resource, raw, layout=False):
+def extracted_text(resource, raw, layout=False, content_order=False):
     if raw.startswith(b"%PDF-"):
         with tempfile.TemporaryDirectory(prefix="full-review-pdf-") as folder:
             pdf = Path(folder) / "source.pdf"
             pdf.write_bytes(raw)
             command = ["pdftotext", "-enc", "UTF-8"]
-            if layout:
+            if content_order:
+                command.append("-raw")
+            elif layout:
                 command.append("-layout")
             result = subprocess.run(command + [str(pdf), "-"], capture_output=True, check=True, timeout=30)
         if len(result.stdout) > 3_000_000:
             raise ValueError("Full PDF text exceeds the configured extraction limit")
         scope = "All extracted PDF text, by page. Includes references and appendices."
-        if layout:
+        if content_order:
+            scope += " Text was extracted in PDF content order. Embedded equation image metadata was excluded."
+        elif layout:
             scope += " Text was extracted in page layout order. Embedded equation image metadata was excluded."
         try:
             extracted = result.stdout.decode("utf-8")
@@ -189,7 +193,7 @@ def extracted_text(resource, raw, layout=False):
             extracted = result.stdout.decode("utf-8", errors="replace")
             scope += " Invalid character encodings appear as replacement characters."
         blocks = []
-        if layout:
+        if layout or content_order:
             extracted = LATEXIT_METADATA.sub(" ", extracted)
         pages = re.split(r"(?m)^\f", extracted) if layout else extracted.split("\f")
         for page, content in enumerate(pages, 1):
@@ -272,7 +276,10 @@ def prepare(db, args):
             args.id, metadata, args.sources, args.fetch, locations, getattr(args, "file", None),
             getattr(args, "title_page", 1),
         )
-        blocks, scope = extracted_text(resource, raw, getattr(args, "pdf_layout", False))
+        blocks, scope = extracted_text(
+            resource, raw, layout=getattr(args, "pdf_layout", False),
+            content_order=getattr(args, "pdf_content_order", False),
+        )
     digest = sha256(raw).hexdigest()
     chunks = list(split_chunks(blocks))
     total = sum(len(text) for chunk in chunks for _, text in chunk)
@@ -615,13 +622,16 @@ def main():
     setup.add_argument("--file", type=Path, help="Verified local copy of the primary PDF or PubMed Central HTML")
     setup.add_argument("--title-page", type=int, default=1,
                        help="Actual title page of a verified local PDF with a repository cover sheet")
-    setup.add_argument("--pdf-layout", action="store_true", help="Preserve PDF layout when extracting text")
+    order = setup.add_mutually_exclusive_group()
+    order.add_argument("--pdf-layout", action="store_true", help="Preserve PDF layout when extracting text")
+    order.add_argument("--pdf-content-order", action="store_true", help="Extract text in PDF content order")
     setup.add_argument("--fetch", action="store_true")
     direct = modes.add_parser("prepare-source")
     direct.add_argument("--title", required=True)
     direct.add_argument("--pdf-url", required=True)
     direct.add_argument("--depth", type=int, required=True)
     direct.add_argument("--file", type=Path, help="Verified copy of the primary PDF")
+    direct.add_argument("--pdf-content-order", action="store_true", help="Extract text in PDF content order")
     direct.add_argument("--fetch", action="store_true")
     modes.add_parser("stage").add_argument("id")
     batch = modes.add_parser("stage-batch")
@@ -647,8 +657,10 @@ def main():
         or not 2 <= args.title_page <= 60
     ):
         parser.error("--title-page requires a verified local PDF and must be between 1 and 60")
-    if getattr(args, "pdf_layout", False) and not args.pdf_url:
-        parser.error("--pdf-layout requires an explicit --pdf-url")
+    if not getattr(args, "pdf_url", None) and (
+        getattr(args, "pdf_layout", False) or getattr(args, "pdf_content_order", False)
+    ):
+        parser.error("PDF text-order options require an explicit --pdf-url")
     if getattr(args, "pmc_url", None):
         if not PMC_ARTICLE.fullmatch(args.pmc_url) or not args.file or args.fetch:
             parser.error("--pmc-url requires a canonical PubMed Central article URL and a local --file")

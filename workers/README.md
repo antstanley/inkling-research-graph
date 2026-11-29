@@ -40,6 +40,8 @@ Use `prepare WORK_ID --pdf-url URL --file FILE` for an independently verified co
 
 Add `--pdf-layout` for a PDF whose default extraction garbles text order or embeds equation image metadata. The review records this layout and retains page locators. Use the same option when restoring its source packets.
 
+Add `--pdf-content-order` when page-layout extraction interleaves embedded equation metadata. This option uses PDF content order, strips the metadata, and retains the PDF hash and physical page locators. Use the same option with `prepare` or `prepare-source` when restoring its source packets.
+
 Use `prepare WORK_ID --pmc-url URL --file FILE` for an official PubMed Central HTML article. The worker checks the canonical article URL, title and DOI before freezing the source. It reviews the article body and exports the bibliography with its HTML anchors.
 
 Public crawl checkpoints omit queued source packets. After restoring a checkpoint, run `prepare WORK_ID --arxiv ARXIV_IDvN --fetch` or `prepare WORK_ID --pdf-url URL --fetch` with the pinned resource reported by the review. Add `--primary-title` when the pinned source has an independently verified title that differs from the index. When the source and chunk hashes match, the worker recreates the pending packets and retains verified findings. Separate reviewed editions appear as separate linked notes under the same work. The summary prompts restrict security, weapons and biological-risk findings to non-operational descriptions.
