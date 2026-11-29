@@ -261,6 +261,11 @@ def import_graph(db, filename, root, seeds):
         if (value := note_resource(path))
     }
     edges = list(citation_rows(filename))
+    source_editions = {
+        row["id"]: row["reading_evidence"]
+        for row in db.execute("SELECT id, reading_evidence FROM works WHERE state = 'source_only'")
+    }
+    source_notes = {path: key for key, path in source_editions.items() if path in resources}
     reviewed = {}
     reviewed_resources = {}
     for row in db.execute("""
@@ -275,9 +280,12 @@ def import_graph(db, filename, root, seeds):
             existing = reviewed_resources.get(resource, row["id"])
             reviewed_resources[resource] = row["id"] if existing == row["id"] else None
 
+    def graph_work_id(locator):
+        return locator if locator in source_editions else academic_id(locator)
+
     def normalized(locator):
         resource = resources.get(locator, locator)
-        return (academic_id(resource) or reviewed.get(locator) or
+        return (source_notes.get(locator) or graph_work_id(resource) or reviewed.get(locator) or
                 reviewed_resources.get(resource) or graph_locator(resource))
 
     outgoing = defaultdict(list)
@@ -288,7 +296,7 @@ def import_graph(db, filename, root, seeds):
     # Walk documented links from the original web seeds and known indexed work paths.
     depths = {normalized(value): 0 for value in seeds}
     for node in outgoing:
-        if not academic_id(node):
+        if not graph_work_id(node):
             continue
         row = db.execute("""
             SELECT depth FROM works WHERE id = ? AND NOT EXISTS (
@@ -324,10 +332,10 @@ def import_graph(db, filename, root, seeds):
             db.execute("""
                 DELETE FROM citations WHERE citing = ? AND cited = ?
                 AND source_id = (SELECT id FROM sources WHERE url = ?)
-            """, (academic_id(normalized(citing)), academic_id(normalized(target)), evidence))
+            """, (graph_work_id(normalized(citing)), graph_work_id(normalized(target)), evidence))
 
         for path, resource in resources.items():
-            key = academic_id(normalized(path))
+            key = graph_work_id(normalized(path))
             if key is None or key not in depths:
                 continue
             add_work(db, key, depths[key])
@@ -337,12 +345,13 @@ def import_graph(db, filename, root, seeds):
                 UPDATE works SET reading_state = 'summarized', reading_evidence = ?
                 WHERE id = coalesce((SELECT canonical_id FROM works WHERE id = ?), ?)
                   AND reading_state != 'summarized'
+                  AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id = works.id)
             """, (path, key, key))
 
         for edge in edges:
             citing, target, evidence, relation = edge_key(edge)
             depth = depths.get(normalized(citing))
-            cited_id = academic_id(normalized(target))
+            cited_id = graph_work_id(normalized(target))
             state = "external" if target.startswith(("https://", "http://", "notes/")) else "unresolved"
             if (citing, target, evidence, relation) in exclusions:
                 cited_id = None
@@ -350,7 +359,7 @@ def import_graph(db, filename, root, seeds):
             elif cited_id and depth is not None:
                 add_work(db, cited_id, depth + 1)
                 state = "enqueued"
-                citing_id = academic_id(normalized(citing))
+                citing_id = graph_work_id(normalized(citing))
                 if citing_id:
                     add_work(db, citing_id, depth)
                     db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
