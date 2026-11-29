@@ -52,7 +52,7 @@ technical-13	49	https://docs.openclaw.ai/gateway/protocol/operator-methods	5	htt
 technical-13	50	https://docs.openclaw.ai/cli/agent	4	https://docs.openclaw.ai/gateway/protocol/operator-methods	agent-delivery-fallback	openclaw agent --json --deliver	notes/web/sol/source-7fd0e2a6c7931f15.md
 technical-13	51	https://docs.openclaw.ai/concepts/agent	4	https://docs.openclaw.ai/cli/agent	related	Agent runtime	notes/web/sol/source-820cc6f234c09010.md
 technical-13	52	https://docs.openclaw.ai/concepts/agent-workspace	5	https://docs.openclaw.ai/concepts/agent	related	Agent workspace	notes/web/sol/source-a2cc55f91f453934.md
-technical-13	53	https://docs.openclaw.ai/gateway/doctor/config-migrations	6	https://docs.openclaw.ai/concepts/agent-workspace	default-location	Agent roster migration	notes/web/sol/source-dc21929356e40fcd.md
+technical-13	53	https://docs.openclaw.ai/gateway/doctor/config-migrations	5	https://docs.openclaw.ai/concepts/agent-workspace	default-location	Agent roster migration	notes/web/sol/source-dc21929356e40fcd.md
 technical-13	54	https://docs.openclaw.ai/gateway/config-agents/models	4	https://docs.openclaw.ai/gateway/doctor/config-migrations	checks-0-2	agent model configuration	notes/web/sol/source-6c8d1c8373b89768.md
 technical-13	55	https://docs.openclaw.ai/concepts/agent-loop	4	https://docs.openclaw.ai/gateway/config-agents/models	agents.defaults.model	Agent runtime	notes/web/sol/source-2b2ea893bc696ff4.md
 technical-13	56	https://docs.openclaw.ai/concepts/session-controller	5	https://docs.openclaw.ai/concepts/agent-loop	related	Session controller	notes/web/sol/source-2371473eab8f3986.md
