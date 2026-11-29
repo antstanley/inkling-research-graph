@@ -139,11 +139,22 @@ class SameOrigin(HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def pdf_url(value):
+def primary_locator(value):
     if not isinstance(value, str):
         return None
-    parsed = urlsplit(value)
-    if parsed.scheme != "https" or parsed.fragment or re.search(r"[\s<>]", value):
+    try:
+        parsed = urlsplit(value)
+    except ValueError:
+        return None
+    if (parsed.scheme != "https" or not parsed.hostname or parsed.username is not None
+            or parsed.fragment or re.search(r"[\s<>]", value)):
+        return None
+    return parsed
+
+
+def pdf_url(value):
+    parsed = primary_locator(value)
+    if parsed is None:
         return None
     if parsed.netloc in PUBLISHER_HOSTS:
         return value
@@ -338,14 +349,18 @@ def candidate_pdf_url(work_id, meta, manual_locations):
     return None
 
 
-def pdf_source(work_id, meta, source_directory, fetch, manual_locations):
-    url = candidate_pdf_url(work_id, meta, manual_locations)
+def pdf_source(work_id, meta, source_directory, fetch, manual_locations, local_file=None):
+    url = (manual_locations.get(work_id) if local_file is not None
+           else candidate_pdf_url(work_id, meta, manual_locations))
     if not url:
         raise ValueError("No primary OA PDF URL in the work or local manifest")
+    if local_file is not None and not primary_locator(url):
+        raise ValueError("A local PDF requires a verified public HTTPS source URL")
     cached = source_directory / f"{work_id}.pdf"
-    from_cache = cached.is_file()
+    input_path = cached if local_file is None else local_file
+    from_cache = local_file is not None or cached.is_file()
     if from_cache:
-        with cached.open("rb") as file:
+        with input_path.open("rb") as file:
             raw = file.read(MAX_PDF + 1)
     elif fetch:
         request = Request(url, headers={"User-Agent": "academic-evidence-worker/1.0"})
@@ -385,13 +400,15 @@ def pdf_source(work_id, meta, source_directory, fetch, manual_locations):
     ]
     if sum(len(body) for _, body in paragraphs) < 1000:
         raise ValueError("Primary PDF does not contain readable full text")
-    if not from_cache:
+    if not from_cache or input_path != cached:
         source_directory.mkdir(parents=True, exist_ok=True)
         atomic_write(cached, raw)
     return url, title, raw, paragraphs
 
 
-def source(work_id, meta, directory, fetch, manual_locations):
+def source(work_id, meta, directory, fetch, manual_locations, local_file=None):
+    if local_file is not None:
+        return pdf_source(work_id, meta, directory, False, manual_locations, local_file)
     if work_id in manual_locations or not ARXIV.fullmatch(meta.get("doi") or ""):
         return pdf_source(work_id, meta, directory, fetch, manual_locations)
     try:
@@ -623,7 +640,7 @@ def main():
                        help="Verify and publish a staged job's output")
     parser.add_argument("--notes", type=Path, default=Path("notes"),
                         help="Look for existing arXiv research notes in this tree")
-    parser.add_argument("--depth", type=int, default=32)
+    parser.add_argument("--depth", type=int, default=128)
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--cache-max-mib", type=int, default=256,

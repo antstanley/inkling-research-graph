@@ -12,7 +12,7 @@ The worker reads fetched OpenAlex work records from `crawl/citations.sqlite` in 
 python3 workers/summary_worker.py --fetch --jobs 2 --limit 12
 ```
 
-The default maximum citation depth is 32. Each invocation leaves the remaining jobs in SQLite. Concurrent invocations share work through expiring job leases. A job that fails enters retry with backoff, and a job interrupted while running becomes claimable after its lease expires. Existing notes with matching arXiv resources are reused. The worker writes validated notes to `notes/expanded/` and marks the queue record summarized after writing.
+The default maximum citation depth is 128. Each invocation leaves the remaining jobs in SQLite. Concurrent invocations share work through expiring job leases. A job that fails enters retry with backoff, and a job interrupted while running becomes claimable after its lease expires. Existing notes with matching arXiv resources are reused. The worker writes validated notes to `notes/expanded/` and marks the queue record summarized after writing.
 
 Use `workers/sources/<arXiv-ID>.html` or `workers/sources/<OpenAlex-work-ID>.pdf` for local copies. PDF extraction requires `pdftotext`. For restricted hosts that cannot launch Codex inside the Python worker, add `--stage` to create per-job inputs. Run the emitted Codex command from a shell where it has access, then use `--collect <job-directory>` to validate and publish the result. A staged job directory contains public text, the response schema and lease metadata.
 
@@ -35,6 +35,8 @@ python3 workers/full_text_worker.py status W4399252473
 Use `prepare WORK_ID --arxiv ARXIV_ID` for a verified arXiv counterpart of a published DOI, or `--pdf-url URL` for a verified primary PDF. Use `stage WORK_ID` and `collect JOB_DIRECTORY` when Sol must run outside the worker process. Expired chunk leases return to the queue. Calling `prepare` again with the same source and extraction retains completed chunks. The tables `full_reviews` and `full_review_chunks` distinguish complete reviews from active or superseded reviews and track characters, anchors, hashes and findings. The existing summary note remains available until every chunk in the new review has verified evidence.
 
 `stage-batch WORK_ID` stages up to four chunks of one pinned edition for a single tool-disabled Sol reader. Run the printed command in an approved shell and then call `collect-batch JOB_DIRECTORY`. The collector checks each result against its own chunk and retains valid results if another chunk needs a retry.
+
+Use `prepare WORK_ID --pdf-url URL --file FILE` for an independently verified copy from a public publisher, institution, or author archive. The worker validates the PDF and its title locally, keeps the public URL as the source locator, and records the file’s SHA-256.
 
 Public crawl checkpoints omit queued source packets. After restoring a checkpoint, run `prepare WORK_ID --arxiv ARXIV_IDvN --fetch` or `prepare WORK_ID --pdf-url URL --fetch` with the pinned resource reported by the review. Add `--primary-title` when the pinned source has an independently verified title that differs from the index. When the source and chunk hashes match, the worker recreates the pending packets and retains verified findings. Separate reviewed editions appear as separate linked notes under the same work. The summary prompts restrict security, weapons and biological-risk findings to non-operational descriptions.
 

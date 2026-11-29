@@ -15,7 +15,7 @@ import zlib
 
 from summary_worker import (
     SCHEMA, TIMEOUT, WORK, PaperHTML, atomic_write, open_db, parse_events, parse_response, pdf_url,
-    sol_command, source, stage,
+    primary_locator, sol_command, source, stage,
 )
 
 CHUNK_SIZE = 9500
@@ -221,7 +221,9 @@ def prepare(db, args):
         metadata["doi"] = "https://doi.org/10.48550/arxiv." + args.arxiv.split("v")[0]
         if "v" in args.arxiv:
             metadata["_verified_arxiv_revision"] = args.arxiv
-    resource, title, raw, _ = source(args.id, metadata, args.sources, args.fetch, locations)
+    resource, title, raw, _ = source(
+        args.id, metadata, args.sources, args.fetch, locations, getattr(args, "file", None),
+    )
     digest = sha256(raw).hexdigest()
     blocks, scope = extracted_text(resource, raw)
     chunks = list(split_chunks(blocks))
@@ -273,11 +275,6 @@ def prepare_direct_source(db, args):
         "title": " ".join(args.title.split()),
         "primary_location": {"is_oa": True, "pdf_url": args.pdf_url},
     }
-    if args.file:
-        if args.file.stat().st_size > 40_000_000:
-            raise ValueError("Primary PDF exceeds the configured input size")
-        args.sources.mkdir(parents=True, exist_ok=True)
-        atomic_write(args.sources / f"{args.id}.pdf", args.file.read_bytes())
     with db:
         db.execute("""
             INSERT INTO works (id,depth,state,metadata) VALUES (?,?,'source_only',?)
@@ -566,6 +563,7 @@ def main():
     alternate.add_argument("--pdf-url")
     alternate.add_argument("--arxiv", help="Verified arXiv counterpart of the indexed work")
     setup.add_argument("--primary-title", help="Independently verified title of the pinned revision")
+    setup.add_argument("--file", type=Path, help="Verified local copy of the primary PDF")
     setup.add_argument("--fetch", action="store_true")
     direct = modes.add_parser("prepare-source")
     direct.add_argument("--title", required=True)
@@ -592,7 +590,10 @@ def main():
         parser.error("invalid work ID")
     if getattr(args, "limit", 1) < 1:
         parser.error("limit must be positive")
-    if getattr(args, "pdf_url", None) and not pdf_url(args.pdf_url):
+    if getattr(args, "file", None) is not None:
+        if not primary_locator(args.pdf_url):
+            parser.error("--file requires a verified public HTTPS --pdf-url")
+    elif getattr(args, "pdf_url", None) and not pdf_url(args.pdf_url):
         parser.error("unrecognized primary PDF URL")
     if args.mode == "prepare-source" and (not args.title.strip() or args.depth < 1):
         parser.error("Direct sources require a title and positive citation depth")
