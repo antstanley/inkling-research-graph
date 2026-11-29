@@ -54,6 +54,7 @@ https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	3	sum
 https://aibrix.readthedocs.io/latest	4	summarized	notes/web/aibrix-docs.md	https://github.com/vllm-project/aibrix
 https://aisera.com/blog/large-language-models-in-financial-services-banking	3	pending		notes/papers/cachegen.md
 https://aistudio.google.com/docs/caching?generate-content=true	3	summarized	notes/web/sol/source-76221bdc913c57b4.md	
+https://aistudio.google.com/docs/text-generation	3	summarized	notes/web/sol/source-e061122aca746470.md	
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	2	redirects to reference index		notes/papers/cacheblend.md
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	2	pending		notes/papers/cacheblend.md
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	3	summarized	notes/web/sol/source-fa86f94192a96f7a.md	
@@ -148,6 +149,7 @@ https://dev.meta.ai/llama/models/llama-4	3	summarized	notes/web/llama-4.md	https
 https://dev.mysql.com/doc/refman/9.7/en/miscellaneous-functions.html		summarized	notes/web/sol/source-1adacd3e828d1c19.md	
 https://developer.android.com/ndk	3	summarized	notes/web/sol/source-2d6ebf43a21e5b6c.md	
 https://developer.android.com/ndk/guides/stable_apis	3	summarized	notes/web/sol/source-30ee82246a210bef.md	
+https://developer.mthreads.com/resources/musa-sdk?tab=overview		summarized	notes/web/sol/source-19b94f2dff02546a.md	
 https://developer.nvidia.com/cuda/gpus		summarized	notes/web/sol/source-a6f673b3c44ce8cb.md	
 https://developer.nvidia.com/cuda/toolkit		summarized	notes/web/sol/source-ff768ad9d0a5d958.md	
 https://developer.nvidia.com/nccl	3	summarized	notes/web/nccl.md	notes/papers/pagedattention.md | notes/papers/sarathi-serve.md
@@ -177,6 +179,8 @@ https://docs.nvidia.com/cuda/cuda-programming-guide/index.html		summarized	notes
 https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	3	summarized	notes/web/nvidia-matmul.md	notes/papers/sarathi-serve.md
 https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	3	summarized	notes/web/nvidia-triton-model-config.md	notes/papers/sarathi-serve.md
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	3	summarized	notes/web/sol/source-befc2318a8667655.md	
+https://docs.nvidia.com/dynamo/dev/recipes/browse	3	summarized	notes/web/sol/source-0484e0556daed31f.md	
+https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	3	summarized	notes/web/sol/source-a2f2dbef2ae37117.md	
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	2	summarized	notes/web/inkling-dynamo.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	
 https://docs.openclaw.ai/channels	3	summarized	notes/web/sol/source-6569d3b4860a9428.md	
@@ -198,12 +202,16 @@ https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5e
 https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	
 https://docs.openclaw.ai/gateway/security/tool-permissions	4	summarized	notes/web/sol/source-a042b1b170b173c7.md	
 https://docs.openclaw.ai/gateway/security/trust-model	4	summarized	notes/web/sol/source-113b0aba40266606.md	
+https://docs.openclaw.ai/gateway/telemetry	3	summarized	notes/web/sol/source-b696ad79ed09b919.md	
 https://docs.openclaw.ai/help/faq	3	summarized	notes/web/sol/source-5b41c8e8fb4e00db.md	
 https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	
+https://docs.openclaw.ai/install/development-channels	3	summarized	notes/web/sol/source-7655cfde797a1541.md	
 https://docs.openclaw.ai/install/updating	3	summarized	notes/web/sol/source-e349b00d0a8e624e.md	
 https://docs.openclaw.ai/nodes	3	summarized	notes/web/sol/source-a9670aeff73813a5.md	
 https://docs.openclaw.ai/platforms	3	summarized	notes/web/sol/source-9eb6584637ccdec6.md	
+https://docs.openclaw.ai/plugins/building-plugins	3	summarized	notes/web/sol/source-64fc592ba4cc4a64.md	
 https://docs.openclaw.ai/start/getting-started	3	summarized	notes/web/sol/source-35378b853faa8921.md	
+https://docs.openclaw.ai/start/lore	3	summarized	notes/web/sol/source-2a6b735a7a2bdf11.md	
 https://docs.openclaw.ai/start/multiplayer	3	summarized	notes/web/sol/source-2e90764bba74c387.md	
 https://docs.openclaw.ai/start/setup	3	summarized	notes/web/sol/source-fc9c2b37ae09ccc5.md	
 https://docs.openclaw.ai/start/why-openclaw	3	summarized	notes/web/sol/source-eccfa9f3aecf3033.md	
@@ -213,10 +221,12 @@ https://docs.openclaw.ai/tools/slash-commands	3	summarized	notes/web/sol/source-
 https://docs.openclaw.ai/web/control-ui	3	summarized	notes/web/sol/source-843f34d68c365501.md	
 https://docs.openclaw.ai/web/tui	3	summarized	notes/web/sol/source-d0e8bd20ee421ec7.md	
 https://docs.openvino.ai/2026/index.html		summarized	notes/web/sol/source-60802c7bdfe4809b.md	
+https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	3	summarized	notes/web/sol/source-3b068d0fe938e17f.md	
 https://docs.python.org/3/whatsnew/2.5.html	3	summarized	notes/web/sol/source-7eac001d88959465.md	
 https://docs.runpod.io/get-started/agent-skills	3	summarized	notes/web/sol/source-1a0ca8e5e5083fce.md	
 https://docs.runpod.io/storage/network-volumes	3	summarized	notes/web/sol/source-66475bd1e661e74d.md	
 https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	2	summarized	notes/web/inkling-sglang.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://docs.sglang.io/docs/advanced_features/pd_disaggregation	3	summarized	notes/web/sol/source-3ea718be9bb0c409.md	
 https://docs.sglang.io/docs/get-started/install	3	summarized	notes/web/sol/source-865187a462ecd921.md	
 https://docs.skyrl.ai/docs/models/glm	3	summarized	notes/web/sol/source-ca825e5a4dfe23b1.md	
 https://docs.skyrl.ai/docs/models/inkling2	2	summarized	notes/web/inkling-skyrl.md	https://thinkingmachines.ai/model-card/inkling-2-mini
@@ -225,13 +235,31 @@ https://docs.typesafe.ai/api/system-one		summarized	notes/web/sol/source-c8fbb63
 https://docs.vllm.ai/	4	pending		https://github.com/vllm-project/vllm
 https://docs.vllm.ai/en/latest	5	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
 https://docs.vllm.ai/en/latest/design/prefix_caching	6	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
+https://docs.vllm.ai/en/latest/getting_started/installation/gpu		summarized	notes/web/sol/source-54d542b0c28eb6aa.md	
 https://docs.z.ai/guides/capabilities/thinking-mode	3	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
 https://duo.com/blog		summarized	notes/web/sol/source-71faba6319121b78.md	
+https://dwheeler.com/flawfinder	3	summarized	notes/web/sol/source-d9eef7f29c012bb0.md	
+https://emscripten.org/	3	summarized	notes/web/sol/source-befb7d706fb2776b.md	
+https://en.cppreference.com/cpp/error/assert	4	summarized	notes/web/sol/source-195008cb0fff51c3.md	
+https://en.cppreference.com/cpp/error/exception/what		summarized	notes/web/sol/source-9d6ae6a549f07306.md	
+https://en.cppreference.com/cpp/language/adl		summarized	notes/web/sol/source-501523137cc71ec5.md	
+https://en.cppreference.com/cpp/locale/locale/classic		summarized	notes/web/sol/source-5f5138a3757c4f96.md	
+https://en.cppreference.com/cpp/named_req/DefaultConstructible	4	summarized	notes/web/sol/source-ca26f5a56c309468.md	
+https://en.cppreference.com/cpp/named_req/MoveConstructible	4	summarized	notes/web/sol/source-5a385978e200faf8.md	
+https://en.cppreference.com/cpp/named_req/ReversibleContainer	4	summarized	notes/web/sol/source-c054db5528c6ce1c.md	
+https://en.wikipedia.org/w/index.php?title=List_of_ISO_639_language_codes&oldid=1386830289	3	summarized	notes/web/sol/source-a141e35a8ec1255f.md	
+https://en.wikipedia.org/w/index.php?title=Universally_unique_identifier&oldid=1388654690	3	summarized	notes/web/sol/source-9bbc4d1592467106.md	
 https://en.wikipedia.org/wiki//etc/fstab	3	summarized	notes/web/sol/source-8b24ab9c9d8ca8f9.md	
 https://en.wikipedia.org/wiki/128-bit	3	summarized	notes/web/sol/source-09b86a870caaa444.md	
 https://en.wikipedia.org/wiki/ACPI	3	summarized	notes/web/sol/source-88daf284a166c40b.md	
+https://en.wikipedia.org/wiki/Abkhazian_language	3	summarized	notes/web/sol/source-a5d915fcff4b9900.md	
+https://en.wikipedia.org/wiki/Afrikaans_language	3	summarized	notes/web/sol/source-cd86f86e35820a08.md	
+https://en.wikipedia.org/wiki/Akan_language	3	summarized	notes/web/sol/source-520a1db8f9f5d5c4.md	
+https://en.wikipedia.org/wiki/Albanian_language	3	summarized	notes/web/sol/source-20d17d494372c28d.md	
 https://en.wikipedia.org/wiki/Alexandre_François_(linguist	4	pending		https://en.wikipedia.org/wiki/Alexandre_François_(linguist)
 https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	3	summarized	notes/web/sol/source-8793461a940d77ae.md	
+https://en.wikipedia.org/wiki/Amharic_language	3	summarized	notes/web/sol/source-58055dec3086486d.md	
+https://en.wikipedia.org/wiki/Ancient_Greek	3	summarized	notes/web/sol/source-01ce92bb49158d41.md	
 https://en.wikipedia.org/wiki/Apollo_Computer	3	summarized	notes/web/sol/source-6c0a111ec0dd953c.md	
 https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form	3	summarized	notes/web/sol/source-82ca020f189b7f26.md	
 https://en.wikipedia.org/wiki/Big-endian	3	summarized	notes/web/sol/source-31857e6c76c0188f.md	
@@ -257,6 +285,7 @@ https://eriskii.net/lists/games	2	summarized	notes/web/sol/source-d3291a06f6131d
 https://eriskii.net/llms.txt	2	summarized	notes/web/sol/source-e24249485562f939.md	
 https://eriskii.net/projects/atreeshake	2	summarized	notes/web/sol/source-c91842407cfce933.md	
 https://eriskii.net/projects/blockstream	2	summarized	notes/web/sol/source-a9ff7ca64b0c3185.md	
+https://eriskii.net/projects/claude-faces	2	summarized	notes/web/sol/source-a219f7b0b1c773a2.md	
 https://eriskii.net/projects/dollcode	2	summarized	notes/web/sol/source-7cea7a61bd9cec64.md	
 https://eriskii.net/projects/flower-test	2	summarized	notes/web/sol/source-48b6bef8f87bb57c.md	
 https://eriskii.net/projects/telephone	2	summarized	notes/web/sol/source-6407cce6aaf2c1c4.md	
@@ -276,6 +305,7 @@ https://gemini.google.com/	2	pending		https://bard.google.com/ | notes/papers/ep
 https://gemini.google/overview/deep-research	3	pending		notes/papers/tokencake.md
 https://ggml.ai/	3	pending		notes/papers/cachegen.md
 https://github.com/DachengLi1/LongChat/tree/longeval	3	summarized	notes/web/sol/source-bf7361022b4c0612.md	
+https://github.com/Eriskii/LinuxMagicForce	2	summarized	notes/web/sol/source-0f6e62bfbf843a9d.md	
 https://github.com/Eriskii/erisinky	0	summarized	notes/github/erisinky.md	https://eriskii.net/research/inkling-ikv | https://github.com/Eriskii/inkling-ikv
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	1	summarized	notes/github/erisinky.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/docs/technical_report.html	1	summarized	notes/github/technical-report.md	
@@ -404,7 +434,7 @@ https://openai.com/index/computer-using-agent	3	pending		notes/papers/autellix.m
 https://openai.com/index/introducing-deep-research	3	pending		notes/papers/tokencake.md
 https://openai.com/index/introducing-the-codex-app	3	pending		notes/papers/tokencake.md
 https://openai.com/o1	3	pending		notes/papers/autellix.md
-https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	3	pending		notes/papers/autellix.md
+https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	3	summarized	notes/web/sol/source-2c30aab3e1040803.md	notes/papers/autellix.md
 https://platform.kimi.com/docs/get-api-key	3	summarized	notes/web/sol/source-e6e7ad81af998bc3.md	https://platform.moonshot.cn/docs/api/caching
 https://platform.moonshot.cn/docs/api/caching	2	redirects to unrelated quick start		notes/papers/epic.md
 https://platform.openai.com/docs/api-reference/chat	3	pending		notes/papers/autellix.md
@@ -437,6 +467,8 @@ https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-
 https://sf-encyclopedia.com/entry/stross_charles	4	summarized	notes/web/sol/source-a9d889d076ef4bc6.md	
 https://sharegpt.com/	3	pending		notes/papers/cachedattention.md | notes/papers/pagedattention.md
 https://standards.ieee.org/products-programs/regauth		summarized	notes/web/sol/source-8a019fbf448046e8.md	
+https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf	3	summarized	notes/web/sol/source-529d90277850c29b.md	
+https://thinkingmachines.ai/documents/inkling-small-public-summary-training-content.pdf	3	summarized	notes/web/sol/source-0e147bb5e1c1980c.md	
 https://thinkingmachines.ai/model-acceptable-use-policy	2	summarized	notes/web/sol/source-2a0680eb27eebd43.md	
 https://thinkingmachines.ai/model-card/inkling-2-mini	1	summarized	notes/web/inkling-model-card.md	https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763 | https://huggingface.co/thinkingmachines/Inkling-2-Mini | https://ollama.com/library/inkling-2-mini
 https://thinkingmachines.ai/news/inkling-2-mini	2	summarized	notes/web/inkling-announcement.md	https://ollama.com/library/inkling-2-mini
@@ -485,6 +517,7 @@ https://www.nature.com/articles/s41586-025-09422-z.pdf		summarized	notes/expande
 https://www.nealstephenson.com/anathem.html	2	summarized	notes/web/sol/source-6bf6f26ecef3d907.md	https://www.harpercollins.com/pages/privacy-notice-highlights
 https://www.nvidia.com/en-us/data-center/dgx-platform	3	pending		notes/papers/sarathi-serve.md
 https://www.perplexity.ai/	3	pending		notes/papers/cachegen.md | notes/papers/sarathi-serve.md
+https://www.proceedings.com/content/075/075280-0242open.pdf		summarized	notes/expanded/W7133192941.md	
 https://www.proceedings.com/content/085/085713-2914open.pdf		summarized	notes/expanded/W4415330307.md	
 https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	2	summarized	notes/web/sol/source-209ae3204219e5f8.md	notes/papers/cacheblend.md | notes/papers/cachegen.md
 https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	3	pending		notes/papers/cachegen.md

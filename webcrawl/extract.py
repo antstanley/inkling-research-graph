@@ -14,11 +14,13 @@ import time
 import tempfile
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
+from pdf_text import annotation_links, pdf_pages, printed_links
 from public_fetch import referral_restriction, strip_tracking, validate_url
 from update import QUEUE, canonical_url
 
 MAX_DEPTH = 32
 MAX_ATTEMPTS = 4
+READABLE_MIMES = ("text/html", "text/plain", "text/markdown", "application/pdf")
 SNAPSHOT_TABLES = (
     ("documents", "depth, url"),
     ("links", "source, target, locator"),
@@ -141,12 +143,13 @@ class BodyParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        role = attrs.get("role", "").lower()
-        classes = set(attrs.get("class", "").split())
+        if tag in VOID_TAGS:
+            return
+        role = (attrs.get("role") or "").lower()
+        classes = set((attrs.get("class") or "").split())
         if role in {"navigation", "banner", "contentinfo", "search"} or classes & CHROME_CLASSES:
             self.ignored_depths.add(len(self.stack))
-        if tag not in VOID_TAGS:
-            self.stack.append(tag)
+        self.stack.append(tag)
         if tag in CONTENT_REGIONS:
             self.heading = attrs.get("id") or self.heading
         if not any(region in self.stack for region in self.content_regions):
@@ -155,7 +158,7 @@ class BodyParser(HTMLParser):
             return
         if tag in {"h1", "h2", "h3", "h4"}:
             self.heading_parts = [attrs.get("id") or "", []]
-        if tag == "a" and "href" in attrs:
+        if tag == "a" and attrs.get("href"):
             self.anchor = (attrs["href"], [], self.heading)
 
     def handle_endtag(self, tag):
@@ -316,7 +319,11 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     data = body_path.read_bytes()
     digest = sha256(data).hexdigest()
     db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (digest, str(body_path)))
-    text = data.decode("utf-8", errors="replace").replace("\x00", "")
+    if mime == "application/octet-stream" and data.startswith(b"%PDF-"):
+        mime = "application/pdf"
+    error = None
+    if mime in READABLE_MIMES and mime != "application/pdf":
+        text = data.decode("utf-8", errors="replace").replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
         regions = {"article"} if host == "github.com" else CONTENT_REGIONS
@@ -334,18 +341,36 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         status = "extracted" if (links or title) and not is_interstitial else "content unavailable"
         if is_interstitial:
             links = []
+            error = "Publisher access interstitial"
     elif mime in {"text/plain", "text/markdown"}:
         title = next((line[2:] for line in text.splitlines() if line.startswith("# ")), "")
         links = list(markdown_links(text))
         status = "extracted"
+    elif mime == "application/pdf":
+        pages, links = [], []
+        errors = []
+        try:
+            pages = pdf_pages(body_path)
+        except ValueError as exc:
+            errors.append(str(exc))
+        title = next((line.strip()[:180] for page in pages for line in page.splitlines() if line.strip()), "")
+        if not title and not errors:
+            errors.append("PDF contains no extractable visible text")
+        try:
+            links.extend(annotation_links(body_path))
+        except (KeyError, TypeError, ValueError):
+            errors.append("PDF link annotations could not be read")
+        links.extend(printed_links(pages))
+        status = "extracted" if title else "content unavailable"
+        error = ". ".join(errors) or None
     else:
         title, links = "", []
         status = "retrieved non-html"
-    if not cached:
+    if not cached or mime == "application/pdf":
         db.execute("""
-          UPDATE documents SET status=?, attempts=attempts+1, effective_url=?, content_type=?, title=?,
-          fingerprint=?, error=NULL WHERE url=?
-        """, (status, effective, mime, title, digest, url))
+          UPDATE documents SET status=?, attempts=attempts+?, effective_url=?, content_type=?, title=?,
+          fingerprint=?, error=? WHERE url=?
+        """, (status, int(not cached), effective, mime, title, digest, error, url))
     for href, anchor, locator in links:
         try:
             addressed = urljoin(effective, href)
@@ -464,11 +489,13 @@ def scan_sources(db, required):
 
 
 
-def reextract_cached(db):
-    rows = db.execute("""
-        SELECT * FROM documents WHERE status='extracted'
-        AND content_type IN ('text/html', 'text/plain', 'text/markdown')
-    """).fetchall()
+def reextract_cached(db, mimes):
+    placeholders = ", ".join("?" for _ in mimes)
+    rows = db.execute(f"""
+        SELECT * FROM documents WHERE content_type IN ({placeholders})
+        AND (status='extracted'
+            OR (content_type='application/pdf' AND status IN ('retrieved non-html', 'content unavailable')))
+    """, mimes).fetchall()
     source_paths = scan_sources(db, {row["fingerprint"] for row in rows})
     reprocessed = 0
     for row in rows:
@@ -590,7 +617,8 @@ def main():
     command = parser.add_subparsers(dest="command", required=True)
     command.add_parser("seed")
     command.add_parser("refresh-traversal")
-    command.add_parser("reextract-cached")
+    reextract = command.add_parser("reextract-cached")
+    reextract.add_argument("--mime", action="append", choices=READABLE_MIMES)
     command.add_parser("scrub-referrals")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
@@ -618,7 +646,7 @@ def main():
         elif options.command == "scrub-referrals":
             scrub_referrals(db)
         elif options.command == "reextract-cached":
-            reextract_cached(db)
+            reextract_cached(db, options.mime or READABLE_MIMES)
         elif options.command == "refresh-traversal":
             refresh_traversal(db)
         elif options.command == "pending":

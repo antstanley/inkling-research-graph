@@ -44,7 +44,9 @@
         ]);
         return pin.exit_code === 0
           ? { pin: pin.output.trim() }
-          : { error: pin.output.trim(), blocked: pin.output.includes("Nonpublic IP address") };
+          : pin.output.includes("Nonpublic IP address")
+            ? { error: "Publisher DNS returned a nonpublic address", blocked: true }
+            : { error: pin.output.trim() };
       })());
     }
     return dns.get(key);

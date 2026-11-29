@@ -65,7 +65,7 @@ http://www.sf-encyclopedia.com/entry/stross_charles	reviewed	notes/web/sol/sourc
 http://www.sfbc.com/	reviewed	notes/web/sol/source-db8563b55e7251ee.md	1795947486
 https://aisera.com/blog/large-language-models-in-financial-services-banking	reviewed	notes/web/sol/source-1f6ee1040564f746.md	1795944687
 https://aistudio.google.com/docs/caching?generate-content=true	reviewed	notes/web/sol/source-76221bdc913c57b4.md	1795944701
-https://aistudio.google.com/docs/text-generation	invalid response	Finding lacks a valid consecutive source excerpt	1795944701
+https://aistudio.google.com/docs/text-generation	reviewed	notes/web/sol/source-e061122aca746470.md	1795948269
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944600
 https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	reviewed	notes/web/sol/source-13677309d8771db2.md	1795944601
 https://app.codacy.com/gh/nlohmann/json/dashboard	insufficient source	Insufficient publisher prose	1795947474
@@ -145,8 +145,8 @@ https://dev.mysql.com/doc/refman/5.7/en/miscellaneous-functions.html	reviewed	no
 https://developer.android.com/ndk	reviewed	notes/web/sol/source-2d6ebf43a21e5b6c.md	1795947895
 https://developer.android.com/ndk/guides/stable_apis	reviewed	notes/web/sol/source-30ee82246a210bef.md	1795944810
 https://developer.apple.com/library/mac	insufficient source	Insufficient publisher prose	1795944795
-https://developer.mthreads.com/musa/musa-sdk	invalid response	Finding lacks a valid consecutive source excerpt	1795944810
-https://developer.mthreads.com/sdk/download/musa	invalid response	Finding lacks a valid consecutive source excerpt	1795944826
+https://developer.mthreads.com/musa/musa-sdk	reviewed	notes/web/sol/source-19b94f2dff02546a.md	1795948242
+https://developer.mthreads.com/sdk/download/musa	reviewed	notes/web/sol/source-19b94f2dff02546a.md	1795948255
 https://developer.nvidia.com/cuda-downloads	insufficient source	Insufficient publisher prose	1795944811
 https://developer.nvidia.com/cuda-gpus	reviewed	notes/web/sol/source-a6f673b3c44ce8cb.md	1795944827
 https://developer.nvidia.com/cuda-toolkit	reviewed	notes/web/sol/source-ff768ad9d0a5d958.md	1795944827
@@ -158,18 +158,20 @@ https://docs.langchain.com/langsmith/agent-server	reviewed	notes/web/sol/source-
 https://docs.langchain.com/langsmith/engine	reviewed	notes/web/sol/source-ae2a753794c1f761.md	1795944827
 https://docs.langchain.com/langsmith/observability	reviewed	notes/web/sol/source-dc33f6d564123a07.md	1795948018
 https://docs.langchain.com/langsmith/python/managed-deep-agents-overview	reviewed	notes/web/sol/source-4f5d10bc520b97bc.md	1795944840
-https://docs.langchain.com/langsmith/trace-with-langchain	partial review	1/2 chunks verified	1795948018
+https://docs.langchain.com/langsmith/trace-with-langchain	reviewed	notes/web/sol/source-b1345a2b3d46f6b8.md	1795948121
 https://docs.langchain.com/oss/python/deepagents/overview	reviewed	notes/web/sol/source-6f3fda49171ef15f.md	1795944840
 https://docs.langchain.com/oss/python/integrations/providers/overview	reviewed	notes/web/sol/source-504901d1b0e7153e.md	1795944841
-https://docs.langchain.com/oss/python/langchain/agents	reviewed	notes/web/sol/source-f11ebc5c64e4c893.md	1795944841
+https://docs.langchain.com/oss/python/langchain/agents	reviewed	notes/web/sol/source-f11ebc5c64e4c893.md	1795948122
 https://docs.langchain.com/oss/python/langchain/install	reviewed	notes/web/sol/source-31f57808c635aea0.md	1795944841
-https://docs.langchain.com/oss/python/langchain/quickstart	invalid response	Finding lacks a valid consecutive source excerpt	1795944841
+https://docs.langchain.com/oss/python/langchain/quickstart	partial review	Finding lacks a valid consecutive source excerpt	1795948297
 https://docs.langchain.com/oss/python/langgraph/overview	reviewed	notes/web/sol/source-399cf6369bd3204c.md	1795945020
 https://docs.langchain.com/use-these-docs	reviewed	notes/web/sol/source-3831ba1a2b57527d.md	1795945020
 https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	reviewed	notes/web/sol/source-6f4e1e3029a27a15.md	1795945020
 https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html	reviewed	notes/web/sol/source-d3bfa64db7cf3f24.md	1795945020
 https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	reviewed	notes/web/sol/source-b74dc440fe15bfe3.md	1795945020
 https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	reviewed	notes/web/sol/source-befc2318a8667655.md	1795945020
+https://docs.nvidia.com/dynamo/dev/recipes/browse	reviewed	notes/web/sol/source-0484e0556daed31f.md	1795948122
+https://docs.nvidia.com/dynamo/dev/recipes/inkling-2-mini.md	reviewed	notes/web/sol/source-a2f2dbef2ae37117.md	1795948122
 https://docs.openclaw.ai/	reviewed	notes/web/sol/source-8b958b195f0c5a10.md	1795945020
 https://docs.openclaw.ai/channels	reviewed	notes/web/sol/source-6569d3b4860a9428.md	1795945021
 https://docs.openclaw.ai/cli	reviewed	notes/web/sol/source-1c94e041aa129be8.md	1795945033
@@ -190,15 +192,17 @@ https://docs.openclaw.ai/gateway/security	reviewed	notes/web/sol/source-3a5eec5a
 https://docs.openclaw.ai/gateway/security/exposure-runbook	reviewed	notes/web/sol/source-70cc6e125a6b994a.md	1795945047
 https://docs.openclaw.ai/gateway/security/tool-permissions	reviewed	notes/web/sol/source-a042b1b170b173c7.md	1795946754
 https://docs.openclaw.ai/gateway/security/trust-model	reviewed	notes/web/sol/source-113b0aba40266606.md	1795946741
-https://docs.openclaw.ai/gateway/telemetry	invalid response	Finding lacks a valid consecutive source excerpt	1795945047
+https://docs.openclaw.ai/gateway/telemetry	reviewed	notes/web/sol/source-b696ad79ed09b919.md	1795948256
 https://docs.openclaw.ai/help/faq	reviewed	notes/web/sol/source-5b41c8e8fb4e00db.md	1795945047
 https://docs.openclaw.ai/install	reviewed	notes/web/sol/source-8f6ae2f941a2a4b2.md	1795945047
-https://docs.openclaw.ai/install/development-channels	invalid response	Finding lacks a valid consecutive source excerpt	1795945048
-https://docs.openclaw.ai/install/updating	reviewed	notes/web/sol/source-e349b00d0a8e624e.md	1795945048
+https://docs.openclaw.ai/install/development-channels	reviewed	notes/web/sol/source-7655cfde797a1541.md	1795948256
+https://docs.openclaw.ai/install/updating	reviewed	notes/web/sol/source-e349b00d0a8e624e.md	1795948241
 https://docs.openclaw.ai/nodes	reviewed	notes/web/sol/source-a9670aeff73813a5.md	1795945048
 https://docs.openclaw.ai/platforms	reviewed	notes/web/sol/source-9eb6584637ccdec6.md	1795945048
 https://docs.openclaw.ai/plugins	insufficient source	Insufficient publisher prose	1795945048
+https://docs.openclaw.ai/plugins/building-plugins	reviewed	notes/web/sol/source-64fc592ba4cc4a64.md	1795948256
 https://docs.openclaw.ai/start/getting-started	reviewed	notes/web/sol/source-35378b853faa8921.md	1795945064
+https://docs.openclaw.ai/start/lore	reviewed	notes/web/sol/source-2a6b735a7a2bdf11.md	1795948256
 https://docs.openclaw.ai/start/multiplayer	reviewed	notes/web/sol/source-2e90764bba74c387.md	1795946884
 https://docs.openclaw.ai/start/setup	reviewed	notes/web/sol/source-fc9c2b37ae09ccc5.md	1795945064
 https://docs.openclaw.ai/start/why-openclaw	reviewed	notes/web/sol/source-eccfa9f3aecf3033.md	1795945065
@@ -208,23 +212,41 @@ https://docs.openclaw.ai/tools/slash-commands	reviewed	notes/web/sol/source-f4da
 https://docs.openclaw.ai/web/control-ui	reviewed	notes/web/sol/source-843f34d68c365501.md	1795946911
 https://docs.openclaw.ai/web/tui	reviewed	notes/web/sol/source-d0e8bd20ee421ec7.md	1795945078
 https://docs.openvino.ai/	reviewed	notes/web/sol/source-60802c7bdfe4809b.md	1795945078
-https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	invalid response	Finding lacks a valid consecutive source excerpt	1795945079
-https://docs.python.org/3/whatsnew/2.5.html	reviewed	notes/web/sol/source-7eac001d88959465.md	1795945079
+https://docs.oracle.com/cd/B12037_01/server.101/b10759/functions153.htm	reviewed	notes/web/sol/source-3b068d0fe938e17f.md	1795948256
+https://docs.python.org/3/whatsnew/2.5.html	reviewed	notes/web/sol/source-7eac001d88959465.md	1795948271
 https://docs.runpod.io/get-started/agent-skills	reviewed	notes/web/sol/source-1a0ca8e5e5083fce.md	1795945079
 https://docs.runpod.io/storage/network-volumes	reviewed	notes/web/sol/source-66475bd1e661e74d.md	1795945079
-https://docs.sglang.io/docs/advanced_features/pd_disaggregation	invalid response	Finding lacks a valid consecutive source excerpt	1795945079
+https://docs.sglang.io/docs/advanced_features/pd_disaggregation	reviewed	notes/web/sol/source-3ea718be9bb0c409.md	1795948271
 https://docs.sglang.io/docs/get-started/install	reviewed	notes/web/sol/source-865187a462ecd921.md	1795945079
 https://docs.skyrl.ai/docs/models/glm	reviewed	notes/web/sol/source-ca825e5a4dfe23b1.md	1795945093
 https://docs.skyrl.ai/docs/models/kimi	reviewed	notes/web/sol/source-45eaa99e057036ca.md	1795945094
 https://docs.typesafe.ai/api	reviewed	notes/web/sol/source-c8fbb6305f04c2a2.md	1795945094
+https://docs.vllm.ai/en/latest/getting_started/installation/gpu.html	reviewed	notes/web/sol/source-54d542b0c28eb6aa.md	1795948283
 https://docs.z.ai/guides/capabilities/thinking-mode	reviewed	notes/web/sol/source-98b8323e0ad6abf0.md	1795945094
 https://duo.com/labs/tech-notes/breaking-down-uuids	reviewed	notes/web/sol/source-71faba6319121b78.md	1795945094
-https://emscripten.org/	invalid response	Finding lacks a valid consecutive source excerpt	1795945094
+https://dwheeler.com/flawfinder	reviewed	notes/web/sol/source-d9eef7f29c012bb0.md	1795948284
+https://emscripten.org/	reviewed	notes/web/sol/source-befb7d706fb2776b.md	1795948284
+https://en.cppreference.com/w/cpp/error/assert	reviewed	notes/web/sol/source-195008cb0fff51c3.md	1795948297
+https://en.cppreference.com/w/cpp/error/exception/what	reviewed	notes/web/sol/source-9d6ae6a549f07306.md	1795948284
+https://en.cppreference.com/w/cpp/language/adl	reviewed	notes/web/sol/source-501523137cc71ec5.md	1795948297
+https://en.cppreference.com/w/cpp/locale/locale/classic	reviewed	notes/web/sol/source-5f5138a3757c4f96.md	1795948297
+https://en.cppreference.com/w/cpp/named_req/DefaultConstructible	reviewed	notes/web/sol/source-ca26f5a56c309468.md	1795948298
+https://en.cppreference.com/w/cpp/named_req/MoveConstructible	reviewed	notes/web/sol/source-5a385978e200faf8.md	1795948298
+https://en.cppreference.com/w/cpp/named_req/ReversibleContainer	reviewed	notes/web/sol/source-c054db5528c6ce1c.md	1795948298
+https://en.wikipedia.org/w/index.php?title=List_of_ISO_639_language_codes&oldid=1386830289	reviewed	notes/web/sol/source-a141e35a8ec1255f.md	1795948298
+https://en.wikipedia.org/w/index.php?title=Universally_unique_identifier&oldid=1388654690	reviewed	notes/web/sol/source-9bbc4d1592467106.md	1795948313
 https://en.wikipedia.org/wiki//etc/fstab	reviewed	notes/web/sol/source-8b24ab9c9d8ca8f9.md	1795945094
 https://en.wikipedia.org/wiki/128-bit	reviewed	notes/web/sol/source-09b86a870caaa444.md	1795945095
 https://en.wikipedia.org/wiki/ACPI	reviewed	notes/web/sol/source-88daf284a166c40b.md	1795945307
+https://en.wikipedia.org/wiki/Abkhazian_language	reviewed	notes/web/sol/source-a5d915fcff4b9900.md	1795948314
+https://en.wikipedia.org/wiki/Afrikaans_language	reviewed	notes/web/sol/source-cd86f86e35820a08.md	1795948315
+https://en.wikipedia.org/wiki/Akan_language	reviewed	notes/web/sol/source-520a1db8f9f5d5c4.md	1795948327
+https://en.wikipedia.org/wiki/Albanian_language	reviewed	notes/web/sol/source-20d17d494372c28d.md	1795948346
 https://en.wikipedia.org/wiki/Alexandre_François_(linguist)	reviewed	notes/web/sol/source-8793461a940d77ae.md	1795945307
+https://en.wikipedia.org/wiki/Amharic_language	reviewed	notes/web/sol/source-58055dec3086486d.md	1795948347
+https://en.wikipedia.org/wiki/Ancient_Greek	reviewed	notes/web/sol/source-01ce92bb49158d41.md	1795948348
 https://en.wikipedia.org/wiki/Apollo_Computer	reviewed	notes/web/sol/source-6c0a111ec0dd953c.md	1795945307
+https://en.wikipedia.org/wiki/Arabic_language	partial review	2/9 chunks verified	1795948348
 https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form	reviewed	notes/web/sol/source-82ca020f189b7f26.md	1795945308
 https://en.wikipedia.org/wiki/Big-endian	reviewed	notes/web/sol/source-31857e6c76c0188f.md	1795945308
 https://en.wikipedia.org/wiki/Bihari_languages	reviewed	notes/web/sol/source-938c306011534841.md	1795945308
@@ -252,7 +274,7 @@ https://eriskii.net/llms.txt	reviewed	notes/web/sol/source-e24249485562f939.md	1
 https://eriskii.net/photography	insufficient source	Insufficient publisher prose	1795945433
 https://eriskii.net/projects/atreeshake	reviewed	notes/web/sol/source-c91842407cfce933.md	1795945445
 https://eriskii.net/projects/blockstream	reviewed	notes/web/sol/source-a9ff7ca64b0c3185.md	1795945445
-https://eriskii.net/projects/claude-faces	invalid response	Finding lacks a valid consecutive source excerpt	1795945446
+https://eriskii.net/projects/claude-faces	reviewed	notes/web/sol/source-a219f7b0b1c773a2.md	1795948241
 https://eriskii.net/projects/dollcode	reviewed	notes/web/sol/source-7cea7a61bd9cec64.md	1795945446
 https://eriskii.net/projects/fishslider	insufficient source	Insufficient publisher prose	1795945433
 https://eriskii.net/projects/flower-test	reviewed	notes/web/sol/source-48b6bef8f87bb57c.md	1795945446
@@ -280,7 +302,7 @@ https://git-scm.com/downloads/win	insufficient source	Insufficient publisher pro
 https://github.com/BlinkDL/ChatRWKV/blob/main/tokenizer/rwkv_vocab_v20230424.txt	insufficient source	Insufficient publisher prose	1795944397
 https://github.com/DachengLi1/LongChat	queued		0
 https://github.com/DachengLi1/LongChat/tree/longeval	reviewed	notes/web/sol/source-bf7361022b4c0612.md	1795945433
-https://github.com/Eriskii/LinuxMagicForce	invalid response	Finding lacks a valid consecutive source excerpt	1795945462
+https://github.com/Eriskii/LinuxMagicForce	reviewed	notes/web/sol/source-0f6e62bfbf843a9d.md	1795948241
 https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/LICENSE	insufficient source	Insufficient publisher prose	1795945419
 https://github.com/Eriskii/erisinky/blob/main/LICENSE	insufficient source	Insufficient publisher prose	1795945420
 https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/LICENSE	insufficient source	Insufficient publisher prose	1795945420
@@ -318,9 +340,12 @@ https://huggingface.co/blog/ggml-org/llama-cpp-v1	reviewed	notes/web/sol/source-
 https://huggingface.co/docs/transformers/main/en/chat_templating	reviewed	notes/web/sol/source-709a63231528c9eb.md	1795944674
 https://indatalabs.com/blog/large-language-model-apps	reviewed	notes/web/sol/source-0a92c1ca8c3f6313.md	1795946084
 https://llama.app/	reviewed	notes/web/sol/source-9a8a4ecaeb9d9098.md	1795944674
+https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	reviewed	notes/web/sol/source-2c30aab3e1040803.md	1795948382
 https://platform.moonshot.cn/docs/api/caching	reviewed	notes/web/sol/source-e6e7ad81af998bc3.md	1795944674
 https://python.langchain.com/docs/modules/chains	reviewed	notes/web/sol/source-872e37cc4ce02887.md	1795944674
 https://spdx.github.io/spdx-spec/v2-draft/SPDX-license-expressions	insufficient source	Insufficient publisher prose	1795944675
+https://thinkingmachines.ai/documents/inkling-public-summary-training-content.pdf	reviewed	notes/web/sol/source-529d90277850c29b.md	1795948409
+https://thinkingmachines.ai/documents/inkling-small-public-summary-training-content.pdf	reviewed	notes/web/sol/source-0e147bb5e1c1980c.md	1795948409
 https://thinkingmachines.ai/model-acceptable-use-policy	reviewed	notes/web/sol/source-2a0680eb27eebd43.md	1795944687
 https://thinkingmachines.ai/training-data-documentation	reviewed	notes/web/sol/source-2deffce3d3b1109e.md	1795944687
 https://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html	reviewed	notes/web/sol/source-86bf3c47dd869ca9.md	1795945462
