@@ -6,6 +6,7 @@ from collections import defaultdict, deque
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import re
 import sqlite3
@@ -23,18 +24,17 @@ SNAPSHOT_TABLES = (
     ("redirects", "document, source, target"),
     ("readings", "url"),
 )
-DOCUMENT_EXTENSIONS = {".html", ".htm", ".md", ".txt", ".pdf", ".rst", ".mdx", ".json"}
-IGNORED_REGIONS = {"nav", "footer", "aside", "header", "script", "style", "svg", "noscript"}
+ASSET_EXTENSIONS = {
+    ".avif", ".css", ".gif", ".ico", ".jpeg", ".jpg", ".mp3", ".mp4", ".otf", ".png",
+    ".svg", ".ttf", ".wav", ".webm", ".webp", ".woff", ".woff2", ".gguf", ".safetensors",
+    ".bin", ".zip", ".tar", ".gz", ".tgz", ".dmg", ".pkg", ".exe", ".whl",
+}
+IGNORED_REGIONS = {"nav", "footer", "script", "style", "svg", "noscript"}
 CONTENT_REGIONS = {"main", "article"}
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
-IGNORED_PATH = re.compile(r"^/(?:login|signup|search|settings|sponsors)(?:/|$)")
-NON_REFERENCE_SECTION = re.compile(
-    r"^(?:table(?: of contents)?|thanks|acknowledg(?:e)?ments?|named sponsors|priority sponsor|"
-    r"sponsors?|contributors|community|ways to get involved|support|projects using .+|license)$",
-    re.I,
-)
-NAVIGATION_ANCHOR = re.compile(r"^(?:home|back to top|back(?: \(home\))?|previous|next|edit this page)$", re.I)
-IGNORED_REPO_PATH = re.compile(r"^/[^/]+/[^/]+/(?:issues|pull|pulls|actions|security|stargazers|forks)(?:/|$)")
+CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
+IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
+NAVIGATION_ANCHOR = re.compile(r"^(?:back to top|edit this page)$", re.I)
 
 
 def open_database(path):
@@ -56,6 +56,9 @@ def open_database(path):
     );
     CREATE TABLE IF NOT EXISTS readings (
         url TEXT PRIMARY KEY, state TEXT NOT NULL, detail TEXT NOT NULL, updated_at INTEGER NOT NULL
+    );
+    CREATE TABLE IF NOT EXISTS local_bodies (
+        fingerprint TEXT PRIMARY KEY, path TEXT UNIQUE NOT NULL
     );
     CREATE INDEX IF NOT EXISTS queue_order ON documents (status, depth, retry_at);
     """)
@@ -88,9 +91,9 @@ class BodyParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         role = attrs.get("role", "").lower()
-        if role in {"navigation", "banner", "contentinfo", "complementary"}:
-            ignored_depth = len(self.stack)
-            self.ignored_depths.add(ignored_depth)
+        classes = set(attrs.get("class", "").split())
+        if role in {"navigation", "banner", "contentinfo", "search"} or classes & CHROME_CLASSES:
+            self.ignored_depths.add(len(self.stack))
         if tag not in VOID_TAGS:
             self.stack.append(tag)
         if tag in CONTENT_REGIONS:
@@ -129,22 +132,58 @@ class BodyParser(HTMLParser):
 
 def markdown_links(text):
     heading = ""
-    fenced = False
+    fence = None
+    definitions = {}
+    references = []
     for line in text.splitlines():
-        if line.lstrip().startswith(("```", "~~~")):
-            fenced = not fenced
-        elif not fenced:
-            if line.startswith("#"):
-                heading = line.lstrip("# ")
-            for link in re.finditer(r"(?<!!)\[([^]]+)\]\((https?://[^\s)]+|[^\s:)]+)\)", line):
-                yield link[2], link[1], heading
+        stripped = line.lstrip()
+        marker = re.match(r"^(`{3,}|~{3,})", stripped)
+        if marker:
+            delimiter = marker[1][0]
+            if fence is None:
+                fence = delimiter
+            elif fence == delimiter:
+                fence = None
+            continue
+        if fence:
+            continue
+        if line.startswith("#"):
+            heading = line.lstrip("# ")
+        definition = re.match(r"^\s*\[([^]]+)\]:\s*<?([^\s>]+)>?", line)
+        if definition:
+            definitions[definition[1].casefold()] = definition[2]
+            continue
+        for link in re.finditer(r"(?<!!)\[([^]]+)\]\(", line):
+            cursor = link.end()
+            balance = 1
+            while cursor < len(line) and balance:
+                character = line[cursor]
+                if character == "(":
+                    balance += 1
+                elif character == ")":
+                    balance -= 1
+                cursor += 1
+            if balance == 0:
+                destination = line[link.end():cursor - 1].strip()
+                if destination:
+                    yield destination.split()[0].strip("<>"), link[1], heading
+        for link in re.finditer(r"(?<!!)\[([^]]+)\]\[([^]]*)\]", line):
+            references.append(((link[2] or link[1]).casefold(), link[1], heading))
+        for link in re.finditer(r"<(https?://[^\s>]+)>", line):
+            yield link[1], link[1], heading
+    for key, anchor, locator in references:
+        if key in definitions:
+            yield definitions[key], anchor, locator
 
 
 def usable_target(base, raw_url, anchor):
     if not raw_url or raw_url.startswith("#") or not anchor:
         return None, "", False
-    addressed = urljoin(base, raw_url)
-    parts = urlsplit(addressed)
+    try:
+        addressed = urljoin(base, raw_url)
+        parts = urlsplit(addressed)
+    except ValueError:
+        return None, "", False
     if parts.scheme not in {"http", "https"} or not parts.hostname or parts.username:
         return None, "", False
     host = parts.hostname.lower()
@@ -154,11 +193,9 @@ def usable_target(base, raw_url, anchor):
         return None, "", False
     target = canonical_url(addressed)
     suffix = Path(parts.path).suffix
-    if target and suffix and suffix.lower() not in DOCUMENT_EXTENSIONS:
+    if suffix.lower() in ASSET_EXTENSIONS:
         return None, "", False
     if IGNORED_PATH.match(parts.path):
-        return None, "", False
-    if host == "github.com" and IGNORED_REPO_PATH.match(parts.path):
         return None, "", False
     is_academic = target is None
     if is_academic:
@@ -170,19 +207,12 @@ def usable_target(base, raw_url, anchor):
     return target, parts.fragment, is_academic
 
 
-def navigation_link(source, target, anchor, locator):
-    section = locator.replace("_", " ")
-    if NON_REFERENCE_SECTION.fullmatch(section) or NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")):
-        return True
-    source_host = urlsplit(source).hostname or ""
-    target_parts = urlsplit(target)
-    if source_host.endswith(".wikipedia.org"):
-        if target_parts.hostname and target_parts.hostname.endswith(".wikipedia.org"):
-            return True
-        return not bool(re.search(r"references|notes|sources|further reading|bibliography|external links", section, re.I))
-    if target_parts.hostname and target_parts.hostname.endswith(".wikipedia.org"):
-        return bool(re.match(r"^/wiki/(?:Category|File|Special|Template|Portal|Help|Wikipedia|User|Talk):", target_parts.path))
-    return False
+def navigation_link(target, anchor, locator):
+    return (
+        locator.replace("_", " ").casefold() == "table of contents"
+        or bool(NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")))
+        or bool(IGNORED_PATH.match(urlsplit(target).path))
+    )
 
 
 def propagate_depth(db, url, depth):
@@ -200,7 +230,7 @@ def propagate_depth(db, url, depth):
                 frontier.append((target, source_depth + 1))
 
 
-def ingest(db, url, body_path, metadata):
+def ingest(db, url, body_path, metadata, *, cached=False):
     record = db.execute("SELECT depth, attempts FROM documents WHERE url = ?", (url,)).fetchone()
     if record is None:
         raise SystemExit(f"URL is absent from queue: {url}")
@@ -220,6 +250,8 @@ def ingest(db, url, body_path, metadata):
         """, (status, attempts, time.time() + min(3600, 60 * 2 ** attempts), effective, error, url))
         return
     data = body_path.read_bytes()
+    digest = sha256(data).hexdigest()
+    db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (digest, str(body_path)))
     text = data.decode("utf-8", errors="replace").replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
@@ -245,19 +277,70 @@ def ingest(db, url, body_path, metadata):
     else:
         title, links = "", []
         status = "retrieved non-html"
-    db.execute("""
-      UPDATE documents SET status=?, attempts=attempts+1, effective_url=?, content_type=?, title=?,
-      fingerprint=?, error=NULL WHERE url=?
-    """, (status, effective, mime, title, sha256(data).hexdigest(), url))
+    if not cached:
+        db.execute("""
+          UPDATE documents SET status=?, attempts=attempts+1, effective_url=?, content_type=?, title=?,
+          fingerprint=?, error=NULL WHERE url=?
+        """, (status, effective, mime, title, digest, url))
     for href, anchor, locator in links:
         target, fragment, is_academic = usable_target(effective, href, anchor)
         if target and target != url and target != canonical_url(effective):
             kind = "academic" if is_academic else "web"
-            if navigation_link(effective, target, anchor, locator):
+            if navigation_link(target, anchor, locator):
                 kind = "navigation"
             db.execute("INSERT OR IGNORE INTO links VALUES (?, ?, ?, ?, ?, ?)",
                        (url, target, fragment, anchor, locator, kind))
-    propagate_depth(db, url, record["depth"])
+    if not cached:
+        propagate_depth(db, url, record["depth"])
+
+
+def local_source(path):
+    return (
+        path.name.isdigit() and path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
+        and path.parent.name.startswith("inkling-citations.")
+        and path.parent.resolve().parent == Path("/tmp").resolve()
+        and path.stat().st_uid == os.getuid() and path.parent.stat().st_uid == os.getuid()
+        and path.stat().st_size <= 2_500_000
+    )
+
+
+def scan_sources(db, required):
+    indexed = {Path(row["path"]): row["fingerprint"] for row in db.execute("SELECT * FROM local_bodies")}
+    matches = {}
+    for path, fingerprint in indexed.items():
+        if fingerprint in required and local_source(path):
+            matches[fingerprint] = path
+    if required <= matches.keys():
+        return matches
+    for path in Path("/tmp").glob("inkling-citations.*/*"):
+        if path in indexed or not local_source(path):
+            continue
+        fingerprint = sha256(path.read_bytes()).hexdigest()
+        db.execute("INSERT OR IGNORE INTO local_bodies VALUES (?, ?)", (fingerprint, str(path)))
+        if fingerprint in required:
+            matches[fingerprint] = path
+        if required <= matches.keys():
+            break
+    return matches
+
+
+
+def reextract_cached(db):
+    rows = db.execute("""
+        SELECT * FROM documents WHERE status='extracted'
+        AND content_type IN ('text/html', 'text/plain', 'text/markdown')
+    """).fetchall()
+    source_paths = scan_sources(db, {row["fingerprint"] for row in rows})
+    reprocessed = 0
+    for row in rows:
+        path = source_paths.get(row["fingerprint"])
+        if path is None or sha256(path.read_bytes()).hexdigest() != row["fingerprint"]:
+            continue
+        ingest(db, row["url"], path,
+               {"url_effective": row["effective_url"], "content_type": row["content_type"]},
+               cached=True)
+        reprocessed += 1
+    print(f"Re-extracted {reprocessed} of {len(rows)} cached sources")
 
 
 def refresh_traversal(db):
@@ -267,14 +350,13 @@ def refresh_traversal(db):
     for row in links:
         anchor = row["anchor"].replace("\x00", "")
         locator = row["locator"].replace("\x00", "")
-        if row["kind"] == "navigation" or navigation_link(row["source"], row["target"], anchor, locator):
-            db.execute("UPDATE OR IGNORE links SET kind='navigation', anchor=?, locator=? WHERE rowid=?",
-                       (anchor, locator, row["rowid"]))
-        else:
-            db.execute("UPDATE OR IGNORE links SET anchor=?, locator=? WHERE rowid=?",
-                       (anchor, locator, row["rowid"]))
-            if row["kind"] == "web":
-                adjacency[row["source"]].add(row["target"])
+        kind = "academic" if canonical_url(row["target"]) is None else "web"
+        if navigation_link(row["target"], anchor, locator):
+            kind = "navigation"
+        db.execute("UPDATE OR IGNORE links SET kind=?, anchor=?, locator=? WHERE rowid=?",
+                   (kind, anchor, locator, row["rowid"]))
+        if kind == "web":
+            adjacency[row["source"]].add(row["target"])
     db.execute("DELETE FROM links WHERE instr(anchor, char(0)) OR instr(locator, char(0))")
     depths = {}
     with QUEUE.open(newline="") as source:
@@ -345,6 +427,7 @@ def main():
     command = parser.add_subparsers(dest="command", required=True)
     command.add_parser("seed")
     command.add_parser("refresh-traversal")
+    command.add_parser("reextract-cached")
     pending = command.add_parser("pending")
     pending.add_argument("--count", type=int, default=10)
     receive = command.add_parser("ingest")
@@ -364,6 +447,8 @@ def main():
                     if row["depth"] and int(row["depth"]) <= MAX_DEPTH:
                         enqueue(db, row["url"], int(row["depth"]))
                         propagate_depth(db, row["url"], int(row["depth"]))
+        elif options.command == "reextract-cached":
+            reextract_cached(db)
         elif options.command == "refresh-traversal":
             refresh_traversal(db)
         elif options.command == "pending":

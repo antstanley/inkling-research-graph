@@ -85,16 +85,59 @@ https://docs.langchain.com/oss/python/deepagents/overview	3	summarized	notes/web
 https://docs.langchain.com/oss/python/integrations/providers/overview	3	summarized	notes/web/sol/source-504901d1b0e7153e.md	
 https://docs.langchain.com/oss/python/langchain/agents	3	summarized	notes/web/sol/source-f11ebc5c64e4c893.md	
 https://docs.langchain.com/oss/python/langchain/install	3	summarized	notes/web/sol/source-31f57808c635aea0.md	
-https://docs.langchain.com/oss/python/langchain/overview		summarized	notes/web/sol/source-872e37cc4ce02887.md	
+https://docs.langchain.com/oss/python/langchain/overview	4	summarized	notes/web/sol/source-872e37cc4ce02887.md	
+https://docs.langchain.com/oss/python/langgraph/overview	3	summarized	notes/web/sol/source-399cf6369bd3204c.md	
+https://docs.langchain.com/use-these-docs	3	summarized	notes/web/sol/source-3831ba1a2b57527d.md	
 https://docs.lmcache.ai/	4	summarized	notes/web/lmcache-docs.md	https://github.com/LMCache/LMCache
+https://docs.mthreads.com/musa-sdk/musa-sdk-doc-online/programming_guide/Z%E9%99%84%E5%BD%95	3	summarized	notes/web/sol/source-6f4e1e3029a27a15.md	
+https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html	3	summarized	notes/web/sol/source-b74dc440fe15bfe3.md	
+https://docs.nvidia.com/cuda/cuda-programming-guide/index.html		summarized	notes/web/sol/source-d3bfa64db7cf3f24.md	
 https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	3	summarized	notes/web/nvidia-matmul.md	notes/papers/sarathi-serve.md
 https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	3	summarized	notes/web/nvidia-triton-model-config.md	notes/papers/sarathi-serve.md
+https://docs.nvidia.com/dynamo/dev/kubernetes/getting-started/quickstart	3	summarized	notes/web/sol/source-befc2318a8667655.md	
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	2	summarized	notes/web/inkling-dynamo.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	
+https://docs.openclaw.ai/channels	3	summarized	notes/web/sol/source-6569d3b4860a9428.md	
+https://docs.openclaw.ai/cli	3	summarized	notes/web/sol/source-1c94e041aa129be8.md	
+https://docs.openclaw.ai/concepts/architecture	3	summarized	notes/web/sol/source-5b5d95decb12eedd.md	
+https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	
+https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	
+https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	
+https://docs.openclaw.ai/gateway/configuration	3	summarized	notes/web/sol/source-4ddc0690c3356fd0.md	
+https://docs.openclaw.ai/gateway/sandboxing	3	summarized	notes/web/sol/source-2ad27f91521b8681.md	
+https://docs.openclaw.ai/gateway/security	3	summarized	notes/web/sol/source-3a5eec5af2980a4a.md	
+https://docs.openclaw.ai/gateway/security/exposure-runbook	3	summarized	notes/web/sol/source-70cc6e125a6b994a.md	
+https://docs.openclaw.ai/help/faq	3	summarized	notes/web/sol/source-5b41c8e8fb4e00db.md	
+https://docs.openclaw.ai/install	3	summarized	notes/web/sol/source-8f6ae2f941a2a4b2.md	
+https://docs.openclaw.ai/install/updating	3	summarized	notes/web/sol/source-e349b00d0a8e624e.md	
+https://docs.openclaw.ai/nodes	3	summarized	notes/web/sol/source-a9670aeff73813a5.md	
+https://docs.openclaw.ai/platforms	3	summarized	notes/web/sol/source-9eb6584637ccdec6.md	
+https://docs.openclaw.ai/start/getting-started	3	summarized	notes/web/sol/source-35378b853faa8921.md	
+https://docs.openclaw.ai/start/multiplayer	3	summarized	notes/web/sol/source-2e90764bba74c387.md	
+https://docs.openclaw.ai/start/setup	3	summarized	notes/web/sol/source-fc9c2b37ae09ccc5.md	
+https://docs.openclaw.ai/start/why-openclaw	3	summarized	notes/web/sol/source-eccfa9f3aecf3033.md	
+https://docs.openclaw.ai/tools	3	summarized	notes/web/sol/source-9d5922c2ac060c5c.md	
+https://docs.openclaw.ai/tools/skills	3	summarized	notes/web/sol/source-7b31737420ddc694.md	
+https://docs.openclaw.ai/tools/slash-commands	3	summarized	notes/web/sol/source-f4da0defa401e7f6.md	
+https://docs.openclaw.ai/web/control-ui	3	summarized	notes/web/sol/source-843f34d68c365501.md	
+https://docs.openclaw.ai/web/tui	3	summarized	notes/web/sol/source-d0e8bd20ee421ec7.md	
+https://docs.openvino.ai/2026/index.html		summarized	notes/web/sol/source-60802c7bdfe4809b.md	
+https://docs.python.org/3/whatsnew/2.5.html	3	summarized	notes/web/sol/source-7eac001d88959465.md	
+https://docs.runpod.io/get-started/agent-skills	3	summarized	notes/web/sol/source-1a0ca8e5e5083fce.md	
+https://docs.runpod.io/storage/network-volumes	3	summarized	notes/web/sol/source-66475bd1e661e74d.md	
 https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	2	summarized	notes/web/inkling-sglang.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://docs.sglang.io/docs/get-started/install	3	summarized	notes/web/sol/source-865187a462ecd921.md	
+https://docs.skyrl.ai/docs/models/glm	3	summarized	notes/web/sol/source-ca825e5a4dfe23b1.md	
 https://docs.skyrl.ai/docs/models/inkling2	2	summarized	notes/web/inkling-skyrl.md	https://thinkingmachines.ai/model-card/inkling-2-mini
+https://docs.skyrl.ai/docs/models/kimi	3	summarized	notes/web/sol/source-45eaa99e057036ca.md	
+https://docs.typesafe.ai/api/system-one		summarized	notes/web/sol/source-c8fbb6305f04c2a2.md	
 https://docs.vllm.ai/	4	pending		https://github.com/vllm-project/vllm
 https://docs.vllm.ai/en/latest	5	summarized	notes/web/vllm-docs.md	https://docs.vllm.ai/
 https://docs.vllm.ai/en/latest/design/prefix_caching	6	summarized	notes/web/vllm-prefix-caching.md	https://docs.vllm.ai/en/latest
+https://docs.z.ai/guides/capabilities/thinking-mode	3	summarized	notes/web/sol/source-98b8323e0ad6abf0.md	
+https://duo.com/blog		summarized	notes/web/sol/source-71faba6319121b78.md	
+https://en.wikipedia.org/wiki//etc/fstab		summarized	notes/web/sol/source-8b24ab9c9d8ca8f9.md	
+https://en.wikipedia.org/wiki/128-bit		summarized	notes/web/sol/source-09b86a870caaa444.md	
 https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes	2	summarized	notes/web/sol/source-c5ad6cd94f7f08f2.md	
 https://en.wikipedia.org/wiki/Universally_unique_identifier	2	summarized	notes/web/sol/source-e918fa738f8adcf8.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/meta-roce.md	notes/papers/lmcache.md
