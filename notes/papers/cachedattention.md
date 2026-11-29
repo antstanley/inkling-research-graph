@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention"
 description: "Hierarchical KV retention for continued conversations."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2403.19708
 tags: [kv-cache, serving]
 sources:

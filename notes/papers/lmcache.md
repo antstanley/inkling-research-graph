@@ -2,6 +2,7 @@
 type: Research Paper
 title: "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference"
 description: "Move caches beyond GPU memory and share them across compatible requests and workers."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2510.09665
 tags: [kv-cache, serving]
 sources:

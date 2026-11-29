@@ -2,6 +2,7 @@
 type: Research Paper
 title: "KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse"
 description: "Join caches computed independently for multiple documents."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2502.16002
 tags: [kv-cache, serving]
 sources:

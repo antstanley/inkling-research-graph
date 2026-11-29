@@ -2,6 +2,7 @@
 type: Research Paper
 title: "ScaleSim: Serving Large-Scale Multi-Agent Simulation with Invocation Distance-Based Memory Management"
 description: "Prioritize agent state by estimated future invocation order."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2601.21473
 tags: [kv-cache, serving]
 sources:

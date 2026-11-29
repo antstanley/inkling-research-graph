@@ -2,6 +2,7 @@
 type: Research Paper
 title: "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving"
 description: "Bandwidth-adaptive compressed transfer of precomputed context states."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2310.07240
 tags: [kv-cache, serving]
 sources:

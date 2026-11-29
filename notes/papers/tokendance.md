@@ -2,6 +2,7 @@
 type: Research Paper
 title: "TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing"
 description: Round-level cache sharing and sparse storage for synchronous all-gather agent workloads.
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2604.03143
 tags: [multi-agent, kv-cache, serving, all-gather]
 sources:
@@ -9,6 +10,8 @@ sources:
     resource: https://arxiv.org/html/2604.03143v1
     title: "TokenDance, arXiv v1"
 ---
+
+See the [full extracted-text review](../expanded/W7150785606.md) for chunk-level findings and coverage.
 
 # Mechanism
 

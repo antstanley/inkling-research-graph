@@ -2,6 +2,7 @@
 type: Research Paper
 title: "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion"
 description: "Selective recomputation of independently cached chunks restores important cross-chunk effects."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2405.16444
 tags: [kv-cache, serving]
 sources:
@@ -9,6 +10,8 @@ sources:
     resource: https://arxiv.org/html/2405.16444v3
     title: "Primary paper, arXiv 2405.16444v3"
 ---
+
+See the [full extracted-text review](../expanded/W4408848702.md) for chunk-level findings and coverage.
 
 # Finding
 

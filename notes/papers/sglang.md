@@ -2,6 +2,7 @@
 type: Research Paper
 title: "SGLang: Efficient Execution of Structured Language Model Programs"
 description: "Radix-tree prefix reuse and structured generation."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2312.07104
 tags: [kv-cache, serving]
 sources:

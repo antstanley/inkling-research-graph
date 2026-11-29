@@ -2,6 +2,7 @@
 type: Research Paper
 title: "TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications"
 description: "Manage cache placement using tool waits and agent-graph priorities."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2510.18586
 tags: [kv-cache, serving]
 sources:

@@ -114,21 +114,21 @@
 - [Optimizing LLM Queries in Relational Data Analytics Workloads](W4392736881.md) - Source-linked findings.
 - [LLM as a System Service on Mobile Devices](W4392971568.md) - Source-linked findings.
 - [Superposition Prompting: Improving and Accelerating Retrieval-Augmented Generation](W4394736693.md) - Source-linked findings.
-- [RULER: What's the Real Context Size of Your Long-Context Language Models?](W4394778349.md) - Source-linked findings.
+- [RULER: What's the Real Context Size of Your Long-Context Language Models?](W4394778349.md) - Complete extracted-text review.
 - [Prepacking: A Simple Method for Fast Prefilling and Increased Throughput in Large Language Models](W4394866620.md) - Source-linked findings.
 - [A Survey on Efficient Inference for Large Language Models](W4395065783.md) - Source-linked findings.
 - [Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone](W4395474395.md) - Source-linked findings.
 - [XC-Cache: Cross-Attending to Cached Context for Efficient LLM Inference](W4395479837.md) - Source-linked findings.
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](W4396815229.md) - Source-linked findings.
 - [Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection](W4399115375.md) - Source-linked findings.
-- [Parrot: Efficient Serving of LLM-based Applications with Semantic Variable](W4399252473.md) - Source-linked findings.
+- [Parrot: Efficient Serving of LLM-based Applications with Semantic Variable](W4399252473.md) - Complete extracted-text review.
 - [Conveyor: Efficient Tool-aware LLM Serving with Tool Partial Execution](W4399354023.md) - Source-linked findings.
 - [RepoQA: Evaluating Long Context Code Understanding](W4399553998.md) - Source-linked findings.
-- [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](W4399794499.md) - Source-linked findings.
+- [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](W4399794499.md) - Complete extracted-text review.
 - [Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and More?](W4399912398.md) - Source-linked findings.
 - [MemServe: Flexible Mem Pool for Building Disaggregated LLM Serving with Caching](W4400104234.md) - Source-linked findings.
 - [InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management](W4400222625.md) - Source-linked findings.
-- [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md) - Source-linked findings.
+- [Teola: Towards End-to-End Optimization of LLM-based Applications](W4400267284.md) - Complete extracted-text review.
 - [Speculative RAG: Enhancing Retrieval Augmented Generation through Drafting](W4400611538.md) - Source-linked findings.
 - [Model Tells You Where to Merge: Adaptive KV Cache Merging for LLMs on Long-Context Tasks](W4400611829.md) - Source-linked findings.
 - [Effective Long-Context Scaling of Foundation Models](W4401042382.md) - Source-linked findings.
@@ -146,8 +146,9 @@
 - [Same Task, More Tokens: the Impact of Input Length on the Reasoning Performance of Large Language Models](W4402683949.md) - Source-linked findings.
 - [ChatDev: Communicative Agents for Software Development](W4402684050.md) - Source-linked findings.
 - [Qwen2.5-Coder Technical Report](W4403796339.md) - Source-linked findings.
-- [Block-Attention for Efficient Prefilling](W4403851196.md) - Source-linked findings.
+- [Block-Attention for Efficient Prefilling](W4403851196.md) - Complete extracted-text review.
 - [Cut the Crap: An Economical Communication Pipeline for LLM-based Multi-Agent Systems](W4403884021.md) - Source-linked findings.
+- [EPIC: Efficient Position-Independent Caching for Serving Large Language Models](W4404088579.md) - Complete extracted-text review.
 - [CoreInfer: Accelerating Large Language Model Inference with Semantics-Inspired Adaptive Sparse Activation](W4404306441.md) - Source-linked findings.
 - [MagicPIG: LSH Sampling for Efficient LLM Generation](W4404312786.md) - Source-linked findings.
 - [ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference](W4404340748.md) - Source-linked findings.
@@ -166,6 +167,7 @@
 - [DeepServe: Serverless Large Language Model Serving at Scale](W4406840981.md) - Source-linked findings.
 - [Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives](W4407209161.md) - Source-linked findings.
 - [Fast State Restoration in LLM Serving with HCache](W4408844835.md) - Source-linked findings.
+- [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](W4408848702.md) - Complete extracted-text review.
 - [In-Context Learning with Long-Context Models: An In-Depth Exploration](W4411119282.md) - Source-linked findings.
 - [Demystifying LLM-Based Software Engineering Agents](W4411449940.md) - Source-linked findings.
 - [AgentFM: Role-Aware Failure Management for Distributed Databases with LLM-Driven Multi-Agents](W4412703894.md) - Source-linked findings.
@@ -181,6 +183,7 @@
 - [ArcMemo: Abstract Reasoning Composition with Lifelong LLM Memory](W4415058823.md) - Source-linked findings.
 - [ChartX and ChartVLM: A Versatile Benchmark and Foundation Model for Complicated Chart Reasoning](W4415123899.md) - Source-linked findings.
 - [RetroInfer: A Vector Storage Engine for Scalable Long-Context LLM Inference](W4415246034.md) - Source-linked findings.
+- [KVCOMM: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems](W4415273654.md) - Complete extracted-text review.
 - [Angles Don’t Lie: Unlocking Training‑Efficient RL Through the Model’s Own Signals](W4415330307.md) - Source-linked findings.
 - [Open Spatio-Temporal Foundation Models for Traffic Prediction](W4415622515.md) - Source-linked findings.
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Source-linked findings.
@@ -199,6 +202,7 @@
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](W7133227460.md) - Source-linked findings.
 - [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](W7133244816.md) - Source-linked findings.
 - [What Papers Don't Tell You: Recovering Tacit Knowledge for Automated Paper Reproduction](W7133359141.md) - Source-linked findings.
+- [TokenDance: Scaling Multi-Agent LLM Serving via Collective KV Cache Sharing](W7150785606.md) - Complete extracted-text review.
 - [Sparse is Enough in Scaling Transformers](W7212343481.md) - Source-linked findings.
 
 [Primary-source bibliography records](citations.tsv)

@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Efficient Memory Management for Large Language Model Serving with PagedAttention"
 description: "Paged virtual memory for token states in vLLM."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2309.06180
 tags: [kv-cache, serving]
 sources:

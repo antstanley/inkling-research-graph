@@ -2,6 +2,7 @@
 type: Research Paper
 title: "EPIC: Efficient Position-Independent Caching for Serving Large Language Models"
 description: "Position-independent cache reuse with limited repair at segment starts."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2410.15332
 tags: [kv-cache, serving]
 sources:
@@ -9,6 +10,8 @@ sources:
     resource: https://arxiv.org/html/2410.15332v3
     title: "Primary paper, arXiv 2410.15332v3"
 ---
+
+See the [full extracted-text review](../expanded/W4404088579.md) for chunk-level findings and coverage.
 
 # Finding
 

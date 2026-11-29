@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Prompt Cache: Modular Attention Reuse for Low-Latency Inference"
 description: "Schema-defined prompt segments with precomputed attention states."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2311.04934
 tags: [kv-cache, serving]
 sources:

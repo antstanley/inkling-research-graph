@@ -2,6 +2,7 @@
 type: Research Paper
 title: "KVComm: Online Cross-context KV-cache Communication for Efficient LLM-based Multi-agent Systems"
 description: Training-free cross-context reuse using online estimates of prefix-induced cache changes.
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2510.12872
 tags: [multi-agent, kv-cache, serving]
 sources:
@@ -9,6 +10,8 @@ sources:
     resource: https://arxiv.org/html/2510.12872v2
     title: "KVComm, arXiv v2"
 ---
+
+See the [full extracted-text review](../expanded/W4415273654.md) for chunk-level findings and coverage.
 
 # Mechanism
 

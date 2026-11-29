@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving"
 description: "Separate prefill and decoding with a cache-aware scheduler."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2407.00079
 tags: [kv-cache, serving]
 sources:

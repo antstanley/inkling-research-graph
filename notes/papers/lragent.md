@@ -2,6 +2,7 @@
 type: Research Paper
 title: "LRAgent: Efficient KV Cache Sharing for Multi-LoRA LLM Agents"
 description: "Share a frozen backbone's cache and handle role-specific adapters separately."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2602.01053
 tags: [kv-cache, serving]
 sources:

@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Autellix: An Efficient Serving Engine for LLM Agents as General Programs"
 description: "Schedule model calls in the context of a whole agent program."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2502.13965
 tags: [kv-cache, serving]
 sources:

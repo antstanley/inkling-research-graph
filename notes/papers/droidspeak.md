@@ -2,6 +2,7 @@
 type: Research Paper
 title: "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving"
 description: "Share cache layers across same-architecture models with selective layer recomputation."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2411.02820
 tags: [kv-cache, serving]
 sources:

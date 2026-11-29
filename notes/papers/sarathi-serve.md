@@ -2,6 +2,7 @@
 type: Research Paper
 title: "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve"
 description: "Schedule prefill in chunks to reduce interference with decoding."
+review_scope: Selected source sections and bibliography
 resource: https://arxiv.org/abs/2403.02310
 tags: [kv-cache, serving]
 sources:
