@@ -16,8 +16,9 @@ function decodeGraph(buffer) {
  const labelBytes = new Uint8Array(buffer, 4, labelLength);
  const nodes = JSON.parse(new TextDecoder().decode(labelBytes));
  const encoded = new Uint8Array(buffer, 4 + labelLength);
- const incoming = nodes.map(() => []), outgoing = nodes.map(() => []);
- let offset = 0, source = 0, target = 0, edgeCount = 0;
+ const incomingOffsets = new Uint32Array(nodes.length + 1);
+ const outgoingOffsets = new Uint32Array(nodes.length + 1);
+ let offset = 0;
  function readUnsigned() {
    let value = 0;
    for (let place = 1; offset < encoded.length && Number.isSafeInteger(place); place *= 128) {
@@ -27,18 +28,42 @@ function decodeGraph(buffer) {
    }
    throw new Error('Invalid citation number');
  }
- while (offset < encoded.length) {
-   const sourceDelta = readUnsigned();
-   const targetAndKind = readUnsigned();
-   source += sourceDelta;
-   if (sourceDelta) target = 0;
-   target += Math.floor(targetAndKind / 2);
-   const kind = targetAndKind % 2;
-   outgoing[source].push([target, kind]);
-   incoming[target].push([source, kind]);
-   edgeCount++;
+ function readEdges(visit) {
+   offset = 0;
+   let source = 0, target = 0;
+   while (offset < encoded.length) {
+     const sourceDelta = readUnsigned();
+     const targetAndKind = readUnsigned();
+     source += sourceDelta;
+     if (sourceDelta) target = 0;
+     target += Math.floor(targetAndKind / 2);
+     visit(source, target, targetAndKind % 2);
+   }
  }
- return {nodes, incoming, outgoing, edgeCount};
+ // Allocate each adjacency list in one contiguous buffer.
+ readEdges((source, target) => {
+   if (source >= nodes.length || target >= nodes.length) throw new Error('Invalid citation endpoint');
+   incomingOffsets[target + 1]++;
+   outgoingOffsets[source + 1]++;
+ });
+ for (let i = 1; i <= nodes.length; i++) {
+   incomingOffsets[i] += incomingOffsets[i - 1];
+   outgoingOffsets[i] += outgoingOffsets[i - 1];
+ }
+ const edgeCount = outgoingOffsets[nodes.length];
+ const incomingEntries = new Uint32Array(edgeCount);
+ const outgoingEntries = new Uint32Array(edgeCount);
+ const nextIncoming = incomingOffsets.slice(0, -1);
+ let nextOutgoing = 0;
+ readEdges((source, target, kind) => {
+   outgoingEntries[nextOutgoing++] = target * 2 + kind;
+   incomingEntries[nextIncoming[target]++] = source * 2 + kind;
+ });
+ return {
+   nodes, edgeCount,
+   incoming: {offsets: incomingOffsets, entries: incomingEntries},
+   outgoing: {offsets: outgoingOffsets, entries: outgoingEntries},
+ };
 }
 try {
  const bytes=Uint8Array.from(atob('__DATA__'),c=>c.charCodeAt(0));
@@ -49,7 +74,11 @@ try {
  function button(title,action){const b=document.createElement('button');b.textContent=title;b.onclick=action;return b;}
  function link(title,url){const a=document.createElement('a');a.href=url;a.textContent=title;return a;}
  function choose(id){location.hash=String(id);show(id);el('results').replaceChildren();}
- function list(container,all){const mode=el('filter').value;const relevant=[...new Set(all.filter(([,k])=>mode==='all'||String(k)===mode).map(([id])=>id))];
+ function list(container,{offsets,entries},node){const mode=el('filter').value;const relevant=[];let previous=-1;
+   for(let i=offsets[node];i<offsets[node+1];i++){
+     const entry=entries[i],id=Math.floor(entry/2);
+     if(id!==previous&&(mode==='all'||String(entry%2)===mode)){relevant.push(id);previous=id;}
+   }
    container.replaceChildren();const count=document.createElement('small');count.textContent=relevant.length.toLocaleString()+' documents';container.append(count);
    const ul=document.createElement('ul');container.append(ul);let cursor=0;const more=button('Show more',page);
    function page(){for(const id of relevant.slice(cursor,cursor+20)){const li=document.createElement('li');li.append(button(nodes[id][1],()=>choose(id)));ul.append(li);}cursor+=20;more.hidden=cursor>=relevant.length;}
@@ -57,7 +86,7 @@ try {
  function show(id){if(!nodes[id])return;selected=id;const [key,title]=nodes[id];el('title').textContent=title;el('detail').textContent=/^W\d+$/.test(key)?'Indexed work · '+key:key.startsWith('notes/')?'Reviewed document':'Citation target';
    const links=el('links');links.replaceChildren();if(key.startsWith('notes/'))links.append(link('Read summary','https://github.com/antstanley/inkling-research-graph/blob/main/'+key));
    else if(/^W\d+$/.test(key))links.append(link('Open record','https://openalex.org/'+key));else if(/^https?:\/\//.test(key))links.append(link('Open source',key));
-   list(el('incoming'),incoming[id]);list(el('outgoing'),outgoing[id]);}
+   list(el('incoming'),incoming,id);list(el('outgoing'),outgoing,id);}
  function navigate(){const raw=location.hash.slice(1);show(/^\d+$/.test(raw)?Number(raw):selected);}
  addEventListener('hashchange',navigate);el('filter').onchange=()=>show(selected);
  el('query').oninput=()=>{const s=el('query').value.trim().toLowerCase();const ul=el('results');ul.replaceChildren();if(!s)return;
