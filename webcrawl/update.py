@@ -136,7 +136,7 @@ def main():
                 alias(source, canonical)
         add_reference(source, row["target"], row["relation"])
     exclusions = citation_exclusions(ROOT / "crawl/excluded-citations.tsv")
-    excluded_targets = set()
+    excluded_targets = {canonical_url(target) or target for _, target, _, _ in exclusions if target}
     graph = ROOT / "graph/citations.tsv"
     if graph.is_file() or manifest_path(graph).is_file():
         for row in citation_rows(graph):
@@ -144,7 +144,6 @@ def main():
                 continue
             target = canonical_url(row["target"]) or row["target"]
             if citation_key(row) in exclusions:
-                excluded_targets.add(target)
                 continue
             adjacency[row["citing_note"]].add((target, 1))
     depths = dict(seed_depths)

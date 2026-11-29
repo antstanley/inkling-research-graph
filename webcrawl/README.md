@@ -34,7 +34,7 @@ Restore a published checkpoint into a new database with `python3 webcrawl/extrac
 
 Use `refresh-traversal` after updating the source queue or link classification. It recomputes reachable depths. The queue follows substantive article-body links, including Wikipedia article links and links to other documents on the same site. Page navigation retained in the snapshot has `kind=navigation`. Nonacademic body links have `kind=web` and academic referrals have `kind=academic`.
 
-When the web updater calculates depth from the integrated graph, it skips the exact bibliography rows listed in the citation exclusions. The published graph retains their raw targets and source locators. [Citation exclusions](../crawl/excluded-citations.tsv)
+When the web updater calculates depth from the integrated graph, it skips the exact bibliography rows listed in the citation exclusions and recomputes affected depths from the remaining routes. This also applies when a preferred bibliography replaces the original row. Earlier graph and bibliography checkpoints preserve the raw targets and source locators. [Citation exclusions](../crawl/excluded-citations.tsv)
 
 After updating the extractor, run `reextract-cached` against the same database to add links from previously fetched, fingerprint-verified primary bodies. Then run `refresh-traversal` to queue the newly reachable links.
 
