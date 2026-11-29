@@ -1,5 +1,6 @@
 # Expanded academic notes
 
+- [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
 - [Neural networks and physical systems with emergent collective computational abilities.](W2128084896.md) - Complete extracted-text review.
 - [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
 - [MapReduce: simplified data processing on large clusters](W2173213060.md) - Complete extracted-text review.
@@ -15,16 +16,18 @@
 - [DROP: A Reading Comprehension Benchmark Requiring Discrete Reasoning Over Paragraphs](W2919420119.md) - Complete extracted-text review.
 - [Generating Long Sequences with Sparse Transformers](W2940744433.md) - Complete extracted-text review.
 - [Multi-News: A Large-Scale Multi-Document Summarization Dataset and Abstractive Hierarchical Model](W2948120406.md) - Complete extracted-text review.
-- [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Source-linked findings.
-- [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Source-linked findings.
-- [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](W2970641574.md) - Source-linked findings.
+- [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2952862139.md) - Complete extracted-text review.
+- [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Complete extracted-text review.
+- [Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks](W2970641574.md) - Complete extracted-text review.
 - [Transformers: State-of-the-Art Natural Language Processing](W2980282514.md) - Source-linked findings.
+- [Grandmaster level in StarCraft II using multi-agent reinforcement learning](W2982316857.md) - Complete extracted-text review.
 - [Compressive Transformers for Long-Range Sequence Modelling](W2986922898.md) - Source-linked findings.
 - [Generalization through Memorization: Nearest Neighbor Language Models](W2988841832.md) - Source-linked findings.
 - [SAMSum Corpus: A Human-annotated Dialogue Dataset for Abstractive Summarization](W2989743967.md) - Source-linked findings.
 - [Reformer: The Efficient Transformer](W2994673210.md) - Source-linked findings.
 - [Longformer: The Long-Document Transformer](W3015468748.md) - Source-linked findings.
 - [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](W3023533951.md) - Source-linked findings.
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](W3027879771.md) - Complete extracted-text review.
 - [Language Models are Few-Shot Learners](W3030163527.md) - Source-linked findings.
 - [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](W3039017601.md) - Source-linked findings.
 - [Measuring Massive Multitask Language Understanding](W3083410900.md) - Source-linked findings.
@@ -33,6 +36,7 @@
 - [Constructing A Multi-hop QA Dataset for Comprehensive Evaluation of Reasoning Steps](W3115947671.md) - Source-linked findings.
 - [Measuring Massive Multitask Language Understanding](W3121904249.md) - Complete extracted-text review.
 - [Measuring Mathematical Problem Solving With the MATH Dataset](W3134642945.md) - Source-linked findings.
+- [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3161820423.md) - Complete extracted-text review.
 - [A Dataset of Information-Seeking Questions and Answers Anchored in Research Papers](W3165895465.md) - Source-linked findings.
 - [The Lipschitz Constant of Self-Attention](W3169537799.md) - Complete extracted-text review.
 - [Efficient Attentions for Long Document Summarization](W3170490008.md) - Source-linked findings.
@@ -127,6 +131,8 @@
 - [Optimizing LLM Queries in Relational Data Analytics Workloads](W4392736881.md) - Source-linked findings.
 - [RAFT: Adapting Language Model to Domain Specific RAG](W4392930030.md) - Complete extracted-text review.
 - [LLM as a System Service on Mobile Devices](W4392971568.md) - Complete extracted-text review.
+- [Benchmarking Large Language Models in Retrieval-Augmented Generation](W4393147129.md) - Complete extracted-text review.
+- [Beyond Attention: Breaking the Limits of Transformer Context Length with Recurrent Memory](W4393160131.md) - Complete extracted-text review.
 - [AttentionStore: Cost-effective Attention Reuse across Multi-turn Conversations in Large Language Model Serving](W4393853379-034dfef8e73e.md) - Complete extracted-text review.
 - [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](W4393853379.md) - Complete extracted-text review.
 - [SoftAct: A High-Precision Softmax Architecture for Transformers Supporting Nonlinear Functions](W4394627484.md) - Complete extracted-text review.
@@ -194,6 +200,7 @@
 - [AgentSociety: Large-scale simulation of LLM-driven generative agents advances understanding of human behaviors and society](W4407570917.md) - Complete extracted-text review.
 - [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](W4407800405.md) - Complete extracted-text review.
 - [Fast State Restoration in LLM Serving with HCache](W4408844835.md) - Complete extracted-text review.
+- [Stateful Large Language Model Serving with Pensieve](W4408847395.md) - Complete extracted-text review.
 - [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](W4408848702.md) - Complete extracted-text review.
 - [Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads](W4409963643.md) - Complete extracted-text review.
 - [GenAI at the Edge: Comprehensive Survey on Empowering Edge Devices](W4410823254.md) - Complete extracted-text review.
@@ -221,6 +228,7 @@
 - [SpeechPrune: Context-Aware Token Pruning for Speech Information Retrieval](W4415709749.md) - Complete extracted-text review.
 - [ArkVale: Efficient Generative LLM Inference with Recallable Key-Value Eviction](W4415795655.md) - Complete extracted-text review.
 - [SGLang: Efficient Execution of Structured Language Model Programs](W4415797413.md) - Complete extracted-text review.
+- [You Only Cache Once: Decoder-Decoder Architectures for Language Models](W4415798938.md) - Complete extracted-text review.
 - [Training-Free Adaptive Diffusion with Bounded Difference Approximation Strategy](W4415799103.md) - Complete extracted-text review.
 - [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](W4415799217.md) - Complete extracted-text review.
 - [TokenCake: A KV-Cache-centric Serving Framework for LLM-based Multi-Agent Applications](W4415909411.md) - Complete extracted-text review.
@@ -235,7 +243,7 @@
 - [Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models](W6891815739.md) - Complete extracted-text review.
 - [CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models](W6891872946.md) - Complete extracted-text review.
 - [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](W6891925823.md) - Complete extracted-text review.
-- [PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design](W6910238582.md) - Source-linked findings.
+- [PipeRAG: Fast Retrieval-Augmented Generation via Algorithm-System Co-design](W6910238582.md) - Complete extracted-text review.
 - [Gemma 3 Technical Report](W6947991961.md) - Source-linked findings.
 - [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](W6966825443.md) - Complete extracted-text review.
 - [Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play](W7084090962.md) - Complete extracted-text review.
@@ -259,5 +267,6 @@
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](source-0f38feae35dad579e96c52e48595ac3ffe22e74214c2a23d97b0ad7d712e5b5b.md) - Complete extracted-text review.
 - [Training Verifiers to Solve Math Word Problems](source-2d1526ed7779dfe063f512fa80714c4bc9f5ce173734f8dfb8187ecf3b5cbd1a.md) - Complete extracted-text review.
 - [Accelerating Inference for Pretrained Language Models by Unified Multi-Perspective Early Exiting](source-a82725582f3e3b07798d63757b841c027313458396c6b410eeac4feb7b80de65.md) - Complete extracted-text review.
+- [Linformer: Self-Attention with Linear Complexity](source-bca5e18d5b96f148ba9e0a99d8422f203c1f7d2c1c979633ff558957bf428f2c.md) - Complete extracted-text review.
 
 [Primary-source bibliography records](citations.tsv)
