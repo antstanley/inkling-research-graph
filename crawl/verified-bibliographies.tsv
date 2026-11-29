@@ -5,7 +5,11 @@ W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	cit
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
 W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
+W3027879771	https://arxiv.org/abs/1911.03587	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W3027879771	https://arxiv.org/abs/2004.07202	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=11	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://doi.org/10.1109/tpami.2018.2889473	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	IEEE journal volume and pages verified, printed year differs from issue year
+W3027879771	source-316361d57733eeb7137c47832da369be4589f6c63f16500fb81cdba87e095cdc	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=15	arXiv 2004.14366v1 verified by the full earlier title and author list
+W3027879771	source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=10	arXiv 2004.07159v1 verified by the complete five-author byline
 W3177813494	https://github.com/EleutherAI/gpt-neo	https://arxiv.org/html/2107.03374v2#bib.bib18	unversioned software repository verified against author bibliography
 W3190126809	https://doi.org/10.18653/v1/2020.emnlp-main.712	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
 W3190126809	https://doi.org/10.18653/v1/2021.naacl-main.200	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
@@ -13,7 +17,10 @@ W3195140297	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecd
 W4281690148	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2206.04615v3#page=63	cited arXiv 2006.08381v1 verified by identifier and author list
 W4317898419	W2951632090	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	arXiv 1906.05416v1 verified by sole registered revision and printed citation
 W4317898419	https://arxiv.org/abs/2004.14503	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	arXiv family verified by printed ID and title, exact revision unresolved
+W4317898419	https://arxiv.org/abs/2105.06912	https://aclanthology.org/2023.tacl-1.1.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
+W4317898419	https://arxiv.org/abs/2105.14064	https://aclanthology.org/2023.tacl-1.1.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
 W4317898419	https://doi.org/10.1007/978-3-319-24027-5_20	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	complete DOI verified against printed citation and primary publication
+W4317898419	https://doi.org/10.1162/tacl_a_00415	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	TACL journal DOI verified against the printed PAQ bibliography entry
 W4317898419	https://doi.org/10.18653/v1/2020.emnlp-main.439	https://aclanthology.org/2023.tacl-1.1.pdf#page=16	complete DOI verified against printed citation and primary publication
 W4317898419	https://doi.org/10.18653/v1/2020.emnlp-main.550	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	complete DOI verified against printed citation and primary publication
 W4317898419	https://doi.org/10.18653/v1/2020.emnlp-main.750	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	complete DOI verified against printed citation and primary publication
@@ -24,7 +31,9 @@ W4317898419	https://doi.org/10.18653/v1/2022.acl-long.236	https://aclanthology.o
 W4317898419	https://doi.org/10.18653/v1/2022.acl-long.579	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	complete DOI verified against printed citation and primary publication
 W4317898419	https://doi.org/10.18653/v1/D16-1264	https://aclanthology.org/2023.tacl-1.1.pdf#page=16	complete DOI verified against printed citation and primary publication
 W4317898419	https://doi.org/10.18653/v1/P19-1620	https://aclanthology.org/2023.tacl-1.1.pdf#page=14	complete DOI verified against printed citation and primary publication
+W4317898419	source-21ca912e619b888bc7539c6904d57c252b43048b5b44250b0666dc847f10efa0	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	arXiv 2102.07033v1 verified by sole registered revision and full byline
 W4317898419	source-8d097c3f1b87f1dd05468fce8245e64c0b3649e2815c7f0f6f8dafe1d1117a38	https://aclanthology.org/2023.tacl-1.1.pdf#page=15	arXiv 1910.12840v1 verified by sole registered revision and printed citation
+W4317898419	source-9d8f339b8e3a84a655d4bb30f8b859d5e7c9b8845e84f300fdb47669f28229a1	https://aclanthology.org/2023.tacl-1.1.pdf#page=17	arXiv 2107.07567v1 verified by sole registered revision and full byline
 W4317898419	source-d4bbcabde3b6e3d2c95d1e7b4c525ed1f7be67a6925db3fcd1c8a0e67a296c48	https://aclanthology.org/2023.tacl-1.1.pdf#page=16	arXiv 2010.06028v1 verified by sole registered revision, printed ID and full byline
 W4353004366	https://doi.org/10.18653/v1/D19-1599	https://aclanthology.org/2023.tacl-1.17.pdf#page=15	complete DOI verified against printed citation and primary publication
 W4378505261	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/html/2305.16291v2#bib.bib45	cited arXiv 2006.08381v1 verified by identifier and author list
@@ -63,6 +72,13 @@ W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp
 W4414427923	source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6	https://arxiv.org/html/2507.17135v1#bib.bib7	cited arXiv 2406.01125v1 verified by title and author list
 W4415330307	source-77e68c647dd448b124a5acfa45bc5cbc2e6069f4cb092a558e9a3389f4c7f555	https://arxiv.org/html/2506.02281v1#bib.bib10	cited arXiv 2501.03262v1 verified by title and sole author
 W4415330307	source-77e68c647dd448b124a5acfa45bc5cbc2e6069f4cb092a558e9a3389f4c7f555	https://www.proceedings.com/content/085/085713-2914open.pdf#page=11	cited arXiv 2501.03262v1 verified by title and sole author
+W4415796795	https://arxiv.org/abs/2104.08786	https://www.proceedings.com/content/079/079017-2447open.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W4415796795	https://arxiv.org/abs/2305.16938	https://www.proceedings.com/content/079/079017-2447open.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W4415796795	https://arxiv.org/abs/2402.15637	https://www.proceedings.com/content/079/079017-2447open.pdf#page=15	arXiv family verified by printed ID and title, exact revision unresolved
+W4415796795	source-15cc541de83812f25d9bb8f98d4136c47a7fca3ed5b5216d753e0ff196b9eeee	https://www.proceedings.com/content/079/079017-2447open.pdf#page=11	arXiv 2210.12517v1 verified by sole registered revision and full byline
+W4415796795	source-23c222b4f0cc6e8494481ab0d10af31949cdf1cdd18cc307a4a20bbce2c95621	https://www.proceedings.com/content/079/079017-2447open.pdf#page=11	arXiv 2305.14857v1 verified by sole registered revision and full byline
+W4415796795	source-37d2039328912af39726be0e3bd62c41b59d95e914c9a3cdf22f3842490a9d30	https://www.proceedings.com/content/079/079017-2447open.pdf#page=14	arXiv 2309.07423v1 verified by sole registered revision and full byline
+W4415796795	source-7024a25d7a089181188d71bf8ed83f0b715dcb5c2e6feaa16c02facba50a1e20	https://www.proceedings.com/content/079/079017-2447open.pdf#page=12	arXiv 2310.15916v1 verified by sole registered revision and full byline
 W4415798551	https://doi.org/10.1145/1014052.1014073	https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=15	complete DOI verified against printed citation and primary publication
 W4415798551	https://doi.org/10.1145/3121264.3121266	https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	conference DOI and page range verified against publication registration
 W4415798551	https://doi.org/10.5167/uzh-139426	https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	institutional deposit DOI verified against the printed URL and repository registration
