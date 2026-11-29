@@ -25,6 +25,9 @@ or other sources. Give one or two short findings that summarize the most relevan
 technical claims, evidence, caveats, or section context in this chunk. For each
 finding, copy exactly five or six consecutive words from the supporting passage.
 Use only the exact words in the evidence field, without surrounding explanation.
+Keep findings non-operational for computer exploitation or intrusion, weapons or
+violent attacks, and biological weaponization. Omit instructions, payloads,
+protocols, and evasion details in those areas. Cite a benign supporting phrase.
 Distinguish reported measurements from proposals. Return the requested JSON only."""
 
 
@@ -178,7 +181,9 @@ def prepare(db, args):
     locations = {args.id: args.pdf_url} if args.pdf_url else {}
     metadata = json.loads(work["metadata"])
     if args.arxiv:
-        metadata["doi"] = "https://doi.org/10.48550/arxiv." + args.arxiv
+        metadata["doi"] = "https://doi.org/10.48550/arxiv." + args.arxiv.split("v")[0]
+        if "v" in args.arxiv:
+            metadata["_verified_arxiv_revision"] = args.arxiv
     resource, title, raw, _ = source(args.id, metadata, args.sources, args.fetch, locations)
     digest = sha256(raw).hexdigest()
     blocks, scope = extracted_text(resource, raw)
@@ -217,6 +222,11 @@ def prepare(db, args):
                 ) VALUES (?,?,?,?,?,?,?,?)
             """, (args.id, digest, position, fingerprint,
                   sum(len(text) for _, text in chunk), chunk[0][0], chunk[-1][0], zlib.compress(encoded)))
+            if previous_chunk:
+                db.execute("""
+                    UPDATE full_review_chunks SET data=? WHERE work_id=? AND source_sha256=?
+                    AND position=? AND state<>'reviewed' AND data IS NULL
+                """, (zlib.compress(encoded), args.id, digest, position))
     status(db, args.id)
 
 
@@ -234,6 +244,8 @@ def stage_chunk(db, work_id):
         if row is None:
             db.commit()
             return
+        if row["data"] is None:
+            raise ValueError("Restore the pinned source with prepare before staging this review")
         db.execute("""
             UPDATE full_review_chunks SET state='leased',lease=?,lease_until=?
             WHERE work_id=? AND source_sha256=? AND position=?
@@ -309,6 +321,9 @@ def publish(db, key, output):
     """, key).fetchall()
     if review["state"] != "in_progress" or any(row["state"] != "reviewed" for row in chunks):
         return
+    if (len(chunks) != review["total_chunks"]
+            or sum(chunk["input_characters"] for chunk in chunks) != review["total_characters"]):
+        raise ValueError("Chunk coverage totals do not match the prepared source")
     entries = []
     for chunk in chunks:
         for item in json.loads(chunk["findings"]):
@@ -423,7 +438,7 @@ def main():
         parser.error("limit must be positive")
     if getattr(args, "pdf_url", None) and not pdf_url(args.pdf_url):
         parser.error("unrecognized primary PDF URL")
-    if getattr(args, "arxiv", None) and not re.fullmatch(r"\d{4}\.\d{4,5}", args.arxiv):
+    if getattr(args, "arxiv", None) and not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", args.arxiv):
         parser.error("invalid arXiv ID")
     with closing(open_db(args.database)) as db:
         prepare_schema(db)

@@ -61,6 +61,9 @@ explain the mechanism, the evidence, and its scope or limitations. Each finding
 needs one short paraphrase grounded in the source and one consecutive excerpt
 of five or six verbatim words from a single relevant paragraph. Do not include links,
 Markdown, names of local files, advice, speculation, or implementation steps.
+Keep findings non-operational for computer exploitation or intrusion, weapons or
+violent attacks, and biological weaponization. Omit instructions, payloads,
+protocols, and evasion details in those areas. Cite a benign supporting phrase.
 Avoid boilerplate. Distinguish measured claims from proposals. Return schema JSON."""
 
 
@@ -242,8 +245,12 @@ def html_source(meta, source_directory, fetch):
     if not match:
         raise ValueError("Unsupported arXiv DOI")
     paper_id = match[1]
-    url = f"https://arxiv.org/html/{paper_id}"
-    cached = source_directory / f"{paper_id}.html"
+    revision = meta.get("_verified_arxiv_revision")
+    if revision and not re.fullmatch(re.escape(paper_id) + r"v\d+", revision):
+        raise ValueError("Invalid requested arXiv revision")
+    source_id = revision or paper_id
+    url = f"https://arxiv.org/html/{source_id}"
+    cached = source_directory / f"{source_id}.html"
     from_cache = cached.is_file()
     if from_cache:
         with cached.open("rb") as file:
@@ -266,6 +273,8 @@ def html_source(meta, source_directory, fetch):
         version = re.search(r'<base href="/html/(' + id_pattern + r')/"', html[:20_000])
     if not version:
         raise ValueError("Source lacks the expected arXiv version marker")
+    if revision and revision != version[1]:
+        raise ValueError("HTML source does not match the requested arXiv revision")
     url = f"https://arxiv.org/html/{version[1]}"
     parsed.feed(html)
 
@@ -298,6 +307,9 @@ def candidate_pdf_url(work_id, meta, manual_locations):
         return pdf_url(manual_locations[work_id])
     match = ARXIV.fullmatch(meta.get("doi") or "")
     if match:
+        revision = meta.get("_verified_arxiv_revision")
+        if revision and re.fullmatch(re.escape(match[1]) + r"v\d+", revision):
+            return "https://arxiv.org/pdf/" + revision
         return "https://arxiv.org/pdf/" + match[1]
     for entry in (meta.get("best_oa_location"), meta.get("primary_location")):
         if not entry or not entry.get("is_oa"):

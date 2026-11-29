@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2310.07240v6"
 ---
 
+See the [full extracted-text review](../expanded/W4401176373.md) for chunk-level findings and coverage.
+
 # Finding
 
 CacheGen encodes KV tensors so that sending reusable context from storage takes less bandwidth, and adapts compression to the available transfer rate. It reports 3.5–4.3× smaller caches and 3.2–3.7× lower context fetch and processing delay compared with evaluated reusers. Its mechanism improves transport after a reusable cache was identified.[^paper]

@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2311.04934v2"
 ---
 
+See the [full extracted-text review](../expanded/W4388584589.md) for chunk-level findings and coverage.
+
 # Finding
 
 Prompt Cache introduces a schema to name recurring text modules and assign positions that are stable under composition. Its prototype reported lower TTFT on longer document-based inputs. The interface needs engine support, and module-based state reuse differs from conventional opaque request caching.[^paper]

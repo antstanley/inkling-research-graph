@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2502.13965v1"
 ---
 
+See the [full extracted-text review](../expanded/W4407800405.md) for chunk-level findings and coverage.
+
 # Finding
 
 Autellix intercepts model calls and uses program-level history to preempt and prioritize work. It tackles the accumulation of queue delays and head-of-line blocking in sequential and distributed agent programs. The paper reports 4–15× program throughput at matched latency versus its serving baselines. The performance result concerns program scheduling as well as individual-request execution.[^paper]

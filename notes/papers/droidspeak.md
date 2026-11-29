@@ -11,6 +11,8 @@ sources:
     title: "Primary paper, arXiv 2411.02820v4"
 ---
 
+See the [full extracted-text review](../expanded/W4404432441.md) for chunk-level findings and coverage.
+
 # Finding
 
 Specialized models can see the same prefix without generating identical transformer states. DroidSpeak reuses some layers across model instances with the same architecture and recomputes others, pipelining cache transfers and computation. The authors report up to 4× throughput and about 3.1× faster prefill versus no cross-model sharing. Matching architectures and access to layer caches are important prerequisites.[^paper]

@@ -142,6 +142,10 @@ def export_locked(notes, sources, output, prune):
         key = note.stem, url
         version = VERSIONED_URL.search(content)
         source = sources / (f"{version[2]}.html" if version else f"{note.stem}.pdf")
+        if version:
+            pinned = sources / (url.rsplit("/", 1)[-1] + ".html")
+            if pinned.is_file():
+                source = pinned
         previous = rows.get(key, [])
         if previous and digest and all(row[5] in ("", digest[1]) for row in previous):
             for row in previous:
