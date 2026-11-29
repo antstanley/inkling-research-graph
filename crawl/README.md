@@ -22,14 +22,17 @@ The singleton runner starts at most four requests per second. The batch loop sen
 
 ## Batch imports
 
-After the initial seed records are resolved, fetch up to 100 OpenAlex IDs at a time. This loop uses an anonymous OpenAlex URL. A batch can omit IDs that should be queried individually. The crawler preserves those records for the singleton `run` command.
+Fetch up to 100 indexed works or DOIs at a time. The loop uses anonymous OpenAlex URLs. It associates DOI results with the requested DOI through either the canonical DOI or a linked edition, such as an arXiv preprint. Omitted or ambiguous IDs remain available to the singleton `run` command.
 
 ```sh
 batch_file=$(mktemp)
-while batch_url=$(python3 crawl/citations.py batch-url --max-depth 32) && [ -n "$batch_url" ]; do
-  curl -L --fail --max-time 30 -o "$batch_file" "$batch_url" || break
-  python3 crawl/citations.py import-batch "$batch_file" --evidence "$batch_url" || break
-  sleep 1
+for kind in doi openalex; do
+  while batch_url=$(python3 crawl/citations.py batch-url --max-depth 32 --kind "$kind") &&
+    [ -n "$batch_url" ]; do
+    curl -L --fail --max-time 30 -o "$batch_file" "$batch_url" || break 2
+    python3 crawl/citations.py import-batch "$batch_file" --evidence "$batch_url" || break 2
+    sleep 1
+  done
 done
 rm -f "$batch_file"
 python3 crawl/citations.py status
@@ -58,7 +61,7 @@ The import walks the source graph from the article and its two project repositor
 - `graph_edges` stores each source reference as captured, with its bibliography locator and the shortest observed citing-source depth.
 - `note_links` connects note paths and their source resources to database work IDs.
 
-The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years and citation lists from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
+The OpenAlex graph reflects the index's coverage. The crawl retains identifiers, titles, years, citation lists and available publication locations from the metadata responses. Check the primary source before using those fields in a paper summary. When an indexed record conflicts with the primary source, record the discrepancy with `flag ID --evidence URL --reason TEXT`. For example, OpenAlex work `W3210904070` returned a different title from the one attached to the same arXiv DOI. [Primary arXiv record](https://arxiv.org/abs/2110.14168)
 
 A fetched record stays `unread` until someone reviews its source. Record a read or a published summary with `mark ID read --evidence URL` or `mark ID summarized --evidence NOTE_PATH`.
 

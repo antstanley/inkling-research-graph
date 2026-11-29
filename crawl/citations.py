@@ -24,7 +24,10 @@ DOI = re.compile(r"10\.\d{4,9}/\S+", re.IGNORECASE)
 INLINE_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5}(?:v\d+)?)\b", re.IGNORECASE)
 MIN_FREE = 512 * 1024 * 1024
 METADATA_FIELDS = ("id", "doi", "title", "display_name", "publication_year",
-                   "referenced_works", "referenced_works_count")
+                   "referenced_works_count", "open_access",
+                   "best_oa_location", "primary_location")
+FETCH_FIELDS = METADATA_FIELDS + ("referenced_works",)
+LOCATION_FIELDS = ("is_oa", "landing_page_url", "pdf_url", "license", "version")
 
 
 def lookup(value):
@@ -315,6 +318,11 @@ def ingest(db, row, data, evidence=None):
     key = work_id(data["id"])
     references = {work_id(url) for url in data["referenced_works"]}
     metadata = {field: data[field] for field in METADATA_FIELDS if field in data}
+    for field in ("best_oa_location", "primary_location"):
+        location = metadata.get(field)
+        if isinstance(location, dict):
+            metadata[field] = {name: location[name] for name in LOCATION_FIELDS
+                               if name in location}
     if WORK.fullmatch(row["id"]) and row["id"] != key:
         # OpenAlex may redirect obsolete identifiers after merging records.
         references.discard(row["id"])
@@ -361,22 +369,69 @@ def has_capacity(db):
     return shutil.disk_usage(Path(path).parent or Path.cwd()).free >= MIN_FREE
 
 
-def batch_url(db, depth, limit):
+def batch_url(db, depth, limit, kind):
     if not has_capacity(db):
         raise SystemExit("Crawl paused because the database volume has under 512 MiB free.")
     ids = [row[0] for row in db.execute("""
         SELECT id FROM works WHERE state IN ('queued', 'retry') AND depth <= ?
-        AND retry_at <= ? AND id LIKE 'W%'
+        AND retry_at <= ? AND id LIKE ?
         AND id NOT IN (SELECT work_id FROM skipped_in_batch)
         ORDER BY depth, id LIMIT ?
-    """, (depth, time.time(), limit))]
+    """, (depth, time.time(), "doi:%" if kind == "doi" else "W%", limit))]
     if ids:
+        if kind == "doi":
+            ids = [key.removeprefix("doi:") for key in ids]
+        fields = FETCH_FIELDS + ("locations",) if kind == "doi" else FETCH_FIELDS
         filters = {
             "per_page": limit,
-            "filter": "openalex:" + "|".join(ids),
-            "select": "id,doi,title,publication_year,referenced_works,referenced_works_count",
+            "filter": kind + ":" + "|".join(ids),
+            "select": ",".join(fields),
         }
         print(f"{API.rstrip('/')}?{urlencode(filters)}")
+
+
+def import_batch(db, records, evidence):
+    evidence_url = urlsplit(evidence)
+    query = parse_qs(evidence_url.query)
+    if (evidence_url.scheme, evidence_url.netloc, evidence_url.path) != (
+        "https", "api.openalex.org", "/works"
+    ) or query.keys() - {"per_page", "filter", "select"}:
+        raise ValueError("Batch evidence must be an OpenAlex works URL without credentials.")
+    filters = query.get("filter", [""])[0]
+    kind, _, values = filters.partition(":")
+    if kind not in ("openalex", "doi") or not values:
+        raise ValueError("Batch evidence must include the OpenAlex work ID or DOI filter.")
+    requested = {lookup(key) for key in values.split("|")}
+    matches = defaultdict(list)
+    for record in records:
+        if kind == "openalex":
+            key = work_id(record["id"])
+            if key not in requested:
+                raise ValueError("Batch response includes works outside the URL filter.")
+            matches[key].append(record)
+        else:
+            locators = [record.get("doi")]
+            for location in record.get("locations") or []:
+                if location:
+                    locators.extend(location.get(field) for field in ("doi", "landing_page_url"))
+            identifiers = {academic_id(locator) for locator in locators if locator}
+            for key in requested & identifiers:
+                matches[key].append(record)
+
+    received = set()
+    for key, candidates in matches.items():
+        if len({record["id"] for record in candidates}) != 1:
+            continue
+        row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
+        if row is None:
+            raise ValueError(f"Batch work is not in the queue: {key}")
+        ingest(db, row, candidates[0], evidence)
+        received.add(key)
+    with db:
+        db.executemany("INSERT OR REPLACE INTO skipped_in_batch VALUES (?, ?)",
+                       ((key, evidence) for key in requested - received))
+    print(f"Imported {len(received)} identifiers. {len(requested - received)} "
+          "IDs need individual lookup.")
 
 
 def fetch(key, api_key):
@@ -499,6 +554,7 @@ def main():
                        metavar="1..32")
     batch.add_argument("--limit", type=int, default=100, choices=range(1, 101),
                        metavar="1..100")
+    batch.add_argument("--kind", choices=("openalex", "doi"), default="openalex")
     batch_import = commands.add_parser("import-batch")
     batch_import.add_argument("filename", type=argparse.FileType())
     batch_import.add_argument("--evidence", required=True)
@@ -536,34 +592,14 @@ def main():
             ]
             import_graph(db, args.filename, args.root, seeds)
         elif args.command == "batch-url":
-            batch_url(db, args.max_depth, args.limit)
+            batch_url(db, args.max_depth, args.limit, args.kind)
         elif args.command == "import-batch":
             with args.filename:
                 records = json.load(args.filename)["results"]
-            evidence_url = urlsplit(args.evidence)
-            query = parse_qs(evidence_url.query)
-            if (evidence_url.scheme, evidence_url.netloc, evidence_url.path) != (
-                "https", "api.openalex.org", "/works"
-            ) or query.keys() - {"per_page", "filter", "select"}:
-                parser.error("Batch evidence must be an OpenAlex works URL without credentials.")
-            filters = query.get("filter", [""])[0]
-            if not filters.startswith("openalex:"):
-                parser.error("Batch evidence must include the OpenAlex ID filter.")
-            requested = {work_id(key) for key in filters.removeprefix("openalex:").split("|")}
-            received = {work_id(record["id"]) for record in records}
-            if received - requested:
-                parser.error("Batch response includes works outside the URL filter.")
-            for record in records:
-                key = work_id(record["id"])
-                row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
-                if row is None:
-                    parser.error(f"Batch work is not in the queue: {key}")
-                ingest(db, row, record, args.evidence)
-            with db:
-                db.executemany("INSERT OR REPLACE INTO skipped_in_batch VALUES (?, ?)",
-                               ((key, args.evidence) for key in requested - received))
-            print(f"Imported {len(records)} works. {len(requested - received)} "
-                  "IDs need individual lookup.")
+            try:
+                import_batch(db, records, args.evidence)
+            except ValueError as error:
+                parser.error(str(error))
         elif args.command == "snapshot":
             if os.path.exists(args.filename):
                 parser.error("Snapshot destination already exists.")
