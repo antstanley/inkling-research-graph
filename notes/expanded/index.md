@@ -69,7 +69,11 @@
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
+- [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
+- [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
+- [Adapting boosting for information retrieval measures](W2162059449.md) - Complete extracted-text review.
+- [High Throughput CABAC Entropy Coding in HEVC](W2167359416.md) - Complete extracted-text review.
 - [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
 - [Semi-supervised Sequence Learning](W2170973209.md) - Complete extracted-text review.
 - [Multi-task Sequence to Sequence Learning](W2172589779.md) - Complete extracted-text review.
@@ -84,6 +88,7 @@
 - [Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation](W2242818861.md) - Complete extracted-text review.
 - [Solving General Arithmetic Word Problems](W2251935656.md) - Complete extracted-text review.
 - [Semantic Parsing on Freebase from Question-Answer Pairs](W2252136820.md) - Complete extracted-text review.
+- [Findings of the 2014 Workshop on Statistical Machine Translation](W2257408573.md) - Complete extracted-text review.
 - [Exploring the Limits of Language Modeling](W2259472270.md) - Complete extracted-text review.
 - [Asynchronous Methods for Deep Reinforcement Learning](W2260756217.md) - Complete extracted-text review.
 - [Pixel Recurrent Neural Networks](W2267126114.md) - Complete extracted-text review.
@@ -102,6 +107,7 @@
 - [Matching Networks for One Shot Learning](W2432717477.md) - Complete extracted-text review.
 - [Bag of Tricks for Efficient Text Classification](W2468328197.md) - Complete extracted-text review.
 - [The LAMBADA dataset: Word prediction requiring a broad discourse context](W2473344385.md) - Complete extracted-text review.
+- [Evaluating Retrieval over Sessions: The TREC Session Track 2011-2014](W2473653870.md) - Complete extracted-text review.
 - [MAWPS: A Math Word Problem Repository](W2475046758.md) - Complete extracted-text review.
 - [A Neural Knowledge Language Model](W2476140796.md) - Complete extracted-text review.
 - [Dataset and Neural Recurrent Sequence Labeling Model for Open-Domain Factoid Question Answering](W2495998536.md) - Complete extracted-text review.
@@ -123,6 +129,7 @@
 - [DeepCoder: Learning to Write Programs](W2550100435.md) - Complete extracted-text review.
 - [Bidirectional Attention Flow for Machine Comprehension](W2551396370.md) - Complete extracted-text review.
 - [Learning Recurrent Span Representations for Extractive Question Answering](W2556691798.md) - Complete extracted-text review.
+- [Enhancing reproducibility for computational methods](W2560471521.md) - Complete extracted-text review.
 - [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](W2561238782.md) - Complete extracted-text review.
 - [Language Modeling with Gated Convolutional Networks](W2567070169.md) - Complete extracted-text review.
 - [Improving Neural Language Models with a Continuous Cache](W2571859396.md) - Complete extracted-text review.
@@ -131,6 +138,7 @@
 - [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](W2581624817.md) - Complete extracted-text review.
 - [SampleRNN: An Unconditional End-to-End Neural Audio Generation Model](W2584032004.md) - Complete extracted-text review.
 - [Learning to Optimize Neural Nets](W2593649546.md) - Complete extracted-text review.
+- [Bilateral Multi-Perspective Matching for Natural Language Sentences](W2593833795.md) - Complete extracted-text review.
 - [Billion-Scale Similarity Search with GPUs](W2593864460.md) - Complete extracted-text review.
 - [Parallel Multiscale Autoregressive Density Estimation](W2594961016.md) - Complete extracted-text review.
 - [A Structured Self-attentive Sentence Embedding](W2597655663.md) - Complete extracted-text review.
@@ -141,6 +149,7 @@
 - [Sharp Minima Can Generalize For Deep Nets](W2605372163.md) - Complete extracted-text review.
 - [Learning to Generate Reviews and Discovering Sentiment](W2606347107.md) - Complete extracted-text review.
 - [RACE: Large-scale ReAding Comprehension Dataset From Examinations](W2606964149.md) - Complete extracted-text review.
+- [On the k-Means/k-Median Cost Function](W2607131610.md) - Complete extracted-text review.
 - [Fast Generation for Convolutional Autoregressive Models](W2607821317.md) - Complete extracted-text review.
 - [A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference](W2607892599.md) - Complete extracted-text review.
 - [SearchQA: A New Q&A Dataset Augmented with Context from a Search Engine](W2609826708.md) - Complete extracted-text review.
@@ -168,6 +177,7 @@
 - [A Downsampled Variant of ImageNet as an Alternative to the CIFAR datasets](W2741430497.md) - Complete extracted-text review.
 - [Skip RNN: Learning to Skip State Updates in Recurrent Neural Networks](W2749590927.md) - Complete extracted-text review.
 - [StarCraft II: A New Challenge for Reinforcement Learning](W2749807327.md) - Complete extracted-text review.
+- [Intelligent probing for locality sensitive hashing: multi-probe LSH and beyond](W2752074276.md) - Complete extracted-text review.
 - [Unbounded cache model for online language modeling with open vocabulary](W2752497102.md) - Complete extracted-text review.
 - [Parallelizing Linear Recurrent Neural Nets Over Sequence Length](W2754232744.md) - Complete extracted-text review.
 - [A Survey of Machine Learning for Big Code and Naturalness](W2754629507.md) - Complete extracted-text review.
@@ -199,11 +209,13 @@
 - [Deep Contextualized Word Representations](W2787560479.md) - Complete extracted-text review.
 - [Emergence of Linguistic Communication from Referential Games with Symbolic and Pixel Input](W2787615430.md) - Complete extracted-text review.
 - [Horovod: fast and easy distributed deep learning in TensorFlow](W2787998955.md) - Complete extracted-text review.
+- [Search Engine Guided Neural Machine Translation](W2788330850.md) - Complete extracted-text review.
 - [Diversity is All You Need: Learning Skills without a Reward Function](W2788741142.md) - Complete extracted-text review.
 - [Efficient Neural Audio Synthesis](W2788851830.md) - Complete extracted-text review.
 - [Self-Attention with Relative Position Representations](W2789541106.md) - Complete extracted-text review.
 - [FEVER: a Large-scale Dataset for Fact Extraction and VERification](W2789566302.md) - Complete extracted-text review.
 - [Annotation Artifacts in Natural Language Inference Data](W2790415926.md) - Complete extracted-text review.
+- [Measuring and Mitigating Unintended Bias in Text Classification](W2791170418.md) - Complete extracted-text review.
 - [Averaging Weights Leads to Wider Optima and Better Generalization](W2792287754.md) - Complete extracted-text review.
 - [Deep Learning using Rectified Linear Units (ReLU)](W2792643794-e609152ecb09.md) - Complete extracted-text review.
 - [Deep Learning using Rectified Linear Units (ReLU)](W2792643794.md) - Complete extracted-text review.
@@ -777,6 +789,7 @@
 - [Sub-Linear Memory: How to Make Performers SLiM](W3213170663.md) - Complete extracted-text review.
 - [Measuring Coding Challenge Competence With APPS](W3213368902.md) - Complete extracted-text review.
 - [AI and the Everything in the Whole Wide World Benchmark](W3213728903.md) - Complete extracted-text review.
+- [Efficient Nearest Neighbor Language Models](W3213851426.md) - Complete extracted-text review.
 - [Do Transformer Modifications Transfer Across Implementations and Applications?](W3214373999.md) - Complete extracted-text review.
 - [Latent Execution for Neural Program Synthesis](W3214746599.md) - Complete extracted-text review.
 - [Adaptive Fourier Neural Operators: Efficient Token Mixers for Transformers](W3214773515.md) - Complete extracted-text review.
@@ -793,11 +806,73 @@
 - [Estimating Phosphorescent Emission Energies in Ir III Complexes Using Large‐Scale Quantum Computing Simulations**](W4221104088.md) - Complete extracted-text review.
 - [CP-ViT: Cascade Vision Transformer Pruning via Progressive Sparsity Prediction](W4221144813.md) - Complete extracted-text review.
 - [Don't Change the Algorithm, Change the Data: Exploratory Data for Offline Reinforcement Learning](W4221146510.md) - Complete extracted-text review.
+- [Internet-augmented language models through few-shot prompting for open-domain question answering](W4221152111.md) - Complete extracted-text review.
+- [It's Raw! Audio Generation with State-Space Models](W4221152471.md) - Complete extracted-text review.
+- [Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents](W4221152848.md) - Complete extracted-text review.
+- [MineRL Diamond 2021 Competition: Overview, Results, and Lessons Learned](W4221154819.md) - Complete extracted-text review.
+- [Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time](W4221155125.md) - Complete extracted-text review.
+- [Pathways: Asynchronous Distributed Dataflow for ML](W4221158240.md) - Complete extracted-text review.
+- [Pyramid-BERT: Reducing Complexity via Successive Core-set based Token Selection](W4221159599.md) - Complete extracted-text review.
+- [Quantifying Memorization Across Neural Language Models](W4221159672.md) - Complete extracted-text review.
+- [Self-Consistency Improves Chain of Thought Reasoning in Language Models](W4221161695.md) - Complete extracted-text review.
+- [Self-supervised Learning with Random-projection Quantizer for Speech Recognition](W4221161761.md) - Complete extracted-text review.
+- [Teaching language models to support answers with verified quotes](W4221164017.md) - Complete extracted-text review.
+- [Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer](W4221164116.md) - Complete extracted-text review.
+- [The Optimal BERT Surgeon: Scalable and Accurate Second-Order Pruning for Large Language Models](W4221165032.md) - Complete extracted-text review.
+- [ToxiGen: A Large-Scale Machine-Generated Dataset for Adversarial and Implicit Hate Speech Detection](W4221166075.md) - Complete extracted-text review.
+- [Training Data is More Valuable than You Think: A Simple and Effective Method by Retrieving from Training Data](W4221166117.md) - Complete extracted-text review.
+- [Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model](W4221167110.md) - Complete extracted-text review.
+- [Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback](W4223908421.md) - Complete extracted-text review.
+- [Hierarchical Text-Conditional Image Generation with CLIP Latents](W4224035735.md) - Complete extracted-text review.
+- [GPT-NeoX-20B: An Open-Source Autoregressive Language Model](W4224051134.md) - Complete extracted-text review.
+- [InCoder: A Generative Model for Code Infilling and Synthesis](W4224060952.md) - Complete extracted-text review.
+- [Standing on the Shoulders of Giant Frozen Language Models](W4224306499.md) - Complete extracted-text review.
 - [PaLM: Scaling Language Modeling with Pathways](W4224308101.md) - Complete extracted-text review.
+- [Scaling Up Models and Data with t5x and seqio](W4224442590.md) - Complete extracted-text review.
+- [Long Movie Clip Classification with State-Space Video Models](W4224903916.md) - Complete extracted-text review.
+- [Do As I Can, Not As I Say: Grounding Language in Robotic Affordances](W4224912544.md) - Complete extracted-text review.
 - [ChapterBreak: A Challenge Dataset for Long-Range Language Models](W4224938976.md) - Complete extracted-text review.
+- [A very preliminary analysis of DALL-E 2](W4225314275.md) - Complete extracted-text review.
+- [Flamingo: a Visual Language Model for Few-Shot Learning](W4225323055.md) - Complete extracted-text review.
+- [ST-MoE: Designing Stable and Transferable Sparse Expert Models](W4225390052.md) - Complete extracted-text review.
+- [Text and Code Embeddings by Contrastive Pre-Training](W4225576545.md) - Complete extracted-text review.
+- [SGPT: GPT Sentence Embeddings for Semantic Search](W4225631575.md) - Complete extracted-text review.
+- [LongT5: Efficient Text-To-Text Transformer for Long Sequences](W4225727438.md) - Complete extracted-text review.
+- [Memorizing Transformers](W4225909425.md) - Complete extracted-text review.
+- [The Web Is Your Oyster - Knowledge-Intensive NLP against a Very Large Web Corpus](W4225933709.md) - Complete extracted-text review.
+- [Self-attention Does Not Need $O(n^2)$ Memory](W4226001818.md) - Complete extracted-text review.
+- [Can language models learn from explanations in context?](W4226024653.md) - Complete extracted-text review.
+- [Video Diffusion Models](W4226057201.md) - Complete extracted-text review.
+- [Patches Are All You Need?](W4226068675.md) - Complete extracted-text review.
 - [A Survey on Retrieval-Augmented Text Generation](W4226069413.md) - Complete extracted-text review.
+- [MetaQA: Combining Expert Agents for Multi-Skill Question Answering](W4226071217.md) - Complete extracted-text review.
 - [Improving language models by retrieving from trillions of tokens](W4226082499.md) - Complete extracted-text review.
+- [Ethical and social risks of harm from Language Models](W4226112058.md) - Complete extracted-text review.
+- [A Simple Hash-Based Early Exiting Approach For Language Understanding and Generation](W4226136917.md) - Complete extracted-text review.
+- [Deduplicating Training Data Mitigates Privacy Risks in Language Models](W4226142937.md) - Complete extracted-text review.
+- [Scaling Language Models: Methods, Analysis & Insights from Training Gopher](W4226146865.md) - Complete extracted-text review.
+- [Unified Scaling Laws for Routed Language Models](W4226153346.md) - Complete extracted-text review.
+- [Learning to Merge Tokens in Vision Transformers](W4226161578.md) - Complete extracted-text review.
+- [Datasheet for the Pile](W4226163008.md) - Complete extracted-text review.
+- [Simple Local Attentions Remain Competitive for Long-Context Tasks](W4226218991.md) - Complete extracted-text review.
+- [Transformer Quality in Linear Time](W4226261765.md) - Complete extracted-text review.
+- [General-purpose, long-context autoregressive modeling with Perceiver AR](W4226275767.md) - Complete extracted-text review.
+- [Training language models to follow instructions with human feedback](W4226278401.md) - Complete extracted-text review.
+- [LINDA: Unsupervised Learning to Interpolate in Natural Language Processing](W4226286068.md) - Complete extracted-text review.
+- [SPViT: Enabling Faster Vision Transformers via Latency-aware Soft Token Pruning](W4226315084.md) - Complete extracted-text review.
+- [Learning to Reason Deductively: Math Word Problem Solving as Complex Relation Extraction](W4226325987.md) - Complete extracted-text review.
 - [ReACC: A Retrieval-Augmented Code Completion Framework](W4226350810.md) - Complete extracted-text review.
+- [Socratic Models: Composing Zero-Shot Multimodal Reasoning with Language](W4226352076.md) - Complete extracted-text review.
+- [Expanding Pretrained Models to Thousands More Languages via Lexicon-based Adaptation](W4226395792.md) - Complete extracted-text review.
+- [LaMDA: Language Models for Dialog Applications](W4226399820.md) - Complete extracted-text review.
+- [Monarch: Expressive Structured Matrices for Efficient and Accurate Training](W4226426852.md) - Complete extracted-text review.
+- [Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets](W4226434736.md) - Complete extracted-text review.
+- [Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning](W4226479682.md) - Complete extracted-text review.
+- [Long Time No See! Open-Domain Conversation with Long-Term Persona Memory](W4226484906.md) - Complete extracted-text review.
+- [CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis](W4226485558.md) - Complete extracted-text review.
+- [ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction](W4226518707.md) - Complete extracted-text review.
+- [OPT: Open Pre-trained Transformer Language Models](W4229005866.md) - Complete extracted-text review.
+- [AMBIPUN: Generating Puns with Ambiguous Context](W4229018198.md) - Complete extracted-text review.
 - [∞-former: Infinite Memory Transformer](W4285272557.md) - Complete extracted-text review.
 - [In-context Learning and Induction Heads](W4297412003.md) - Complete extracted-text review.
 - [Atlas: Few-shot Learning with Retrieval Augmented Language Models](W4301243929.md) - Complete extracted-text review.
@@ -846,6 +921,7 @@
 - [Mistral 7B](W4387561528.md) - Complete extracted-text review.
 - [Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection](W4387800173.md) - Complete extracted-text review.
 - [Generative Agents: Interactive Simulacra of Human Behavior](W4387835442.md) - Complete extracted-text review.
+- [FABULA: Intelligence Report Generation Using Retrieval-Augmented Narrative Construction](W4387928582.md) - Complete extracted-text review.
 - [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](W4387995158.md) - Complete extracted-text review.
 - [Parallel Top-K Algorithms on GPU: A Comprehensive Study and New Methods](W4388031374.md) - Complete extracted-text review.
 - [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](W4388093177.md) - Complete extracted-text review.
@@ -855,7 +931,9 @@
 - [Exploring Dense Retrieval for Dialogue Response Selection](W4388657677.md) - Complete extracted-text review.
 - [Instruction-Following Evaluation for Large Language Models](W4388718089.md) - Complete extracted-text review.
 - [In-Context Retrieval-Augmented Language Models](W4388778348.md) - Complete extracted-text review.
+- [Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](W4388886073.md) - Source-linked findings.
 - [RoFormer: Enhanced transformer with Rotary Position Embedding](W4388979610.md) - Complete extracted-text review.
+- [War and Peace (WarAgent): Large Language Model-based Multi-Agent Simulation of World Wars](W4389217265.md) - Source-linked findings.
 - [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](W4389326242.md) - Complete extracted-text review.
 - [ZeroSCROLLS: A Zero-Shot Benchmark for Long Text Understanding](W4389519019.md) - Complete extracted-text review.
 - [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](W4389519226.md) - Complete extracted-text review.
