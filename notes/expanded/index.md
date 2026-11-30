@@ -3563,6 +3563,7 @@
 - [Acoustic characteristics of Punjabi retroflex and dental stops](source-7c9d0d230fca2bf81dfb3237800abf82bcdd0ba1d2fd4e1abac0e2d5e4c94b32.md) - Complete extracted-text review.
 - [ColBERT: Using BERT Sentence Embedding for Humor Detection](source-7cb1f0d2006594b8f54331612ffc638181c862b390187a00d7e74e0f509461b1.md) - Complete extracted-text review.
 - [TASU: Text-Only Alignment for Speech Understanding](source-7cc745262f8dbe21b77f68f3a2cdfff168c3844dd128dd2b8321481aaac49eed.md) - Complete extracted-text review.
+- [Approximate Bayesian Inference in Conditionally Independent Hierarchical Models (Parametric Empirical Bayes Models)](source-7ccb6bf32f7b46e37b66f7bc29256244c2753500aeb8a3104504ab71013d2422.md) - Source-linked findings.
 - [Benchmarking Mobile Device Control Agents across Diverse Configurations](source-7ce479146c7017f9d27c7801fabcdbb1e250be27be2a3bd3d047f46d6a0d4b91.md) - Complete extracted-text review.
 - [A Survey on Multimodal Large Language Models](source-7d72547261e1021b0c1f6fd4550a3683b106a2d95f16cd410a29e69d52839af9.md) - Complete extracted-text review.
 - [Security Matrix for Multimodal Agents on Mobile Devices: A Systematic and Proof of Concept Study](source-7da39772685627f1fb9dc0a8b7ebd040fb11e9092755984b54de57f9b68ec6a8.md) - Selected abstract passages.
