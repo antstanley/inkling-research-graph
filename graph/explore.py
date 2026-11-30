@@ -9,7 +9,7 @@ import shutil
 import sys
 import tempfile
 from collections import defaultdict
-from urllib.parse import urldefrag, urlsplit
+from urllib.parse import unquote, urldefrag, urlsplit
 
 from explorer_format import serialize_graph
 
@@ -91,7 +91,10 @@ unresolved_editions = {
     row['target'].lower().rstrip('/') for row in citation_rows(verified)
     if row['target'].startswith('https://arxiv.org/abs/')
     and (row['relation'].endswith('revision unresolved')
-         or row['relation'] == 'family verified; citation does not specify a revision')
+         or row['relation'] in {
+             'family verified; citation does not specify a revision',
+             'ArXiv family verified in the cited bibliography; exact revision unspecified',
+         })
 } if verified.is_file() else set()
 unresolved_editions.update(
     row['verified_target'] for row in source_corrections
@@ -167,7 +170,10 @@ ids = {}
 edges = set()
 def node(key):
     if key.startswith(('https://doi.org/', 'https://arxiv.org/abs/')):
-        key = scholarly.get(key.lower().rstrip('/'), key)
+        locator = key.lower().rstrip('/')
+        if key.startswith('https://doi.org/') and locator not in scholarly:
+            locator = unquote(locator).lower()
+        key = scholarly.get(locator, key)
     key = works.get(key,key)
     if key not in ids:
         ids[key] = len(nodes)

@@ -4,6 +4,7 @@ import argparse
 import csv
 from collections import Counter, defaultdict, deque
 from hashlib import sha256
+from html import unescape
 from html.parser import HTMLParser
 import json
 import os
@@ -354,6 +355,41 @@ def record_redirects(db, url, redirects):
                    (url, redirect["source"], redirect["target"], redirect["status"]))
 
 
+def unavailable_html_reason(title, text):
+    title = title.casefold()
+    body = text.casefold()
+    if (
+        re.fullmatch(r"just a moment[.…]*|access denied|attention required!?|verify you are human", title)
+        or (re.fullmatch(r"making sure you['’]re not a bot!?", title) and "anubis" in body)
+        or (
+            re.fullmatch(r"checking your browser[.…]*|verification required", title)
+            and (
+                "challenges.cloudflare.com" in body
+                or "please wait while we verify your browser." in body
+            )
+        )
+        or (title == "security verification" and "captcha-pad" in body and "human check" in body)
+        or (
+            title == "request rejected"
+            and (
+                "the requested url was rejected" in body
+                or "your issue id is" in body and "help desk" in body
+            )
+        )
+    ):
+        return "Publisher access interstitial"
+    if re.fullmatch(r"(?:404 )?page not found(?:\s+[-–—]\s+.+)?", title):
+        message_text = unescape(text).casefold().replace("’", "'")
+        if any(message in message_text for message in (
+            "the page you requested was not found",
+            "the page you are looking for does not exist",
+            "that page can't be found",
+            "that page is no longer available",
+        )):
+            return "Publisher page not found"
+    return None
+
+
 def ingest(db, url, body_path, metadata, *, cached=False):
     record = db.execute("SELECT depth, attempts FROM documents WHERE url = ?", (url,)).fetchone()
     if record is None:
@@ -401,17 +437,10 @@ def ingest(db, url, body_path, metadata, *, cached=False):
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
-        is_interstitial = re.fullmatch(
-            r"just a moment[.…]*|access denied|attention required!?|verify you are human",
-            title, re.I,
-        ) or (
-            re.fullmatch(r"making sure you['’]re not a bot!?", title, re.I)
-            and "anubis" in text.lower()
-        )
-        status = "extracted" if (links or title) and not is_interstitial else "content unavailable"
-        if is_interstitial:
+        error = unavailable_html_reason(title, text)
+        status = "extracted" if (links or title) and not error else "content unavailable"
+        if error:
             links = []
-            error = "Publisher access interstitial"
         elif status == "content unavailable":
             error = "Publisher response was empty" if not data else "Publisher response had no indexable page content"
     elif mime in {"text/plain", "text/markdown"}:
@@ -607,8 +636,9 @@ def reextract_cached(db, mimes, focus=()):
 def refresh_traversal(db):
     db.execute("BEGIN IMMEDIATE")
     adjacency = defaultdict(set)
-    interstitials = {row["url"] for row in db.execute("""
-        SELECT url FROM documents WHERE status='content unavailable' AND error='Publisher access interstitial'
+    unavailable_pages = {row["url"] for row in db.execute("""
+        SELECT url FROM documents WHERE status='content unavailable'
+        AND error IN ('Publisher access interstitial', 'Publisher page not found')
     """)}
     links = db.execute("SELECT rowid, * FROM links").fetchall()
     for row in links:
@@ -616,7 +646,7 @@ def refresh_traversal(db):
         locator = row["locator"].replace("\x00", "")
         kind = "academic" if canonical_url(row["target"]) is None else "web"
         if navigation_link(row["target"], anchor, locator) or (
-            row["source"] in interstitials and row["kind"] == "navigation"
+            row["source"] in unavailable_pages and row["kind"] == "navigation"
         ):
             kind = "navigation"
         db.execute("UPDATE OR IGNORE links SET kind=?, anchor=?, locator=? WHERE rowid=?",
@@ -653,7 +683,16 @@ def refresh_traversal(db):
 def write_snapshot(db, directory):
     db.execute("BEGIN")
     directory.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix=".webcrawl-snapshot-", dir=directory.parent) as staging:
+    repository = Path(__file__).resolve().parents[1]
+    jj = repository / ".jj"
+    scratch = directory.parent
+    if (
+        directory.resolve().is_relative_to(repository)
+        and jj.is_dir()
+        and jj.stat().st_dev == directory.stat().st_dev
+    ):
+        scratch = jj
+    with tempfile.TemporaryDirectory(prefix=".webcrawl-snapshot-", dir=scratch) as staging:
         staged = Path(staging)
         for table, order in SNAPSHOT_TABLES:
             rows = db.execute(f"SELECT * FROM {table} ORDER BY {order}")
