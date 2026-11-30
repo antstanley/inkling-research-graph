@@ -44,6 +44,7 @@
 - [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
 - [Spark SQL: Relational Data Processing in Spark](W2038412523.md) - Complete extracted-text review.
 - [Maps of Bounded Rationality: Psychology for Behavioral Economics](W2043787485.md) - Complete extracted-text review.
+- [Learning the hidden structure of speech](W2046432185.md) - Complete extracted-text review.
 - [The Foreground–Background queue: A survey](W2073219414.md) - Complete extracted-text review.
 - [The Proof and Measurement of Association between Two Things](W2078483536.md) - Complete extracted-text review.
 - [Accelerated high-performance computing through efficient multi-process GPU resource sharing](W2082453115.md) - Complete extracted-text review.
@@ -3234,6 +3235,7 @@
 - [Lifelong Learning of Large Language Model based Agents: A Roadmap](source-4971cc86d4f5157073a51970d5560ff1689c7ae67231da0c26ee5a0010250c6f.md) - Complete extracted-text review.
 - [Scaling and evaluating sparse autoencoders](source-49ca5989fcdcaceb91aabfb9ff3ce676264a0022cf3afa8eadcd5173dee1c205.md) - Complete extracted-text review.
 - [Dictionary Learning Improves Patch-Free Circuit Discovery in Mechanistic Interpretability: A Case Study on Othello-GPT](source-49cb55fd6736b4800b4c2834b4bbbd1aa74274676f5144d65bd6988c62e4a045.md) - Complete extracted-text review.
+- [Serial Order: A Parallel Distributed Processing Approach](source-49f945fa59b414a3d83c8ece13f32e20ce25eed44cdcb747d51b37a639f1b416.md) - Complete extracted-text review.
 - [Towards Sustainable Web Agents: A Plea for Transparency and Dedicated Metrics for Energy Consumption](source-4a1552d01aaa600857fa51aac4632e09393b9fc06d1a704cf946d3cb537be58c.md) - Complete extracted-text review.
 - [Squat: Quant Small Language Models on the Edge](source-4a586123163d3dabd376dcc05ab5768a95c7770dae82f9f221b75ba5281f584e.md) - Complete extracted-text review.
 - [Sampling Methods for Inner Product Sketching](source-4a99821056875fb711c877e85c4a87871f35372e01e3fff41329d86cb669791a.md) - Complete extracted-text review.
@@ -3808,6 +3810,7 @@
 - [GUIDE: Graphical User Interface Data for Execution](source-b476cb9a36ab2c80dea5f978591a3a978313428fc91cbd96874cc7e750a4d7a2.md) - Complete extracted-text review.
 - [VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG](source-b4ab40c7623ddf162a61f63f4fa38dac3e81469096f6f114cfa65907be1fbbc5.md) - Complete extracted-text review.
 - [Cold-start Active Learning through Self-supervised Language Modeling](source-b4c101b49dd8f95a276630fd3402953254db9902580fd75cb776b342675296bb.md) - Complete extracted-text review.
+- [Encoding Sequential Structure in Simple Recurrent Networks](source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05.md) - Complete extracted-text review.
 - [A Survey on Efficient Training of Transformers](source-b5111cb12214314088467254a658b3b74af08d6ab0734682ba3f08d20034e3d7.md) - Complete extracted-text review.
 - [ReuseDroid: A VLM-empowered Android UI Test Migrator Boosted by Active Feedback](source-b58f274b37e8d644da19d4ff1817cced55bae1a28842beec633bc441b5e7e424.md) - Complete extracted-text review.
 - [Benchmarking and Dissecting the Nvidia Hopper GPU Architecture](source-b5f8e69361f3d9a48367f72ef30f0677cf170467a1e618f6b67725548e6abf88.md) - Complete extracted-text review.
@@ -3894,6 +3897,7 @@
 - [On Faithfulness and Factuality in Abstractive Summarization](source-c17cb88891810317a4298e56f40ef6c73920cc855a66da991c5081cf359f129d.md) - Complete extracted-text review.
 - [A Network-based End-to-End Trainable Task-oriented Dialogue System](source-c18eb44eca7a573643fc3cf0162c3c01b47d2646ad98a02452b0f3c9e202c402.md) - Complete extracted-text review.
 - [Physion: Evaluating Physical Prediction from Vision in Humans and Machines](source-c23a60a412a08a910dc594af86303fd576bcda234c5f0c9d4650afba7d1da8ae.md) - Complete extracted-text review.
+- [The Problem of Serial Order in Behavior](source-c23b5664c7396cb0168102be46b76651704b0d6427709dc03ba3ef8e4295e1f8.md) - Complete extracted-text review.
 - [Marathon: A Race Through the Realm of Long Context with Large Language Models](source-c29edb3fd2eb54e034a2d131b8ebec2b3ccdff3a8523f27d321f8edd756ab601.md) - Complete extracted-text review.
 - [Overlearning Reveals Sensitive Attributes](source-c29f28abebc4b8a1a89c2bb21ebda8f9f582ab79f682cc051907f26e696e886f.md) - Selected abstract passages.
 - [On the Effects of Data Scale on Computer Control Agents](source-c2aa0b5bef3b7b8aae595bd1934991053e4ecc9010d6a07f5420c9e518466dc2.md) - Complete extracted-text review.
@@ -4013,6 +4017,7 @@
 - [Identifying and Mitigating Privacy Risks Stemming from Language Models: A Survey](source-d756077ec677a8c914dd180f665cb41684c0e4311f29a46234bb4961e2401ea6.md) - Selected abstract passages.
 - [Fluctuation-based Adaptive Structured Pruning for Large Language Models](source-d75e71a7937d73d8f194eced17b4fe26f4003b971462a3bd883fda5fb48c9ae1.md) - Complete extracted-text review.
 - [Increasing Diversity While Maintaining Accuracy: Text Data Generation with Large Language Models and Human Interventions](source-d77500494adde9492f11a6a42d39302bf14d63fec32f08aa17d6a16e0b36ac19.md) - Complete extracted-text review.
+- [Distributed Representations](source-d7c92150d3356d7a407d870c7376578ea2486f5c6f5166bb4e2e2049f9517c85.md) - Complete extracted-text review.
 - [When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset](source-d7d06c62902771c2080593d11de36500e3fac0d9bb619667793cbdf1e4f78e01.md) - Complete extracted-text review.
 - [AI Assistance for UX: A Literature Review Through Human-Centered AI](source-d8154c122b53e23cd82ccbe4d1f15e50c09c8acaab64a23069209d7bb7925d61.md) - Complete extracted-text review.
 - [XUAT-Copilot: Multi-Agent Collaborative System for Automated User Acceptance Testing with Large Language Model](source-d81a0facbc8723d9d9cad2df612207064c339ca0532669ade0af3645efedd6b7.md) - Complete extracted-text review.
