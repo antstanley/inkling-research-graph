@@ -1,0 +1,86 @@
+{
+  "editions": [
+    {
+      "title": "Nearest-Neighbour Systems and the Auto-Logistic Model for Binary Data",
+      "work_id": "W2905074708",
+      "doi": "10.1111/j.2517-6161.1972.tb00889.x",
+      "resource": "https://www2.stat.duke.edu/~sschmid/Courses/Stat376/Papers/GibbsFieldEst/Besag1972.pdf",
+      "source_sha256": "d39ff8992d56f9e18a729641b4bf4df87b7aa5d75e437a7d05006a10a9338d65",
+      "depth": 5,
+      "physical_scope": "2-10",
+      "registry": "https://api.crossref.org/works/10.1111/j.2517-6161.1972.tb00889.x",
+      "registry_sha256": "15e7aa3255308367b56819a06d79d9e1fd6834698f8feab3b87545324e39ffa1",
+      "print_pages": "75-83",
+      "native_sha256": "2e6e12688585545af586443fd282fd02c954bd3cd08459969fdb849ef6a88f3f",
+      "request": "https://api.openalex.org/works/https://doi.org/10.1111/j.2517-6161.1972.tb00889.x?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location"
+    },
+    {
+      "title": "A new algorithm for Monte Carlo simulation of Ising spin systems",
+      "work_id": "W2095921114",
+      "doi": "10.1016/0021-9991(75)90060-1",
+      "resource": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf",
+      "source_sha256": "2b4648d7dad1dc72d7aea59948eab3ef480c0ff25d1f74baffb7922e9da04140",
+      "depth": 5,
+      "physical_scope": null,
+      "registry": "https://api.crossref.org/works/10.1016/0021-9991(75)90060-1",
+      "registry_sha256": "9b1e1860aea1918692d015115bec46dd4a70369932079005945f339e4ec640c6",
+      "print_pages": "10-18",
+      "native_sha256": "a5d7241b9fa728e529a3ca51f9e68955b541307ac8c6d6b2cf2ba3c0ba9d685d",
+      "request": "https://api.openalex.org/works/https://doi.org/10.1016/0021-9991(75)90060-1?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location"
+    },
+    {
+      "title": "Equation of State Calculations by Fast Computing Machines",
+      "work_id": "W2056760934",
+      "doi": "10.1063/1.1699114",
+      "resource": "https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf",
+      "source_sha256": "43d29d49999ab585c8c4377f2dbee52f3676ef4afd331fbeec3ecb1758f1432d",
+      "depth": 4,
+      "physical_scope": "2-7",
+      "registry": "https://api.crossref.org/works/10.1063/1.1699114",
+      "registry_sha256": "8f1f6b8d0f8e19452f9b9676074c3e0f9b8e4a7c1922f51b39b9ab354e254adc",
+      "print_pages": "1087-1092"
+    }
+  ],
+  "refs": [
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1111/j.2517-6161.1972.tb00889.x",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=20",
+      "Reference [5] gives the 1972 JRSS B article by author, title, volume and pages 75–83.",
+      4,
+      "W2905074708"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1016/0021-9991(75)90060-1",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=20",
+      "Reference [7] starts here and continues on physical page 21. Its title, three authors and range 10–18 identify the 1975 article.",
+      4,
+      "W2095921114"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1016/0021-9991(75)90060-1",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Continuation of reference [7], which begins on physical page 20 and gives the exact 1975 journal paper.",
+      4,
+      "W2095921114"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1063/1.1699114",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Reference [42] uses the plural title and ends the cited span at page 1091. The registered journal article is pages 1087–1092.",
+      4,
+      "W2056760934"
+    ],
+    [
+      "source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a",
+      "https://doi.org/10.1063/1.1699114",
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=742",
+      "The first printing independently cites all five authors and the exact 1953 AIP journal range 1087–1092.",
+      3,
+      "W2056760934"
+    ]
+  ]
+}
