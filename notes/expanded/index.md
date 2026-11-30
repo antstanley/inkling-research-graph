@@ -71,6 +71,7 @@
 - [Maps of Bounded Rationality: Psychology for Behavioral Economics](W2043787485.md) - Complete extracted-text review.
 - [Learning the hidden structure of speech](W2046432185.md) - Complete extracted-text review.
 - [Multi-lingual coreference resolution with syntactic features](W2046731689.md) - Complete extracted-text review.
+- [Equation of State Calculations by Fast Computing Machines](W2056760934.md) - Complete extracted-text review.
 - [Competitive self-trained pronoun interpretation](W2068938212.md) - Complete extracted-text review.
 - [The Foreground–Background queue: A survey](W2073219414.md) - Complete extracted-text review.
 - [The Proof and Measurement of Association between Two Things](W2078483536.md) - Complete extracted-text review.
@@ -3821,6 +3822,7 @@
 - [Understanding the Failure Modes of Out-of-Distribution Generalization](source-9acdd7ffa5df88ba1216901026ff76cc2858e65f478a36247dc5c23c92fdb536.md) - Complete extracted-text review.
 - [On Efficient Training of Large-Scale Deep Learning Models: A Literature Review](source-9ae7281e6daeff3d6be1e1d7ac9537029c40e898f9afbb6e2f03672b3412a37c.md) - Complete extracted-text review.
 - [The Measure and Mismeasure of Fairness](source-9b25d2e9a7f0f7a8a6b42a0444c8ebcd6aca05929a9fdd429424206676244347.md) - Complete extracted-text review.
+- [Exact Maximum A Posteriori Estimation for Binary Images](source-9b6a989d347766ce1921dd5cb3ca7e2c7b2bdc05b1a445e7961d65680855f689.md) - Source-linked findings.
 - [A Survey on Large Language Models for Automated Planning](source-9c2980867eae644d839ae3133d19bb4eece4a7dc18f65f1ed82b56d6bcacc54d.md) - Complete extracted-text review.
 - [Leveraging LLM and Self-Supervised Training Models for Speech Recognition in Chinese Dialects: A Comparative Analysis](source-9c2b7830563ea193532c6125db1001a2b0a7d9de888e8a7a55c5cd2d9d468e5e.md) - Complete extracted-text review.
 - [Fairness for Unobserved Characteristics: Insights from Technological Impacts on Queer Communities](source-9c3628b456c308c3a8c8c438aaab6e96e63d49b6d605c0278d0716c0a3abbf76.md) - Complete extracted-text review.
