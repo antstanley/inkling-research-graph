@@ -218,6 +218,7 @@
 - [Categorical Reparameterization with Gumbel-Softmax](W2547875792.md) - Complete extracted-text review.
 - [DeepCoder: Learning to Write Programs](W2550100435.md) - Complete extracted-text review.
 - [Bidirectional Attention Flow for Machine Comprehension](W2551396370.md) - Complete extracted-text review.
+- [A computational model of S-selection](W2552258885.md) - Complete extracted-text review.
 - [Learning Recurrent Span Representations for Extractive Question Answering](W2556691798.md) - Complete extracted-text review.
 - [Enhancing reproducibility for computational methods](W2560471521.md) - Complete extracted-text review.
 - [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](W2561238782.md) - Complete extracted-text review.
@@ -3072,6 +3073,7 @@
 - [Octopus v2: On-device language model for super agent](source-0fafe80c29dafb46ed957174874d0f35436130681e18d78b27da1092fc69600d.md) - Complete extracted-text review.
 - [Energy-Aware FPGA Implementation of Spiking Neural Network with LIF Neurons](source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3.md) - Complete extracted-text review.
 - [Hierarchical Shrinkage: improving the accuracy and interpretability of tree-based methods](source-0ffae303c990495b39e103e5fd881101f4474410b54e39182595405e9ed02680.md) - Complete extracted-text review.
+- [Large Language Models are Inconsistent and Biased Evaluators](source-1014f390d571edae8834296809a27b71feb7a3e55f882081faebd5d84bf5705e.md) - Complete extracted-text review.
 - [A Learning Based Transportation Oriented Simulation System](source-101df6573b67b37972b29a93e3ce650da6588c6751abce4b81302c7230a2cf0e.md) - Complete extracted-text review.
 - [Greener yet Powerful: Taming Large Code Generation Models with Quantization](source-105efd944fff4a67a405edbf9e9de7274a2776854667e1ec936225eb5810405b.md) - Complete extracted-text review.
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](source-108650298313d5eaa5f6628b9ab177b58879356d2d57c097c3eb764802e3ec4b.md) - Complete extracted-text review.
@@ -3534,6 +3536,7 @@
 - [Lightweight Neural App Control](source-6171171a07d2e08d94aaf58ab4e670785ceca9a69a58a424d3fe13d80c17f296.md) - Complete extracted-text review.
 - [Encode, Tag, Realize: High-Precision Text Editing](source-618033975dd23512ed8da7be2f5dee94419b7ae6efa6e95ce692da9714c10f1e.md) - Complete extracted-text review.
 - [End-to-end Spoken Conversational Question Answering: Task, Dataset and Model](source-6196b71726f7c9c0fcbd889649de12b7749c626e22b56055a07406d6ab713588.md) - Complete extracted-text review.
+- [Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models](source-61a86112dc2cbf63a48aa67748efec3f320759341b6b753fa5ef6dafd93739a3.md) - Complete extracted-text review.
 - [Diverse mini-batch Active Learning](source-620bb821e0cd72b638582324c8f5f1f16682ca1888ca96c4e7acd678a723438f.md) - Complete extracted-text review.
 - [To See is to Believe: Prompting GPT-4V for Better Visual Instruction Tuning](source-6259e8afe31fdda1ecd20f36640164c622fe2d16c9f4727e350f5e1a70c6ea24.md) - Complete extracted-text review.
 - [Using Decision Trees for Coreference Resolution](source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c.md) - Complete extracted-text review.
@@ -3583,6 +3586,7 @@
 - [A Theoretical Analysis of Contrastive Unsupervised Representation Learning](source-6a023630b927edad3e0950ae92c41ab0258b13aed827e0d1b3e03ea19cf9890f.md) - Complete extracted-text review.
 - [Training Compute-Optimal Large Language Models](source-6a6ae6966d81be561b243b9c44348f200e66ff1bf1c12824d504b777b285a3a7.md) - Complete extracted-text review.
 - [Evaluating Models' Local Decision Boundaries via Contrast Sets](source-6a6e2a47c026a1cd6c1c583835a2a34354c4adacbae0e7d9a2f781c96f215674.md) - Complete extracted-text review.
+- [A Survey on LLM-as-a-Judge](source-6a810cca8b0f766072123114b4dda3d490111f9fe98f0d6be1358054fa21f23d.md) - Complete extracted-text review.
 - [PatentBERT: Patent Classification with Fine-Tuning a pre-trained BERT Model](source-6a8450956ff8ef8d92ad29a246e3b14423625f666ab29809e495407cc87d12fb.md) - Complete extracted-text review.
 - [XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models](source-6aa26a09e4c9ec4395c287ed3c44a3629ad165a597cb919ef0e3d80dadd4182e.md) - Complete extracted-text review.
 - [A New Approach to Linear Filtering and Prediction Problems](source-6addd16fc411ff8184ef8375646c0186f85f52ee5e2c404c081b01ebe0b50bc9.md) - Complete extracted-text review.
@@ -3912,6 +3916,7 @@
 - [Adaptively Sparse Transformers](source-a24bdc141ee7ee321619dfc176bcc73c54a0c5d886e56b3a9851d0f48e63dbb7.md) - Complete extracted-text review.
 - [MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model](source-a25ba0a7f4dcb8bae9d7129870d7ea663a80806fc77f2559b480e6bb7ba60d04.md) - Complete extracted-text review.
 - [Systematizing Audit in Algorithmic Recruitment](source-a2667f7b7aa7438a4ed31d1fc718f2418470fc584e35ca4e0acdba54745616d0.md) - Complete extracted-text review.
+- [Large Language Models Are State-of-the-Art Evaluators of Translation Quality](source-a29908b03098c18c4effcc81c27bd097c44b9807a72c10603dd58afe92a9cfbe.md) - Complete extracted-text review.
 - [Confidence Regulation Neurons in Language Models](source-a2ba3766cbb893fb54d5676d23252d21eb9a7cd84e91ff9607789161278e19c7.md) - Complete extracted-text review.
 - [Symbolic Behaviour in Artificial Intelligence](source-a2ba60738ccfad24172c7eebe5aa2bfd2dd14f3031c7a7979e332e882ecb5d4d.md) - Complete extracted-text review.
 - [Aria-UI: Visual Grounding for GUI Instructions](source-a3171c1ce7915d55933ab6331177eb8c1ec255894303aa4fe7947418e868d656.md) - Complete extracted-text review.
@@ -4034,6 +4039,7 @@
 - [Cold-start Active Learning through Self-supervised Language Modeling](source-b4c101b49dd8f95a276630fd3402953254db9902580fd75cb776b342675296bb.md) - Complete extracted-text review.
 - [Encoding Sequential Structure in Simple Recurrent Networks](source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05.md) - Complete extracted-text review.
 - [A Survey on Efficient Training of Transformers](source-b5111cb12214314088467254a658b3b74af08d6ab0734682ba3f08d20034e3d7.md) - Complete extracted-text review.
+- [UMBRELA: UMbrela is the (Open-Source Reproduction of the) Bing RELevance Assessor](source-b542fd2288f796d4cd48b3d6e2375ad41045b56c51e8a7089456dc6bc3c03ad2.md) - Complete extracted-text review.
 - [ReuseDroid: A VLM-empowered Android UI Test Migrator Boosted by Active Feedback](source-b58f274b37e8d644da19d4ff1817cced55bae1a28842beec633bc441b5e7e424.md) - Complete extracted-text review.
 - [Benchmarking and Dissecting the Nvidia Hopper GPU Architecture](source-b5f8e69361f3d9a48367f72ef30f0677cf170467a1e618f6b67725548e6abf88.md) - Complete extracted-text review.
 - [TPTU-v2: Boosting Task Planning and Tool Usage of Large Language Model-based Agents in Real-world Systems](source-b6021a5e8290620aa08d7d7fc5874efb8e9cc9859a2b9fc5fa016e6c3c9fea26.md) - Complete extracted-text review.
@@ -4350,6 +4356,7 @@
 - [MMAC-Copilot: Multi-modal Agent Collaboration Operating System Copilot](source-ea2ece4e252f42c1fbfbfcc8344a6bed383f637b5e5f9c3d3673084e664c7999.md) - Complete extracted-text review.
 - [Ensemble Learning for Multi-Layer Networks](source-ea342e879f2d294518f598cdebeedc8bdadca23417db969ffe6f4c09790a7645.md) - Complete extracted-text review.
 - [On the Inductive Bias of Masked Language Modeling: From Statistical to Syntactic Dependencies](source-ea434d4905388efcb5eef8b0a673b195eae1b44723cf3ec6b745025c246fb61f.md) - Complete extracted-text review.
+- [Scaling Laws for Predicting Downstream Performance in LLMs](source-ea519dce84a888d5aad100b0d3b69174ea507c586833ce161d77f1768ef74efa.md) - Complete extracted-text review.
 - [Dynamic Neural Turing Machine with Soft and Hard Addressing Schemes](source-ea83c07b9944ffe847a932c257eec395098effdbc2c82406cb06861e7167ddd3.md) - Complete extracted-text review.
 - [Parameter-Efficient Fine-Tuning Methods for Pretrained Language Models: A Critical Review and Assessment](source-eab1eb8d7f5309caa6523f2fb56a6cc49e7be0413df9ba1378d33f582428465c.md) - Complete extracted-text review.
 - [Automated Test Transfer Across Android Apps Using Large Language Models](source-eb63ff17844906887923fbecf687f171c19d110aa50aafa04c67fe6ea66a3324.md) - Complete extracted-text review.
