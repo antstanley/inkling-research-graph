@@ -95,9 +95,11 @@ source_corrections = list(citation_rows(correction_file)) if correction_file.is_
 unresolved_editions = {
     row['target'].lower().rstrip('/') for row in verified_rows
     if row['target'].startswith('https://arxiv.org/abs/')
-    and (row['relation'].endswith('revision unresolved')
-         or row['relation'].casefold().startswith(('arxiv family verified', 'unpinned arxiv family.'))
-         or row['relation'] == 'family verified; citation does not specify a revision')
+    and (
+        row['relation'].casefold().rstrip('.').endswith(('revision unresolved', 'revision remains unresolved'))
+        or row['relation'].casefold().startswith(('arxiv family verified', 'unpinned arxiv family.'))
+        or row['relation'] == 'family verified; citation does not specify a revision'
+    )
 }
 verified_family_editions = defaultdict(set)
 for row in verified_rows:
