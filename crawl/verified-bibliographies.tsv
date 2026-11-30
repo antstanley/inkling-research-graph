@@ -35,6 +35,7 @@ W2095530266	https://doi.org/10.1287/opre.7.1.10	https://api.crossref.org/works/1
 W2095530266	https://doi.org/10.1287/opre.8.2.178	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_4_2
 W2095530266	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_1_2
 W2095530266	source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e	https://api.crossref.org/works/10.1145/321075.321086	Publisher-deposited reference e_1_2_1_2_2
+W2098502158	https://doi.org/10.1137/0702016	https://www.epfl.ch/labs/la/wp-content/uploads/2018/08/SVDcomputation.pdf#page=13	Reference [15] prints SIAM vol2, pp205–224, 1965 and confirms the shorter depth-four Golub–Kahan path.
 W2101493843	https://ndlsearch.ndl.go.jp/books/R100000002-I000003156628	https://zoo.cs.yale.edu/classes/cs671/12f/12f-papers/legg%2Bhutter-universal.pdf#page=52	The citation prints 1985. The Japanese national library verifies the c1986 Simon & Schuster hardcover, ISBN 0671607405. The publisher prints copyright 1985 and 1986.
 W2104674963	W1497503445	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf#page=21	citation verified against author-hosted publication
 W2105934661	source-6addd16fc411ff8184ef8375646c0186f85f52ee5e2c404c081b01ebe0b50bc9	https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf#page=12	Separate 2002 John Lukesh transcription. The plan reads physical pp1–11; p12 describes the transcription. ASME original remains unread.
@@ -139,6 +140,7 @@ W2779681640	https://www.jmlr.org/papers/v3/blei03a.html	https://aclanthology.org
 W2791501755	https://doi.org/10.1109/ijcnn.1992.226948	https://link.springer.com/article/10.1007/s10614-018-9802-0#ref-CR3	The publisher entry and IEEE deposit agree on the 1992 conference, author pair, volume 2 and pages. OpenAlex lists 2003 for the same DOI.
 W2896348597	https://doi.org/10.1007/978-3-319-10602-1_24	https://api.crossref.org/works/10.1145/3295748#e_1_2_1_109_1	ACM publisher-deposited references register the complete ECCV DOI. The arXiv v1 companion does not supply this anchor.
 W2896348597	source-84f3ca591d3a01fe2b0a4c6c5f968b712319946cb47b6584b80ca1eb7feec1ba	https://arxiv.org/abs/1810.04020v1	Related preprint with different printed title, distinct from the registered ACM journal edition
+W2911588602	source-96262a9e7591d56308d521f32ec6a11b039391125987a16eae8cf257a92fbbdc	https://aclanthology.org/C69-6902/	Separate one-page September 1969 conference abstract in COLING preprint No. 69. The 38-page article is in preprint No. 70.
 W2963485174	https://proceedings.mlr.press/v32/terada14.pdf	https://proceedings.neurips.cc/paper/2016/file/4e0d67e54ad6626e957d15b08ae128a6-Paper.pdf#page=9	Official NeurIPS bibliography [9] identifies Terada and von Luxburg, ICML 2014 and pages 847–855
 W2980282514	https://arxiv.org/abs/1910.13461v1	https://arxiv.org/html/1910.03771v5#bib.bib26	Bibliography names the sole BART arXiv revision. The separately registered ACL article retains its own record.
 W2982157693	https://doi.org/10.1007/978-3-540-71844-4_18	https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf#page=15	Springer chapter DOI verified from the complete wrapped identifier and cited pages
@@ -170,6 +172,7 @@ W3096533519	https://arxiv.org/abs/1902.07638	https://link.springer.com/chapter/1
 W3096533519	https://arxiv.org/abs/1905.13577	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR28	ArXiv family verified and exact cited revision unresolved
 W3096533519	https://arxiv.org/abs/1912.12522	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR27	ArXiv family verified and exact cited revision unresolved
 W3096533519	https://arxiv.org/abs/2001.00326v1	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR7	Only one registered revision before the parent publication matches the printed title and byline
+W3098425262	W3027879771	https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html	The independently printed 2020 NeurIPS citation opens the exact separately reviewed proceedings PDF. Both raw index records remain.
 W3108835732	https://arxiv.org/abs/1412.6115v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR15	Sole registered arXiv revision matches the original entry
 W3108835732	https://arxiv.org/abs/1510.00149	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR17	ArXiv family verified and exact cited revision unresolved
 W3108835732	https://arxiv.org/abs/1606.06160	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR64	ArXiv family verified and exact cited revision unresolved
@@ -767,6 +770,8 @@ W4393147129	source-0a80822f333f4e1730ce03b22a5bfa4c6889be3cd112e4ee5690e3b85bef0
 W4393147129	source-931b9ad230be98c906a4e6703160856775e65fdef6a37c1b059367a487cef9ae	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250#page=9	arXiv 2305.05862v1 verified by earlier title and complete five-author byline
 W4393160131	https://arxiv.org/abs/1607.00036	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239#page=8	arXiv family verified by printed ID and title, exact revision unresolved
 W4393160131	source-7208fbdefab4026d0a537b4cfc21624c2811a377d3c2de7f79a7dfb12bbd67e0	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239#page=9	arXiv 2005.05402v1 verified by sole registered revision and full byline
+W4394778349	https://aclanthology.org/P10-1142/	https://arxiv.org/html/2404.06654v3#bib.bib58	Title, sole author, ACL 48 and 2010 identify the original ACL full paper.
+W4394778349	https://doi.org/10.3115/990403.990490	https://arxiv.org/html/2404.06654v3#bib.bib40	Karttunen’s COLING 1969 full publication is registered with pp1–38. The citing bibliography gives no abstract-number distinction.
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/html/2404.14294v3#bib.bib186	reference 186 verified against the ICLR publication
 W4395065783	https://proceedings.iclr.cc/paper_files/paper/2024/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html	https://arxiv.org/pdf/2404.14294v3#page=33	reference 186 verified against the ICLR publication
 W4395065783	source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6	https://arxiv.org/html/2404.14294v3#bib.bib167	cited arXiv 2310.09499v1 verified by year and byline
@@ -1072,6 +1077,9 @@ W4403840670	https://arxiv.org/abs/2010.02502	https://link.springer.com/chapter/1
 W4403840670	https://arxiv.org/abs/2204.06125v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR19	Sole registered arXiv revision matches the original entry
 W4403840670	https://arxiv.org/abs/2207.12598v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR10	Sole registered arXiv revision matches the original entry
 W4403840670	https://arxiv.org/abs/2310.04378v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR14	Sole registered arXiv revision matches the original entry
+W4403851196	https://doi.org/10.1145/3637528.3671847	https://arxiv.org/html/2409.15355v5#bib.bib4	The printed KDD 2024 pages and DOI identify the proceedings paper. ACM PDF returned HTTP 403.
+W4403851196	https://doi.org/10.1145/3696410.3714608	https://arxiv.org/html/2409.15355v5#bib.bib9	The conference name, year and byline identify the 2025 WWW publication. The same entry prints its OpenReview submission link.
+W4403851196	https://doi.org/10.1609/aaai.v34i04.6144	https://arxiv.org/html/2409.15355v5#bib.bib38	The complete printed DOI identifies the original 2020 AAAI proceedings, pp6672–6679.
 W4403883066	https://arxiv.org/abs/2312.11819	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
 W4403883066	source-8ab961b1c9ecde8c07ad69ef234a405e5a251e9c93a1111a544993e68f9747e6	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv sole registered revision matches the printed title and byline
 W4403884021	https://arxiv.org/abs/2305.14325	https://arxiv.org/pdf/2410.02506v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
@@ -1100,6 +1108,8 @@ W4404002404	https://arxiv.org/abs/2305.03726v1	https://link.springer.com/chapter
 W4404002404	https://arxiv.org/abs/2305.17216	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18#ref-CR48	ArXiv family verified and exact cited revision unresolved
 W4404002404	https://arxiv.org/abs/2306.15195	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18#ref-CR11	ArXiv family verified and exact cited revision unresolved
 W4404002404	https://arxiv.org/abs/2311.07574	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18#ref-CR102	ArXiv family verified and exact cited revision unresolved
+W4404088579	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2410.15332v3#bib.bib23	Lin, the title, 2004 and pp74–81 identify the ACL workshop paper.
+W4404088579	https://doi.org/10.1109/ase56229.2023.00128	https://arxiv.org/html/2410.15332v3#bib.bib14	The seven cited authors, 2023 ASE and pp1808–1813 identify the IEEE article.
 W4404340748	https://arxiv.org/abs/2404.14688	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	https://arxiv.org/abs/2410.20290	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv 2408.10130v1 verified by sole registered revision and full byline
@@ -1772,6 +1782,7 @@ W4406032263	https://arxiv.org/abs/2412.06464	https://www.proceedings.com/content
 W4407123430	https://arxiv.org/abs/2204.02311	https://www.proceedings.com/content/085/085713-0966open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4407123430	https://arxiv.org/abs/2308.15022	https://www.proceedings.com/content/085/085713-0966open.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
 W4407123430	https://arxiv.org/abs/2410.04199	https://www.proceedings.com/content/085/085713-0966open.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
+W4407209161	https://doi.org/10.1109/TAC.1980.1102314	https://arxiv.org/html/2502.02723v1#bib.bib29	The cited title, authors, IEEE issue and pp164–176 identify the original 1980 research article.
 W4407212618	source-e446d980304a274c7854e2c7549206200b3828e6099947de5b9fcfcb8064ca7e	https://api.crossref.org/works/10.1109/mcas.2024.3476008	Verified companion edition from exact arXiv and registry title/byline check
 W4407569467	https://arxiv.org/abs/1910.03771	https://www.proceedings.com/content/085/085713-0705open.pdf#page=14	arXiv family verified from the original bibliography, exact revision unresolved
 W4407569467	https://arxiv.org/abs/2307.08691	https://www.proceedings.com/content/085/085713-0705open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
@@ -1796,9 +1807,12 @@ W4408844835	https://doi.org/10.1145/3600006.3613169	https://arxiv.org/pdf/2410.0
 W4408844835	source-166aab67049a999424f56a497b9d05667dbe0605c3f477f61d85c12ece14b218	https://arxiv.org/html/2410.05004v1#bib.bib12	only arXiv version compatible with the citation and edition date
 W4408844835	source-166aab67049a999424f56a497b9d05667dbe0605c3f477f61d85c12ece14b218	https://arxiv.org/pdf/2410.05004v1#page=14	only arXiv version compatible with the citation and edition date
 W4408847395	https://arxiv.org/abs/2103.03330	https://arxiv.org/pdf/2312.05516v3#page=15	arXiv family verified by printed ID and title, exact revision unresolved
+W4408848702	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2405.16444v3#bib.bib39	The bibliography names the July 2004 Text Summarization Branches Out workshop, pp74–81.
+W4408848702	https://proceedings.neurips.cc/paper_files/paper/2021/file/9185f3ec501c674c7c788464a36e7fb3-Paper.pdf	https://arxiv.org/html/2405.16444v3#bib.bib14	The author list and NeurIPS 34 pp17413–17426 identify the official 2021 conference record. The PDF adds Approximation to the title.
 W4409248360	source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b	https://api.crossref.org/works/10.1109/hpca61900.2025.00034	Verified companion edition from exact arXiv and registry title/byline check
 W4409363627	https://arxiv.org/abs/2309.16157	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928#page=8	arXiv family verified by printed ID and title, exact revision unresolved
 W4409369309	source-b12c661f59af70d7fd7b2f7c86d42217656daec4b98c46bce1e18c8703823d13	https://api.crossref.org/works/10.1609/aaai.v39i1.32007	Verified companion edition from exact arXiv and registry title/byline check
+W4409657405	https://github.com/Deriq-Qian-Dong/DecoupledRAG	https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=1	Publisher-imprinted author PDF first-page footnote links the authors’ public project repository.
 W4410823254	https://arxiv.org/abs/1611.01578	https://arxiv.org/html/2502.15816v1#bib.bib137	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
 W4410823254	https://arxiv.org/abs/1611.01578	https://arxiv.org/pdf/2502.15816v1#page=8	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
 W4410823254	https://arxiv.org/abs/1611.01578	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741#page=8	family scope; 2016 date matches v1 while printed byline omits Quoc V. Le
@@ -2060,6 +2074,7 @@ W4414876400	https://arxiv.org/abs/2503.05132	https://www.proceedings.com/content
 W4415246034	https://arxiv.org/abs/2401.08281	https://arxiv.org/pdf/2505.02922v3#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4415246034	https://arxiv.org/abs/2502.12216	https://arxiv.org/pdf/2505.02922v3#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4415246034	https://doi.org/10.1145/3643757	https://arxiv.org/html/2505.02922v3#bib.bib49	RetroInfer explicitly cites the exact 2024 FSE DOI and pages 675–698.
+W4415273654	https://doi.org/10.2307/1422689	https://arxiv.org/html/2510.12872v2#bib.bib36	The 1987 special issue 100(3/4), pp441–471, identifies the exact reprint independently of Spearman’s 1904 original.
 W4415330307	https://arxiv.org/abs/2401.12926	https://www.proceedings.com/content/085/085713-2914open.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4415330307	https://arxiv.org/abs/2410.18311	https://www.proceedings.com/content/085/085713-2914open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
 W4415330307	source-77e68c647dd448b124a5acfa45bc5cbc2e6069f4cb092a558e9a3389f4c7f555	https://arxiv.org/html/2506.02281v1#bib.bib10	cited arXiv 2501.03262v1 verified by title and sole author
@@ -2138,6 +2153,7 @@ W4416010183	https://arxiv.org/abs/2503.20783	https://www.proceedings.com/content
 W4416010183	https://arxiv.org/abs/2504.08672	https://www.proceedings.com/content/085/085713-3534open.pdf#page=18	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://arxiv.org/abs/2504.16084	https://www.proceedings.com/content/085/085713-3534open.pdf#page=20	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://doi.org/10.1038/s42256-022-00591-4	https://www.proceedings.com/content/085/085713-3534open.pdf#page=11	journal DOI verified against the printed bibliography
+W4416037017	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf	https://arxiv.org/html/2410.07590v1#bib.bib15	The bibliography cites the published NeurIPS 33 article, pp9459–9474. Both indexed records are preserved.
 W4416037109	https://arxiv.org/abs/2501.06741v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=27	Sole arXiv revision matches the printed bibliography
 W4416037109	https://arxiv.org/abs/2503.05049v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=12	Sole arXiv revision matches the printed bibliography
 W4416037109	https://arxiv.org/abs/2503.17489v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=20	Sole arXiv revision matches the printed bibliography
