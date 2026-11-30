@@ -55,6 +55,12 @@ W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	cit
 W2119144962	source-5bceb94184badd1306f64ebe531239e54581d825b09d307544436c5af5dfd62a	https://arxiv.org/pdf/1510.00149v5#page=12	arXiv v1 was the only revision available when the citing edition appeared
 W2122111042	https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	Exact author-hosted IEEE scan with neighboring papers excluded from review
 W2129069237	source-c4062cb72922890b423a913ea6385454deb2af2f6b20f316dcefcfc17ab9c69d	https://arxiv.org/abs/1503.03585v8	Official arXiv revision v8 is a family reading rendition. Exact cited revision remains unresolved.
+W2130848543	https://aclanthology.org/D08-1068.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/E06-2015.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/E09-1051.pdf	https://aclanthology.org/P10-1142.pdf#page=12	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/J00-4005.pdf	https://aclanthology.org/P10-1142.pdf#page=15	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/N01-1008.pdf	https://aclanthology.org/P10-1142.pdf#page=11	The citing bibliography identifies this 2001 proceedings paper. The eight-page publisher PDF renders legibly; native glyph extraction is damaged.
+W2130848543	https://aclanthology.org/N09-1065.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
 W2130942839	https://arxiv.org/abs/1409.1257	https://arxiv.org/pdf/1409.3215v3#page=9	arXiv family verified by printed ID and title, exact revision unresolved
 W2130942839	source-3e09f129a01794974e906634b917ad2f15713e97584145199883a2d779a2ecac	https://arxiv.org/pdf/1409.3215v1#page=9	arXiv v1 was the only revision available when the earliest citing edition appeared
 W2139111279	https://doi.org/10.1023/A:1007665907178	https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf#page=21	The MIT journal bibliography independently names the exact 1999 Springer article.
@@ -150,9 +156,12 @@ W2896348597	source-84f3ca591d3a01fe2b0a4c6c5f968b712319946cb47b6584b80ca1eb7feec
 W2896457183	https://doi.org/10.18653/v1/D15-1075	https://arxiv.org/pdf/1810.04805v2#page=10	BERT names the exact EMNLP proceedings paper and author group.
 W2896457183	https://proceedings.neurips.cc/paper_files/paper/2015/file/f442d33fa06832082290ad8544a8da27-Paper.pdf	https://arxiv.org/pdf/1810.04805v2#page=11	Seven authors and NeurIPS 2015 pp3294–3302 identify the proceedings edition.
 W2911588602	source-96262a9e7591d56308d521f32ec6a11b039391125987a16eae8cf257a92fbbdc	https://aclanthology.org/C69-6902/	Separate one-page September 1969 conference abstract in COLING preprint No. 69. The 38-page article is in preprint No. 70.
+W2948120406	https://aclanthology.org/C10-1039.pdf	https://aclanthology.org/P19-1102.pdf#page=9	The citing bibliography identifies the original edition in the ACL Anthology.
+W2948120406	https://aclanthology.org/N09-1041.pdf	https://aclanthology.org/P19-1102.pdf#page=10	The citing bibliography identifies the original edition in the ACL Anthology.
 W2948120406	https://doi.org/10.18653/v1/D15-1044	https://aclanthology.org/P19-1102.pdf#page=11	The citation gives original EMNLP 2015 and pp379–389. Original PDF title omits Abstractive, present in the ACL catalogue.
 W2948120406	https://proceedings.neurips.cc/paper_files/paper/2015/file/afdec7005cc9f14302cd0474fd0f3c96-Paper.pdf	https://aclanthology.org/P19-1102.pdf#page=10	The citation names 2015 NeurIPS volume 28, pp1693–1701.
 W2963485174	https://proceedings.mlr.press/v32/terada14.pdf	https://proceedings.neurips.cc/paper/2016/file/4e0d67e54ad6626e957d15b08ae128a6-Paper.pdf#page=9	Official NeurIPS bibliography [9] identifies Terada and von Luxburg, ICML 2014 and pages 847–855
+W2970641574	https://aclanthology.org/C04-1051.pdf	https://aclanthology.org/D19-1410.pdf#page=9	The citing bibliography identifies the original edition in the ACL Anthology.
 W2970641574	https://doi.org/10.18653/v1/D15-1075	https://aclanthology.org/D19-1410.pdf#page=9	The bibliography identifies the original EMNLP proceedings, pp632–642.
 W2980282514	https://arxiv.org/abs/1910.13461v1	https://arxiv.org/html/1910.03771v5#bib.bib26	Bibliography names the sole BART arXiv revision. The separately registered ACL article retains its own record.
 W2982157693	https://doi.org/10.1007/978-3-540-71844-4_18	https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf#page=15	Springer chapter DOI verified from the complete wrapped identifier and cited pages
@@ -196,6 +205,7 @@ W3108835732	https://arxiv.org/abs/1805.06085	https://link.springer.com/chapter/1
 W3108835732	https://arxiv.org/abs/1810.05488v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR31	Sole registered arXiv revision matches the original entry
 W3108835732	https://arxiv.org/abs/1905.11946	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR55	ArXiv family verified and exact cited revision unresolved
 W3108835732	https://arxiv.org/abs/1906.03193v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR13	Sole registered arXiv revision matches the original entry
+W3115947671	https://aclanthology.org/D10-1106.pdf	https://aclanthology.org/2020.coling-main.580.pdf#page=12	The citing bibliography identifies the original edition in the ACL Anthology.
 W3129944669	https://doi.org/10.1016/j.energy.2003.10.013	https://api.crossref.org/works/10.1002/9781118589397.ch8#e_1_2_1_8_1	Wiley rendered entry and Elsevier agree on author, title, journal 29(4), pages 513–524 and 2004.
 W3129944669	https://doi.org/10.1016/j.jpubeco.2010.06.004	https://api.crossref.org/works/10.1002/9781118589397.ch8#e_1_2_1_5_1	Wiley 2010a and Elsevier agree on four authors and pp549–562, and the verified publisher-format PDF prints the DOI.
 W3129944669	https://doi.org/10.1016/j.trb.2002.10.001	https://api.crossref.org/works/10.1002/9781118589397.ch8#e_1_2_1_11_1	Elsevier 2004 byline and pp613–633 align with Wiley. Eindhoven distinguishes this journal article from the 2000 book.
