@@ -1,0 +1,8 @@
+ref	url	evidence_sha256	outcome
+46	https://proceedings.neurips.cc/paper_files/paper/1998/file/c88d8d0a6097754525e02c2246d8d27f-Paper.pdf	678b3aab7ff3385e7d007ac457172dd9f2c431ba129f28f80d6620d5396df257	Official scan. Native OCR misreads the title. No complete extracted review.
+243	https://www.inference.org.uk/mackay/ensemblePaper.ps.gz	17dab1c098e9dfa286a5df1abf59eb99da0d50da96de15e16cab435bb40b8a94	Author’s seven-page original PostScript. No extracted review.
+368	https://research.aston.ac.uk/files/144745/IEEE_Transactions_24_(5).pdf	a0587240b4739b7eaefc7bfe19e210a9dff0d09bdb35f2ae0f5665edff35db61	Aston marked final published version. HTTP 403.
+402	https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf	0fe9ad9f679e2eee33307816daf5fb23e0096814c189bc828caea55fb6240d2f	Official seven-page PDF and visually verified opening. Unusable native encoding.
+406	https://link.springer.com/content/pdf/10.1023/A:1021840411064.pdf	c56ca4da526a3ee9ccda1b6f0a04fe24a69577b14a3dcd57274b1f1ebe11a081	Exact 17-page publisher PDF. Four extracted chunks prepared.
+407	https://research.aston.ac.uk/files/134256/misc2001-001.pdf	a22bdcfc5f60ed83a3c63bd80cd118e5ada8a2ad844cb76ec83a46e375f9a08e	Aston accepted manuscript. HTTP 403.
+407	https://link.springer.com/content/pdf/10.1007/3-540-44668-0_59.pdf	ba4c7cac592117765a4f18a66b80b2f5c314a98c9da16e9a72bf34373a4f03ba	HTTP 200 subscription HTML.
