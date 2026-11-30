@@ -53,9 +53,11 @@
 - [The role of emotion in believable agents](W1993584577.md) - Complete extracted-text review.
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
 - [Roofline: An Insightful Visual Performance Model for Multicore Architectures](W2002555321.md) - Complete extracted-text review.
+- [Calculating the Singular Values and Pseudo-Inverse of a Matrix](W2005423095.md) - Complete extracted-text review.
 - [MARS: Mobile Application Relaunching Speed-Up through Flash-Aware Page Swapping](W2005697616.md) - Complete extracted-text review.
 - [Reproducible Research in Computational Science](W2008985174.md) - Complete extracted-text review.
 - [Similarity estimation techniques from rounding algorithms](W2012833704.md) - Complete extracted-text review.
+- [Modeling annotated data](W2020842694.md) - Complete extracted-text review.
 - [CloneCloud: elastic execution between mobile device and cloud](W2023380813.md) - Complete extracted-text review.
 - [Pitfalls of agent-oriented development](W2028476706.md) - Complete extracted-text review.
 - [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
@@ -75,6 +77,7 @@
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
 - [Practical prediction and prefetch for faster access to applications on mobile phones](W2102346651.md) - Complete extracted-text review.
+- [An introduction to hidden Markov models](W2105594594.md) - Complete extracted-text review.
 - [Finding Structure in Time](W2110485445.md) - Complete extracted-text review.
 - [First draft of a report on the EDVAC](W2117489143.md) - Complete extracted-text review.
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
@@ -994,6 +997,7 @@
 - [ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction](W4226518707.md) - Complete extracted-text review.
 - [OPT: Open Pre-trained Transformer Language Models](W4229005866.md) - Complete extracted-text review.
 - [AMBIPUN: Generating Puns with Ambiguous Context](W4229018198.md) - Complete extracted-text review.
+- [Probabilistic latent semantic indexing](W4233135949.md) - Complete extracted-text review.
 - [Neurocube: A Programmable Digital Neuromorphic Architecture with High-Density 3D Memory](W4239722617.md) - Complete extracted-text review.
 - [Building Machine Translation Systems for the Next Thousand Languages](W4280494215.md) - Complete extracted-text review.
 - [Transkimmer: Transformer Learns to Layer-wise Skim](W4280546523.md) - Complete extracted-text review.
@@ -2121,6 +2125,7 @@
 - [MMC: Advancing Multimodal Chart Understanding with Large-scale Instruction Tuning](W4401042875.md) - Complete extracted-text review.
 - [XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models](W4401042900.md) - Complete extracted-text review.
 - [LM-Infinite: Zero-Shot Extreme Length Generalization for Large Language Models](W4401042914.md) - Complete extracted-text review.
+- [When Hindsight is Not 20/20: Testing Limits on Reflective Thinking in Large Language Models](W4401042980.md) - Complete extracted-text review.
 - [Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration](W4401042992.md) - Complete extracted-text review.
 - [REST: Retrieval-Based Speculative Decoding](W4401042997.md) - Complete extracted-text review.
 - [Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models](W4401042999.md) - Complete extracted-text review.
@@ -2166,6 +2171,7 @@
 - [Deciphering Digital Detectives: Understanding LLM Behaviors and Capabilities in Multi-Agent Mystery Games](W4402670355.md) - Complete extracted-text review.
 - [LLMs cannot find reasoning errors, but can correct them given the error location](W4402670356.md) - Complete extracted-text review.
 - [PyramidInfer: Pyramid KV Cache Compression for High-throughput LLM Inference](W4402670433.md) - Complete extracted-text review.
+- [You Only Look at Screens: Multimodal Chain-of-Action Agents](W4402670435.md) - Complete extracted-text review.
 - [Irish-based Large Language Model with Extreme Low-Resource Settings in Machine Translation](W4402670502.md) - Complete extracted-text review.
 - [Extending Context Window of Large Language Models via Semantic Compression](W4402670549.md) - Complete extracted-text review.
 - [Red Teaming Visual Language Models](W4402670570.md) - Selected abstract passages.
@@ -2348,6 +2354,8 @@
 - [CLongEval: A Chinese Benchmark for Evaluating Long-Context Large Language Models](W4404781775.md) - Complete extracted-text review.
 - [TRACE the Evidence: Constructing Knowledge-Grounded Reasoning Chains for Retrieval-Augmented Generation](W4404781788.md) - Complete extracted-text review.
 - [Hypothesis Generation with Large Language Models](W4404781796.md) - Complete extracted-text review.
+- [MobileVLM: A Vision-Language Model for Better Intra- and Inter-UI Understanding](W4404781885.md) - Complete extracted-text review.
+- [Translating Step-by-Step: Decomposing the Translation Process for Improved Translation Quality of Long-Form Texts](W4404781896.md) - Complete extracted-text review.
 - [Is It Really Long Context if All You Need Is Retrieval? Towards Genuinely Difficult Long Context NLP](W4404781952.md) - Complete extracted-text review.
 - [A Simple and Effective L_2 Norm-Based Strategy for KV Cache Compression](W4404782141.md) - Complete extracted-text review.
 - [Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate](W4404782209.md) - Complete extracted-text review.
@@ -4081,6 +4089,7 @@
 - [Identifying and Mitigating Privacy Risks Stemming from Language Models: A Survey](source-d756077ec677a8c914dd180f665cb41684c0e4311f29a46234bb4961e2401ea6.md) - Selected abstract passages.
 - [Fluctuation-based Adaptive Structured Pruning for Large Language Models](source-d75e71a7937d73d8f194eced17b4fe26f4003b971462a3bd883fda5fb48c9ae1.md) - Complete extracted-text review.
 - [Increasing Diversity While Maintaining Accuracy: Text Data Generation with Large Language Models and Human Interventions](source-d77500494adde9492f11a6a42d39302bf14d63fec32f08aa17d6a16e0b36ac19.md) - Complete extracted-text review.
+- [A Variational Bayesian Framework for Graphical Models](source-d778c6eaa1f09bbad772f71a0d3511064ccfe8b2f91a63055458578528ff6ac2.md) - Complete extracted-text review.
 - [Distributed Representations](source-d7c92150d3356d7a407d870c7376578ea2486f5c6f5166bb4e2e2049f9517c85.md) - Complete extracted-text review.
 - [When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset](source-d7d06c62902771c2080593d11de36500e3fac0d9bb619667793cbdf1e4f78e01.md) - Complete extracted-text review.
 - [AI Assistance for UX: A Literature Review Through Human-Centered AI](source-d8154c122b53e23cd82ccbe4d1f15e50c09c8acaab64a23069209d7bb7925d61.md) - Complete extracted-text review.
