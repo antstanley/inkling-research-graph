@@ -2,6 +2,7 @@ source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
+https://api.crossref.org/works/10.1145/321075.321086	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	publisher-deposited reference resolved to the 1958 Dunod edition catalogue record
 https://arxiv.org/html/2101.02388v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
