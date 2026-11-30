@@ -207,6 +207,7 @@
 - [mixup: Beyond Empirical Risk Minimization](W2765407302.md) - Complete extracted-text review.
 - [Unsupervised Machine Translation Using Monolingual Corpora Only](W2765961751.md) - Complete extracted-text review.
 - [Few-shot Autoregressive Density Estimation: Towards Learning to Learn Distributions](W2766669584.md) - Complete extracted-text review.
+- [Learning Internal Representations by Error Propagation](W2766736793.md) - Complete extracted-text review.
 - [PubMed 200k RCT: a Dataset for Sequential Sentence Classification in Medical Abstracts](W2766801974.md) - Complete extracted-text review.
 - [A Survey of Model Compression and Acceleration for Deep Neural Networks](W2766839578.md) - Complete extracted-text review.
 - [Searching for Activation Functions](W2767286248.md) - Complete extracted-text review.
