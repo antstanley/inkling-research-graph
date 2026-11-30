@@ -35,6 +35,12 @@ PDF_ARXIV_DOI_FRAGMENT = re.compile(
     re.I,
 )
 PDF_WRAPPED_ARXIV_DOI = re.compile(r"https://doi\.org/\s*10\.48550/arxiv\s*\.\s*(\d{4})\s*\.\s*(\d{4,5})(v\d+)?(?!\d)", re.I)
+PDF_ACL_DOI_FRAGMENT = re.compile(r"https://doi\.org/10\.18653/v1/[0-9]{4}(?:\.[a-z][a-z0-9]*(?:-[a-z0-9]*)*)?", re.I)
+PDF_WRAPPED_ACL_DOI = re.compile(
+    r"(?P<prefix>https://doi\.org/\s*10\.18653/v1/[0-9]{4})\s*\.\s*"
+    r"(?P<series>[a-z][a-z0-9]*(?:-\s*[a-z0-9]+)+)\.(?P<article>[0-9]+)(?![a-z0-9_-])",
+    re.I,
+)
 PDF_HEADING = re.compile(r"^(?:\d+(?:\.\d+)*\s+)?(?:references|bibliography)\s*$", re.I | re.M)
 PDF_APPENDIX = re.compile(r"^(?:appendix\b|acknowledgments?\b|[A-Z] (?:additional|ablations?|example|implementation|experiments?|supplementary)\b)", re.I)
 PDF_NUMBER = re.compile(r"(?<!\S)\[(\d{1,4})\]\s+(?=[A-Z])")
@@ -214,7 +220,12 @@ def extract_pdf(source, layout=False, resource="", page_range=None):
             entry = " ".join(entry_source[item.end():end].split())
             standalone_link = dotted and PDF_LINK.fullmatch(entry)
             if len(entry) > 30 or standalone_link:
-                target = entry.translate(PDF_LINK_LIGATURES).rstrip(".:") if standalone_link else identifier(entry)
+                if standalone_link:
+                    target = entry.translate(PDF_LINK_LIGATURES).rstrip(".:")
+                    if PDF_ACL_DOI_FRAGMENT.fullmatch(target):
+                        target = ""
+                else:
+                    target = identifier(entry)
                 if target:
                     assigned.add(target)
                 label = f"{item[1]}." if dotted else f"[{item[1]}]"
@@ -244,6 +255,13 @@ def extract_pdf(source, layout=False, resource="", page_range=None):
 
 def pdf_reference_target(match):
     target = re.sub(r"\s+", "", match[0]).rstrip(".:]’)")
+    if PDF_ACL_DOI_FRAGMENT.fullmatch(target):
+        wrapped = PDF_WRAPPED_ACL_DOI.match(match.string, match.start())
+        if wrapped is None:
+            return ""
+        prefix = "".join(wrapped["prefix"].split())
+        series = "".join(wrapped["series"].split())
+        return f"{prefix}.{series}.{wrapped['article']}"
     if not PDF_ARXIV_DOI_FRAGMENT.fullmatch(target):
         return target
     wrapped = PDF_WRAPPED_ARXIV_DOI.match(match.string, match.start())
