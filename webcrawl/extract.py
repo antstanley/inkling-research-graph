@@ -381,6 +381,12 @@ def unavailable_html_reason(title, text):
         )
         or (title == "security verification" and "captcha-pad" in body and "human check" in body)
         or (
+            title == "verification required — brudirect"
+            and all(phrase in body for phrase in (
+                "human verification", "i am not a robot", "keep automated traffic away from the site",
+            ))
+        )
+        or (
             title == "request rejected"
             and (
                 "the requested url was rejected" in body
@@ -389,13 +395,21 @@ def unavailable_html_reason(title, text):
         )
     ):
         return "Publisher access interstitial"
-    if re.fullmatch(r"(?:404 )?page not found(?:\s+[-–—]\s+.+)?", title):
+    missing_title = re.fullmatch(r"(?:404 )?page not found(?:\s+[-–—]\s+.+)?", title)
+    if missing_title or title.startswith("404"):
         message_text = unescape(text).casefold().replace("’", "'")
-        if any(message in message_text for message in (
+        if missing_title and any(message in message_text for message in (
             "the page you requested was not found",
             "the page you are looking for does not exist",
             "that page can't be found",
             "that page is no longer available",
+        )):
+            return "Publisher page not found"
+        if any(title.startswith(prefix) and message in message_text for prefix, message in (
+            ("404 error - aopa", "the page you are looking for doesn't appear to exist"),
+            ("404 kukkuneq - naalakkersuisut.gl", "qupperneq nassaassaanngilaq"),
+            ("404 - comune di la maddalena", "la pagina che stai cercando non è disponibile"),
+            ("404 de pagina is niet gevonden", "is niet gevonden op de webserver"),
         )):
             return "Publisher page not found"
     return None
