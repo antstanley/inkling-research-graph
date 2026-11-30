@@ -48,7 +48,7 @@
           "https://dns.google/resolve?name=" + label + "&type=" + type,
         ])));
         if (responses.some((response) => response.exit_code !== 0)) {
-          return { error: "Public DNS lookup failed" };
+          return { error: "Public DNS lookup failed", deferred_until: Date.now() / 1000 + 120 };
         }
         const pin = await execute([
           "python3", "webcrawl/public_fetch.py", url, "--answers",
@@ -87,7 +87,7 @@
       if (!resolved.pin) {
         return {
           exitcode: 6, blocked: resolved.blocked, errormsg: resolved.error, redirects,
-          url_effective: destination.url,
+          url_effective: destination.url, deferred_until: resolved.deferred_until,
         };
       }
       const writeOut = "%{http_code}\\n%{exitcode}\\n%{content_type}\\n%{redirect_url}\\n%{errormsg}\\n%header{retry-after}\\n";
