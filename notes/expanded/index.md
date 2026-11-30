@@ -3065,6 +3065,7 @@
 - [Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation](source-0fad6af3f26827a6f8c4a7970b37fd17b2fbff0cc62e406f89ea18b40253a6e4.md) - Complete extracted-text review.
 - [Octopus v2: On-device language model for super agent](source-0fafe80c29dafb46ed957174874d0f35436130681e18d78b27da1092fc69600d.md) - Complete extracted-text review.
 - [Energy-Aware FPGA Implementation of Spiking Neural Network with LIF Neurons](source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3.md) - Complete extracted-text review.
+- [Hierarchical Shrinkage: improving the accuracy and interpretability of tree-based methods](source-0ffae303c990495b39e103e5fd881101f4474410b54e39182595405e9ed02680.md) - Complete extracted-text review.
 - [A Learning Based Transportation Oriented Simulation System](source-101df6573b67b37972b29a93e3ce650da6588c6751abce4b81302c7230a2cf0e.md) - Complete extracted-text review.
 - [Greener yet Powerful: Taming Large Code Generation Models with Quantization](source-105efd944fff4a67a405edbf9e9de7274a2776854667e1ec936225eb5810405b.md) - Complete extracted-text review.
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](source-108650298313d5eaa5f6628b9ab177b58879356d2d57c097c3eb764802e3ec4b.md) - Complete extracted-text review.
@@ -3304,6 +3305,7 @@
 - [JAKET: Joint Pre-training of Knowledge Graph and Language Understanding](source-3a430a3e9869cd0b56e1149102c0b10d4a0f4ca1cf9bc284c81f2c66b9bb5f30.md) - Complete extracted-text review.
 - [Large Graph Convolutional Network Training with GPU-Oriented Data Communication Architecture](source-3a46c1b2d1410bb109052dc0bf6e90b2c9f899aaa6e591b0a76fd50d4aa1db2b.md) - Complete extracted-text review.
 - [Transformer Feed-Forward Layers Are Key-Value Memories](source-3ad7aa2bc993a1da06a47086fd1f2b858f80542696fd19bffe75fec5855773d3.md) - Complete extracted-text review.
+- [Rethinking Explainability as a Dialogue: A Practitioner's Perspective](source-3afe00930529f68511e7f81f56c9eec8c6a33c59c368c50f2d141f488d27f2d7.md) - Complete extracted-text review.
 - [Negated and Misprimed Probes for Pretrained Language Models: Birds Can Talk, But Cannot Fly](source-3b6264d93b598a9b823c4be5053f7b32e84ae8ad4acf0e03ec255fcdf83a118f.md) - Complete extracted-text review.
 - [Dynamic Planning for LLM-based Graphical User Interface Automation](source-3be63995909fbb0f18965d4271f2996f3b379b44ea9a828a4193a39ac12db3b8.md) - Complete extracted-text review.
 - [Agent-OM: Leveraging Large Language Models for Ontology Matching](source-3c2a44c378ca08a1bc33bf91a9f304a4230f445c6417390ef8c054bdb0d0ab5b.md) - Complete extracted-text review.
@@ -3441,6 +3443,7 @@
 - [Audio-Reasoner: Improving Reasoning Capability in Large Audio Language Models](source-5454fae93210750275c719e18264bb54aaca49a1e59b8fd246b85cee0571490e.md) - Complete extracted-text review.
 - [OpenCodeInterpreter: Integrating Code Generation with Execution and Refinement](source-545af614ddf10dc99092950decf7b8e5c5c352a441a407bb169ef877b58b3873.md) - Complete extracted-text review.
 - [Speeding Up Neural Networks for Large Scale Classification using WTA Hashing](source-546ab2174876ca041faf0ee8e18fe87e361f6dd67b0200a635749f3f1eb763e2.md) - Complete extracted-text review.
+- [Exploring Linear Feature Disentanglement For Neural Networks](source-54bce39c035725bd15f3f519b0c0585cf31a455e02959dd68760b2c6bf775c2c.md) - Complete extracted-text review.
 - [VATT: Transformers for Multimodal Self-Supervised Learning from Raw Video, Audio and Text](source-54dffd5470bd23ce9a155b48890763fcb1c2f52456ddf2aecad69276a8b99e1a.md) - Complete extracted-text review.
 - [Meta-KD: A Meta Knowledge Distillation Framework for Language Model Compression across Domains](source-5532e1743f83e4e0e24cc2d43c61b88577fb9f044c8570e9b885f7ae12fb6642.md) - Complete extracted-text review.
 - [TaCL: Improving BERT Pre-training with Token-aware Contrastive Learning](source-5598f92998b11636924c19f4f8d3ae1cb1e074a5f3434b1a239b80bcb8284164.md) - Complete extracted-text review.
@@ -3715,6 +3718,7 @@
 - [Improving Large Language Model (LLM) fidelity through context-aware grounding: A systematic approach to reliability and veracity](source-85b883833b75c4590659429d816886ea90a943f348b40a38572d875c3a59396e.md) - Complete extracted-text review.
 - [The Chess Transformer: Mastering Play using Generative Language Models](source-85c2cfebf3ab393219e9f81fde45382ea7b558bc6932f3537a79a04b45011aec.md) - Complete extracted-text review.
 - [How Can Self-Attention Networks Recognize Dyck-n Languages?](source-85d6fc7d12967a891ac5fd0bbb9998e893fb75e43932da6272cf9b137d7b9003.md) - Complete extracted-text review.
+- [Deconfounded Representation Similarity for Comparison of Neural Networks](source-85e46c47e6a4da8ff709421bcea6969d02510e2a1afa45007320474fed5f320e.md) - Complete extracted-text review.
 - [DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation](source-8603548c444ae9d3f0ea3ac730b593f139c0b7f79b70381ada224368a3825a98.md) - Complete extracted-text review.
 - [Intelligent Virtual Assistants with LLM-based Process Automation](source-864d029870f7f8ba6de9fa7f6b27446d81cb1a01a158a08bed2e5ab90264bf92.md) - Complete extracted-text review.
 - [EasyEdit: An Easy-to-use Knowledge Editing Framework for Large Language Models](source-8670d2fde8616e2d170632bfef0f9c4e99521d435f895401bb482155082bd8b0.md) - Complete extracted-text review.
