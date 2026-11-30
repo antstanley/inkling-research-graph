@@ -3947,6 +3947,7 @@
 - [Samba-ASR: State-Of-The-Art Speech Recognition Leveraging Structured State-Space Models](source-d1213d7ad1210893212b8409e3c1324c735aa3371d9741bbe5a58165aacef70e.md) - Complete extracted-text review.
 - [Pruning Redundant Mappings in Transformer Models via Spectral-Normalized Identity Prior](source-d180d92cc269125fd1ee9a9ef884b03746362297a495c77eb3a770891b202429.md) - Complete extracted-text review.
 - [Making sense of sensory input](source-d1b37c9a46a08f8b63121a39392ba851e7afce939179ff62294ff138473ed534.md) - Complete extracted-text review.
+- [Gaussian Processes for Machine Learning](source-d1e5583ff0ba8024b5027ae95345d6febde31efb881e4a64319051e522d16ab2.md) - Complete extracted-text review.
 - [Attention-driven GUI Grounding: Leveraging Pretrained Multimodal Large Language Models without Fine-Tuning](source-d20c46162221004146ef4339355c8803c816c93b00185dbce8fc3a3d8d70a218.md) - Complete extracted-text review.
 - [TopicBERT for Energy Efficient Document Classification](source-d234e26ba675b11f5bb0df1bcea2bd508311b72f65325ffab53ec212f7f64dd9.md) - Complete extracted-text review.
 - [Parameter-Efficient Mixture-of-Experts Architecture for Pre-trained Language Models](source-d271ae157e6f447dbfc9b46be8d98725c443a0dda344f6681ffd691e6bd64fac.md) - Complete extracted-text review.
