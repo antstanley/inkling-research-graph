@@ -71,6 +71,7 @@
 - [Maps of Bounded Rationality: Psychology for Behavioral Economics](W2043787485.md) - Complete extracted-text review.
 - [Learning the hidden structure of speech](W2046432185.md) - Complete extracted-text review.
 - [Multi-lingual coreference resolution with syntactic features](W2046731689.md) - Complete extracted-text review.
+- [Competitive self-trained pronoun interpretation](W2068938212.md) - Complete extracted-text review.
 - [The Foreground–Background queue: A survey](W2073219414.md) - Complete extracted-text review.
 - [The Proof and Measurement of Association between Two Things](W2078483536.md) - Complete extracted-text review.
 - [Accelerated high-performance computing through efficient multi-process GPU resource sharing](W2082453115.md) - Complete extracted-text review.
@@ -139,8 +140,10 @@
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
 - [Adapting boosting for information retrieval measures](W2162059449.md) - Complete extracted-text review.
 - [Seeing stars: exploiting class relationships for sentiment categorization with respect to rating scales](W2163455955.md) - Complete extracted-text review.
+- [A Machine Learning Approach to Coreference Resolution of Noun Phrases](W2164455818.md) - Complete extracted-text review.
 - [High Throughput CABAC Entropy Coding in HEVC](W2167359416.md) - Complete extracted-text review.
 - [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
+- [Improving pronoun resolution using statistics-based semantic compatibility information](W2170167815.md) - Complete extracted-text review.
 - [Semi-supervised Sequence Learning](W2170973209.md) - Complete extracted-text review.
 - [Multi-task Sequence to Sequence Learning](W2172589779.md) - Complete extracted-text review.
 - [Neural GPUs Learn Algorithms](W2173051530.md) - Complete extracted-text review.
