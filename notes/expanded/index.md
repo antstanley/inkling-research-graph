@@ -75,6 +75,7 @@
 - [On the resemblance and containment of documents](W2132069633.md) - Complete extracted-text review.
 - [Fast app launching for mobile devices using predictive user context](W2133253683.md) - Complete extracted-text review.
 - [Neural Machine Translation by Jointly Learning to Align and Translate](W2133564696.md) - Complete extracted-text review.
+- [Variational Bayesian Learning of ICA with Missing Data](W2139111279.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
@@ -82,6 +83,7 @@
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
 - [Runtime compilation techniques for data partitioning and communication schedule reuse](W2155266510.md) - Complete extracted-text review.
 - [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
+- [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
 - [An Input Output HMM Architecture](W2161523118.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
