@@ -1,0 +1,87 @@
+{
+  "citing_sha256": "c3ca7468fd48466607050c303c16253c9808cc3e315ce4c068a19010c1097278",
+  "abstract_url": "https://users.ime.usp.br/~pablo/abstracts/fgn.html",
+  "abstract_sha256": "d1b55dc01d504b464e79c6deec11544590544bcaab23dcd00975d9530f25b01f",
+  "exact_1997_scope": "Full manuscript unresolved. Author abstract modified 1998-09-04. Linked PostScript is unavailable at current redirect destination.",
+  "original_literal_home": "http://www.ime.usp.br/~pablo",
+  "printed_author_postscript": "http://www.ime.usp.br/~gubi/MAP/dirty.ps",
+  "current_postscript": "https://users.ime.usp.br/~gubi/MAP/dirty.ps",
+  "current_postscript_http_status": 404,
+  "first_cited_scope_depth": 6,
+  "arxiv_family_doi": "10.48550/arxiv.math/0003098",
+  "author_bibliography": "https://mate.dm.uba.ar/~pferrari/publications.html",
+  "arxiv_datacite_sha256": "fe70e31d663ad6fda8b8b9747fde65c6678177aab9b3181cc4641ceded2ea79f",
+  "journal_doi": "10.1023/a:1013762722096",
+  "journal_deposit_sha256": "03a1af08b0f4f12529cddf66964f830de154847fffd602d00b6ff163e9f6bc79",
+  "journal_native_sha256": "10987e02daf273b1a0f1e813e7f77a6b13c8c75c46b4c72f75ed7d24658ce958",
+  "journal_attempt": "https://link.springer.com/content/pdf/10.1023/A:1013762722096.pdf",
+  "journal_attempt_http_status": 502,
+  "exact_locators": [
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://users.ime.usp.br/~pablo/abstracts/fgn.html",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98",
+      "Veksler [17] gives the three authors, title, 1997 and the original USP author homepage. The same-author abstract was last modified in 1998. The exact 1997 manuscript remains unresolved.",
+      5,
+      "source-9e9447c2601fdc6241591fc1fa84105bbbf52249977bf6b16e6e7be72c4316e4"
+    ],
+    [
+      "source-9e9447c2601fdc6241591fc1fa84105bbbf52249977bf6b16e6e7be72c4316e4",
+      "https://arxiv.org/abs/math/0003098",
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "Modern author bibliography entry 57 and arXiv registration support later preprint forms from 2000 and 2001. The 1997 citation remains separate.",
+      6,
+      "source-3473795956a8dc27708a58ba229779a61cc51aa77ee07f78fae5cd1d4d2e57ff"
+    ],
+    [
+      "source-9e9447c2601fdc6241591fc1fa84105bbbf52249977bf6b16e6e7be72c4316e4",
+      "https://doi.org/10.1023/a:1013762722096",
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "Modern author bibliography entry 57 gives the separate September 2001 journal publication, volume 3 issue 3, pages 255–270.",
+      6,
+      "W1586299953"
+    ],
+    [
+      "source-3473795956a8dc27708a58ba229779a61cc51aa77ee07f78fae5cd1d4d2e57ff",
+      "source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9",
+      "https://arxiv.org/abs/math/0003098v1",
+      "Official later arXiv revision with separately verified download bytes and physical pages.",
+      7,
+      "source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9"
+    ],
+    [
+      "source-3473795956a8dc27708a58ba229779a61cc51aa77ee07f78fae5cd1d4d2e57ff",
+      "source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585",
+      "https://arxiv.org/abs/math/0003098v2",
+      "Official later arXiv revision with separately verified download bytes and physical pages.",
+      7,
+      "source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585"
+    ]
+  ],
+  "arxiv_plans": [
+    {
+      "work_id": "source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9",
+      "source_sha256": "eb9988988780238a08b654298d955f92fc828241dd512737ea4eef5832eca0f0",
+      "state": "in_progress",
+      "total_chunks": 4,
+      "total_characters": 30946,
+      "reviewed_chunks": 0,
+      "resource": "https://arxiv.org/pdf/math/0003098v1",
+      "physical_pages": 18,
+      "arxiv_submission_year": 2000,
+      "depth": 7
+    },
+    {
+      "work_id": "source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585",
+      "source_sha256": "29b49c15bb4532c505cb2dadedcefe38196568435ad39e5260eb1421a778cf06",
+      "state": "in_progress",
+      "total_chunks": 4,
+      "total_characters": 32834,
+      "reviewed_chunks": 0,
+      "resource": "https://arxiv.org/pdf/math/0003098v2",
+      "physical_pages": 23,
+      "arxiv_submission_year": 2001,
+      "depth": 7
+    }
+  ]
+}

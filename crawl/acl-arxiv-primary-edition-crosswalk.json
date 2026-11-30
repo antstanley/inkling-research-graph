@@ -1,0 +1,231 @@
+{
+  "reconciliations": [
+    {
+      "family": "2004.07159",
+      "doi_key": "doi:10.48550/arXiv.2004.07159",
+      "document": "https://arxiv.org/abs/2004.07159",
+      "citing_work": "W3027879771",
+      "citing_locator": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=10",
+      "citing_sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b",
+      "printed_reference": "[4]",
+      "scope": "The printed five named authors uniquely identify official v1. v2 adds three authors.",
+      "target": "source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa",
+      "single_matching_revision": true,
+      "scope_of_bare_family": "The family remains independent of all exact pinned editions.",
+      "separate_publisher_work": "W3106339673",
+      "separate_publisher_doi": "https://doi.org/10.18653/v1/2020.emnlp-main.700",
+      "publisher_authority": "https://aclanthology.org/2020.emnlp-main.700/",
+      "registry": "https://api.datacite.org/dois/10.48550/arXiv.2004.07159",
+      "registry_sha256": "ff9e32dcd54d97556fb006b30463d13838ec225adec5148717b07e82c7454074",
+      "native_request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2004.07159?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "58e73a8325c07dc144c02f6070ee812f5f8d2e30cb24b3e635ee7ac5eea0b6c5",
+      "editions": [
+        {
+          "pin": "2004.07159v1",
+          "resource": "https://arxiv.org/pdf/2004.07159v1",
+          "source": "source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa",
+          "depth": 3,
+          "sha256": "56e1d409d01070353d15ad31153e028998687c3189655225d33977a2eb47aa88"
+        }
+      ]
+    },
+    {
+      "family": "2004.07202",
+      "doi_key": "doi:10.48550/arXiv.2004.07202",
+      "document": "https://arxiv.org/abs/2004.07202",
+      "citing_work": "W3027879771",
+      "citing_locator": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=11",
+      "citing_sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b",
+      "printed_reference": "[14]",
+      "scope": "Both 2020 revisions match the printed title and byline. Exact cited revision unresolved.",
+      "target": "doi:10.48550/arXiv.2004.07202",
+      "single_matching_revision": false,
+      "scope_of_bare_family": "The family remains independent of all exact pinned editions.",
+      "separate_publisher_work": "W3016309009",
+      "separate_publisher_doi": "https://doi.org/10.18653/v1/2020.emnlp-main.400",
+      "publisher_authority": "https://aclanthology.org/2020.emnlp-main.400/",
+      "registry": "https://api.datacite.org/dois/10.48550/arXiv.2004.07202",
+      "registry_sha256": "9d3686b98b5f7c05d9c7913b4e7392d9bfb2cf927c38c06f6a2e9e6613dba025",
+      "native_request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2004.07202?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "c4608177e06ffa21b4575ea0e4578fdafc6ed739d5b835d5e43fe9ee10ab13fe",
+      "editions": [
+        {
+          "pin": "2004.07202v1",
+          "resource": "https://arxiv.org/pdf/2004.07202v1",
+          "source": "source-7715a523e13d644e011c4ca7f744076c3b4b8f955332c56af23daa3a20eece05",
+          "depth": 3,
+          "sha256": "e454d6563434e31285ff1b0461b24c747e8d70f53f323e7eabcb1e47fb9cbfb8"
+        },
+        {
+          "pin": "2004.07202v2",
+          "resource": "https://arxiv.org/pdf/2004.07202v2",
+          "source": "source-445004feb003b28cfc83f41569068a82861313694603993c940d383717b4bfbc",
+          "depth": 3,
+          "sha256": "7bb93f21c19caae3f0b643a068a55969223fb05eca4cd7ec2c2d7e64d77b1b08"
+        }
+      ]
+    },
+    {
+      "family": "1911.03587",
+      "doi_key": "doi:10.48550/arXiv.1911.03587",
+      "document": "https://arxiv.org/abs/1911.03587",
+      "citing_work": "W3027879771",
+      "citing_locator": "https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13",
+      "citing_sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b",
+      "printed_reference": "[39]",
+      "scope": "The entry prints the 2019 arXiv registration and the eight names. The unversioned identifier does not establish its exact revision.",
+      "target": "doi:10.48550/arXiv.1911.03587",
+      "single_matching_revision": false,
+      "scope_of_bare_family": "The family remains independent of all exact pinned editions.",
+      "separate_publisher_work": "W2983088655",
+      "separate_publisher_doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.22",
+      "publisher_authority": "https://aclanthology.org/2020.findings-emnlp.22/",
+      "registry": "https://api.datacite.org/dois/10.48550/arXiv.1911.03587",
+      "registry_sha256": "f1c88bbee39a28b24d3b9cf40002fb09553ef4cacea98c4c0a30c41b6f60d38f",
+      "native_request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.1911.03587?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "2b8e0b81ddc3e1930025a30e892d6dee1e58cf01ff0a3a6341c08f095c98227f",
+      "editions": [
+        {
+          "pin": "1911.03587v1",
+          "resource": "https://arxiv.org/pdf/1911.03587v1",
+          "source": "source-04bec9deda2a04d050206f4101d06cb1b5ec95eb8a9589f6647b8b0bcfa42e51",
+          "depth": 3,
+          "sha256": "b2ae217b4cb91c86c3e33bd76c19b71810193f45c39fdf9a290d3bb123bce99a"
+        },
+        {
+          "pin": "1911.03587v2",
+          "resource": "https://arxiv.org/pdf/1911.03587v2",
+          "source": "source-3313df3fefe15444ba94c77bd53ce3872c1e626e88889a5132d871fd110a2a68",
+          "depth": 3,
+          "sha256": "a6eba701112a9d42d30cc5d526d307d9620715091b57ed99f6f70e938b582e1f"
+        }
+      ]
+    },
+    {
+      "family": "2004.07347",
+      "doi_key": "doi:10.48550/arXiv.2004.07347",
+      "document": "https://arxiv.org/abs/2004.07347",
+      "citing_work": "W3115947671",
+      "citing_locator": "https://aclanthology.org/2020.coling-main.580.pdf#page=11",
+      "citing_sha256": "e5e15d11dbf116a2d58437e7435ae4ce118dfc5373e3568e1c7d1cbdf0a0387d",
+      "printed_reference": "",
+      "scope": "The 2020 citation prints Wei Wang in the position where both contemporary PDFs give William Wang. It explicitly gives the arXiv family. v3 was submitted in 2021.",
+      "target": "doi:10.48550/arXiv.2004.07347",
+      "single_matching_revision": false,
+      "scope_of_bare_family": "The family remains independent of all exact pinned editions.",
+      "separate_publisher_work": "W3101082165",
+      "separate_publisher_doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.91",
+      "publisher_authority": "https://aclanthology.org/2020.findings-emnlp.91/",
+      "registry": "https://api.datacite.org/dois/10.48550/arXiv.2004.07347",
+      "registry_sha256": "d1e3a3f5fd66d615c2e171bdd6d6632f6f3d8a5b2587b0b960969062635f5f0c",
+      "native_request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2004.07347?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "8efa282c5a50330d006a24fde44be10a1ceabdd575f5d2d8fe27078bed24419f",
+      "editions": [
+        {
+          "pin": "2004.07347v1",
+          "resource": "https://arxiv.org/pdf/2004.07347v1",
+          "source": "source-ee8b02749a847497ff908fc1eb2f1ba6401ee9e4db48337e0ff13fd9caedb4aa",
+          "depth": 3,
+          "sha256": "8b0d384597a16f28c3035c333f2ff20122b7c7e7d3014df18caebd6544e0c3eb"
+        },
+        {
+          "pin": "2004.07347v2",
+          "resource": "https://arxiv.org/pdf/2004.07347v2",
+          "source": "source-4fc8db70fe24716bec82f4d75160b5c9b4ea64980dce114d721368ff20da4572",
+          "depth": 3,
+          "sha256": "1cabd8698bdc09c50ffd9de5ee63aed00ffb3660690e5ba5adc8f94169e7447d"
+        }
+      ]
+    },
+    {
+      "family": "2205.12035",
+      "doi_key": "doi:10.48550/arXiv.2205.12035",
+      "document": "https://arxiv.org/abs/2205.12035",
+      "citing_work": "W4409657405",
+      "citing_locator": "https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=9",
+      "citing_sha256": "b31cf51a5b77fb6a2e355dc04e44b31ffda3f1ab096cd23ca6593f6e7851804b",
+      "printed_reference": "[38]",
+      "scope": "The printed title and four authors identify v2. v1 uses a different title and byline.",
+      "target": "source-82b0355bb9e3a81e42ad0f2df3ba5f6a4641fda11079f8036dc2a8246823e661",
+      "single_matching_revision": true,
+      "scope_of_bare_family": "The family remains independent of all exact pinned editions.",
+      "separate_publisher_work": "W4385572770",
+      "separate_publisher_doi": "https://doi.org/10.18653/v1/2022.emnlp-main.35",
+      "publisher_authority": "https://aclanthology.org/2022.emnlp-main.35/",
+      "registry": "https://api.datacite.org/dois/10.48550/arXiv.2205.12035",
+      "registry_sha256": "047010e3f512d6162b6a7baca06fbe1504dbe7aa2054457a8acd4f2a2b05f9d2",
+      "native_request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2205.12035?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "c04ea233b92dd4b9a46e97593adc211815ef732e8d05b5fd6ba4f8ac66d1bafb",
+      "editions": [
+        {
+          "pin": "2205.12035v2",
+          "resource": "https://arxiv.org/pdf/2205.12035v2",
+          "source": "source-82b0355bb9e3a81e42ad0f2df3ba5f6a4641fda11079f8036dc2a8246823e661",
+          "depth": 3,
+          "sha256": "6cb4255df94576302ccb8f5c65ba0c23e1d6e717d368b20c056561a9de3e682b"
+        },
+        {
+          "pin": "2205.12035v1",
+          "resource": "https://arxiv.org/pdf/2205.12035v1",
+          "source": "source-d122d854f2f38a690fcc09e31486a19e23b5f68f3b04e5b5f085df34ee668abf",
+          "depth": 4,
+          "sha256": "9a785e48cc071915a80c3c14282e57bc39a42df5ed7692d8030f644955563b9f"
+        }
+      ]
+    }
+  ],
+  "excluded_secondary_index_evidence": [
+    [
+      "W3027879771",
+      "W3106339673",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW3004659153%7CW3006188107%7CW3006439205%7CW3007303655%7CW3007332492%7CW3007855629%7CW3008088841%7CW3009741087%7CW3010597097%7CW3010830594%7CW3011574394%7CW3012479151%7CW3012514909%7CW3012562343%7CW3012835873%7CW3012871709%7CW3013939761%7CW3015468748%7CW3015883388%7CW3016970897%7CW3017003177%7CW3017604292%7CW3017961061%7CW3020212829%7CW3020429927%7CW3020430839%7CW3020908159%7CW3021016503%7CW3021164770%7CW3021338988%7CW3021644002%7CW3021975806%7CW3022810465%7CW3023690688%7CW3024171804%7CW3027879771%7CW3028285817%7CW3029927342%7CW3030163527%7CW3030520226%7CW3032816972%7CW3032875465%7CW3033187248%7CW3033188311%7CW3033527233%7CW3033529678%7CW3033638351%7CW3033737024%7CW3034065136%7CW3034185248%7CW3034445277%7CW3034453888%7CW3034457116%7CW3034457371%7CW3034492151%7CW3034560159%7CW3034561418%7CW3034569646%7CW3034573343%7CW3034600949%7CW3034623328%7CW3034643750%7CW3034742519%7CW3034825540%7CW3034944009%7CW3035370595%7CW3035435378%7CW3035531117%7CW3035576622%7CW3035631598%7CW3036061420%7CW3036167779%7CW3036601975%7CW3037207827%7CW3037871539%7CW3037932933%7CW3038098022%7CW3038103902%7CW3038322369%7CW3038628659%7CW3038680626%7CW3038827379%7CW3038981236%7CW3039017601%7CW3039256091%7CW3039502308%7CW3039695075%7CW3040955294%7CW3041148953%7CW3042313988%7CW3042760775%7CW3042956498%7CW3045733172%7CW3047185145%7CW3047848469%7CW3054645415%7CW3064840847%7CW3066373881%7CW3072623287%7CW3080253043&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=10. The separately registered ACL original remains independently reachable."
+    ],
+    [
+      "W3027879771",
+      "W3016309009",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW3004659153%7CW3006188107%7CW3006439205%7CW3007303655%7CW3007332492%7CW3007855629%7CW3008088841%7CW3009741087%7CW3010597097%7CW3010830594%7CW3011574394%7CW3012479151%7CW3012514909%7CW3012562343%7CW3012835873%7CW3012871709%7CW3013939761%7CW3015468748%7CW3015883388%7CW3016970897%7CW3017003177%7CW3017604292%7CW3017961061%7CW3020212829%7CW3020429927%7CW3020430839%7CW3020908159%7CW3021016503%7CW3021164770%7CW3021338988%7CW3021644002%7CW3021975806%7CW3022810465%7CW3023690688%7CW3024171804%7CW3027879771%7CW3028285817%7CW3029927342%7CW3030163527%7CW3030520226%7CW3032816972%7CW3032875465%7CW3033187248%7CW3033188311%7CW3033527233%7CW3033529678%7CW3033638351%7CW3033737024%7CW3034065136%7CW3034185248%7CW3034445277%7CW3034453888%7CW3034457116%7CW3034457371%7CW3034492151%7CW3034560159%7CW3034561418%7CW3034569646%7CW3034573343%7CW3034600949%7CW3034623328%7CW3034643750%7CW3034742519%7CW3034825540%7CW3034944009%7CW3035370595%7CW3035435378%7CW3035531117%7CW3035576622%7CW3035631598%7CW3036061420%7CW3036167779%7CW3036601975%7CW3037207827%7CW3037871539%7CW3037932933%7CW3038098022%7CW3038103902%7CW3038322369%7CW3038628659%7CW3038680626%7CW3038827379%7CW3038981236%7CW3039017601%7CW3039256091%7CW3039502308%7CW3039695075%7CW3040955294%7CW3041148953%7CW3042313988%7CW3042760775%7CW3042956498%7CW3045733172%7CW3047185145%7CW3047848469%7CW3054645415%7CW3064840847%7CW3066373881%7CW3072623287%7CW3080253043&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=11. The separately registered ACL original remains independently reachable."
+    ],
+    [
+      "W3027879771",
+      "W2983088655",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW3004659153%7CW3006188107%7CW3006439205%7CW3007303655%7CW3007332492%7CW3007855629%7CW3008088841%7CW3009741087%7CW3010597097%7CW3010830594%7CW3011574394%7CW3012479151%7CW3012514909%7CW3012562343%7CW3012835873%7CW3012871709%7CW3013939761%7CW3015468748%7CW3015883388%7CW3016970897%7CW3017003177%7CW3017604292%7CW3017961061%7CW3020212829%7CW3020429927%7CW3020430839%7CW3020908159%7CW3021016503%7CW3021164770%7CW3021338988%7CW3021644002%7CW3021975806%7CW3022810465%7CW3023690688%7CW3024171804%7CW3027879771%7CW3028285817%7CW3029927342%7CW3030163527%7CW3030520226%7CW3032816972%7CW3032875465%7CW3033187248%7CW3033188311%7CW3033527233%7CW3033529678%7CW3033638351%7CW3033737024%7CW3034065136%7CW3034185248%7CW3034445277%7CW3034453888%7CW3034457116%7CW3034457371%7CW3034492151%7CW3034560159%7CW3034561418%7CW3034569646%7CW3034573343%7CW3034600949%7CW3034623328%7CW3034643750%7CW3034742519%7CW3034825540%7CW3034944009%7CW3035370595%7CW3035435378%7CW3035531117%7CW3035576622%7CW3035631598%7CW3036061420%7CW3036167779%7CW3036601975%7CW3037207827%7CW3037871539%7CW3037932933%7CW3038098022%7CW3038103902%7CW3038322369%7CW3038628659%7CW3038680626%7CW3038827379%7CW3038981236%7CW3039017601%7CW3039256091%7CW3039502308%7CW3039695075%7CW3040955294%7CW3041148953%7CW3042313988%7CW3042760775%7CW3042956498%7CW3045733172%7CW3047185145%7CW3047848469%7CW3054645415%7CW3064840847%7CW3066373881%7CW3072623287%7CW3080253043&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13. The separately registered ACL original remains independently reachable."
+    ],
+    [
+      "W3115947671",
+      "W3101082165",
+      "https://api.openalex.org/works/doi:10.48550/arXiv.2011.01060",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://aclanthology.org/2020.coling-main.580.pdf#page=11. The separately registered ACL original remains independently reachable."
+    ],
+    [
+      "W3115947671",
+      "W3101082165",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW3080451848%7CW3080456792%7CW3080855795%7CW3080976800%7CW3081158114%7CW3081168214%7CW3081203761%7CW3082115681%7CW3083410900%7CW3083560262%7CW3084604851%7CW3085139254%7CW3085924233%7CW3086558596%7CW3087547017%7CW3087592560%7CW3088082662%7CW3088599783%7CW3089138886%7CW3089172315%7CW3089285634%7CW3089307846%7CW3089621332%7CW3091156754%7CW3091432621%7CW3091798252%7CW3092442149%7CW3092800243%7CW3092852584%7CW3092958231%7CW3093163175%7CW3093517588%7CW3093530468%7CW3094009742%7CW3094032956%7CW3094502228%7CW3094916564%7CW3095410713%7CW3095488153%7CW3095645723%7CW3096004388%7CW3096533519%7CW3096583839%7CW3096805028%7CW3096900234%7CW3097770476%7CW3097777922%7CW3097892290%7CW3098267758%7CW3098425262%7CW3098605233%7CW3099890447%7CW3100453629%7CW3100618740%7CW3101045333%7CW3101731278%7CW3101935724%7CW3103334733%7CW3103436911%7CW3103682594%7CW3103858937%7CW3103939752%7CW3104178968%7CW3105238007%7CW3105759771%7CW3105816068%7CW3105966348%7CW3106070297%7CW3106124812%7CW3106210592%7CW3106216259%7CW3107322323%7CW3107763055%7CW3108202858%7CW3108835732%7CW3108878460%7CW3108950497%7CW3108975329%7CW3109083691%7CW3110959560%7CW3111375540%7CW3112116031%7CW3112516115%7CW3112689365%7CW3113184484%7CW3113618232%7CW3114651185%7CW3115947671%7CW3117572899%7CW3118568258%7CW3118608800%7CW3118703676%7CW3118781290%7CW3119786062%7CW3119800657%7CW3119866685%7CW3120043490%7CW3120633509%7CW3120885796%7CW3121293400&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://aclanthology.org/2020.coling-main.580.pdf#page=11. The separately registered ACL original remains independently reachable."
+    ],
+    [
+      "W4409657405",
+      "W4385572770",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW4406023812%7CW4406031327%7CW4406032263%7CW4406033152%7CW4406034570%7CW4406072085%7CW4406093020%7CW4406130073%7CW4406139502%7CW4406231153%7CW4406302175%7CW4406325768%7CW4406348112%7CW4406449193%7CW4406461044%7CW4406465766%7CW4406492615%7CW4406603682%7CW4406650295%7CW4406780478%7CW4406800520%7CW4406840981%7CW4406879595%7CW4406880389%7CW4407123430%7CW4407129134%7CW4407176006%7CW4407184667%7CW4407209004%7CW4407212618%7CW4407218342%7CW4407231762%7CW4407248731%7CW4407310640%7CW4407424342%7CW4407569467%7CW4407570807%7CW4407679583%7CW4407691659%7CW4407759090%7CW4407759163%7CW4407759377%7CW4407759840%7CW4407764033%7CW4407794264%7CW4407806947%7CW4407807694%7CW4407814496%7CW4407831517%7CW4407922851%7CW4407938709%7CW4407948455%7CW4408017080%7CW4408052872%7CW4408121443%7CW4408147583%7CW4408352570%7CW4408355202%7CW4408395322%7CW4408417845%7CW4408738433%7CW4408847395%7CW4408858386%7CW4408893527%7CW4408894640%7CW4408903522%7CW4408903581%7CW4409051416%7CW4409131852%7CW4409181908%7CW4409248360%7CW4409328033%7CW4409362370%7CW4409362526%7CW4409363400%7CW4409367064%7CW4409369309%7CW4409640969%7CW4409657405%7CW4409963643%7CW4410049680%7CW4410087165%7CW4410393983%7CW4410456115%7CW4410609100%7CW4410914934%7CW4411113099%7CW4411119282%7CW4411119426%7CW4411119430%7CW4411119440%7CW4411119490%7CW4411119608%7CW4411119642%7CW4411119700%7CW4411119815%7CW4411120082%7CW4411120544%7CW4411306282%7CW4411374210&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution with conflicting edition scope",
+      "The exact original bibliography cites the preprint at https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=9. The separately registered ACL original remains independently reachable."
+    ]
+  ],
+  "related_palm_v2": {
+    "source": "source-2d73cf6699d3177ca06a5e67e643e404335af3e34c2e8335bdda58d5ca78ed5f",
+    "source_sha256": "e4776101fcd36b2c9a18e9d6ac2a09e8c1d9e5e170292dabf02c50f8d6e32178",
+    "physical_pages": 11,
+    "resource": "https://arxiv.org/pdf/2004.07159v2",
+    "retrieved_from": "https://export.arxiv.org/pdf/2004.07159v2",
+    "registry": "https://arxiv.org/abs/2004.07159v2",
+    "reading_depth": 4,
+    "cited_by_neurips_rag": false
+  }
+}
