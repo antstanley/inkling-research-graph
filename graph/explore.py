@@ -173,6 +173,8 @@ nodes = []
 ids = {}
 edges = set()
 def node(key):
+    if key.startswith('doi:') and re.fullmatch(r'10\.\d{4,9}/\S+', key[4:]):
+        key = 'https://doi.org/' + key[4:].lower()
     if key.startswith(('https://doi.org/', 'https://arxiv.org/abs/')):
         locator = key.lower().rstrip('/')
         if key.startswith('https://doi.org/') and locator not in scholarly:
