@@ -1,4 +1,5 @@
 primary_pdf	openalex_id	retrieval_state	pages	bytes	sha256
+https://aclanthology.org/2020.emnlp-main.703.pdf	W3020712669	retrieved_exact_primary_citation_source	18	717840	c184243d6eb15aa66a634625a7cd4b807c9fd74969a46f7da9511e0fe52d7de3
 https://aclanthology.org/2021.naacl-main.211.pdf	W3170092793	retrieved_pdf_title_verified	14	394379	81c325d5025e73bb1bf1a896cf5901b6f7e7a1d8da5cf7c2fe2ff68cec5934c5
 https://aclanthology.org/2021.naacl-main.365.pdf	W3161820423	retrieved_pdf_title_verified	12	524772	b15b4378988ed4e553dd312eaf334411abcf1fb28c53b846d360435eb55cd193
 https://aclanthology.org/2021.tacl-1.65.pdf	W3132730484	retrieved_pdf_title_verified	18	1019290	b92bdaaeb5458cab4b07540bcf545a77b7f3ba1991f2d0c64f62ca26c5f79905
@@ -12,6 +13,7 @@ https://aclanthology.org/2023.tacl-1.75.pdf	W4388778348	retrieved_pdf_title_veri
 https://aclanthology.org/2024.lrec-main.188.pdf	W7131800284	retrieved_pdf_title_verified	14	528475	bc94aef3ad268ff446e5bc14ccc3bbf0c1b65722a8bba18e1e92e48d6add1d1f
 https://aclanthology.org/2024.tacl-1.9.pdf	W4391876619	retrieved_pdf_title_verified	17	2609413	f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b
 https://aclanthology.org/N18-2049.pdf		retrieved_pdf_title_verified	6	250474	7071f8dd79b621fb465021592d3de47dc2ff5a56ed658b0ba2cb4c48c02c0e1d
+https://aclanthology.org/P96-1041.pdf	W2097927681	retrieved_pdf_title_verified	9	755470	8aa439d0b93d1dcd5cd7efc694613275cee236f3421aa16e7af021e95cc2c6fb
 https://aclanthology.org/Q17-1010.pdf	W2493916176	retrieved_pdf_title_verified	12	2298841	608995c8a253c2189e95d819269f9a2a46dda52ca95ab37fe6916ff7ec5309bc
 https://aclanthology.org/Q18-1023.pdf	W2779681640	retrieved_pdf_title_verified	12	176679	9867e2c4f78b8bc1b1da388f44566bb12ac0581142ac3dcc4036a6eada5048a9
 https://aclanthology.org/S19-1027.pdf		retrieved_pdf_title_verified	6	234811	f8a3a73c217dadff0aa6cdedab357d8241489710f92db2c7ddd94ff9366d95d2
@@ -48,6 +50,7 @@ https://arxiv.org/pdf/1502.02251v1		retrieved_pdf_title_verified	10	1140042	ced2
 https://arxiv.org/pdf/1502.03436v1		retrieved_pdf_title_verified	13	1060567	23a82ba5741d1fada1542c063cb8f6f62fa52ca0f9fc13663a22534521018018
 https://arxiv.org/pdf/1503.00759v1		retrieved_pdf_title_verified	18	610103	088dabacb1528f62c37290789c4e989fc317752446ee40387e5545defd51a36a
 https://arxiv.org/pdf/1503.02364v1		retrieved_pdf_title_verified	12	458422	fedc92b9c8bf9173ba41dbb911a66e79d65772f15512e8f27d068d0c27e72471
+https://arxiv.org/pdf/1503.03585v8		retrieved_pdf_title_verified	18	4355107	17a29449579ceb4fb906f2f3d5643eb22cea54e5975017ff8788ddf73d8b44ad
 https://arxiv.org/pdf/1503.05079v1		retrieved_pdf_title_verified	8	3170221	197583d185804dae06ad8711992ec6d5a974c451ed963398ff9d00cfcbcf7af8
 https://arxiv.org/pdf/1504.07488v1		retrieved_pdf_title_verified	9	488879	651c37e0e2faef66529eb27bc7493eab282095880d07e60229df71656fa0c2ff
 https://arxiv.org/pdf/1505.00468v7		retrieved_pdf_title_verified	25	9392906	72bc0d50470274475bfdb3b28a685ba80f9147cf764b67b6e7bf1355abd736a7
@@ -244,6 +247,7 @@ https://arxiv.org/pdf/1911.04070v1		retrieved_pdf_title_verified	11	505576	500d6
 https://arxiv.org/pdf/1911.05588v1		retrieved_pdf_title_verified	8	939634	5df12c0181b07e6bc29ce1c27303bc2f5aa5584de71f414564beb7e588c00377
 https://arxiv.org/pdf/1911.05722v3		retrieved_pdf_title_verified	12	593470	ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe
 https://arxiv.org/pdf/1911.09005v1		retrieved_pdf_title_verified	9	157747	6d4a8e09b1afc00cf32fa1c079570bfe122b3e1d3398e5ddcde4ccf71fd7251c
+https://arxiv.org/pdf/1912.01603v3		retrieved_pdf_title_verified	20	1999946	318891d59ba0065f57eb0e735735700e5eb528f53bf08b81c773437385586c64
 https://arxiv.org/pdf/1912.02292v1		retrieved_pdf_title_verified	24	8603345	9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f
 https://arxiv.org/pdf/1912.03817v3		retrieved_pdf_title_verified	19	1412207	3bb414ddd26f095d95c687583dba56ebbef298c668d19c456a00a70ba7a0a64d
 https://arxiv.org/pdf/1912.07076v1		retrieved_pdf_title_verified	14	353526	a08b557f1185a6d2eb0b3c90d2a56dcd4216c2b3b82d00ed56673d133cffaebe
@@ -1018,6 +1022,7 @@ https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf		retrieved_pdf_scope
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf		retrieved_pdf_container_edition_verified	39	1163485	f15daedda01cbe39a26b6df5694cfc2568210e8292bd2eb33bf4abe65d04331b
 https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link		retrieved_pdf_title_verified	15	355796	0ab02e0e084c08caec91088e4be4612e1eae6cb41685b0ba8dc7c58146dd5b03
 https://link.springer.com/content/pdf/10.1007/BF00058655.pdf	W2912934387	retrieved_pdf_facsimile_ocr_verified	18	829114	24bcc99bb70fde41be33a89c529a49fb7487e278db7401745796f20af4301702
+https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	W1516111018	retrieved_pdf_title_verified	51	560053	3c7d2d04fda59991c252c85eb0ac58289c1464de838bbd9e7a4bfd5587a96e5f
 https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf		retrieved_pdf_title_verified_ocr_reading	311	38894959	4e71fb2020537ff2c1f9fcdfe138d93bcee646af569c5adcb2865acc22fc649a
 https://mathweb.ucsd.edu/~ronspubs/66_04_multiprocessing.pdf	W2089269509	retrieved_pdf_scan_title_visually_verified	19	519880	366c347285c9ff441fd7f238aa436d7c34f8c0456fa32ea16114d0db84eb9ab3
 https://mproctor.net/docs/hussain17_punjabicoronals.pdf		retrieved_pdf_title_verified	21	2893879	1a036396c922de2cf4eabca6dd4c7dc3ab1eac069c7cc836303df3c69722fbdc
@@ -1038,10 +1043,13 @@ https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn19
 https://proceedings.mlr.press/v139/kim21i/kim21i.pdf	W3169537799	retrieved_pdf_title_verified	10	510799	bd21799c551da45ce4e5f78094a8d85b9f9b6dbfc1d604997e5d23fe96f8fb0d
 https://proceedings.mlr.press/v202/liu23am/liu23am.pdf	W4387995158	retrieved_pdf_title_verified	40	1227983	0f7bd1bb6293a632cf7d38407260778d0493039ce8c79641dab44272379ffa22
 https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf	W4309591680	retrieved_pdf_title_verified	13	5203060	551636e4e0bd9dda9b01186473bc46c72c56e0c190a28fe6b7ed4fa80055372e
+https://proceedings.mlr.press/v37/sohl-dickstein15.pdf		retrieved_pdf_title_verified	10	3363574	29131f03cd4688d25283b805c91f801948f2a93187c6f058512d84c3b672ba54
 https://proceedings.mlsys.org/paper_files/paper/2024/file/42a452cbafa9dd64e9ba4aa95cc1ef21-Paper-Conference.pdf	W4406650295	retrieved_pdf_title_verified	14	26255277	cd7b88325267627b7159dfc32d3ee3fc5430718bd722afee6da25e14ff7525d6
 https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf	W3027879771	retrieved_pdf_title_verified	16	946122	720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b
 https://proceedings.neurips.cc/paper_files/paper/1988/file/a97da629b098b75c294dffdc3e463904-Paper.pdf		retrieved_exact_title_and_edition_verified	9	1925690	c633ac564a550c5c923bf483925a7140817758b840fda4b6680e6077d312a8a4
 https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf		retrieved_pdf_title_verified	8	1742778	98f70e2a9b2286b9f6ce735419879f10ef941c1f18655073e56496deefb1201e
+https://proceedings.neurips.cc/paper_files/paper/1999/file/2451041557a22145b3701b0184109cab-Paper.pdf		retrieved_pdf_title_verified	7	1745328	a4b86e54efe5f3f6b6bfa59ed813ab83a4f0b6f45d2c16be3d3fb750ebeaaf70
+https://proceedings.neurips.cc/paper_files/paper/1999/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf		retrieved_pdf_title_verified	7	1725962	0789c5a55ef306ea93452de6afc59bcdd8d70f0b2b9e7262af16c37213c094bc
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf		retrieved_pdf_title_verified	8	1617522	736aefa43bed608b5f53ee93469afe34b7f7f5185bf27374ef1d9d1ba38a4801
 https://proceedings.neurips.cc/paper_files/paper/2023/file/8511d06d5590f4bda24d42087802cc81-Paper-Conference.pdf	W7133203447	retrieved_pdf_title_verified	28	680606	95858eb12ef9ec88adba0b2f5158f5ec233a5406643ff2cc3b392bac2802b6be
 https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf	W7133207889	retrieved_pdf_title_verified	14	611939	d99b5c655b55c784de646a9ca72f6f6959c9158cd25ebd1019d28ebe66534507
@@ -1062,6 +1070,7 @@ https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-814
 https://www.aqiri.org/assets/library/creating-standards.pdf		retrieved_pdf_chapter_span_verified	334	5585026	e04089598463afb147437a8b03d94abdc483d8aebe4d0af962a590f8f85524e3
 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf		retrieved_pdf_title_verified	16	12203579	d29cb4ec1899eeb16d9c92be796ce53aa771bc61f37c4ecc481eac7f6c138a37
 https://www.cnbc.cmu.edu/~plaut/papers/pdf/PlautNowlanHinton86TR.backprop.pdf		retrieved_pdf_title_verified	45	413261	62ad1d37d62caa88e348c2d3a5740d2f252d05b1f2ddf0629e179feb9d4774e0
+https://www.cs.columbia.edu/~blei/fogm/readings/JordanGhahramaniJaakkolaSaul1999.pdf		retrieved_matching_fulltext_distinct_bytes	51	560053	bdd528780e1a2be8829573ff28b0477f98fe04ea73f985d366f7d09b83f00178
 https://www.cs.columbia.edu/~djhsu/papers/hmm-colt.pdf		retrieved_parallel_rendition_same_extracted_text	10	219975	9416433827d391db4b95e5a42f7160bc8bfab5ea996efb315c59e0464dd1a5f7
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf		retrieved_pdf_title_verified	39	491281	0c80874f7b26de15965848a1ecfe4a85624a1977a7276c54c9592c72e3215b64
 https://www.cs.princeton.edu/courses/archive/spring08/cos598B/Readings/Fukushima1980.pdf		retrieved_exact_title_and_edition_verified	10	1113520	8b84dbcc66e495bf8fb66f54dcdad18483281d1f785c028b8dc5296d45d9dc4c
@@ -1074,6 +1083,7 @@ https://www.isca-archive.org/interspeech_2016/tseng16b_interspeech.pdf		retrieve
 https://www.isca-archive.org/interspeech_2023/fathullah23_interspeech.pdf		retrieved_pdf_title_verified	5	682698	d6881b99db05e506789f358f505d8efe014cbc74c0a800b114018237e7f5c687
 https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf		retrieved_pdf_title_verified	29	277919	1d767dbb1edc70a78fdcdcc387c8dc390963e8da59d80baeefe094eafe21f308
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf		retrieved_pdf_title_verified	48	481878	72b122f107769a0659437c00f867481c013e8e596ef16782ab48f150484e306a
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	W1880262756	retrieved_pdf_title_verified	30	417996	4667de63545b57d55d6c43e5af6f3429edfaac9472ed9eff68fdf43572735dd9
 https://www.learningtheory.org/colt2009/papers/011.pdf		retrieved_pdf_title_verified	10	218288	97ae60e3745d0bfff22098a50da603a7a712315ffcf99100c3c7599f84ba1715
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf		retrieved_pdf_title_verified	16	412344	296ee07618735e368901d1a46d5ad1a78b2fd13fcfa1efc2ea544caba9975af1
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf		retrieved_first_printing_isbn_verified	758	18090775	4ee767e0a6b04fa05ba7e599e9dbb4637a94a4407ccedf0b4d316b1fd7c8ec64
