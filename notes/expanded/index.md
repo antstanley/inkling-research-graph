@@ -123,6 +123,10 @@
 - [The viterbi algorithm](W2142384583.md) - Complete extracted-text review.
 - [Fast approximate energy minimization via graph cuts](W2143516773.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
+- [High-precision identification of discourse new and unique noun phrases](W2145020046.md) - Complete extracted-text review.
+- [EM works for pronoun anaphora resolution](W2145208835.md) - Complete extracted-text review.
+- [The Uncommon Denominator: A Proposal for Consistent Reporting of Pronoun Resolution Results](W2145964553.md) - Complete extracted-text review.
+- [Distributional Identification of Non-Referential Pronouns](W2147649455.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
 - [Fast approximate energy minimization via graph cuts](W2148852318.md) - Complete extracted-text review.
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
@@ -135,6 +139,7 @@
 - [Domain adaptation with structural correspondence learning](W2158108973.md) - Complete extracted-text review.
 - [Word Representations: A Simple and General Method for Semi-Supervised Learning](W2158139315.md) - Complete extracted-text review.
 - [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
+- [Evaluation tool for rule-based anaphora resolution methods](W2159767973.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
 - [An Input Output HMM Architecture](W2161523118.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
