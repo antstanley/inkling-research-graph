@@ -46,6 +46,8 @@ IGNORED_REGIONS = {"head", "title", "nav", "footer", "script", "style", "svg", "
 CONTENT_REGIONS = {"main", "article"}
 CODE_REGIONS = {"code", "pre", "kbd", "samp"}
 CACHE_ROOTS = (Path("/tmp").resolve(), Path(__file__).resolve().parents[1] / ".jj")
+FETCHED_BODY_LIMIT = 2_500_000
+REGISTERED_BODY_LIMIT = 10_000_000
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
 IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
@@ -589,13 +591,13 @@ def scrub_referrals(db):
     print(f"Screened and cleaned {len(affected)} source records")
 
 
-def local_source(path):
+def local_source(path, *, limit=FETCHED_BODY_LIMIT):
     return (
         path.name.isdigit() and path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
         and path.parent.name.startswith("inkling-citations.")
         and path.parent.resolve().parent in CACHE_ROOTS
         and path.stat().st_uid == os.getuid() and path.parent.stat().st_uid == os.getuid()
-        and path.stat().st_size <= 2_500_000
+        and path.stat().st_size <= limit
     )
 
 
@@ -603,7 +605,7 @@ def scan_sources(db, required):
     indexed = {Path(row["path"]): row["fingerprint"] for row in db.execute("SELECT * FROM local_bodies")}
     matches = {}
     for path, fingerprint in indexed.items():
-        if fingerprint in required and local_source(path):
+        if fingerprint in required and local_source(path, limit=REGISTERED_BODY_LIMIT):
             matches[fingerprint] = path
     if required <= matches.keys():
         return matches
