@@ -22,6 +22,8 @@
 - [Generating Sequences With Recurrent Neural Networks](W1810943226.md) - Complete extracted-text review.
 - [Neural Machine Translation of Rare Words with Subword Units](W1816313093.md) - Complete extracted-text review.
 - [Distilling the Knowledge in a Neural Network](W1821462560.md) - Complete extracted-text review.
+- [A large annotated corpus for learning natural language inference](W1840435438.md) - Complete extracted-text review.
+- [A Neural Attention Model for Sentence Summarization](W1843891098.md) - Complete extracted-text review.
 - [Learning both Weights and Connections for Efficient Neural Networks](W1845051632.md) - Complete extracted-text review.
 - [Qualitatively characterizing neural network optimization problems](W1850240193.md) - Complete extracted-text review.
 - [Listen, Attend and Spell](W1855892484.md) - Complete extracted-text review.
@@ -30,6 +32,7 @@
 - [Effective Approaches to Attention-based Neural Machine Translation](W1902237438.md) - Complete extracted-text review.
 - [An Introduction to Multi-Agent Systems](W1903683453.md) - Complete extracted-text review.
 - [Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling](W1924770834.md) - Complete extracted-text review.
+- [Fitting Linear Mixed-Effects Models Using lme4](W1951724000.md) - Complete extracted-text review.
 - [Auto-Encoding Variational Bayes](W1959608418.md) - Complete extracted-text review.
 - [Alignment-Based Compositional Semantics for Instruction Following](W1962416794.md) - Complete extracted-text review.
 - [DR. Swap: energy-efficient paging for smartphones](W1964531213.md) - Complete extracted-text review.
@@ -57,6 +60,7 @@
 - [Open question answering over curated and extracted knowledge bases](W2090243146.md) - Complete extracted-text review.
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
 - [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
+- [The Singular Value Decomposition: Its Computation and Some Applications](W2098502158.md) - Complete extracted-text review.
 - [Recognizing players' activities and hidden state](W2100404728.md) - Complete extracted-text review.
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
@@ -2897,6 +2901,8 @@
 - [Auto-Intent: Automated Intent Discovery and Self-Exploration for Large Language Model Web Agents](source-04fe76842cb66439a78c519f015befd95e77d09a0918d92853ca37a52c16d2a3.md) - Complete extracted-text review.
 - [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](source-06139a237c1fe0cfd26968032943b865a5eaf705038e6299e6935daf0a827a72.md) - Complete extracted-text review.
 - [TernaryBERT: Distillation-aware Ultra-low Bit BERT](source-061f737e29d46e85464c6f018df7e4af7e01ae020c8cdbc8bb10e8a49d2723ff.md) - Complete extracted-text review.
+- [Skip-Thought Vectors](source-0692a3a666dc8f9c901e61c512ef0c9a640cfa0f8e3eed296012f24e5e06e0ab.md) - Complete extracted-text review.
+- [Grammar as a Foreign Language](source-06a9a99e21217cf76e29aea8d20c583ee8801d82a274a835a7bad6d826007f7f.md) - Complete extracted-text review.
 - [Towards Internet-Scale Training For Agents](source-06bff5755b9471dfce8bcb1511538c5ff1e6534e7fed9328fe5f32bb0974e9b9.md) - Complete extracted-text review.
 - [Attacking Vision-Language Computer Agents via Pop-ups](source-06d50c918a025688fd28eabcae33fc8f61c53877e48ad9c047f23676a4c1f0e9.md) - Selected abstract passages.
 - [QAConv: Question Answering on Informative Conversations](source-0711ef062f85b200997df74acdec70513d01c3088ed15db20eb07a181e60c529.md) - Complete extracted-text review.
@@ -3330,6 +3336,7 @@
 - [Addressing Order Sensitivity of In-Context Demonstration Examples in Causal Language Models](source-566bb556e22d95a175364fd0a6b62a837007e778e8d99fb4744b852d8b027eb2.md) - Complete extracted-text review.
 - [Gradient-based Intra-attention Pruning on Pre-trained Language Models](source-5704201e94789e2eb45f642eaff1dea9d7110bc467be17d70d7b2c087f06df23.md) - Complete extracted-text review.
 - [Operating System And Artificial Intelligence: A Systematic Review](source-575f9e3c0b12e5801d727692786fe59e4467faefa1daa8146bfb5ed415dda6af.md) - Complete extracted-text review.
+- [Teaching Machines to Read and Comprehend](source-57b9da05d7948f234594a122de4f99e1232a360432e4a8b0bf15c930b35d96cb.md) - Complete extracted-text review.
 - [STEVE: A Step Verification Pipeline for Computer-use Agent Training](source-57c7530e15f02974ed50b3caa5c6ac376b373b3065c73eb0256e5ca566c9ebbe.md) - Complete extracted-text review.
 - [Sequence Transduction with Recurrent Neural Networks](source-57d0dc0f2011da19378c4cf932319e40b14771042f4c5d833d94e554986be5d8.md) - Complete extracted-text review.
 - [Advancing Mobile GUI Agents: A Verifier-Driven Approach to Practical Deployment](source-57d1f2585b391c696145dc41a86b76ccee3c849e94e3268383cf630b24f48159.md) - Complete extracted-text review.
@@ -3559,6 +3566,7 @@
 - [Spot the conversation: speaker diarisation in the wild](source-813e5162452ce7412db173354359569ca1e1525842668294c11b2870143c3e3c.md) - Complete extracted-text review.
 - [From Captions to Visual Concepts and Back](source-818c49720f66d7ce851424323d2e59f24c670ac425f38db4c4584d60212b8745.md) - Complete extracted-text review.
 - [ALLSH: Active Learning Guided by Local Sensitivity and Hardness](source-81dd7c88865b77d153f653875f434957cd94a00ced2ed8393cf28b95509d1009.md) - Complete extracted-text review.
+- [Learning to Transduce with Unbounded Memory](source-81e8629b73bedcaab74224899ad8cfd5d4ca32f3bd8e5251e9d3741e2aacd64f.md) - Complete extracted-text review.
 - [From Pixels to Torques: Policy Learning with Deep Dynamical Models](source-8201ae490c62da429eb0dda69d1fe71eb6b010ff20b6e556d7c3aa9ab33c7084.md) - Complete extracted-text review.
 - [A Zero-Shot Language Agent for Computer Control with Structured Reflection](source-825b81e9efcab84f5c3e2512a44ccf8e6698c7974d36f13a1e24d0e7e082fe22.md) - Complete extracted-text review.
 - [Sequence-Level Knowledge Distillation](source-826456c7de784fd0ca2efbf3fde5ba527fc8559f31ad6dd64cabab2181b43153.md) - Complete extracted-text review.
@@ -3645,6 +3653,7 @@
 - [Large Language Models for Generative Information Extraction: A Survey](source-901a893ffffd4be320d70feed8ec8abb31fe63fc7f2aae93142022c3ba466561.md) - Complete extracted-text review.
 - [Agent for User: Testing Multi-User Interactive Features in TikTok](source-907330ee00dea1457d1c447882de5ed887e197d29cae46a17c0c513cd5876707.md) - Selected abstract passages.
 - [Agent-E: From Autonomous Web Navigation to Foundational Design Principles in Agentic Systems](source-90e53e56e139a50ec59098a754e9c1e306cad89cc15fee756125df2b358ac1f1.md) - Complete extracted-text review.
+- [Inferring Algorithmic Patterns with Stack-Augmented Recurrent Nets](source-91071663123a946e8c2b4b071c587421533666f4db2140d522ef23313b06b00b.md) - Complete extracted-text review.
 - [Character-Aware Neural Language Models](source-91228590d07f783446a8f73de227307276a712eabac134d9c79152eea9cdcc50.md) - Complete extracted-text review.
 - [Content preserving text generation with attribute controls](source-913c9a0dbd1284430d263cdab78b31637fcb088fc3d8c9bdbe6911938e9d890f.md) - Complete extracted-text review.
 - [Revisiting the poverty of the stimulus: hierarchical generalization without a hierarchical bias in recurrent neural networks](source-916ca078eedd4d830498f60faafc72a38ffabd47bbc6612fd680b06f6aa5dde0.md) - Complete extracted-text review.
@@ -3673,6 +3682,7 @@
 - [A Study of BFLOAT16 for Deep Learning Training](source-95f8158e3d3985160d250f2c85935bbb8442a38c91cb349f6c685640356a5c8f.md) - Complete extracted-text review.
 - [Character-LLM: A Trainable Agent for Role-Playing](source-9605dcba520b3d87d62e18df6b6336f59e45bfc2d3135f4f9eb6408ee8846ef0.md) - Complete extracted-text review.
 - [Memory-Efficient Fine-Tuning of Compressed Large Language Models via sub-4-bit Integer Quantization](source-960ac57302b04942dfde0240db9bd6e69bd7274d37fef10b6d4491fe1a35e960.md) - Complete extracted-text review.
+- [Discourse Referents](source-96262a9e7591d56308d521f32ec6a11b039391125987a16eae8cf257a92fbbdc.md) - Complete extracted-text review.
 - [OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis](source-963a1be2538d54afe6497ca4bd0cb250fcdbf86004a10b112d834c7e817729e8.md) - Complete extracted-text review.
 - [Discussion of Professor Besag's Paper](source-9681f6a1a01cdf97b05838229f244b944c48f4dccfcae94692a617e758764395.md) - Complete extracted-text review.
 - [FedMABench: Benchmarking Mobile Agents on Decentralized Heterogeneous User Data](source-96a925b183650f3d46f86d04473f4459afc25ac5a55bd25d5dba68dae11c3425.md) - Complete extracted-text review.
