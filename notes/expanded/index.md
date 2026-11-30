@@ -2920,6 +2920,7 @@
 - [Structured Pruning Learns Compact and Accurate Models](source-0d80f59e8fbe6100ebe709fb73ee5738e571892ab4a02f1f2ad9fecaee165d4e.md) - Complete extracted-text review.
 - [A Survey on Knowledge Distillation of Large Language Models](source-0d81159681da11937e2e0bd89c538ecc6de4a8fd5374f754c9b18b5a421202d9.md) - Complete extracted-text review.
 - [ProAgent: From Robotic Process Automation to Agentic Process Automation](source-0dcda3673a201e991042d278a2eb26d4770febd679e2e79e156b3e06faab80a1.md) - Complete extracted-text review.
+- [FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](source-0e279dd224f10758d0e44d89f9240a4f7c1e4a3e8d49f2e7a0d71cf39b3abaf8.md) - Complete extracted-text review.
 - [A Survey of Hallucination in Large Foundation Models](source-0e4b802fa2c3cf57a033b57d052e13ae2a9b7c69e67fe7d2cac29b9c5ca36385.md) - Complete extracted-text review.
 - [Audio-CoT: Exploring Chain-of-Thought Reasoning in Large Audio Language Model](source-0e4f4f12dd5042b4245227483f93c4b98e58161017a9a57cf1fed32bec13df6a.md) - Complete extracted-text review.
 - [HeySQuAD: A Spoken Question Answering Dataset](source-0e7e9e4bcbda7e1334701238b568cdfb78fa02c04ebf91f15b43db401b96616a.md) - Complete extracted-text review.
@@ -3956,6 +3957,7 @@
 - [AISHELL-2: Transforming Mandarin ASR Research Into Industrial Scale](source-cac2f3a671558523bcf313c3352762661e170d87dabea96d19a85bec760ac739.md) - Complete extracted-text review.
 - [Mechanistic Interpretability for AI Safety -- A Review](source-cac6264c9769c35c1e7a1b20ac63452ca6022b409670b3713a764ed0db60048a.md) - Complete extracted-text review.
 - [The Reversal Curse: LLMs trained on "A is B" fail to learn "B is A"](source-caf2e202860cb860e27effed10d92f7ae8891bd5d823aa1639751e9586f0f169.md) - Complete extracted-text review.
+- [FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](source-caf402ac663f71da48ed09c9f08857c48d10d63b0c85783fd24806fae52ecf94.md) - Complete extracted-text review.
 - [Extending Multilingual BERT to Low-Resource Languages](source-cb0d722fd6a3539d5b120ab5e71554fe19389b7fed60cac934538ee566f26dc5.md) - Complete extracted-text review.
 - [A Mechanism for Solving Relational Tasks in Transformer Language Models](source-cb25db16673a4010a0178042e54b40dd4516734c50d8fadca10ffd570c7f7620.md) - Complete extracted-text review.
 - [Have Faith in Faithfulness: Going Beyond Circuit Overlap When Finding Model Mechanisms](source-cb652756d75085b111c7dc4dc8ae3b92351277978d6a402ea449cb6206bcfba7.md) - Complete extracted-text review.
