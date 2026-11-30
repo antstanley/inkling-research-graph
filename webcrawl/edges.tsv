@@ -12,6 +12,7 @@ https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
 https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
+https://arxiv.org/html/2408.08927v2#bib.bib27	https://www.linuxjournal.com/article/6001	VerilogCoder v2 bibliography identifies the 2002 Linux Journal Icarus Verilog article in issue 99
 https://arxiv.org/pdf/1301.6676v1	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://arxiv.org/pdf/1503.02364v1	https://www.aclweb.org/anthology/D16-1128.pdf	linked from note
 https://arxiv.org/pdf/1506.01497v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
@@ -111,6 +112,7 @@ https://arxiv.org/pdf/2404.11960v2	https://link.springer.com/article/10.1007/s11
 https://arxiv.org/pdf/2405.13226v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
 https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
 https://arxiv.org/pdf/2407.19794v2	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2408.08927v2#page=8	https://www.linuxjournal.com/article/6001	VerilogCoder v2 bibliography identifies the 2002 Linux Journal Icarus Verilog article in issue 99
 https://arxiv.org/pdf/2409.09913v1	https://repository.hkust.edu.hk/ir/Record/1783.1-149733	linked from note
 https://arxiv.org/pdf/2410.04199v3	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
 https://arxiv.org/pdf/2410.07265v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
@@ -158,6 +160,7 @@ https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=625	https://nr.no/en/publication/955970	MacKay names exact 1997 report 917 second edition and verifies the edition cited at the GPML locator.
+https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=1	https://eric.ed.gov/?id=ED276754	ERIC catalogues the same May 1986 UC San Diego technical report as ED276754
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
@@ -185,6 +188,7 @@ https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	ht
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://milvus.io/	project bibliography reference 16
 https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	linked from note
 https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link
+https://dipot.ulb.ac.be/dspace/bitstream/2013/226486/4/95f9d551-cb52-4fcc-a196-ff4bc35566ed.txt	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
 https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
 https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
@@ -245,6 +249,7 @@ https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pd
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=22	https://iucat.iu.edu/catalog/814284/librarian_view	reference 1 identifies the original 1972 Princeton edition in the Indiana University catalogue
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=38	https://katalog.bibliothek.kit.edu/bib/161776	the printed reference identifies the 1975 MIT Press edition in the Karlsruhe Institute of Technology catalogue
+https://languagelog.ldc.upenn.edu/myl/Lashley1951.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://link.springer.com/chapter/10.1007/11550617_5	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf	linked from note
 https://link.springer.com/chapter/10.1007/11550617_5	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12	linked from note
 https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf	linked from note
@@ -257,6 +262,7 @@ https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
+https://ninova.itu.edu.tr/en/courses/institute-of-science-and-technology/1032/bym-513/ekkaynaklar?g870594=	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://nr.no/en/publication/955970/	https://hdl.handle.net/11250/3156528	Official publisher catalogue links the institutional archive under ARKIV
 https://nr.no/en/publication/955970/	https://www.nb.no/items/4c55ecdb1b05c228486e3ae8a7187e9c?page=1&searchText=A+Review+of+Gaussian+random+fields+and+correlation+functions	Official publisher catalogue links the National Library viewer under FULLTEKST
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
@@ -281,6 +287,8 @@ https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b47717
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
+https://research.nvidia.com/publication/2023-09_verilogeval-evaluating-large-language-models-verilog-code-generation	https://github.com/NVlabs/verilog-eval	NVIDIA publication metadata directly links the public VerilogEval repository
+https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
@@ -330,6 +338,7 @@ https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.micros
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
+https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/	https://github.com/microsoft/codeplan	Microsoft publication metadata directly links the public CodePlan repository
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf	linked from note
