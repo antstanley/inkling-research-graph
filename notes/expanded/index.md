@@ -100,6 +100,7 @@
 - [Fast app launching for mobile devices using predictive user context](W2133253683.md) - Complete extracted-text review.
 - [Neural Machine Translation by Jointly Learning to Align and Translate](W2133564696.md) - Complete extracted-text review.
 - [Variational Bayesian Learning of ICA with Missing Data](W2139111279.md) - Complete extracted-text review.
+- [The viterbi algorithm](W2142384583.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
@@ -3525,6 +3526,7 @@
 - [Large Language Models can Learn Rules](source-75643132cdc3943ef4c35271159c0faaedbfcbdc66c1c13879759a281a15c999.md) - Complete extracted-text review.
 - [SALMONN: Towards Generic Hearing Abilities for Large Language Models](source-75b83b22ae74c4161bca96574dd8d72b53c45874bbb99d4cb09463d4bba46565.md) - Complete extracted-text review.
 - [FMint: Bridging Human Designed and Data Pretrained Models for Differential Equation Foundation Model](source-761ad222d4c40fb949bd5255150c781b037ece30fd5bd22074cf4b402dc2a084.md) - Complete extracted-text review.
+- [An Inequality and Associated Maximization Technique in Statistical Estimation for Probabilistic Functions of Markov Processes](source-7624746184de300e56b77e82d03f5d51ef4e619aadaa51786c21495e7f6c91ec.md) - Complete extracted-text review.
 - [Real-Time Flying Object Detection with YOLOv8](source-764d1591d885b85aeb05600953d9293a747f6e3fff02da47dd79184870dd274f.md) - Selected abstract passages.
 - [LLM-Planner: Few-Shot Grounded Planning for Embodied Agents with Large Language Models](source-76537fd45d99aadcfa0bf85f93ba8731816408a1fa087104fedf6307e9cb0259.md) - Complete extracted-text review.
 - [On the proper role of linguistically-oriented deep net analysis in linguistic theorizing](source-76d625a346838d893783bbd354e257ecfa28d59295f038220ee567baac9c1164.md) - Complete extracted-text review.
@@ -3543,6 +3545,7 @@
 - [The Kinetics Human Action Video Dataset](source-78ae71c73ef6d66ba7b2ffa33393512779cd352f79b44b30d6e01a7ddc625143.md) - Complete extracted-text review.
 - [Transformer-VQ: Linear-Time Transformers via Vector Quantization](source-7934038e78989b2e7657c4138123d5bd67ac7a8f97c21bb411d4f26eba659602.md) - Complete extracted-text review.
 - [AgentMonitor: A Plug-and-Play Framework for Predictive and Secure Multi-Agent Systems](source-793cb940b868090b83f67d45d3c49dc11a336ded636998b2270c520eaad1325e.md) - Complete extracted-text review.
+- [Local Computations with Probabilities on Graphical Structures and Their Application to Expert Systems](source-79663a01f505d8486fed00c319bbf7bfb756ebd819cd2802c42dfa11c4a23859.md) - Source-linked findings.
 - [Harnessing Webpage UIs for Text-Rich Visual Understanding](source-7999bfccac0f310cc58ed4502e67e011c5287549bd289b9388850d31a2044af6.md) - Complete extracted-text review.
 - [How Does Calibration Data Affect the Post-training Pruning and Quantization of Large Language Models?](source-79be568e001f491d28ddbfe90f4d2353b762e8f2ad5e1bf8bc48cfa9b81476c1.md) - Complete extracted-text review.
 - [VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool](source-79c7e67ecb241a221a56838ae11a195ce0394f17a027fd1e6c6fee7aac359d4a.md) - Complete extracted-text review.
@@ -3706,6 +3709,7 @@
 - [Mobile Computational Photography: A Tour](source-93be0e4d729a11b9fcf046f3f4c14c5cf185608bc1c2a3a9b370f42a854fc1b5.md) - Complete extracted-text review.
 - [Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection](source-93f9437626b8b5a9daf4c93faff82f5269782360e043917ef5119db475303064.md) - Complete extracted-text review.
 - [Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift](source-940ac7f8afac7c81e5d00ae294d6ae812839b5938d9d5a8a4ae0a63bf178c143.md) - Complete extracted-text review.
+- [Discussion of the Paper by Lauritzen and Spiegelhalter](source-9448364e8d0881714620f1081ee479be9267e587540c8d17d637e47c0d1b1ed5.md) - Source-linked findings.
 - [AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls](source-944c35592c20a1067d4c6994850174aca91bb86d41817e15522f69eacc489bd6.md) - Complete extracted-text review.
 - [Zero-Shot Entity Linking by Reading Entity Descriptions](source-9463daf5ba4d52a540e20acac4f0d86a30f47852c20a90525cca345684d0af2f.md) - Complete extracted-text review.
 - [BLEURT: Learning Robust Metrics for Text Generation](source-94786c9f65f79af4e36013a2e253f7c5c76042a85b6d52ffa137957f84d9cb08.md) - Complete extracted-text review.
