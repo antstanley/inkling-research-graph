@@ -3518,6 +3518,7 @@
 - [A Survey on Self-Evolution of Large Language Models](source-7e6b749ac6d8295f65ad6c772f7190364512ecbb7672b68494ecf596e7d8eda9.md) - Complete extracted-text review.
 - [A Survey of WebAgents: Towards Next-Generation AI Agents for Web Automation with Large Foundation Models](source-7e8769c1ca9877e73820b19b9e70b547b5ea1265ae108a649c2ea7d544ab2d3c.md) - Complete extracted-text review.
 - [Addressing "Documentation Debt" in Machine Learning Research: A Retrospective Datasheet for BookCorpus](source-7e96ac6cc4f416d6fd93e46b91bc08e350397a2680ba2f7e4c99b600392c038a.md) - Complete extracted-text review.
+- [Convex Optimization](source-7ea7c9771b830eb1028514f85d8f34546998c5d0170cf834b8f82092d1fa5ee0.md) - Complete extracted-text review.
 - [Data Poisoning Won't Save You From Facial Recognition](source-7ea979fca53c86942a4c6ee40e7c1bd50c1261fd28c95a4eb5fae6b4ed008745.md) - Selected abstract passages.
 - [Parsimonious Morpheme Segmentation with an Application to Enriching Word Embeddings](source-7eaf46bad35b80e5f723cb87606cfddb6cec09e17a39beaadf38f5b29920bd6a.md) - Complete extracted-text review.
 - [Neurons in Large Language Models: Dead, N-gram, Positional](source-7ed2d92f35f0f0c2ab43a384597c666ca3833889b3a38ebaf2fb18be716b18ed.md) - Complete extracted-text review.
