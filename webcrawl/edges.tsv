@@ -151,10 +151,13 @@ https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
 https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
+https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://api.crossref.org/works/10.1145/3295748	linked from note
+https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://openaccess.thecvf.com/content_cvpr_2015/papers/Vadivel_Eye_Tracking_Assisted_2015_CVPR_paper.pdf	linked from note
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=1	https://eric.ed.gov/?id=ED276754	ERIC catalogues the same May 1986 UC San Diego technical report as ED276754
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://euclidesdb.readthedocs.io/	project bibliography reference 12
@@ -245,6 +248,7 @@ https://link.springer.com/chapter/10.1007/11550617_5	https://link.springer.com/c
 https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf	linked from note
 https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/saso-neg-final.pdf	linked from note
 https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
+https://link.springer.com/content/pdf/10.1023/A:1021840411064.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
 https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
 https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
@@ -255,6 +259,7 @@ https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
+https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf#page=1	https://open.rijkswaterstaat.nl/@182192/albatross-learning-based-transportation	Official Rijkswaterstaat catalogue for the 2000 EIRASS book
 https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -265,7 +270,9 @@ https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf	https:/
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972	linked from note
 https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa84fee5656d9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
@@ -306,6 +313,7 @@ https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-814
 https://www.aqiri.org/assets/library/creating-standards.pdf	https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325	linked from note
 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
 https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf	linked from note
+https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf	https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	linked from note
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
 https://www.cs.toronto.edu/~hinton/absps/colt93.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -316,13 +324,16 @@ https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.microso
 https://www.harpercollins.com/pages/privacy-notice-highlights	https://www.nealstephenson.com/anathem.html	linked from note
 https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://www.nature.com/articles/s41586-019-1724-z	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=731	https://www.doverpublications.com/retailers/pdfs/2022/DoverMathBacklist2022.pdf	printed bibliography identifies the 1965 Dover reprint at physical catalogue page 51
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=744	https://gaussianprocess.org/gpml	Bishop reference 318 identifies the author website for the 2006 MIT Press book; cited printing is unresolved
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-gtm-mag-iee-97.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-robust-mixture-neurocomputing-04.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-tikhonov-nc-95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://openlibrary.org/books/OL2540101M	reference 9 identifies the 1986 Chapman and Hall first edition in the library catalogue
@@ -333,6 +344,7 @@ https://www.proceedings.com/content/079/079017-2940open.pdf	https://ojs.aaai.org
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	dataset repository printed in the coauthor manuscript
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	linked from note
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://sonar.rero.ch/api/documents/178780	linked from note
+https://www.usenix.org/legacy/event/usenix03/tech/full_papers/chen/chen.pdf	https://www.pdl.cmu.edu/PDL-FTP/Storage/FIFOqueues-SOSP23.pdf	linked from note
 https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://zoo.cs.yale.edu/classes/cs671/12f/12f-papers/legg%2Bhutter-universal.pdf	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/be83ab3ecd0db773eb2dc1b0a17836a1-Paper-round2.pdf	linked from note
 notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
