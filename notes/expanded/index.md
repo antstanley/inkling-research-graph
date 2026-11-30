@@ -32,6 +32,7 @@
 - [DR. Swap: energy-efficient paging for smartphones](W1964531213.md) - Complete extracted-text review.
 - [Investigating the relationship between language model perplexity and IR precision-recall measures](W1975570633.md) - Complete extracted-text review.
 - [Experiments with a Heuristic Compiler](W1977384182.md) - Complete extracted-text review.
+- [The distributional impact of public services when needs differ](W1981744080.md) - Complete extracted-text review.
 - [Optimizing GPU energy efficiency with 3D die-stacking graphics memory and reconfigurable memory interface](W1990962327.md) - Complete extracted-text review.
 - [The role of emotion in believable agents](W1993584577.md) - Complete extracted-text review.
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
@@ -2931,6 +2932,7 @@
 - [Cache-Craft: Managing Chunk-Caches for Efficient Retrieval-Augmented Generation](source-0fad6af3f26827a6f8c4a7970b37fd17b2fbff0cc62e406f89ea18b40253a6e4.md) - Complete extracted-text review.
 - [Octopus v2: On-device language model for super agent](source-0fafe80c29dafb46ed957174874d0f35436130681e18d78b27da1092fc69600d.md) - Complete extracted-text review.
 - [Energy-Aware FPGA Implementation of Spiking Neural Network with LIF Neurons](source-0fbe1c9de2a65a23849325f876c7d8ab243edce252d3c8332cb9d1e08dd3b7d3.md) - Complete extracted-text review.
+- [A Learning Based Transportation Oriented Simulation System](source-101df6573b67b37972b29a93e3ce650da6588c6751abce4b81302c7230a2cf0e.md) - Complete extracted-text review.
 - [Greener yet Powerful: Taming Large Code Generation Models with Quantization](source-105efd944fff4a67a405edbf9e9de7274a2776854667e1ec936225eb5810405b.md) - Complete extracted-text review.
 - [Interpretability at Scale: Identifying Causal Mechanisms in Alpaca](source-108650298313d5eaa5f6628b9ab177b58879356d2d57c097c3eb764802e3ec4b.md) - Complete extracted-text review.
 - [AI safety via debate](source-10956dd36fcbcc8d9b2c6f1b9dd16f954a70f5195a874625215659f6cc80b09f.md) - Complete extracted-text review.
@@ -3411,6 +3413,7 @@
 - [TALLRec: An Effective and Efficient Tuning Framework to Align Large Language Model with Recommendation](source-6e823a911ee3311b76486b39fbeb129d788471913cac85d2e3cc7a49d919b974.md) - Complete extracted-text review.
 - [AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems](source-6ea8a36dbb990f1dcbb6a399de2a185b1be2b6558e89e8680e6bc123dad0fc8e.md) - Complete extracted-text review.
 - [Parameter-Efficient Sparsity for Large Language Models Fine-Tuning](source-6edc81722201062036fa1643c120ec15d9884f7f4ab31ba448e00c2f4a231ef6.md) - Complete extracted-text review.
+- [The impact of basic public services on the distribution of income in european countries](source-6f1da6b1c2cf9d7bad5f702e7fd3a840ee7efd2c66dc4bbfc0e8003867756361.md) - Complete extracted-text review.
 - [InternLM2 Technical Report](source-6f74ecbeb152b77e653f7037d9237616341aa591d18a3e3e7303700baf71f346.md) - Complete extracted-text review.
 - [Assessing BERT's Syntactic Abilities](source-6f8aa46f68d7c529bdc4aa35d9db8653ddd2acb03a2280a697fb053811d9fa72.md) - Complete extracted-text review.
 - [On the Multi-turn Instruction Following for Conversational Web Agents](source-6fa7f042b274859e483ceea7f93412ce05e602b492eef58f2b36d6b5ec42224d.md) - Complete extracted-text review.
