@@ -136,6 +136,7 @@
 - [An Input Output HMM Architecture](W2161523118.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
 - [Adapting boosting for information retrieval measures](W2162059449.md) - Complete extracted-text review.
+- [Seeing stars: exploiting class relationships for sentiment categorization with respect to rating scales](W2163455955.md) - Complete extracted-text review.
 - [High Throughput CABAC Entropy Coding in HEVC](W2167359416.md) - Complete extracted-text review.
 - [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
 - [Semi-supervised Sequence Learning](W2170973209.md) - Complete extracted-text review.
@@ -149,6 +150,7 @@
 - [On Learning to Think: Algorithmic Information Theory for Novel Combinations of Reinforcement Learning Controllers and Recurrent Neural World Models](W2188233853.md) - Complete extracted-text review.
 - [Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism](W2229833550.md) - Complete extracted-text review.
 - [Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation](W2242818861.md) - Complete extracted-text review.
+- [A SICK cure for the evaluation of compositional distributional semantic models](W2250790822.md) - Complete extracted-text review.
 - [A Repository of State of the Art and Competitive Baseline Summaries for Generic News Summarization](W2250829779.md) - Complete extracted-text review.
 - [Solving General Arithmetic Word Problems](W2251935656.md) - Complete extracted-text review.
 - [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](W2251939518.md) - Complete extracted-text review.
@@ -158,6 +160,7 @@
 - [Asynchronous Methods for Deep Reinforcement Learning](W2260756217.md) - Complete extracted-text review.
 - [Pixel Recurrent Neural Networks](W2267126114.md) - Complete extracted-text review.
 - [Long Short-Term Memory-Networks for Machine Reading](W2267186426.md) - Complete extracted-text review.
+- [Learning Distributed Representations of Sentences from Unlabelled Data](W2271328876.md) - Complete extracted-text review.
 - [TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems](W2271840356.md) - Complete extracted-text review.
 - [Improving Neural Machine Translation Models with Monolingual Data](W2284660317.md) - Complete extracted-text review.
 - [Deep Reinforcement Learning from Self-Play in Imperfect-Information Games](W2291986326.md) - Complete extracted-text review.
@@ -199,8 +202,10 @@
 - [Learning Recurrent Span Representations for Extractive Question Answering](W2556691798.md) - Complete extracted-text review.
 - [Enhancing reproducibility for computational methods](W2560471521.md) - Complete extracted-text review.
 - [Paying More Attention to Attention: Improving the Performance of Convolutional Neural Networks via Attention Transfer](W2561238782.md) - Complete extracted-text review.
+- [Measuring the Similarity of Sentential Arguments in Dialog](W2564074212.md) - Complete extracted-text review.
 - [Language Modeling with Gated Convolutional Networks](W2567070169.md) - Complete extracted-text review.
 - [Improving Neural Language Models with a Continuous Cache](W2571859396.md) - Complete extracted-text review.
+- [Task-Oriented Intrinsic Evaluation of Semantic Textual Similarity](W2572185161.md) - Complete extracted-text review.
 - [Prediction with a Short Memory](W2572743863.md) - Complete extracted-text review.
 - [RL$^2$: Fast Reinforcement Learning via Slow Reinforcement Learning](W2578206533.md) - Complete extracted-text review.
 - [PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications](W2581236139.md) - Complete extracted-text review.
@@ -318,6 +323,7 @@
 - [Lightweight Adaptive Mixture of Neural and N-gram Language Models](W2798540241.md) - Complete extracted-text review.
 - [Universal Language Model Fine-tuning for Text Classification](W2798812533.md) - Complete extracted-text review.
 - [VirtualHome: Simulating Household Activities Via Programs](W2799002257.md) - Complete extracted-text review.
+- [Learning Thematic Similarity Metric Using Triplet Networks](W2799051010.md) - Complete extracted-text review.
 - [GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding](W2799054028.md) - Complete extracted-text review.
 - [Intracranial Error Detection via Deep Learning](W2801172796.md) - Complete extracted-text review.
 - [Online normalizer calculation for softmax](W2801655600.md) - Complete extracted-text review.
@@ -445,6 +451,7 @@
 - [Real-Time Open-Domain Question Answering with Dense-Sparse Phrase Index](W2950729111.md) - Complete extracted-text review.
 - [XLNet: Generalized Autoregressive Pretraining for Language Understanding](W2950813464.md) - Complete extracted-text review.
 - [Speeding up Convolutional Neural Networks with Low Rank Expansions](W2950967261.md) - Complete extracted-text review.
+- [Classification and Clustering of Arguments with Contextualized Word Embeddings](W2951281253.md) - Complete extracted-text review.
 - [HOList: An Environment for Machine Learning of Higher-Order Theorem Proving](W2951286161.md) - Complete extracted-text review.
 - [Right for the Wrong Reasons: Diagnosing Syntactic Heuristics in Natural Language Inference](W2951286828.md) - Complete extracted-text review.
 - [Unsupervised Feature Learning via Non-Parametric Instance Discrimination](W2951292523.md) - Complete extracted-text review.
@@ -486,6 +493,7 @@
 - [Learning Fast Algorithms for Linear Transforms Using Butterfly Factorizations](W2963061092.md) - Complete extracted-text review.
 - [Building Generalizable Agents with a Realistic and Rich 3D Environment](W2963088756.md) - Complete extracted-text review.
 - [Hierarchical Neural Story Generation](W2963096510.md) - Complete extracted-text review.
+- [Learning Semantic Textual Similarity from Conversations](W2963149412.md) - Complete extracted-text review.
 - [The Marginal Value of Adaptive Gradient Methods in Machine Learning](W2963208657.md) - Complete extracted-text review.
 - [Fast approximate nearest neighbor search with the navigating spreading-out graph](W2963284996.md) - Complete extracted-text review.
 - [Know What You Don’t Know: Unanswerable Questions for SQuAD](W2963323070.md) - Complete extracted-text review.
