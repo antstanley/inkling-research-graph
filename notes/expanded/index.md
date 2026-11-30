@@ -4025,6 +4025,7 @@
 - [Evaluating CLIP: Towards Characterization of Broader Capabilities and Downstream Implications](source-ba03e647aaf395a0ccdbcfb8511728474c2e152403d367c7104059bb40b9d6ea.md) - Complete extracted-text review.
 - [MobileSteward: Integrating Multiple App-Oriented Agents with Self-Evolution to Automate Cross-App Instructions](source-ba2ed44db7ef908ae79687bbe5e0ee3d793e278a7f8c179ea1a43e96275907ab.md) - Complete extracted-text review.
 - [Linear Representations of Sentiment in Large Language Models](source-ba543efacdb2b1c692060653a796578a99386b887a2ab0accabff5964397e9ee.md) - Complete extracted-text review.
+- [Efficient Graph-Based Energy Minimization Methods in Computer Vision](source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6.md) - Source-linked findings.
 - [Improving Transformer Models by Reordering their Sublayers](source-ba73e565a4a223a32946b2758cd57de28faedb5e1a9d634ff9486588b9878d24.md) - Complete extracted-text review.
 - [ScribeAgent: Towards Specialized Web Agents Using Production-Scale Workflow Data](source-ba77b5d34861c25c373dbc087c8f05d7fb7d81bc0fef2edfef547b5b88c596cb.md) - Complete extracted-text review.
 - [Information Flow Routes: Automatically Interpreting Language Models at Scale](source-ba949f7a0e398ba27d5386834e0a82fb31f745bd8a55c160ee70ae26f81720d7.md) - Complete extracted-text review.

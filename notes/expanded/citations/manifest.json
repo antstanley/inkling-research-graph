@@ -1,8 +1,8 @@
 {
   "format": "Ordered gzip parts of one UTF-8 TSV file",
   "original_file": "citations.tsv",
-  "original_bytes": 98273268,
-  "original_sha256": "61fdcbb37872cb978ed3f4b0efe2fea5e2151314946a2070d5af7b6926e04a43",
+  "original_bytes": 98298055,
+  "original_sha256": "d57bb99ba55289335ab250685206a2b0e101e0d1b23d3e02a9408e3268969007",
   "parts": [
     "part-00001-c49b41fb39343378.tsv.gz",
     "part-00002-e5ce9a764a8302de.tsv.gz",
@@ -24,9 +24,9 @@
     "part-00018-b32f0aa571b43e73.tsv.gz",
     "part-00019-b26570f24708f80d.tsv.gz",
     "part-00020-94b569a2e14bb7d1.tsv.gz",
-    "part-00021-4dd3460f9789c4ba.tsv.gz",
-    "part-00022-e164d3d44e791c5d.tsv.gz",
-    "part-00023-8cdc0862bebf4775.tsv.gz",
-    "part-00024-6c4dccd62c0e5b58.tsv.gz"
+    "part-00021-ed65f29e8d971c0e.tsv.gz",
+    "part-00022-1909cc55b5ef82d6.tsv.gz",
+    "part-00023-42ae811c8f5efba2.tsv.gz",
+    "part-00024-7ef84cb131a768b1.tsv.gz"
   ]
 }
