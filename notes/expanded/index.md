@@ -3000,6 +3000,7 @@
 - [QAConv: Question Answering on Informative Conversations](source-0711ef062f85b200997df74acdec70513d01c3088ed15db20eb07a181e60c529.md) - Complete extracted-text review.
 - [RecMind: Large Language Model Powered Agent For Recommendation](source-071f5ebd910c3402673b7638d6b369ef75a024f235237804959e66de9f4a1f8e.md) - Complete extracted-text review.
 - [A Survey of the State of Explainable AI for Natural Language Processing](source-072fc972bfc4c9b1cc83fd8c5c6efb98e84b9691cfc08f22d97b069e37a33b2c.md) - Complete extracted-text review.
+- [Promises and Pitfalls of Black-Box Concept Learning Models](source-0777c161a14a2067972b8e7b8abfa4ee8bc7c60f8f934d04714ed3358b73d74b.md) - Complete extracted-text review.
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](source-079419941d68b1d7ae71438375774bb01a1e44072b0efef5fe626d5688621150.md) - Complete extracted-text review.
 - [Compositional Explanations of Neurons](source-07a4db6919c6b61adc42e2236d64a113786a3a27c8932b228583dd48c9e33a92.md) - Complete extracted-text review.
 - [Large Language Models for Software Engineering: Survey and Open Problems](source-07e0f486071f57bf5985d2fc232937bf51d8faf1026ba036315c20c43b456cd4.md) - Complete extracted-text review.
@@ -3463,10 +3464,12 @@
 - [Language Model Crossover: Variation through Few-Shot Prompting](source-5a2bbb98b523158fe74efa9c5563e57d8fb00916b47bff185f2f0f9478d2c902.md) - Complete extracted-text review.
 - [Mapping Instructions and Visual Observations to Actions with Reinforcement Learning](source-5a409b9154dc9b136cca419d6c6cf888be4db45dd3e3d7a1ee71047dcde95d18.md) - Complete extracted-text review.
 - [Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](source-5a702836097de0474ee7376ae8dc6b1882d9d004d27dab178c15b965f10f7bae.md) - Complete extracted-text review.
+- [Implicit Representations of Meaning in Neural Language Models](source-5aa86c0cadd191e4115a579c8a712ad55e67b500732c97bb113d7e17051bfa07.md) - Complete extracted-text review.
 - [Fast Neural Networks with Circulant Projections](source-5adce902817f4e03934fe0f7a1afc7ca08b3394788afc8098e36f64a6b8213e6.md) - Complete extracted-text review.
 - [A Tourist Guide through Treewidth](source-5b8bb35781e50106640a2d64ded85ad8c0ca6582214488b19e53f9eb3eca73cf.md) - Complete extracted-text review.
 - [SyntaxShap: Syntax-aware Explainability Method for Text Generation](source-5b8e2a99db4ab65552f9c3f502fee910a7194eb26c34e799d284b8f1c8769a32.md) - Complete extracted-text review.
 - [Online Adaptation of Language Models with a Memory of Amortized Contexts](source-5b9571c8ebab7f964d91d516b1c13de6418bb891d7519f0fb8e0d04525196f72.md) - Complete extracted-text review.
+- [On Fairness and Interpretability](source-5bb45c9f92611a84d1725a35a914a88e718dc17c2cbe2d2025dcd799e8e8f427.md) - Complete extracted-text review.
 - [AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials](source-5bc17cd1f18b498ad919e557e357833265f6a62a4dfa904a756b3f633a49b947.md) - Complete extracted-text review.
 - [EIE: Efficient Inference Engine on Compressed Deep Neural Network](source-5bceb94184badd1306f64ebe531239e54581d825b09d307544436c5af5dfd62a.md) - Complete extracted-text review.
 - [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](source-5be543875d64ee737af6717266bb7d72c32fe9e59ae239b9873f7461d342504c.md) - Complete extracted-text review.
