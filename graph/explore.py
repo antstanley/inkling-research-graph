@@ -89,15 +89,30 @@ for key, path, title, url in db.execute('''SELECT id, reading_evidence,
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
 # Retain flagged metadata conflicts and distinct local edition notes separately.
 verified = ROOT/'crawl/verified-bibliographies.tsv'
+verified_rows = list(citation_rows(verified)) if verified.is_file() else []
 correction_file = ROOT/'notes/expanded/source-target-corrections.tsv'
 source_corrections = list(citation_rows(correction_file)) if correction_file.is_file() else []
 unresolved_editions = {
-    row['target'].lower().rstrip('/') for row in citation_rows(verified)
+    row['target'].lower().rstrip('/') for row in verified_rows
     if row['target'].startswith('https://arxiv.org/abs/')
     and (row['relation'].endswith('revision unresolved')
          or row['relation'].casefold().startswith(('arxiv family verified', 'unpinned arxiv family.'))
          or row['relation'] == 'family verified; citation does not specify a revision')
-} if verified.is_file() else set()
+}
+verified_family_editions = defaultdict(set)
+for row in verified_rows:
+    locator = row['source_locator']
+    family = re.fullmatch(r'https://arxiv\.org/abs/(\d{4}\.\d{4,5})', locator)
+    if not family or row['citing_note'].casefold() != 'doi:10.48550/arxiv.' + family[1]:
+        continue
+    target = works.get(row['target'], row['target'])
+    resource = note_resources.get(target, target)
+    edition = re.fullmatch(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5})(v\d+)(?:\.pdf)?', resource)
+    if edition and edition[1] == family[1]:
+        verified_family_editions[locator].add(edition[2])
+unresolved_editions.update(
+    locator for locator, editions in verified_family_editions.items() if len(editions) > 1
+)
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
 if index_occurrences.is_file():
     unresolved_editions.update(
