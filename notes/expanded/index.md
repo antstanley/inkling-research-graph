@@ -92,6 +92,7 @@
 - [Finding Structure in Time](W2110485445.md) - Complete extracted-text review.
 - [Enforcing transitivity in coreference resolution](W2112220279.md) - Complete extracted-text review.
 - [Comparing Knowledge Sources for Nominal Anaphora Resolution](W2116475692.md) - Complete extracted-text review.
+- [Bayesian classification with Gaussian processes](W2117063635.md) - Complete extracted-text review.
 - [First draft of a report on the EDVAC](W2117489143.md) - Complete extracted-text review.
 - [Capturing salience with a trainable cache model for zero-anaphora resolution](W2118825025.md) - Complete extracted-text review.
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
@@ -117,6 +118,7 @@
 - [Fast app launching for mobile devices using predictive user context](W2133253683.md) - Complete extracted-text review.
 - [Neural Machine Translation by Jointly Learning to Align and Translate](W2133564696.md) - Complete extracted-text review.
 - [Variational Bayesian Learning of ICA with Missing Data](W2139111279.md) - Complete extracted-text review.
+- [Nonlinear Component Analysis as a Kernel Eigenvalue Problem](W2140095548.md) - Complete extracted-text review.
 - [The viterbi algorithm](W2142384583.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
