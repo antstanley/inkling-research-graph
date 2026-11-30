@@ -3,6 +3,7 @@
 - [Coreference or Not: A Twin Model for Coreference Resolution](W118352988.md) - Complete extracted-text review.
 - [SVMTorch: Support Vector Machines for Large-Scale Regression Problems](W1486089539.md) - Complete extracted-text review.
 - [A design-centred framework for social human-robot interaction](W1487719657.md) - Complete extracted-text review.
+- [Generating Natural Language Summaries from Multiple On-Line Sources](W1497212108.md) - Complete extracted-text review.
 - [Fight, Flight, or Negotiate: Believable Strategies for Conversing Under Crisis](W1497503445.md) - Selected abstract passages.
 - [VAX-11/780: A Virtual Address Extension to the DEC PDP-11 Family](W1501021587.md) - Complete extracted-text review.
 - [Show, Attend and Tell: Neural Image Caption Generation with Visual Attention](W1514535095.md) - Complete extracted-text review.
@@ -146,6 +147,7 @@
 - [On Learning to Think: Algorithmic Information Theory for Novel Combinations of Reinforcement Learning Controllers and Recurrent Neural World Models](W2188233853.md) - Complete extracted-text review.
 - [Multi-Way, Multilingual Neural Machine Translation with a Shared Attention Mechanism](W2229833550.md) - Complete extracted-text review.
 - [Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation](W2242818861.md) - Complete extracted-text review.
+- [A Repository of State of the Art and Competitive Baseline Summaries for Generic News Summarization](W2250829779.md) - Complete extracted-text review.
 - [Solving General Arithmetic Word Problems](W2251935656.md) - Complete extracted-text review.
 - [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](W2251939518.md) - Complete extracted-text review.
 - [Semantic Parsing on Freebase from Question-Answer Pairs](W2252136820.md) - Complete extracted-text review.
@@ -241,6 +243,7 @@
 - [MEMEN: Multi-layer Embedding with Memory Networks for Machine Comprehension](W2739749670.md) - Complete extracted-text review.
 - [Learned in Translation: Contextualized Word Vectors](W2740711318.md) - Complete extracted-text review.
 - [A Downsampled Variant of ImageNet as an Alternative to the CIFAR datasets](W2741430497.md) - Complete extracted-text review.
+- [Best-Worst Scaling More Reliable than Rating Scales: A Case Study on Sentiment Intensity Annotation](W2741691725.md) - Complete extracted-text review.
 - [Android Apps and User Feedback: A Dataset for Software Evolution and Quality Improvement](W2741764761.md) - Selected source passages.
 - [Skip RNN: Learning to Skip State Updates in Recurrent Neural Networks](W2749590927.md) - Complete extracted-text review.
 - [StarCraft II: A New Challenge for Reinforcement Learning](W2749807327.md) - Complete extracted-text review.
@@ -336,8 +339,10 @@
 - [QuAC: Question Answering in Context](W2888302696.md) - Complete extracted-text review.
 - [Dissecting Contextual Word Embeddings: Architecture and Representation](W2888329843.md) - Complete extracted-text review.
 - [Don’t Give Me the Details, Just the Summary! Topic-Aware Convolutional Neural Networks for Extreme Summarization](W2888482885.md) - Complete extracted-text review.
+- [Summarizing Opinions: Aspect Extraction Meets Sentiment Prediction and They Are Both Weakly Supervised](W2888507208.md) - Complete extracted-text review.
 - [Meta-Learning for Low-Resource Neural Machine Translation](W2888541716.md) - Complete extracted-text review.
 - [Collecting Diverse Natural Language Inference Problems for Sentence Representation Evaluation](W2889468083.md) - Complete extracted-text review.
+- [Bottom-Up Abstractive Summarization](W2889518897.md) - Complete extracted-text review.
 - [HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering](W2889787757.md) - Complete extracted-text review.
 - [Texar: A Modularized, Versatile, and Extensible Toolkit for Text Generation](W2889862754.md) - Complete extracted-text review.
 - [Simple Recurrent Units for Highly Parallelizable Recurrence](W2890177507.md) - Complete extracted-text review.
@@ -365,6 +370,7 @@
 - [Pitfalls of Graph Neural Network Evaluation](W2900470550.md) - Complete extracted-text review.
 - [GPipe: Easy Scaling with Micro-Batch Pipeline Parallelism](W2901299405.md) - Complete extracted-text review.
 - [Generating High Fidelity Images with Subscale Pixel Networks and Multidimensional Upscaling](W2902630600.md) - Complete extracted-text review.
+- [Adapting Neural Single-Document Summarization Model for Abstractive Multi-Document Summarization: A Pilot Study](W2902706465.md) - Complete extracted-text review.
 - [A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play](W2902907165.md) - Complete extracted-text review.
 - [An Empirical Model of Large-Batch Training](W2903697572.md) - Complete extracted-text review.
 - [Pay Less Attention with Lightweight and Dynamic Convolutions](W2908336025.md) - Complete extracted-text review.
@@ -473,6 +479,7 @@
 - [Target-driven visual navigation in indoor scenes using deep reinforcement learning](W2962887844.md) - Complete extracted-text review.
 - [Cognitive Graph for Multi-Hop Reading Comprehension at Scale](W2962922117.md) - Complete extracted-text review.
 - [Visualizing the Loss Landscape of Neural Nets](W2962933129.md) - Complete extracted-text review.
+- [Adapting the Neural Encoder-Decoder Framework from Single to Multi-Document Summarization](W2962946054.md) - Complete extracted-text review.
 - [Reading Wikipedia to Answer Open-Domain Questions](W2962985038.md) - Complete extracted-text review.
 - [Learning Fast Algorithms for Linear Transforms Using Butterfly Factorizations](W2963061092.md) - Complete extracted-text review.
 - [Building Generalizable Agents with a Realistic and Rich 3D Environment](W2963088756.md) - Complete extracted-text review.
