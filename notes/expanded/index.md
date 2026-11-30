@@ -86,21 +86,31 @@
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
 - [Practical prediction and prefetch for faster access to applications on mobile phones](W2102346651.md) - Complete extracted-text review.
 - [An introduction to hidden Markov models](W2105594594.md) - Complete extracted-text review.
+- [Corpus-based identification of non-anaphoric noun phrases](W2107232048.md) - Complete extracted-text review.
 - [Unsupervised Learning of Contextual Role Knowledge for Coreference Resolution](W2109286446.md) - Complete extracted-text review.
 - [Finding Structure in Time](W2110485445.md) - Complete extracted-text review.
+- [Enforcing transitivity in coreference resolution](W2112220279.md) - Complete extracted-text review.
+- [Comparing Knowledge Sources for Nominal Anaphora Resolution](W2116475692.md) - Complete extracted-text review.
 - [First draft of a report on the EDVAC](W2117489143.md) - Complete extracted-text review.
+- [Capturing salience with a trainable cache model for zero-anaphora resolution](W2118825025.md) - Complete extracted-text review.
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
+- [Kernel-based pronoun resolution with structured syntactic knowledge](W2121028468.md) - Complete extracted-text review.
 - [TAGME: on-the-fly annotation of short text fragments (by wikipedia entities)](W2123142779.md) - Complete extracted-text review.
 - [CueFlik: interactive concept learning in image search](W2124332348.md) - Complete extracted-text review.
+- [Unsupervised models for coreference resolution](W2124700572.md) - Complete extracted-text review.
 - [Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks](W2126004407.md) - Complete extracted-text review.
 - [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](W2126209950.md) - Complete extracted-text review.
 - [Neural networks and physical systems with emergent collective computational abilities.](W2128084896.md) - Complete extracted-text review.
 - [SPGrid: a sparse paged grid structure applied to adaptive smoke simulation](W2128943711.md) - Complete extracted-text review.
+- [Conundrums in noun phrase coreference resolution: making sense of the state-of-the-art](W2128996912.md) - Complete extracted-text review.
 - [Arithmetic Coding for Data Compression](W2129652681.md) - Complete extracted-text review.
+- [Joint Determination of Anaphoricity and Coreference Resolution using Integer Programming](W2130031580.md) - Complete extracted-text review.
 - [Sparsity: Optimization Framework for Sparse Matrix Kernels](W2130289795.md) - Complete extracted-text review.
 - [Supervised Noun Phrase Coreference Research: The First Fifteen Years](W2130848543.md) - Complete extracted-text review.
 - [Sequence to Sequence Learning with Neural Networks](W2130942839.md) - Complete extracted-text review.
+- [A mention-synchronous coreference resolution algorithm based on the Bell tree](W2131340601.md) - Complete extracted-text review.
 - [Speeding-up Convolutional Neural Networks Using Fine-tuned CP-Decomposition](W2131524184.md) - Complete extracted-text review.
+- [Evaluating automated and manual acquisition of anaphora resolution strategies](W2131554698.md) - Complete extracted-text review.
 - [Video Google: a text retrieval approach to object matching in videos](W2131846894.md) - Complete extracted-text review.
 - [On the resemblance and containment of documents](W2132069633.md) - Complete extracted-text review.
 - [Fast app launching for mobile devices using predictive user context](W2133253683.md) - Complete extracted-text review.
