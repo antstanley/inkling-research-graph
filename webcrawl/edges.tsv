@@ -1,6 +1,7 @@
 source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
+https://aclanthology.org/2024.acl-long.702.pdf	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
