@@ -5,11 +5,16 @@ https://aclanthology.org/2022.acl-long.375.pdf	W4285272557	retrieved_pdf_title_v
 https://aclanthology.org/2022.coling-1.414.pdf		retrieved_pdf_title_verified	10	738773	aecc2da020b034fd070c009287c155e0285522c0a099b2aa02317f6a501af5ed
 https://aclanthology.org/2022.emnlp-main.388.pdf	W4385572883	retrieved_pdf_title_verified	17	830351	bdbbed652c0756380ceb1b85fdd2019f94357fd8134dec03a8463db49a72292c
 https://aclanthology.org/2022.tacl-1.31.pdf	W3190126809	retrieved_pdf_title_verified	16	883367	c0d8b89636bcbca4972b55ab68f014eb20f74c4b9a4fcf126ca68d7f2ec1e753
+https://aclanthology.org/2023.acl-long.250.pdf		retrieved_pdf_title_verified	13	1425352	742f57da20a9d882ac04d08408dad79752db505ad66a7c9e30ea237b690ce300
 https://aclanthology.org/2023.tacl-1.75.pdf	W4388778348	retrieved_pdf_title_verified	16	1086241	f362315850daf675ec3e72c42adab8f9356a6c6b478a118cc569590e1c62b70f
 https://aclanthology.org/2024.lrec-main.188.pdf	W7131800284	retrieved_pdf_title_verified	14	528475	bc94aef3ad268ff446e5bc14ccc3bbf0c1b65722a8bba18e1e92e48d6add1d1f
 https://aclanthology.org/2024.tacl-1.9.pdf	W4391876619	retrieved_pdf_title_verified	17	2609413	f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b
+https://aclanthology.org/N18-2049.pdf		retrieved_pdf_title_verified	6	250474	7071f8dd79b621fb465021592d3de47dc2ff5a56ed658b0ba2cb4c48c02c0e1d
 https://aclanthology.org/Q17-1010.pdf	W2493916176	retrieved_pdf_title_verified	12	2298841	608995c8a253c2189e95d819269f9a2a46dda52ca95ab37fe6916ff7ec5309bc
 https://aclanthology.org/Q18-1023.pdf	W2779681640	retrieved_pdf_title_verified	12	176679	9867e2c4f78b8bc1b1da388f44566bb12ac0581142ac3dcc4036a6eada5048a9
+https://aclanthology.org/S19-1027.pdf		retrieved_pdf_title_verified	6	234811	f8a3a73c217dadff0aa6cdedab357d8241489710f92db2c7ddd94ff9366d95d2
+https://aclanthology.org/T75-2022.pdf	W4234080245	retrieved_pdf_visual_title_verified	13	1142532	2ae0cb4fea7d72a05f1517a595a65306b2d818e54024bbf461282f05c4d6f9e1
+https://aclanthology.org/W19-5403.pdf		retrieved_pdf_title_verified	25	472413	1cdcfb84245553cbb6be14abfcff7b915ffad5c6f7f590fc6661bd71dc68589f
 https://aiichironakano.github.io/cs596/Rajbhandari-ZeRO-SC20.pdf		retrieved_pdf_sc20_format_verified	16	965205	0dd73a9492d0e2a15a11ddd9d07893c4d0530566bed4e446e9a3e7790f90f336
 https://arxiv.org/pdf/1204.0140v1		retrieved_pdf_title_verified	231	1547819	a6743e973b4cb13df47ab8e0b86897666fc0c66e2515cd697d8caf06fa221f5c
 https://arxiv.org/pdf/1204.3982v1		retrieved_pdf_title_verified	17	724363	a29825d309efb17dc5e3dc6c9610a7510975f67a63f37b3463b89dbde4b2b001
@@ -40,6 +45,7 @@ https://arxiv.org/pdf/1503.00759v1		retrieved_pdf_title_verified	18	610103	088da
 https://arxiv.org/pdf/1503.02364v1		retrieved_pdf_title_verified	12	458422	fedc92b9c8bf9173ba41dbb911a66e79d65772f15512e8f27d068d0c27e72471
 https://arxiv.org/pdf/1503.05079v1		retrieved_pdf_title_verified	8	3170221	197583d185804dae06ad8711992ec6d5a974c451ed963398ff9d00cfcbcf7af8
 https://arxiv.org/pdf/1504.07488v1		retrieved_pdf_title_verified	9	488879	651c37e0e2faef66529eb27bc7493eab282095880d07e60229df71656fa0c2ff
+https://arxiv.org/pdf/1506.01066v2		retrieved_pdf_title_verified	10	1025290	f62fb488fcc3bf4b5ca1745b931a73c393ebe61f7b4aca266a366df70d96dbe9
 https://arxiv.org/pdf/1506.01497v2		retrieved_pdf_title_verified	10	2390803	7cd73415efcf39fe60c46df94564c404b17dbffdda4a3347390c6334b06a7e90
 https://arxiv.org/pdf/1506.02351v7		retrieved_pdf_title_verified	11	679390	25f63258d8e70e97bbc6abd660c3dfd1ca8ad112e86bbeac29245653c06e9115
 https://arxiv.org/pdf/1506.04757v1		retrieved_pdf_title_verified	11	6998696	bb2da6b2c72ea171504bf4a39e881ed3f672099806f829dbc360aafc95222e7f
@@ -90,21 +96,27 @@ https://arxiv.org/pdf/1610.02915v4		retrieved_pdf_title_verified	9	5673882	64f31
 https://arxiv.org/pdf/1611.00712v3		retrieved_pdf_title_verified	20	858710	56864ffef78fff2d511b0b468f01367d6909e13f8b18d20a293143c77f7a1e60
 https://arxiv.org/pdf/1611.01578v1		retrieved_pdf_title_verified	15	719865	55dc546e2f97904fb8c2b001c85ffe0a7a0c19cdac8a74f63c37c90f1ff69cdd
 https://arxiv.org/pdf/1611.01838v1		retrieved_pdf_title_verified	14	558499	87619134c4a87549f9704c38b0b4c2c1744d918b7fb156cda8e4b3200d3fc004
+https://arxiv.org/pdf/1612.03969v3		retrieved_pdf_title_verified	15	221624	d934fb73eef62160743831ed12b847aa5610f5943ef3c11ca0d4793d08402ec8
 https://arxiv.org/pdf/1702.04595v1		retrieved_pdf_title_verified	12	8866581	bbb2d2d8f5f03eefef15aa4b02d6810d720e12d759a58c1d3abb36b1f5c74d57
 https://arxiv.org/pdf/1702.08608v2		retrieved_pdf_title_verified	13	917956	c7b34800ab4bf2964c0f46fc1cae3939c6d1e7fc6e8863180698a3f2fe40de28
 https://arxiv.org/pdf/1702.08734v1	W2593864460	retrieved_pdf_title_verified	12	1233821	89b2371b261846059d416bdf1423b15a6e3cc7d1b2d5dc2729ee5f6c3399049a
 https://arxiv.org/pdf/1703.05051v1		retrieved_pdf_title_verified	58	8362744	41a8b76fba43456a7641e9ccb488ee45df257ce2ab5b50c4b4b8b4cc1ec749e8
+https://arxiv.org/pdf/1703.05175v2		retrieved_pdf_title_verified	13	584463	c666e006cb450602a1b71d100766c21c970061ed6b3c2c7b2a7a6cdb85b32acc
 https://arxiv.org/pdf/1704.04327v1		retrieved_pdf_title_verified	12	336068	4aa29898f73d859bf201295cfaf4b905c8904e85b1247ed42d4e0bdf50ccc145
 https://arxiv.org/pdf/1704.04861v1		retrieved_pdf_title_verified	9	941241	9fd87b02ecc96c1ecf2b8c2166faf969a2acb187ab3e1e9333b26d226387ff55
 https://arxiv.org/pdf/1704.07156v1		retrieved_pdf_title_verified	10	458047	c43e5ade1f1311aadca66e2738644077956d81e50b92b498c09b26919063ac6d
+https://arxiv.org/pdf/1704.08795v2		retrieved_pdf_title_verified	16	2653325	43fe3866a49c4b8cbb042f0bb9fd76d1856a966099297c989ce0deed97cc467e
 https://arxiv.org/pdf/1705.06950v1		retrieved_pdf_title_verified	22	2432457	af6f03ec60374ba2974e0a8a52b080834b3da49172eb5f2490c6b9c189071541
 https://arxiv.org/pdf/1705.10272v1		retrieved_pdf_title_verified	3	59112	5bcc0b6d537af88068e46bb16f75c6b1dd14734496f13f71e7cb4f7715c2fd8b
 https://arxiv.org/pdf/1706.01427v1		retrieved_pdf_title_verified	16	1438944	c115123a511418ab46f04c4f9f78b6a569712960dbe9ca596d4edd6f0686d521
+https://arxiv.org/pdf/1707.01495v3		retrieved_pdf_title_verified	15	2464277	89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04
 https://arxiv.org/pdf/1707.09533v1		retrieved_pdf_title_verified	8	126691	0ecdcd10a5f324a9f3c5fe6709f328ac8a0f564b46b004a147fd8c14095a498e
 https://arxiv.org/pdf/1710.03368v1		retrieved_pdf_title_verified	8	2971223	e30c412505af706d0421dc57c84186e0bc25a1dc6a2301096a21193afd9d52c2
+https://arxiv.org/pdf/1710.11469v5		retrieved_pdf_title_verified	57	4921455	fbcc2a25259f5f42a3c2d6c6080a9d3bae5ee60802ff4c69391f4116468ddb96
 https://arxiv.org/pdf/1711.03902v1		retrieved_pdf_title_verified	58	650502	27eb325018990faf0028d94578077ac7074f2985ef3f4400894ad1bfaca1aa56
 https://arxiv.org/pdf/1712.01312v2		retrieved_pdf_title_verified	13	752872	604b978bb12d7d5f07c6188df091f32efc28319b06d14b8e54dba013d25abfb8
 https://arxiv.org/pdf/1712.02217v1	W2775750045	retrieved_pdf_verified_selected_abstract_review	9	1313197	d903872ae0fea4baf039637445cadd58aac66e33d0c8c713dab2026cf556c935
+https://arxiv.org/pdf/1801.01401v5		retrieved_pdf_title_verified	36	10781114	a52724fbb6643f440fd9a85148c077a79d1b3ccb7bc4948b72c454bd608e0b21
 https://arxiv.org/pdf/1802.05668v1		retrieved_pdf_title_verified	21	411674	dc68df862164b05ef5f8aa5e8d2beddae4780db26e3af5dd7e8a8a74c2b9f11c
 https://arxiv.org/pdf/1802.05766v1		retrieved_pdf_title_verified	17	2173957	b2e5afadaf9691bf3fe15316c349a396cbcae246149a83198b3d84752d4e8d55
 https://arxiv.org/pdf/1802.08535v1		retrieved_pdf_title_verified	15	357778	ba5c944e59bf1b3bc7afe2e7f10d09db94d3ea11b6f9475b6ee66666b808cb31
@@ -114,7 +126,9 @@ https://arxiv.org/pdf/1805.03677v1		retrieved_pdf_title_verified	21	1642373	8be2
 https://arxiv.org/pdf/1806.03377v1		retrieved_pdf_title_verified	14	629717	8705b51efbb8b8a54162a9859cf78f56edb70fae3a51927dc534e48b61bcaf26
 https://arxiv.org/pdf/1806.03688v1		retrieved_pdf_title_verified	7	172193	ec5beb4965f93b535a719407d64fc76177fb82f9edf799a1730c5e764f7f29f5
 https://arxiv.org/pdf/1806.08804v4	W2811124557	retrieved_pdf_title_verified	11	2491999	5386956376d59632fdfefff1ce3a4d1b5457c07197bb30c4bfb67b5fcab9a80f
+https://arxiv.org/pdf/1806.10574v5		retrieved_pdf_title_verified	12	3273675	18dca6bccf2afe3b3fc9a27e7e0adb5f1b9de730542b73b77229d9704073d152
 https://arxiv.org/pdf/1807.09946v1		retrieved_pdf_title_verified	7	264872	ce4cb953bb0d295c132c87b336192d1ba1b693211645e6bc4c0774d1b14bd771
+https://arxiv.org/pdf/1808.00023v1		retrieved_pdf_title_verified	28	605614	09f3a62f5e28774b8536b4d9533fab90d9c753b0c26de5e5645b873e8443fa8e
 https://arxiv.org/pdf/1808.00508v1		retrieved_pdf_title_verified	15	1668897	72b2291ad97874c91d600cd1a2d759d1267f0e6a94f9191316768e0c55275337
 https://arxiv.org/pdf/1808.05326v1		retrieved_pdf_title_verified	15	4974243	f9cd1f1823050148fd80f2d296fbaf824b91ce93a009f5379c7c058f7e5bd724
 https://arxiv.org/pdf/1809.02836v1		retrieved_pdf_title_verified	10	379945	4c28655f5f8579db3028e7e722462aceb3111e9d7c38064c5fbe1b45b676c4c2
@@ -135,68 +149,94 @@ https://arxiv.org/pdf/1904.01554v1		retrieved_pdf_title_verified	10	358324	2f57b
 https://arxiv.org/pdf/1904.02225v1		retrieved_pdf_title_verified	10	1067519	5fc9bb08597fba4dc2149d431402a39d1637dd9a023405d4024ea8fb89ccda20
 https://arxiv.org/pdf/1904.03035v1		retrieved_pdf_title_verified	12	374794	951ebf7dfdf92b4894086407fa97f7fe29507e5e511252bc301c23f2243a3071
 https://arxiv.org/pdf/1904.08783v1		retrieved_pdf_title_verified	7	284286	233ba6cadc0daa75ae88a5e7e70b4c90ce7be43c24c9ec49377981484a18f7d1
+https://arxiv.org/pdf/1904.09080v2		retrieved_pdf_title_verified	29	989862	05420a39f83d80b812bc1010646691f0c505fb0b1cb0d2051faf755bf1e8ec4a
 https://arxiv.org/pdf/1905.07898v1		retrieved_pdf_title_verified	16	4922178	9366268ea9351b727c8583e01077aea08761fcfb90c81ef5bb0fb99afb388ca3
 https://arxiv.org/pdf/1905.09755v1		retrieved_pdf_title_verified	9	342672	739badc1816a5b481b0636ae74009053b298fa98b061d66bf555ea1431543baf
 https://arxiv.org/pdf/1905.10851v1		retrieved_pdf_title_verified	9	824630	6a087a5a5a2d05b88b422ef366ebf5967f290aac1b2f152b8fbccbacbd1d1d17
 https://arxiv.org/pdf/1905.12149v1		retrieved_pdf_title_verified	14	1437334	33a86289009a29dfc9291160bbff04d6641aaa1350698f1314698bb904369afd
+https://arxiv.org/pdf/1906.01618v2		retrieved_pdf_title_verified	23	9569034	15b0205b29185f1a22040d9b5e37ce7ffd69fb5b491307c029ff64e9a1fb8eef
 https://arxiv.org/pdf/1906.02059v1		retrieved_pdf_title_verified	7	391793	3c50fe20b9e8e6afa383f890e3023a2fcf05e9062f75942b3f8980be232be924
+https://arxiv.org/pdf/1906.02124v1		retrieved_pdf_title_and_edition_variant_verified	5	763529	705c3b466afaa5d2a7afc28b94c6d1c5258a924a12f7e1398c489e80fd4c7dfb
+https://arxiv.org/pdf/1906.02124v2		retrieved_pdf_title_and_edition_variant_verified	6	729224	12a08f0d9b1eb72a13d53bf6fa367e89dee8e55026e2269d3404095e87fde996
 https://arxiv.org/pdf/1906.02361v1		retrieved_pdf_title_verified	11	405431	6a9151e18c3c36dc2617d06d526b995fefd8c0fb7a7ae906801c16242913dd59
 https://arxiv.org/pdf/1906.02467v1		retrieved_pdf_title_verified	9	2928757	c2b002c78f26161e57132f23c349d460de50db2117436b264aeaf6af2903552d
 https://arxiv.org/pdf/1906.03731v1		retrieved_pdf_title_verified	21	1941517	21109d86207cc6fc8f547c35fc233e14f015ec5140cf95cc47f3988ef6a9e380
 https://arxiv.org/pdf/1906.05416v1	W2951632090	retrieved_pdf_title_verified	7	342007	ffef3a4d033e3b2b1284741ae07f5aa45687cc26ae6eba850c85b4cd8091acf8
+https://arxiv.org/pdf/1906.05433v2		retrieved_pdf_title_verified	111	2862028	132cdad1036648e8bb3bf13a0169ce8708d31fa9f4c0d041de55be38000a90bb
+https://arxiv.org/pdf/1906.06247v2		retrieved_pdf_title_verified	23	1258316	5c4ef2169bef94af2a192ba00caf545bbf6532cde77ef3ad96cdaebcecf16842
 https://arxiv.org/pdf/1906.06669v1		retrieved_pdf_title_verified	13	555418	2d2894731b9b1f6308de566ea708f9883452bec401ce2a6c1e015c2689a3b03c
 https://arxiv.org/pdf/1906.07337v1		retrieved_pdf_title_verified	7	125324	193dd2372946593adfff0ce53078b7b8c83deba164186aa2903fc0ad430b13c6
 https://arxiv.org/pdf/1906.07348v1		retrieved_pdf_title_verified	12	416819	b4ffe8ebbe40ee344c582d4e801a95e349ad107c9ea8e29521d25f8bbe70e83e
 https://arxiv.org/pdf/1906.08286v1		retrieved_pdf_title_verified	10	188067	741b4f7a4e652b26d1ba2491fd85c79f6bbbad14b1077d5e28f25dce0ae1fc8f
+https://arxiv.org/pdf/1907.02893v3		retrieved_pdf_title_verified	31	945276	281d6e66cc3762113f8c2090e5216dce170e45867f8bea6a8273f4708bd48e66
+https://arxiv.org/pdf/1907.04840v2		retrieved_pdf_title_verified	14	571890	c36e86aeaf02278f51faa4da18e5a18c602001e248dde4dc94a7c6f0371c6f35
 https://arxiv.org/pdf/1907.06347v1		retrieved_pdf_title_verified	11	1936580	dda86fe958a88a1d9fa6a093e75816d7bfd250c246cc75ad0aa10c6f517c0073
 https://arxiv.org/pdf/1907.08584v1		retrieved_pdf_title_verified	11	1346526	58d173346694ac0e5f322670155b5d418cd6c7847d5a312fe1e3b174eba49c7e
 https://arxiv.org/pdf/1908.08962v2		retrieved_pdf_title_verified	13	423302	3e36bc02b4e843b1a9fe25e3c7da235951f28793de4a003fe45a8c2cb16935c6
 https://arxiv.org/pdf/1908.09355v1		retrieved_pdf_title_verified	10	556482	31222dec4de625c55ec8741edebdbce1d8a948903493451dc860ed94a6fcc7fe
 https://arxiv.org/pdf/1908.10747v1		retrieved_pdf_title_verified	10	402895	255ea2d742bc71b98de5a2bb3a63cdcf969c9db08830bd4a4240bccfe1c13ba7
 https://arxiv.org/pdf/1909.00015v2		retrieved_pdf_title_verified	20	915609	3d4a72d79f5e437c68133d572f85ca01c9aa66827cf8988edb6e8d0a23b9d791
+https://arxiv.org/pdf/1909.00084v2		retrieved_pdf_title_verified	8	784596	56c79d45be351d7abf6781e5c23eb9494c1ce8503ee5251343f0c86234ff4011
 https://arxiv.org/pdf/1909.01187v1		retrieved_pdf_title_verified	14	532740	7f1c6ccd1698c2e8b046a3a8650ebd1e5b3b43dcb7ea3d5d89c6453d5d54c6e8
 https://arxiv.org/pdf/1909.03004v1		retrieved_pdf_title_verified	21	526202	5cac75c527c93689e95509c01ae68721ac96ea5ec1f41aad7a5cd6b330326ce7
 https://arxiv.org/pdf/1909.03065v1		retrieved_pdf_title_verified	10	1372176	bedda3e12aba1b54347b7443c8fe2139f34957fac6f6288e7f2d705647530793
 https://arxiv.org/pdf/1909.03745v3		retrieved_pdf_title_verified	11	1008598	c4a9208f1f2d2ad265b69a654803da11abf6e7b605501cd23e0252ca5222e8d9
 https://arxiv.org/pdf/1909.05372v1		retrieved_pdf_title_verified	13	727275	f5ca627358d326bfb87790cf62ecab4f32fba256d88431370899b090c7c8e144
 https://arxiv.org/pdf/1909.07930v1		retrieved_pdf_title_verified	15	669744	73169c907b136e800b473c702be100db581a58762935f2134168604581015ae9
+https://arxiv.org/pdf/1909.11825v2		retrieved_pdf_title_verified	15	1510344	8ed2f7fd8c8798f4a23bc8e2e4a2be6d00c7aac9e4acada363c90883e7ec62ec
 https://arxiv.org/pdf/1909.12486v2		retrieved_pdf_title_verified	20	1661630	af50a55fbc9e68f8ca6696a02aef1a0835187dd618c59839ef96124a6c042e91
 https://arxiv.org/pdf/1910.00762v1		retrieved_pdf_title_verified	14	2582419	97984faaf9a939b4e37b733204b2891b141d2301019df95b2e156b388838ab3c
+https://arxiv.org/pdf/1910.01442v2		retrieved_pdf_title_verified	19	5343720	a2975a41eb74f53c45df706202e4b173e482a46a1c36dc30fc848eaed3054e31
+https://arxiv.org/pdf/1910.03193v3		retrieved_pdf_title_verified	22	757987	4b0bea3d69cbcb044b4e6b754de87ad3dc6efe7e5f2606cb090bca0e00bbad4a
 https://arxiv.org/pdf/1910.04732v2		retrieved_pdf_title_verified	12	753417	5086a2e70f13a86c32ce55335cbd83264a1c039e12839709684e6311bae3537e
 https://arxiv.org/pdf/1910.06360v1		retrieved_pdf_title_and_edition_variant_verified	5	345072	e3d3ea0a5a2302ea6663a146df84ee09ec316b763ec0be6ad91a1bf5c3d9d8bb
 https://arxiv.org/pdf/1910.06360v2		retrieved_pdf_title_verified	10	367989	1c18d7a9c13373dfca6b2d83f17a25a9610ee12aaa260e49eee1d7536a2e9643
 https://arxiv.org/pdf/1910.06360v3		retrieved_pdf_title_and_edition_variant_verified	10	544848	fd6b5912d2618275c84f427dc5f41071c3e2540ffe4341b34fdbe7fd48e45d99
 https://arxiv.org/pdf/1910.07475v3		retrieved_pdf_title_verified	16	1283754	bf1b9d6bcf0e1d805081776cd3fd8ff8d5973fd4e2204a7497112097d0a4c9cf
+https://arxiv.org/pdf/1910.09700v2		retrieved_pdf_title_verified	8	186038	696e4d3c6a14bfbcc568dd1ca91da678ac604180d7b424d8de75c53672326e73
+https://arxiv.org/pdf/1910.11856v3		retrieved_pdf_title_verified	15	614586	fdec97d333b03cc8c93666c456d672b2f1b3505be77fb3d3fa4ae36b278b332a
 https://arxiv.org/pdf/1910.12840v1		retrieved_pdf_title_verified	11	295389	39ebb578dc2997a7c49d9583e378b453600e76c74dc1514f25dd164d2c6ceafc
 https://arxiv.org/pdf/1911.00473v1		retrieved_pdf_title_verified	4	381020	71999d22cdaf321414f53f717e3a9e46ca2af7596d5d6340bc76f068ed8ff7ed
 https://arxiv.org/pdf/1911.03090v1		retrieved_pdf_title_verified	5	263733	e1608466716b0ec72e99847aaf5f794f0f6ff5d011bdc36185f0df244eaff85c
 https://arxiv.org/pdf/1911.03310v1		retrieved_pdf_title_verified	6	555399	fde258d19b862866bcbe3708e35d40e399f7f7e264c9d83e2ed2938774a2d90f
 https://arxiv.org/pdf/1911.03329v1		retrieved_pdf_title_verified	16	1665523	646524bcc8779c910ea757cc4b0c7539593bc05055447ca5a74c4718d63a7cf4
 https://arxiv.org/pdf/1911.03587v1		retrieved_pdf_title_verified	11	586076	b2ae217b4cb91c86c3e33bd76c19b71810193f45c39fdf9a290d3bb123bce99a
+https://arxiv.org/pdf/1911.03681v2		retrieved_pdf_title_verified	15	601343	fe6b0a48f94324cb3089731e5c6616501b8dc367d80fe8ac2f826578ac35739d
 https://arxiv.org/pdf/1911.03864v2		retrieved_pdf_title_verified	10	418280	2bc5ac2e736ba7439879f74da7b59283f43efda16be7ce1aad30144b6bf3bf52
 https://arxiv.org/pdf/1911.04070v1		retrieved_pdf_title_verified	11	505576	500d6ba6fe9a63a0d89544bd14f4e4699efe37bf0c404c6c3b3e73fb13c2c5d5
 https://arxiv.org/pdf/1911.05588v1		retrieved_pdf_title_verified	8	939634	5df12c0181b07e6bc29ce1c27303bc2f5aa5584de71f414564beb7e588c00377
+https://arxiv.org/pdf/1911.05722v3		retrieved_pdf_title_verified	12	593470	ad31ea26ed2d9ba3e2f767a2dcb0961a5b70ff505b1c3fb18d07201140e4e1fe
 https://arxiv.org/pdf/1911.09005v1		retrieved_pdf_title_verified	9	157747	6d4a8e09b1afc00cf32fa1c079570bfe122b3e1d3398e5ddcde4ccf71fd7251c
 https://arxiv.org/pdf/1912.02292v1		retrieved_pdf_title_verified	24	8603345	9261e770663677bf7a32a12d994b950ed4f54c918c5db93aa450f8167f04278f
+https://arxiv.org/pdf/1912.03817v3		retrieved_pdf_title_verified	19	1412207	3bb414ddd26f095d95c687583dba56ebbef298c668d19c456a00a70ba7a0a64d
 https://arxiv.org/pdf/1912.07076v1		retrieved_pdf_title_verified	14	353526	a08b557f1185a6d2eb0b3c90d2a56dcd4216c2b3b82d00ed56673d133cffaebe
 https://arxiv.org/pdf/1912.07242v1		retrieved_pdf_title_verified	11	727607	a4d985049189c0c562e11e05499cedd028db182bf7acdec0fbacccaf76bacafe
 https://arxiv.org/pdf/2001.08435v1		retrieved_pdf_title_verified	11	545354	af33860d71c1206fccde28aa7f69e0018fb268a1a066c740fc4d5d50a451151f
 https://arxiv.org/pdf/2001.10161v1		retrieved_pdf_title_verified	7	354437	ebf5bfd87b1e46ae249a3fdf089da353f1491d138de35cf57ce4f209cb812e70
 https://arxiv.org/pdf/2002.00837v2		retrieved_pdf_title_verified	11	1486182	1ad063ef553ce510280d90d1af049ad5145f9c2ea08c82282fb214d3c6e6109d
+https://arxiv.org/pdf/2002.04013v3		retrieved_pdf_title_verified	16	898104	a119a4e996c499a6e3ad0a5b99bece18f4b96161e7dbbb2e2c9acd40ed754800
 https://arxiv.org/pdf/2002.05829v1		retrieved_pdf_title_verified	7	334309	047fbd278f9a880d6354bc66241d16a296c6f07515c11d90c82015c838754155
+https://arxiv.org/pdf/2002.06353v3		retrieved_pdf_title_verified	15	5767507	0fe298968eac63db5f993c1417d63f5cb280b9a9d265e973561d26e76b0a16b0
 https://arxiv.org/pdf/2002.08307v2		retrieved_pdf_title_verified	15	4357057	8d3e49641c7d8437b80c848e1224c82d40cf0829e28bb90801827b16d79e4fa9
+https://arxiv.org/pdf/2002.09018v2		retrieved_pdf_title_verified	24	1307995	90de72d0ea00468aae09a993521938754e8ae6ba0b6f168818fbf85ed4b1da05
+https://arxiv.org/pdf/2002.09277v3		retrieved_pdf_title_verified	31	1479952	d088e3c1cd5df4d9130207af6bab071135da28db1fc3af84810738cc17e53fd3
+https://arxiv.org/pdf/2003.01668v3		retrieved_pdf_title_verified	16	2672621	5cb1f9399eb3f7a5556c855c78300dbfecef7b60fb997c392826f75c5e31fabf
 https://arxiv.org/pdf/2003.02234v1		retrieved_pdf_title_verified	20	678930	fab8503148cbe5f26e91cac824127c36443578ade2e6b94abb0d74c41ef53d5c
 https://arxiv.org/pdf/2003.04297v1		retrieved_pdf_title_verified	3	262792	12279a05ec386febacea77313d12fdb63eb8fde8250cd6d6fb39d88ae6ae80d9
+https://arxiv.org/pdf/2003.11080v5		retrieved_pdf_title_verified	20	915662	e52b766338d11e3837cb7c068f837715670399fdab75eb12f251d082e0bed7bb
 https://arxiv.org/pdf/2003.11498v1		retrieved_pdf_title_verified	23	1313860	77f371f5cdb06221fc06c27bdde2db1591790459ba2d7293f4c997a74f4e0bf0
 https://arxiv.org/pdf/2003.12298v1		retrieved_pdf_title_verified	14	1182650	4cabe3217d528cd8e6ddfbc52b3505eb424a49d228ecfebf23dcd751a11fc110
+https://arxiv.org/pdf/2004.03685v3		retrieved_pdf_title_verified	8	216748	44df042def42c6f18cd0cde3065d68b3e0139c4e477d0a097c48a04f8b681924
 https://arxiv.org/pdf/2004.07159v1		retrieved_pdf_title_verified	11	424992	56e1d409d01070353d15ad31153e028998687c3189655225d33977a2eb47aa88
 https://arxiv.org/pdf/2004.07202v2		retrieved_pdf_title_verified	15	649035	7bb93f21c19caae3f0b643a068a55969223fb05eca4cd7ec2c2d7e64d77b1b08
+https://arxiv.org/pdf/2004.07780v1		retrieved_pdf_title_verified	27	2815082	1c7ca212f7f8de24b0b68ce2b2310f9936358ec4df89d26b5eda4124582cac17
 https://arxiv.org/pdf/2004.09034v1		retrieved_pdf_title_verified	24	6883018	ba8c18caf82eb792083075356c63b8066902c6243c325a0caecc53268b06d94c
 https://arxiv.org/pdf/2004.10340v1		retrieved_pdf_title_verified	4	8510543	d376e1ffeedbe03a8305431ee96f9d082175ca6c77d78ac6c44c7e85c92730dc
 https://arxiv.org/pdf/2004.13637v1		retrieved_pdf_title_verified	25	3481832	d3172cae7425354e5f556be57058c184740c567adcd5102bf0f3f93c6733d0e3
 https://arxiv.org/pdf/2004.13640v1		retrieved_pdf_title_verified	8	409160	f734ddfdbc112491a3bacdedc0d773e771ac57d1b37dedd6c72a3f406e3f5021
 https://arxiv.org/pdf/2004.14366v1		retrieved_pdf_title_verified	7	259755	a946cbeb6ee8e233eb2ff4026d34a9059f5a5fcef041a0256cfdd1eecd8eb2f2
 https://arxiv.org/pdf/2004.14503v1		retrieved_pdf_title_verified	7	279768	8edc0968de9dabf27d4e7acb618cd46bea670b7032eee195d8939b89b9ff0d23
+https://arxiv.org/pdf/2004.14601v3		retrieved_pdf_title_verified	11	463173	b03cd415f5b75f88b20cbca996876fa9231309aa301f41c95a9f7d7491c2b7a8
 https://arxiv.org/pdf/2005.00247v3		retrieved_pdf_title_verified	17	1623006	bf3db697845f9e8f2c9b83f386d9f74eeab08bcfa81c153acc1b50468b8d9cca
 https://arxiv.org/pdf/2005.00561v2		retrieved_pdf_title_verified	22	1230764	2327005b5ce9d770f41480b9645a115a9c4704faef73643cc3fe2430c77f139b
 https://arxiv.org/pdf/2005.00661v1		retrieved_pdf_title_verified	14	369885	dc0eff088eaafee3937ee93f4c273995bd17c1c9199034262d4151aac8840f80
@@ -816,9 +856,11 @@ https://arxiv.org/pdf/2608.19235v1		retrieved_pdf_title_verified	9	170723	773eae
 https://arxiv.org/pdf/2608.22228v2		retrieved_pdf_title_verified	19	741916	66f655f215d610ba22d6d3d6af417a02c4714d1341ad13903d8152e91b593d1f
 https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf		retrieved_pdf_title_verified	22	532164	297e9dc559c771e2922bfe7f89285c03b4a6920d98027f0af8b6056c5ccfc661
 https://cs.nju.edu.cn/tianchen/lunwen/2026/sigmod26-liyuhang.pdf	W7082968261	retrieved_pdf_title_verified	27	839681	fdf8b0ca2df43f71a7affcfc77fb4c93524036aa631fefd68f249eadcb19fa36
+https://files.eric.ed.gov/fulltext/EJ1313142.pdf		retrieved_pdf_title_verified	11	324982	d8d5d3a1eb2a6c6ef78626b427faa7fc991cf07f006e1822a87c70e1ca27a492
 https://grace-liu.github.io/static/papers/25-ASPLOS-ascend.pdf	W4408902671	retrieved_pdf_title_verified	16	2629535	d0325adf4c72bdac6a521e39e3fcb522485ab92aecd936082f3e5c473f8e42d5
 https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	W4403883066	retrieved_pdf_title_verified	19	1625744	b9579f0980c4ede818da353e30dd5f687717f670e724a8fd491cec0b572cc256
 https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf	W2089269509	retrieved_pdf_facsimile_ocr_verified	20	287143	348a65487eff96d26e4b9a954922ca5815ac6633383c98b6ae06d64ce4bae5fe
+https://ijcai.org/proceedings/2019/0852.pdf		retrieved_pdf_title_verified	5	204998	a408f0f4073c90c45d1c2e25510140522a780aaebd6ccf3774ad0fb6ddfad882
 https://ipads.sjtu.edu.cn/_media/publications/ugache-sosp23.pdf	W4387321090	retrieved_pdf_title_verified	15	1166780	32019fd47e3353f299f56f71dd87f459d3327f519a3baf2a9a7fa22774b265de
 https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link		retrieved_pdf_title_verified	15	355796	0ab02e0e084c08caec91088e4be4612e1eae6cb41685b0ba8dc7c58146dd5b03
 https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf		retrieved_pdf_title_verified_ocr_reading	311	38894959	4e71fb2020537ff2c1f9fcdfe138d93bcee646af569c5adcb2865acc22fc649a
