@@ -85,6 +85,7 @@
 - [Adaptive Mixtures of Local Experts](W2150884987.md) - Complete extracted-text review.
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
 - [Runtime compilation techniques for data partitioning and communication schedule reuse](W2155266510.md) - Complete extracted-text review.
+- [Orthogonal Least Squares Learning Algorithm for Radial Basis Function Networks](W2155399784.md) - Source-linked findings.
 - [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
 - [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
@@ -3075,6 +3076,7 @@
 - [Vision-Based Mobile App GUI Testing: A Survey](source-25b4615846e8a55e26c480a385b2ebdde8b81e9c72e26c0e32b20edfd06c7451.md) - Complete extracted-text review.
 - [ChapterBreak: A Challenge Dataset for Long-Range Language Models](source-25bc2a74e97b2e28d25203798d6f904cd908239bd69da18f7f08ebb1d5bf1144.md) - Complete extracted-text review.
 - [MinMo: A Multimodal Large Language Model for Seamless Voice Interaction](source-25f084149614cb9b928386b733af4a0c1f513d00d0c49fed71dfeb21fe4811bb.md) - Complete extracted-text review.
+- [Auto-Association by Multilayer Perceptrons and Singular Value Decomposition](source-2604b635ba9c0806cc9f5092356352e9959c47c82fd338ca9967b44d57d32e0a.md) - Source-linked findings.
 - [Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning](source-2604dba98d11a5ac08789d373b92d456f7f7bcf661c0a74bfcdb5109ad7dbafe.md) - Complete extracted-text review.
 - [Scaling Law for Recommendation Models: Towards General-purpose User Representations](source-262ece12f5f98c18f0e67b0d79f08d9cddf297120b8d341a72f4e7e4a3acb78b.md) - Complete extracted-text review.
 - [A Character-Level Decoder without Explicit Segmentation for Neural Machine Translation](source-2656b5b60f48a15341f98ab5829913345e44e6ce218f163ac76a7fe2684eac72.md) - Complete extracted-text review.
@@ -3422,6 +3424,7 @@
 - [Training Compute-Optimal Large Language Models](source-6a6ae6966d81be561b243b9c44348f200e66ff1bf1c12824d504b777b285a3a7.md) - Complete extracted-text review.
 - [Evaluating Models' Local Decision Boundaries via Contrast Sets](source-6a6e2a47c026a1cd6c1c583835a2a34354c4adacbae0e7d9a2f781c96f215674.md) - Complete extracted-text review.
 - [PatentBERT: Patent Classification with Fine-Tuning a pre-trained BERT Model](source-6a8450956ff8ef8d92ad29a246e3b14423625f666ab29809e495407cc87d12fb.md) - Complete extracted-text review.
+- [A New Approach to Linear Filtering and Prediction Problems](source-6addd16fc411ff8184ef8375646c0186f85f52ee5e2c404c081b01ebe0b50bc9.md) - Complete extracted-text review.
 - [Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data](source-6af9706458e43d83ecbe62eacea42c3f6afa1acb4e5242a6843e2b84922d718d.md) - Complete extracted-text review.
 - [Energy-efficient Amortized Inference with Cascaded Deep Classifiers](source-6b4620e87f78da1ecbfe9f1a84b4884be4a63181865fba8a71969a42d57fbbd8.md) - Complete extracted-text review.
 - [A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness](source-6b4a7abb244e8b7cd6897f0d6cb71f0b9c2d9550287b5196518cc87dc9f509ce.md) - Complete extracted-text review.
