@@ -1,22 +1,22 @@
 {
   "compression": "zstd",
   "database": {
-    "bytes": 671780864,
-    "sha256": "5859464ea70bec6fe6045bd1ffe75ac89e741ce4beaf5336b6c35b04617c776a"
+    "bytes": 672067584,
+    "sha256": "1fbbc3012c7be521ed4207b8d8b1f031b6303487615f54da1ad1aed18921eced"
   },
   "format": "inkling-citation-checkpoint-v1",
   "parts": [
     {
-      "bytes": 954834,
-      "path": "part-ab15feb1aa369f65c417450c6e5d2b3a5bd0fa7aac90b56b01e3768adc5a94a0.sqlite.zst",
+      "bytes": 955079,
+      "path": "part-269fbd00abed3d475ca453b8932cc080777dc49a0ba059922399cd50fddbdf4f.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "ab15feb1aa369f65c417450c6e5d2b3a5bd0fa7aac90b56b01e3768adc5a94a0"
+      "sha256": "269fbd00abed3d475ca453b8932cc080777dc49a0ba059922399cd50fddbdf4f"
     },
     {
-      "bytes": 805373,
-      "path": "part-c5ec5916fd98dbbcbc30a9e23863f306cba8a3effea5b2a881e162bd6a48fcac.sqlite.zst",
+      "bytes": 805398,
+      "path": "part-414cec42cd44a97915286bb0923702b71fdbd0a47efce3cc2421568de4893a64.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "c5ec5916fd98dbbcbc30a9e23863f306cba8a3effea5b2a881e162bd6a48fcac"
+      "sha256": "414cec42cd44a97915286bb0923702b71fdbd0a47efce3cc2421568de4893a64"
     },
     {
       "bytes": 819223,
@@ -31,10 +31,10 @@
       "sha256": "a1141fe92af65a0f281669e06bee38015dd9a090de2af22bcb6b580a5e437a90"
     },
     {
-      "bytes": 841466,
-      "path": "part-aa2e94c278ce6010fa666eb8270165afb0dfcea6f770b0e20713c455c53008ee.sqlite.zst",
+      "bytes": 841463,
+      "path": "part-a7e68242206cd91337b475c38e4526ce7790391e45ec1eeec9286c18d9bb8aa9.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "aa2e94c278ce6010fa666eb8270165afb0dfcea6f770b0e20713c455c53008ee"
+      "sha256": "a7e68242206cd91337b475c38e4526ce7790391e45ec1eeec9286c18d9bb8aa9"
     },
     {
       "bytes": 805751,
@@ -43,22 +43,22 @@
       "sha256": "75ce32585102d5176c66f7586aa48605e54e166b3b57208e7d30b7d78367dde5"
     },
     {
-      "bytes": 795899,
-      "path": "part-f1a18f742997344b00f80db97b156fe0012774221a840ed5cf78067e783817c0.sqlite.zst",
+      "bytes": 795885,
+      "path": "part-82a5f1d10590be13deaf17241d54d4a29a9ca5b19bf808fbdd6c567a6a316ee4.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "f1a18f742997344b00f80db97b156fe0012774221a840ed5cf78067e783817c0"
+      "sha256": "82a5f1d10590be13deaf17241d54d4a29a9ca5b19bf808fbdd6c567a6a316ee4"
     },
     {
-      "bytes": 854030,
-      "path": "part-7df448ef2cd3ec7e8e0e020cd538c46adbcfc430bdcb5f0d004c876f7faa51eb.sqlite.zst",
+      "bytes": 854109,
+      "path": "part-541444d0380c1ca3f141865bb00e6f95932d15b68ef43a2c1e7148384cb6e23e.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "7df448ef2cd3ec7e8e0e020cd538c46adbcfc430bdcb5f0d004c876f7faa51eb"
+      "sha256": "541444d0380c1ca3f141865bb00e6f95932d15b68ef43a2c1e7148384cb6e23e"
     },
     {
-      "bytes": 835381,
-      "path": "part-bd709a19d6a71833204c3beac0ad9bf794f10a9f8897df0276b098cf233e312a.sqlite.zst",
+      "bytes": 835434,
+      "path": "part-766b425a0c4d2a5f2177921b3774092c6e8b3576d0ef3009ab7aecb4ddf45352.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "bd709a19d6a71833204c3beac0ad9bf794f10a9f8897df0276b098cf233e312a"
+      "sha256": "766b425a0c4d2a5f2177921b3774092c6e8b3576d0ef3009ab7aecb4ddf45352"
     },
     {
       "bytes": 833159,
@@ -109,10 +109,10 @@
       "sha256": "2343a10b9869366976c98e1c0ac67e9b74e66e757b2e73bd4740fb35937ab484"
     },
     {
-      "bytes": 1781628,
-      "path": "part-b03ee0d3ee6e22c9193024a22c67202b907c1633b3a81039a7c4750ade346309.sqlite.zst",
+      "bytes": 1781713,
+      "path": "part-fe2416711f54e946433fb6d71f90b97661f4a7a2b2c107b299342b96140df97c.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "b03ee0d3ee6e22c9193024a22c67202b907c1633b3a81039a7c4750ade346309"
+      "sha256": "fe2416711f54e946433fb6d71f90b97661f4a7a2b2c107b299342b96140df97c"
     },
     {
       "bytes": 1824897,
@@ -121,52 +121,52 @@
       "sha256": "57f1029fa677ced4e175aba8bd778dedf12415e4a7b375ae84673f26b275df12"
     },
     {
-      "bytes": 1844535,
-      "path": "part-1ee23521bd5a377be8aa2d52cce878c1a8904d304db8cb97c4cb9e73fd8ded91.sqlite.zst",
+      "bytes": 1844235,
+      "path": "part-d657558f48ebab85b2a285bf661af68a4a51dd6a97407bd81e922e8acd957a11.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "1ee23521bd5a377be8aa2d52cce878c1a8904d304db8cb97c4cb9e73fd8ded91"
+      "sha256": "d657558f48ebab85b2a285bf661af68a4a51dd6a97407bd81e922e8acd957a11"
     },
     {
-      "bytes": 1901213,
-      "path": "part-17bfaeb4342988f6b95abfbb4f01a4d679317e98a9853a2b36e46657c97a8364.sqlite.zst",
+      "bytes": 1901240,
+      "path": "part-78eedcf65fa4c9067fc14ac583d7411095ef75197a60d8b556320c17552bfea3.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "17bfaeb4342988f6b95abfbb4f01a4d679317e98a9853a2b36e46657c97a8364"
+      "sha256": "78eedcf65fa4c9067fc14ac583d7411095ef75197a60d8b556320c17552bfea3"
     },
     {
-      "bytes": 1848575,
-      "path": "part-c970ffa066a1fbfc9fa35cea1d86c2c226a32494457be3609c6bd5ddac1fc73b.sqlite.zst",
+      "bytes": 1848668,
+      "path": "part-9024b5aa95e6be6f8ef4804ce7e4ff02b9b64749bdd045b570e229fae96fdaa6.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "c970ffa066a1fbfc9fa35cea1d86c2c226a32494457be3609c6bd5ddac1fc73b"
+      "sha256": "9024b5aa95e6be6f8ef4804ce7e4ff02b9b64749bdd045b570e229fae96fdaa6"
     },
     {
-      "bytes": 2168375,
-      "path": "part-cb58aa15ea1146dcff96d61d0bac79aeabba48463dd1484e4511187738681dc6.sqlite.zst",
+      "bytes": 2168428,
+      "path": "part-db4355361d356b053d3ac3911e73ef9ddb1140cf236b7620af93cd4bdca5d748.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "cb58aa15ea1146dcff96d61d0bac79aeabba48463dd1484e4511187738681dc6"
+      "sha256": "db4355361d356b053d3ac3911e73ef9ddb1140cf236b7620af93cd4bdca5d748"
     },
     {
-      "bytes": 2394257,
-      "path": "part-54f2bdf66874f63456c21a896864e6eaf8a137d632ab8e7fcd8ad60bbdd56855.sqlite.zst",
+      "bytes": 2394299,
+      "path": "part-950c2fbcedda62452b1dc5478962e9a5d867faea69f726418bcf5151108624d4.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "54f2bdf66874f63456c21a896864e6eaf8a137d632ab8e7fcd8ad60bbdd56855"
+      "sha256": "950c2fbcedda62452b1dc5478962e9a5d867faea69f726418bcf5151108624d4"
     },
     {
-      "bytes": 2708167,
-      "path": "part-0efb4a4b3034bcab3235a9901692bf6f148189054da74dc898f894c554cf878d.sqlite.zst",
+      "bytes": 2708189,
+      "path": "part-bb9802c456c96954cd8e92944bd170760dbf3e86be02680cdf376c3e30a0b6dc.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "0efb4a4b3034bcab3235a9901692bf6f148189054da74dc898f894c554cf878d"
+      "sha256": "bb9802c456c96954cd8e92944bd170760dbf3e86be02680cdf376c3e30a0b6dc"
     },
     {
-      "bytes": 1381039,
-      "path": "part-ad0c1dbd75a869b8469fefb64c598b8b40042131c094fbf1b1f7f88ba416a3fd.sqlite.zst",
+      "bytes": 1381120,
+      "path": "part-6a446b045532b9b8087b274356f3c4e7c66916b734c2c95ec1085775d519d1ce.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "ad0c1dbd75a869b8469fefb64c598b8b40042131c094fbf1b1f7f88ba416a3fd"
+      "sha256": "6a446b045532b9b8087b274356f3c4e7c66916b734c2c95ec1085775d519d1ce"
     },
     {
-      "bytes": 1773160,
-      "path": "part-27fba8aa6be495659660f0c8f3c48caaae3bf2818dbed7afc3a0c3d71ffea29a.sqlite.zst",
+      "bytes": 1773195,
+      "path": "part-3e500e8c501b1c88d5cc6462835959a7deec178cc8a86ce4d2fd2560d084aba0.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "27fba8aa6be495659660f0c8f3c48caaae3bf2818dbed7afc3a0c3d71ffea29a"
+      "sha256": "3e500e8c501b1c88d5cc6462835959a7deec178cc8a86ce4d2fd2560d084aba0"
     },
     {
       "bytes": 2184504,
@@ -355,10 +355,10 @@
       "sha256": "8a5501966e9a855b4b57a139977b7169b020200c7454492f51afe254d9df0def"
     },
     {
-      "bytes": 990175,
-      "path": "part-89be94d3ba7e1341cb147f140332c3392bf3868c2772f665030fcdcecc8ba3af.sqlite.zst",
+      "bytes": 990281,
+      "path": "part-e14cf69ce15bf7cd41a2769dd401f3f66c402b12435eb88dfcbb5ffd107f4f03.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "89be94d3ba7e1341cb147f140332c3392bf3868c2772f665030fcdcecc8ba3af"
+      "sha256": "e14cf69ce15bf7cd41a2769dd401f3f66c402b12435eb88dfcbb5ffd107f4f03"
     },
     {
       "bytes": 856709,
@@ -403,10 +403,10 @@
       "sha256": "9379b985b2bec4a31e1800dd47708520ff218bbe89dd85eccb3eedf19eda265b"
     },
     {
-      "bytes": 648133,
-      "path": "part-a17cc031c8b62a7aa1282d5e58fb04cc539f90c8b27a056b170b4dea3e6d4305.sqlite.zst",
+      "bytes": 648503,
+      "path": "part-4ee73ba8c6217116eb04a10ebb7f76ccd9f38b78decf0144e707c8d62891a462.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "a17cc031c8b62a7aa1282d5e58fb04cc539f90c8b27a056b170b4dea3e6d4305"
+      "sha256": "4ee73ba8c6217116eb04a10ebb7f76ccd9f38b78decf0144e707c8d62891a462"
     },
     {
       "bytes": 829200,
@@ -451,57 +451,57 @@
       "sha256": "426a60571145483765852758a2aa529fbcf2a193bacbe4eeb3cb6824f5ebd475"
     },
     {
-      "bytes": 1334082,
-      "path": "part-7d162a09ad6897cbc5f84eb3804cf97b7c131f3be2698df16cd9d8d76654ba09.sqlite.zst",
+      "bytes": 1334323,
+      "path": "part-f1ce687e3fe62f4583b3aebe806a8d9bdfb624f06238d04dadc9a47e6d04279a.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "7d162a09ad6897cbc5f84eb3804cf97b7c131f3be2698df16cd9d8d76654ba09"
+      "sha256": "f1ce687e3fe62f4583b3aebe806a8d9bdfb624f06238d04dadc9a47e6d04279a"
     },
     {
-      "bytes": 2068589,
-      "path": "part-1cf5a17802bfad4ffe6c411bd9e8724783d6f1f714b731145741f0e126456e7d.sqlite.zst",
+      "bytes": 2068643,
+      "path": "part-d6238ef5393626bb2cdea672765d609d9b1f9577c065cc1bc06b9f747d8bb9f9.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "1cf5a17802bfad4ffe6c411bd9e8724783d6f1f714b731145741f0e126456e7d"
+      "sha256": "d6238ef5393626bb2cdea672765d609d9b1f9577c065cc1bc06b9f747d8bb9f9"
     },
     {
-      "bytes": 1554934,
-      "path": "part-c2327863d19e10c9864c8722d499611162eccf9e0c312739bb0c5d0f6c607204.sqlite.zst",
+      "bytes": 1555256,
+      "path": "part-0c9349c85877b6f52bcfa0843981d7feea7852a39abf1641259420593a29da7e.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "c2327863d19e10c9864c8722d499611162eccf9e0c312739bb0c5d0f6c607204"
+      "sha256": "0c9349c85877b6f52bcfa0843981d7feea7852a39abf1641259420593a29da7e"
     },
     {
-      "bytes": 1567024,
-      "path": "part-4955ea3fe092c1f4d1d588c9b6694175294f9b87b264e22a44481ce11736b0d6.sqlite.zst",
+      "bytes": 1567486,
+      "path": "part-0f0a7f3799d535a08b38287d9abc3ba7bc4ba53ba141e6818e39db8ce2033ea7.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "4955ea3fe092c1f4d1d588c9b6694175294f9b87b264e22a44481ce11736b0d6"
+      "sha256": "0f0a7f3799d535a08b38287d9abc3ba7bc4ba53ba141e6818e39db8ce2033ea7"
     },
     {
-      "bytes": 1463499,
-      "path": "part-9ad3711a69ae6a5c835f330bbe27e2520a2516436255bd6e2b3b8f7eb6caa9fa.sqlite.zst",
+      "bytes": 1464646,
+      "path": "part-05a79b819751621bccd286c4cb8c82799895bdfc8a6152bd5d06c8b9cc3a7768.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "9ad3711a69ae6a5c835f330bbe27e2520a2516436255bd6e2b3b8f7eb6caa9fa"
+      "sha256": "05a79b819751621bccd286c4cb8c82799895bdfc8a6152bd5d06c8b9cc3a7768"
     },
     {
-      "bytes": 1281371,
-      "path": "part-c1cf4f229a35864dfc37a23465aac6471973e5b12463bf7dc604e29f082444e0.sqlite.zst",
+      "bytes": 1282409,
+      "path": "part-14ee9b4a0268af38ca33cd08e039dd0100d3504ba6b55a0b65fc180645135bb3.sqlite.zst",
       "raw_bytes": 8388608,
-      "sha256": "c1cf4f229a35864dfc37a23465aac6471973e5b12463bf7dc604e29f082444e0"
+      "sha256": "14ee9b4a0268af38ca33cd08e039dd0100d3504ba6b55a0b65fc180645135bb3"
     },
     {
-      "bytes": 87470,
-      "path": "part-dbcc6ea81a6864ab4f8cec2e369343256616244f71aef4a587c22032156f296b.sqlite.zst",
-      "raw_bytes": 692224,
-      "sha256": "dbcc6ea81a6864ab4f8cec2e369343256616244f71aef4a587c22032156f296b"
+      "bytes": 105348,
+      "path": "part-2c2afac4ffb505461578efd3c68a420d748442a37102363f719325df8871202d.sqlite.zst",
+      "raw_bytes": 978944,
+      "sha256": "2c2afac4ffb505461578efd3c68a420d748442a37102363f719325df8871202d"
     }
   ],
   "summary": {
-    "citation_pairs": 3849310,
-    "fetched": 98333,
+    "citation_pairs": 3849442,
+    "fetched": 98340,
     "max_fetched_depth": 6,
     "max_queue_depth": 8,
-    "queued": 1054053,
-    "resolved": 4927,
-    "source_only": 1012,
-    "source_rows": 346789,
+    "queued": 1054063,
+    "resolved": 4930,
+    "source_only": 1014,
+    "source_rows": 346803,
     "summarized": 942,
     "unavailable": 28
   }
