@@ -8,6 +8,7 @@
 - [An Introduction to Variational Methods for Graphical Models](W1516111018.md) - Complete extracted-text review.
 - [Adam: A Method for Stochastic Optimization](W1522301498.md) - Complete extracted-text review.
 - [One billion word benchmark for measuring progress in statistical language modeling](W1539309091.md) - Complete extracted-text review.
+- [Learning First-Order Horn Clauses from Web Text](W1543747524.md) - Complete extracted-text review.
 - [An Objective Character Believability Evaluation Procedure for Multi-agent Story Generation Systems](W1561555069.md) - Complete extracted-text review.
 - [Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books](W1566289585.md) - Complete extracted-text review.
 - [Learning to Execute](W1581407678.md) - Complete extracted-text review.
@@ -32,14 +33,23 @@
 - [Effective Approaches to Attention-based Neural Machine Translation](W1902237438.md) - Complete extracted-text review.
 - [An Introduction to Multi-Agent Systems](W1903683453.md) - Complete extracted-text review.
 - [Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling](W1924770834.md) - Complete extracted-text review.
+- [Opinosis: A Graph-Based Approach to Abstractive Summarization of Highly Redundant Opinions](W1939882552.md) - Complete extracted-text review.
 - [Fitting Linear Mixed-Effects Models Using lme4](W1951724000.md) - Complete extracted-text review.
 - [Auto-Encoding Variational Bayes](W1959608418.md) - Complete extracted-text review.
 - [Alignment-Based Compositional Semantics for Instruction Following](W1962416794.md) - Complete extracted-text review.
 - [DR. Swap: energy-efficient paging for smartphones](W1964531213.md) - Complete extracted-text review.
+- [Graph-cut-based anaphoricity determination for coreference resolution](W1965206833.md) - Complete extracted-text review.
+- [Text and Knowledge Mining for Coreference Resolution](W1966216266.md) - Source-linked findings.
 - [Investigating the relationship between language model perplexity and IR precision-recall measures](W1975570633.md) - Complete extracted-text review.
+- [Exploring content models for multi-document summarization](W1975579663.md) - Complete extracted-text review.
 - [Experiments with a Heuristic Compiler](W1977384182.md) - Complete extracted-text review.
+- [On Coreferring: Coreference in MUC and Related Annotation Schemes](W1980366261.md) - Complete extracted-text review.
+- [Unsupervised construction of large paraphrase corpora: exploiting massively parallel news sources](W1980776243.md) - Complete extracted-text review.
 - [The distributional impact of public services when needs differ](W1981744080.md) - Complete extracted-text review.
+- [Optimization in coreference resolution is not needed: a nearly-optimal algorithm with intensional constraints](W1982510927.md) - Complete extracted-text review.
+- [Semantic role labeling for coreference resolution](W1986400042.md) - Complete extracted-text review.
 - [Optimizing GPU energy efficiency with 3D die-stacking graphics memory and reconfigurable memory interface](W1990962327.md) - Complete extracted-text review.
+- [Joint unsupervised coreference resolution with Markov logic](W1992967856.md) - Complete extracted-text review.
 - [The role of emotion in believable agents](W1993584577.md) - Complete extracted-text review.
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
 - [Roofline: An Insightful Visual Performance Model for Multicore Architectures](W2002555321.md) - Complete extracted-text review.
@@ -2165,6 +2175,7 @@
 - [M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation](W4402670856.md) - Complete extracted-text review.
 - [RA-ISF: Learning to Answer and Understand from Retrieval Augmentation via Iterative Self-Feedback](W4402670862.md) - Complete extracted-text review.
 - [L-Eval: Instituting Standardized Evaluation for Long Context Language Models](W4402670999.md) - Complete extracted-text review.
+- [DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models](W4402671152.md) - Complete extracted-text review.
 - [LLMArena: Assessing Capabilities of Large Language Models in Dynamic Multi-Agent Environments](W4402671198.md) - Complete extracted-text review.
 - [When Benchmarks are Targets: Revealing the Sensitivity of Large Language Model Leaderboards](W4402671206.md) - Complete extracted-text review.
 - [PsySafe: A Comprehensive Framework for Psychological-based Attack, Defense, and Evaluation of Multi-agent System Safety](W4402671221.md) - Selected abstract passages.
