@@ -92,7 +92,7 @@ verified = ROOT/'crawl/verified-bibliographies.tsv'
 verified_rows = list(citation_rows(verified)) if verified.is_file() else []
 correction_file = ROOT/'notes/expanded/source-target-corrections.tsv'
 source_corrections = list(citation_rows(correction_file)) if correction_file.is_file() else []
-unresolved_editions = {
+arxiv_families = {
     row['target'].lower().rstrip('/') for row in verified_rows
     if row['target'].startswith('https://arxiv.org/abs/')
     and (
@@ -101,39 +101,35 @@ unresolved_editions = {
         or row['relation'] == 'family verified; citation does not specify a revision'
     )
 }
-verified_family_editions = defaultdict(set)
 for row in verified_rows:
     locator = row['source_locator']
-    family = re.fullmatch(r'https://arxiv\.org/abs/(\d{4}\.\d{4,5})', locator)
+    family = re.fullmatch(r'https://arxiv\.org/abs/(\d{4}\.\d{4,5})(v\d+)?', locator)
     if not family or row['citing_note'].casefold() != 'doi:10.48550/arxiv.' + family[1]:
         continue
     target = works.get(row['target'], row['target'])
     resource = note_resources.get(target, target)
     edition = re.fullmatch(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5})(v\d+)(?:\.pdf)?', resource)
-    if edition and edition[1] == family[1]:
-        verified_family_editions[locator].add(edition[2])
-unresolved_editions.update(
-    locator for locator, editions in verified_family_editions.items() if len(editions) > 1
-)
+    if edition and edition[1] == family[1] and family[2] in (None, edition[2]):
+        arxiv_families.add('https://arxiv.org/abs/' + family[1])
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
 if index_occurrences.is_file():
-    unresolved_editions.update(
+    arxiv_families.update(
         row['verified_target'] for row in citation_rows(index_occurrences)
         if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', row['verified_target'])
     )
-unresolved_editions.update(
+arxiv_families.update(
     row['verified_target'] for row in source_corrections
     if row['edition_scope'] == 'arXiv family, cited revision unresolved'
 )
 doi_fragments = ROOT/'notes/expanded/arxiv-doi-fragments.tsv'
 if doi_fragments.is_file():
-    unresolved_editions.update(
+    arxiv_families.update(
         row['corrected_target'] for row in citation_rows(doi_fragments)
         if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', row['corrected_target'])
     )
 scholarly = {
     DOI_PROXY + '10.48550/arxiv.' + family.rsplit('/', 1)[1]: family
-    for family in unresolved_editions
+    for family in arxiv_families
     if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', family)
 }
 for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
@@ -146,7 +142,7 @@ for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
     doi = alias.translate(DOI_ASCII_CASE).removeprefix('doi:').removeprefix(DOI_PROXY)
     if doi.startswith('10.48550/arxiv.'):
         arxiv = 'https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]
-        if arxiv in unresolved_editions:
+        if arxiv in arxiv_families:
             key = arxiv
         scholarly[arxiv] = key
     scholarly[DOI_PROXY + doi] = key
