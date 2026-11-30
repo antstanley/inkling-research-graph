@@ -4329,6 +4329,7 @@
 - [Semi-Supervised Learning with Ladder Networks](source-e7e4cc8c69f7fe84f62f404f91996b6ccb434aa504d1e5f59f17dbb67b182715.md) - Complete extracted-text review.
 - [Foundations and Recent Trends in Multimodal Mobile Agents: A Survey](source-e8565556dae9d689b599b3e5565a1eae93eed3b4a786472020759c5486726d77.md) - Complete extracted-text review.
 - [Representation Engineering: A Top-Down Approach to AI Transparency](source-e88127856cc820c6baa845c75b3f27e2c2d3463f5ec8092ca3652f1fb58b1190.md) - Complete extracted-text review.
+- [Lattice Theory](source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e.md) - Complete extracted-text review.
 - [Can Transformers Jump Around Right in Natural Language? Assessing Performance Transfer from SCAN](source-e8df71ed239a07ff60aa4417a04fceaa751d58ba07f590bf8f253d80698c79c7.md) - Complete extracted-text review.
 - [Deep and Dense Sarcasm Detection](source-e907743627bb3f3ddb5155496888bf1c037fb21fd1bfb62f49e4404a23fdefbb.md) - Complete extracted-text review.
 - [Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning](source-e90a476d4c1e72e5b85841a1b35bc8d09155dbbcfa55d2e2635af657fe43c135.md) - Complete extracted-text review.
