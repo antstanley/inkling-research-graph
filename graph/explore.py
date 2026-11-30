@@ -19,6 +19,10 @@ sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_exclusions, citation_key, citation_rows
 from public_fetch import referral_restriction
 
+DOI_PROXY = 'https://doi.org/'
+DOI_NAME = re.compile(r'10\.[0-9]+(?:\.[0-9]+)*/[^?#\s]+')
+DOI_ASCII_CASE = str.maketrans('ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz')
+
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--scratch', type=Path)
 temporary = tempfile.TemporaryDirectory(prefix='inkling-explorer-', dir=parser.parse_args().scratch)
@@ -118,13 +122,13 @@ for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
         SELECT json_extract(metadata,'$.doi'),id FROM works w WHERE metadata IS NOT NULL
         AND json_extract(metadata,'$.doi') IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
-    doi = alias.lower().removeprefix('doi:').removeprefix('https://doi.org/')
+    doi = alias.translate(DOI_ASCII_CASE).removeprefix('doi:').removeprefix(DOI_PROXY)
     if doi.startswith('10.48550/arxiv.'):
         arxiv = 'https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]
         if arxiv in unresolved_editions:
             key = arxiv
         scholarly[arxiv] = key
-    scholarly['https://doi.org/' + doi] = key
+    scholarly[DOI_PROXY + doi] = key
 
 
 def correction_target(key):
@@ -173,13 +177,18 @@ nodes = []
 ids = {}
 edges = set()
 def node(key):
-    if key.startswith('doi:') and re.fullmatch(r'10\.\d{4,9}/\S+', key[4:]):
-        key = 'https://doi.org/' + key[4:].lower()
-    if key.startswith(('https://doi.org/', 'https://arxiv.org/abs/')):
-        locator = key.lower().rstrip('/')
-        if key.startswith('https://doi.org/') and locator not in scholarly:
-            locator = unquote(locator).lower()
+    if key.startswith('doi:') and DOI_NAME.fullmatch(key[4:]):
+        key = DOI_PROXY + key[4:]
+    if key.startswith(DOI_PROXY):
+        normalized = key.translate(DOI_ASCII_CASE)
+        if DOI_NAME.fullmatch(normalized.removeprefix(DOI_PROXY)):
+            key = normalized
+        locator = normalized.rstrip('/')
+        if locator not in scholarly:
+            locator = unquote(locator).translate(DOI_ASCII_CASE)
         key = scholarly.get(locator, key)
+    elif key.startswith('https://arxiv.org/abs/'):
+        key = scholarly.get(key.lower().rstrip('/'), key)
     key = works.get(key,key)
     if key not in ids:
         ids[key] = len(nodes)
