@@ -245,6 +245,7 @@
 - [Why Comparing Single Performance Scores Does Not Allow to Draw Conclusions About Machine Learning Approaches](W2794509261.md) - Complete extracted-text review.
 - [Universal Sentence Encoder](W2794557536.md) - Complete extracted-text review.
 - [Datasheets for datasets](W2795038878.md) - Complete extracted-text review.
+- [code2vec: learning distributed representations of code](W2795143051.md) - Complete extracted-text review.
 - [Fast Parametric Learning with Activation Memorization](W2795285343.md) - Complete extracted-text review.
 - [Marian: Fast Neural Machine Translation in C++](W2795467683.md) - Complete extracted-text review.
 - [World Models](W2795843265.md) - Complete extracted-text review.
@@ -878,6 +879,7 @@
 - [Pixelated Butterfly: Simple and Efficient Sparse training for Neural Network Models](W3215000301.md) - Complete extracted-text review.
 - [Show Your Work: Scratchpads for Intermediate Computation with Language Models](W3215529831.md) - Complete extracted-text review.
 - [A General Language Assistant as a Laboratory for Alignment](W3215698779.md) - Complete extracted-text review.
+- [Pyverilog: A Python-Based Hardware Design Processing Toolkit for Verilog HDL](W347636100.md) - Complete extracted-text review.
 - [iGibson 1.0: A Simulation Environment for Interactive Tasks in Large Realistic Scenes](W4200523064.md) - Complete extracted-text review.
 - [Combining Learning from Human Feedback and Knowledge Engineering to Solve Hierarchical Tasks in Minecraft](W4200629221.md) - Complete extracted-text review.
 - [Creating Multimodal Interactive Agents with Imitation and Self-Supervised Learning](W4200630175.md) - Complete extracted-text review.
@@ -3597,6 +3599,7 @@
 - [On Hallucination and Predictive Uncertainty in Conditional Language Generation](source-8e47421d25a349741e09118935cb5442412333cc9bc3a02f143d2215b2e90507.md) - Complete extracted-text review.
 - [AndroidLab: Training and Systematic Benchmarking of Android Autonomous Agents](source-8e9c6e5666f79399b46e23182c8f09b9df4f61cb4c177d38420b811e45744709.md) - Complete extracted-text review.
 - [RuAG: Learned-rule-augmented Generation for Large Language Models](source-8f06d568b3c1823a81ccbf08480e11e95ac6e1d8db449332d5df5dcb190e0bbe.md) - Complete extracted-text review.
+- [VerilogEval: Evaluating Large Language Models for Verilog Code Generation](source-8f28cd79e4613a889be424f04f180bc99975f352667ce87240659ff486d2d005.md) - Complete extracted-text review.
 - [Neighboring Perturbations of Knowledge Editing on Large Language Models](source-8f2b31847e9010154e59c38b11cae685f50ac2f15164fbf9d3ad9e0221e950bb.md) - Complete extracted-text review.
 - [AutoGLM: Autonomous Foundation Agents for GUIs](source-8f364f5e922eef52e618e2c78ab5cb4a0728e543d338b2449baf586e78157f18.md) - Complete extracted-text review.
 - [DistRL: An Asynchronous Distributed Reinforcement Learning Framework for On-Device Control Agents](source-8f5e982476e6be4ede1ac68d1548e2b73e0d48f5f5b78f0934d40ceb0568c6fa.md) - Complete extracted-text review.
