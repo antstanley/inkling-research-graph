@@ -927,6 +927,7 @@
 - [Creating Multimodal Interactive Agents with Imitation and Self-Supervised Learning](W4200630175.md) - Complete extracted-text review.
 - [Training Multi-Layer Over-Parametrized Neural Network in Subquadratic Time](W4200630731.md) - Complete extracted-text review.
 - [GLaM: Efficient Scaling of Language Models with Mixture-of-Experts](W4200634402.md) - Complete extracted-text review.
+- [The Application of Hidden Markov Models in Speech Recognition](W4205130185.md) - Complete extracted-text review.
 - [Generate & Rank: A Multi-task Framework for Math Word Problems](W4205131770.md) - Complete extracted-text review.
 - [G-SLIDE: A GPU-Based Sub-Linear Deep Learning Engine via LSH Sparsification](W4206314408.md) - Complete extracted-text review.
 - [Hallucinated but Factual! Inspecting the Factuality of Hallucinations in Abstractive Summarization](W4206850841.md) - Complete extracted-text review.
@@ -1124,6 +1125,7 @@
 - [Scaling Instruction-Finetuned Language Models](W4307079201.md) - Complete extracted-text review.
 - [Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs](W4307308174.md) - Complete extracted-text review.
 - [OLLA: Optimizing the Lifetime and Location of Arrays to Reduce the Memory Usage of Neural Networks](W4307315283.md) - Complete extracted-text review.
+- [Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models](W4307413505.md) - Complete extracted-text review.
 - [Contrastive Search Is What You Need For Neural Text Generation](W4307418160.md) - Complete extracted-text review.
 - [Social Simulacra: Creating Populated Prototypes for Social Computing Systems](W4307475457.md) - Complete extracted-text review.
 - [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](W4307934016.md) - Complete extracted-text review.
@@ -4153,6 +4155,7 @@
 - [Entropy-SGD: Biasing Gradient Descent Into Wide Valleys](source-df5c6e8bfdc150118125019164d11c87e9ec68b2c6e5cc7e7abbcead64bf5300.md) - Complete extracted-text review.
 - [R-Judge: Benchmarking Safety Risk Awareness for LLM Agents](source-dfcfb25ce80924bc430fc8e354d7cd3e1d165999126c48d7bb7e4045d514a39d.md) - Complete extracted-text review.
 - [Invariant Risk Minimization](source-e00ac64cd421126843a1560cccde2cea9b357501eb89c9ca5f613346afeb5bf1.md) - Complete extracted-text review.
+- [Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models](source-e0374deb1d5a37369c7ccbadd51a907d456b41b0be6a18c6b27c4cb30132c837.md) - Complete extracted-text review.
 - [VALL-E 2: Neural Codec Language Models are Human Parity Zero-Shot Text to Speech Synthesizers](source-e047bb04425f8beb42ed1a56e4a7576ba05e0cb7187144b896f9f923fa8eb836.md) - Complete extracted-text review.
 - [DUAL: Discrete Spoken Unit Adaptive Learning for Textless Spoken Question Answering](source-e090c435d6758add713a68ad1f887f8d892899cef2fc7cc4ec42b5175769d45e.md) - Complete extracted-text review.
 - [A Hierarchical Latent Variable Encoder-Decoder Model for Generating Dialogues](source-e0a0478706863c4916aa40cea0b46e5c5a6d97951a3cd5e2c2724aacac3acf75.md) - Complete extracted-text review.
