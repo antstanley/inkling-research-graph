@@ -1,0 +1,357 @@
+{
+  "publishers": [
+    {
+      "work": "W2102624201",
+      "doi": "10.1109/tassp.1982.1163911",
+      "target": "https://doi.org/10.1109/tassp.1982.1163911",
+      "title": "Digital image restoration using spatial interaction models",
+      "printed_pages": "461-472",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tassp.1982.1163911?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "581594cbade414dfb5b0fe6bbafb3d39a1cce52f9e59830358aa9b36dc45b667",
+      "registry": "https://api.crossref.org/works/10.1109/tassp.1982.1163911",
+      "registry_sha256": "d65e97854493a0d38acb392ce5fdc586dd0fa028f400989bee0622020a0ff197"
+    },
+    {
+      "work": "W2144215166",
+      "doi": "10.1109/tpami.1983.4767392",
+      "target": "https://doi.org/10.1109/tpami.1983.4767392",
+      "title": "Multiple-Window Parallel Adaptive Boundary Finding in Computer Vision",
+      "printed_pages": "299-316",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tpami.1983.4767392?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "cfe740809b76ed3b233cdcb5d08ce826d463d2a46bdad50de3af8de9a1beeffa",
+      "registry": "https://api.crossref.org/works/10.1109/tpami.1983.4767392",
+      "registry_sha256": "2d799c8bb4535ce26b76e8ed94efa83bbf955df6125b36febcddcd97ed798072"
+    },
+    {
+      "work": "W2065301447",
+      "doi": "10.1109/tpami.1983.4767341",
+      "target": "https://doi.org/10.1109/tpami.1983.4767341",
+      "title": "Markov Random Field Texture Models",
+      "printed_pages": "25-39",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tpami.1983.4767341?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "133c4a4c06756696c3710ec6ea30545fdffb48a62a2d55ad4c4fb75bbb274d0e",
+      "registry": "https://api.crossref.org/works/10.1109/tpami.1983.4767341",
+      "registry_sha256": "bf02d428d42ff8c2445d20d4e0fbab0dc9333bbde492363aa4c2a9f342ff0a06"
+    },
+    {
+      "work": "W2132353975",
+      "doi": "10.1137/1113026",
+      "target": "https://doi.org/10.1137/1113026",
+      "title": "The Description of a Random Field by Means of Conditional Probabilities and Conditions of Its Regularity",
+      "printed_pages": "197-224",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1137/1113026?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "79965097000cdaa601668f60040313564bcdef2389d4fc0f6041c04407ccad69",
+      "registry": "https://api.crossref.org/works/10.1137/1113026",
+      "registry_sha256": "b3a2b11609f1c7fd25fb32f19f90c3e125ba2bc2badad4820c3826ecc38778f9"
+    },
+    {
+      "work": "W2099256125",
+      "doi": "10.1007/bf00126502",
+      "target": "https://doi.org/10.1007/bf00126502",
+      "title": "Bayesian modeling of uncertainty in low-level vision",
+      "printed_pages": "271-301",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1007/bf00126502?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "39048281eb83eaf17ec12f14bed46e296f7ede8e55bc7ccadaef0fff4203a234",
+      "registry": "https://api.crossref.org/works/10.1007/bf00126502",
+      "registry_sha256": "6cebb825f85145081eeb77caea15998bbcf9023819516a4799676aeaab225745",
+      "observed_native_request": "https://api.openalex.org/works/https://doi.org/10.1007/BF00126502?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "observed_registry_request": "https://api.crossref.org/works/10.1007/BF00126502",
+      "request_identifier_case": "The observed requests use uppercase BF. The ledger stores the equivalent lowercase DOI identifier."
+    },
+    {
+      "work": "W4299686870",
+      "doi": "10.1007/978-1-4613-1637-4",
+      "target": "https://doi.org/10.1007/978-1-4613-1637-4",
+      "title": "Bayesian Modeling of Uncertainty in Low-Level Vision",
+      "printed_pages": null,
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1007/978-1-4613-1637-4?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "71590c6dc369d35d5ddfccd39be5902b9f6f158c66e781aeacd0ab97c754b495",
+      "registry": "https://api.crossref.org/works/10.1007/978-1-4613-1637-4",
+      "registry_sha256": "446fa286fada0d54dd88aa919f9f117e4fe4af47dd64794fd957b1d975c043c0"
+    },
+    {
+      "work": "W1491175162",
+      "doi": "10.1007/3-540-48432-9_15",
+      "target": "https://doi.org/10.1007/3-540-48432-9_15",
+      "title": "A New Algorithm for Energy Minimization with Discontinuities",
+      "printed_pages": "205-220",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1007/3-540-48432-9_15?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "8e263e4c7a091a84248b94539a24e1849df88eeab9449ecedb02035c4d6f3d7b",
+      "registry": "https://api.crossref.org/works/10.1007/3-540-48432-9_15",
+      "registry_sha256": "6379e91fa93bdb14afcc49b2802804cbbbe71f60f3a09e7412d0cee8319fb43d"
+    },
+    {
+      "work": "W1979622972",
+      "doi": "10.1109/tsmc.1976.4309519",
+      "target": "https://doi.org/10.1109/tsmc.1976.4309519",
+      "title": "Scene Labeling by Relaxation Operations",
+      "printed_pages": "420-433",
+      "depth": 5,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tsmc.1976.4309519?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "75179360c298a7410b8c1d2e0633b75c61bf945d7dcec72da852d1bc2a6461e3",
+      "registry": "https://api.crossref.org/works/10.1109/tsmc.1976.4309519",
+      "registry_sha256": "5ac17ab414786978f7789d554544693901139899ce70d57546543944f0a9589d"
+    },
+    {
+      "work": "W2024060531",
+      "doi": "10.1126/science.220.4598.671",
+      "target": "https://doi.org/10.1126/science.220.4598.671",
+      "title": "Optimization by Simulated Annealing",
+      "printed_pages": "671-680",
+      "depth": 4,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1126/science.220.4598.671?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "815f256d917741c0ceb4cac990a04c3ad2fda4ed11cbf0b067c0d0a988e215d6",
+      "registry": "https://api.crossref.org/works/10.1126/science.220.4598.671",
+      "registry_sha256": "743267413984fc6c8e64e7ce231bc11f15fe454d277ba530c4c791cebce7b941"
+    }
+  ],
+  "exact_locators": [
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tassp.1982.1163911",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [10] names Chellappa and Kashyap and gives the exact journal title, year and page range.",
+      4,
+      "W2102624201"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tpami.1983.4767392",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [11] names Cooper and Sung and gives the exact journal title, year and page range.",
+      4,
+      "W2144215166"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tpami.1983.4767341",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [12] names Cross and Jain and gives the exact journal title, year and page range.",
+      4,
+      "W2065301447"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1137/1113026",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [15] gives the 1968 English translation’s title, journal and pages 197–224. The Russian original has pages 201–229.",
+      4,
+      "W2132353975"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tsmc.1976.4309519",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [46] gives Rosenfeld, Hummel and Zucker with this title and pages. The printed year is incomplete. The exact IEEE issue confirms June 1976.",
+      4,
+      "W1979622972"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1007/3-540-48432-9_15",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=97",
+      "Dissertation reference [11] identifies the separate 1999 EMMCVPR contribution by its three authors, title and workshop. Reference [10] identifies a different ICCV paper.",
+      5,
+      "W1491175162"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1109/tsmc.1976.4309519",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=99",
+      "Dissertation reference [36] independently gives the complete 1976 IEEE volume, issue and pages 420–433.",
+      5,
+      "W1979622972"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1007/978-1-4613-1637-4",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=99",
+      "Dissertation reference [38] identifies the 1989 Kluwer monograph. Reference [39] on the next physical page identifies a distinct journal article.",
+      5,
+      "W4299686870"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1007/bf00126502",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=100",
+      "Dissertation reference [39] gives the exact 1990 IJCV issue. It prints an end page of 302, while the journal facsimile ends on 301.",
+      5,
+      "W2099256125"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1126/science.220.4598.671",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=99",
+      "Dissertation reference [28] identifies the May 1983 Science article. Geman and Geman cites a separate 1982 IBM report.",
+      5,
+      "W2024060531"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1007/bf00126502",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=18",
+      "Boykov, Veksler and Zabih reference [41] gives the 1990 IJCV title and issue. Its printed range ends at 302, while the journal original ends at 301.",
+      4,
+      "W2099256125"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1109/tsmc.1976.4309519",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=18",
+      "Boykov, Veksler and Zabih reference [36] gives the 1976 IEEE publication title, full byline and pages 420–433.",
+      4,
+      "W1979622972"
+    ],
+    [
+      "source-2789f77f9ad79154b52ec596c57d9134d51c66ea2edab089a03444fbaa87673f",
+      "https://doi.org/10.1007/978-1-4613-1637-4",
+      "https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content#page=33",
+      "The original journal bibliography independently gives the 1989 Kluwer monograph and its author. The 1990 IJCV article is a separate publication.",
+      4,
+      "W4299686870"
+    ],
+    [
+      "W2959300817",
+      "https://doi.org/10.1126/science.220.4598.671",
+      "https://arxiv.org/pdf/1907.05600v3#page=11",
+      "Reference [30] gives Science 220(4598), pages 671–680 and author trio. This is the verified depth-four route.",
+      3,
+      "W2024060531"
+    ],
+    [
+      "source-9b6a989d347766ce1921dd5cb3ca7e2c7b2bdc05b1a445e7961d65680855f689",
+      "https://doi.org/10.1126/science.220.4598.671",
+      "https://cs.brown.edu/courses/csci1950-f/cuts.pdf#page=9",
+      "The complete Greig visual journal review independently confirms the Science volume and printed publication year.",
+      5,
+      "W2024060531"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1111/j.2517-6161.1974.tb00999.x",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=97",
+      "Veksler dissertation reference [4] gives volume 36 and the combined range 192–236 but prints 1976. The publisher’s 1974 article is pp192–225.",
+      5,
+      "W2114220616"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1111/j.2517-6161.1974.tb01000.x",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=97",
+      "Veksler dissertation reference [4] gives the combined range and prints 1976. The separate 1974 discussion is pp225–236.",
+      5,
+      "W4233105769"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1111/j.2517-6161.1986.tb01412.x",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=97",
+      "Veksler dissertation reference [5] cites the 1986 publication with discussion. This DOI is the exact article portion.",
+      5,
+      "W1554544485"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1111/j.2517-6161.1986.tb01413.x",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=97",
+      "Veksler dissertation reference [5] cites the 1986 publication with discussion. This DOI is the exact separate discussion.",
+      5,
+      "W4237244759"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1109/tpami.1984.4767596",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98",
+      "Veksler dissertation reference [20] independently gives the exact Geman and Geman journal article and pages 721–741.",
+      5,
+      "W2020999234"
+    ],
+    [
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6",
+      "https://doi.org/10.1111/j.2517-6161.1989.tb01764.x",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98",
+      "Veksler dissertation reference [21] independently identifies the Greig journal article and gives pages 271–279.",
+      5,
+      "W79315950"
+    ]
+  ],
+  "related_editions": [
+    [
+      "W1491175162",
+      "source-06d890ea2dfce6163fa832e3dd48384170521a9a48ea0b18b00450ad1c1e16ba",
+      "https://www.csd.uwo.ca/~oveksler/Papers/BVZ-emmcvpr99.pdf#page=1",
+      "The author lists the full same-title manuscript under EMMCVPR 1999. The Springer PDF endpoint returned a preview and same-edition byte identity remains unverified.",
+      5,
+      "source-06d890ea2dfce6163fa832e3dd48384170521a9a48ea0b18b00450ad1c1e16ba"
+    ],
+    [
+      "W2132353975",
+      "source-97101d00fd78f0c739460cfdeee1c8ff056cd178996644e9c229f74c063e7d20",
+      "https://www.mathnet.ru/php/archive.phtml?jrnid=tvp&option_lang=eng&paperid=839&wshow=paper",
+      "Math-Net independently registers the distinct Russian original, pages 201–229, and links this English translation DOI. Direct Russian PDF access returned HTTP 403.",
+      5,
+      "source-97101d00fd78f0c739460cfdeee1c8ff056cd178996644e9c229f74c063e7d20"
+    ]
+  ],
+  "public_access_attempts": [
+    {
+      "resource": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1163911",
+      "title": "IEEE PDF endpoint",
+      "http_status": 418,
+      "kind": "PDF unavailable, full publication remains unread"
+    },
+    {
+      "resource": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4767392",
+      "title": "IEEE PDF endpoint",
+      "http_status": 418,
+      "kind": "PDF unavailable, full publication remains unread"
+    },
+    {
+      "resource": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4767341",
+      "title": "IEEE PDF endpoint",
+      "http_status": 418,
+      "kind": "PDF unavailable, full publication remains unread"
+    },
+    {
+      "resource": "https://epubs.siam.org/doi/pdf/10.1137/1113026",
+      "title": "SIAM English translation PDF",
+      "http_status": 403,
+      "kind": "PDF unavailable, full publication remains unread"
+    },
+    {
+      "resource": "https://www.mathnet.ru/links/a7293e0fc4341eac1dc2482c8e5f347e/tvp839.pdf",
+      "title": "Russian original PDF",
+      "http_status": 403,
+      "kind": "PDF unavailable, full publication remains unread"
+    },
+    {
+      "resource": "https://link.springer.com/content/pdf/10.1007/3-540-48432-9_15.pdf",
+      "title": "Springer proceedings PDF endpoint",
+      "http_status": 200,
+      "sha256": "4d45e59fc7cad846901fb9b04ae1ddbbe09652ceed1e95a990289894409b1697",
+      "kind": "HTML preview, full publication remains unread"
+    },
+    {
+      "resource": "https://link.springer.com/content/pdf/10.1007/978-1-4613-1637-4.pdf",
+      "title": "Springer Kluwer book PDF endpoint",
+      "http_status": 200,
+      "sha256": "a9168717f33d3963e19edd2cc57c4603f054fda6e4316b08933a2db7fee7f04d",
+      "kind": "HTML preview, full publication remains unread"
+    }
+  ],
+  "same_byte_journal_renditions": {
+    "sources": [
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Szeliski-IJCV90.pdf",
+      "https://cs.uwaterloo.ca/~mannr/cs886-w10/Szeliski-IJCV90.pdf"
+    ],
+    "physical_pages": 31,
+    "sha256": "731375fdd4b476de80e04de152a136e8f4a741a8364efadb80691ac7de02c449"
+  }
+}
