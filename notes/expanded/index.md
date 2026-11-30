@@ -72,6 +72,7 @@
 - [SPGrid: a sparse paged grid structure applied to adaptive smoke simulation](W2128943711.md) - Complete extracted-text review.
 - [Arithmetic Coding for Data Compression](W2129652681.md) - Complete extracted-text review.
 - [Sparsity: Optimization Framework for Sparse Matrix Kernels](W2130289795.md) - Complete extracted-text review.
+- [Supervised Noun Phrase Coreference Research: The First Fifteen Years](W2130848543.md) - Complete extracted-text review.
 - [Sequence to Sequence Learning with Neural Networks](W2130942839.md) - Complete extracted-text review.
 - [Speeding-up Convolutional Neural Networks Using Fine-tuned CP-Decomposition](W2131524184.md) - Complete extracted-text review.
 - [Video Google: a text retrieval approach to object matching in videos](W2131846894.md) - Complete extracted-text review.
@@ -84,6 +85,7 @@
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
 - [Adaptive Mixtures of Local Experts](W2150884987.md) - Complete extracted-text review.
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
+- [ROUGE: A Package for Automatic Evaluation of Summaries](W2154652894.md) - Complete extracted-text review.
 - [Runtime compilation techniques for data partitioning and communication schedule reuse](W2155266510.md) - Complete extracted-text review.
 - [Orthogonal Least Squares Learning Algorithm for Radial Basis Function Networks](W2155399784.md) - Source-linked findings.
 - [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
@@ -324,6 +326,7 @@
 - [Decoupled Weight Decay Regularization](W2908510526.md) - Complete extracted-text review.
 - [Passage Re-ranking with BERT](W2909544278.md) - Complete extracted-text review.
 - [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](W2911109671.md) - Complete extracted-text review.
+- [Discourse referents](W2911588602.md) - Complete extracted-text review.
 - [Learning and Evaluating General Linguistic Intelligence](W2911681509.md) - Complete extracted-text review.
 - [Analysing Mathematical Reasoning Abilities of Neural Models](W2912007050.md) - Complete extracted-text review.
 - [End-to-End Open-Domain Question Answering with BERTserini](W2912817604.md) - Complete extracted-text review.
@@ -537,6 +540,7 @@
 - [Pre-training Tasks for Embedding-based Large-scale Retrieval](W2996064239.md) - Complete extracted-text review.
 - [A Constructive Prediction of the Generalization Error Across Scales](W2996151541.md) - Complete extracted-text review.
 - [Kaleidoscope: An Efficient, Learnable Representation For All Structured Linear Maps](W2996641029.md) - Complete extracted-text review.
+- [Mastering Complex Control in MOBA Games with Deep Reinforcement Learning](W2996896271.md) - Complete extracted-text review.
 - [WinoGrande: An Adversarial Winograd Schema Challenge at Scale](W2996908057.md) - Complete extracted-text review.
 - [Efficient Content-Based Sparse Attention with Routing Transformers](W2997517014.md) - Complete extracted-text review.
 - [Axial Attention in Multidimensional Transformers](W2998108143.md) - Complete extracted-text review.
@@ -882,6 +886,7 @@
 - [AI and the Everything in the Whole Wide World Benchmark](W3213728903.md) - Complete extracted-text review.
 - [Efficient Nearest Neighbor Language Models](W3213851426.md) - Complete extracted-text review.
 - [Do Transformer Modifications Transfer Across Implementations and Applications?](W3214373999.md) - Complete extracted-text review.
+- [Scatterbrain: Unifying Sparse and Low-rank Attention Approximation](W3214693004.md) - Complete extracted-text review.
 - [Latent Execution for Neural Program Synthesis](W3214746599.md) - Complete extracted-text review.
 - [Adaptive Fourier Neural Operators: Efficient Token Mixers for Transformers](W3214773515.md) - Complete extracted-text review.
 - [Pixelated Butterfly: Simple and Efficient Sparse training for Neural Network Models](W3215000301.md) - Complete extracted-text review.
@@ -2469,6 +2474,7 @@
 - [QJL: 1-Bit Quantized JL Transform for KV Cache Quantization with Zero Overhead](W4409363627.md) - Complete extracted-text review.
 - [VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool](W4409369309.md) - Complete extracted-text review.
 - [Rethinking Generative Semantic Communication for Multi-User Systems with Large Language Models](W4409640969.md) - Complete extracted-text review.
+- [Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention](W4409657405.md) - Complete extracted-text review.
 - [Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads](W4409963643.md) - Complete extracted-text review.
 - [MetaAgents: Large Language Model Based Agents for Decision-Making on Teaming](W4410049680.md) - Complete extracted-text review.
 - [LightLLM: A Versatile Large Language Model for Predictive Light Sensing](W4410068089.md) - Complete extracted-text review.
