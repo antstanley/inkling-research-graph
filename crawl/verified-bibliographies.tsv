@@ -379,6 +379,7 @@ W3195577433	https://arxiv.org/abs/2202.05520	https://arxiv.org/pdf/2108.07258v3#
 W4212863985	source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	Microsoft Research first-printing PDF with hardcover ISBN 9780387310732
 W4224308101	https://arxiv.org/abs/1211.5063v1	https://arxiv.org/pdf/2204.02311v5#page=58	PaLM prints the 2012 title, which identifies v1. v2 changes the title in 2013.
 W4224308101	https://arxiv.org/abs/2203.15556v1	https://arxiv.org/pdf/2204.02311v5#page=55	PaLM cites the sole arXiv revision. The separate NeurIPS proceedings article retains its own DOI.
+W4226350810	https://doi.org/10.18653/v1/2021.naacl-main.211	https://aclanthology.org/2022.acl-long.431.pdf#page=9	The ACL proceedings PDF bibliography identifies the NAACL 2021 publication by title, byline, venue and pages 2655–2668.
 W4240338048	source-3600688632da2ab6e80d5681335734c40de1bec5d6f87bfec82cc38c3bb0cc1f	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	Exact visually reviewed 1994 IEE journal scan
 W4281690148	https://arxiv.org/abs/1204.0140v1	https://arxiv.org/pdf/2206.04615v3#page=70	arXiv sole registered revision verified for the cited work
 W4281690148	https://arxiv.org/abs/1311.2252v1	https://arxiv.org/pdf/2206.04615v3#page=62	arXiv sole registered revision verified for the cited work
@@ -920,6 +921,8 @@ W4400118952	https://arxiv.org/abs/2306.10702v1	https://link.springer.com/article
 W4400342789	https://arxiv.org/abs/2403.08540	https://arxiv.org/pdf/2407.01492v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4400342789	https://arxiv.org/abs/2403.16952	https://arxiv.org/pdf/2407.01492v2#page=17	arXiv family verified from the original bibliography, exact revision unresolved
 W4400342789	https://arxiv.org/abs/2404.07177	https://arxiv.org/pdf/2407.01492v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
+W4400582844	https://arxiv.org/abs/2103.06333	https://api.crossref.org/works/10.1145/3643757#e_1_3_1_17_2	The deposited ACM reference text cites the arXiv family. Crossref separately added the NAACL DOI as an enrichment.
+W4400582844	https://arxiv.org/abs/2205.12374v1	https://api.crossref.org/works/10.1145/3643757#e_1_3_1_73_2	The publisher-deposited bibliography explicitly supplies the sole arXiv DOI for this title and byline.
 W4400582844	https://github.com/microsoft/codeplan	https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/	Microsoft authors link the research project repository from the exact FSE publication page.
 W4400582844	source-336ca2c55069250163390f2b896d50305d34e773138115151e2254794ff84563	https://arxiv.org/abs/2309.12499v1	Independently verified 2023 arXiv companion with the same nine names and title. ACM 2024 PDF remains unread.
 W4400611829	https://doi.org/10.13140/rg.2.2.28167.37282	https://arxiv.org/html/2407.08454v2#bib.bib40	2023 ResearchGate edition verified by printed DOI and byline
@@ -928,6 +931,7 @@ W4400641571	https://github.com/flann-lib/flann	https://dbgroup.cs.tsinghua.edu.c
 W4400681340	https://arxiv.org/abs/2112.00114	https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
 W4400681340	https://arxiv.org/abs/2305.10403	https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4401043863	https://github.com/jinlanfu/GPTScore	https://aclanthology.org/2024.naacl-long.365.pdf#page=1	project URL verified against NAACL PDF footnote 1
+W4401176373	https://arxiv.org/abs/2309.12499v1	https://api.crossref.org/works/10.1145/3651890.3672274#e_1_3_2_1_30_1	The separate ACM CacheGen bibliography cites the same sole 2023 arXiv revision.
 W4401176373	https://arxiv.org/abs/2309.12499v1	https://arxiv.org/html/2310.07240v6#bib.bib31	The 2023 citation names the sole CodePlan arXiv revision.
 W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
@@ -2269,6 +2273,7 @@ W7133207889	https://arxiv.org/abs/2206.06522	https://proceedings.neurips.cc/pape
 W7133207889	https://arxiv.org/abs/2301.12866	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=11	arXiv family verified by printed ID and title, exact revision unresolved
 W7133207889	source-25bc2a74e97b2e28d25203798d6f904cd908239bd69da18f7f08ebb1d5bf1144	https://proceedings.neurips.cc/paper_files/paper/2023/file/ebd82705f44793b6f9ade5a669d0f0bf-Paper-Conference.pdf#page=12	arXiv 2204.10878v1 verified by sole registered revision and full byline
 W7133214447	https://arxiv.org/abs/1910.07475	https://arxiv.org/pdf/2302.04761v1#page=13	arXiv family verified by printed ID and title, exact revision unresolved
+W7133236450	https://arxiv.org/abs/2205.12374v1	https://www.proceedings.com/content/075/075280-2019open.pdf#page=13	The exact original conference PDF cites the sole arXiv revision of the Reid and Neubig work.
 W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/html/2505.17694v2#bib.bib20	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2105.08276	https://arxiv.org/pdf/2505.17694v2#page=26	arXiv family verified by printed ID and title, exact revision unresolved
 W7161581731	https://arxiv.org/abs/2212.04088	https://arxiv.org/html/2505.17694v2#bib.bib3	arXiv family verified by printed ID and title, exact revision unresolved
@@ -2291,6 +2296,7 @@ doi:10.48550/arXiv.1406.1078	source-8fc0573ecdb5561cd59d47f93bd45259bbe2928201a9
 doi:10.48550/arXiv.1406.1078	source-a9da6d140d10ff8875f7a3c546654e21ccbf037c6dff6a76f7d0691297de6287	https://arxiv.org/abs/1406.1078	Official preprint revision with the six cited authors
 doi:10.48550/arXiv.1410.3916	source-f36ab143095d83179a22c574d27688a4b5adb0a9962a9763d9e6f83747e594c4	https://arxiv.org/abs/1410.3916	Official same-year preprint revision retained as a reading representative
 doi:10.48550/arXiv.1810.13337	source-24d665a73052599d0a1243cb8e16eb61193f41c7f21d35927088c519ce93ea6f	https://arxiv.org/abs/1810.13337v2	Verified official arXiv reading representative. Exact cited revision remains unresolved.
+doi:10.48550/arXiv.2103.06333	https://doi.org/10.18653/v1/2021.naacl-main.211	https://aclanthology.org/2021.naacl-main.211/	Separate NAACL proceedings publication, with an exact ACL publisher PDF and independent ReACC citation.
 doi:10.48550/arXiv.2103.06333	source-1e5576885d623334ae22e7c25a92406bcd35e95fea371a3a1c98e8af133f9487	https://arxiv.org/abs/2103.06333v2	Verified official arXiv reading representative. Exact cited revision remains unresolved.
 doi:10.48550/arXiv.2110.02870	source-a48bc9350094609b5f1de0c58ab4b75ec06e3f934a6f72e7556e8c2e70576d91	https://arxiv.org/abs/2110.02870v1	Verified official arXiv reading representative. Exact cited revision remains unresolved.
 doi:10.48550/arXiv.2206.12839	source-44f4900f8b244913cf266004df74ce9392fa5fa2a388b9d8461b917c13c95fe3	https://arxiv.org/abs/2206.12839v2	Verified official arXiv reading representative. Exact cited revision remains unresolved.
@@ -3593,6 +3599,7 @@ source-61693cf9be72d9de0dc403c0030511730008edfd6a3d6b35b50f75bf1e76f1e5	https://
 source-68bb46a70c23a00def748a2e760871fde3c37c735bb0f5a6c8825c03e7cd8b6b	https://arxiv.org/abs/2405.01535	https://arxiv.org/html/2504.15253v1#bib.bib23	Bibliography gives the unpinned arXiv family. Exact revision remains unresolved.
 source-68bb46a70c23a00def748a2e760871fde3c37c735bb0f5a6c8825c03e7cd8b6b	https://arxiv.org/abs/2405.01535	https://arxiv.org/pdf/2504.15253v1#page=11	Bibliography gives the unpinned arXiv family. Exact revision remains unresolved.
 source-68bb46a70c23a00def748a2e760871fde3c37c735bb0f5a6c8825c03e7cd8b6b	https://github.com/SalesforceAIResearch/jetts-benchmark	https://arxiv.org/abs/2504.15253v1	Official arXiv revision comment links the project repository
+source-6f1da6b1c2cf9d7bad5f702e7fd3a840ee7efd2c66dc4bbfc0e8003867756361	https://doi.org/10.1016/j.jpubeco.2010.06.004	https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000#page=345	Primary Eurostat chapter bibliography identifies the Aaberge article by title, byline, volume and pages 549–562.
 source-7432507e5c0b08de7fff2db7704e65e1211158ef561f4b6a91f722479e4ab61e	https://arxiv.org/abs/1506.06579v1	https://arxiv.org/pdf/2402.01761v1#page=8	Sole registered arXiv revision verified in the cited bibliography
 source-7432507e5c0b08de7fff2db7704e65e1211158ef561f4b6a91f722479e4ab61e	https://arxiv.org/abs/1606.08813	https://arxiv.org/pdf/2402.01761v1#page=8	ArXiv family verified in the cited bibliography; exact revision unspecified
 source-7432507e5c0b08de7fff2db7704e65e1211158ef561f4b6a91f722479e4ab61e	https://arxiv.org/abs/1711.11279	https://arxiv.org/pdf/2402.01761v1#page=8	ArXiv family verified in the cited bibliography; exact revision unspecified
@@ -3779,6 +3786,7 @@ source-7bcac9983be118cf5ac756fe0d776e0fb3f2ef1c29a757a54fa9d15963315179	https://
 source-7bcac9983be118cf5ac756fe0d776e0fb3f2ef1c29a757a54fa9d15963315179	https://arxiv.org/abs/2211.10024	https://arxiv.org/pdf/2207.13243v6#page=13	ArXiv family verified in the cited bibliography; exact revision unspecified
 source-7bcac9983be118cf5ac756fe0d776e0fb3f2ef1c29a757a54fa9d15963315179	https://arxiv.org/abs/2211.12312v1	https://arxiv.org/pdf/2207.13243v6#page=13	Sole registered arXiv revision verified in the cited bibliography
 source-7bcac9983be118cf5ac756fe0d776e0fb3f2ef1c29a757a54fa9d15963315179	https://arxiv.org/abs/2212.03827	https://arxiv.org/pdf/2207.13243v6#page=13	ArXiv family verified in the cited bibliography; exact revision unspecified
+source-7c317b291f5f807b2239b74fe08f9440b61ae9aa3a00d5dde55a445aa0d3495a	https://doi.org/10.18653/v1/2022.findings-emnlp.280	https://aclanthology.org/2022.findings-emnlp.280/	Separate EMNLP Findings proceedings publication with an exact ACL publisher PDF.
 source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907	https://arxiv.org/abs/0809.4086v1	https://www.learningtheory.org/colt2009/papers/011.pdf#page=9	COLT paper [CC08] identifies the 2008 preprint. The 2011 revision postdates the citation.
 source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907	https://doi.org/10.1111/j.2517-6161.1977.tb01600.x	https://www.learningtheory.org/colt2009/papers/011.pdf#page=9	The [DLR77] range 1–38 includes the separately registered 1977 article
 source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907	https://doi.org/10.1111/j.2517-6161.1977.tb01601.x	https://www.learningtheory.org/colt2009/papers/011.pdf#page=9	The [DLR77] range 1–38 includes the separately registered 1977 discussion

@@ -1,9 +1,11 @@
 primary_pdf	openalex_id	retrieval_state	pages	bytes	sha256
+https://aclanthology.org/2021.naacl-main.211.pdf	W3170092793	retrieved_pdf_title_verified	14	394379	81c325d5025e73bb1bf1a896cf5901b6f7e7a1d8da5cf7c2fe2ff68cec5934c5
 https://aclanthology.org/2021.naacl-main.365.pdf	W3161820423	retrieved_pdf_title_verified	12	524772	b15b4378988ed4e553dd312eaf334411abcf1fb28c53b846d360435eb55cd193
 https://aclanthology.org/2021.tacl-1.65.pdf	W3132730484	retrieved_pdf_title_verified	18	1019290	b92bdaaeb5458cab4b07540bcf545a77b7f3ba1991f2d0c64f62ca26c5f79905
 https://aclanthology.org/2022.acl-long.375.pdf	W4285272557	retrieved_pdf_title_verified	18	1767719	d25c220b0bf48afbc660ab95b3d3a2ddc24eed29a08c15b1a9b74fc878e6d767
 https://aclanthology.org/2022.coling-1.414.pdf		retrieved_pdf_title_verified	10	738773	aecc2da020b034fd070c009287c155e0285522c0a099b2aa02317f6a501af5ed
 https://aclanthology.org/2022.emnlp-main.388.pdf	W4385572883	retrieved_pdf_title_verified	17	830351	bdbbed652c0756380ceb1b85fdd2019f94357fd8134dec03a8463db49a72292c
+https://aclanthology.org/2022.findings-emnlp.280.pdf	W4385574295	retrieved_pdf_title_verified	11	1025080	3fd7fe82350508b28cd61da12e7f88307d6bb7d323fa86c39982e7eddadbff7b
 https://aclanthology.org/2022.tacl-1.31.pdf	W3190126809	retrieved_pdf_title_verified	16	883367	c0d8b89636bcbca4972b55ab68f014eb20f74c4b9a4fcf126ca68d7f2ec1e753
 https://aclanthology.org/2023.acl-long.250.pdf		retrieved_pdf_title_verified	13	1425352	742f57da20a9d882ac04d08408dad79752db505ad66a7c9e30ea237b690ce300
 https://aclanthology.org/2023.tacl-1.75.pdf	W4388778348	retrieved_pdf_title_verified	16	1086241	f362315850daf675ec3e72c42adab8f9356a6c6b478a118cc569590e1c62b70f
