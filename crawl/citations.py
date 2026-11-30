@@ -389,7 +389,7 @@ def project_metadata(data):
     return metadata
 
 
-def ingest(db, row, data, evidence=None):
+def ingest(db, row, data, evidence=None, *, defer_depths=False):
     key = work_id(data["id"])
     references = {work_id(url) for url in data["referenced_works"]}
     metadata = project_metadata(data)
@@ -429,8 +429,9 @@ def ingest(db, row, data, evidence=None):
         add_work(db, reference, source_depth + 1)
         db.execute("INSERT OR IGNORE INTO citations VALUES (?, ?, ?)",
                    (key, reference, source_id))
-    if shorter_path:
+    if shorter_path and not defer_depths:
         propagate_depths(db)
+    return shorter_path
 
 
 def has_capacity(db):
@@ -514,6 +515,7 @@ def import_batch(db, records, evidence):
                 matches[key].append(record)
 
     received = set()
+    shorter_path = False
     with db:
         db.execute("BEGIN IMMEDIATE")
         for key, candidates in sorted(matches.items()):
@@ -522,10 +524,13 @@ def import_batch(db, records, evidence):
             row = db.execute("SELECT * FROM works WHERE id = ?", (key,)).fetchone()
             if row is None:
                 raise ValueError(f"Batch work is not in the queue: {key}")
-            ingest(db, row, candidates[0], evidence)
+            shorter_path |= ingest(db, row, candidates[0], evidence, defer_depths=True)
             received.add(key)
         db.executemany("INSERT OR REPLACE INTO skipped_in_batch VALUES (?, ?)",
                        ((key, evidence) for key in sorted(requested - received)))
+        if shorter_path:
+            # The final fixed-point pass includes every citation and alias in the batch.
+            propagate_depths(db)
     print(f"Imported {len(received)} identifiers. {len(requested - received)} "
           "IDs need individual lookup.")
 
