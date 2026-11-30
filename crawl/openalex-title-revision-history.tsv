@@ -1,52 +1,52 @@
-requested_doi	official_revision	registered_title	first_author	revision_date	matches_primary_citation_title	matches_index_title	explicit_publisher_doi	source_sha256
-doi:10.48550/arXiv.2102.09548	https://arxiv.org/abs/2102.09548v1	Therapeutics Data Commons: Machine Learning Datasets and Tasks for Therapeutics	Kexin Huang	2021-02-18	1	0		
-doi:10.48550/arXiv.2102.09548	https://arxiv.org/abs/2102.09548v2	Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development	Kexin Huang	2021-08-28	0	1		
-doi:10.48550/arXiv.2102.11107	https://arxiv.org/abs/2102.11107v1	Towards Causal Representation Learning	Bernhard Schölkopf	2021-02-22	1	0		
-doi:10.48550/arXiv.2102.13249	https://arxiv.org/abs/2102.13249v1	Learning Chess Blindfolded: Evaluating Language Models on State Tracking	Shubham Toshniwal	2021-02-26	1	0		
-doi:10.48550/arXiv.2102.13249	https://arxiv.org/abs/2102.13249v2	Chess as a Testbed for Language Model State Tracking	Shubham Toshniwal	2022-05-13	0	1		
-doi:10.48550/arXiv.2103.05247	https://arxiv.org/abs/2103.05247v1	Pretrained Transformers as Universal Computation Engines	Kevin Lu	2021-03-09	1	0		
-doi:10.48550/arXiv.2103.05247	https://arxiv.org/abs/2103.05247v2	Pretrained Transformers as Universal Computation Engines	Kevin Lu	2021-06-30	1	0		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v1	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-12	1	0		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v2	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-13	1	0		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v3	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-15	1	0		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v4	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-09-03	0	1		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v5	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-09-15	0	1		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v6	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2022-04-27	0	1		
-doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v7	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2023-02-27	0	1		
-doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v1	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-04-18	1	0		
-doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v2	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-05-17	1	0		
-doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v3	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-07-06	1	0		
-doi:10.48550/arXiv.2112.07868	https://arxiv.org/abs/2112.07868v1	Few-shot Instruction Prompts for Pretrained Language Models to Detect Social Biases	Shrimai Prabhumoye	2021-12-15	1	1		
-doi:10.48550/arXiv.2112.07868	https://arxiv.org/abs/2112.07868v2	Few-shot Instruction Prompts for Pretrained Language Models to Detect Social Biases	Shrimai Prabhumoye	2022-04-15	1	1		
-doi:10.48550/arXiv.2205.09995	https://arxiv.org/abs/2205.09995v1	Mask-guided Vision Transformer (MG-ViT) for Few-Shot Learning	Yuzhong Chen	2022-05-20	1	0		
-doi:10.48550/arXiv.2303.05378	https://arxiv.org/abs/2303.05378v1	Greener yet Powerful: Taming Large Code Generation Models with Quantization	Xiaokai Wei	2023-03-09	1	0		
-doi:10.48550/arXiv.2304.03589	https://arxiv.org/abs/2304.03589v1	On Efficient Training of Large-Scale Deep Learning Models: A Literature Review	Li Shen	2023-04-07	1	0		
-doi:10.48550/arXiv.2305.14705	https://arxiv.org/abs/2305.14705v1	Flan-MoE: Scaling Instruction-Finetuned Language Models with Sparse Mixture of Experts	Sheng Shen	2023-05-24	1	0		
-doi:10.48550/arXiv.2305.14705	https://arxiv.org/abs/2305.14705v2	Mixture-of-Experts Meets Instruction Tuning:A Winning Combination for Large Language Models	Sheng Shen	2023-07-05	0	1		
-doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v1	Towards Automatic Neural Architecture Search within General Super-Networks	Tianyi Chen	2023-05-25	1	0		
-doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v2	Automated Search-Space Generation Neural Architecture Search	Tianyi Chen	2023-10-03	0	1		
-doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v3	Automated Search-Space Generation Neural Architecture Search	Tianyi Chen	2023-10-05	0	1		
-doi:10.48550/arXiv.2308.03188	https://arxiv.org/abs/2308.03188v1	Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies	Liangming Pan	2023-08-06	1	0		
-doi:10.48550/arXiv.2308.03188	https://arxiv.org/abs/2308.03188v2	Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies	Liangming Pan	2023-08-30	1	0		
-doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v1	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-08-20	1	0		
-doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v2	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-08-27	1	0		
-doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v3	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-10-15	1	0		
-doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v4	Can ChatGPT replace StackOverflow? A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-10-17	0	0		
-doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v5	Can ChatGPT replace StackOverflow? A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2024-01-27	0	0		
-doi:10.48550/arXiv.2309.04175	https://arxiv.org/abs/2309.04175v1	Knowledge-tuning Large Language Models with Structured Medical Knowledge Bases for Reliable Response Generation in Chinese	Haochun Wang	2023-09-08	1	0	10.1145/3686807	1d3713c85d4db9cdb6dc6213c8feac7aebc7d5fdb6af763f61385f123f908595
-doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v1	Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity	Lu Yin	2023-09-29	1	0		
-doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v2	"Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2024-02-16	0	0		
-doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v3	"Junk DNA Hypothesis: Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2025-07-01	0	1		
-doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v4	"Junk DNA Hypothesis: Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2026-04-30	0	1		
-doi:10.48550/arXiv.2310.18628	https://arxiv.org/abs/2310.18628v1	Personalised Distillation: Empowering Open-Sourced LLMs with Adaptive Learning for Code Generation	Hailin Chen	2023-10-28	1	0		
-doi:10.48550/arXiv.2310.18628	https://arxiv.org/abs/2310.18628v2	Personalised Distillation: Empowering Open-Sourced LLMs with Adaptive Learning for Code Generation	Hailin Chen	2024-01-26	1	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v1	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2023-11-09	1	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v2	A Survey of Large Language Models in Medicine: Principles, Applications, and Challenges	Hongjian Zhou	2023-12-11	0	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v3	A Survey of Large Language Models in Medicine: Principles, Applications, and Challenges	Hongjian Zhou	2024-02-02	0	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v4	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-03-03	1	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v5	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-05-15	1	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v6	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-07-10	1	0		
-doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v7	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-07-22	1	0		
-doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v1	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	YunDa Tsai	2023-11-28	1	0		
-doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v2	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	Yun-Da Tsai	2024-02-07	1	0		
-doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v3	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	Yun-Da Tsai	2024-05-20	1	0		
+requested_doi	official_revision	registered_title	first_author	revision_date	matches_primary_citation_title	explicit_publisher_doi	source_sha256	matches_index_title
+doi:10.48550/arXiv.2102.09548	https://arxiv.org/abs/2102.09548v1	Therapeutics Data Commons: Machine Learning Datasets and Tasks for Therapeutics	Kexin Huang	2021-02-18	1			0
+doi:10.48550/arXiv.2102.09548	https://arxiv.org/abs/2102.09548v2	Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development	Kexin Huang	2021-08-28	0			1
+doi:10.48550/arXiv.2102.11107	https://arxiv.org/abs/2102.11107v1	Towards Causal Representation Learning	Bernhard Schölkopf	2021-02-22	1			0
+doi:10.48550/arXiv.2102.13249	https://arxiv.org/abs/2102.13249v1	Learning Chess Blindfolded: Evaluating Language Models on State Tracking	Shubham Toshniwal	2021-02-26	1			0
+doi:10.48550/arXiv.2102.13249	https://arxiv.org/abs/2102.13249v2	Chess as a Testbed for Language Model State Tracking	Shubham Toshniwal	2022-05-13	0			1
+doi:10.48550/arXiv.2103.05247	https://arxiv.org/abs/2103.05247v1	Pretrained Transformers as Universal Computation Engines	Kevin Lu	2021-03-09	1			0
+doi:10.48550/arXiv.2103.05247	https://arxiv.org/abs/2103.05247v2	Pretrained Transformers as Universal Computation Engines	Kevin Lu	2021-06-30	1			0
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v1	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-12	1			0
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v2	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-13	1			0
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v3	High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-04-15	1			0
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v4	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-09-03	0			1
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v5	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2021-09-15	0			1
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v6	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2022-04-27	0			1
+doi:10.48550/arXiv.2104.05158	https://arxiv.org/abs/2104.05158v7	Software-Hardware Co-design for Fast and Scalable Training of Deep Learning Recommendation Models	Dheevatsa Mudigere	2023-02-27	0			1
+doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v1	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-04-18	1			0
+doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v2	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-05-17	1			0
+doi:10.48550/arXiv.2104.08671	https://arxiv.org/abs/2104.08671v3	When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset	Lucia Zheng	2021-07-06	1			0
+doi:10.48550/arXiv.2112.07868	https://arxiv.org/abs/2112.07868v1	Few-shot Instruction Prompts for Pretrained Language Models to Detect Social Biases	Shrimai Prabhumoye	2021-12-15	1			1
+doi:10.48550/arXiv.2112.07868	https://arxiv.org/abs/2112.07868v2	Few-shot Instruction Prompts for Pretrained Language Models to Detect Social Biases	Shrimai Prabhumoye	2022-04-15	1			1
+doi:10.48550/arXiv.2205.09995	https://arxiv.org/abs/2205.09995v1	Mask-guided Vision Transformer (MG-ViT) for Few-Shot Learning	Yuzhong Chen	2022-05-20	1			0
+doi:10.48550/arXiv.2303.05378	https://arxiv.org/abs/2303.05378v1	Greener yet Powerful: Taming Large Code Generation Models with Quantization	Xiaokai Wei	2023-03-09	1			0
+doi:10.48550/arXiv.2304.03589	https://arxiv.org/abs/2304.03589v1	On Efficient Training of Large-Scale Deep Learning Models: A Literature Review	Li Shen	2023-04-07	1			0
+doi:10.48550/arXiv.2305.14705	https://arxiv.org/abs/2305.14705v1	Flan-MoE: Scaling Instruction-Finetuned Language Models with Sparse Mixture of Experts	Sheng Shen	2023-05-24	1			0
+doi:10.48550/arXiv.2305.14705	https://arxiv.org/abs/2305.14705v2	Mixture-of-Experts Meets Instruction Tuning:A Winning Combination for Large Language Models	Sheng Shen	2023-07-05	0			1
+doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v1	Towards Automatic Neural Architecture Search within General Super-Networks	Tianyi Chen	2023-05-25	1			0
+doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v2	Automated Search-Space Generation Neural Architecture Search	Tianyi Chen	2023-10-03	0			1
+doi:10.48550/arXiv.2305.18030	https://arxiv.org/abs/2305.18030v3	Automated Search-Space Generation Neural Architecture Search	Tianyi Chen	2023-10-05	0			1
+doi:10.48550/arXiv.2308.03188	https://arxiv.org/abs/2308.03188v1	Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies	Liangming Pan	2023-08-06	1			0
+doi:10.48550/arXiv.2308.03188	https://arxiv.org/abs/2308.03188v2	Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies	Liangming Pan	2023-08-30	1			0
+doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v1	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-08-20	1			0
+doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v2	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-08-27	1			0
+doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v3	A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-10-15	1			0
+doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v4	Can ChatGPT replace StackOverflow? A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2023-10-17	0			0
+doi:10.48550/arXiv.2308.10335	https://arxiv.org/abs/2308.10335v5	Can ChatGPT replace StackOverflow? A Study on Robustness and Reliability of Large Language Model Code Generation	Li Zhong	2024-01-27	0			0
+doi:10.48550/arXiv.2309.04175	https://arxiv.org/abs/2309.04175v1	Knowledge-tuning Large Language Models with Structured Medical Knowledge Bases for Reliable Response Generation in Chinese	Haochun Wang	2023-09-08	1	10.1145/3686807	1d3713c85d4db9cdb6dc6213c8feac7aebc7d5fdb6af763f61385f123f908595	0
+doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v1	Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity	Lu Yin	2023-09-29	1			0
+doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v2	"Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2024-02-16	0			0
+doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v3	"Junk DNA Hypothesis: Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2025-07-01	0			1
+doi:10.48550/arXiv.2310.02277	https://arxiv.org/abs/2310.02277v4	"Junk DNA Hypothesis: Pruning Small Pre-Trained Weights Irreversibly and Monotonically Impairs ""Difficult"" Downstream Tasks in LLMs"	Lu Yin	2026-04-30	0			1
+doi:10.48550/arXiv.2310.18628	https://arxiv.org/abs/2310.18628v1	Personalised Distillation: Empowering Open-Sourced LLMs with Adaptive Learning for Code Generation	Hailin Chen	2023-10-28	1			0
+doi:10.48550/arXiv.2310.18628	https://arxiv.org/abs/2310.18628v2	Personalised Distillation: Empowering Open-Sourced LLMs with Adaptive Learning for Code Generation	Hailin Chen	2024-01-26	1			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v1	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2023-11-09	1			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v2	A Survey of Large Language Models in Medicine: Principles, Applications, and Challenges	Hongjian Zhou	2023-12-11	0			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v3	A Survey of Large Language Models in Medicine: Principles, Applications, and Challenges	Hongjian Zhou	2024-02-02	0			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v4	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-03-03	1			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v5	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-05-15	1			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v6	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-07-10	1			0
+doi:10.48550/arXiv.2311.05112	https://arxiv.org/abs/2311.05112v7	A Survey of Large Language Models in Medicine: Progress, Application, and Challenge	Hongjian Zhou	2024-07-22	1			0
+doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v1	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	YunDa Tsai	2023-11-28	1			0
+doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v2	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	Yun-Da Tsai	2024-02-07	1			0
+doi:10.48550/arXiv.2311.16543	https://arxiv.org/abs/2311.16543v3	RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models	Yun-Da Tsai	2024-05-20	1			0
