@@ -57,6 +57,33 @@ WIKIMEDIA_DOMAINS = ("wikipedia.org", "wikimedia.org", "wikimediafoundation.org"
                      "mediawiki.org", "wiktionary.org", "wikibooks.org", "wikinews.org",
                      "wikiquote.org", "wikisource.org", "wikiversity.org", "wikivoyage.org")
 EXTRA_REQUESTS_BY_HOST = {"github.com": 3, "wikimedia.org": 0}
+NON_DOCUMENT_REDIRECTS = {
+    ("www.itl.nist.gov", "www.nist.gov", "/itl"): (
+        ("/iad/894.02/related_projects/muc/",), "Historical NIST MUC document redirects to the current ITL homepage"),
+    ("www.h-online.com", "www.heise.de", "/en"): (
+        ("/",), "Historical H Online page redirects to the current Heise homepage"),
+    ("www.lexico.com", "www.dictionary.com", ""): (
+        ("/definition/", "/en/definition/"), "Historical Lexico definition redirects to the Dictionary.com homepage"),
+    ("www.indiana.edu", "bloomington.iu.edu", ""): (
+        ("/~",), "Historical Indiana University page redirects to the university homepage"),
+    ("www.zdnet.co.uk", "www.zdnet.com", ""): (
+        ("/news/",), "Historical ZDNET article redirects to the publisher homepage"),
+    ("www.zdnetasia.com", "www.zdnet.com", ""): (
+        ("/news/",), "Historical ZDNET article redirects to the publisher homepage"),
+    ("www.newscientist.com", "www.newscientist.com", ""): (
+        ("/channel/",), "Historical New Scientist article redirects to the publisher homepage"),
+    ("www.newscientistspace.com", "www.newscientist.com", ""): (
+        ("/article/",), "Historical New Scientist article redirects to the publisher homepage"),
+    ("geocities.com", "www.yahoo.com", ""): (
+        ("/",), "Historical GeoCities page redirects to the current Yahoo homepage"),
+    ("www.panafril10n.org", "www.elarenalhotel.com", "/panafril10norg"): (
+        ("/index.php/PanAfrLoc/", "/wikidoc/pmwiki.php/PanAfrLoc/"),
+        "Historical PanAfriL10n entry redirects to the general project landing"),
+    ("catalog.princeton.edu", "catalog.princeton.edu", "/challenge"): (
+        ("/cgi-bin/Pwebrecon.cgi",), "Library lookup redirects to a publisher access interstitial"),
+    ("opac.apiit.edu.my", "opac.apu.edu.my", ""): (
+        ("/cgi-bin/koha/opac-search.pl",), "Library lookup redirects to a login page"),
+}
 
 
 def open_database(path):
@@ -419,6 +446,16 @@ def unavailable_html_reason(title, text):
     return None
 
 
+def unavailable_redirect_reason(original, destination):
+    target_path = destination.path.rstrip("/")
+    if not original.path.strip("/") or (destination.query and target_path != "/challenge"):
+        return None
+    rule = NON_DOCUMENT_REDIRECTS.get((original.hostname, destination.hostname, target_path))
+    if rule and original.path.startswith(rule[0]):
+        return rule[1]
+    return None
+
+
 def ingest(db, url, body_path, metadata, *, cached=False):
     record = db.execute("SELECT depth, attempts FROM documents WHERE url = ?", (url,)).fetchone()
     if record is None:
@@ -457,7 +494,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     error = None
     if mime in {"text/html", "text/plain", "text/markdown"}:
         text = decode_publisher_text(data).replace("\x00", "")
-    historical_landing_redirect = False
+    redirect_reason = None
     if mime == "text/html":
         original, destination = urlsplit(url), urlsplit(effective)
         host = destination.hostname
@@ -468,18 +505,21 @@ def ingest(db, url, body_path, metadata, *, cached=False):
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
-        historical_landing_redirect = (
-            original.hostname == "www.itl.nist.gov"
-            and original.path.startswith("/iad/894.02/related_projects/muc/")
-            and host == "www.nist.gov" and destination.path.rstrip("/") == "/itl"
+        redirect_reason = unavailable_redirect_reason(original, destination)
+        forwarding_page = (
+            host == "opennlp.sourceforge.net" and destination.path == "/"
+            and title.casefold() == "redirect" and 'http-equiv="refresh"' in text.casefold()
+            and "this page has moved" in text.casefold()
         )
-        if historical_landing_redirect:
-            error = "Historical NIST MUC document redirects to the current ITL homepage"
+        if redirect_reason:
+            error = redirect_reason
             db.execute("UPDATE links SET kind='navigation' WHERE source=?", (url,))
+        elif forwarding_page:
+            error = "Publisher forwarding page contains no toolkit documentation"
         else:
             error = unavailable_html_reason(title, text)
         status = "extracted" if (links or title) and not error else "content unavailable"
-        if error and not historical_landing_redirect:
+        if error and not (redirect_reason or forwarding_page):
             links = []
         if status == "content unavailable" and not error:
             error = "Publisher response was empty" if not data else "Publisher response had no indexable page content"
@@ -535,7 +575,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         target, fragment, is_academic = usable_target(effective, href, anchor)
         if target and target != url and target != canonical_url(effective):
             kind = "academic" if is_academic else "web"
-            if historical_landing_redirect or navigation_link(target, anchor, locator):
+            if redirect_reason or navigation_link(target, anchor, locator):
                 kind = "navigation"
             db.execute("INSERT OR IGNORE INTO links VALUES (?, ?, ?, ?, ?, ?)",
                        (url, target, fragment, anchor, locator, kind))

@@ -145,6 +145,23 @@ def main():
         add_reference(source, row["target"], row["relation"])
     exclusions = citation_exclusions(ROOT / "crawl/excluded-citations.tsv")
     excluded_targets = {canonical_url(target) or target for _, target, _, _ in exclusions if target}
+    redirect_scope = {row["url"]: row for row in read_rows(ROOT / "webcrawl/extracted/redirect-source-scope.tsv")}
+    unavailable_sources = set()
+    documents = ROOT / "webcrawl/extracted/documents.tsv"
+    if redirect_scope and (documents.is_file() or manifest_path(documents).is_file()):
+        for document in citation_rows(documents):
+            url = document["url"]
+            scope = redirect_scope.get(url)
+            if scope and scope["source_sha256"] == document["fingerprint"]:
+                unavailable_sources.add(url)
+                note = scope["old_scope_note"]
+                if note and scope["review_disposition"] == "historical note archived" and not (ROOT / note).is_file():
+                    unavailable_sources.add(note)
+    for row in rows.values():
+        if row["summary"] in unavailable_sources:
+            row["summary"] = ""
+            if row["status"] == "summarized":
+                row["status"] = "pending"
     graph = ROOT / "graph/citations.tsv"
     if graph.is_file() or manifest_path(graph).is_file():
         for row in citation_rows(graph):
@@ -152,6 +169,10 @@ def main():
                 continue
             target = canonical_url(row["target"]) or row["target"]
             if citation_key(row) in exclusions:
+                continue
+            if (row["citing_note"] in unavailable_sources
+                    and row["relation"] in {"document hyperlink", "printed document reference"}):
+                excluded_targets.add(target)
                 continue
             adjacency[row["citing_note"]].add((target, 1))
     depths = dict(seed_depths)

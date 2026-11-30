@@ -224,9 +224,9 @@ http://catalog.ihsn.org/index.php/catalog/3583/download/50086	reviewed	notes/web
 http://catalog.lib.auburn.edu/vufind/Search/Home?lookfor=0897910818&type=isn&submit=Find	reviewed	notes/web/sol/source-1cf96b3bc0101a48.md	1795957532
 http://catalog.lib.auburn.edu/vufind/Search/Home?lookfor=9780136116745&type=isn&submit=Find	reviewed	notes/web/sol/source-4c2e43acd8951eff.md	1795957531
 http://catalog.lib.auburn.edu/vufind/Search/Home?lookfor=9783110260359&type=isn&submit=Find	reviewed	notes/web/sol/source-e713dae374db4596.md	1795957543
-http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=0897910818&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	reviewed	notes/web/sol/source-31624eea49c60f6e.md	1795957543
-http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=9780136116745&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	reviewed	notes/web/sol/source-31624eea49c60f6e.md	1795957558
-http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=9783110260359&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	reviewed	notes/web/sol/source-31624eea49c60f6e.md	1795957589
+http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=0897910818&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	insufficient source	Library lookup redirects to a publisher access interstitial	1796068920
+http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=9780136116745&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	insufficient source	Library lookup redirects to a publisher access interstitial	1796068920
+http://catalog.princeton.edu/cgi-bin/Pwebrecon.cgi?SAB1=9783110260359&FLD1=ISBN+%28no+hyphens%2Fspaces%29+%28ISBN%29&CNT=10&HIST=1	insufficient source	Library lookup redirects to a publisher access interstitial	1796068920
 http://catalog.wccls.org/polaris/search/searchresults.aspx?ctx=1.1033.0.0.1&type=Keyword&term=0897910818&by=ISBN&sort=TI&limit=TOM%3D%2A&query=&page=0	reviewed	notes/web/sol/source-0fa2d33caddc90b3.md	1795957544
 http://catalog.wccls.org/polaris/search/searchresults.aspx?ctx=1.1033.0.0.1&type=Keyword&term=9780136116745&by=ISBN&sort=TI&limit=TOM%3D%2A&query=&page=0	reviewed	notes/web/sol/source-efbba5a6035e387d.md	1795957545
 http://catalog.wccls.org/polaris/search/searchresults.aspx?ctx=1.1033.0.0.1&type=Keyword&term=9783110260359&by=ISBN&sort=TI&limit=TOM%3D%2A&query=&page=0	reviewed	notes/web/sol/source-0541f3333fab9e77.md	1795957544
@@ -752,9 +752,9 @@ http://gapines.org/eg/opac/results?contains=contains&_special=1&detail_record_vi
 http://gapines.org/eg/opac/results?contains=contains&_special=1&detail_record_view=0&qtype=identifier%7Cisbn&query=9783110260359&locg=1	reviewed	notes/web/sol/source-48a3fafcfe5d0b38.md	1795959942
 http://gcc.gnu.org/viewcvs?rev=200879&root=gcc&view=rev	reviewed	notes/web/sol/source-b4352a0c73f0979b.md	1795959943
 http://gedmin.as/	reviewed	notes/web/sol/source-a95bf1d91b35e71a.md	1795959942
-http://geocities.com/bujdosoivan/tarte.htm	reviewed	notes/web/sol/source-2e4b3f5491baf57b.md	1795959944
-http://geocities.com/hkyson/directorio/interlinguistica/html/lehistoriahtml.htm	reviewed	notes/web/sol/source-2e4b3f5491baf57b.md	1795959956
-http://geocities.com/terek_kaz/pesni/peskub.htm	reviewed	notes/web/sol/source-2e4b3f5491baf57b.md	1795959971
+http://geocities.com/bujdosoivan/tarte.htm	insufficient source	Historical GeoCities page redirects to the current Yahoo homepage	1796068920
+http://geocities.com/hkyson/directorio/interlinguistica/html/lehistoriahtml.htm	insufficient source	Historical GeoCities page redirects to the current Yahoo homepage	1796068920
+http://geocities.com/terek_kaz/pesni/peskub.htm	insufficient source	Historical GeoCities page redirects to the current Yahoo homepage	1796068920
 http://geojson.org/	reviewed	notes/web/sol/source-90bf880928c164c7.md	1795959942
 http://getcomposer.org/	reviewed	notes/web/sol/source-fb5ddbe1fdc59745.md	1795959943
 http://giellatekno.uit.no/cgi/d-fao.eng.html	reviewed	notes/web/sol/source-a0d9438c6eaae1d5.md	1796040978
@@ -1419,15 +1419,16 @@ http://old.seattletimes.com/html/businesstechnology/2014643290_paulallen31.html	
 http://omniglot.com/writing/belarusian.htm	reviewed	notes/web/sol/source-9dccaecb66d22c99.md	1795961897
 http://omniglot.com/writing/corsican.htm	reviewed	notes/web/sol/source-61a7621f2e83bdbb.md	1795961897
 http://omniglot.com/writing/volapuk.htm	reviewed	notes/web/sol/source-f98579fa7c53ebbd.md	1795961898
-http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=0897910818&idx=nb	reviewed	notes/web/sol/source-ceb032de69fa682a.md	1795961896
-http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=9780136116745&idx=nb	reviewed	notes/web/sol/source-ceb032de69fa682a.md	1795961911
-http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=9783110260359&idx=nb	reviewed	notes/web/sol/source-ceb032de69fa682a.md	1795961928
+http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=0897910818&idx=nb	insufficient source	Library lookup redirects to a login page	1796068920
+http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=9780136116745&idx=nb	insufficient source	Library lookup redirects to a login page	1796068920
+http://opac.apiit.edu.my/cgi-bin/koha/opac-search.pl?q=9783110260359&idx=nb	insufficient source	Library lookup redirects to a login page	1796068920
 http://opac.nlc.cn/F?func=find-m&request=0897910818&find_code=ISB	reviewed	notes/web/sol/source-df34234a811957a6.md	1795961896
 http://opac.sbn.it/opacsbn/opaclib?db=solr_iccu&select_db=solr_iccu&nentries=10&from=1&searchForm=opac%2Ficcu%2Ferror.jsp&resultForward=opac%2Ficcu%2Ffull.jsp&do_cmd=search_show_cmd&rpnlabel=+Codice+ISBN+%3D+0897910818+&rpnquery=%40attrset+bib-1++%40attr+1%3D7+%40attr+4%3D6+%220897910818%22&totalResult=1&brief=brief&fname=none	reviewed	notes/web/sol/source-47782d19a3ce23ef.md	1795961899
 http://opac.sbn.it/opacsbn/opaclib?db=solr_iccu&select_db=solr_iccu&nentries=10&from=1&searchForm=opac%2Ficcu%2Ferror.jsp&resultForward=opac%2Ficcu%2Ffull.jsp&do_cmd=search_show_cmd&rpnlabel=+Codice+ISBN+%3D+9780136116745+&rpnquery=%40attrset+bib-1++%40attr+1%3D7+%40attr+4%3D6+%229780136116745%22&totalResult=1&brief=brief&fname=none	reviewed	notes/web/sol/source-fd1fd6cd723d4e3b.md	1795961898
 http://opac.sbn.it/opacsbn/opaclib?db=solr_iccu&select_db=solr_iccu&nentries=10&from=1&searchForm=opac%2Ficcu%2Ferror.jsp&resultForward=opac%2Ficcu%2Ffull.jsp&do_cmd=search_show_cmd&rpnlabel=+Codice+ISBN+%3D+9783110260359+&rpnquery=%40attrset+bib-1++%40attr+1%3D7+%40attr+4%3D6+%229783110260359%22&totalResult=1&brief=brief&fname=none	reviewed	notes/web/sol/source-f9109c4d672a7f91.md	1795961899
 http://open-zfs.org/wiki/Documentation/Read_Write_Lecture	reviewed	notes/web/sol/source-7513b5563026e219.md	1795961911
 http://openbsd.com/49.html	reviewed	notes/web/sol/source-8a2db95800765feb.md	1796041034
+http://opennlp.sourceforge.net/	insufficient source	Publisher forwarding page contains no toolkit documentation	1796069674
 http://opensearch.org/	reviewed	notes/web/sol/source-a2e93801983425d9.md	1795967008
 http://openwall.com/lists/oss-security/2017/06/07/1	reviewed	notes/web/sol/source-1189856fb25cc3b4.md	1795961911
 http://openxos.org/	reviewed	notes/web/sol/source-daaf4ec2e2b6de0a.md	1795961912
@@ -2047,6 +2048,7 @@ http://ucbclassics.dreamhosters.com/ancgreek/ancient_greek_start.html	reviewed	n
 http://ucd.summon.serialssolutions.com/?formids=target&lang=eng&q=0897910818	insufficient source	Insufficient publisher prose	1795965115
 http://ucd.summon.serialssolutions.com/?formids=target&lang=eng&q=9780136116745	insufficient source	Insufficient publisher prose	1795965115
 http://ucd.summon.serialssolutions.com/?formids=target&lang=eng&q=9783110260359	insufficient source	Insufficient publisher prose	1795965115
+http://ucrel.lancs.ac.uk/bncfreq/flists.html	reviewed	notes/web/sol/source-1500f1ab829fb503.md	1796068537
 http://uea.org/info/en/ghisdate_pri_esperanto	reviewed	notes/web/sol/source-471847e98362f491.md	1795965135
 http://ufdc.ufl.edu/jaqi	insufficient source	Insufficient publisher prose	1795965115
 http://uk.ign.com/articles/2013/06/21/gunpoint-review	reviewed	notes/web/sol/source-4243c17ea49e71da.md	1795965136
@@ -3581,6 +3583,7 @@ http://www.crowlspace.com/	reviewed	notes/web/sol/source-9ebe6bbc7b13e5bf.md	179
 http://www.crypto-textbook.com/	reviewed	notes/web/sol/source-7866e396aa41b315.md	1795968759
 http://www.cryptography.com/cnews/hash.html	reviewed	notes/web/sol/source-d095151dce7d4407.md	1795968758
 http://www.cryptrec.go.jp/estimation/techrep_id2401.pdf	reviewed	notes/web/sol/source-9b7fbbd43319038e.md	1795968774
+http://www.cs.cmu.edu/~mccallum/bow	reviewed	notes/web/sol/source-f1a37af0cf5bdca4.md	1796068535
 http://www.cs.cornell.edu/People/pabo/movie-review-data	reviewed	notes/web/sol/source-70ac007e6f85872d.md	1796067741
 http://www.cs.indiana.edu/~gasser/Research/software.html	reviewed	notes/web/sol/source-65a0d8d79b64ae13.md	1795968774
 http://www.cs.jhu.edu/~mdredze/datasets/sentiment	reviewed	notes/web/sol/source-f0469022b6193946.md	1795968774
@@ -3860,15 +3863,15 @@ http://www.guardian.co.uk/uk_news/story/0,,2086336,00.html	reviewed	notes/web/so
 http://www.guardian.co.uk/worldlatest/story/0,,-5878792,00.html	reviewed	notes/web/sol/source-8d772e4cdb38fdc5.md	1795969749
 http://www.guidgen.com/	reviewed	notes/web/sol/source-de8bcfffe908b085.md	1795969749
 http://www.gyldendal.no/Faglitteratur/Samfunnsfag/Historie/Hovuddrag-i-norsk-spraakhistorie	insufficient source	Insufficient publisher prose	1795969738
-http://www.h-online.com/open/features/Kernel-Log-Coming-in-3-0-Part-2-Filesystems-1263681.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969750
-http://www.h-online.com/open/features/Kernel-Log-Higher-and-Further-The-innovations-of-Linux-2-6-28-746805.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969775
-http://www.h-online.com/open/news/item/Android-2-3-Gingerbread-to-use-Ext4-file-system-1152775.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969793
-http://www.h-online.com/open/news/item/Booting-Linux-using-UEFI-can-brick-Samsung-laptops-1793958.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969809
-http://www.h-online.com/open/news/item/FreeBSD-to-get-UEFI-support-1816670.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969837
-http://www.h-online.com/open/news/item/No-Microsoft-certificate-support-in-Linux-kernel-says-Torvalds-1811883.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969852
-http://www.h-online.com/open/news/item/PostgreSQL-9-1-with-synchronous-replication-1341228.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969869
-http://www.h-online.com/open/news/item/Samsung-UEFI-bug-Notebook-bricked-from-Windows-1801439.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969897
-http://www.h-online.com/open/news/item/Ubuntu-will-use-GRUB-2-for-its-Secure-Boot-implementation-1714232.html	reviewed	notes/web/sol/source-7d88f0df86a768a8.md	1795969911
+http://www.h-online.com/open/features/Kernel-Log-Coming-in-3-0-Part-2-Filesystems-1263681.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/features/Kernel-Log-Higher-and-Further-The-innovations-of-Linux-2-6-28-746805.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/Android-2-3-Gingerbread-to-use-Ext4-file-system-1152775.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/Booting-Linux-using-UEFI-can-brick-Samsung-laptops-1793958.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/FreeBSD-to-get-UEFI-support-1816670.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/No-Microsoft-certificate-support-in-Linux-kernel-says-Torvalds-1811883.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/PostgreSQL-9-1-with-synchronous-replication-1341228.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/Samsung-UEFI-bug-Notebook-bricked-from-Windows-1801439.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
+http://www.h-online.com/open/news/item/Ubuntu-will-use-GRUB-2-for-its-Secure-Boot-implementation-1714232.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
 http://www.h2database.com/html/advanced.html	reviewed	notes/web/sol/source-7cd0763d81970bf4.md	1795948528
 http://www.h2database.com/html/architecture.html	reviewed	notes/web/sol/source-eef499bfebd87986.md	1795969750
 http://www.h2database.com/html/build.html	reviewed	notes/web/sol/source-1b7a3c54257f8f29.md	1795969751
@@ -4109,11 +4112,11 @@ http://www.ilisso.com/inno/innonazionalesardo.pdf	reviewed	notes/web/sol/source-
 http://www.illa-a.org/wp/diccionarios/guarani-elio-ortiz-y-elias-caurey	reviewed	notes/web/sol/source-75953c682ce31543.md	1795970526
 http://www.ilsonline.it/italy/italianlanguage.html	reviewed	notes/web/sol/source-8505b8d2d10e6161.md	1795970541
 http://www.incompleteideas.net/IncIdeas/BitterLesson.html	reviewed	notes/web/sol/source-e8e07e53a39de966.md	1795970542
-http://www.indiana.edu/~creole	reviewed	notes/web/sol/source-723b13d9c5518146.md	1795970541
-http://www.indiana.edu/~creole/creolenatllangofhaiti.html	reviewed	notes/web/sol/source-723b13d9c5518146.md	1795970557
-http://www.indiana.edu/~hlw/Inflection/problems.html	reviewed	notes/web/sol/source-723b13d9c5518146.md	1795970573
-http://www.indiana.edu/~iuihsl/homethisisoldbutgoodone.html	reviewed	notes/web/sol/source-723b13d9c5518146.md	1795970602
-http://www.indiana.edu/~libslav/slavcatman/langcode.html	reviewed	notes/web/sol/source-723b13d9c5518146.md	1795970622
+http://www.indiana.edu/~creole	insufficient source	Historical Indiana University page redirects to the university homepage	1796068920
+http://www.indiana.edu/~creole/creolenatllangofhaiti.html	insufficient source	Historical Indiana University page redirects to the university homepage	1796068920
+http://www.indiana.edu/~hlw/Inflection/problems.html	insufficient source	Historical Indiana University page redirects to the university homepage	1796068920
+http://www.indiana.edu/~iuihsl/homethisisoldbutgoodone.html	insufficient source	Historical Indiana University page redirects to the university homepage	1796068920
+http://www.indiana.edu/~libslav/slavcatman/langcode.html	insufficient source	Historical Indiana University page redirects to the university homepage	1796068920
 http://www.indianexpress.com/news/valley-divide-impacts-kashmiri-pandit-youth/472872	reviewed	notes/web/sol/source-0112a88e41e87581.md	1795970542
 http://www.indianmirror.com/dynasty/paladynasty.html	reviewed	notes/web/sol/source-da3537a8da049379.md	1795970541
 http://www.infinityplus.co.uk/nonfiction/clarkes2006.htm	reviewed	notes/web/sol/source-5306dabf592d8b0d.md	1795970543
@@ -4299,13 +4302,13 @@ http://www.let.rug.nl/gooskens/pdf/publ_JMMD_2007.pdf	reviewed	notes/web/sol/sou
 http://www.let.uu.nl/~martin.vanbruinessen/personal/publications/Bruinessen_Ethnic_identity_Kurds.pdf	reviewed	notes/web/sol/source-5a2517bc54684e3e.md	1795971459
 http://www.let.uu.nl/~martin.vanbruinessen/personal/publications/Competing_Ethnic_Loyalties.htm	reviewed	notes/web/sol/source-5a2517bc54684e3e.md	1795971478
 http://www.letras.edu.ar/	reviewed	notes/web/sol/source-2b29bd25a1763653.md	1795971457
-http://www.lexico.com/definition/Assamese	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971457
-http://www.lexico.com/definition/Bokm%C3%A5l	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971475
-http://www.lexico.com/definition/Chuvash	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971530
-http://www.lexico.com/definition/Guangxi_Zhuang	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971545
-http://www.lexico.com/definition/Igbo	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971561
-http://www.lexico.com/definition/Nynorsk	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971590
-http://www.lexico.com/en/definition/Chuvash	reviewed	notes/web/sol/source-147ff3b3dc357e7a.md	1795971608
+http://www.lexico.com/definition/Assamese	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/definition/Bokm%C3%A5l	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/definition/Chuvash	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/definition/Guangxi_Zhuang	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/definition/Igbo	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/definition/Nynorsk	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
+http://www.lexico.com/en/definition/Chuvash	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
 http://www.lextrait.com/Vincent/implementations.html	reviewed	notes/web/sol/source-16f3f9048d581ba5.md	1795971458
 http://www.lfs.org/awards.shtml	reviewed	notes/web/sol/source-f92104b5706f44b2.md	1795971457
 http://www.liarumantscha.ch/	reviewed	notes/web/sol/source-af462688cb6deec8.md	1795971458
@@ -4632,9 +4635,9 @@ http://www.netbsd.org/Documentation/software/packages.html	reviewed	notes/web/so
 http://www.netbsd.org/changes/changes-6.0.html	reviewed	notes/web/sol/source-0824501b552f6043.md	1795972302
 http://www.nethack.org/	reviewed	notes/web/sol/source-6aad50bfbdc90d19.md	1795972303
 http://www.newobjects.com/dict.asp	reviewed	notes/web/sol/source-da637f4b984d7bef.md	1795972302
-http://www.newscientist.com/channel/fundamentals/quantum-world/mg18925331.200-take-a-leap-into-hyperspace.html	reviewed	notes/web/sol/source-b4e869ff913f7c8f.md	1795972301
-http://www.newscientistspace.com/article/dn9761	reviewed	notes/web/sol/source-b4e869ff913f7c8f.md	1795972317
-http://www.newscientistspace.com/article/mg18925331.200	reviewed	notes/web/sol/source-b4e869ff913f7c8f.md	1795972331
+http://www.newscientist.com/channel/fundamentals/quantum-world/mg18925331.200-take-a-leap-into-hyperspace.html	insufficient source	Historical New Scientist article redirects to the publisher homepage	1796068920
+http://www.newscientistspace.com/article/dn9761	insufficient source	Historical New Scientist article redirects to the publisher homepage	1796068920
+http://www.newscientistspace.com/article/mg18925331.200	insufficient source	Historical New Scientist article redirects to the publisher homepage	1796068920
 http://www.newsweek.com/id/45548	reviewed	notes/web/sol/source-33d4d9dfb7a9f97c.md	1795972304
 http://www.newswireless.net/	reviewed	notes/web/sol/source-77bf8613bcdf8123.md	1795972303
 http://www.newyorker.com/reporting/2012/12/24/121224fa_fact_foer	reviewed	notes/web/sol/source-adf0e1b3d19ae43d.md	1795972318
@@ -4772,11 +4775,11 @@ http://www.out-law.com/en/articles/2014/june/researchers-given-data-mining-right
 http://www.outlander.com/	reviewed	notes/web/sol/source-9ec24a1f8575dcaf.md	1795973043
 http://www.pacifier.com/~ascott/apshome.htm	reviewed	notes/web/sol/source-f2eb7433823671ab.md	1795973027
 http://www.pacifier.com/~ascott/nonfic/ediblade.htm	reviewed	notes/web/sol/source-9c4024841070581f.md	1795973029
-http://www.panafril10n.org/index.php/PanAfrLoc/Akan	reviewed	notes/web/sol/source-da1adff962d785ff.md	1795973028
-http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Kwanyama	reviewed	notes/web/sol/source-da1adff962d785ff.md	1795973042
-http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Oromo	reviewed	notes/web/sol/source-da1adff962d785ff.md	1795973062
-http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Sesotho	reviewed	notes/web/sol/source-da1adff962d785ff.md	1795973100
-http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Zulu	reviewed	notes/web/sol/source-da1adff962d785ff.md	1795973114
+http://www.panafril10n.org/index.php/PanAfrLoc/Akan	insufficient source	Historical PanAfriL10n entry redirects to the general project landing	1796068920
+http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Kwanyama	insufficient source	Historical PanAfriL10n entry redirects to the general project landing	1796068920
+http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Oromo	insufficient source	Historical PanAfriL10n entry redirects to the general project landing	1796068920
+http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Sesotho	insufficient source	Historical PanAfriL10n entry redirects to the general project landing	1796068920
+http://www.panafril10n.org/wikidoc/pmwiki.php/PanAfrLoc/Zulu	insufficient source	Historical PanAfriL10n entry redirects to the general project landing	1796068920
 http://www.pandasthumb.org/	reviewed	notes/web/sol/source-2a3443909edb722b.md	1795973028
 http://www.panix.com/~alexx	reviewed	notes/web/sol/source-e332f836bdad34b8.md	1795973028
 http://www.panix.com/~bartlett/Haas.html	reviewed	notes/web/sol/source-a693f28f00509b68.md	1795973042
@@ -5301,10 +5304,10 @@ http://www.youtube.com/watch?v=cji98WML1FA	reviewed	notes/web/sol/source-371cad2
 http://www.youtube.com/watch?v=qjY8tiOwJsQ	reviewed	notes/web/sol/source-46810a0bf1a6d6c6.md	1795980315
 http://www.youtube.com/watch?v=t5MuKAFoOk8	reviewed	notes/web/sol/source-d74e98cd565b1b31.md	1795980315
 http://www.ysgolglanclwyd.co.uk/welcome	reviewed	notes/web/sol/source-51088b569f33f69e.md	1795980316
-http://www.zdnet.co.uk/news/application-development/2002/02/07/bugs-bust-open-unbreakable-oracle-9i-2103903	reviewed	notes/web/sol/source-aba62af2e7485911.md	1795980317
-http://www.zdnet.co.uk/news/business-of-it/2011/06/16/hp-unleashes-lawyers-on-oracle-over-itanium-support-40093131	reviewed	notes/web/sol/source-aba62af2e7485911.md	1795980332
-http://www.zdnet.co.uk/news/it-at-work/2007/10/04/zdnetcouk-wins-best-business-website-award-39289803	reviewed	notes/web/sol/source-aba62af2e7485911.md	1795980346
-http://www.zdnetasia.com/news/software/0,39044164,39048963,00.htm	reviewed	notes/web/sol/source-aba62af2e7485911.md	1795980387
+http://www.zdnet.co.uk/news/application-development/2002/02/07/bugs-bust-open-unbreakable-oracle-9i-2103903	insufficient source	Historical ZDNET article redirects to the publisher homepage	1796068920
+http://www.zdnet.co.uk/news/business-of-it/2011/06/16/hp-unleashes-lawyers-on-oracle-over-itanium-support-40093131	insufficient source	Historical ZDNET article redirects to the publisher homepage	1796068920
+http://www.zdnet.co.uk/news/it-at-work/2007/10/04/zdnetcouk-wins-best-business-website-award-39289803	insufficient source	Historical ZDNET article redirects to the publisher homepage	1796068920
+http://www.zdnetasia.com/news/software/0,39044164,39048963,00.htm	insufficient source	Historical ZDNET article redirects to the publisher homepage	1796068920
 http://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/article/view/203/203	reviewed	notes/web/sol/source-8e76eac2392fb190.md	1795980316
 http://www.zeitschrift-fuer-balkanologie.de/index.php/zfb/article/view/222/222	reviewed	notes/web/sol/source-fd884144a4d6e9cc.md	1795980315
 http://www.zlib.net/manual.html	reviewed	notes/web/sol/source-04daee488abe0b91.md	1795980332
@@ -7241,6 +7244,26 @@ https://ar.wikipedia.org/wiki/Special:Booksources/0897910818	reviewed	notes/web/
 https://ar.wikipedia.org/wiki/Special:Booksources/9780136116745	reviewed	notes/web/sol/source-34707173f8bb4925.md	1796067522
 https://ar.wikipedia.org/wiki/Special:Booksources/9783110260359	reviewed	notes/web/sol/source-2b9d1ddacc2a38eb.md	1796067537
 https://ar.wikipedia.org/wiki/أدب%20جاهلي	reviewed	notes/web/sol/source-8587b333e2591443.md	1796067552
+https://ar.wikipedia.org/wiki/أسرة_لغات	reviewed	notes/web/sol/source-103eb324e191f254.md	1796068494
+https://ar.wikipedia.org/wiki/أسماء_الأعداد	reviewed	notes/web/sol/source-3b31b783f801c67d.md	1796068499
+https://ar.wikipedia.org/wiki/أعراب	reviewed	notes/web/sol/source-a55e6101d4968168.md	1796068500
+https://ar.wikipedia.org/wiki/أوراكل	reviewed	notes/web/sol/source-5d0dbfeed7682227.md	1796068499
+https://ar.wikipedia.org/wiki/أوستية	reviewed	notes/web/sol/source-6e9a24e5e57979c1.md	1796068553
+https://ar.wikipedia.org/wiki/أيزو_1-639	reviewed	notes/web/sol/source-014bdf91cb9add1b.md	1796068587
+https://ar.wikipedia.org/wiki/أيزو_2-639	reviewed	notes/web/sol/source-35de6b66a5a226ac.md	1796068635
+https://ar.wikipedia.org/wiki/أيزو_3-639	reviewed	notes/web/sol/source-9086b417507c8ae0.md	1796068718
+https://ar.wikipedia.org/wiki/أيزو_639	reviewed	notes/web/sol/source-cab2447d3eced09d.md	1796068763
+https://ar.wikipedia.org/wiki/إبراهيم%20عبد%20الغفار%20الدسوقي	reviewed	notes/web/sol/source-e9c319a40a061cb0.md	1796068823
+https://ar.wikipedia.org/wiki/إدغار_دي_وال	reviewed	notes/web/sol/source-4abd426488e52bcb.md	1796068878
+https://ar.wikipedia.org/wiki/إسبرانتو	reviewed	notes/web/sol/source-37c0fd404cdc0ba5.md	1796068943
+https://ar.wikipedia.org/wiki/إكس_تي_2	reviewed	notes/web/sol/source-06991a840b2a2ba2.md	1796068976
+https://ar.wikipedia.org/wiki/إكس_تي_3	reviewed	notes/web/sol/source-a2467dafc00a9e67.md	1796069022
+https://ar.wikipedia.org/wiki/إكس_تي_4	reviewed	notes/web/sol/source-82ba081f83fcb66c.md	1796069048
+https://ar.wikipedia.org/wiki/إم_دي5	reviewed	notes/web/sol/source-ca58318fd92214a6.md	1796069086
+https://ar.wikipedia.org/wiki/إنترلنغوا	reviewed	notes/web/sol/source-a9a7e11250bbc5ab.md	1796069574
+https://ar.wikipedia.org/wiki/احتمال	reviewed	notes/web/sol/source-ee884de2714e3424.md	1796069681
+https://ar.wikipedia.org/wiki/اسم_المورد_الموحد	reviewed	notes/web/sol/source-674899e7026e5eb0.md	1796069729
+https://ar.wikipedia.org/wiki/اسم_النطاق_المؤهل_المكتمل	reviewed	notes/web/sol/source-b2d111e161b112c3.md	1796069782
 https://arak29.org/gotoroot/eastern-modern-armenian	reviewed	notes/web/sol/source-7f0cc2400a880a02.md	1795992117
 https://arak29.org/gotoroot/western-modern-armenian	reviewed	notes/web/sol/source-086babb934ebf290.md	1795992115
 https://arak29.org/online-dictionaries	reviewed	notes/web/sol/source-1847f264b9f7136b.md	1795992114
@@ -9166,6 +9189,24 @@ https://books.google.com/books?id=_lNjHgr3QioC&pg=PA136	reviewed	notes/web/sol/s
 https://books.google.com/books?id=_lmFzFgsTZYC&pg=PA168	reviewed	notes/web/sol/source-e6421d9e83c1c90a.md	1796067516
 https://books.google.com/books?id=_pYyEgj0fX8C&pg=PA135	reviewed	notes/web/sol/source-2b43788c3c83b623.md	1796067535
 https://books.google.com/books?id=_q14xoaXj1UC	reviewed	notes/web/sol/source-cb66e810e93d7080.md	1796067552
+https://books.google.com/books?id=_v6IWkCLnEwC&pg=PA158	reviewed	notes/web/sol/source-b7f01a219c1734d5.md	1796068481
+https://books.google.com/books?id=_wbzAPZ7ZrYC&pg=PA240	reviewed	notes/web/sol/source-fffe794df42503fc.md	1796068481
+https://books.google.com/books?id=_zQng7Kt7woC	reviewed	notes/web/sol/source-f82847c97b84fd2b.md	1796068498
+https://books.google.com/books?id=a--6hauBIb4C&pg=PA8	reviewed	notes/web/sol/source-a7ceb1da2d445650.md	1796068532
+https://books.google.com/books?id=a19eCwAAQBAJ&pg=PT33	reviewed	notes/web/sol/source-85ce6347467979f9.md	1796068534
+https://books.google.com/books?id=a1hg-aCdw_4C&dq=marathi+silvassa&pg=RA2-PA4	reviewed	notes/web/sol/source-fc5a2d839f447681.md	1796068582
+https://books.google.com/books?id=a4zsyAEACAAJ	reviewed	notes/web/sol/source-9641e768027ee753.md	1796068634
+https://books.google.com/books?id=a7dIAAAAcAAJ	reviewed	notes/web/sol/source-f016a2ae9451e683.md	1796068719
+https://books.google.com/books?id=aDs7AAAAcAAJ&dq=%22Faauta%2C+ua+e+le+foai+mai+ia+te+au%22&pg=PR14	reviewed	notes/web/sol/source-1faaed055c0650ad.md	1796068758
+https://books.google.com/books?id=aFN9AgAAQBAJ&pg=PA61	reviewed	notes/web/sol/source-4ac28e48e00e6c60.md	1796068820
+https://books.google.com/books?id=aG5nAAAAcAAJ	reviewed	notes/web/sol/source-96f3ef306d7599b0.md	1796068895
+https://books.google.com/books?id=aIivedw-oZYC	reviewed	notes/web/sol/source-8c653b609c016487.md	1796068927
+https://books.google.com/books?id=aJfv8Iyd2m4C&pg=PA57	reviewed	notes/web/sol/source-f8853d8bf6bf4b79.md	1796068970
+https://books.google.com/books?id=aKIKAAAAIAAJ&dq=%22Scottis+toung%22&pg=RA1-PA50	reviewed	notes/web/sol/source-0b5cd0e3da628e22.md	1796069011
+https://books.google.com/books?id=aMwy-0D_6NEC&pg=PA409	reviewed	notes/web/sol/source-9921e9ac183c52bb.md	1796069084
+https://books.google.com/books?id=aSlp7wze6OMC	reviewed	notes/web/sol/source-bccd01f19d3319fc.md	1796069569
+https://books.google.com/books?id=aXIbAQAAIAAJ	reviewed	notes/web/sol/source-4b01d9ce0f1f890a.md	1796069732
+https://books.google.com/books?id=abNDLZQ6quYC&pg=PA233	reviewed	notes/web/sol/source-15db92d970ad8d74.md	1796069767
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	reviewed	notes/web/sol/source-ebd73797087da710.md	1796002720
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	reviewed	notes/web/sol/source-a1d8b74324f1b090.md	1796002716
 https://books.google.fr/books?id=CIlUlf36W-sC&pg=PA20&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwi5wtK0oeqIAxVcTKQEHSO2GBUQ6AF6BAgKEAI	reviewed	notes/web/sol/source-4c6e7adf2f633d02.md	1796002718
@@ -13661,12 +13702,32 @@ https://docs.nvidia.com/dynamo/v1.0.1/user-guides/tool-calling.md	reviewed	notes
 https://docs.nvidia.com/dynamo/v1.0.1/user-guides/writing-python-workers.md	reviewed	notes/web/sol/source-21bc37eed26a768e.md	1796066788
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang.md	reviewed	notes/web/sol/source-be76979880e44ede.md	1796066820
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/agentic-workloads.md	reviewed	notes/web/sol/source-c7cbb7176ef611ec.md	1796066821
-https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/chat-processor.md	reviewing chunks		1796066850
+https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/chat-processor.md	reviewed	notes/web/sol/source-a6a72ae0e8a15888.md	1796068438
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/diffusion.md	reviewed	notes/web/sol/source-a71b04cbfe0fb9eb.md	1796067482
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/disaggregation.md	reviewed	notes/web/sol/source-c4d6ab2049a988c3.md	1796067501
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/examples.md	reviewed	notes/web/sol/source-fe1382d1559b66c8.md	1796067521
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/observability.md	reviewed	notes/web/sol/source-a1f54fb2639d82a9.md	1796067537
 https://docs.nvidia.com/dynamo/v1.0.2/backends/sg-lang/reference-guide.md	reviewed	notes/web/sol/source-acdd3501f93f770a.md	1796067552
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm.md	reviewed	notes/web/sol/source-fcf47e4afd598968.md	1796068537
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm/diffusion-experimental.md	reviewed	notes/web/sol/source-c34cc175abca10c2.md	1796068557
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm/examples.md	reviewed	notes/web/sol/source-6229682f71f6a759.md	1796068538
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm/known-issues-and-mitigations.md	reviewed	notes/web/sol/source-0999799dd84e5a2e.md	1796068549
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm/observability.md	reviewed	notes/web/sol/source-e87d49cc9e8d1271.md	1796068596
+https://docs.nvidia.com/dynamo/v1.0.2/backends/tensor-rt-llm/reference-guide.md	reviewed	notes/web/sol/source-ecb5c4256d0369d7.md	1796068586
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm.md	reviewed	notes/web/sol/source-34d4f3594a474df3.md	1796068655
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm/examples.md	reviewed	notes/web/sol/source-5641223dbbe0120c.md	1796068696
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm/kv-cache-offloading.md	reviewed	notes/web/sol/source-f4f87f11c5a99ff3.md	1796068762
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm/observability.md	reviewed	notes/web/sol/source-91a59c014ef01e54.md	1796068824
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm/reference-guide.md	reviewed	notes/web/sol/source-e92b4de69ecc88d3.md	1796068878
+https://docs.nvidia.com/dynamo/v1.0.2/backends/v-llm/v-llm-omni.md	reviewed	notes/web/sol/source-dc0a01f2af0a2d76.md	1796068931
+https://docs.nvidia.com/dynamo/v1.0.2/blog.md	reviewed	notes/web/sol/source-8f90b1bc1377608e.md	1796068975
+https://docs.nvidia.com/dynamo/v1.0.2/blog/agentic-inference.md	reviewed	notes/web/sol/source-d2315be0dc301a46.md	1796069025
+https://docs.nvidia.com/dynamo/v1.0.2/blog/flash-indexer.md	reviewed	notes/web/sol/source-724927a965f79877.md	1796069055
+https://docs.nvidia.com/dynamo/v1.0.2/components/frontend.md	reviewed	notes/web/sol/source-a0c9fa0dc7712c61.md	1796069085
+https://docs.nvidia.com/dynamo/v1.0.2/components/frontend/frontend-guide.md	reviewed	notes/web/sol/source-b03fe395239beb1c.md	1796069580
+https://docs.nvidia.com/dynamo/v1.0.2/components/frontend/tokenizer.md	reviewed	notes/web/sol/source-563a8cd39dc02382.md	1796069681
+https://docs.nvidia.com/dynamo/v1.0.2/components/kvbm.md	reviewed	notes/web/sol/source-0f56a7b33bac4fd4.md	1796069712
+https://docs.nvidia.com/dynamo/v1.0.2/components/kvbm/kvbm-guide.md	reviewed	notes/web/sol/source-92a57d8de3b0ded3.md	1796069792
 https://docs.nvidia.com/dynamo/v1.0.2/llms.txt	reviewed	notes/web/sol/source-bd040df67c55544d.md	1795965188
 https://docs.nvidia.com/dynamo/v1.1.0/llms.txt	reviewed	notes/web/sol/source-e826a25a0b2c95da.md	1795965187
 https://docs.nvidia.com/dynamo/v1.1.1/llms.txt	reviewed	notes/web/sol/source-8f68c94ed2ceb583.md	1795965187
@@ -14341,8 +14402,8 @@ https://docs.python.org/3/library/xmlrpc.server.html	reviewed	notes/web/sol/sour
 https://docs.python.org/3/library/zipfile.html	reviewed	notes/web/sol/source-37e106d548b354eb.md	1796066848
 https://docs.python.org/3/library/zipimport.html	reviewed	notes/web/sol/source-ca4a7b1f8a5e455b.md	1796066848
 https://docs.python.org/3/library/zlib.html	reviewed	notes/web/sol/source-1730b89886963a35.md	1796066848
-https://docs.python.org/3/reference/compound_stmts.html	reviewing chunks		1796066850
-https://docs.python.org/3/reference/datamodel.html	partial review	6/10 chunks verified	1796067482
+https://docs.python.org/3/reference/compound_stmts.html	reviewed	notes/web/sol/source-7efe65c3e6a75cf7.md	1796068456
+https://docs.python.org/3/reference/datamodel.html	reviewed	notes/web/sol/source-ed37170de1e0b523.md	1796068455
 https://docs.python.org/3/reference/lexical_analysis.html	reviewed	notes/web/sol/source-9c178ce981f0a704.md	1796067499
 https://docs.python.org/3/reference/simple_stmts.html	reviewed	notes/web/sol/source-d8c284f236f6289b.md	1796067501
 https://docs.python.org/3/tutorial/modules.html	reviewed	notes/web/sol/source-1d6819b6e05c5ae6.md	1796067500
@@ -14430,21 +14491,235 @@ https://docs.runpod.io/runpodctl/overview	reviewed	notes/web/sol/source-6e127230
 https://docs.runpod.io/serverless/endpoints/endpoint-configurations?_gl=1%2Aknljci%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy	reviewed	notes/web/sol/source-93372f336ec8e356.md	1796067680
 https://docs.runpod.io/serverless/endpoints/endpoint-configurations?_gl=1%2Awofsxg%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy	reviewed	notes/web/sol/source-9b0a044ba08eddb0.md	1796067680
 https://docs.runpod.io/serverless/overview?_gl=1%2Awofsxg%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy	reviewed	notes/web/sol/source-8d75da4d499d827a.md	1796067680
+https://docs.runpod.io/serverless/workers/github-integration	reviewed	notes/web/sol/source-b6a6430334b0d067.md	1796068602
+https://docs.runpod.io/serverless/workers/overview	reviewed	notes/web/sol/source-f881bea127b2dd52.md	1796068587
+https://docs.runpod.io/storage/high-performance-storage	reviewed	notes/web/sol/source-e20173be68a853d5.md	1796068584
 https://docs.runpod.io/storage/network-volumes	reviewed	notes/web/sol/source-66475bd1e661e74d.md	1795945079
+https://docs.runpod.io/storage/s3-api	reviewed	notes/web/sol/source-0c4a3751fe6e9c69.md	1796068586
+https://docs.semgrep.dev/	reviewed	notes/web/sol/source-33c0a57ee3c14f0b.md	1796068604
+https://docs.sglang.io/	reviewed	notes/web/sol/source-a526ce9e5056592b.md	1796068648
 https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	reviewed	notes/web/sol/source-c063a831e4159661.md	1796041794
+https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Small	reviewed	notes/web/sol/source-1990c73c33d2dd40.md	1796068637
+https://docs.sglang.io/cookbook/intro	reviewed	notes/web/sol/source-4da204e58c59093a.md	1796068636
+https://docs.sglang.io/developer_guide/contribution_guide.html	reviewed	notes/web/sol/source-0ffe4ebb15624719.md	1796068657
+https://docs.sglang.io/docs/advanced_features/dp_dpa_router_guide	reviewed	notes/web/sol/source-38b240593846723c.md	1796068658
 https://docs.sglang.io/docs/advanced_features/pd_disaggregation	reviewed	notes/web/sol/source-3ea718be9bb0c409.md	1795948271
+https://docs.sglang.io/docs/basic_usage/aws_sagemaker	reviewed	notes/web/sol/source-3006940254404d0f.md	1796068710
+https://docs.sglang.io/docs/developer_guide/benchmark_and_profiling	reviewed	notes/web/sol/source-18f2964fddb9f938.md	1796068716
+https://docs.sglang.io/docs/developer_guide/development_guide_using_docker	reviewed	notes/web/sol/source-ea5a4b4d651d2b15.md	1796068695
 https://docs.sglang.io/docs/get-started/install	reviewed	notes/web/sol/source-865187a462ecd921.md	1795945079
+https://docs.sglang.io/docs/get-started/quickstart	reviewed	notes/web/sol/source-b9d8ec62fcb89eca.md	1796068693
+https://docs.sglang.io/docs/hardware-platforms/overview	reviewed	notes/web/sol/source-496b47cca5a6297b.md	1796068691
+https://docs.sglang.io/docs/hardware-platforms/tpu	reviewed	notes/web/sol/source-f3ba3d311f085dba.md	1796068766
+https://docs.sglang.io/docs/hardware-platforms/xpu	reviewed	notes/web/sol/source-dc31e5576672c8b2.md	1796068785
+https://docs.skyrl.ai/docs	reviewed	notes/web/sol/source-e6617a826f43ff55.md	1796068759
+https://docs.skyrl.ai/docs/algorithms/off_policy_correction	reviewed	notes/web/sol/source-6e465f120d562530.md	1796068778
+https://docs.skyrl.ai/docs/getting-started/development	reviewed	notes/web/sol/source-80b87253b0adcaea.md	1796068822
+https://docs.skyrl.ai/docs/index	reviewed	notes/web/sol/source-8ceec6c40ec36101.md	1796068821
+https://docs.skyrl.ai/docs/models	reviewed	notes/web/sol/source-ff6d083d0a91cc5e.md	1796068837
+https://docs.skyrl.ai/docs/models/beam	reviewed	notes/web/sol/source-160c6da41219d7c0.md	1796068843
 https://docs.skyrl.ai/docs/models/glm	reviewed	notes/web/sol/source-ca825e5a4dfe23b1.md	1795945093
 https://docs.skyrl.ai/docs/models/inkling2	reviewed	notes/web/sol/source-1100a0ea376cea14.md	1796041795
 https://docs.skyrl.ai/docs/models/kimi	reviewed	notes/web/sol/source-45eaa99e057036ca.md	1795945094
+https://docs.skyrl.ai/docs/models/nemotron	reviewed	notes/web/sol/source-47e543b54d46f419.md	1796068826
+https://docs.skyrl.ai/docs/recipes/overview	reviewed	notes/web/sol/source-920fad5dfb6e16c8.md	1796068825
+https://docs.skyrl.ai/docs/tinker/overview	reviewed	notes/web/sol/source-92afd943d4d28abd.md	1796068845
+https://docs.skyrl.ai/docs/tutorials/fully_async	reviewed	notes/web/sol/source-92d9758556c2a103.md	1796068897
+https://docs.sqlalchemy.org/en/20/dialects/oracle.html	reviewed	notes/web/sol/source-88b436787e9d5f1c.md	1796068929
+https://docs.together.ai/docs/serverless-models	reviewed	notes/web/sol/source-b0caa8675a4a8787.md	1796068936
 https://docs.typesafe.ai/api	reviewed	notes/web/sol/source-c8fbb6305f04c2a2.md	1795945094
 https://docs.vllm.ai/	reviewed	notes/web/sol/source-f6f3bcfa48cc413d.md	1796043466
 https://docs.vllm.ai/en/latest	reviewed	notes/web/sol/source-f6f3bcfa48cc413d.md	1796043476
+https://docs.vllm.ai/en/latest/configuration/engine_args	reviewed	notes/web/sol/source-a1964e9def35efce.md	1796068977
+https://docs.vllm.ai/en/latest/contributing/ci/nightly_builds	reviewed	notes/web/sol/source-d027fe1f7ade81f9.md	1796069021
+https://docs.vllm.ai/en/latest/contributing/incremental_build	reviewed	notes/web/sol/source-67f65449ea54326a.md	1796069016
+https://docs.vllm.ai/en/latest/contributing/index.html	reviewed	notes/web/sol/source-1885a27ee1d81733.md	1796069011
+https://docs.vllm.ai/en/latest/features	reviewed	notes/web/sol/source-6be98ebd8f9cbce6.md	1796069010
+https://docs.vllm.ai/en/latest/features/quantization/index.html	reviewed	notes/web/sol/source-eb983d5f12a57737.md	1796069024
+https://docs.vllm.ai/en/latest/getting_started/installation.html	reviewed	notes/web/sol/source-c3ef3ab786d19c35.md	1796069051
 https://docs.vllm.ai/en/latest/getting_started/installation/gpu.html	reviewed	notes/web/sol/source-54d542b0c28eb6aa.md	1795948283
+https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html	reviewed	notes/web/sol/source-42510f9451041892.md	1796069054
+https://docs.vllm.ai/en/latest/getting_started/quickstart.html	reviewed	notes/web/sol/source-ddc20f9cc314e7fa.md	1796069050
+https://docs.vllm.ai/en/latest/models/supported_models.html	reviewed	notes/web/sol/source-a921c14a6eae92be.md	1796069082
+https://docs.vllm.ai/en/latest/serving/online_serving/openai_compatible_server	reviewed	notes/web/sol/source-e14143644f4a175a.md	1796069086
+https://docs.vllm.ai/en/latest/serving/openai_compatible_server.html?ref=blog.mozilla.ai	reviewed	notes/web/sol/source-c4d9cfe3ca6ec9ad.md	1796069147
+https://docs.vllm.ai/en/stable/design/v1/prefix_caching.html	reviewed	notes/web/sol/source-5754f59a6d444b3a.md	1796069115
+https://docs.vllm.ai/en/stable/getting_started/installation/index.html	reviewed	notes/web/sol/source-4efa87b84f7a56a8.md	1796069118
+https://docs.vllm.ai/projects/production-stack	reviewed	notes/web/sol/source-e859c5b0000f0e41.md	1796069121
+https://docs.vllm.ai/projects/recipes/en/latest/Qwen/Qwen3.5.html	reviewed	notes/web/sol/source-daf0260af09374ba.md	1796069117
 https://docs.z.ai/guides/capabilities/thinking-mode	reviewed	notes/web/sol/source-98b8323e0ad6abf0.md	1795945094
+https://documentation.suse.com/sles/15-SP5/html/SLES-all/cha-uefi.html	reviewed	notes/web/sol/source-97364cdca6f6a8f2.md	1796069118
+https://documentation.ubuntu.com/pro-client/en/docs/howtoguides/enable_in_dockerfile	reviewed	notes/web/sol/source-98fc31a68dcb0d40.md	1796069116
+https://documentation.ubuntu.com/server	reviewed	notes/web/sol/source-55c3617c06571bb4.md	1796069120
+https://documents.epfl.ch/users/l/le/lenstra/public/papers/lat.pdf	reviewed	notes/web/sol/source-ee4c2eb2901c8ce0.md	1796069199
+https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/collateral/white-paper/white-paper-advanced-format.pdf	reviewed	notes/web/sol/source-3f4210d1c6e30be4.md	1796069200
+https://documents1.worldbank.org/curated/en/099060523053037887/pdf/P179106053122a04508fcd015baf80eadf5.pdf	reviewed	notes/web/sol/source-403f9498cb839ed8.md	1796069201
+https://documents1.worldbank.org/curated/en/533551468305671696/pdf/23000-Replacement-file-IKNT38.pdf	reviewed	notes/web/sol/source-27eb4fcd02b9c00f.md	1796069233
+https://doegen.ie/taxonomy/term/21756	reviewed	notes/web/sol/source-2dc497bb755ecc4e.md	1796069231
+https://doegen.ie/taxonomy/term/21984	reviewed	notes/web/sol/source-f1d7f4cc8b2bf68f.md	1796069231
+https://domenic.me/	reviewed	notes/web/sol/source-8a01e0b9877016ed.md	1796069229
+https://domino.ai/blog/rag-vs-agentic-ai	reviewed	notes/web/sol/source-820d693a99ef32b9.md	1796069232
 https://donate.fsf.org/	reviewed	notes/web/sol/source-7cf97763237f0494.md	1795952918
+https://dotnet.microsoft.com/apps/maui	reviewed	notes/web/sol/source-993f439903431396.md	1796069235
+https://dotnet.microsoft.com/download	reviewed	notes/web/sol/source-06af74cda001fb9b.md	1796069232
+https://dotnet.microsoft.com/download/dotnet/10.0	reviewed	notes/web/sol/source-806f419a39755c69.md	1796069263
+https://download.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/source/tree/Packages/c	reviewed	notes/web/sol/source-567543047ffa550f.md	1796069269
+https://download.nvidia.com/XFree86/Linux-x86_64/535.104.05/README/minimumrequirements.html	reviewed	notes/web/sol/source-09d55b5f98ed16ab.md	1796069265
+https://download.nvidia.com/XFree86/Linux-x86_64/580.76.05/README/minimumrequirements.html	reviewed	notes/web/sol/source-0f3597ba5315ecdf.md	1796069264
+https://download.opensuse.org/repositories/devel:/libraries:/c_c++/openSUSE_Factory/aarch64?P=%2Acurl%2A	reviewed	notes/web/sol/source-8c74d592fe82468e.md	1796069268
+https://download.opensuse.org/repositories/devel:/libraries:/c_c++/openSUSE_Factory/armv7hl?P=%2Acurl%2A	reviewed	notes/web/sol/source-19a524ea9c0e5f29.md	1796069267
+https://download.opensuse.org/repositories/devel:/libraries:/c_c++/openSUSE_Factory/i586?P=%2Acurl%2A	reviewed	notes/web/sol/source-aee2ef4b565f6189.md	1796069312
+https://download.opensuse.org/repositories/devel:/libraries:/c_c++/openSUSE_Factory/x86_64?P=%2Acurl%2A	reviewed	notes/web/sol/source-f2404c0139399742.md	1796069313
+https://download.savannah.nongnu.org/releases	reviewed	notes/web/sol/source-46369d1636d6efe4.md	1796069375
+https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base/latest/repos/standard/packages/aarch64	reviewed	notes/web/sol/source-820b328b6d14f1d8.md	1796069379
+https://downloads.openwrt.org/	reviewed	notes/web/sol/source-9c66ac377d242db0.md	1796069375
+https://dr.lib.iastate.edu/handle/20.500.12876/26405	insufficient source	Insufficient publisher prose	1796069330
+https://draft.blogger.com/profile/02537170023931826579	reviewed	notes/web/sol/source-a50a59e173a661ed.md	1796069373
+https://draft.blogger.com/share-post/3763088504707951697/6680074640573330578?https=true&target=facebook	reviewed	notes/web/sol/source-aa0bc7c3395fe8a4.md	1796069373
+https://draft.blogger.com/share-post/3763088504707951697/6680074640573330578?https=true&target=pinterest	reviewed	notes/web/sol/source-f7f774900ca39027.md	1796069374
+https://draft.blogger.com/share-post/3763088504707951697/6680074640573330578?https=true&target=twitter	insufficient source	Insufficient publisher prose	1796069330
+https://drafts.css-houdini.org/css-paint-api	insufficient source	Insufficient publisher prose	1796069331
+https://drafts.csswg.org/compositing	insufficient source	Insufficient publisher prose	1796069331
+https://drafts.csswg.org/css-align	insufficient source	Insufficient publisher prose	1796069331
+https://drafts.csswg.org/css-anchor-position	insufficient source	Insufficient publisher prose	1796069331
+https://drafts.csswg.org/css-animations	insufficient source	Insufficient publisher prose	1796069331
+https://drafts.csswg.org/css-backgrounds	insufficient source	Insufficient publisher prose	1796069332
+https://drafts.csswg.org/css-box	insufficient source	Insufficient publisher prose	1796069332
+https://drafts.csswg.org/css-box-3	insufficient source	Insufficient publisher prose	1796069332
+https://drafts.csswg.org/css-cascade	insufficient source	Insufficient publisher prose	1796069332
+https://drafts.csswg.org/css-cascade-6	insufficient source	Insufficient publisher prose	1796069332
+https://drafts.csswg.org/css-color	insufficient source	Insufficient publisher prose	1796069333
+https://drafts.csswg.org/css-color-4	insufficient source	Insufficient publisher prose	1796069334
+https://drafts.csswg.org/css-color-5	insufficient source	Insufficient publisher prose	1796069334
+https://drafts.csswg.org/css-color-adjust	insufficient source	Insufficient publisher prose	1796069334
+https://drafts.csswg.org/css-color-hdr	insufficient source	Insufficient publisher prose	1796069334
+https://drafts.csswg.org/css-contain	insufficient source	Insufficient publisher prose	1796069335
+https://drafts.csswg.org/css-content	insufficient source	Insufficient publisher prose	1796069335
+https://drafts.csswg.org/css-device-adapt	insufficient source	Insufficient publisher prose	1796069335
+https://drafts.csswg.org/css-display	insufficient source	Insufficient publisher prose	1796069336
+https://drafts.csswg.org/css-display-4	insufficient source	Insufficient publisher prose	1796069336
+https://drafts.csswg.org/css-flexbox	insufficient source	Insufficient publisher prose	1796069337
+https://drafts.csswg.org/css-font-loading	insufficient source	Insufficient publisher prose	1796069338
+https://drafts.csswg.org/css-fonts	insufficient source	Insufficient publisher prose	1796069339
+https://drafts.csswg.org/css-fonts-4	insufficient source	Insufficient publisher prose	1796069340
+https://drafts.csswg.org/css-fonts-5	insufficient source	Insufficient publisher prose	1796069340
+https://drafts.csswg.org/css-forms	insufficient source	Insufficient publisher prose	1796069340
+https://drafts.csswg.org/css-forms-1	insufficient source	Insufficient publisher prose	1796069340
+https://drafts.csswg.org/css-gaps	insufficient source	Insufficient publisher prose	1796069341
+https://drafts.csswg.org/css-grid	insufficient source	Insufficient publisher prose	1796069341
+https://drafts.csswg.org/css-images	insufficient source	Insufficient publisher prose	1796069341
+https://drafts.csswg.org/css-images-3	insufficient source	Insufficient publisher prose	1796069342
+https://drafts.csswg.org/css-images-4	insufficient source	Insufficient publisher prose	1796069342
+https://drafts.csswg.org/css-inline	insufficient source	Insufficient publisher prose	1796069343
+https://drafts.csswg.org/css-inline-3	insufficient source	Insufficient publisher prose	1796069343
+https://drafts.csswg.org/css-lists	insufficient source	Insufficient publisher prose	1796069343
+https://drafts.csswg.org/css-logical	insufficient source	Insufficient publisher prose	1796069343
+https://drafts.csswg.org/css-multicol	insufficient source	Insufficient publisher prose	1796069344
+https://drafts.csswg.org/css-overflow	insufficient source	Insufficient publisher prose	1796069344
+https://drafts.csswg.org/css-overflow-3	insufficient source	Insufficient publisher prose	1796069344
+https://drafts.csswg.org/css-position	insufficient source	Insufficient publisher prose	1796069344
+https://drafts.csswg.org/css-position-4	insufficient source	Insufficient publisher prose	1796069344
+https://drafts.csswg.org/css-pseudo	insufficient source	Insufficient publisher prose	1796069345
+https://drafts.csswg.org/css-ruby	insufficient source	Insufficient publisher prose	1796069345
+https://drafts.csswg.org/css-scoping	insufficient source	Insufficient publisher prose	1796069345
+https://drafts.csswg.org/css-scroll-anchoring	insufficient source	Insufficient publisher prose	1796069345
+https://drafts.csswg.org/css-sizing	insufficient source	Insufficient publisher prose	1796069345
+https://drafts.csswg.org/css-sizing-4	insufficient source	Insufficient publisher prose	1796069346
+https://drafts.csswg.org/css-style-attr	insufficient source	Insufficient publisher prose	1796069346
+https://drafts.csswg.org/css-syntax	insufficient source	Insufficient publisher prose	1796069346
+https://drafts.csswg.org/css-tables	insufficient source	Insufficient publisher prose	1796069346
+https://drafts.csswg.org/css-text	insufficient source	Insufficient publisher prose	1796069348
+https://drafts.csswg.org/css-text-decor-4	insufficient source	Insufficient publisher prose	1796069348
+https://drafts.csswg.org/css-transforms-1	insufficient source	Insufficient publisher prose	1796069348
+https://drafts.csswg.org/css-transitions	insufficient source	Insufficient publisher prose	1796069348
+https://drafts.csswg.org/css-ui	insufficient source	Insufficient publisher prose	1796069349
+https://drafts.csswg.org/css-ui-3	insufficient source	Insufficient publisher prose	1796069349
+https://drafts.csswg.org/css-ui-4	insufficient source	Insufficient publisher prose	1796069350
+https://drafts.csswg.org/css-values	insufficient source	Insufficient publisher prose	1796069350
+https://drafts.csswg.org/css-values-4	insufficient source	Insufficient publisher prose	1796069351
+https://drafts.csswg.org/css-values-5	insufficient source	Insufficient publisher prose	1796069351
+https://drafts.csswg.org/css-view-transitions	insufficient source	Insufficient publisher prose	1796069352
+https://drafts.csswg.org/css-view-transitions-2	insufficient source	Insufficient publisher prose	1796069352
+https://drafts.csswg.org/css-writing-modes	insufficient source	Insufficient publisher prose	1796069352
+https://drafts.csswg.org/css-writing-modes-4	insufficient source	Insufficient publisher prose	1796069352
+https://drafts.csswg.org/css2	insufficient source	Insufficient publisher prose	1796069353
+https://drafts.csswg.org/cssom	insufficient source	Insufficient publisher prose	1796069354
+https://drafts.csswg.org/cssom-view	insufficient source	Insufficient publisher prose	1796069354
+https://drafts.csswg.org/filter-effects	insufficient source	Insufficient publisher prose	1796069355
+https://drafts.csswg.org/geometry	insufficient source	Insufficient publisher prose	1796069356
+https://drafts.csswg.org/mediaqueries	insufficient source	Insufficient publisher prose	1796069356
+https://drafts.csswg.org/resize-observer-1	insufficient source	Insufficient publisher prose	1796069356
+https://drafts.csswg.org/selectors	insufficient source	Insufficient publisher prose	1796069357
+https://drafts.csswg.org/web-animations-1	insufficient source	Insufficient publisher prose	1796069358
+https://drafts.fxtf.org/css-masking-1	insufficient source	Insufficient publisher prose	1796069358
+https://dreampuf.github.io/GraphvizOnline	reviewed	notes/web/sol/source-4e048f8de9d8185e.md	1796069376
+https://drive.google.com/file/d/1NeSmrLaWRJAY1rxD9lJmzpB9rzr38j8j/view?usp=sharing	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/file/d/1RR8GqC-QbuaKuHj82rZcXb3MS20SWo6F/view?usp=share_link	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/file/d/1Y7L2jqW-aRmt31mCdqhwvGMmCSOzBUjG/view?usp=share_link	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/file/d/1g1HZDUO7EVdaCXlKi0NwYKjYmqbOps-H/view?usp=sharing	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/file/d/1tr_xXvCJnjU0tLO7DNtFL85GIr3aGYln/view?usp=sharing	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/open?id=1L2msjsKHgPijs0v36CCnRlB_Uo9xdWsZ	insufficient source	Insufficient publisher prose	1796069358
+https://drive.google.com/open?id=1V9jAShWpccLvByv5S1DuOzo6GVvzd4LV&authuser=rsutton%40ualberta.ca&usp=drive_fs	reviewed	notes/web/sol/source-72d2848b0018b0c6.md	1796069377
+https://druidowm.github.io/	reviewed	notes/web/sol/source-1be05518b3944a7f.md	1796069415
+https://dsal.uchicago.edu/books/lsi/lsi.php?volume=8-1&pages=600	insufficient source	Insufficient publisher prose	1796069395
+https://dsal.uchicago.edu/books/lsi/lsi.php?volume=9-1&pages=843	insufficient source	Insufficient publisher prose	1796069395
+https://dsal.uchicago.edu/books/lsi/lsi.php?volume=9-2&pages=494	insufficient source	Insufficient publisher prose	1796069395
+https://dsal.uchicago.edu/cgi-bin/app/apte_query.py?qs=%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4&searchhws=yes	reviewed	notes/web/sol/source-934bda9f0167262a.md	1796069409
+https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?qs=kal+%28ka%E1%B9%9F-%2C+ka%E1%B9%89-%29&searchhws=yes	reviewed	notes/web/sol/source-225c830b8491c824.md	1796069408
+https://dsal.uchicago.edu/cgi-bin/app/soas_query.py?qs=catu%E1%B9%A3ka&searchhws=yes&matchtype=exact	reviewed	notes/web/sol/source-1a4ddf004d57f493.md	1796069412
+https://dsal.uchicago.edu/cgi-bin/app/soas_query.py?qs=jihv%C4%81%CC%81&searchhws=yes&matchtype=exact	reviewed	notes/web/sol/source-92dad447ca8a7948.md	1796069410
+https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AF%88&searchhws=yes&matchtype=exact	reviewed	notes/web/sol/source-485fd6ce1afa8f36.md	1796069413
+https://dsal.uchicago.edu/cgi-bin/app/tamil-lex_query.py?qs=%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D&searchhws=yes&matchtype=exact	reviewed	notes/web/sol/source-d9973e3029cce775.md	1796069410
+https://dsal.uchicago.edu/dictionaries/bahri	reviewed	notes/web/sol/source-e481eb8236d7ca57.md	1796069413
+https://dsal.uchicago.edu/dictionaries/candrakanta	reviewed	notes/web/sol/source-87e12f22c2c221e5.md	1796069414
+https://dsal.uchicago.edu/dictionaries/carter	reviewed	notes/web/sol/source-7e9ed20c9c71fc46.md	1796069411
+https://dsal.uchicago.edu/dictionaries/caturvedi	reviewed	notes/web/sol/source-0020a1061c57b067.md	1796069443
+https://dsal.uchicago.edu/dictionaries/fabricius	reviewed	notes/web/sol/source-b38d4e3f20df1765.md	1796069441
+https://dsal.uchicago.edu/dictionaries/fallon	reviewed	notes/web/sol/source-af72f42f0d2cda54.md	1796069447
+https://dsal.uchicago.edu/dictionaries/gwynn	reviewed	notes/web/sol/source-3653f1de9df7be9e.md	1796069444
+https://dsal.uchicago.edu/dictionaries/hayyim	reviewed	notes/web/sol/source-d336f28e8571e06d.md	1796069454
+https://dsal.uchicago.edu/dictionaries/mewaram	reviewed	notes/web/sol/source-23b6cb728c3379a6.md	1796069455
+https://dsal.uchicago.edu/dictionaries/molesworth	reviewed	notes/web/sol/source-1fe6c7c23d2c78ac.md	1796069445
+https://dsal.uchicago.edu/dictionaries/platts	reviewed	notes/web/sol/source-1c4fa17d7c09091f.md	1796069446
+https://dsal.uchicago.edu/dictionaries/raverty	reviewed	notes/web/sol/source-4fb0a3ea429a13f7.md	1796069453
+https://dsal.uchicago.edu/dictionaries/schmidt	reviewed	notes/web/sol/source-b99cae5ececcc14e.md	1796069445
+https://dsal.uchicago.edu/dictionaries/soas	reviewed	notes/web/sol/source-496ee965d3a662d1.md	1796069482
+https://dsal.uchicago.edu/dictionaries/steingass	reviewed	notes/web/sol/source-2c33572c9ced1bc9.md	1796069484
+https://dsal.uchicago.edu/dictionaries/tulpule	reviewed	notes/web/sol/source-da94fb32050967ba.md	1796069484
+https://dsal.uchicago.edu/dictionaries/turner	reviewed	notes/web/sol/source-88e5c29b1e2a4f02.md	1796069486
+https://dsal.uchicago.edu/dictionaries/vaze	reviewed	notes/web/sol/source-05993088bdc138c5.md	1796069483
+https://dsn.dk/organisation-og-lovgivning/about-the-danish-language-council	reviewed	notes/web/sol/source-6170fd97f68dce5b.md	1796069488
+https://dspace.library.uvic.ca/items/6686548b-5506-49b5-bf2a-39e5cf54ecca	reviewed	notes/web/sol/source-85c64d368c2210dd.md	1796069485
+https://dspace.lu.lv/dspace/handle/7/54312	reviewed	notes/web/sol/source-2280055d4dc2614c.md	1796069481
+https://dtm.iom.int/reports/bangladesh-migration-snapshot-report-2024	reviewed	notes/web/sol/source-20ceeba7e80e77b0.md	1796069482
+https://duckdb.org/	reviewed	notes/web/sol/source-e567e1e36a985882.md	1796069523
+https://dukcapil.kemendagri.go.id/blog/read/penduduk-indonesia-tembus-290-1-juta-jiwa-bonus-demografi-masih-jadi-modal-indonesia-emas-2045	reviewed	notes/web/sol/source-489efa9c6fe72932.md	1796069526
+https://dumskaya.net/news/poslednie-moldavskie-shkoly-odesskoy-oblasti-per-181559/ua	reviewed	notes/web/sol/source-69a891015da8650e.md	1796069530
+https://dunyanews.tv/en/Pakistan/919929-cm-maryam-orders-historic-steps-to-promote-punjabi-language	reviewed	notes/web/sol/source-fe99edebfd9b1019.md	1796069528
+https://duo.com/blog/active-directory-hardening	reviewed	notes/web/sol/source-b0e38ce687dda51c.md	1796069531
+https://duo.com/blog/agentic-security-starts-with-visibility	reviewed	notes/web/sol/source-7768c782d23605b2.md	1796069522
+https://duo.com/blog/duo-identity-security-education	reviewed	notes/web/sol/source-3215413ee809941f.md	1796069525
+https://duo.com/blog/duo-lifecycle-management-for-aws-account-access-manager	reviewed	notes/web/sol/source-c59e6ec4b2e1e64e.md	1796069527
+https://duo.com/blog/duo-vs-okta-iam-comparison	reviewed	notes/web/sol/source-07ac1bbf8acb0c60.md	1796069529
+https://duo.com/blog/identity-lifecycle-management	reviewed	notes/web/sol/source-4e0b4d04160cbc59.md	1796069524
+https://duo.com/blog/identity-security-2026	reviewed	notes/web/sol/source-20621342bc56d810.md	1796069578
+https://duo.com/blog/non-human-identity-governance	reviewed	notes/web/sol/source-2b1f12a3646c9f5e.md	1796069563
+https://duo.com/blog/protect-entra-id-with-duo	reviewed	notes/web/sol/source-ff012969bb462f2c.md	1796069580
+https://duo.com/blog/unlocking-identity-visibility-for-microsoft	reviewed	notes/web/sol/source-3f700489bced13de.md	1796069581
 https://duo.com/labs/tech-notes/breaking-down-uuids	reviewed	notes/web/sol/source-71faba6319121b78.md	1795945094
+https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943	reviewed	notes/web/sol/source-1583308e6e67a7e9.md	1796069582
+https://dwheeler.com/	reviewed	notes/web/sol/source-3f11eeb3553a58e2.md	1796069577
+https://dwheeler.com/essays/high-assurance-floss.html	reviewed	notes/web/sol/source-f7ef85433c2fb2d4.md	1796069680
+https://dwheeler.com/essays/open-standards-security.pdf	reviewed	notes/web/sol/source-27aa08a5b2dc491d.md	1796069726
+https://dwheeler.com/essays/oss_software_assurance.pdf	reviewed	notes/web/sol/source-2142b8e44de1b49e.md	1796069788
+https://dwheeler.com/essays/static-analysis-tools.html	reviewed	notes/web/sol/source-3700a607ee114b4d.md	1796069723
 https://dwheeler.com/flawfinder	reviewed	notes/web/sol/source-d9eef7f29c012bb0.md	1795948284
+https://dwheeler.com/flawfinder/INSTALL.txt	reviewed	notes/web/sol/source-bbafd7328cfc6f6c.md	1796069791
+https://dwheeler.com/flawfinder/correct-results.html	reviewed	notes/web/sol/source-df79a946bb3a6592.md	1796069770
+https://dwheeler.com/flawfinder/correct-results.txt	reviewed	notes/web/sol/source-49fdf0a4e5956b94.md	1796069771
+https://dwheeler.com/flawfinder/flawfinder.pdf	reviewed	notes/web/sol/source-f45d470f551cc2f5.md	1796069845
+https://dwheeler.com/oss_fs_refs.html	reviewed	notes/web/sol/source-4583450894941307.md	1796069856
+https://dwheeler.com/oss_fs_why.html	partial review	43/46 chunks verified	1796070047
 https://emscripten.org/	reviewed	notes/web/sol/source-befb7d706fb2776b.md	1795948284
 https://en.cppreference.com/w/cpp/error/assert	reviewed	notes/web/sol/source-195008cb0fff51c3.md	1795948297
 https://en.cppreference.com/w/cpp/error/exception/what	reviewed	notes/web/sol/source-9d6ae6a549f07306.md	1795948284
@@ -16575,6 +16850,7 @@ https://semver.org/	reviewed	notes/web/sol/source-0d609346646c6e83.md	1795954035
 https://sharegpt.com/	reviewed	notes/web/sol/source-ddfd289081da9625.md	1795954033
 https://shop.fsf.org/	reviewed	notes/web/sol/source-05d8b14b7550049d.md	1795954036
 https://simple.wikipedia.org/wiki/List_of_ISO_639-1_codes	reviewed	notes/web/sol/source-fa7e06bbdf8e420d.md	1795954056
+https://sites.google.com/site/shaneabergsma	reviewed	notes/web/sol/source-90b0798f2c11e2f0.md	1796069845
 https://soul.md/	reviewed	notes/web/sol/source-489c95aa3c41b200.md	1795954034
 https://spacestation13.com/	reviewed	notes/web/sol/source-247967f45d26601d.md	1795954034
 https://spack.io/	reviewed	notes/web/sol/source-5a09f34b6fcea549.md	1795954034
@@ -16997,6 +17273,7 @@ https://www.gregegan.net/TERANESIA/TERANESIA.html	reviewed	notes/web/sol/source-
 https://www.gregegan.net/ZENDEGI/ZENDEGI.html	reviewed	notes/web/sol/source-3f58b079fc33878e.md	1795955181
 https://www.gregegan.net/images/GregEgan.htm	reviewed	notes/web/sol/source-2547bc20612267a5.md	1795955216
 https://www.gregegan.net/index.html	reviewed	notes/web/sol/source-1b1aaa30147a5dca.md	1795955201
+https://www.h-online.com/open/features/Kernel-Log-Coming-in-3-0-Part-2-Filesystems-1263681.html	insufficient source	Historical H Online page redirects to the current Heise homepage	1796068920
 https://www.h2database.com/html/advanced.html	reviewed	notes/web/sol/source-b7360487cea8701c.md	1795955204
 https://www.hiascend.com/developer/download/community/result?module=cann	reviewed	notes/web/sol/source-3670deab1627a7f7.md	1795955201
 https://www.hiascend.com/en	reviewed	notes/web/sol/source-52aa089c8221d56c.md	1795955204
@@ -17008,6 +17285,7 @@ https://www.langchain.com/	reviewed	notes/web/sol/source-43e98c38a6c67f47.md	179
 https://www.lark-parser.org/ide	reviewed	notes/web/sol/source-486e8e7678c67351.md	1795955239
 https://www.lenzon.ai/viewer/cms3bz2jn000cpdiqikyr5k7s?voice=google-chirp3	reviewed	notes/web/sol/source-8b96c50a8c624c44.md	1795984398
 https://www.lesswrong.com/posts/kyWCXaw4tPtcZkrSK/instruct-vectors-base-models-can-be-instruct-with-activation	reviewed	notes/web/sol/source-41ca28034b260a47.md	1795955241
+https://www.lexico.com/definition/tonga	insufficient source	Historical Lexico definition redirects to the Dictionary.com homepage	1796068920
 https://www.linuxarena.ai/	reviewed	notes/web/sol/source-68d1aabe9b745021.md	1795955242
 https://www.linuxjournal.com/article/6001	reviewed	notes/web/sol/source-f4e2e80d2c714f6a.md	1796040453
 https://www.lmsys.org/blog	insufficient source	Insufficient publisher prose	1795955218
