@@ -749,10 +749,16 @@ http://web.archive.org/web/19961025120541/http://www.lycos.com		summarized	notes
 http://web.archive.org/web/19961025120541/http://www.lycos.com:80	5	pending		http://www.lycos.com/
 http://web.archive.org/web/19961128074525/http://www8.yahoo.com/headlines		summarized	notes/web/sol/source-27ea2b206399af33.md	
 http://web.archive.org/web/19961128074525/http://www8.yahoo.com:80/headlines	5	pending		http://www.yahoo.com/headlines
+http://web.archive.org/web/19961220073509/http://www.nytimes.com		summarized	notes/web/sol/source-a26435d30146fa88.md	
+http://web.archive.org/web/19961220073509/http://www.nytimes.com:80	5	pending		http://www.nytimes.com/
+http://web.archive.org/web/19961220160441/http://www.yahoo.com/headlines		summarized	notes/web/sol/source-aaf8c43caa25d47a.md	
+http://web.archive.org/web/19961220160441/http://www.yahoo.com:80/headlines	5	pending		http://www.yahoo.com/headlines
 http://web.archive.org/web/19961229213230/http://altavista.digital.com		summarized	notes/web/sol/source-33b6e60bb3907c43.md	
 http://web.archive.org/web/19961229213230/http://altavista.digital.com:80	5	pending		http://altavista.digital.com/
 http://web.archive.org/web/19961230230427/http://www3.nytimes.com		summarized	notes/web/sol/source-39d2ff206df56bf5.md	
 http://web.archive.org/web/19961230230427/http://www3.nytimes.com:80	5	pending		http://www.nytimes.com/
+http://web.archive.org/web/19971009004526/http://www.dejanews.com		summarized	notes/web/sol/source-9f66cf4c687ce72a.md	
+http://web.archive.org/web/19971009004526/http://www.dejanews.com:80	5	pending		http://www.dejanews.com/
 http://web.archive.org/web/19971210111448/http://dejanews.com		summarized	notes/web/sol/source-183c3f3cef297ef5.md	
 http://web.archive.org/web/19971210111448/http://dejanews.com:80	5	pending		http://www.dejanews.com/
 http://web.archive.org/web/20050201100648/http://www.nist.gov:80/speech/tests/ace	5	pending		http://www.nist.gov/speech/tests/ACE
@@ -768,6 +774,7 @@ http://web.archive.org/web/20180309050713/https://www.postgresql.org/docs/9.4/st
 http://web.archive.org/web/20180309054754/https://www.postgresql.org/docs/9.6/static/uuid-ossp.html	4	summarized	notes/web/sol/source-33d0c98c218f9a4c.md	
 http://web.archive.org/web/20220630154351/https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	5	pending		https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html
 http://web.archive.org/web/20220907064547/https://docs.microsoft.com/en-US/dotnet/api/system.guid.tobytearray?view=net-5.0	4	summarized	notes/web/sol/source-310a3550eb3b36cf.md	
+http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	4	summarized	notes/web/sol/source-521cf59c2e681234.md	https://ijcai.org/proceedings/1995/0136.pdf#page=1
 http://web.archive.org/web/20240430205031/https://opensource.apple.com/source/CF/CF-299.35/Base.subproj/uuid.c.auto.html	4	summarized	notes/web/sol/source-e750a90625340ec7.md	
 http://web.archive.org/web/20240430205112/https://upnp.org/resources/draft-leach-uuids-guids-00.txt	4	summarized	notes/web/sol/source-7370b7a41a45d142.md	
 http://web.archive.org/web/20240617191750/https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-X.667-201210-I%21%21PDF-E&type=items	4	summarized	notes/web/sol/source-e2847e3754aa56c4.md	
@@ -2193,7 +2200,7 @@ http://www.ilsonline.it/italy/italianlanguage.html	4	summarized	notes/web/sol/so
 http://www.ime.usp.br/%7Egubi/MAP/index.html	8	pending		https://mate.dm.uba.ar/~pferrari/publications.html
 http://www.ime.usp.br/%7Egubi/MAP/samples.html	8	pending		https://mate.dm.uba.ar/~pferrari/publications.html
 http://www.ime.usp.br/%7Epablo/abstracts/fgn.html	8	pending		https://mate.dm.uba.ar/~pferrari/publications.html
-http://www.ime.usp.br/~gubi/MAP/dirty.ps	9	pending		https://www.ime.usp.br/~pablo/abstracts/fgn.html
+http://www.ime.usp.br/~gubi/MAP/dirty.ps	7	pending		https://www.ime.usp.br/~pablo/abstracts/fgn.html
 http://www.ime.usp.br/~pablo	6	pending		https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98
 http://www.incompleteideas.net/IncIdeas/BitterLesson.html	4	summarized	notes/web/sol/source-e8e07e53a39de966.md	
 http://www.infinityplus.co.uk/nonfiction/clarkes2006.htm	4	summarized	notes/web/sol/source-5306dabf592d8b0d.md	
@@ -3977,6 +3984,7 @@ https://apanwariisc.github.io/publications/asplos-2025-vattention/vattention-asp
 https://api.crossref.org/works/10.1002/9781118589397.ch8	5	pending		https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000 | https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf | https://publishwhatyoupay.no/sites/default/files/import/DistPubServNeedsDiffer_JPubE_August10.pdf
 https://api.crossref.org/works/10.1090/S0002-9904-1967-11751-8		pending		https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
 https://api.crossref.org/works/10.1109/iccad66269.2025.11240685		pending		https://arxiv.org/pdf/2402.10787v2
+https://api.crossref.org/works/10.1145/321075.321086	4	pending		https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf
 https://api.crossref.org/works/10.1145/3295748		pending		https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf
 https://api.crossref.org/works/10.4018/IJDWM.298005		summarized	notes/expanded/W4224103871.md	
 https://api.pageplace.de/preview/DT0400.9781135084127_A23798125/preview-9781135084127_A23798125.pdf	4	summarized	notes/web/sol/source-0db839c9b0aee7cd.md	
@@ -4362,6 +4370,28 @@ https://ar.wikipedia.org/wiki/اللغة_الإستونية	4	summarized	notes/w
 https://ar.wikipedia.org/wiki/اللغة_الإنجليزية	4	summarized	notes/web/sol/source-0131b6da12569951.md	
 https://ar.wikipedia.org/wiki/اللغة_الإندونيسية	4	summarized	notes/web/sol/source-e0ec2f8884a90516.md	
 https://ar.wikipedia.org/wiki/اللغة_الإنكتيتوتية	4	summarized	notes/web/sol/source-5bdd63425d4eff6c.md	
+https://ar.wikipedia.org/wiki/اللغة_الإيطالية	4	summarized	notes/web/sol/source-c305a0ef142f4b7f.md	
+https://ar.wikipedia.org/wiki/اللغة_البرتغالية	4	summarized	notes/web/sol/source-a2e89474b34d4794.md	
+https://ar.wikipedia.org/wiki/اللغة_البريتانية	4	summarized	notes/web/sol/source-361e9fff30eef7f2.md	
+https://ar.wikipedia.org/wiki/اللغة_البسلامية	4	summarized	notes/web/sol/source-a9085ef2f2051ae0.md	
+https://ar.wikipedia.org/wiki/اللغة_البشتوية	4	summarized	notes/web/sol/source-d00925408439e8ab.md	
+https://ar.wikipedia.org/wiki/اللغة_البشكيرية	4	summarized	notes/web/sol/source-3e2ae3b3b3ade03c.md	
+https://ar.wikipedia.org/wiki/اللغة_البلغارية	4	summarized	notes/web/sol/source-ba09cec081af006c.md	
+https://ar.wikipedia.org/wiki/اللغة_البنجابية	4	summarized	notes/web/sol/source-51029ee711220279.md	
+https://ar.wikipedia.org/wiki/اللغة_البنغالية	4	summarized	notes/web/sol/source-f1ff14ede9962f0e.md	
+https://ar.wikipedia.org/wiki/اللغة_البوجبورية	4	summarized	notes/web/sol/source-494c778126cd1e46.md	
+https://ar.wikipedia.org/wiki/اللغة_البورمية	4	summarized	notes/web/sol/source-9ff707cb081b490f.md	
+https://ar.wikipedia.org/wiki/اللغة_البوسنوية	4	summarized	notes/web/sol/source-1b68836707763cf4.md	
+https://ar.wikipedia.org/wiki/اللغة_البولندية	4	summarized	notes/web/sol/source-913a55e2b50b25d8.md	
+https://ar.wikipedia.org/wiki/اللغة_البيلاروسية	4	summarized	notes/web/sol/source-e767aee0a8693d0d.md	
+https://ar.wikipedia.org/wiki/اللغة_التاغالوغية	4	summarized	notes/web/sol/source-09b52094bc4d645e.md	
+https://ar.wikipedia.org/wiki/اللغة_التاميلية	4	summarized	notes/web/sol/source-940d06fe970ac36e.md	
+https://ar.wikipedia.org/wiki/اللغة_التاهيتية	4	summarized	notes/web/sol/source-800114bd2cb9e850.md	
+https://ar.wikipedia.org/wiki/اللغة_التايلندية	4	summarized	notes/web/sol/source-ca74d57845fb3f68.md	
+https://ar.wikipedia.org/wiki/اللغة_التبتية	4	summarized	notes/web/sol/source-af6b48daedd794dd.md	
+https://ar.wikipedia.org/wiki/اللغة_التتارية	4	summarized	notes/web/sol/source-d20ffd806f9716f4.md	
+https://ar.wikipedia.org/wiki/اللغة_التركمانية	4	summarized	notes/web/sol/source-abe6cc24b91c8ede.md	
+https://ar.wikipedia.org/wiki/اللغة_التركية	4	summarized	notes/web/sol/source-36ec69e501f70ff6.md	
 https://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian		summarized	notes/web/sol/source-14773afeae82d6ac.md	
 https://arak29.org/gotoroot/eastern-modern-armenian	4	summarized	notes/web/sol/source-7f0cc2400a880a02.md	
 https://arak29.org/gotoroot/western-modern-armenian	4	summarized	notes/web/sol/source-086babb934ebf290.md	
@@ -4899,6 +4929,7 @@ https://archive.org/details/turki-uzbeb-farsi-dictionary-book-1-yarqin	4	summari
 https://archive.org/details/turki-uzbeb-farsi-dictionary-book-2-yarqin	4	summarized	notes/web/sol/source-77fe042c2fb44b49.md	
 https://archive.org/details/uganda00barl	4	summarized	notes/web/sol/source-259faef5f28c743f.md	
 https://archive.org/details/understandingact00chap	4	summarized	notes/web/sol/source-e4eceda7c26c9e36.md	
+https://archive.org/details/understandingnat0000wino	5	pending		https://ci.nii.ac.jp/ncid/BA00882038
 https://archive.org/details/undocumenteddosp00andr_0/page/11	4	summarized	notes/web/sol/source-f268f4864f9f632b.md	
 https://archive.org/details/usingmicrosoftwi00cowa	4	summarized	notes/web/sol/source-53e91952a6fc0df6.md	
 https://archive.org/details/uzbekstructuralg0000sjob	4	summarized	notes/web/sol/source-db10a1b9f13d29b9.md	
@@ -5253,6 +5284,7 @@ https://bit-tech.net/reviews/tech/storage/the-facts-4k-advanced-format-hard-disk
 https://bitchat.free/	4	summarized	notes/web/sol/source-f5907f9af99e1377.md	
 https://bitsavers.org/		summarized	notes/web/sol/source-27b0b989e79fc77a.md	
 https://bitsavers.org/pdf/dec/vax/ultrix-32/4.0_Jun90/AA-LY25C-TE_POSIX_Conformance_Document_Jun1990.pdf		summarized	notes/web/sol/source-48f3090ab0391139.md	
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	4	summarized	notes/expanded/source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf.md	https://ci.nii.ac.jp/ncid/BA5918796X
 https://bjoern.hoehrmann.de/	3	summarized	notes/web/sol/source-5c0ee980757c6d1f.md	
 https://blackbox.userweb.mwn.de/Algol-BNF.html	4	summarized	notes/web/sol/source-e6d4b455eaa1020b.md	
 https://blackforestbasilisks.com/		summarized	notes/web/sol/source-221fd5b152513345.md	
@@ -6342,6 +6374,22 @@ https://books.google.co.za/books?id=bczbEAAAQBAJ&pg=PA73&redir_esc=y		summarized
 https://books.google.co.za/books?id=bnx9_MkBimcC&redir_esc=y		summarized	notes/web/sol/source-f07012ba6272ff44.md	
 https://books.google.co.za/books?id=c4P4OYcy99kC&pg=PA371&redir_esc=y		summarized	notes/web/sol/source-db6f0c5ef35388c4.md	
 https://books.google.co.za/books?id=c7LxaLP5xogC&redir_esc=y		summarized	notes/web/sol/source-9955c043d4ff7f1b.md	
+https://books.google.co.za/books?id=c81yAAAAMAAJ&redir_esc=y		summarized	notes/web/sol/source-2ac113518a6f4491.md	
+https://books.google.co.za/books?id=cC9tDwAAQBAJ&pg=PA25&redir_esc=y		summarized	notes/web/sol/source-0c3cd87a33b74026.md	
+https://books.google.co.za/books?id=cFIIAAAAQAAJ&redir_esc=y		summarized	notes/web/sol/source-524374d1e4c5d6b7.md	
+https://books.google.co.za/books?id=cFKdtzGITDcC&pg=PT77&redir_esc=y		summarized	notes/web/sol/source-168e2581c1736eb2.md	
+https://books.google.co.za/books?id=cGd2huLXEVYC&dq=Qutb+Shahi+Telugu&pg=PA142&redir_esc=y		summarized	notes/web/sol/source-8ffdb557ee3ff2ce.md	
+https://books.google.co.za/books?id=cHgQp8SKvkgC&redir_esc=y		summarized	notes/web/sol/source-28f75e74d6a24801.md	
+https://books.google.co.za/books?id=cQA2DwAAQBAJ&redir_esc=y		summarized	notes/web/sol/source-61d3db2f7dd65559.md	
+https://books.google.co.za/books?id=cUu_apMqBF0C&redir_esc=y		summarized	notes/web/sol/source-dc3b9a33624deca1.md	
+https://books.google.co.za/books?id=cYoHOqC7Yx4C&redir_esc=y		summarized	notes/web/sol/source-6362b60cf17c4fde.md	
+https://books.google.co.za/books?id=cZxUuX2NO0AC&redir_esc=y		summarized	notes/web/sol/source-3f14128d2c079345.md	
+https://books.google.co.za/books?id=c_5yAwAAQBAJ&pg=PT933&redir_esc=y		summarized	notes/web/sol/source-cceeb8bfa5f08884.md	
+https://books.google.co.za/books?id=caqn_7i6tvkC&pg=PA17&redir_esc=y		summarized	notes/web/sol/source-ae3331a89bbfb299.md	
+https://books.google.co.za/books?id=cbVIY4qAA9cC&pg=PA15&redir_esc=y		summarized	notes/web/sol/source-cb406a4731eb7e60.md	
+https://books.google.co.za/books?id=chCMDwAAQBAJ&dq=punjabis+adopting+urdu&pg=PA121&redir_esc=y		summarized	notes/web/sol/source-c3b8a5f40934cb2a.md	
+https://books.google.co.za/books?id=cqaGb_SEQHUC&redir_esc=y		summarized	notes/web/sol/source-93ca022f83a91980.md	
+https://books.google.co.za/books?id=ctZBDwAAQBAJ&pg=PR5&redir_esc=y		summarized	notes/web/sol/source-e8c36a3ed32038db.md	
 https://books.google.com/?hl=en		summarized	notes/web/sol/source-a8a93b45fe65e131.md	
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	4	summarized	notes/web/sol/source-ebd73797087da710.md	
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	4	summarized	notes/web/sol/source-a1d8b74324f1b090.md	
@@ -6622,6 +6670,8 @@ https://ci.nii.ac.jp/books/search?isbn=0897910818&l=en	4	summarized	notes/web/so
 https://ci.nii.ac.jp/books/search?isbn=9780136116745&l=en	4	summarized	notes/web/sol/source-2bf196d42af698db.md	
 https://ci.nii.ac.jp/books/search?isbn=9783110260359&l=en	4	summarized	notes/web/sol/source-804de6d5fd06b86b.md	
 https://ci.nii.ac.jp/books?l=en	4	summarized	notes/web/sol/source-4d50137f785c0639.md	
+https://ci.nii.ac.jp/ncid/BA00882038	4	summarized	notes/web/sol/source-721bc85ce774a7b5.md	https://aclanthology.org/J08-3002.pdf#page=30
+https://ci.nii.ac.jp/ncid/BA5918796X	5	summarized	notes/web/sol/source-02aeb752622f5a5d.md	https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf | https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf#page=23
 https://cibuildwheel.pypa.io/en/stable		summarized	notes/web/sol/source-5b7f37d2b896c10c.md	
 https://ciil.gov.in/		summarized	notes/web/sol/source-d2d0735fe55118a5.md	
 https://ciklopea.com/blog/localization/should-you-localize-to-serbian-latin-or-to-serbian-cyrillic	4	summarized	notes/web/sol/source-e5760b3b47efa850.md	
@@ -7501,7 +7551,7 @@ https://creativecommons.org/licenses/by-nc/4.0/legalcode	4	summarized	notes/web/
 https://creativecommons.org/licenses/by-nd/3.0/us	4	summarized	notes/web/sol/source-8cb24d1b4b3588f8.md	
 https://creativecommons.org/licenses/by-nd/4.0	5	summarized	notes/web/sol/source-f1a36f554ea1b133.md	
 https://creativecommons.org/licenses/by-nd/4.0/legalcode.en	4	summarized	notes/web/sol/source-e661509f7e0c0703.md	
-https://creativecommons.org/licenses/by-sa/2.0		summarized	notes/web/sol/source-c2198494b39def9b.md	
+https://creativecommons.org/licenses/by-sa/2.0	5	summarized	notes/web/sol/source-c2198494b39def9b.md	
 https://creativecommons.org/licenses/by-sa/2.5	4	summarized	notes/web/sol/source-0ac8e9e7cd39809e.md	
 https://creativecommons.org/licenses/by-sa/4.0	4	summarized	notes/web/sol/source-5be3f45044c71052.md	
 https://creativecommons.org/licenses/by/3.0	4	summarized	notes/web/sol/source-bf244986c4a51383.md	
@@ -10868,7 +10918,29 @@ https://docs.nvidia.com/dynamo/v1.0.2/integrations/lm-cache.md	4	summarized	note
 https://docs.nvidia.com/dynamo/v1.0.2/integrations/sg-lang-hi-cache.md	4	summarized	notes/web/sol/source-3c2884b8d182d805.md	
 https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide.md	4	summarized	notes/web/sol/source-2718f7f04b0b4a75.md	
 https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/autoscaling.md	4	summarized	notes/web/sol/source-1293547840f62f1f.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/deploying-your-first-model.md	4	summarized	notes/web/sol/source-7ae595f80c53799e.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/detailed-installation-guide.md	4	summarized	notes/web/sol/source-55dcb7f7c692823e.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/developing-with-tilt.md	4	summarized	notes/web/sol/source-5babecc6a3403937.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/disagg-communication.md	4	summarized	notes/web/sol/source-30437904cf0d95fc.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/dynamo-operator.md	4	summarized	notes/web/sol/source-c8057899f07af27a.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/inference-gateway-gaie.md	4	summarized	notes/web/sol/source-c07d6c9699cd2022.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/managing-models-with-dynamo-model.md	4	summarized	notes/web/sol/source-d1c660d57227e688.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/minikube-setup.md	4	summarized	notes/web/sol/source-12a547d33b942c44.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/rolling-update.md	4	summarized	notes/web/sol/source-ba3ca4fe1a9ffddf.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/service-discovery.md	4	summarized	notes/web/sol/source-744a92a3788345b0.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/snapshot.md	4	summarized	notes/web/sol/source-c1addd0e2df37130.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/deployment-guide/webhooks.md	4	summarized	notes/web/sol/source-5fc34e74cfed69b2.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/multinode/grove.md	4	summarized	notes/web/sol/source-1cacb88361d7ccad.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/multinode/multinode-deployments.md	4	summarized	notes/web/sol/source-336d10f7b356d1ce.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/multinode/topology-aware-scheduling.md	4	summarized	notes/web/sol/source-ec1f339f9430e581.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/observability-k-8-s/logging.md	4	summarized	notes/web/sol/source-1bea20aeb2834dc4.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/observability-k-8-s/metrics.md	4	summarized	notes/web/sol/source-4ba130f77dbbcbd4.md	
+https://docs.nvidia.com/dynamo/v1.0.2/kubernetes-deployment/observability-k-8-s/operator-metrics.md	4	summarized	notes/web/sol/source-908dbe34303ef836.md	
 https://docs.nvidia.com/dynamo/v1.0.2/llms.txt	3	summarized	notes/web/sol/source-bd040df67c55544d.md	
+https://docs.nvidia.com/dynamo/v1.0.2/resources/examples.md	4	summarized	notes/web/sol/source-674c229ef9569062.md	
+https://docs.nvidia.com/dynamo/v1.0.2/resources/feature-matrix.md	4	summarized	notes/web/sol/source-8928db06690c01d9.md	
+https://docs.nvidia.com/dynamo/v1.0.2/resources/glossary.md	4	summarized	notes/web/sol/source-6082e910ac8ebd70.md	
+https://docs.nvidia.com/dynamo/v1.0.2/resources/release-artifacts.md	4	summarized	notes/web/sol/source-9d7ee14e58632ccb.md	
 https://docs.nvidia.com/dynamo/v1.1.0/llms.txt	3	summarized	notes/web/sol/source-e826a25a0b2c95da.md	
 https://docs.nvidia.com/dynamo/v1.1.1/llms.txt	3	summarized	notes/web/sol/source-8f68c94ed2ceb583.md	
 https://docs.nvidia.com/dynamo/v1.2.0/llms.txt	3	summarized	notes/web/sol/source-4d4ad47a052fc9de.md	
@@ -12029,8 +12101,160 @@ https://en.cppreference.com/cpp/language/inline	4	summarized	notes/web/sol/sourc
 https://en.cppreference.com/cpp/language/integer_literal	4	summarized	notes/web/sol/source-7985e21aa4248c5e.md	
 https://en.cppreference.com/cpp/language/lambda	4	summarized	notes/web/sol/source-2e6810c8fb1d4b72.md	
 https://en.cppreference.com/cpp/language/list_initialization	4	summarized	notes/web/sol/source-551e27181cf86e2d.md	
+https://en.cppreference.com/cpp/language/lookup	4	summarized	notes/web/sol/source-168b9160de62fac3.md	
+https://en.cppreference.com/cpp/language/move_constructor	4	summarized	notes/web/sol/source-3b736f39ab631dd0.md	
+https://en.cppreference.com/cpp/language/move_operator	4	summarized	notes/web/sol/source-a00aee0b10fb65a9.md	
+https://en.cppreference.com/cpp/language/namespace	4	summarized	notes/web/sol/source-f67bac643e0755a3.md	
+https://en.cppreference.com/cpp/language/namespace_alias	4	summarized	notes/web/sol/source-bf0672c5536c675a.md	
+https://en.cppreference.com/cpp/language/nested_types	4	summarized	notes/web/sol/source-c375a9a5370c9616.md	
+https://en.cppreference.com/cpp/language/new	4	summarized	notes/web/sol/source-fa3a6eb8bbdea7f0.md	
+https://en.cppreference.com/cpp/language/noexcept_spec	4	summarized	notes/web/sol/source-e3ba60057c8bbe0d.md	
+https://en.cppreference.com/cpp/language/nullptr	4	summarized	notes/web/sol/source-b5ed8a3fff9788a4.md	
+https://en.cppreference.com/cpp/language/operator_alternative	4	summarized	notes/web/sol/source-da973ed6cf55cbc8.md	
+https://en.cppreference.com/cpp/language/operator_other	4	summarized	notes/web/sol/source-958f1740e4a6396b.md	
+https://en.cppreference.com/cpp/language/operator_precedence	4	summarized	notes/web/sol/source-9840613e5b0e9c96.md	
+https://en.cppreference.com/cpp/language/operators	4	summarized	notes/web/sol/source-2fe0d937cba040e6.md	
+https://en.cppreference.com/cpp/language/overload_resolution	4	summarized	notes/web/sol/source-9b2b81a1f998557f.md	
+https://en.cppreference.com/cpp/language/overloaded_address	4	summarized	notes/web/sol/source-ecb44c9c400df026.md	
+https://en.cppreference.com/cpp/language/override	4	summarized	notes/web/sol/source-3f7f114d9bab3c96.md	
+https://en.cppreference.com/cpp/language/pack	4	summarized	notes/web/sol/source-37dca11b6dbb247d.md	
+https://en.cppreference.com/cpp/language/range-for	4	summarized	notes/web/sol/source-518fde2b566fff30.md	
+https://en.cppreference.com/cpp/language/reference_initialization	4	summarized	notes/web/sol/source-1e37cdd85dd71490.md	
+https://en.cppreference.com/cpp/language/reinterpret_cast	4	summarized	notes/web/sol/source-b696f21948904a8a.md	
+https://en.cppreference.com/cpp/language/replacement_function	4	summarized	notes/web/sol/source-c1a992ad6d366312.md	
+https://en.cppreference.com/cpp/language/return	4	summarized	notes/web/sol/source-f71a85ec44ffcbb8.md	
+https://en.cppreference.com/cpp/language/statements	4	summarized	notes/web/sol/source-85eaf5e708c46e38.md	
+https://en.cppreference.com/cpp/language/static	4	summarized	notes/web/sol/source-c788124a390a650a.md	
+https://en.cppreference.com/cpp/language/static_assert	4	summarized	notes/web/sol/source-3e0751d06539694b.md	
+https://en.cppreference.com/cpp/language/static_cast	4	summarized	notes/web/sol/source-82a9821135f3274d.md	
+https://en.cppreference.com/cpp/language/storage_duration	4	summarized	notes/web/sol/source-a6b7aeccec607dd5.md	
+https://en.cppreference.com/cpp/language/string_literal	4	summarized	notes/web/sol/source-9067d5f1d112f757.md	
+https://en.cppreference.com/cpp/language/structured_binding	4	summarized	notes/web/sol/source-12e25f6f1bd93b5d.md	
+https://en.cppreference.com/cpp/language/switch	4	summarized	notes/web/sol/source-237848e973189653.md	
+https://en.cppreference.com/cpp/language/template_specialization	4	summarized	notes/web/sol/source-c7cce4c6fbbca55e.md	
+https://en.cppreference.com/cpp/language/templates	4	summarized	notes/web/sol/source-95bd671bd42d8a0a.md	
+https://en.cppreference.com/cpp/language/this	4	summarized	notes/web/sol/source-f82c043c15a2dd86.md	
+https://en.cppreference.com/cpp/language/throw	4	summarized	notes/web/sol/source-898bb6bd2381e8b3.md	
+https://en.cppreference.com/cpp/language/try	4	summarized	notes/web/sol/source-dbc6657ac6052eb0.md	
+https://en.cppreference.com/cpp/language/type	4	summarized	notes/web/sol/source-1c2d626a44b75e37.md	
+https://en.cppreference.com/cpp/language/type_alias	4	summarized	notes/web/sol/source-420935682d2a283f.md	
+https://en.cppreference.com/cpp/language/typedef	4	summarized	notes/web/sol/source-89673ad6e388df3d.md	
+https://en.cppreference.com/cpp/language/types	4	summarized	notes/web/sol/source-c00da5a1816d6949.md	
+https://en.cppreference.com/cpp/language/union	4	summarized	notes/web/sol/source-db9a5aa2cc2cf710.md	
+https://en.cppreference.com/cpp/language/user_literal	4	summarized	notes/web/sol/source-90e5958cbe09bf9b.md	
+https://en.cppreference.com/cpp/language/value_category	4	summarized	notes/web/sol/source-37c8e43c4c9b95ab.md	
+https://en.cppreference.com/cpp/language/value_initialization	4	summarized	notes/web/sol/source-5b3280f412dc18de.md	
+https://en.cppreference.com/cpp/language/vararg_function	4	summarized	notes/web/sol/source-c3869b23a6a66742.md	
+https://en.cppreference.com/cpp/language/virtual	4	summarized	notes/web/sol/source-d5104881c2f54d9d.md	
+https://en.cppreference.com/cpp/language/while	4	summarized	notes/web/sol/source-2da82e2c990055bf.md	
+https://en.cppreference.com/cpp/language/zero_initialization	4	summarized	notes/web/sol/source-fc8afcc27d421a38.md	
+https://en.cppreference.com/cpp/links/libs	4	summarized	notes/web/sol/source-5de0fa8e554cb0d8.md	
+https://en.cppreference.com/cpp/locale	4	summarized	notes/web/sol/source-37fcd4a747b21566.md	
+https://en.cppreference.com/cpp/locale/LC_categories	4	summarized	notes/web/sol/source-7fbf50e1099ac5e0.md	
+https://en.cppreference.com/cpp/locale/codecvt	4	summarized	notes/web/sol/source-b7320e4a9ebd4bab.md	
+https://en.cppreference.com/cpp/locale/codecvt_base	4	summarized	notes/web/sol/source-86a056db14d40b68.md	
+https://en.cppreference.com/cpp/locale/codecvt_byname	4	summarized	notes/web/sol/source-fd7c8761aa493eda.md	
+https://en.cppreference.com/cpp/locale/codecvt_mode	4	summarized	notes/web/sol/source-83445a4057020304.md	
+https://en.cppreference.com/cpp/locale/codecvt_utf16	4	summarized	notes/web/sol/source-5ea303aef47ab008.md	
+https://en.cppreference.com/cpp/locale/codecvt_utf8	4	summarized	notes/web/sol/source-3cd190a8e83e9fa4.md	
+https://en.cppreference.com/cpp/locale/codecvt_utf8_utf16	4	summarized	notes/web/sol/source-af586458cb8a77bb.md	
+https://en.cppreference.com/cpp/locale/collate	4	summarized	notes/web/sol/source-a8b7298243adebc3.md	
+https://en.cppreference.com/cpp/locale/collate_byname	4	summarized	notes/web/sol/source-620f1271a407916a.md	
+https://en.cppreference.com/cpp/locale/ctype	4	summarized	notes/web/sol/source-abad0092172323e4.md	
+https://en.cppreference.com/cpp/locale/ctype_base	4	summarized	notes/web/sol/source-0cda24c12816bff9.md	
+https://en.cppreference.com/cpp/locale/ctype_byname	4	summarized	notes/web/sol/source-e0af7f565368b32a.md	
+https://en.cppreference.com/cpp/locale/ctype_char	4	summarized	notes/web/sol/source-ee5b4e576ca49205.md	
+https://en.cppreference.com/cpp/locale/has_facet	4	summarized	notes/web/sol/source-e0dc56a9e14c3c90.md	
+https://en.cppreference.com/cpp/locale/isalnum	4	summarized	notes/web/sol/source-6b27e1a0ee1454a7.md	
+https://en.cppreference.com/cpp/locale/isalpha	4	summarized	notes/web/sol/source-4bfa312bf6f450cc.md	
+https://en.cppreference.com/cpp/locale/isblank	4	summarized	notes/web/sol/source-935ab53be376d5cd.md	
+https://en.cppreference.com/cpp/locale/iscntrl	4	summarized	notes/web/sol/source-d3f215fce280acd8.md	
+https://en.cppreference.com/cpp/locale/isdigit	4	summarized	notes/web/sol/source-732a65bcb6e5fa18.md	
+https://en.cppreference.com/cpp/locale/isgraph	4	summarized	notes/web/sol/source-e5ef4676ab4ecd10.md	
+https://en.cppreference.com/cpp/locale/islower	4	summarized	notes/web/sol/source-63f6c0e76974b5fa.md	
+https://en.cppreference.com/cpp/locale/isprint	4	summarized	notes/web/sol/source-ef2a9862d898645e.md	
+https://en.cppreference.com/cpp/locale/ispunct	4	summarized	notes/web/sol/source-bbe113131efd2aee.md	
+https://en.cppreference.com/cpp/locale/isspace	4	summarized	notes/web/sol/source-14edcd0137390033.md	
+https://en.cppreference.com/cpp/locale/isupper	4	summarized	notes/web/sol/source-bfd97629e9afc987.md	
+https://en.cppreference.com/cpp/locale/isxdigit	4	summarized	notes/web/sol/source-eef4b334bb502263.md	
+https://en.cppreference.com/cpp/locale/lconv	4	summarized	notes/web/sol/source-e73f25ed5c0dc9d9.md	
+https://en.cppreference.com/cpp/locale/locale	4	summarized	notes/web/sol/source-ebc50527531e8245.md	
 https://en.cppreference.com/cpp/locale/locale/classic	5	summarized	notes/web/sol/source-5f5138a3757c4f96.md	
+https://en.cppreference.com/cpp/locale/locale/combine	4	summarized	notes/web/sol/source-be8715760277a68d.md	
+https://en.cppreference.com/cpp/locale/locale/encoding	4	summarized	notes/web/sol/source-a6e363a4cc51b4dd.md	
+https://en.cppreference.com/cpp/locale/locale/facet	4	summarized	notes/web/sol/source-e2cf5effef4ced6e.md	
+https://en.cppreference.com/cpp/locale/locale/global	4	summarized	notes/web/sol/source-a808f524e932b019.md	
+https://en.cppreference.com/cpp/locale/locale/id	4	summarized	notes/web/sol/source-bee69a27166bced6.md	
+https://en.cppreference.com/cpp/locale/locale/locale	4	summarized	notes/web/sol/source-e0781930790417da.md	
+https://en.cppreference.com/cpp/locale/locale/name	4	summarized	notes/web/sol/source-2e1d22517e21e722.md	
+https://en.cppreference.com/cpp/locale/locale/operator%3D	4	summarized	notes/web/sol/source-8bc2291c8a8c655c.md	
+https://en.cppreference.com/cpp/locale/locale/operator()	4	summarized	notes/web/sol/source-72f1b5a07a733bdd.md	
+https://en.cppreference.com/cpp/locale/locale/operator_cmp	4	summarized	notes/web/sol/source-2db788fe0f87086f.md	
+https://en.cppreference.com/cpp/locale/locale/~locale	4	summarized	notes/web/sol/source-3c5d9c582be18cdd.md	
+https://en.cppreference.com/cpp/locale/localeconv	4	summarized	notes/web/sol/source-94e8f64957dd1f2f.md	
+https://en.cppreference.com/cpp/locale/messages	4	summarized	notes/web/sol/source-6fc3a8a9c271b4ce.md	
+https://en.cppreference.com/cpp/locale/messages_base	4	summarized	notes/web/sol/source-b281aac2e4253bb0.md	
+https://en.cppreference.com/cpp/locale/messages_byname	4	summarized	notes/web/sol/source-bf06d2ad5ed03462.md	
+https://en.cppreference.com/cpp/locale/money_base	4	summarized	notes/web/sol/source-cc7229eeed3cafc1.md	
+https://en.cppreference.com/cpp/locale/money_get	4	summarized	notes/web/sol/source-b65ca4ad265cfe96.md	
+https://en.cppreference.com/cpp/locale/money_put	4	summarized	notes/web/sol/source-8be0276391818192.md	
+https://en.cppreference.com/cpp/locale/moneypunct	4	summarized	notes/web/sol/source-3ddbd93d98a4d8e5.md	
+https://en.cppreference.com/cpp/locale/moneypunct_byname	4	summarized	notes/web/sol/source-434e7fb6031e61fe.md	
+https://en.cppreference.com/cpp/locale/num_get	4	summarized	notes/web/sol/source-65e67076d6c29f95.md	
+https://en.cppreference.com/cpp/locale/num_put	4	summarized	notes/web/sol/source-7bfe15dd5221808f.md	
+https://en.cppreference.com/cpp/locale/numpunct	4	summarized	notes/web/sol/source-d57f9459e506e116.md	
+https://en.cppreference.com/cpp/locale/numpunct_byname	4	summarized	notes/web/sol/source-5af16219d0fe7cbd.md	
+https://en.cppreference.com/cpp/locale/setlocale	4	summarized	notes/web/sol/source-4ccd3e4d080ec036.md	
+https://en.cppreference.com/cpp/locale/time_base	4	summarized	notes/web/sol/source-c2615f5cd16462dd.md	
+https://en.cppreference.com/cpp/locale/time_get	4	summarized	notes/web/sol/source-6a20f1bb8bb6d9df.md	
+https://en.cppreference.com/cpp/locale/time_get_byname	4	summarized	notes/web/sol/source-d61340b14dc44f24.md	
+https://en.cppreference.com/cpp/locale/time_put	4	summarized	notes/web/sol/source-17df5d254b45aebf.md	
+https://en.cppreference.com/cpp/locale/time_put_byname	4	summarized	notes/web/sol/source-27987a5eab63e139.md	
+https://en.cppreference.com/cpp/locale/tolower	4	summarized	notes/web/sol/source-5828a24395b4b84c.md	
+https://en.cppreference.com/cpp/locale/toupper	4	summarized	notes/web/sol/source-22db788a44a974bd.md	
+https://en.cppreference.com/cpp/locale/use_facet	4	summarized	notes/web/sol/source-df324cb40cd72620.md	
+https://en.cppreference.com/cpp/locale/wbuffer_convert	4	summarized	notes/web/sol/source-44e907dfdd43aad4.md	
+https://en.cppreference.com/cpp/locale/wstring_convert	4	summarized	notes/web/sol/source-aed6fba5fc6bf465.md	
+https://en.cppreference.com/cpp/memory	4	summarized	notes/web/sol/source-cbec8fdfb340176a.md	
+https://en.cppreference.com/cpp/meta	4	summarized	notes/web/sol/source-47b9e26e77dd7981.md	
+https://en.cppreference.com/cpp/meta/info	4	summarized	notes/web/sol/source-a5fa03a771aee1a3.md	
+https://en.cppreference.com/cpp/meta/is_default_constructible_type	4	summarized	notes/web/sol/source-ba91caf802e31063.md	
+https://en.cppreference.com/cpp/meta/is_move_constructible_type	4	summarized	notes/web/sol/source-bf537e809d927f72.md	
+https://en.cppreference.com/cpp/named_req	4	summarized	notes/web/sol/source-21fb3669de891fc2.md	
+https://en.cppreference.com/cpp/named_req/AccessorPolicy	4	summarized	notes/web/sol/source-f5850e3151313c5b.md	
+https://en.cppreference.com/cpp/named_req/Allocator	4	summarized	notes/web/sol/source-d0f794264ea452b1.md	
+https://en.cppreference.com/cpp/named_req/AllocatorAwareContainer	4	summarized	notes/web/sol/source-cd6d1cea251d569c.md	
+https://en.cppreference.com/cpp/named_req/AssociativeContainer	4	summarized	notes/web/sol/source-06806adab2c0b06d.md	
+https://en.cppreference.com/cpp/named_req/BasicFormatter	4	summarized	notes/web/sol/source-16c8924a88330519.md	
+https://en.cppreference.com/cpp/named_req/BasicLockable	4	summarized	notes/web/sol/source-61e5ccbe7d422944.md	
+https://en.cppreference.com/cpp/named_req/BooleanTestable	4	summarized	notes/web/sol/source-5638869bfb13c13b.md	
+https://en.cppreference.com/cpp/named_req/Callable	4	summarized	notes/web/sol/source-ed32fca9b9b15e66.md	
+https://en.cppreference.com/cpp/named_req/CharTraits	4	summarized	notes/web/sol/source-143a62932ddb1444.md	
+https://en.cppreference.com/cpp/named_req/Clock	4	summarized	notes/web/sol/source-b46eaea980f14259.md	
+https://en.cppreference.com/cpp/named_req/Compare	4	summarized	notes/web/sol/source-4be17fe192b99eb0.md	
+https://en.cppreference.com/cpp/named_req/ConstexprIterator	4	summarized	notes/web/sol/source-f98ecc7901e30c86.md	
+https://en.cppreference.com/cpp/named_req/Container	4	summarized	notes/web/sol/source-559798184fd9943f.md	
+https://en.cppreference.com/cpp/named_req/ContiguousContainer	4	summarized	notes/web/sol/source-64af1842e63fb9fb.md	
+https://en.cppreference.com/cpp/named_req/ContiguousIterator	4	summarized	notes/web/sol/source-38f5b4ee594a1942.md	
+https://en.cppreference.com/cpp/named_req/CopyAssignable	4	summarized	notes/web/sol/source-fa05073a170a7027.md	
+https://en.cppreference.com/cpp/named_req/CopyConstructible	4	summarized	notes/web/sol/source-b9fb9508bfc6b948.md	
+https://en.cppreference.com/cpp/named_req/CopyInsertable	4	summarized	notes/web/sol/source-21ac63de372aa786.md	
 https://en.cppreference.com/cpp/named_req/DefaultConstructible	4	summarized	notes/web/sol/source-ca26f5a56c309468.md	
+https://en.cppreference.com/cpp/named_req/DefaultInsertable	4	summarized	notes/web/sol/source-a050fec88e2f0f65.md	
+https://en.cppreference.com/cpp/named_req/Destructible	4	summarized	notes/web/sol/source-6e008efde581e488.md	
+https://en.cppreference.com/cpp/named_req/EmplaceConstructible	4	summarized	notes/web/sol/source-40985229cf82eca8.md	
+https://en.cppreference.com/cpp/named_req/EqualityComparable	4	summarized	notes/web/sol/source-20ec65732e6c0620.md	
+https://en.cppreference.com/cpp/named_req/Erasable	4	summarized	notes/web/sol/source-9cb00f34baf562ea.md	
+https://en.cppreference.com/cpp/named_req/FormattedInputFunction	4	summarized	notes/web/sol/source-fcd48e83d633ed80.md	
+https://en.cppreference.com/cpp/named_req/FormattedOutputFunction	4	summarized	notes/web/sol/source-6091a53bb48bb5f8.md	
+https://en.cppreference.com/cpp/named_req/Formatter	4	summarized	notes/web/sol/source-c1bf6a3d43fde2d9.md	
+https://en.cppreference.com/cpp/named_req/ForwardIterator	4	summarized	notes/web/sol/source-cb28b9f3bab49656.md	
+https://en.cppreference.com/cpp/named_req/FunctionObject	4	summarized	notes/web/sol/source-a13cd22f9c88d505.md	
+https://en.cppreference.com/cpp/named_req/Hash	4	summarized	notes/web/sol/source-b9e7b2f39db0939b.md	
+https://en.cppreference.com/cpp/named_req/ImplicitLifetimeType	4	summarized	notes/web/sol/source-bd2f856afa838274.md	
+https://en.cppreference.com/cpp/named_req/InputIterator	4	summarized	notes/web/sol/source-a8bbda4885bec234.md	
+https://en.cppreference.com/cpp/named_req/Iterator	4	summarized	notes/web/sol/source-63cdc049d85238ca.md	
+https://en.cppreference.com/cpp/named_req/LayoutMapping	4	summarized	notes/web/sol/source-7489f650838e4bce.md	
 https://en.cppreference.com/cpp/named_req/MoveConstructible	4	summarized	notes/web/sol/source-5a385978e200faf8.md	
 https://en.cppreference.com/cpp/named_req/ReversibleContainer	4	summarized	notes/web/sol/source-c054db5528c6ce1c.md	
 https://en.cppreference.com/cpp/numeric/fenv/fetestexcept	5	summarized	notes/web/sol/source-5138aa8ee41a1bdd.md	
@@ -12643,7 +12867,7 @@ https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fconta
 https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fcontains%3Dcontains%26_special%3D1%26detail_record_view%3D0%26qtype%3Didentifier%257Cisbn%26query%3D9780136116745%26locg%3D1		summarized	notes/web/sol/source-5e3a9ffd6b18ef42.md	
 https://gapines.org/eg/opac/nb_bounce?redirect_to=%2Feg%2Fopac%2Fresults%3Fcontains%3Dcontains%26_special%3D1%26detail_record_view%3D0%26qtype%3Didentifier%257Cisbn%26query%3D9783110260359%26locg%3D1		summarized	notes/web/sol/source-48a3fafcfe5d0b38.md	
 https://gaussianprocess.org/gpml	4	summarized	notes/web/sol/source-59664daa7aaff01c.md	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=744
-https://gaussianprocess.org/gpml/chapters/RW.pdf	4	summarized	notes/expanded/source-d1e5583ff0ba8024b5027ae95345d6febde31efb881e4a64319051e522d16ab2.md	https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf | https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf
+https://gaussianprocess.org/gpml/chapters/RW.pdf	4	summarized	notes/expanded/source-d1e5583ff0ba8024b5027ae95345d6febde31efb881e4a64319051e522d16ab2.md	https://arxiv.org/pdf/physics/9701026 | https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf | https://stat.cmu.edu/tr/tr809/tr809.pdf | https://statistics.berkeley.edu/sites/default/files/tech-reports/638.pdf | https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf
 https://gcatholic.org/dioceses/country/PF.htm		summarized	notes/web/sol/source-a8444524ddde75df.md	
 https://gcc.gnu.org/bugzilla/show_bug.cgi?id=57824	3	summarized	notes/web/sol/source-886083b5819d7c86.md	
 https://gcc.gnu.org/cgit/gcc/commit?id=d5e48350b40fcec6459dceef282f2ecf6eba3201		summarized	notes/web/sol/source-b4352a0c73f0979b.md	
@@ -13569,6 +13793,7 @@ https://ieee802.org/secmail/msg21526.html		summarized	notes/web/sol/source-e23f7
 https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1114.pdf		summarized	notes/expanded/W4387966251.md	
 https://ihjj.hr/clanak/prijedlog-za-proglasenje-bunjevackoga-govora-nematerijalnom-kulturnom-bastinom/7513		summarized	notes/web/sol/source-e15066135362ef9b.md	
 https://iiif.library.cmu.edu/file/Simon_box00081_fld06510_bdl0005_doc0001/Simon_box00081_fld06510_bdl0005_doc0001.pdf		summarized	notes/expanded/W1977384182.md	
+https://ijcai.org/proceedings/1995/0136.pdf	3	summarized	notes/expanded/source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d.md	http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24 | https://aclanthology.org/M92-1023.pdf | https://aclanthology.org/X93-1001.pdf
 https://ijcai.org/proceedings/2019/0852.pdf		summarized	notes/expanded/source-4acd66d97806d630cad345dbc7ac8c938f3022f1bd7fb6dbb77d7fe53e433039.md	
 https://ilanganews.co.za/	4	summarized	notes/web/sol/source-977f7919d3fcd30d.md	
 https://ilcanet.org/publicaciones/pdf_compendio.html		summarized	notes/web/sol/source-488b9e994d147972.md	
@@ -13688,7 +13913,9 @@ https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B9%E3%83%AD%E3%83%AA		summarized	n
 https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	3	summarized	notes/web/sol/source-8a83f1dd983d6dbe.md	
 https://ja.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-02c265982f4cc84a.md	
 https://jaehyeonchoi.com/files/papers/2026-LMSurvey.pdf		summarized	notes/expanded/W4391417956.md	
+https://jair.org/index.php/jair/article/download/10457/25068		summarized	notes/expanded/W2161414194.md	
 https://jair.org/index.php/jair/article/download/10833/25854		summarized	notes/expanded/W68733909.md	
+https://jair.org/index.php/jair/article/view/10457		pending		https://jair.org/index.php/jair/article/download/10457/25068
 https://jan.wildeboer.net/2010/01/why-i-will-not-sign-the-mysql-petition		summarized	notes/web/sol/source-6f2f143c6e5bec63.md	
 https://jdunnmon.github.io/	4	summarized	notes/web/sol/source-9707b4a4b577aeb4.md	
 https://jeremy.org/		summarized	notes/web/sol/source-1ae77f4eb19c707b.md	
@@ -13712,6 +13939,7 @@ https://jina.ai/reranker	2	summarized	notes/web/sol/source-714940277d1401f8.md
 https://journal.lppmunindra.ac.id/index.php/SAP/article/view/1024		summarized	notes/web/sol/source-cd887c85ac4372fe.md	
 https://journal.media-culture.org.au/mcjournal/article/view/1827		summarized	notes/web/sol/source-dc17d78be0047e29.md	
 https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/1905/1677/0		summarized	notes/web/sol/source-f71571b8c8dc998e.md	
+https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/26.641/3662/5290		summarized	notes/expanded/W2552258885.md	
 https://journals.openedition.org/balkanologie/2272		summarized	notes/web/sol/source-42b1d5b54d6dd21e.md	
 https://journals.openedition.org/chinaperspectives/442	5	summarized	notes/web/sol/source-2817120710bf7120.md	
 https://journals.openedition.org/conflits/1709		summarized	notes/web/sol/source-e9f8eba8346ae7df.md	
@@ -13907,6 +14135,8 @@ https://lankalibrary.com/books/sinhala_history.htm		summarized	notes/web/sol/sou
 https://lark-parser.readthedocs.io/en/stable/index.html	3	summarized	notes/web/sol/source-79c3c7e568782092.md	
 https://latinosinlondon.wordpress.com/2011/11/18/kukuli		summarized	notes/web/sol/source-ac2a3faf1126d4b0.md	
 https://lcamtuf.coredump.cx/afl	3	summarized	notes/web/sol/source-1f51fe68366f175c.md	
+https://lccn.loc.gov/77190108	4	pending		https://aclanthology.org/J08-3002.pdf#page=30
+https://lccn.loc.gov/77190108/mods	5	pending		https://ci.nii.ac.jp/ncid/BA00882038
 https://learn.chatgpt.com/docs/agent-configuration/rules	5	summarized	notes/web/sol/source-8a14757a12d315b8.md	
 https://learn.chatgpt.com/docs/app		summarized	notes/web/sol/source-9e2c32300d9efee6.md	
 https://learn.chatgpt.com/docs/enterprise/admin-setup		summarized	notes/web/sol/source-80f25c882d9ebd99.md	
@@ -14181,6 +14411,7 @@ https://marydoriarussell.net/2012/04/27/saying-no-to-hollywood		summarized	notes
 https://mashaal.rferl.org/a/25466375.html		summarized	notes/web/sol/source-509fe014384210d6.md	
 https://mason.gmu.edu/~rhanson		summarized	notes/web/sol/source-fe249be8160cccdd.md	
 https://mate.dm.uba.ar/~pferrari/publications.html	7	summarized	notes/web/sol/source-f3a956c5b2e5ac38.md	http://www.ime.usp.br/~pablo
+https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf		summarized	notes/expanded/source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e.md	
 https://mathworld.wolfram.com/HaltingProblem.html		summarized	notes/web/sol/source-b20a787f7cb0ad1d.md	
 https://mathworld.wolfram.com/PenroseTiles.html		summarized	notes/web/sol/source-163c7668abd6e7c9.md	
 https://matt.might.net/articles/counting-hash-collisions	4	summarized	notes/web/sol/source-79d521729a035b6b.md	
@@ -14211,7 +14442,7 @@ https://mirror.marwan.ma/fedora/fedora/linux/development/rawhide/Everything/sour
 https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_ISO_639-1_%D0%BA%D0%BE%D0%B4%D0%BE%D0%B2%D0%B8	3	summarized	notes/web/sol/source-ad26410dd0df460e.md	
 https://mkv25.net/		summarized	notes/web/sol/source-3ed9cf52e9d47c66.md	
 https://mlcommons.org/benchmarks	5	summarized	notes/web/sol/source-d57b3c37b84fad43.md	
-https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	4	summarized	notes/expanded/source-30234c305601f9e9f5ceb8b4bb1d8a6fcbe295a82932f62ad433fba94fd15056.md	
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	4	summarized	notes/expanded/source-30234c305601f9e9f5ceb8b4bb1d8a6fcbe295a82932f62ad433fba94fd15056.md	https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf
 https://mnist.ggerganov.com/	3	summarized	notes/web/sol/source-e03af49e694a2a48.md	
 https://mnyi.eu/		summarized	notes/web/sol/source-629d3fe9eaf666c6.md	
 https://modal.com/docs/guide/sandboxes	5	summarized	notes/web/sol/source-4e1a0dd4eab55eb7.md	
@@ -14288,6 +14519,7 @@ https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-132.pdf	5	
 https://nyariegyetem.hu/		summarized	notes/web/sol/source-02f0ff2b2aac4c24.md	
 https://oahpa.no/davvi	5	summarized	notes/web/sol/source-dbfa47f8093e1ba1.md	
 https://objectdart.wordpress.com/		summarized	notes/web/sol/source-b74f240a772f81fa.md	
+https://obnb.uk/p7679672-understanding-natural-language	4	pending		https://aclanthology.org/J08-3002.pdf#page=30
 https://oc.wikipedia.org/wiki/Lista_deus_c%C3%B2des_ISO_639-1	3	summarized	notes/web/sol/source-a66ee56c4614d02f.md	
 https://oclc-research.github.io/infoURI-Frozen		summarized	notes/web/sol/source-e2d49fc760e234ed.md	
 https://ocw.mit.edu/courses/24-942-grammar-of-a-less-familiar-language-spring-2003		summarized	notes/web/sol/source-d3406867f3882d04.md	
@@ -14401,6 +14633,7 @@ https://panzaifeng.github.io/assets/pdf/tpds22gslide.pdf		summarized	notes/expan
 https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf		summarized	notes/expanded/W2139111279.md	
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf		summarized	notes/expanded/source-ea342e879f2d294518f598cdebeedc8bdadca23417db969ffe6f4c09790a7645.md	
 https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf		summarized	notes/expanded/source-133dc160450845d412c854ff9a01a19c4bcc93e3584371a07fef904276875189.md	
+https://papers.nips.cc/paper_files/paper/1989/hash/d1c38a09acc34845c6be3a127a5aacaf-Abstract.html		pending		https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf
 https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf		summarized	notes/expanded/source-b1ad8c3105a1a99a5c7df4dc262e7e129cfe78995a523dc62040f24a1c0e4ed9.md	
 https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf		summarized	notes/expanded/source-38dd4007713f4eedbdffb9de071d2a535531b60202d66acf8fa0a9afbdb25ce6.md	
 https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f522747e-Paper.pdf		summarized	notes/expanded/source-19cab3515827bbcfe4cf2f143d8ae24ca2dd048c806c17d40cbc6e543c89c75a.md	
@@ -14777,6 +15010,7 @@ https://starlingdb.org/cgi-bin/response.cgi?root=new100&basename=new100%2Fier%2F
 https://starlingdb.org/cgi-bin/response.cgi?root=new100&basename=new100%2Fier%2Firn&limit=-1		summarized	notes/web/sol/source-928c7dd0f51f9003.md	
 https://starlingdb.org/cgi-bin/response.cgi?root=new100&basename=new100%2Fncc%2Fnah&limit=-1		summarized	notes/web/sol/source-b3b22ef554263457.md	
 https://starlingdb.org/cgi-bin/response.cgi?root=new100&basename=new100%2Fncc%2Fwcc&first=0		summarized	notes/web/sol/source-0493a66bed61fbcd.md	
+https://stat.cmu.edu/tr/tr809/tr809.pdf		summarized	notes/expanded/source-01a7e5035f0d243c62ed2ed81c1fd248a3de2af0df6f7e5f07b3de4e3d3c232a.md	
 https://stat.cmu.edu/~kass/papers/approxBayesian.pdf		summarized	notes/expanded/source-7ccb6bf32f7b46e37b66f7bc29256244c2753500aeb8a3104504ab71013d2422.md	
 https://statbel.fgov.be/		summarized	notes/web/sol/source-100e0777fe7fb602.md	
 https://statbel.fgov.be/nl/statistieken/cijfers/bevolking/structuur/woonplaats/oppervlakte_dichtheid		summarized	notes/web/sol/source-2d5c253c5e0cca75.md	
@@ -14785,7 +15019,8 @@ https://statinja.gov.jm/Demo_SocialStats/population.aspx		summarized	notes/web/s
 https://statistica.gov.md/en/the-population-of-the-republic-of-moldova-at-the-time-12_896.html	4	summarized	notes/web/sol/source-07b5bf745f538992.md	
 https://statistica.gov.md/ro/recensamantul-populatiei-din-2004-editia-2006-9665_59516.html	5	summarized	notes/web/sol/source-10889a2e2c3533a2.md	
 https://statistica.gov.md/ro/recensamantul-populatiei-si-al-locuintelor-2014-122.html	4	summarized	notes/web/sol/source-5cc0de98bacaac62.md	
-https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	5	pending		https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf#page=135
+https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	5	summarized	notes/expanded/source-ec626d569992dd9ca5ae1c066e99fe2b44c247f8fafbea704da7277cbace0e99.md	https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf#page=135
+https://statistics.berkeley.edu/sites/default/files/tech-reports/638.pdf		summarized	notes/expanded/source-3a75f25ad5d0d89437cbd21c76b5d85c8e563dfb6df4ec2e44f8ffe6d7ff0d9b.md	
 https://status.jina.ai/	3	summarized	notes/web/sol/source-6e1a7bf0bd42455c.md	
 https://steamcommunity.com/id/isolyth	3	summarized	notes/web/sol/source-efc021ee79588aa0.md	
 https://steipete.me/	3	summarized	notes/web/sol/source-83db8d1ada113c68.md	
@@ -14855,6 +15090,7 @@ https://tc3.iec.ch/		summarized	notes/web/sol/source-a7beb0d70d592280.md
 https://tc56.iec.ch/		summarized	notes/web/sol/source-6e897ae334893bfb.md	
 https://tcm.computerhistory.org/ComputerTimeline/Chap42_vax11-780_CS2.pdf		summarized	notes/expanded/W1501021587.md	
 https://te.wikipedia.org/wiki/ISO_639_%E0%B0%AD%E0%B0%BE%E0%B0%B7%E0%B0%BE_%E0%B0%95%E0%B1%8B%E0%B0%A1%E0%B1%8D%E2%80%8C%E0%B0%B2_%E0%B0%9C%E0%B0%BE%E0%B0%AC%E0%B0%BF%E0%B0%A4%E0%B0%BE	3	summarized	notes/web/sol/source-54d2f8b359a16467.md	
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf		summarized	notes/expanded/W2005814556.md	
 https://techcrunch.com/2015/05/12/the-ultimate-interface-is-your-brain		summarized	notes/web/sol/source-b6a56dfea13d6e46.md	
 https://tehsausage.com/mingw-to-string	5	summarized	notes/web/sol/source-6434cfdc934f4df2.md	
 https://templetongate.net/harlie.htm		summarized	notes/web/sol/source-ceffd93f5426481b.md	
@@ -15413,7 +15649,7 @@ https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%
 https://www.cs.unm.edu/~mccune/mace4		summarized	notes/web/sol/source-5f35d22e050fed50.md	
 https://www.csd.uwo.ca/~hlutfiyy/Perv/Papers/weiser91.pdf		summarized	notes/expanded/W1647826363.md	
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	5	summarized	notes/expanded/source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6.md	https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf
-https://www.cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/pylyshyn73-mindseye-PsyBul.pdf		summarized	notes/expanded/source-05c373baad7088223e8257c05b3f426512faf06ccc57e03e5ddea283f2ba38a4.md	
+https://www.cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/pylyshyn73-mindseye-PsyBul.pdf		summarized	notes/expanded/source-05c373baad7088223e8257c05b3f426512faf06ccc57e03e5ddea283f2ba38a4.md	https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf
 https://www.cse.iitb.ac.in/~pb/papers/icon11-marathi-kridant.pdf		summarized	notes/web/sol/source-08b0070ea616743e.md	
 https://www.csis.org/	5	summarized	notes/web/sol/source-03c995f7743c75a8.md	
 https://www.cso.ie/en/csolatestnews/presspages/2017/census2016summaryresults-part1		summarized	notes/web/sol/source-29a280a5d83b417b.md	
@@ -15933,7 +16169,7 @@ https://www.ijcai.org/proceedings/2025/0690.pdf		summarized	notes/expanded/W4414
 https://www.ikuska.com/Africa/Lenguas/kwanyama/index.htm		summarized	notes/web/sol/source-1e81dbf33b0100aa.md	
 https://www.ilcornodafrica.it/rds-01emigrazione.pdf		summarized	notes/web/sol/source-c07cfaf5524a71fc.md	
 https://www.ilisso.it/		summarized	notes/web/sol/source-1c498efca54c5ed3.md	
-https://www.ime.usp.br/~pablo/abstracts/fgn.html	8	pending		https://mate.dm.uba.ar/~pferrari/publications.html
+https://www.ime.usp.br/~pablo/abstracts/fgn.html	6	pending		https://mate.dm.uba.ar/~pferrari/publications.html | https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98
 https://www.imperial.ac.uk/		summarized	notes/web/sol/source-78e112080a6b3495.md	
 https://www.incash.africa.com/?history_thembe=		summarized	notes/web/sol/source-137c7a708bb31e5a.md	
 https://www.indianmirror.com/dynasty/paladynasty.html	5	summarized	notes/web/sol/source-da3537a8da049379.md	
@@ -16072,7 +16308,7 @@ https://www.latimes.com/archives/blogs		summarized	notes/web/sol/source-8866e506
 https://www.lattice.cnrs.fr/en/alexandre-francois	4	summarized	notes/web/sol/source-70e09db34558c5ce.md	
 https://www.law360.com/articles/637457/inside-the-ieee-s-important-changes-to-patent-policy		summarized	notes/web/sol/source-970dc08a8c7fd912.md	
 https://www.lawphil.net/statutes/repacts/ra1991/ra_7104_1991.html		summarized	notes/web/sol/source-2dcec9c3e03bbe26.md	
-https://www.learningtheory.org/colt2009/papers/011.pdf		summarized	notes/expanded/source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907.md	
+https://www.learningtheory.org/colt2009/papers/011.pdf		summarized	notes/expanded/source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907.md	https://arxiv.org/pdf/0809.4086v1
 https://www.lefigaro.fr/langue-francaise/actu-des-mots/2017/02/25/37002-20170225ARTFIG00101-le-francais-est-la-deuxieme-langue-la-plus-etudiee-dans-l-union-europeenne.php		summarized	notes/web/sol/source-4299edd2fabc495f.md	
 https://www.lefigaro.fr/vox/societe/2015/06/05/31003-20150605ARTFIG00157-charte-europeenne-des-langues-regionales-hollande-nourrit-la-guerre-contre-le-francais.php		summarized	notes/web/sol/source-f925cfbdef5ce4cd.md	
 https://www.legislation.gov.uk/asp/2005/7/contents/data.htm		summarized	notes/web/sol/source-b78c49994f1cc960.md	
@@ -16483,7 +16719,7 @@ https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Patte
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-gtm-mag-iee-97.pdf		summarized	notes/expanded/source-ee359307af85642c6a09ac706081e8fdfbbe238f42e4e5a4200b9c36a7be5699.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-robust-mixture-neurocomputing-04.pdf		summarized	notes/expanded/source-59384ccf5eeb1e1ec950b237aad0037abd7ad95d2a92633fb38a81fd3d90e4c4.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-tikhonov-nc-95.pdf		summarized	notes/expanded/source-9335fff34b4308a98ed5460533b8fe4ae4e295a643552b634d6f19f593166c20.md	
-https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	4	summarized	notes/expanded/source-3600688632da2ab6e80d5681335734c40de1bec5d6f87bfec82cc38c3bb0cc1f.md	https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	4	summarized	notes/expanded/source-3600688632da2ab6e80d5681335734c40de1bec5d6f87bfec82cc38c3bb0cc1f.md	https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf | https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf
 https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf		summarized	notes/expanded/W2982157693.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2024/07/mobicom24-autodroid.pdf		summarized	notes/expanded/W4399121418.md	
 https://www.microsoft.com/en-us/sql-server	4	summarized	notes/web/sol/source-faec11ce13e70250.md	
@@ -16821,7 +17057,7 @@ https://www.proceedings.com/content/079/079017-2181open.pdf		summarized	notes/ex
 https://www.proceedings.com/content/079/079017-2193open.pdf		summarized	notes/expanded/W4415797154.md	https://arxiv.org/pdf/2402.13499v1
 https://www.proceedings.com/content/079/079017-2229open.pdf		summarized	notes/expanded/W4415797023.md	
 https://www.proceedings.com/content/079/079017-2294open.pdf		summarized	notes/expanded/W4415797129.md	
-https://www.proceedings.com/content/079/079017-2447open.pdf		summarized	notes/expanded/W4415796795.md	https://arxiv.org/pdf/2104.08786v2 | https://arxiv.org/pdf/2210.12517v1 | https://arxiv.org/pdf/2305.14857v1 | https://arxiv.org/pdf/2305.16938v2 | https://arxiv.org/pdf/2309.07423v1 | https://arxiv.org/pdf/2310.15916v1 | https://arxiv.org/pdf/2402.15637v2
+https://www.proceedings.com/content/079/079017-2447open.pdf		summarized	notes/expanded/W4415796795.md	https://arxiv.org/pdf/2104.08786v2 | https://arxiv.org/pdf/2210.12517v1 | https://arxiv.org/pdf/2305.14857v1 | https://arxiv.org/pdf/2305.16938v2 | https://arxiv.org/pdf/2309.07423v1 | https://arxiv.org/pdf/2310.15916v1 | https://arxiv.org/pdf/2402.15637v2 | https://jair.org/index.php/jair/article/download/10457/25068
 https://www.proceedings.com/content/079/079017-2527open.pdf		summarized	notes/expanded/W4415797002.md	
 https://www.proceedings.com/content/079/079017-2567open.pdf		summarized	notes/expanded/W4415797127.md	
 https://www.proceedings.com/content/079/079017-2738open.pdf		summarized	notes/expanded/W4415796693.md	
@@ -17033,6 +17269,7 @@ https://www.schneier.com/blog/archives/2007/05/teaching_comput_1.html		summarize
 https://www.schneier.com/blog/archives/2008/12/forging_ssl_cer.html		summarized	notes/web/sol/source-c18bb6c11ce69b53.md	
 https://www.schneier.com/crypto-gram/archives/2005/0615.html	5	summarized	notes/web/sol/source-6a8ef9d6ef342005.md	
 https://www.sci.am/index.php		summarized	notes/web/sol/source-2b66ed4c697bda3a.md	
+https://www.sciencedirect.com/science/article/pii/0010028572900023		pending		https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf
 https://www.sco.com/developers/gabi		summarized	notes/web/sol/source-a79b855dd7d0ad5a.md	
 https://www.scotlandscensus.gov.uk/census-results/download-data		summarized	notes/web/sol/source-aad6923253496ad4.md	
 https://www.scotlandscensus.gov.uk/documents/2011-census-key-results-from-releases-2a-to-2d		summarized	notes/web/sol/source-247f6d914e9cc46d.md	

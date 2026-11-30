@@ -2,7 +2,9 @@ source	target	relation
 http://altavista.digital.com/	http://web.archive.org/web/19961229213230/http://altavista.digital.com:80	Internet Archive lists a capture of the exact cited host on 1996-12-29. The bibliography specifies the year.
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 http://opennlp.sourceforge.net/	http://incubator.apache.org/opennlp	The original SourceForge address serves only a forwarding page whose HTML refresh and visible link both name the Apache incubator project.
+http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
 http://www.cs.ualberta.ca/~bergsma/ItBank	https://sites.google.com/site/shaneabergsma	The original Alberta It-Bank URL redirects to a directory path with HTTP 404. Its author publicly lists the project and an alternative address.
+http://www.dejanews.com/	http://web.archive.org/web/19971009004526/http://www.dejanews.com:80	The Wayback index lists this distinct same-year Deja News capture at the exact host printed in the bibliography. The original reference gives only the year.
 http://www.dejanews.com/	http://web.archive.org/web/19971210111448/http://dejanews.com:80	Internet Archive returns a separate root-domain capture on 1997-12-10 for the cited www address. The original www capture remains unresolved.
 http://www.ime.usp.br/~pablo	https://mate.dm.uba.ar/~pferrari/publications.html	Ferrari’s author publication listing records the later journal article and arXiv rendition. The 1997 source and its exact bytes remain unresolved.
 http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	https://www-nlpir.nist.gov/related_projects/muc/index.html	Same-authority NIST NLPIR MUC project page on the replacement host. The older URL redirects to the general ITL home page.
@@ -10,9 +12,11 @@ http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.ht
 http://www.lycos.com/	http://web.archive.org/web/19961025120541/http://www.lycos.com:80	Internet Archive lists a capture of the exact cited host and path on 1996-10-25. The bibliography specifies the year.
 http://www.nist.gov/speech/tests/ACE	http://web.archive.org/web/20050201100648/http://www.nist.gov:80/speech/tests/ace	Availability API lists a later capture with different path casing on 2005-02-01. The publication-era rendition remains unresolved.
 http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
+http://www.nytimes.com/	http://web.archive.org/web/19961220073509/http://www.nytimes.com:80	The Wayback index lists this distinct same-year The New York Times capture at the exact host printed in the bibliography. The original reference gives only the year.
 http://www.nytimes.com/	http://web.archive.org/web/19961230230427/http://www3.nytimes.com:80	Internet Archive returns the separate www3.nytimes.com capture on 1996-12-30 for the cited address. The exact cited capture remains unresolved.
 http://www.sover.net/~ozus/cinema.htm	http://web.archive.org/web/20060118055231/http://www.sover.net:80/~ozus/cinema.htm	Availability API lists a later capture on 2006-01-18. The publication-era rendition remains unresolved.
 http://www.yahoo.com/headlines	http://web.archive.org/web/19961128074525/http://www8.yahoo.com:80/headlines	Internet Archive returns the separate www8.yahoo.com capture on 1996-11-28 for the cited address. The exact cited capture remains unresolved.
+http://www.yahoo.com/headlines	http://web.archive.org/web/19961220160441/http://www.yahoo.com:80/headlines	The Wayback index lists this 1996 capture at the exact printed host and path. The replay body is Yahoo! News and Events. The specific Reuters feed remains unresolved.
 https://aclanthology.org/2024.acl-long.702.pdf	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
 https://aclanthology.org/2024.acl-long.702.pdf#page=1	https://github.com/oneal2000/DRAGIN/tree/main	DRAGIN ACL 2024 proceedings footnote 1 prints the authors’ public project branch
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
@@ -25,6 +29,9 @@ https://aclanthology.org/E09-1018.pdf#page=8	http://opennlp.sourceforge.net/	Gan
 https://aclanthology.org/J01-4004.pdf#page=1	http://www.comp.nus.edu.sg/~nght	Author web address printed on the first page.
 https://aclanthology.org/J01-4004.pdf#page=10	http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	Footnote 1 gives the NIST MUC corpus information URL.
 https://aclanthology.org/J01-4004.pdf#page=23	http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.html	Chinchor 1998 citation gives the original NIST MUC-7 proceedings contents URL across three lines.
+https://aclanthology.org/J08-3002.pdf#page=30	https://ci.nii.ac.jp/ncid/BA00882038	CiNii catalogue of the separate 1972 Academic Press book, ISBN 0127597506 and LCCN 77190108. The catalogue names its previous journal publication.
+https://aclanthology.org/J08-3002.pdf#page=30	https://lccn.loc.gov/77190108	Library of Congress book identifier 77190108. The public catalogue request redirects to a JavaScript shell. The separate MODS record identifies this book.
+https://aclanthology.org/J08-3002.pdf#page=30	https://obnb.uk/p7679672-understanding-natural-language	This national bibliography identifies the separate 1972 Academic Press book, ISBN 0127597506. The direct crawler response was HTTP 403.
 https://aclanthology.org/J98-3005.pdf#page=29	http://altavista.digital.com/	The visually verified bibliography prints the AltaVista website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/J98-3005.pdf#page=29	http://www.clari.net/	The visually verified bibliography prints the ClariNet website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/J98-3005.pdf#page=29	http://www.cnn.com/	The visually verified bibliography prints the CNN Interactive website in 1996. The exact historical capture remains unresolved.
@@ -35,6 +42,7 @@ https://aclanthology.org/J98-3005.pdf#page=31	http://www.nytimes.com/	The visual
 https://aclanthology.org/J98-3005.pdf#page=31	http://www.yahoo.com/headlines	The visually verified bibliography prints the Reuters News on Yahoo Headlines website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/L14-1070.pdf#page=2	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	Footnote 1 gives the public corpus repository URL across two lines.
 https://aclanthology.org/L14-1070.pdf#page=6	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	The conclusion repeats the public corpus repository URL.
+https://aclanthology.org/M92-1023.pdf	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
 https://aclanthology.org/N04-4009.pdf#page=4	http://www.nist.gov/speech/tests/ACE	Acknowledgments identify the ACE program with the printed address www.nist.gov/speech/tests/ACE/ and no scheme.
 https://aclanthology.org/P05-1015.pdf#page=2	http://www.sover.net/~ozus/cinema.htm	Footnote 1 cites Dennis Schwartz’s public review page as the example source.
 https://aclanthology.org/P05-1015.pdf#page=3	http://www.cs.cornell.edu/People/pabo/movie-review-data	Footnote 3 cites the Cornell movie review repository’s scale dataset v1.0.
@@ -45,6 +53,7 @@ https://aclanthology.org/P08-1002.pdf#page=5	http://www.cs.ualberta.ca/~bergsma/
 https://aclanthology.org/P08-1002.pdf#page=9	http://www.cs.cmu.edu/~mccallum/bow	McCallum 1996 bibliography entry prints the original Bow toolkit page.
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
+https://aclanthology.org/X93-1001.pdf	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
 https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://is.mpg.de/ei/publications/1509	linked from note
@@ -62,6 +71,7 @@ https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	len
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
 https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
 https://arxiv.org/html/2408.08927v2#bib.bib27	https://www.linuxjournal.com/article/6001	VerilogCoder v2 bibliography identifies the 2002 Linux Journal Icarus Verilog article in issue 99
+https://arxiv.org/pdf/0809.4086v1	https://www.learningtheory.org/colt2009/papers/011.pdf	linked from note
 https://arxiv.org/pdf/1301.6676v1	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://arxiv.org/pdf/1503.02364v1	https://www.aclweb.org/anthology/D16-1128.pdf	linked from note
 https://arxiv.org/pdf/1506.01497v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
@@ -198,16 +208,23 @@ https://arxiv.org/pdf/2606.22728v1	https://www.projectpro.io/article/agentic-rag
 https://arxiv.org/pdf/2607.24663v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2608.19235v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2608.22228v2	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/physics/9701026	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	https://ci.nii.ac.jp/ncid/BA5918796X	linked from note
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf#page=23	https://ci.nii.ac.jp/ncid/BA5918796X	Wilks prints Understanding Natural Language, Edinburgh, 1972. CiNii identifies the Edinburgh University Press book catalogue record for ISBN 0852242271. The catalogue scope is separate from the journal article.
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
 https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
 https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://api.crossref.org/works/10.1145/3295748	linked from note
 https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://openaccess.thecvf.com/content_cvpr_2015/papers/Vadivel_Eye_Tracking_Assisted_2015_CVPR_paper.pdf	linked from note
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
+https://ci.nii.ac.jp/ncid/BA00882038	https://archive.org/details/understandingnat0000wino	linked from note
+https://ci.nii.ac.jp/ncid/BA00882038	https://lccn.loc.gov/77190108/mods	The printed CiNii LCCN leads to the Library of Congress catalogue record in its published MODS format.
+https://ci.nii.ac.jp/ncid/BA00882038	https://lccn.loc.gov/77190108/mods	linked from note
+https://ci.nii.ac.jp/ncid/BA5918796X	https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	linked from note
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
 https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -316,8 +333,11 @@ https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/tran
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ijcai.org/proceedings/1995/0136.pdf#page=1	http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	The archived IJCAI table of contents preserves the historical title variant Using Decision Trees for Conference Resolution at printed page 1050. The 1995 proceedings PDF gives the correct title and ends at printed page 1055.
 https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://jair.org/index.php/jair/article/download/10457/25068	https://jair.org/index.php/jair/article/view/10457	linked from note
+https://jair.org/index.php/jair/article/download/10457/25068	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=22	https://iucat.iu.edu/catalog/814284/librarian_view	reference 1 identifies the original 1972 Princeton edition in the Indiana University catalogue
@@ -338,6 +358,7 @@ https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Egubi
 https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Egubi/MAP/samples.html	The author’s listing explicitly links this sample pictures page through the original USP address. The literal HTTP request returned 403 after redirects.
 https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Epablo/abstracts/fgn.html	The author’s listing explicitly links this author abstract through the original USP address. The literal HTTP request returned 403 after redirects.
 https://mate.dm.uba.ar/~pferrari/publications.html	https://www.ime.usp.br/~pablo/abstracts/fgn.html	A separately successful HTTPS request retrieved the author-hosted abstract for this title. Its footer is dated September 1998, and the 1997 full text remains unresolved.
+https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf	https://api.crossref.org/works/10.1145/321075.321086	linked from note
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -356,6 +377,8 @@ https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_
 https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
 https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	https://papers.nips.cc/paper_files/paper/1989/hash/d1c38a09acc34845c6be3a127a5aacaf-Abstract.html	linked from note
+https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f522747e-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -380,7 +403,12 @@ https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/
 https://research.nvidia.com/publication/2023-09_verilogeval-evaluating-large-language-models-verilog-code-generation	https://github.com/NVlabs/verilog-eval	NVIDIA publication metadata directly links the public VerilogEval repository
 https://sites.google.com/site/shaneabergsma	http://old-site.clsp.jhu.edu/~sbergsma/ItBank/index.html	The author’s Code/Data section explicitly labels this destination It-Bank and links it as data for the identical 2008 paper.
 https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://stat.cmu.edu/tr/tr809/tr809.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://stat.cmu.edu/~kass/papers/approxBayesian.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	linked from note
+https://statistics.berkeley.edu/sites/default/files/tech-reports/638.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf	https://www.cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/pylyshyn73-mindseye-PsyBul.pdf	linked from note
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf	https://www.sciencedirect.com/science/article/pii/0010028572900023	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
@@ -442,6 +470,7 @@ https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	http://www.ime.usp.br/~pablo	Physical page 98 reference [17] gives the author’s university site as the location of the 1997 work by Ferrari, Gubitoso and Neves. The exact 1997 document remains to be located.
+https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	https://www.ime.usp.br/~pablo/abstracts/fgn.html	Veksler reference 17 identifies the title and authors. The same-author USP abstract provides a verified shorter route to the related 1998 source. The exact 1997 manuscript remains unresolved.
 https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	https://www.doi.org/the-identifier/resources/handbook	linked from note
 https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	linked from note

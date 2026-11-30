@@ -403,6 +403,13 @@ def unavailable_html_reason(title, text):
     title = title.casefold()
     body = text.casefold()
     if (
+        title == "library of congress catalog"
+        and len(body) < 2048
+        and '<div id="root"></div>' in body
+        and "<noscript>you need to enable javascript to run this app.</noscript>" in body
+    ):
+        return "Publisher catalogue returned only a JavaScript application shell"
+    if (
         re.fullmatch(r"just a moment[.…]*|access denied|attention required!?|verify you are human", title)
         or (re.fullmatch(r"making sure you['’]re not a bot!?", title) and "anubis" in body)
         or (
