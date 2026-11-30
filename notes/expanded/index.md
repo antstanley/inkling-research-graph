@@ -3523,6 +3523,7 @@
 - [Greedy Hierarchical Variational Autoencoders for Large-Scale Video Prediction](source-65a4643719bc74e8e48813f15e67f74cbeff7fde1b9471120371fdc96e2673fd.md) - Complete extracted-text review.
 - [Playing Text-Based Games with Common Sense](source-65a60691d6ef30f905708ccf1dc4156cde82bc096f89a6b556a61f8c0cd6293c.md) - Complete extracted-text review.
 - [Aligning Large Language Models with Human: A Survey](source-65afef2fdde77dffc4e24f39b56ab117ba8388e4f0a8142c10d0ce753a62849d.md) - Complete extracted-text review.
+- [Neural Approaches to Conversational Information Retrieval](source-65d8f33822f78f835234304cd1bf4de8a02293841706dc7884b8b08a0668d6f5.md) - Complete extracted-text review.
 - [Curriculum Learning and Minibatch Bucketing in Neural Machine Translation](source-65e988e945c7a0f1be7e6ba2de5a8c181fe9e6277ea1ddde01c821a0c43b0828.md) - Complete extracted-text review.
 - [GMP*: Well-Tuned Global Magnitude Pruning Can Outperform Most BERT-Pruning Methods](source-6632f0fd568b2511da5954648c58ab5762670f9b230548b2fbd7330b227835c3.md) - Complete extracted-text review.
 - [WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](source-666b064bda82aa82aecf374abff4f9bda7954b775166a1bb70a6370fe41ca9b9.md) - Complete extracted-text review.
