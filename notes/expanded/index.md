@@ -3081,6 +3081,7 @@
 - [Poisoning and Backdooring Contrastive Learning](source-2d59fdc0a00353c01425c0f6ea6ed7c70a22adbc8bef5881e710d02c263d69c2.md) - Selected abstract passages.
 - [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs](source-2daf0b7d863f55c0a9dd13b6886e98afa1ca04b158747d3b8b30609a43e3d062.md) - Complete extracted-text review.
 - [HomoDistil: Homotopic Task-Agnostic Distillation of Pre-trained Transformers](source-2f0db697167c1182501313f0eb5b15b1e6fc105f1a2dca6e1db34d9bd10ff71e.md) - Complete extracted-text review.
+- [Discrete Diffusion in Large Language and Multimodal Models: A Survey](source-2f36f3829053d5f35efc7e5c0980763913dd0a2e05a66899dfed1fe589c0ff7f.md) - Complete extracted-text review.
 - [Data Selection for Language Models via Importance Resampling](source-2f8b83cce4d27373c6db719cf6e31b1266e5faac525bd9b554b8962cee09df56.md) - Complete extracted-text review.
 - [Shikra: Unleashing Multimodal LLM's Referential Dialogue Magic](source-2f93ab766199fd0d18bc970e45ea6037777c1f92a34055f28cce39d8e8eae35a.md) - Complete extracted-text review.
 - [Well-Read Students Learn Better: On the Importance of Pre-training Compact Models](source-2feb78200039e159fb378efb623971cda72529bae15c5e601c97849c4ffd8563.md) - Complete extracted-text review.
@@ -3758,6 +3759,7 @@
 - [What Matters In The Structured Pruning of Generative Language Models?](source-b13039b06ece4514f70ff764cf6124fc6bea76dd30e6ee1d9f8b4923b8e66240.md) - Complete extracted-text review.
 - [EdgeQAT: Entropy and Distribution Guided Quantization-Aware Training for the Acceleration of Lightweight LLMs on the Edge](source-b150e987606e5620eaaa65d41552cdaa91d3ac42ea56e70925eab16a1bffdb1b.md) - Complete extracted-text review.
 - [ParsiNLU: A Suite of Language Understanding Challenges for Persian](source-b18ba5591cf5e361fc7ea18869240d16d0da54eb63da4e8991c3ac9cfe26cc0a.md) - Complete extracted-text review.
+- [Information Theory, Inference, and Learning Algorithms](source-b195a4da0f86f899034786c86bbb8dc786a3d35b05ba418846eb0d986475a76a.md) - Complete extracted-text review.
 - [A New Learning Algorithm for Blind Signal Separation](source-b1ad8c3105a1a99a5c7df4dc262e7e129cfe78995a523dc62040f24a1c0e4ed9.md) - Complete extracted-text review.
 - [Interpreting Context Look-ups in Transformers: Investigating Attention-MLP Interactions](source-b1b9dcccc64db4cf361684bc761f0091c58fced7d6e9edd4edd9af1145725bdd.md) - Complete extracted-text review.
 - [Talking About Large Language Models](source-b1cc34f2d51cf036bd4283ba8dd9ecfc9bf6186cced95266382175ba2bb8488d.md) - Complete extracted-text review.
@@ -3822,6 +3824,7 @@
 - [ScribeAgent: Towards Specialized Web Agents Using Production-Scale Workflow Data](source-ba77b5d34861c25c373dbc087c8f05d7fb7d81bc0fef2edfef547b5b88c596cb.md) - Complete extracted-text review.
 - [Information Flow Routes: Automatically Interpreting Language Models at Scale](source-ba949f7a0e398ba27d5386834e0a82fb31f745bd8a55c160ee70ae26f81720d7.md) - Complete extracted-text review.
 - [FastBERT: a Self-distilling BERT with Adaptive Inference Time](source-ba965e2532f66c680bb4ea385b4c842cf9803aa298ecbc85656ae8cc58800636.md) - Complete extracted-text review.
+- [Discrete Diffusion in Large Language and Multimodal Models: A Survey](source-baa7ca5e955250c50f4c2250de86b5af74fe0e08ad9db949b23cd3b47c7b2260.md) - Complete extracted-text review.
 - [The What, Why, and How of Context Length Extension Techniques in Large Language Models -- A Detailed Survey](source-baba71661b001a217b422b309744ab8398b550cc294f39ef73731db8f17852a1.md) - Complete extracted-text review.
 - [Learning What Makes a Difference from Counterfactual Examples and Gradient Supervision](source-bad89874849b66b9405ad4686def125f56f7511ac63f946b5fbb0df2497bec80.md) - Complete extracted-text review.
 - [Maxout Networks](source-baffe8f056e1f61708fb82be0545c5a06f5612ad4a00d4aa9dbbb5484f73a7ed.md) - Complete extracted-text review.
