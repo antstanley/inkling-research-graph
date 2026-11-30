@@ -3117,6 +3117,7 @@
 - [Generative Job Recommendations with Large Language Model](source-332b9a224e2a9d3f76b5c9ccf2294c48960487247cbb7eb409cc32b3bb784b99.md) - Complete extracted-text review.
 - [Towards Automatic Neural Architecture Search within General Super-Networks](source-3346e2191dc0840e7e51fe82460468a2f4a55d1b502a647d9814aa2b1db4be1d.md) - Complete extracted-text review.
 - [TRISHUL: Towards Region Identification and Screen Hierarchy Understanding for Large VLM based GUI Agents](source-336860c73076ef54573a5dbbd596a20a12012fe6dd7a1221faa0578f0f8e6b0f.md) - Complete extracted-text review.
+- [CodePlan: Repository-level Coding using LLMs and Planning](source-336ca2c55069250163390f2b896d50305d34e773138115151e2254794ff84563.md) - Complete extracted-text review.
 - [Turn Every Application into an Agent: Towards Efficient Human-Agent-Computer Interaction with API-First LLM-Based Agents](source-337a54ff48b0a5bd2a4f0bea9d9de7ea1934e757ecf58d8d3f5bc22f102e4410.md) - Complete extracted-text review.
 - [Neurosymbolic AI: The 3rd Wave](source-339505009b80f2b29818be0fd518a49b384f3d120bfd9966899a5224702d9f08.md) - Complete extracted-text review.
 - [Ludwig: a type-based declarative deep learning toolbox](source-33a6256772000d396417f0d69f5ea4b8200d97b0348d79e6ad3867196a25415b.md) - Complete extracted-text review.
