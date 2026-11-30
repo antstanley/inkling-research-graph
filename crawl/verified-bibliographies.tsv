@@ -9,6 +9,7 @@ W1514535095	source-dbc7510c49429556dc5d020e07bb999230544803a7dc21ea6f7f93141acef
 W1514535095	source-dbc7510c49429556dc5d020e07bb999230544803a7dc21ea6f7f93141acefa38	https://arxiv.org/pdf/1502.03044v3#page=9	arXiv 1411.4389v2 printed explicitly in the bibliography
 W1516111018	https://proceedings.neurips.cc/paper_files/paper/1995/file/285f89b802bcb2651801455c86d78f2a-Paper.pdf	https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf#page=51	The bibliography lists the same NIPS volume 8 contribution with its 1996 print year.
 W1544827683	source-57b9da05d7948f234594a122de4f99e1232a360432e4a8b0bf15c930b35d96cb	https://proceedings.neurips.cc/paper_files/paper/2015/file/afdec7005cc9f14302cd0474fd0f3c96-Paper.pdf	Separate verified NeurIPS proceedings version. The indexed arXiv family retains its identifier.
+W1550698229	https://doi.org/10.1007/978-1-4899-7687-1_410	https://link.springer.com/rwe/10.1007/978-1-4899-7687-1_100235	Springer’s public encyclopedia preview directly links the distinct 2017 entry, registered on printed pages 673–677. Full text is pending.
 W1560153690	source-925df3b1804c1e443335b56fc89400be3a2d4ee08165ab0c0471da64d659f792	https://www.imo.universite-paris-saclay.fr/~biblio/pub/1998/abs/ppo1998_81.html	The university separately catalogues the 15 December 1998 prepublication No. 81 and its 38-page PostScript. No full reading recorded.
 W1581407678	source-42c96c568ffd497f73decaf44fde4b1dd9165c7c9b9c2cd67f61a4c3c377b49e	https://arxiv.org/pdf/1410.4615v3#page=9	arXiv v1 identified by the earlier printed title
 W1581407678	source-af513be5780661fd2b3f55e560f7f04fed46fe5ea711a50ff7623caab71b0e1f	https://arxiv.org/pdf/1410.4615v3#page=9	arXiv v1 identified by the three-author byline
@@ -62,15 +63,31 @@ W2113362740	W1497503445	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf#page=8	cit
 W2119144962	source-5bceb94184badd1306f64ebe531239e54581d825b09d307544436c5af5dfd62a	https://arxiv.org/pdf/1510.00149v5#page=12	arXiv v1 was the only revision available when the citing edition appeared
 W2122111042	https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	Exact author-hosted IEEE scan with neighboring papers excluded from review
 W2129069237	source-c4062cb72922890b423a913ea6385454deb2af2f6b20f316dcefcfc17ab9c69d	https://arxiv.org/abs/1503.03585v8	Official arXiv revision v8 is a family reading rendition. Exact cited revision remains unresolved.
+W2130848543	https://aclanthology.org/D08-1067.pdf	https://aclanthology.org/P10-1142.pdf#page=14	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/D08-1068.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/D09-1103.pdf	https://aclanthology.org/P10-1142.pdf#page=13	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/D09-1128.pdf	https://aclanthology.org/P10-1142.pdf#page=12	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/E06-2015.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
 W2130848543	https://aclanthology.org/E09-1051.pdf	https://aclanthology.org/P10-1142.pdf#page=12	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/H05-1083.pdf	https://aclanthology.org/P10-1142.pdf#page=13	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/J00-4005.pdf	https://aclanthology.org/P10-1142.pdf#page=15	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/J05-3004.pdf	https://aclanthology.org/P10-1142.pdf#page=13	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/J96-1002.pdf	https://aclanthology.org/P10-1142.pdf#page=10	The original citing bibliography matches the ACL title, authors, year and printed page range. The publisher PDF includes physical page 34, a blank scan page with faint image marks.
 W2130848543	https://aclanthology.org/N01-1008.pdf	https://aclanthology.org/P10-1142.pdf#page=11	The citing bibliography identifies this 2001 proceedings paper. The eight-page publisher PDF renders legibly; native glyph extraction is damaged.
+W2130848543	https://aclanthology.org/N04-1038.pdf	https://aclanthology.org/P10-1142.pdf#page=10	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/N07-1010.pdf	https://aclanthology.org/P10-1142.pdf#page=13	The original citing bibliography matches the ACL title, authors, year and printed page range.
 W2130848543	https://aclanthology.org/N07-1011.pdf	https://aclanthology.org/P10-1142.pdf#page=11	The original citing bibliography matches the ACL title, authors, year and printed page range.
+W2130848543	https://aclanthology.org/N07-1030.pdf	https://aclanthology.org/P10-1142.pdf#page=11	Printed title, authors, year and pages identify the original ACL edition.
 W2130848543	https://aclanthology.org/N09-1065.pdf	https://aclanthology.org/P10-1142.pdf#page=14	The citing bibliography identifies the original edition in the ACL Anthology.
+W2130848543	https://aclanthology.org/P04-1018.pdf	https://aclanthology.org/P10-1142.pdf#page=13	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P06-1005.pdf	https://aclanthology.org/P10-1142.pdf#page=10	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P06-1006.pdf	https://aclanthology.org/P10-1142.pdf#page=16	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P08-2012.pdf	https://aclanthology.org/P10-1142.pdf#page=11	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P09-1073.pdf	https://aclanthology.org/P10-1142.pdf#page=12	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P09-1074.pdf	https://aclanthology.org/P10-1142.pdf#page=15	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P95-1017.pdf	https://aclanthology.org/P10-1142.pdf#page=10	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/P99-1048.pdf	https://aclanthology.org/P10-1142.pdf#page=10	Printed title, authors, year and pages identify the original ACL edition.
+W2130848543	https://aclanthology.org/W06-1633.pdf	https://aclanthology.org/P10-1142.pdf#page=14	Printed title, authors, year and pages identify the original ACL edition.
 W2130942839	https://arxiv.org/abs/1409.1257	https://arxiv.org/pdf/1409.3215v3#page=9	arXiv family verified by printed ID and title, exact revision unresolved
 W2130942839	source-3e09f129a01794974e906634b917ad2f15713e97584145199883a2d779a2ecac	https://arxiv.org/pdf/1409.3215v1#page=9	arXiv v1 was the only revision available when the earliest citing edition appeared
 W2138983898	source-8bb5266d5d570d645ce7d604e157f7102700f15a8e7400f28a2e01970082aa42	https://publications.aston.ac.uk/id/eprint/1308/1/misc2001-001.pdf	The Aston rendition has the same three authors, title and eight physical pages. It lacks the Springer pagination on its first page and has damaged native glyph extraction.

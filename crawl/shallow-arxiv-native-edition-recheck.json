@@ -1,0 +1,32 @@
+[
+  {
+    "request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2303.04226?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "requested_doi": "https://doi.org/10.48550/arXiv.2303.04226",
+    "resolution": "The native response returned a separate publisher DOI. The independently verified arXiv family remains queued.",
+    "response_date": "Mon, 30 Nov 2026 16:50:54 GMT",
+    "response_sha256": "473e22e57bbe2dc5ca73dcf4a3a05fde10aef2bcd6d712e73aeaa110e8c655d3",
+    "returned_publisher_doi": "https://doi.org/10.1145/3704262",
+    "returned_work": "https://openalex.org/W4405114800",
+    "title": "A Survey of AI-Generated Content (AIGC)"
+  },
+  {
+    "request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2004.14503?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "requested_doi": "https://doi.org/10.48550/arXiv.2004.14503",
+    "resolution": "The native response returned a separate publisher DOI. The independently verified arXiv family remains queued.",
+    "response_date": "Mon, 30 Nov 2026 16:50:54 GMT",
+    "response_sha256": "c241e0dfd82a12229b4f7d01522799ed457d96caf686387d17744ca79c75449f",
+    "returned_publisher_doi": "https://doi.org/10.18653/v1/2021.eacl-main.92",
+    "returned_work": "https://openalex.org/W3156836409",
+    "title": "Zero-shot Neural Passage Retrieval via Domain-targeted Synthetic Question Generation"
+  },
+  {
+    "request": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2305.14251?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "requested_doi": "https://doi.org/10.48550/arXiv.2305.14251",
+    "resolution": "The native response returned a separate publisher DOI. The independently verified arXiv family remains queued.",
+    "response_date": "Mon, 30 Nov 2026 16:50:54 GMT",
+    "response_sha256": "8263e7c4ef07b2ba48b25f7340cfca2ef5eaff9a33b00ccb9a334204c775aca7",
+    "returned_publisher_doi": "https://doi.org/10.18653/v1/2023.emnlp-main.741",
+    "returned_work": "https://openalex.org/W4389519598",
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation"
+  }
+]

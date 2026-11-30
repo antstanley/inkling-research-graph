@@ -1,0 +1,20 @@
+{
+  "parent": "W1550698229",
+  "citing_depth": 4,
+  "locator": "https://link.springer.com/rwe/10.1007/978-1-4899-7687-1_100235",
+  "citing_body_sha256": "6d38ce4f567d43e50494476afc6dd6b69b5d66309e03d0a1b97b963a3b1d19e9",
+  "target": "https://doi.org/10.1007/978-1-4899-7687-1_410",
+  "work": "W1528535112",
+  "verified_depth": 5,
+  "scope": "Springer\u2019s public encyclopedia preview directly links the distinct 2017 entry, registered on printed pages 673\u2013677. Full text is pending.",
+  "registry": "https://api.crossref.org/works/10.1007/978-1-4899-7687-1_410",
+  "registry_sha256": "d5e62c75e0b2e3267c1932538dc862bd975b69545842e9ed10a2589a7a80c783",
+  "openalex": "https://api.openalex.org/works/https://doi.org/10.1007/978-1-4899-7687-1_410?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+  "openalex_sha256": "2a482acd4d02e9da2c9768b3f964ec5761808cb0314a46f5b8b0b346ddf79d60",
+  "full_text_attempt": {
+    "url": "https://link.springer.com/content/pdf/10.1007/978-1-4899-7687-1_410.pdf",
+    "http_status": 200,
+    "content_type": "text/html",
+    "body_sha256": "e2a708594dcd18141bab52563edae21522bb3b7b66618072d9e16049ba24a8e0"
+  }
+}
