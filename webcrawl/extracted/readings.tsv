@@ -235,7 +235,7 @@ http://cavehillopac.cavehill.uwi.edu/F/L7VQFP2DBNDNEJ3G8EQUG359QDJS6B6RKJXV6AL7I
 http://cavehillopac.cavehill.uwi.edu/F/L7VQFP2DBNDNEJ3G8EQUG359QDJS6B6RKJXV6AL7I8RTRRAHE3-08670?func=find-b&local_base=CAV01PUB&request=9783110260359&find_code=ISBN	insufficient source	Insufficient publisher prose	1795957534
 http://ccaa.elpais.com/ccaa/2013/11/05/valencia/1383648718_498928.html	reviewed	notes/web/sol/source-22bbff665c870e15.md	1795957546
 http://cd.textfiles.com/megademo2/INFO/OS2_HPFS.TXT	reviewed	notes/web/sol/source-5c26dc105ed16d2f.md	1795957560
-http://cdsweb.cern.ch/record/1177416/files/CHEP2009-28-24.pdf?version=2	reviewed	notes/web/sol/source-1b2a6ef1c925f3a2.md	1795957559
+http://cdsweb.cern.ch/record/1177416/files/CHEP2009-28-24.pdf?version=2	insufficient source	Publisher access interstitial	1795998727
 http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.hdl_11089_14418	reviewed	notes/web/sol/source-d2629978509512bf.md	1795957559
 http://cernigsnewshog.blogspot.com/	reviewed	notes/web/sol/source-b6c98f34cd249130.md	1795957588
 http://cget.readthedocs.io/en/latest	reviewed	notes/web/sol/source-cb72a03c79f056db.md	1795957558
@@ -1998,11 +1998,11 @@ http://tribune.com.pk/story/43827/the-pakhtun-in-karachi	reviewed	notes/web/sol/
 http://tribune.com.pk/story/841584/the-colonisation-of-language	reviewed	notes/web/sol/source-113445938b715162.md	1795964784
 http://tribune.com.pk/story/880483/urdu-isation-of-punjab	reviewed	notes/web/sol/source-03d970a62f7a69d9.md	1795964782
 http://troels.arvin.dk/db/rdbms	reviewed	notes/web/sol/source-c5758651ea6cdeff.md	1795964798
-http://trove.nla.gov.au/result?q=0897910818	reviewed	notes/web/sol/source-f1d9459f4ed2cce9.md	1795964797
-http://trove.nla.gov.au/result?q=9780136116745	reviewed	notes/web/sol/source-a01821bd9ce79a67.md	1795964797
-http://trove.nla.gov.au/result?q=9783110260359	reviewed	notes/web/sol/source-a188dc81cd0295b4.md	1795964798
-http://trove.nla.gov.au/work/14133823	reviewed	notes/web/sol/source-326655f997d3a6de.md	1795964812
-http://trove.nla.gov.au/work/34741014	reviewed	notes/web/sol/source-d0014e9c79d8024c.md	1795964798
+http://trove.nla.gov.au/result?q=0897910818	insufficient source	Publisher access interstitial	1795998727
+http://trove.nla.gov.au/result?q=9780136116745	insufficient source	Publisher access interstitial	1795998727
+http://trove.nla.gov.au/result?q=9783110260359	insufficient source	Publisher access interstitial	1795998727
+http://trove.nla.gov.au/work/14133823	insufficient source	Publisher access interstitial	1795998727
+http://trove.nla.gov.au/work/34741014	insufficient source	Publisher access interstitial	1795998727
 http://trustee.ietf.org/license-info	reviewed	notes/web/sol/source-61983f93ff0672f5.md	1795964797
 http://trychroma.com/	reviewed	notes/web/sol/source-095d2c9fb3f127bf.md	1795967022
 http://turkishbasics.com/grammar/consonant-mutation.php	insufficient source	Insufficient publisher prose	1795964787
@@ -2096,7 +2096,7 @@ http://web.archive.org/web/20250501212904/https://devblogs.microsoft.com/oldnewt
 http://web.archive.org/web/20250501214359/https://openwrt.org/docs/guide-developer/mac.address	reviewed	notes/web/sol/source-412039c2922336fe.md	1795965410
 http://web.archive.org/web/20250531131545/https://docs.python.org/3/whatsnew/2.5.html	reviewed	notes/web/sol/source-e1aaaceed0c1c062.md	1795965439
 http://web.archive.org/web/20260407003007/https://datatracker.ietf.org/doc/html/draft-ietf-uuidrev-rfc4122bis	reviewed	notes/web/sol/source-b3a0765a1b5c964c.md	1795965439
-http://web.archive.org/web/20260918140108/https://git.kernel.org/%3Fp%3Dfs/ext2/e2fsprogs.git;a%3Dblob;f%3Dlib/uuid/gen_uuid.c;hb%3D1bbfec624c4bbe767060a13762aa9a656536a4fd	reviewed	notes/web/sol/source-d1fc764a7f75154a.md	1795965438
+http://web.archive.org/web/20260918140108/https://git.kernel.org/%3Fp%3Dfs/ext2/e2fsprogs.git;a%3Dblob;f%3Dlib/uuid/gen_uuid.c;hb%3D1bbfec624c4bbe767060a13762aa9a656536a4fd	insufficient source	Publisher access interstitial	1795998727
 http://web.dzs.hr/Hrv/censuses/Census2001/Popis/H01_02_03/H01_02_03.html	reviewed	notes/web/sol/source-85274712e9e78804.md	1795965440
 http://web.dzs.hr/Hrv/censuses/census2011/results/htm/H01_01_09/H01_01_09.html	reviewed	notes/web/sol/source-5769a7616ad4679d.md	1795965454
 http://web.eecs.umich.edu/~pmchen/papers/king06.pdf	reviewed	notes/web/sol/source-82a84f2542a61a34.md	1795965455
@@ -2790,6 +2790,22 @@ http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2006/09	revi
 http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2006/10	reviewed	notes/web/sol/source-cfed20ad23c9d611.md	1795996493
 http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2006/11	reviewed	notes/web/sol/source-9844160faf680ae0.md	1795996645
 http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2006/12	reviewed	notes/web/sol/source-0ace70e814253e8f.md	1795996675
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/01	reviewed	notes/web/sol/source-78ea62327680966b.md	1795997504
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/02	reviewed	notes/web/sol/source-e0542d47c8101746.md	1795997542
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/03	reviewed	notes/web/sol/source-dc362c392b84aa9e.md	1795997656
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/04	reviewed	notes/web/sol/source-0724192acfedb4db.md	1795997689
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/05	reviewed	notes/web/sol/source-e29948c1eb268d0e.md	1795997742
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/06	reviewed	notes/web/sol/source-a80207f77bac6982.md	1795997839
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/07	reviewed	notes/web/sol/source-4e68b6b03c3d9786.md	1795997959
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/08	reviewed	notes/web/sol/source-0d63aa3ebe5c9bce.md	1795998013
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/09	reviewed	notes/web/sol/source-a98815aafbe8ac84.md	1795998061
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/10	reviewed	notes/web/sol/source-34ad96c7c8ac8058.md	1795998378
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/11	reviewed	notes/web/sol/source-ce0d7a6f8e6d8821.md	1795998454
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2007/12	reviewed	notes/web/sol/source-1341253bb27c5142.md	1795998469
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2008/01	reviewed	notes/web/sol/source-7255cafba98f52d4.md	1795998444
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2008/02	reviewed	notes/web/sol/source-a8203c3ee1b374eb.md	1795998586
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2008/03	reviewed	notes/web/sol/source-3966b15739fedadd.md	1795998656
+http://www.antipope.org/charlie/blog-static/author/charlie-stross-1/2008/04	reviewed	notes/web/sol/source-b80f4c692282f2d0.md	1795998772
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-de.html	reviewed	notes/web/sol/source-bda6bd637fe89173.md	1795947254
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-jp.html	reviewed	notes/web/sol/source-cb52571bdacf9f62.md	1795947254
 http://www.antipope.org/charlie/blog-static/buy-my-books/buy-my-books-uk.html	reviewed	notes/web/sol/source-e99fa29c42d8e548.md	1795947254
@@ -2904,9 +2920,9 @@ http://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=592553980606	revie
 http://www.boddie.org.uk/python/COM.html	reviewed	notes/web/sol/source-d9671763a109734e.md	1795968419
 http://www.bohemistyka.pl/artykuly/2006/ART_Balowska_01.pdf	reviewed	notes/web/sol/source-698ff5afbd52cdf3.md	1795968436
 http://www.bolor-toli.com/	insufficient source	Insufficient publisher prose	1795968454
-http://www.bookmooch.com/m/search?w=0897910818	reviewed	notes/web/sol/source-e0c04dd226fc851c.md	1795968481
-http://www.bookmooch.com/m/search?w=9780136116745	reviewed	notes/web/sol/source-1666d70d9ef14860.md	1795968481
-http://www.bookmooch.com/m/search?w=9783110260359	reviewed	notes/web/sol/source-f39af731d91e1d08.md	1795968480
+http://www.bookmooch.com/m/search?w=0897910818	insufficient source	Publisher access interstitial	1795998727
+http://www.bookmooch.com/m/search?w=9780136116745	insufficient source	Publisher access interstitial	1795998727
+http://www.bookmooch.com/m/search?w=9783110260359	insufficient source	Publisher access interstitial	1795998727
 http://www.boost.org/LICENSE_1_0.txt	reviewed	notes/web/sol/source-470d41aa5ed001bb.md	1795968478
 http://www.boost.org/doc/libs/1_60_0/doc/html/property_tree.html	reviewed	notes/web/sol/source-47de03227ada8b13.md	1795968481
 http://www.boost.org/doc/libs/1_64_0/libs/test/doc/html/index.html	reviewed	notes/web/sol/source-edcbc78aa3ba929f.md	1795968476
@@ -3152,7 +3168,7 @@ http://www.europa.idolinguo.com/Germania/Idokonfero2003/ido.htm	reviewed	notes/w
 http://www.europa.idolinguo.com/Polonia/krakow2002.htm	reviewed	notes/web/sol/source-f1d27a00baea1df9.md	1795969226
 http://www.europa.idolinguo.com/Ukrainia/Idorenkontro2004	reviewed	notes/web/sol/source-cf2e7e9ac21d73d4.md	1795969227
 http://www.europapress.es/cultura/noticia-catalunya-arabe-urdu-aparecen-lenguas-habituales-catalunya-creando-peligro-guetos-20090629150020.html	reviewed	notes/web/sol/source-3d334e9e139b23a4.md	1795969227
-http://www.euskomedia.org/aunamendi/118353	reviewed	notes/web/sol/source-4e569770ce5927b6.md	1795969226
+http://www.euskomedia.org/aunamendi/118353	insufficient source	Publisher access interstitial	1795998727
 http://www.eventoj.hu/	reviewed	notes/web/sol/source-9c50c469091a7bf9.md	1795969226
 http://www.eventoj.hu/arkivo/eve-103.htm	reviewed	notes/web/sol/source-5f2e0c78a75f5f39.md	1795969228
 http://www.evertype.com/alphabets/greenlandic.pdf	reviewed	notes/web/sol/source-a31d960f0877e14b.md	1795969226
@@ -5641,7 +5657,23 @@ https://aistudio.google.com/docs/openai.md	reviewed	notes/web/sol/source-07c8669
 https://aistudio.google.com/docs/optimization.md	reviewed	notes/web/sol/source-a94780fe177176e1.md	1795996497
 https://aistudio.google.com/docs/partner-integration.md	reviewed	notes/web/sol/source-77f48dc757dd3548.md	1795996639
 https://aistudio.google.com/docs/pricing.md	reviewed	notes/web/sol/source-b5d3ddc6fbd69a76.md	1795996693
+https://aistudio.google.com/docs/priority-inference.md	reviewed	notes/web/sol/source-6c2caf1c3b501dd7.md	1795997479
+https://aistudio.google.com/docs/priority-inference.md?generate-content=true	reviewed	notes/web/sol/source-a3fbc5bb42c5dc86.md	1795997551
 https://aistudio.google.com/docs/prompting-strategies	insufficient source	Insufficient publisher prose	1795991662
+https://aistudio.google.com/docs/prompting-strategies.md	reviewed	notes/web/sol/source-dc6aadd90da4b3cd.md	1795997659
+https://aistudio.google.com/docs/rate-limits.md	reviewed	notes/web/sol/source-ab4d8f3627b7d0d2.md	1795997700
+https://aistudio.google.com/docs/realtime-music-generation.md	reviewed	notes/web/sol/source-eb133f5a3b94314a.md	1795997743
+https://aistudio.google.com/docs/robotics-agentic.md	reviewed	notes/web/sol/source-e5541b7b1bf3d662.md	1795997846
+https://aistudio.google.com/docs/robotics-agentic.md?generate-content=true	reviewed	notes/web/sol/source-6bf9435bbce4a6e3.md	1795997957
+https://aistudio.google.com/docs/robotics-orchestration.md	reviewed	notes/web/sol/source-503e066aa218554d.md	1795998019
+https://aistudio.google.com/docs/robotics-orchestration.md?generate-content=true	reviewed	notes/web/sol/source-aed00cb4adee9bd5.md	1795998073
+https://aistudio.google.com/docs/robotics-overview.md	reviewed	notes/web/sol/source-385e6891e5beb782.md	1795998455
+https://aistudio.google.com/docs/robotics-overview.md?generate-content=true	reviewed	notes/web/sol/source-16687d30655ba8d3.md	1795998421
+https://aistudio.google.com/docs/robotics-spatial.md	reviewed	notes/web/sol/source-fb176d67c5470793.md	1795998448
+https://aistudio.google.com/docs/robotics-spatial.md?generate-content=true	reviewed	notes/web/sol/source-b82576a6545037c9.md	1795998452
+https://aistudio.google.com/docs/robotics-streaming.md	reviewed	notes/web/sol/source-9f28f4af9778bd58.md	1795998582
+https://aistudio.google.com/docs/robotics-video-progress.md	reviewed	notes/web/sol/source-18df29c8faaf2ac3.md	1795998649
+https://aistudio.google.com/docs/robotics-video-progress.md?generate-content=true	reviewed	notes/web/sol/source-267e2cd3d494f15b.md	1795998773
 https://aistudio.google.com/docs/streaming	insufficient source	Insufficient publisher prose	1795991662
 https://aistudio.google.com/docs/structured-output	insufficient source	Insufficient publisher prose	1795991662
 https://aistudio.google.com/docs/text-generation	reviewed	notes/web/sol/source-e061122aca746470.md	1795948269
@@ -5739,6 +5771,22 @@ https://als.wikipedia.org/wiki/Niederl%C3%A4ndische_Sprache	reviewed	notes/web/s
 https://als.wikipedia.org/wiki/Norwegische_Sprache	reviewed	notes/web/sol/source-8a6ef3ac7134356a.md	1795996498
 https://als.wikipedia.org/wiki/Okzitanische_Sprache	reviewed	notes/web/sol/source-433aa7f66442e48c.md	1795996644
 https://als.wikipedia.org/wiki/Orthodoxe_Kirchen	reviewed	notes/web/sol/source-c14fa6e8dc2f6d5b.md	1795996677
+https://als.wikipedia.org/wiki/Pali	reviewed	notes/web/sol/source-5fe4a32a56f81f87.md	1795997500
+https://als.wikipedia.org/wiki/Persische_Sprache	reviewed	notes/web/sol/source-67a83ccc631301aa.md	1795997548
+https://als.wikipedia.org/wiki/Polnische_Sprache	reviewed	notes/web/sol/source-4dc0fc3e539fb592.md	1795997658
+https://als.wikipedia.org/wiki/Portugiesische_Sprache	reviewed	notes/web/sol/source-c498c902b2a781e2.md	1795997698
+https://als.wikipedia.org/wiki/R%C3%A4toromanische_Sprache	reviewed	notes/web/sol/source-173a02798f1953f0.md	1795997753
+https://als.wikipedia.org/wiki/Rum%C3%A4nische_Sprache	reviewed	notes/web/sol/source-89cdfe91bc2bf952.md	1795997828
+https://als.wikipedia.org/wiki/Russische_Sprache	reviewed	notes/web/sol/source-20166ce75246c9b6.md	1795997997
+https://als.wikipedia.org/wiki/Sanskrit	reviewed	notes/web/sol/source-14f1f1492a5645a2.md	1795998007
+https://als.wikipedia.org/wiki/Schwedische_Sprache	reviewed	notes/web/sol/source-3c69191b1eff5e13.md	1795998059
+https://als.wikipedia.org/wiki/Slowakische_Sprache	reviewed	notes/web/sol/source-62bdb0de86b0734b.md	1795998422
+https://als.wikipedia.org/wiki/Spanische_Sprache	reviewed	notes/web/sol/source-4f22742540ca75e9.md	1795998515
+https://als.wikipedia.org/wiki/Swahili_(Sprache)	reviewed	notes/web/sol/source-7ad5eb15a88f985a.md	1795998513
+https://als.wikipedia.org/wiki/T%C3%BCrkische_Sprache	reviewed	notes/web/sol/source-dced9187e950de1d.md	1795998516
+https://als.wikipedia.org/wiki/Tschechische_Sprache	reviewed	notes/web/sol/source-33ca4a0a9079eacc.md	1795998589
+https://als.wikipedia.org/wiki/Tschuwaschische_Sprache	reviewed	notes/web/sol/source-83a51c3ee5907c71.md	1795998674
+https://als.wikipedia.org/wiki/URL	reviewed	notes/web/sol/source-ae0c0b3634d5afd2.md	1795998765
 https://alternativetransport.wordpress.com/2015/05/04/how-much-does-language-change-when-it-travels	reviewed	notes/web/sol/source-4bee4bb1c8260bc8.md	1795991909
 https://alternativetransport.wordpress.com/lexical-distance-matrix	reviewed	notes/web/sol/source-5f3dd95217c74157.md	1795991897
 https://alyssaayres.com/pdf/Ayres-JAS-Language-Nation.pdf	reviewed	notes/web/sol/source-86f15088b6804aa8.md	1795991943
@@ -6175,6 +6223,19 @@ https://archive.org/details/kronikapolskalit02stryuoft/page/206/mode/2up?view=th
 https://archive.org/details/kushtetutaekosoves1974/page/n13/mode/2up	reviewed	notes/web/sol/source-7d41ce831e331c13.md	1795995652
 https://archive.org/details/langenscheidtpoc00lang	reviewed	notes/web/sol/source-7cf4c4c1d03d14d2.md	1795995751
 https://archive.org/details/languageadaptati0000unse/page/106	reviewed	notes/web/sol/source-62c84f7fbfc5804d.md	1795995810
+https://archive.org/details/languageinafrica0000greg	reviewed	notes/web/sol/source-d7268bf687bdd51e.md	1795997687
+https://archive.org/details/languageindanger0000dalb	reviewed	notes/web/sol/source-7187863b797f7c12.md	1795997753
+https://archive.org/details/languageinsocial0000gump	reviewed	notes/web/sol/source-fad6c286ce3b9e8e.md	1795997837
+https://archive.org/details/languageinsocial0000gump/page/53	reviewed	notes/web/sol/source-fad6c286ce3b9e8e.md	1795997964
+https://archive.org/details/languagesofandes0000adel	reviewed	notes/web/sol/source-d8b16c70ba584baa.md	1795998021
+https://archive.org/details/languagevisibleu00sack/page/351	reviewed	notes/web/sol/source-9e415e62e0baae14.md	1795998057
+https://archive.org/details/languagevisibleu00sack/page/80	reviewed	notes/web/sol/source-8c0cadac8c208ecb.md	1795998524
+https://archive.org/details/lecons-en-kikongo-kintandu	reviewed	notes/web/sol/source-1107da739aace4d2.md	1795998512
+https://archive.org/details/lecons-en-kikongo-kintandu/page/21/mode/1up	reviewed	notes/web/sol/source-51b87a5cca5f6125.md	1795998515
+https://archive.org/details/legalbattlesthat0000grah/page/36	reviewed	notes/web/sol/source-13e9798e450db72d.md	1795998523
+https://archive.org/details/lexiconcornubrit00willuoft	reviewed	notes/web/sol/source-3a3b0e709a372a27.md	1795998597
+https://archive.org/details/lifeofsouthafric02junouoft/page/156/mode/2up?view=theater	reviewed	notes/web/sol/source-1fcc35cc5e5895d7.md	1795998665
+https://archive.org/details/lifeofsouthafric02junouoft/page/166/mode/2up?view=theater	reviewed	notes/web/sol/source-a577ab1e320589ac.md	1795998764
 https://archive.org/details/networkcomputing0000zahn/page/10/mode/1up	reviewed	notes/web/sol/source-246825721aa69fdf.md	1795944701
 https://archive.ph/60opa	reviewed	notes/web/sol/source-00dc972167e7687f.md	1795995083
 https://archive.ph/nRRnk	reviewed	notes/web/sol/source-5b9c74fae0f4365c.md	1795995081
@@ -6371,15 +6432,228 @@ https://aws.amazon.com/q/developer/pricing?p=qdev&z=subnav&loc=7	reviewed	notes/
 https://aws.amazon.com/q/developer/transform	reviewed	notes/web/sol/source-c10f98de07cde013.md	1795996731
 https://aws.amazon.com/q/developer?p=qdev&z=subnav&loc=1	reviewed	notes/web/sol/source-4e525e6d43334b8e.md	1795996726
 https://aws.amazon.com/ru/comprehend/medical	reviewed	notes/web/sol/source-d20e1ed47ee5db00.md	1795996722
-https://aws.amazon.com/s3/faqs	partial review	18/19 chunks verified	1795996769
+https://aws.amazon.com/s3/faqs	reviewed	notes/web/sol/source-b4243d40dfd1095c.md	1795997442
+https://aws.amazon.com/s3/faqs?nc=sn&loc=7	reviewed	notes/web/sol/source-93e2cb99f6cb5dfd.md	1795997510
+https://aws.amazon.com/s3/features	reviewed	notes/web/sol/source-f28a9bbfcbfe8654.md	1795997507
+https://aws.amazon.com/s3/features/access-grants	reviewed	notes/web/sol/source-6e47b67d7670f318.md	1795997546
+https://aws.amazon.com/s3/features/files	reviewed	notes/web/sol/source-905ae58227cd9cfa.md	1795997551
+https://aws.amazon.com/s3/features/metadata	reviewed	notes/web/sol/source-30cc4b7c38bacf67.md	1795997549
+https://aws.amazon.com/s3/features/multi-region-access-points	reviewed	notes/web/sol/source-1b89d2c1096fab43.md	1795997566
+https://aws.amazon.com/s3/features/tables	reviewed	notes/web/sol/source-a6eb183f09e0e985.md	1795997550
+https://aws.amazon.com/s3/getting-started	reviewed	notes/web/sol/source-920491e6c75fdaae.md	1795997541
+https://aws.amazon.com/s3/glacier/pricing	reviewed	notes/web/sol/source-dea69fbf35174c73.md	1795997545
+https://aws.amazon.com/s3/pricing?loc=ft	reviewed	notes/web/sol/source-62b95a3ef2e64dd4.md	1795997613
+https://aws.amazon.com/s3/pricing?nc=sn&loc=4	reviewed	notes/web/sol/source-2c8186274a598471.md	1795997616
+https://aws.amazon.com/s3/reduced-redundancy	reviewed	notes/web/sol/source-d75ebe86e367f342.md	1795997609
+https://aws.amazon.com/s3/security?nc=sn&loc=5	reviewed	notes/web/sol/source-508f2994aaaacef0.md	1795997612
+https://aws.amazon.com/s3/storage-classes	reviewed	notes/web/sol/source-0e13251e44ac7a09.md	1795997615
+https://aws.amazon.com/s3/transfer-acceleration	reviewed	notes/web/sol/source-b6349edde76d8e69.md	1795997614
+https://aws.amazon.com/s3?nc=sn&loc=1	reviewed	notes/web/sol/source-0d38cc52491e9204.md	1795997612
+https://aws.amazon.com/sagemaker	reviewed	notes/web/sol/source-33f7a5d3075ff9b5.md	1795997658
+https://aws.amazon.com/sagemaker/ai/deploy	reviewed	notes/web/sol/source-ec49f4699dbdd7f5.md	1795997660
+https://aws.amazon.com/savingsplans/compute-pricing	reviewed	notes/web/sol/source-df76a1f5d9adaa0d.md	1795997660
+https://aws.amazon.com/solutions/case-studies/rad-ai-case-study	reviewed	notes/web/sol/source-d7e22fe8cbb75339.md	1795997655
+https://aws.amazon.com/what-is/retrieval-augmented-generation	reviewed	notes/web/sol/source-8c8e54d945246644.md	1795997657
+https://aws.github.io/deep-learning-containers/reference/available_images	reviewed	notes/web/sol/source-b0e36fad87a52655.md	1795997656
+https://awslabs.github.io/kubeflow-manifests/main/docs/component-guides/kserve	reviewed	notes/web/sol/source-5955ce272582ef63.md	1795997704
 https://az.wikipedia.org/wiki/Global_unikal_identifikator	reviewed	notes/web/sol/source-a53e2a64da3a3831.md	1795947487
+https://azconvert.sourceforge.net/	reviewed	notes/web/sol/source-783bc8eed2e6cfe7.md	1795997701
+https://azer.com/aiweb/categories/magazine/ai124_folder/124_articles/124_tribute_ismikhan.html	reviewed	notes/web/sol/source-acafe25133bc7a3c.md	1795997705
+https://azure.microsoft.com/en-us/blog/azure-database-for-mysql-public-preview	reviewed	notes/web/sol/source-aeb37235d533a7f8.md	1795997705
+https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-enhance-oracle-databaseazure-with-data-and-ai-integration	reviewed	notes/web/sol/source-f525cfd07789b868.md	1795997695
 https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/fine-tuning-models	reviewed	notes/web/sol/source-0593c3d21d37513c.md	1795954676
 https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/model-router	reviewed	notes/web/sol/source-a754666db350078f.md	1795954698
 https://azure.microsoft.com/en-us/pricing/details/phi-3	reviewed	notes/web/sol/source-b04c569ac1823bd4.md	1795954657
+https://azure.microsoft.com/en-us/services/mysql	reviewed	notes/web/sol/source-708c83af9a263b00.md	1795997707
 https://azure.microsoft.com/products/ai-model-catalog	reviewed	notes/web/sol/source-968be53ab2cfca6d.md	1795954633
+https://b1.ffzg.hr/?lang=en	reviewed	notes/web/sol/source-f63e8b005f12f8af.md	1795997702
+https://babel.ua/en/news/78675-in-latvia-from-2025-all-children-will-be-taught-in-latvian-only	reviewed	notes/web/sol/source-45d27fb51ebe6084.md	1795997708
+https://babelfishpg.org/	reviewed	notes/web/sol/source-73101894b443fb0c.md	1795997703
+https://baccuslab.github.io/	reviewed	notes/web/sol/source-23d39d410af1f12a.md	1795997703
+https://bair.berkeley.edu/blog/2023/04/03/koala	reviewed	notes/web/sol/source-1fb9b1642c6b00fa.md	1795997752
+https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems	reviewed	notes/web/sol/source-21e41c09896d3a92.md	1795997800
+https://bakuresearchinstitute.org/en/azerbaijani-turk-dili-yoxsa-az%C9%99rbaycan-dili	reviewed	notes/web/sol/source-a938fabdbc061e5c.md	1795997795
+https://balkaninsight.com/2019/10/10/bulgaria-sets-tough-terms-for-north-macedonias-eu-progress	reviewed	notes/web/sol/source-4fed8bcc93e741dc.md	1795997799
+https://balkaninsight.com/2019/11/07/kosovos-demographic-destiny-looks-eerily-familiar	reviewed	notes/web/sol/source-0b85a9b828196fce.md	1795997793
+https://balkanologie.revues.org/2272	reviewed	notes/web/sol/source-42b1d5b54d6dd21e.md	1795997798
+https://baltoslav.eu/nox/index.php?mova=en	reviewed	notes/web/sol/source-12206670b98c0b3f.md	1795997833
+https://barala.com.np/nepali-unicode.php	reviewed	notes/web/sol/source-5b98ea95d2ef1dd5.md	1795997836
 https://bard.google.com/	insufficient source	Insufficient publisher prose	1795944688
+https://barebox.org/doc/latest/user/state.html?highlight=guid	reviewed	notes/web/sol/source-df47e35f1bf1fccd.md	1795997855
+https://base.garant.ru/32100423/1b93c134b90c6071b4dc3f495464b753	reviewed	notes/web/sol/source-6b6fae77d90d0aef.md	1795997858
+https://bazel.build/	reviewed	notes/web/sol/source-39f1c93c96e75a2b.md	1795997830
+https://bbs.archlinux.org/	reviewed	notes/web/sol/source-d821b9d1f30e690b.md	1795997834
+https://bbs.archlinux.org/viewtopic.php?id=142637	reviewed	notes/web/sol/source-4921e9f00b7300cc.md	1795997906
+https://beam.apache.org/	reviewed	notes/web/sol/source-80e8c9819d85aa10.md	1795997898
+https://bedrock.ai.demo.aws/	insufficient source	Insufficient publisher prose	1795997875
+https://belarus.github.io/Slouniki-Nasovic/art5.html	reviewed	notes/web/sol/source-b70784519bfbdfa7.md	1795997917
+https://belarus.un.org/en/111112-universal-declaration-human-rights-belarusian	reviewed	notes/web/sol/source-5d9b5243f8ad1476.md	1795997916
+https://belladoreai.github.io/llama-tokenizer-js/example-demo/build	insufficient source	Insufficient publisher prose	1795997875
+https://bellard.org/tcc	reviewed	notes/web/sol/source-0b27fdb62d5eda48.md	1795997914
+https://bellejar.ca/	reviewed	notes/web/sol/source-a7ad132d6701d4b9.md	1795997918
+https://bellejar.ca/2017/01/27/now-you-are-six	reviewed	notes/web/sol/source-b42270e291bf6f1a.md	1795997901
+https://bench.cr.yp.to/results-hash.html	reviewed	notes/web/sol/source-1964c59af6d5bec3.md	1795997915
+https://bench.cr.yp.to/supercop.html	reviewed	notes/web/sol/source-65623e32a122239c.md	1795997969
+https://bestpractices.coreinfrastructure.org/projects/323	reviewed	notes/web/sol/source-c1618227ab5bbf58.md	1795997967
 https://bestpractices.coreinfrastructure.org/projects/63	reviewed	notes/web/sol/source-7b411e91308dee1c.md	1795952686
+https://betterexplained.com/articles/understanding-big-and-little-endian-byte-order	reviewed	notes/web/sol/source-c85e012ef3ce1f00.md	1795997970
+https://bgazrt.hu/wp-content/uploads/NPKI_folyoiratok/kisebbsegi_szemle/2016_01/ksz201601_11lancospetra.pdf	reviewed	notes/web/sol/source-3adf8db3755f2bb1.md	1795998014
+https://bgp.tools/as/8075	reviewed	notes/web/sol/source-8f568f10029be676.md	1795998016
+https://bhuga.net/promising-future-unlicense	reviewed	notes/web/sol/source-7e1be3e1ac1f11b1.md	1795998015
+https://bib.rero.ch/global/search/documents?q=0897910818&page=1&size=10&sort=bestmatch	insufficient source	Insufficient publisher prose	1795997980
+https://bib.rero.ch/global/search/documents?q=9780136116745&page=1&size=10&sort=bestmatch	insufficient source	Insufficient publisher prose	1795997980
+https://bib.rero.ch/global/search/documents?q=9783110260359&page=1&size=10&sort=bestmatch	insufficient source	Insufficient publisher prose	1795997980
+https://bible.oremus.org/?passage=1+Timothy+4%3A14&version=nrsv	reviewed	notes/web/sol/source-8cd99b0a6fc883bc.md	1795998010
+https://bible.oremus.org/?passage=Acts+8%3A17&version=nrsv	reviewed	notes/web/sol/source-a0d4ab746ec40edf.md	1795998018
+https://bible.oremus.org/?passage=Ecclesiasticus+29%3A21&version=nrsvae	reviewed	notes/web/sol/source-0be7f680f33ae38b.md	1795998013
+https://bible.oremus.org/?passage=Hebrews+6%3A2&version=nrsv	reviewed	notes/web/sol/source-aa772cd66dffd965.md	1795998015
+https://biblehub.com/psalms/55-18.htm	reviewed	notes/web/sol/source-7368ef3bf3dd4c90.md	1795998068
+https://bibliotecas.unal.edu.co/	reviewed	notes/web/sol/source-74a5e591a7e5f741.md	1795998056
+https://biggo.com/news/202510061343_NSA_Pushes_Weaker_Post-Quantum_Crypto_Standards	reviewed	notes/web/sol/source-713d0b3c5eed2fd6.md	1795998069
+https://biography.wales/article/s-DAVI-JOH-1567	reviewed	notes/web/sol/source-ed6071ec76f0331a.md	1795998055
+https://biography.wales/article/s-WALT-JOH-1721	reviewed	notes/web/sol/source-ec27f3932291681c.md	1795998067
+https://biratv.ru/category/nashi-programmy/idishkajt	reviewed	notes/web/sol/source-ae6ce0c931f5b740.md	1795998072
+https://bird.com/demo	reviewed	notes/web/sol/source-e60d921689939c5a.md	1795998060
+https://bista.sites.dmi.unipg.it/didattica/CSP/knowledge-representation-and-reasoning-the-morgan-kaufmann-series-in-artificial-intelligence.pdf	reviewed	notes/web/sol/source-d6b7db3c1788af1a.md	1795998387
+https://bit-tech.net/reviews/tech/storage/the-facts-4k-advanced-format-hard-disks	reviewed	notes/web/sol/source-7016a19b5a833b4f.md	1795998531
+https://bitbucket.org/StiX/stix-json	insufficient source	Insufficient publisher prose	1795998491
+https://bitbucket.org/awangk/ujson	insufficient source	Insufficient publisher prose	1795998491
+https://bitbucket.org/benman/nlohmann_json-cocoapod/src/master	insufficient source	Insufficient publisher prose	1795998491
+https://bitbucket.org/erikedlund/amalgamate	insufficient source	Insufficient publisher prose	1795998491
+https://bitbucket.org/mmabey/pyuefi/src/master/pyuefi/partition_types/uefi.py	insufficient source	Insufficient publisher prose	1795998491
+https://bitcache.dev/	reviewed	notes/web/sol/source-48366407f9c41ab5.md	1795998528
+https://bitchat.free/	reviewed	notes/web/sol/source-f5907f9af99e1377.md	1795998532
+https://bits.blogs.nytimes.com/2011/07/19/reddit-co-founder-charged-with-data-theft	reviewed	notes/web/sol/source-5282678b52b3a023.md	1795998511
 https://bjoern.hoehrmann.de/	reviewed	notes/web/sol/source-5c0ee980757c6d1f.md	1795947501
+https://blackbox.userweb.mwn.de/Algol-BNF.html	reviewed	notes/web/sol/source-e6d4b455eaa1020b.md	1795998533
+https://blagos.ru/content/perevod-biblii-na-osetinskiy-yazyk-zavershen-obyavlen-sbor-sredstv-na-izdanie	reviewed	notes/web/sol/source-0d9ff12c8fa5f60e.md	1795998534
+https://blinksandbuttons.net/what-format-does-a-usb-need-to-be-for-a-dvd-player	reviewed	notes/web/sol/source-9411892b10312e65.md	1795998601
+https://blog.boot.dev/golang/golang-date-time	reviewed	notes/web/sol/source-48074e95de592903.md	1795998602
+https://blog.busuu.com/patua-the-sweet-language-of-macau	reviewed	notes/web/sol/source-f6aa909fdb35e8b8.md	1795998599
+https://blog.character.ai/an-update-on-character-ai	reviewed	notes/web/sol/source-b7fa471957a89920.md	1795998587
+https://blog.character.ai/cai-image-models	reviewed	notes/web/sol/source-584619f247adaddc.md	1795998641
+https://blog.character.ai/chapter-11-update-and-transaction-notice	reviewed	notes/web/sol/source-6db93b95362d6897.md	1795998595
+https://blog.character.ai/new-styles-new-plan	reviewed	notes/web/sol/source-348cf497f76524e4.md	1795998592
+https://blog.character.ai/news/announcements	reviewed	notes/web/sol/source-30711207f1e3b722.md	1795998588
+https://blog.character.ai/news/community	reviewed	notes/web/sol/source-239fe341c04fc024.md	1795998652
+https://blog.character.ai/news/company	reviewed	notes/web/sol/source-f5b32c1a31833725.md	1795998648
+https://blog.character.ai/news/product	reviewed	notes/web/sol/source-8c61be3e846ca5c4.md	1795998650
+https://blog.character.ai/news/research	reviewed	notes/web/sol/source-1c0f996db65664f9.md	1795998680
+https://blog.character.ai/the-next-chapter-of-entertainment-and-fandom	reviewed	notes/web/sol/source-391e778242e59bdb.md	1795998658
+https://blog.checkpoint.com/2017/07/08/hacked-translation-directors-cut-full-technical-details	reviewed	notes/web/sol/source-cc17a0e7c60ded8b.md	1795998679
+https://blog.chromium.org/2014/09/gradually-sunsetting-sha-1.html	reviewed	notes/web/sol/source-68664c830b664fc3.md	1795998715
+https://blog.cloudflare.com/its-go-time-on-linux	reviewed	notes/web/sol/source-51118333f3a54471.md	1795998731
+https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html	reviewed	notes/web/sol/source-adbfc9ca9e40c722.md	1795998730
+https://blog.erezsh.com/how-to-write-a-dsl-in-python-with-lark	reviewed	notes/web/sol/source-c500fc8c05e4be1d.md	1795998727
+https://blog.evjang.com/2016/08/variational-bayes.html	reviewed	notes/web/sol/source-e98df052e1235181.md	1795998738
+https://blog.filippo.io/the-ecb-penguin	reviewed	notes/web/sol/source-2ea429511dfee855.md	1795998728
+https://blog.fuzzing-project.org/13-Stack-out-of-bounds-read-access-in-uudecode-sharutils.html	reviewed	notes/web/sol/source-00d25e1ed9d72c0d.md	1795998732
+https://blog.fuzzing-project.org/15-Out-of-bounds-read-in-OpenSSL-function-X509_cmp_time-CVE-2015-1789-and-other-minor-issues.html	reviewed	notes/web/sol/source-dbd493525bf7857c.md	1795998734
+https://blog.fuzzing-project.org/2-Buffer-overflow-and-other-minor-issues-in-GnuPG-and-libksba-TFPA-0012014.html	reviewed	notes/web/sol/source-36e77655b10848b8.md	1795998717
+https://blog.fuzzing-project.org/29-Heap-Overflow-in-PCRE.html	reviewed	notes/web/sol/source-84ba1c18414c637a.md	1795998729
+https://blog.fuzzing-project.org/30-Stack-overflows-and-out-of-bounds-read-in-dpkg-Debian.html	reviewed	notes/web/sol/source-1003a7c17d780f54.md	1795998739
+https://blog.fuzzing-project.org/37-Mozilla-NSS-Wrong-calculation-results-in-mp_div-and-mp_exptmod.html	reviewed	notes/web/sol/source-2e254c661ca9b929.md	1795998737
+https://blog.fuzzing-project.org/38-Miscomputations-of-elliptic-curve-scalar-multiplications-in-Nettle.html	reviewed	notes/web/sol/source-f0d51afab40383ab.md	1795998770
+https://blog.fuzzing-project.org/46-Various-invalid-memory-accesses-in-ImageMagick-WPG,-DDS,-DCM.html	reviewed	notes/web/sol/source-f5202f3b0399b842.md	1795998766
+https://blog.fuzzing-project.org/47-Many-invalid-memory-access-issues-in-libarchive.html	reviewed	notes/web/sol/source-f6781f1486df4967.md	1795998767
+https://blog.fuzzing-project.org/5-Multiple-issues-in-GnuPG-found-through-keyring-fuzzing-TFPA-0012015.html	reviewed	notes/web/sol/source-56017ab624ce906a.md	1795998770
+https://blog.fuzzing-project.org/55-Fuzzing-Irssi-with-Perl-Scripts.html	reviewed	notes/web/sol/source-151bc7f5f1e1e30e.md	1795998771
+https://blog.fuzzing-project.org/6-Stack-overflow-in-libtasn1-TFPA-0022015.html	reviewed	notes/web/sol/source-32d4bbdb2b12cefa.md	1795998774
+https://blog.fuzzing-project.org/7-Multiple-vulnerabilities-in-GnuPG,-libksba-and-GpgOL-TFPA-0032015.html	reviewed	notes/web/sol/source-77b1362c1fd833b1.md	1795998772
+https://blog.fuzzing-project.org/9-Heap-overflow-invalid-read-in-Libtasn1-TFPA-0052015.html	reviewed	notes/web/sol/source-e3db8ea91e174707.md	1795998769
+https://blog.google/authors/demis-hassabis	reviewed	notes/web/sol/source-8e11ab21832bf7fc.md	1795998808
+https://blog.google/authors/sundar-pichai	reviewed	notes/web/sol/source-59153c59f89a5b61.md	1795998797
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research	reviewed	notes/web/sol/source-b6a48baf5af3ea03.md	1795998807
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie	reviewed	notes/web/sol/source-52f6bc9a43b3606d.md	1795998798
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam	reviewed	notes/web/sol/source-e7f7857605a40d83.md	1795998800
+https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	reviewed	notes/web/sol/source-28ee6f0f00f41660.md	1795998805
+https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls	reviewed	notes/web/sol/source-33079c28b3e18d3a.md	1795998799
+https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval	reviewed	notes/web/sol/source-1b3aafed7dd5d45c.md	1795998801
+https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api	reviewed	notes/web/sol/source-402324a836379957.md	1795998802
+https://blog.google/products/chrome/get-know-new-topics-api-privacy-sandbox	reviewed	notes/web/sol/source-58004f0bdeeaf6ec.md	1795998804
+https://blog.google/products/search/search-language-understanding-bert	reviewed	notes/web/sol/source-0f3a1ae5fb1ad685.md	1795998802
+https://blog.google/products/translate/five-new-languages	reviewed	notes/web/sol/source-bff602e34e87919b.md	1795998800
+https://blog.google/technology/ai/google-gemini-ai	reviewed	notes/web/sol/source-93d355bf880689d6.md	1795998806
+https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024	reviewed	notes/web/sol/source-ccd6582efd0df190.md	1795998833
+https://blog.google/technology/ai/google-gemini-update-sundar-pichai-2024	reviewed	notes/web/sol/source-bdc333641a894d44.md	1795998831
+https://blog.google/technology/ai/lamda	reviewed	notes/web/sol/source-a3971b3f646fb6a1.md	1795998837
+https://blog.heroku.com/archives/2013/9/26/wal_e_and_continuous_protection_with_heroku_postgres	reviewed	notes/web/sol/source-90767c45c89b6011.md	1795998832
+https://blog.hollywoodbets.net/ufc/preview-ufc-317	reviewed	notes/web/sol/source-27f0705a882c050a.md	1795998835
+https://blog.janestreet.com/the-joy-of-expect-tests	reviewed	notes/web/sol/source-956b33401b3b2418.md	1795998836
+https://blog.jetbrains.com/rscpp/better-ways-testing-with-doctest	reviewed	notes/web/sol/source-7c9f8ae238dbecc5.md	1795998837
+https://blog.langchain.com/	reviewed	notes/web/sol/source-fd36049347d409f3.md	1795998839
+https://blog.langchain.com/customers-chrobinson	reviewed	notes/web/sol/source-b3de53f4a07c4317.md	1795998838
+https://blog.langchain.com/customers-klarna	reviewed	notes/web/sol/source-b6f48892cc094548.md	1795998835
+https://blog.langchain.com/customers-monday	reviewed	notes/web/sol/source-df719b91da2e0705.md	1795998839
+https://blog.langchain.com/customers-podium	reviewed	notes/web/sol/source-c6bcc0c18d17842c.md	1795998840
+https://blog.langchain.com/customers-servicenow	reviewed	notes/web/sol/source-e9a75e2e812c8a6a.md	1795998870
+https://blog.llamaindex.ai/boosting-rag-picking-the-best-embedding-reranker-models-42d079022e83	reviewed	notes/web/sol/source-46d8958764d3ad60.md	1795998872
+https://blog.lmcache.ai/	reviewed	notes/web/sol/source-8780aa79d3593eda.md	1795998873
+https://blog.lmcache.ai/2025-01-21-stack-release	reviewed	notes/web/sol/source-1a2a62969a13ad8f.md	1795998876
+https://blog.lmcache.ai/en/2025/06/20/llm-production-stack-goes-cross-hardware-ascend-arm-and-amd-support-incoming	reviewed	notes/web/sol/source-6dc1af660b76e533.md	1795998871
+https://blog.lmcache.ai/en/2025/07/03/lmcache-extends-its-turbo-boost-to-multimodal-models-in-vllm-v1	reviewed	notes/web/sol/source-61e07030446663d8.md	1795998874
+https://blog.lmcache.ai/en/2025/08/05/lmcache-supports-gpt-oss-20b-120b-on-day-1	reviewed	notes/web/sol/source-e0a8e47ccbb382e7.md	1795998878
+https://blog.lmcache.ai/en/2025/08/28/%f0%9f%8e%89-lmcache-hits-5000-github-stars-thank-you-community	reviewed	notes/web/sol/source-ba0c4146350d0ec9.md	1795998872
+https://blog.lmcache.ai/en/2025/09/18/nvidia-dynamo-integrates-lmcache-accelerating-llm-inference	reviewed	notes/web/sol/source-441a534c6710e201.md	1795998875
+https://blog.lmcache.ai/en/2025/10/29/breaking-the-memory-barrier-how-lmcache-and-coreweave-power-efficient-llm-inference-for-cohere	reviewed	notes/web/sol/source-0d4af67caf2dff79.md	1795998875
+https://blog.lmcache.ai/en/2025/10/31/tensormesh-unveiled-and-lmcache-joins-the-pytorch-foundation	reviewed	notes/web/sol/source-b661fe245b97fad7.md	1795998869
+https://blog.lmcache.ai/en/2026/01/21/p2p-1	reviewed	notes/web/sol/source-731cd52999279793.md	1795998877
+https://blog.lmcache.ai/en/2026/04/03/lmcaches-new-architecture-boosts-moe-inference-performance-by-10x	reviewed	notes/web/sol/source-d0889b44d141696b.md	1795998878
+https://blog.lmcache.ai/en/2026/05/12/benchmarking-lmcache-for-multi-turn-agentic-workloads-on-amd-mi300x	reviewed	notes/web/sol/source-a039765c005c13a4.md	1795998901
+https://blog.mantic.com/p/backtesting-against-polymarket	reviewed	notes/web/sol/source-1cf0cb080e1166ad.md	1795998908
+https://blog.modelcontextprotocol.io/posts/2026-07-28	reviewed	notes/web/sol/source-3bef6a91327c3092.md	1795998906
+https://blog.mozilla.org/security/2017/02/23/the-end-of-sha-1-on-the-public-web	reviewed	notes/web/sol/source-ecfd665e03fb13be.md	1795998908
+https://blog.mozilla.org/security/2019/10/15/improved-security-and-privacy-indicators-in-firefox-70	reviewed	notes/web/sol/source-4079f6b60d110643.md	1795998910
+https://blog.oup.com/category/series-columns/oxford_etymologist	reviewed	notes/web/sol/source-0f753977e5c49611.md	1795998905
+https://blog.ourresearch.org/openinfra	reviewed	notes/web/sol/source-01fe113f151600e6.md	1795998904
+https://blog.podman.io/	reviewed	notes/web/sol/source-22afee49766113f6.md	1795998907
+https://blog.redwoodresearch.org/p/introducing-linuxarena	reviewed	notes/web/sol/source-d1c4f889ae3ac08c.md	1795998902
+https://blog.research.google/2017/08/transformer-novel-neural-network.html	reviewed	notes/web/sol/source-b7f9918071fdc06f.md	1795998903
+https://blog.research.google/2019/10/exploring-massively-multilingual.html	reviewed	notes/web/sol/source-c4c40dbef4c0163d.md	1795998909
+https://blog.rosettastone.com/the-most-common-languages-spoken-in-argentina	reviewed	notes/web/sol/source-49038c23597cd6e2.md	1795998904
+https://blog.sinatras.dev/PMPP-Hard	partial review	2/3 chunks verified	1795998944
+https://blog.vllm.ai/	reviewed	notes/web/sol/source-4f6ef809674e114a.md	1795998949
+https://blog.vllm.ai/2023/06/20/vllm.html	reviewed	notes/web/sol/source-fb804ac849e44826.md	1795998947
+https://blogderecuperacioentradesaltresanys.blogspot.com/2010/10/caracteristiques-del-valencia.html	reviewed	notes/web/sol/source-0fc4796abd166ed1.md	1795998951
+https://blogs.bing.com/search-quality-insights/December-2024/Bing-s-Transition-to-LLM-SLM-Models-Optimizing-Search-with-TensorRT-LLM	reviewed	notes/web/sol/source-612baee3d9752b60.md	1795998948
+https://blogs.cisco.com/networking/randomized-and-changing-mac-rcm	reviewed	notes/web/sol/source-16418d9736e60843.md	1795998941
+https://blogs.dickinson.edu/buddhistethics/files/2010/04/Obeyesekere.pdf	reviewed	notes/web/sol/source-01346b0a08feae00.md	1795999133
+https://blogs.gentoo.org/ago/2016/09/22/mupdf-use-after-free-in-pdf_to_num-pdf-object-c	reviewed	notes/web/sol/source-2b9cda48b597476b.md	1795999134
+https://blogs.gentoo.org/ago/2016/11/19/jasper-signed-integer-overflow-in-jas_image-c	reviewed	notes/web/sol/source-a98095e160a06d84.md	1795999136
+https://blogs.gentoo.org/ago/2016/11/20/jasper-stack-based-buffer-overflow-in-jpc_tsfb_getbands2-jpc_tsfb-c	reviewed	notes/web/sol/source-f2b34362677e9f50.md	1795999133
+https://blogs.gentoo.org/ago/2017/02/09/mupdf-use-after-free-in-fz_subsample_pixmap-pixmap-c	reviewed	notes/web/sol/source-05a159e8269fced6.md	1795999135
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-global-buffer-overflow-in-decodesample-ima-cpp	reviewed	notes/web/sol/source-2356813a7ec70ef8.md	1795999132
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-heap-based-buffer-overflow-in-alaw2linear_buf-g711-cpp	reviewed	notes/web/sol/source-2d87ad42ac76da59.md	1795999130
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-heap-based-buffer-overflow-in-imadecodeblockwave-ima-cpp	reviewed	notes/web/sol/source-29cd382119c9aa66.md	1795999136
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-heap-based-buffer-overflow-in-msadpcmdecodeblock-msadpcm-cpp	reviewed	notes/web/sol/source-490f554e1e8030e6.md	1795999134
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-heap-based-buffer-overflow-in-msadpcminitializecoefficients-msadpcm-cpp	reviewed	notes/web/sol/source-487f66699365c649.md	1795999137
+https://blogs.gentoo.org/ago/2017/02/20/audiofile-heap-based-buffer-overflow-in-readvalue-filehandle-cpp	reviewed	notes/web/sol/source-5930c4342904d327.md	1795999171
+https://blogs.gentoo.org/ago/2017/03/14/libpcre-invalid-memory-read-in-match-pcre_exec-c	reviewed	notes/web/sol/source-a626f1c475d294ed.md	1795999163
+https://blogs.gentoo.org/ago/2017/03/20/libpcre-invalid-memory-read-in-_pcre32_xclass-pcre_xclass-c	reviewed	notes/web/sol/source-232ab9c9bd036175.md	1795999172
+https://blogs.gentoo.org/ago/2017/03/20/libpcre-two-stack-based-buffer-overflow-write-in-pcre32_copy_substring-pcre_get-c	reviewed	notes/web/sol/source-26caf982a6d93fbb.md	1795999165
+https://blogs.gentoo.org/ago/2017/04/29/ettercap-etterfilter-heap-based-buffer-overflow-write	reviewed	notes/web/sol/source-ee310a48fc225ea5.md	1795999164
+https://blogs.gentoo.org/ago/2017/04/30/libmad-heap-based-buffer-overflow-in-mad_bit_skip-bit-c	reviewed	notes/web/sol/source-6fea0dbbf63a09d9.md	1795999168
+https://blogs.gentoo.org/ago/2017/04/30/libmad-heap-based-buffer-overflow-in-mad_layer_iii-layer3-c	reviewed	notes/web/sol/source-152b3d6799af697e.md	1795999164
+https://blogs.gentoo.org/ago/2017/05/07/lrzip-heap-based-buffer-overflow-write-in-read_1g-stream-c	reviewed	notes/web/sol/source-246df6ad014d35bd.md	1795999167
+https://blogs.gentoo.org/ago/2017/05/07/lrzip-invalid-memory-read-in-lzo_decompress_buf-stream-c	reviewed	notes/web/sol/source-9607c63d133fadfb.md	1795999166
+https://blogs.gentoo.org/ago/2017/05/07/lrzip-use-after-free-in-read_stream-stream-c	reviewed	notes/web/sol/source-7f5af00fcfa009ff.md	1795999166
+https://blogs.gentoo.org/ago/2017/05/24/ytnef-heap-based-buffer-overflow-in-decompressrtf-ytnef-c	reviewed	notes/web/sol/source-299a724f1cbf2ebb.md	1795999170
+https://blogs.gentoo.org/ago/2017/05/24/ytnef-heap-based-buffer-overflow-in-printtnef-ytnefprintmain-c	reviewed	notes/web/sol/source-7a2b7184043da987.md	1795999169
+https://blogs.gentoo.org/ago/2017/05/24/ytnef-heap-based-buffer-overflow-in-swapdword-ytnef-c	reviewed	notes/web/sol/source-b77c7b32fb8aa4a9.md	1795999168
+https://blogs.gentoo.org/ago/2017/05/24/ytnef-heap-based-buffer-overflow-in-swapword-ytnef-c	reviewed	notes/web/sol/source-4e47bea7e823757d.md	1795999170
+https://blogs.gentoo.org/ago/2017/06/17/lame-global-buffer-overflow-in-ii_step_one-layer2-c	reviewed	notes/web/sol/source-d1a73ad3eb3a2f49.md	1795999200
+https://blogs.gentoo.org/ago/2017/06/17/lame-global-buffer-overflow-in-iii_i_stereo-layer3-c	reviewed	notes/web/sol/source-5332e9f26e2ebd9d.md	1795999200
+https://blogs.gentoo.org/ago/2017/06/17/lame-heap-based-buffer-overflow-in-fill_buffer_resample-util-c	reviewed	notes/web/sol/source-8b183ebcde84b6dc.md	1795999198
+https://blogs.gentoo.org/ago/2017/06/17/lame-stack-based-buffer-overflow-in-iii_dequantize_sample-layer3-c	reviewed	notes/web/sol/source-f7dd8393cb954be2.md	1795999197
+https://blogs.gentoo.org/ago/2017/06/17/lame-stack-based-buffer-overflow-in-iii_i_stereo-layer3-c	reviewed	notes/web/sol/source-e015c3ffc24378f4.md	1795999204
+https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction	reviewed	notes/web/sol/source-2b2beee712f36a51.md	1795999205
+https://blogs.microsoft.com/blog/2026/07/06/the-latest-in-our-company-transformation	reviewed	notes/web/sol/source-582ec6ef346f7100.md	1795999201
+https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer	reviewed	notes/web/sol/source-62377f17395c9d4e.md	1795999201
+https://blogs.microsoft.com/on-the-issues/2022/06/22/defending-ukraine-early-lessons-from-the-cyber-war	reviewed	notes/web/sol/source-24c530536939f783.md	1795999206
+https://blogs.msdn.com/oldnewthing	reviewed	notes/web/sol/source-666477d2e5c1be39.md	1795999202
+https://blogs.msdn.microsoft.com/mikhailarkhipov/2005/04/01/registration-free-com	reviewed	notes/web/sol/source-07508c5705ce42dc.md	1795999203
+https://blogs.nvidia.co.kr/blog/nvidia-lg-ai-research	reviewed	notes/web/sol/source-d33fda663e79ea70.md	1795999205
+https://blogs.nvidia.com/blog/2023/10/17/tensorrt-llm-windows-stable-diffusion-rtx	reviewed	notes/web/sol/source-1eb8b71d7993809a.md	1795999199
 https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%87%E0%A6%8F%E0%A6%B8%E0%A6%93_%E0%A7%AC%E0%A7%A9%E0%A7%AF-%E0%A7%A7_%E0%A6%95%E0%A7%8B%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE	reviewed	notes/web/sol/source-179b7685a6d3a69e.md	1795947501
 https://books.apple.com/us/book/isbn9781922240040	reviewed	notes/web/sol/source-7759f28b984822e8.md	1795947501
 https://books.apple.com/us/book/isbn9781922240187	reviewed	notes/web/sol/source-bfa7f66f894e043a.md	1795947502
@@ -9512,6 +9786,7 @@ https://www.uuidtools.com/uuid-versions-explained	reviewed	notes/web/sol/source-
 https://www.wikidata.org/wiki/Special:EntityPage/Q195284	reviewed	notes/web/sol/source-5a79e5dc2711ac6c.md	1795956581
 https://www.wikidata.org/wiki/Special:EntityPage/Q917906	reviewed	notes/web/sol/source-c33227ab7ef26a09.md	1795956584
 https://www.zdnet.com/article/tracking-melissas-alter-egos	reviewed	notes/web/sol/source-a2b0a9966daa781d.md	1795956583
+https://www.zora.uzh.ch/handle/20.500.14742/132329	insufficient source	Publisher access interstitial	1795998727
 https://x.com/eriskiiii	reviewed	notes/web/sol/source-5d0739ee779fee0d.md	1795956586
 https://x.com/openclaw	reviewed	notes/web/sol/source-aa3119ee44d06d67.md	1795956585
 https://x.com/tvnxty/status/2095601307444728212	reviewed	notes/web/sol/source-ffb420beaed303e9.md	1795956580

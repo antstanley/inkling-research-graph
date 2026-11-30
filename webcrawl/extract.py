@@ -607,12 +607,17 @@ def reextract_cached(db, mimes, focus=()):
 def refresh_traversal(db):
     db.execute("BEGIN IMMEDIATE")
     adjacency = defaultdict(set)
+    interstitials = {row["url"] for row in db.execute("""
+        SELECT url FROM documents WHERE status='content unavailable' AND error='Publisher access interstitial'
+    """)}
     links = db.execute("SELECT rowid, * FROM links").fetchall()
     for row in links:
         anchor = row["anchor"].replace("\x00", "")
         locator = row["locator"].replace("\x00", "")
         kind = "academic" if canonical_url(row["target"]) is None else "web"
-        if navigation_link(row["target"], anchor, locator):
+        if navigation_link(row["target"], anchor, locator) or (
+            row["source"] in interstitials and row["kind"] == "navigation"
+        ):
             kind = "navigation"
         db.execute("UPDATE OR IGNORE links SET kind=?, anchor=?, locator=? WHERE rowid=?",
                    (kind, anchor, locator, row["rowid"]))
