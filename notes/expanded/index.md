@@ -3031,6 +3031,7 @@
 - [Out of Order: How Important Is The Sequential Order of Words in a Sentence in Natural Language Understanding Tasks?](source-0ca5c5599cca8e6b82db04fc5a81f87f98364bd429b77217c695592d4b201cce.md) - Complete extracted-text review.
 - [A Sober Look at the Unsupervised Learning of Disentangled Representations and their Evaluation](source-0cba646deb32f0a2a5a17f75bcd353aa145c8a14780c81a608caba6b3c6402f8.md) - Complete extracted-text review.
 - [MobA: A Two-Level Agent System for Efficient Mobile Task Automation](source-0cd7cc35d587283fc8e393f2550c168333eeb8bbc69b4d2e791363cce8a06671.md) - Complete extracted-text review.
+- [Clusterability in Neural Networks](source-0cf580b39661e1596adcaff51ca7d7c7cb8037d0fad2f85afa79c396467c0cb1.md) - Complete extracted-text review.
 - [Keeping Neural Networks Simple by Minimizing the Description Length of the Weights](source-0d31cb9e75f2318bbb790cabb450491767d508a9a4302d96450a12bbee34d2ea.md) - Complete extracted-text review.
 - [Learning to Count Objects with Few Exemplar Annotations](source-0d4cbc02a644758813c4d298b159101c14d531d2d603305af37eeab7226628cf.md) - Complete extracted-text review.
 - [APT: Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference](source-0d72c710fa1f09933df31b6d5ff693809420252e10d81947e32ac4d02bd5fbd4.md) - Complete extracted-text review.
@@ -3103,6 +3104,7 @@
 - [Pretrained Transformers as Universal Computation Engines](source-171101f82021d382d2ae84b681839095e5eb18353fb78b78e6926193b1313a06.md) - Complete extracted-text review.
 - [Frequency-based Distortions in Contextualized Word Embeddings](source-1714239d26f868c42838aaee3953925c9b0d90e45981a8f63c0dd72138d64f43.md) - Complete extracted-text review.
 - [Memory-Efficient Differentiable Transformer Architecture Search](source-177b5993ee7fc7ce514dd92fd8139d693723406d4f9b629048e487f01925e1e3.md) - Complete extracted-text review.
+- [Analysis of Moral Judgement on Reddit](source-17ac82d4ec8f8dc087b280c4a71fbda0b3cd3d41cf712a2baecfb1ac47a9c9b9.md) - Complete extracted-text review.
 - [A Survey of Large Language Models for Code: Evolution, Benchmarking, and Future Trends](source-17ef3e1430ef29839bf6ca28d0d39b3260b61bad69775b2d917e7643e5318f1a.md) - Complete extracted-text review.
 - [Is Attention Interpretable?](source-180475302be04a5e2a9bab22a39e9d1b94451835ba81b7b77dca1e0400e18b48.md) - Complete extracted-text review.
 - [Sparse Fine-tuning for Inference Acceleration of Large Language Models](source-183a9ad358c856cbb96bf92719f082e6d7eed0f29a590023746109a6bca8d44c.md) - Complete extracted-text review.
@@ -3195,6 +3197,7 @@
 - [GUI Action Narrator: Where and When Did That Action Take Place?](source-274ba0c6b1df69f7637f6c8e4693bb5fbc47a32709acf0bf7b81a35057496cae.md) - Complete extracted-text review.
 - [WebSuite: Systematically Evaluating Why Web Agents Fail](source-277d6377681f3e4367fa57222ff010ff7512ac5cb7bd330c8691965bea897c8b.md) - Complete extracted-text review.
 - [Bayesian Interpolation](source-2789f77f9ad79154b52ec596c57d9134d51c66ea2edab089a03444fbaa87673f.md) - Complete extracted-text review.
+- [The Curious Case of Hallucinations in Neural Machine Translation](source-27933a6ac38c58158925fc9873c59010908c3c49f6f1b37ad2cea653aeb4b555.md) - Complete extracted-text review.
 - [LARP: Language-Agent Role Play for Open-World Games](source-27955948393f3fd2c39668320f2994686521295be8b23c5b8e1049df733ab9c8.md) - Complete extracted-text review.
 - [Are Pretrained Language Models Symbolic Reasoners Over Knowledge?](source-279daef98d0383f9560f8ba5252e9d9277c94d692151eec161405665880c7f4a.md) - Complete extracted-text review.
 - [Attention-Based Convolutional Neural Network for Machine Comprehension](source-27b0d60c81fe525761fc9945508a6d1202dfe7a44ec92cf14e6291073b19af75.md) - Complete extracted-text review.
@@ -3334,6 +3337,7 @@
 - [How to Bridge the Gap between Modalities: A Comprehensive Survey on Multimodal Large Language Model](source-433f2abab7a8e3fb2df43d78d68486fd2ebf45eb203c9f78c09c38a2d66353f6.md) - Complete extracted-text review.
 - [A Survey on Multimodal Benchmarks: In the Era of Large AI Models](source-435eb9842f52b07dcc3a25747aa200668ed9ba781b72eed1457dc24e8c53d44e.md) - Complete extracted-text review.
 - [PIGLeT: Language Grounding Through Neuro-Symbolic Interaction in a 3D World](source-43b5501f5a56c6eb0c5f5645c956823836519bb5aa92e0f25ea92da46d028a90.md) - Complete extracted-text review.
+- [Probing Multimodal Embeddings for Linguistic Properties: the Visual-Semantic Case](source-43e3c8736306b49a6decc6f42cab09ec7b195f5bcc59c36a683054684bc4b91a.md) - Complete extracted-text review.
 - [AudioGPT: Understanding and Generating Speech, Music, Sound, and Talking Head](source-440c14f83355c1f531f78dd2892f9a30bdc4415a2ec940b97ccda2381bc445d2.md) - Complete extracted-text review.
 - [DFM: Dialogue Foundation Model for Universal Large-Scale Dialogue-Oriented Task Learning](source-44418e80ca8355a6c1c3098bc08106433a35593ad36fe803eeae6c7a4a62aa68.md) - Complete extracted-text review.
 - [Entities as Experts: Sparse Memory Access with Entity Supervision](source-445004feb003b28cfc83f41569068a82861313694603993c940d383717b4bfbc.md) - Complete extracted-text review.
@@ -4106,6 +4110,7 @@
 - [Kernel and Rich Regimes in Overparametrized Models](source-c923ca38e3d77072eafb010ecb7ee5371bc6cc5b2d4d3b9f784e60923617187e.md) - Complete extracted-text review.
 - [The Hydra Effect: Emergent Self-repair in Language Model Computations](source-c9353382750fc9d88d7d064849625be121dd36119c49e96f4bd09b12ac308c33.md) - Complete extracted-text review.
 - [Learning the Difference that Makes a Difference with Counterfactually-Augmented Data](source-c945cdf23b045f79a446e313e42552cda24628a8c3193469803026a9a5e2390c.md) - Complete extracted-text review.
+- [One Network Fits All? Modular versus Monolithic Task Formulations in Neural Networks](source-c95ff803f4e9357eeb3d4e6840b569abab98ee27f67e50659167ab0846149710.md) - Complete extracted-text review.
 - [Can pruning make Large Language Models more efficient?](source-c994f85cef5204a47266ec1cdd177cfc1fa05fe46e75b7e823a690b093759242.md) - Complete extracted-text review.
 - [Intriguing Properties of Quantization at Scale](source-c9c46d66454e919962aee331a7f138555174948517d4aa79140599d15abeaf08.md) - Complete extracted-text review.
 - [Measuring Robustness to Natural Distribution Shifts in Image Classification](source-c9daf7367b8c47788f30a61c20765191b39eb8e4e6c83857b0af72b4a91fd7b7.md) - Complete extracted-text review.
