@@ -4,6 +4,8 @@ http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
+https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://api.crossref.org/works/10.1145/321075.321086	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	publisher-deposited reference resolved to the 1958 Dunod edition catalogue record
 https://arxiv.org/abs/2504.15253v1	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
 https://arxiv.org/abs/2504.15253v2	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
@@ -251,6 +253,7 @@ https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/tran
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
@@ -263,6 +266,7 @@ https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.o
 https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/saso-neg-final.pdf	linked from note
 https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
 https://link.springer.com/content/pdf/10.1007/BF00058655.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://link.springer.com/content/pdf/10.1023/A:1021840411064.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
 https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
