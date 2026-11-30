@@ -71,7 +71,9 @@ for key, path in db.execute('''SELECT id, reading_evidence FROM works w
     if path in notes:
         works[key] = path
 for key, path, title, url in db.execute('''SELECT id, reading_evidence,
-        json_extract(metadata,'$.title'), json_extract(metadata,'$.primary_location.pdf_url')
+        json_extract(metadata,'$.title'),
+        coalesce(nullif(json_extract(metadata,'$.primary_location.pdf_url'), ''),
+                 json_extract(metadata,'$.primary_location.landing_page_url'))
         FROM works WHERE state='source_only' '''):
     if path not in notes:
         path = direct_notes.get((key, url))
