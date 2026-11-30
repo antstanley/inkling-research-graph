@@ -3265,6 +3265,7 @@
 - [GUICourse: From General Vision Language Model to Versatile GUI Agent](source-32d38458bd313e20727b033722faba0cb0c131ce345d7401e13f7900f9172a7d.md) - Complete extracted-text review.
 - [Mask-guided Vision Transformer (MG-ViT) for Few-Shot Learning](source-32fb6403b73b896c1f40f9948f0c406a4aa7f83b69e2e123986b7dfcf6eed3b7.md) - Complete extracted-text review.
 - [Robust fine-tuning of zero-shot models](source-330fa4f1c669c82972a9077a9e71114c9dffb716cc72dd40408ebe43f05d997e.md) - Complete extracted-text review.
+- [How Decoding Strategies Affect the Verifiability of Generated Text](source-3313df3fefe15444ba94c77bd53ce3872c1e626e88889a5132d871fd110a2a68.md) - Complete extracted-text review.
 - [Generative Job Recommendations with Large Language Model](source-332b9a224e2a9d3f76b5c9ccf2294c48960487247cbb7eb409cc32b3bb784b99.md) - Complete extracted-text review.
 - [Towards Automatic Neural Architecture Search within General Super-Networks](source-3346e2191dc0840e7e51fe82460468a2f4a55d1b502a647d9814aa2b1db4be1d.md) - Complete extracted-text review.
 - [TRISHUL: Towards Region Identification and Screen Hierarchy Understanding for Large VLM based GUI Agents](source-336860c73076ef54573a5dbbd596a20a12012fe6dd7a1221faa0578f0f8e6b0f.md) - Complete extracted-text review.
@@ -3422,6 +3423,7 @@
 - [TaskWeaver: A Code-First Agent Framework](source-4f23f886aa0cc3d1d4d0d3c350c8040584799218cd94ec04712e387d9dd4f5b9.md) - Complete extracted-text review.
 - [GUI-WORLD: A Dataset for GUI-oriented Multimodal LLM-based Agents](source-4f3167b04c1656731f212c5e8fa0f7695d119abe48284d2dd958a0e476b0ad30.md) - Complete extracted-text review.
 - [When Confidence Takes the Wrong Path: Diagnosing Retrieval-State Lock-In in RAG](source-4fbc5f3972832e8dd0f034f60f6ec8822e799a7e03fd031390f5e6466d249855.md) - Complete extracted-text review.
+- [HybridQA: A Dataset of Multi-Hop Question Answering over Tabular and Textual Data](source-4fc8db70fe24716bec82f4d75160b5c9b4ea64980dce114d721368ff20da4572.md) - Complete extracted-text review.
 - [Smoothing Grounding and Reasoning for MLLM-Powered GUI Agents with Query-Oriented Pivot Tasks](source-503f730a0d14709712c7766a491de900b00b70c821b802b1e852aa43f04299ea.md) - Complete extracted-text review.
 - [TypeT5: Seq2seq Type Inference using Static Analysis](source-505d53fef60e44a6f27c1b581b04c8270c30d232d6006eb8d06a749431147cbd.md) - Complete extracted-text review.
 - [Optimizing Small Language Models for In-Vehicle Function-Calling](source-508757cc33c36741086330a26844980299da0bb810c626ca39ce273c2b7e80e0.md) - Complete extracted-text review.
@@ -3630,6 +3632,7 @@
 - [On the proper role of linguistically-oriented deep net analysis in linguistic theorizing](source-76d625a346838d893783bbd354e257ecfa28d59295f038220ee567baac9c1164.md) - Complete extracted-text review.
 - [Self-Reflection in LLM Agents: Effects on Problem-Solving Performance](source-76e93a5376b3512f9cdd21b421f689b24993a688d2e862550761771cdbf48d45.md) - Complete extracted-text review.
 - [Adaptive Restart for Accelerated Gradient Schemes](source-76fe78cfff61674e9caab73ceb35094934e66638e2078a975ad69836aa4891dd.md) - Complete extracted-text review.
+- [Entities as Experts: Sparse Memory Access with Entity Supervision](source-7715a523e13d644e011c4ca7f744076c3b4b8f955332c56af23daa3a20eece05.md) - Complete extracted-text review.
 - [Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps](source-77465de3b9f3944b906c6fc20faec308e033947fb017f9c9b20da53b35a233bb.md) - Complete extracted-text review.
 - [Exploring the Limits of ChatGPT for Query or Aspect-based Text Summarization](source-778d660a22f8dfd0a93387151c838ebc990b8bf5284179fb597bab1cb6f3492c.md) - Complete extracted-text review.
 - [Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control](source-77947fa1ef5bbef12910f65320d77694c7050baa639b916a131e5fdb2c673709.md) - Complete extracted-text review.
@@ -3707,6 +3710,7 @@
 - [Sequence-Level Knowledge Distillation](source-826456c7de784fd0ca2efbf3fde5ba527fc8559f31ad6dd64cabab2181b43153.md) - Complete extracted-text review.
 - [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](source-82912b0db10ff6e5dcc393d5e9dfab1bbcc5451dbd1a82312758d6aa8575eb23.md) - Complete extracted-text review.
 - [Benchmarking Differential Privacy and Federated Learning for BERT Models](source-82a72289ef4260f37fc01e3a7eaa1bb22f0f8f00b67197785278a080a3849575.md) - Complete extracted-text review.
+- [RetroMAE: Pre-Training Retrieval-oriented Language Models Via Masked Auto-Encoder](source-82b0355bb9e3a81e42ad0f2df3ba5f6a4641fda11079f8036dc2a8246823e661.md) - Complete extracted-text review.
 - [A Spectral Algorithm for Learning Hidden Markov Models](source-82b409aa8e2349bacfd851c8c811c40e2b81b6c5235e1f80e310251464807907.md) - Complete extracted-text review.
 - [Learning Sparse Neural Networks through $L_0$ Regularization](source-833b540cd975dc545a25ef4bbcc4740a79957dfb485dae1ccd7f82da66fb7987.md) - Complete extracted-text review.
 - [SafetyBench: Evaluating the Safety of Large Language Models with Multiple Choice Questions](source-83651d90fe96f137266f662a9c9e740ee6c8082dded93cae49e111fb97d9a406.md) - Selected abstract passages.
@@ -4338,6 +4342,7 @@
 - [How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models](source-ee23ee641c57c190d6e4e681a457ab975deae6c58810779609f2e2a558cedc6a.md) - Complete extracted-text review.
 - [Magnification Factors for the GTM Algorithm](source-ee359307af85642c6a09ac706081e8fdfbbe238f42e4e5a4200b9c36a7be5699.md) - Complete extracted-text review.
 - [Octo-planner: On-device Language Model for Planner-Action Agents](source-ee46ebdc100faace857eda74ab481a5a5cc7681536c4cf93c5a91288f46c7ffb.md) - Complete extracted-text review.
+- [HybridQA: A Dataset of Multi-Hop Question Answering over Tabular and Textual Data](source-ee8b02749a847497ff908fc1eb2f1ba6401ee9e4db48337e0ff13fd9caedb4aa.md) - Complete extracted-text review.
 - [BAE: BERT-based Adversarial Examples for Text Classification](source-ee9f4cfd9a53eeba1709d55c7dfb6de056538e0748e76c0bdd0f716ca6400d6e.md) - Selected abstract passages.
 - [Learning N:M Fine-grained Structured Sparse Neural Networks From Scratch](source-ef2b1d98fc87039f48c169ea05f373cdec10d2aff55700e45cdaeff84ed4f5ba.md) - Complete extracted-text review.
 - [Meta-learning via Language Model In-context Tuning](source-ef2e6a08aa3153e7b56e3f4a45c310a7e9a25202be5f4ce947d0b1591b3c2b98.md) - Complete extracted-text review.
