@@ -1,0 +1,43 @@
+[
+  {
+    "citing": "W2117063635",
+    "citing_sha256": "0c80585ea5d04f8dc553e89b624949afb39937826ab35d897d4efc3ca1904bcb",
+    "source_locator": "https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf#page=10",
+    "label": "[1]",
+    "related": "source-9c92bf01a05705aba3193fbd643f8dfef06d07335b0daeed1d797bb0658c8676",
+    "accepted_target": "https://proceedings.neurips.cc/paper_files/paper/1996/file/e53a0a2978c28872a4505bdb51db06dc-Paper.pdf",
+    "source_sha256": "018081ff61bca5684d7e85c718208fd023764ffb0bd958511e0462c01289944f"
+  },
+  {
+    "citing": "W2117063635",
+    "citing_sha256": "0c80585ea5d04f8dc553e89b624949afb39937826ab35d897d4efc3ca1904bcb",
+    "source_locator": "https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf#page=10",
+    "label": "[27]",
+    "related": "source-611f5c6edfc2774d12e0a58f57bbed197138619db76cbcc9f01422cf21166485",
+    "accepted_target": "https://proceedings.neurips.cc/paper_files/paper/1996/file/ae5e3ce40e0404a45ecacaaf05e5f735-Paper.pdf",
+    "source_sha256": "31d0c4f569371e98aee0182884cf00fad6f3592331e8163daaa17732815c3a5d"
+  },
+  {
+    "citing": "W2117063635",
+    "citing_sha256": "0c80585ea5d04f8dc553e89b624949afb39937826ab35d897d4efc3ca1904bcb",
+    "source_locator": "https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf#page=10",
+    "label": "[28]",
+    "related": "source-2f96b30288cf6325e798472a1b112bb7c84c35cacc72686980a407207b5e4c1d",
+    "accepted_target": "https://proceedings.neurips.cc/paper_files/paper/1995/file/7cce53cf90577442771720a370c3c723-Paper.pdf",
+    "source_sha256": "a05f32fcd15ae913aaa824b142c94dac3089adbcc692a19575c2342fa302945f"
+  },
+  {
+    "related": "source-3debfd131531314098f0c8e1929debe8288c278aa5926dee2eed02230cc49aab",
+    "source_sha256": "4670d3cd1d5c8cc40800bc8519ae6106cee6f5600e8e2a1b81aaba766434f105",
+    "source_url": "https://glizen.com/radfordneal/ftp/mc-gp.pdf",
+    "pinned_arxiv_sha": "703a6d1ad34f72bafd26bf1288cbebfb0b1515d3663d0564df6bd85c89e36fc1",
+    "pinned_arxiv_url": "https://arxiv.org/pdf/physics/9701026v2",
+    "withdrawn_form": "https://arxiv.org/abs/physics/9701026v1"
+  },
+  {
+    "related": "source-8a7bb647faf383163b2ad5ab606bff03895abc7f1d22646808920cd8690e8588",
+    "official_title_record": "https://is.mpg.de/ei/publications/1509",
+    "pdf_url": "https://www.aoml.noaa.gov/ftp/pub/phod/thacker/SSAmanifoldPapers/SchoelkopfSmolaMueller1996.pdf",
+    "pdf_status": 403
+  }
+]

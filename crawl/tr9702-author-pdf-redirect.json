@@ -1,0 +1,13 @@
+{
+  "printed_url": "https://www.cs.toronto.edu/~radford/ftp/mc-gp.pdf",
+  "prior_source_id": "source-4da2c0ada3037d9b4ae042bff33618a65f5ec9baafcbff72d233f07e4fd79a1e",
+  "http_status_chain": [
+    301,
+    200
+  ],
+  "target_url": "https://glizen.com/radfordneal/ftp/mc-gp.pdf",
+  "source_id": "source-3debfd131531314098f0c8e1929debe8288c278aa5926dee2eed02230cc49aab",
+  "source_sha256": "4670d3cd1d5c8cc40800bc8519ae6106cee6f5600e8e2a1b81aaba766434f105",
+  "verified_shortest_depth": 4,
+  "request_date": "Mon, 30 Nov 2026 18:35:36 GMT"
+}
