@@ -1,6 +1,7 @@
 """Package the local citation table and academic checkpoint for the offline explorer."""
 import argparse
 import gzip
+from hashlib import sha256
 from pathlib import Path
 import re
 import sqlite3
@@ -11,7 +12,7 @@ import tempfile
 from collections import defaultdict
 from urllib.parse import unquote, urldefrag, urlsplit
 
-from explorer_format import serialize_graph
+from explorer_format import note_label, serialize_graph
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'graph'
@@ -22,6 +23,7 @@ from public_fetch import referral_restriction
 DOI_PROXY = 'https://doi.org/'
 DOI_NAME = re.compile(r'10\.[0-9]+(?:\.[0-9]+)*/[^?#\s]+')
 DOI_ASCII_CASE = str.maketrans('ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz')
+PINNED_ARXIV = re.compile(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5}v\d+)(?:\.pdf)?')
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--scratch', type=Path)
@@ -45,10 +47,10 @@ note_resources = {}
 reviewed_editions = {}
 for note in (ROOT/'notes').rglob('*.md'):
     text = note.read_text()
-    title = re.search(r'^title: (.+)$',text,re.M)
+    title = note_label(text)
     if title:
         path = str(note.relative_to(ROOT))
-        notes[path] = title[1].strip('"')
+        notes[path] = title
         resource = re.search(r'^resource: (.+)$', text, re.M)
         if resource:
             url = resource[1].strip('"\'')
@@ -56,9 +58,13 @@ for note in (ROOT/'notes').rglob('*.md'):
             digest = re.search(r'^source_sha256: ([0-9a-f]{64})$', text, re.M)
             if digest:
                 reviewed_editions[(url, digest[1])] = path
-        edition = re.search(r'^source_id: (source-[0-9a-f]{64})$', text, re.M)
-        if resource and edition and note.stem == edition[1]:
-            direct_notes[(edition[1], url)] = path
+            edition = re.search(r'^source_id: (source-[0-9a-f]{64})$', text, re.M)
+            # Some partial notes record coverage and a digest without a source_id field.
+            source_id = edition[1] if edition else None
+            if not source_id and digest and note.stem.startswith('source-'):
+                source_id = 'source-' + sha256(url.encode()).hexdigest()
+            if source_id == note.stem:
+                direct_notes[(source_id, url)] = path
 works = {}
 titles = dict(notes)
 for key, title in db.execute("SELECT id, json_extract(metadata,'$.title') FROM works WHERE id LIKE 'W%'"):
@@ -111,6 +117,20 @@ for row in verified_rows:
     edition = re.fullmatch(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5})(v\d+)(?:\.pdf)?', resource)
     if edition and edition[1] == family[1] and family[2] in (None, edition[2]):
         arxiv_families.add('https://arxiv.org/abs/' + family[1])
+
+# Preserve the original citation URL in the edge table. The explorer can open a
+# specific rendition when that exact citation has a verified source binding.
+pinned_citations = {}
+for citing_note, target, locator, relation, work in db.execute('''
+        SELECT e.citing_note, e.target, e.source_locator, e.relation, w.id
+        FROM graph_edges e JOIN works w ON w.id=e.cited_work
+        WHERE e.state='enqueued' AND w.state='source_only'
+          AND e.target GLOB 'https://arxiv.org/abs/*v[0-9]*'
+          AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
+    edition = PINNED_ARXIV.fullmatch(note_resources.get(works.get(work), ''))
+    if edition and target == 'https://arxiv.org/abs/' + edition[1]:
+        pinned_citations[(citing_note, target, locator, relation)] = work
+
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
 if index_occurrences.is_file():
     arxiv_families.update(
@@ -219,11 +239,13 @@ for source,target in db.execute('''SELECT DISTINCT coalesce(a.canonical_id,a.id)
     edges.add((node(source),node(target),1))
 excluded_rows = citation_exclusions(ROOT/'crawl/excluded-citations.tsv')
 for row in citation_rows(PAGE/'citations.tsv'):
-    if citation_key(row) not in excluded_rows:
-        source, target, locator = (row[key] for key in ('citing_note', 'target', 'source_locator'))
+    key = citation_key(row)
+    if key not in excluded_rows:
+        source, target, locator, _ = key
         if locator in corrected_locators:
             work = Path(source).stem if source.startswith('notes/') else source
             source = citing_editions.get((work, locator, correction_target(target)), source)
+        target = pinned_citations.get(key, target)
         edges.add((node(source),node(target),0))
 payload = serialize_graph(nodes, edges)
 (PAGE/'explorer-data.gz').write_bytes(gzip.compress(payload,mtime=0))

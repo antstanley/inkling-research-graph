@@ -7,6 +7,8 @@ import sys
 from pathlib import Path
 from urllib.parse import urldefrag
 
+from explorer_format import note_label
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'webcrawl'))
 from citation_table import citation_rows, manifest_path
@@ -18,10 +20,10 @@ graph = ROOT / "graph"
 notes = {}
 for path in sorted((ROOT / 'notes').rglob('*.md')):
     source = path.read_text()
-    title = re.search(r'^title: (.+)$', source, re.M)
+    title = note_label(source)
     resource = re.search(r'^resource: (.+)$', source, re.M)
     if title and resource and not referral_restriction(resource[1].strip('"\'')):
-        notes[str(path.relative_to(ROOT))] = title[1].strip('"')
+        notes[str(path.relative_to(ROOT))] = title
 
 def resource_key(url):
     match = re.fullmatch(r'https?://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{4,5}(?:v\d+)?)(?:\.pdf)?/?(?:[?#].*)?', url)

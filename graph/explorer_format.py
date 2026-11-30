@@ -1,7 +1,18 @@
 """Encode explorer labels and sorted citation edges for the offline viewer."""
 
 import json
+import re
 import struct
+
+
+def note_label(text):
+    title = re.search(r'^title: (.+)$', text, re.M)
+    if not title:
+        return None
+    label = title[1].strip('"')
+    if re.search(r'^review_scope: ["\']?Partial\b', text, re.M | re.I):
+        label += ' · partial review'
+    return label
 
 
 def append_unsigned(buffer, value):
