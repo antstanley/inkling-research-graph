@@ -39,6 +39,7 @@
   const config = await execute(["python3", "webcrawl/public_fetch.py", "--check-config"]);
   if (config.exit_code !== 0) throw new Error(config.output);
   const dns = new Map();
+  const transportRetryAt = () => Date.now() / 1000 + 120;
   const resolve = async ({ host, port, label, url }) => {
     const key = host + ":" + port;
     if (!dns.has(key)) {
@@ -48,7 +49,7 @@
           "https://dns.google/resolve?name=" + label + "&type=" + type,
         ])));
         if (responses.some((response) => response.exit_code !== 0)) {
-          return { error: "Public DNS lookup failed", deferred_until: Date.now() / 1000 + 120 };
+          return { error: "Public DNS lookup failed", deferred_until: transportRetryAt() };
         }
         const pin = await execute([
           "python3", "webcrawl/public_fetch.py", url, "--answers",
@@ -63,9 +64,8 @@
     }
     return dns.get(key);
   };
-  const retrieve = async (url, body) => {
+  const retrieve = async (url, body, redirects) => {
     let current = url;
-    const redirects = [];
     for (let hop = 0; hop <= 6; hop += 1) {
       const validation = await execute(["python3", "webcrawl/public_fetch.py", current]);
       if (validation.exit_code !== 0) {
@@ -98,7 +98,10 @@
       const lines = response.output.split("\n");
       const start = lines.findIndex((line) => /^\d{3}$/.test(line));
       if (start < 0 || !/^\d+$/.test(lines[start + 1] || "")) {
-        return { exitcode: response.exit_code || 1, errormsg: "Transport metadata unavailable", redirects };
+        return {
+          exitcode: response.exit_code || 1, errormsg: "Transport metadata unavailable", redirects,
+          url_effective: destination.url, deferred_until: transportRetryAt(),
+        };
       }
       const http_code = Number(lines[start]);
       const exitcode = Number(lines[start + 1]);
@@ -132,10 +135,14 @@
 
   const fetched = await Promise.all(urls.map(async (url, index) => {
     const body = directory + "/" + index;
+    const redirects = [];
     try {
-      return { url, body, metadata: await retrieve(url, body) };
+      return { url, body, metadata: await retrieve(url, body, redirects) };
     } catch {
-      return { url, body, metadata: { exitcode: 1, errormsg: "Transport response could not be decoded" } };
+      return { url, body, metadata: {
+        exitcode: 1, errormsg: "Transport response could not be decoded", redirects,
+        url_effective: redirects.at(-1)?.target || url, deferred_until: transportRetryAt(),
+      } };
     }
   }));
   const results = [];

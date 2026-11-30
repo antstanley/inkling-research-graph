@@ -157,6 +157,7 @@ https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=625	https://nr.no/en/publication/955970	MacKay names exact 1997 report 917 second edition and verifies the edition cited at the GPML locator.
 https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=1	https://eric.ed.gov/?id=ED276754	ERIC catalogues the same May 1986 UC San Diego technical report as ED276754
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
@@ -194,6 +195,7 @@ https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/th
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
 https://gaussianprocess.org/gpml/chapters/RW.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://gaussianprocess.org/gpml/chapters/RW.pdf#page=241	https://nr.no/en/publication/955970	Norwegian Computing Center 1997 report 917 catalogue, confirmed second edition, no full text credit.
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
 https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README companion link
 https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	linked from note
@@ -255,6 +257,8 @@ https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
+https://nr.no/en/publication/955970/	https://hdl.handle.net/11250/3156528	Official publisher catalogue links the institutional archive under ARKIV
+https://nr.no/en/publication/955970/	https://www.nb.no/items/4c55ecdb1b05c228486e3ae8a7187e9c?page=1&searchText=A+Review+of+Gaussian+random+fields+and+correlation+functions	Official publisher catalogue links the National Library viewer under FULLTEKST
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
