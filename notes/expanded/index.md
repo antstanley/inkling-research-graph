@@ -62,10 +62,14 @@
 - [Modeling annotated data](W2020842694.md) - Complete extracted-text review.
 - [CloneCloud: elastic execution between mobile device and cloud](W2023380813.md) - Complete extracted-text review.
 - [Pitfalls of agent-oriented development](W2028476706.md) - Complete extracted-text review.
+- [Employing the centering theory in pronoun resolution from the semantic perspective](W2034284413.md) - Complete extracted-text review.
 - [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
+- [BestCut: a graph algorithm for coreference resolution](W2038041099.md) - Complete extracted-text review.
 - [Spark SQL: Relational Data Processing in Spark](W2038412523.md) - Complete extracted-text review.
+- [Accurate semantic class classifier for coreference resolution](W2041325432.md) - Complete extracted-text review.
 - [Maps of Bounded Rationality: Psychology for Behavioral Economics](W2043787485.md) - Complete extracted-text review.
 - [Learning the hidden structure of speech](W2046432185.md) - Complete extracted-text review.
+- [Multi-lingual coreference resolution with syntactic features](W2046731689.md) - Complete extracted-text review.
 - [The Foreground–Background queue: A survey](W2073219414.md) - Complete extracted-text review.
 - [The Proof and Measurement of Association between Two Things](W2078483536.md) - Complete extracted-text review.
 - [Accelerated high-performance computing through efficient multi-process GPU resource sharing](W2082453115.md) - Complete extracted-text review.
@@ -76,11 +80,13 @@
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
 - [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
 - [The Singular Value Decomposition: Its Computation and Some Applications](W2098502158.md) - Complete extracted-text review.
+- [Bootstrapping path-based pronoun resolution](W2099115159.md) - Complete extracted-text review.
 - [Recognizing players' activities and hidden state](W2100404728.md) - Complete extracted-text review.
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
 - [Practical prediction and prefetch for faster access to applications on mobile phones](W2102346651.md) - Complete extracted-text review.
 - [An introduction to hidden Markov models](W2105594594.md) - Complete extracted-text review.
+- [Unsupervised Learning of Contextual Role Knowledge for Coreference Resolution](W2109286446.md) - Complete extracted-text review.
 - [Finding Structure in Time](W2110485445.md) - Complete extracted-text review.
 - [First draft of a report on the EDVAC](W2117489143.md) - Complete extracted-text review.
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
@@ -3134,6 +3140,7 @@
 - [LARP: Language-Agent Role Play for Open-World Games](source-27955948393f3fd2c39668320f2994686521295be8b23c5b8e1049df733ab9c8.md) - Complete extracted-text review.
 - [Are Pretrained Language Models Symbolic Reasoners Over Knowledge?](source-279daef98d0383f9560f8ba5252e9d9277c94d692151eec161405665880c7f4a.md) - Complete extracted-text review.
 - [Attention-Based Convolutional Neural Network for Machine Comprehension](source-27b0d60c81fe525761fc9945508a6d1202dfe7a44ec92cf14e6291073b19af75.md) - Complete extracted-text review.
+- [Bayesian Back-Propagation](source-27fe8666a73ba356920bb0937ee51b6e51145add7118bb75d32bb5be322c72be.md) - Selected source passages.
 - [PAC-Bayesian Stochastic Model Selection](source-281b2559b8b87b0065978fb4863c13f673838c4cd839ae26969a8955da3abfc7.md) - Complete extracted-text review.
 - [SLURP: A Spoken Language Understanding Resource Package](source-285c8f7586d485699c64529f404d4fff3abf91c723f05d3fcf7fb978db1d8a2d.md) - Complete extracted-text review.
 - [DoctorGLM: Fine-tuning your Chinese Doctor is not a Herculean Task](source-285f1db32ca487f491d5d626cf081f9b86be6e3d1fcfbc0f7f840ad1bb121825.md) - Complete extracted-text review.
@@ -3315,6 +3322,7 @@
 - [Grounding Open-Domain Instructions to Automate Web Support Tasks](source-4accf2b263e34211ee44a74c65518ae1d080ff707e8c3f83e84b2e7028b4f214.md) - Complete extracted-text review.
 - [The Evidence Framework Applied to Classification Networks](source-4ae6cbdd2d1fc4a0ec47fd7fa7d4954936c5b812d5250f4ec8dfc5263337744b.md) - Complete extracted-text review.
 - [Localizing Paragraph Memorization in Language Models](source-4b15eead9f32f4f9ef7006b40cc42549802b7c1feb0c546efdea686983945154.md) - Complete extracted-text review.
+- [Using the Nyström Method to Speed Up Kernel Machines](source-4b2252accfd64b781134d4029bdfc8fe349cfd858ad3697bd44004876fc9a08e.md) - Source-linked findings.
 - [A Multimodal Automated Interpretability Agent](source-4b60964ed9c3fb769f349fb914446880d07ba4019c8629f400c0908ead77fc03.md) - Complete extracted-text review.
 - [Octopus v4: Graph of language models](source-4b71f42cf5e0e437b97fec8a3098b9cbf02674dc778377ce500893fae7b02885.md) - Complete extracted-text review.
 - [Reinforcement Learning in Healthcare: A Survey](source-4b79538614438e233dda90d8038b8fc552a5e55271f5eacabb51751be202cc42.md) - Complete extracted-text review.
