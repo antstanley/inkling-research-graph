@@ -124,15 +124,21 @@ for row in verified_rows:
 # Preserve the original citation URL in the edge table. The explorer can open a
 # specific rendition when that exact citation has a verified source binding.
 source_citations = {}
-for citing_note, target, locator, relation, work in db.execute('''
-        SELECT e.citing_note, e.target, e.source_locator, e.relation, w.id
+for citing_note, target, locator, relation, work, landing, pdf in db.execute('''
+        SELECT e.citing_note, e.target, e.source_locator, e.relation, w.id,
+               json_extract(w.metadata,'$.primary_location.landing_page_url'),
+               json_extract(w.metadata,'$.primary_location.pdf_url')
         FROM graph_edges e JOIN works w ON w.id=e.cited_work
         WHERE e.state='enqueued' AND w.state='source_only'
           AND e.target GLOB 'https://*'
           AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
     resource = note_resources.get(works.get(work), '')
     edition = PINNED_ARXIV.fullmatch(resource)
-    if target == resource or (edition and target == 'https://arxiv.org/abs/' + edition[1]):
+    publisher_landing = False
+    if target == landing and pdf and resource == pdf:
+        host = urlsplit(resource).hostname or ''
+        publisher_landing = host == urlsplit(target).hostname and not re.search(r'(^|\.)arxiv\.org$', host)
+    if target == resource or publisher_landing or (edition and target == 'https://arxiv.org/abs/' + edition[1]):
         source_citations[(citing_note, target, locator, relation)] = work
 
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
