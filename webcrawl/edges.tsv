@@ -2,6 +2,7 @@ source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
 https://aclanthology.org/2024.acl-long.702.pdf	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
+https://aclanthology.org/2024.acl-long.702.pdf#page=1	https://github.com/oneal2000/DRAGIN/tree/main	DRAGIN ACL 2024 proceedings footnote 1 prints the authors’ public project branch
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
@@ -206,6 +207,8 @@ https://doi.org/10.1145/3121264.3121266	https://www.researchgate.net/publication
 https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=1	https://github.com/Deriq-Qian-Dong/DecoupledRAG	The exact WWW 2025 DecoupledRAG proceedings PDF prints the public project repository in its first-page footnote
 https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf	https://www.rand.org/pubs/reports/R313.html	linked from note
+https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
@@ -302,6 +305,7 @@ https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https:/
 https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa84fee5656d9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1999/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
@@ -358,9 +362,15 @@ https://www.aqiri.org/assets/library/creating-standards.pdf	https://en.wikipedia
 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
 https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf	linked from note
 https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf	https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.cs.columbia.edu/~blei/publications.html	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
 https://www.cs.toronto.edu/~hinton/absps/colt93.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://api.crossref.org/works/10.1090/S0002-9904-1967-11751-8	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf	linked from note
 https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	https://www.doi.org/the-identifier/resources/handbook	linked from note
 https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.gatsby.ucl.ac.uk/publications/papers/index.html	linked from note
@@ -394,6 +404,8 @@ https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedbac
 https://www.southampton.ac.uk/~sqc/listP/TNN1991-2-2.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.usenix.org/legacy/event/usenix03/tech/full_papers/chen/chen.pdf	https://www.pdl.cmu.edu/PDL-FTP/Storage/FIFOqueues-SOSP23.pdf	linked from note
 https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf	https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	linked from note
+https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf	https://www.epfl.ch/labs/la/wp-content/uploads/2018/08/SVDcomputation.pdf	linked from note
 https://zoo.cs.yale.edu/classes/cs671/12f/12f-papers/legg%2Bhutter-universal.pdf	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/be83ab3ecd0db773eb2dc1b0a17836a1-Paper-round2.pdf	linked from note
 notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
 notes/papers/autellix.md	https://github.com/langchain-ai/langgraph	bibliography

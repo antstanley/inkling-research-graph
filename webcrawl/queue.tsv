@@ -2904,13 +2904,13 @@ https://ai.meta.com/blog/meta-llama-3-1	4	summarized	notes/web/sol/source-042479
 https://ai.meta.com/blog/responsible-ai-connect-2024	4	summarized	notes/web/sol/source-aa6370e53aaad6f1.md	
 https://ai.meta.com/blog/together-ai-llamacoder	4	summarized	notes/web/sol/source-b5aefc824e9ff499.md	
 https://ai.meta.com/opensourceai	4	summarized	notes/web/sol/source-df1b4ec534957668.md	
-https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations	5	summarized	notes/web/sol/source-1f33464cd3321e1b.md	
+https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations	4	summarized	notes/web/sol/source-1f33464cd3321e1b.md	
 https://ai.meta.com/resources	4	summarized	notes/web/sol/source-2de53b4cd540b787.md	
 https://ai.meta.com/results?content_types%5B0%5D=publication	4	summarized	notes/web/sol/source-2a18d6fec30ea527.md	
 https://ai.meta.com/static-resource/responsible-use-guide	4	summarized	notes/web/sol/source-d09d84f3066b2ced.md	
 https://ai.stanford.edu/~amaas/data/sentiment		summarized	notes/web/sol/source-d18e49751f6e511d.md	
 https://ai.stanford.edu/~ang/papers/icml00-irl.pdf	4	summarized	notes/web/sol/source-52e1622ed73a4e96.md	
-https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf		summarized	notes/expanded/source-184e18216b32154d7878393dfc6de9ec15934bc76ae1a6ba67d97bd492f84b64.md	
+https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf		summarized	notes/expanded/source-184e18216b32154d7878393dfc6de9ec15934bc76ae1a6ba67d97bd492f84b64.md	https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
 https://ai2-website.s3.amazonaws.com/publications/aristo-milestone.pdf		summarized	notes/expanded/W3122807568.md	
 https://aibrix.github.io/	4	summarized	notes/web/sol/source-7f2cc75dc91f1c78.md	
 https://aibrix.github.io/posts/2024-11-12-v0.1.0-release	4	summarized	notes/web/sol/source-28ad6c31cb97823e.md	
@@ -3933,6 +3933,7 @@ https://anydayguide.com/calendar/1898	4	summarized	notes/web/sol/source-e2d10432
 https://aosabook.org/en/index.html		summarized	notes/web/sol/source-37eb29c4f8c89daa.md	
 https://apanwariisc.github.io/publications/asplos-2025-vattention/vattention-asplos25.pdf		summarized	notes/expanded/W4407217670.md	
 https://api.crossref.org/works/10.1002/9781118589397.ch8	5	pending		https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000 | https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf | https://publishwhatyoupay.no/sites/default/files/import/DistPubServNeedsDiffer_JPubE_August10.pdf
+https://api.crossref.org/works/10.1090/S0002-9904-1967-11751-8		pending		https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
 https://api.crossref.org/works/10.1109/iccad66269.2025.11240685		pending		https://arxiv.org/pdf/2402.10787v2
 https://api.crossref.org/works/10.1145/3295748		pending		https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf
 https://api.crossref.org/works/10.4018/IJDWM.298005		summarized	notes/expanded/W4224103871.md	
@@ -4146,7 +4147,34 @@ https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%85%
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%86%D8%A7%D9%88%D8%B1%D9%88%D9%8A%D8%A9	4	summarized	notes/web/sol/source-69221d155846223c.md	
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%86%D8%AF%D9%8A%D8%A8%D9%84%D9%8A_%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9	4	summarized	notes/web/sol/source-72fb9f38ddc59c29.md	
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC%D9%8A%D8%A9	4	summarized	notes/web/sol/source-f3601e07d48a5a70.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%86%D9%8A%D8%A8%D8%A7%D9%84%D9%8A%D8%A9	4	summarized	notes/web/sol/source-477c571a197b6314.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9	4	summarized	notes/web/sol/source-e0d3b12ac1c40e8d.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%87%D9%88%D8%B3%D9%8A%D8%A9	4	summarized	notes/web/sol/source-eae534c26a102522.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%87%D9%88%D9%84%D9%86%D8%AF%D9%8A%D8%A9	4	summarized	notes/web/sol/source-90f689b50f7ee1ff.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%88%D9%8A%D9%84%D8%B2%D9%8A%D8%A9	4	summarized	notes/web/sol/source-5b2eaa24c4db7cea.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9	4	summarized	notes/web/sol/source-beb17c67ceb03840.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%8A%D8%AF%D9%8A%D8%B4%D9%8A%D8%A9	4	summarized	notes/web/sol/source-226732bbdb632c67.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86%D9%8A%D8%A9	4	summarized	notes/web/sol/source-3c670029a69a71a3.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9_%D8%A7%D9%84%D9%81%D8%A7%D9%86%D8%AA%D9%8A%D8%A9	4	summarized	notes/web/sol/source-152ac176681d0add.md	
 https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A	3	summarized	notes/web/sol/source-fa86f94192a96f7a.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%81%D8%AA%D8%A7%D8%AD_%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF	4	summarized	notes/web/sol/source-e46235c3ad276705.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9_%D9%84%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1	4	summarized	notes/web/sol/source-29fb139be1bca426.md	
+https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85_%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3%D9%8A_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A_%D9%84%D8%AA%D8%B1%D9%82%D9%8A%D9%85_%D8%A7%D9%84%D9%83%D8%AA%D8%A8	4	summarized	notes/web/sol/source-23186c8d4e76739e.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%84%D9%8A_(%D9%84%D8%BA%D8%A9)	4	summarized	notes/web/sol/source-75456f5c431b24c4.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%8A%D8%AA	4	summarized	notes/web/sol/source-9c91526e2fab86d3.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%AA%D8%B1_%D8%A5%D9%81_%D8%A5%D8%B3	4	summarized	notes/web/sol/source-48fc97a81b109c46.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%AB_%D9%81%D8%B1%D9%8A%D8%AF	4	summarized	notes/web/sol/source-e54873c9f4e76d37.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%AB_%D9%85%D8%AA%D8%B9%D8%AF%D8%AF_%D8%A7%D9%84%D9%88%D8%AC%D9%87%D8%A7%D8%AA	4	summarized	notes/web/sol/source-8ffac0a62722cd33.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%AD%D8%AB_%D8%B4%D8%A7%D9%85%D9%84	4	summarized	notes/web/sol/source-7455dc4475d1d21e.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9_%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9	4	summarized	notes/web/sol/source-5ef818697c508779.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%B3%D8%AA%D8%AC%D8%B1%D9%8A_%D8%A5%D8%B3_%D9%83%D9%8A%D9%88_%D8%A5%D9%84	4	summarized	notes/web/sol/source-0795308ed8f18a39.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%83%D9%85%D9%88%D9%84	4	summarized	notes/web/sol/source-17d5d9b0c0cd6cdc.md	
+https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%86%D9%8A%D8%B2%D9%8A%D8%A7_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9	4	summarized	notes/web/sol/source-b225e2edd8b69d6b.md	
+https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8_%D8%A7%D9%84%D8%A8%D8%A7%D9%8A%D8%AA%D8%A7%D8%AA	4	summarized	notes/web/sol/source-724c3d1bd3a49262.md	
+https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D9%81:%D8%A3%D9%8A%D8%B2%D9%88_639	4	summarized	notes/web/sol/source-8f82022c26fdd6aa.md	
+https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D9%81:%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9_%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2	4	summarized	notes/web/sol/source-17624824a177b9ef.md	
+https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D9%81:%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF_%D8%A8%D9%85%D8%B5%D8%A7%D8%AF%D8%B1_%D8%A8%D8%A7%D9%84%D9%84%D8%BA%D8%A9_%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9_(fr)	4	summarized	notes/web/sol/source-dd05e01b1c2276fd.md	
+https://ar.wikipedia.org/wiki/%D8%AA%D8%B5%D9%86%D9%8A%D9%81:%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D8%A7%D8%AA_%D8%B3%D9%86%D8%A9_1996	4	summarized	notes/web/sol/source-19a011d3d19266ee.md	
 https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D9%85%D9%88%D8%B2_%D8%A3%D9%8A%D8%B2%D9%88_639-1	3	summarized	notes/web/sol/source-68acdd596888f7c7.md	
 https://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian		summarized	notes/web/sol/source-14773afeae82d6ac.md	
 https://arak29.org/gotoroot/eastern-modern-armenian	4	summarized	notes/web/sol/source-7f0cc2400a880a02.md	
@@ -5999,6 +6027,24 @@ https://books.google.co.za/books?id=WqXbCgAAQBAJ&pg=PT205&redir_esc=y		summarize
 https://books.google.co.za/books?id=WxULAQAAMAAJ&redir_esc=y		summarized	notes/web/sol/source-fb84d7f61e1bbbe1.md	
 https://books.google.co.za/books?id=WxsrAAAAIAAJ&redir_esc=y		summarized	notes/web/sol/source-eaab565f1af6aa1f.md	
 https://books.google.co.za/books?id=Wzer287R2hkC&dq=Italian+orthography&pg=PA10&redir_esc=y		summarized	notes/web/sol/source-8a72bb69884ec476.md	
+https://books.google.co.za/books?id=X2XpddVB0l0C&pg=PA72&redir_esc=y		summarized	notes/web/sol/source-98df6975258c7cee.md	
+https://books.google.co.za/books?id=X4NpAgAAQBAJ&pg=PA503&redir_esc=y		summarized	notes/web/sol/source-c195085daf03a9e5.md	
+https://books.google.co.za/books?id=X8iAAgAAQBAJ&redir_esc=y		summarized	notes/web/sol/source-bff2c5ff971115ee.md	
+https://books.google.co.za/books?id=X9PGRaZt-zcC&pg=PA436&redir_esc=y		summarized	notes/web/sol/source-733f6e3bf22ecee2.md	
+https://books.google.co.za/books?id=XEtiAAAAMAAJ&redir_esc=y		summarized	notes/web/sol/source-664690d5874ee2eb.md	
+https://books.google.co.za/books?id=XFKYdKGSEiAC&redir_esc=y		summarized	notes/web/sol/source-23a2ae26342500a9.md	
+https://books.google.co.za/books?id=XGUFngEACAAJ&redir_esc=y		summarized	notes/web/sol/source-7637f732c7cd6c04.md	
+https://books.google.co.za/books?id=XGasMbSR-8gC&pg=PA86&redir_esc=y		summarized	notes/web/sol/source-9be6cdfdd97a2d0b.md	
+https://books.google.co.za/books?id=XIG8ZDzuAHcC&dq=uyghur+vowel+harmony&pg=PA78&redir_esc=y		summarized	notes/web/sol/source-88bf6a977d1ca9dc.md	
+https://books.google.co.za/books?id=XVutDwAAQBAJ&dq=Uzbek+language+in+Pakistan&pg=PA61&redir_esc=y		summarized	notes/web/sol/source-523cb390720e4c76.md	
+https://books.google.co.za/books?id=XWPE1-OpxF4C&redir_esc=y		summarized	notes/web/sol/source-cab75a75bb3b53cd.md	
+https://books.google.co.za/books?id=XYrG07qQDxkC&pg=PA100&redir_esc=y		summarized	notes/web/sol/source-0faeecdcf9073323.md	
+https://books.google.co.za/books?id=XYrG07qQDxkC&redir_esc=y		summarized	notes/web/sol/source-7e10492600a58cec.md	
+https://books.google.co.za/books?id=XYteDwAAQBAJ&pg=PA175&redir_esc=y		summarized	notes/web/sol/source-30759e79eaa4e9ba.md	
+https://books.google.co.za/books?id=X_Zt4JBNjt4C&redir_esc=y		summarized	notes/web/sol/source-5b8edbb87326a93c.md	
+https://books.google.co.za/books?id=XgRrh2M08p0C&redir_esc=y		summarized	notes/web/sol/source-ed516670da18459b.md	
+https://books.google.co.za/books?id=XguXDwAAQBAJ&dq=eastern+orthodox+christians+%22300+million%22&pg=PA105&redir_esc=y		summarized	notes/web/sol/source-9fa2048c6d80b195.md	
+https://books.google.co.za/books?id=Xo2MGkyEfbMC&redir_esc=y		summarized	notes/web/sol/source-477addfa006f7ec0.md	
 https://books.google.com/?hl=en		summarized	notes/web/sol/source-a8a93b45fe65e131.md	
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	4	summarized	notes/web/sol/source-ebd73797087da710.md	
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	4	summarized	notes/web/sol/source-a1d8b74324f1b090.md	
@@ -6666,7 +6712,7 @@ https://cohere.com/blog/command-a	5	summarized	notes/web/sol/source-76ee44e203c6
 https://cohere.com/blog/inside-cohere-model-vault-building-verifiable-confidential-ai-inference		summarized	notes/web/sol/source-f8cf633b9ff6be2d.md	
 https://cohere.com/blog/meet-north	7	summarized	notes/web/sol/source-5f0b32e347ffe969.md	
 https://cohere.com/blog/north-eap	6	summarized	notes/web/sol/source-3cd9f5ebf437b557.md	
-https://cohere.com/blog/rag-is-here-to-stay		summarized	notes/web/sol/source-87144ea4f64f3662.md	
+https://cohere.com/blog/rag-is-here-to-stay	4	summarized	notes/web/sol/source-87144ea4f64f3662.md	
 https://cohere.com/command	4	summarized	notes/web/sol/source-8e3aac8ac98390ba.md	
 https://cohere.com/compass	5	summarized	notes/web/sol/source-2c9a5d75db2f35a3.md	
 https://cohere.com/customer-stories/ada	5	summarized	notes/web/sol/source-29d33ce89c8d8565.md	
@@ -6825,7 +6871,7 @@ https://containertoolbx.org/doc	4	summarized	notes/web/sol/source-2b622a2459be9e
 https://containertoolbx.org/goals	4	summarized	notes/web/sol/source-178645bce7cdb387.md	
 https://containertoolbx.org/install	4	summarized	notes/web/sol/source-a0fe4defa33adcdf.md	
 https://containertoolbx.org/use	4	summarized	notes/web/sol/source-8dc1a190de45b7bc.md	
-https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	4	summarized	notes/expanded/source-02ad7599b8407c45335d5af9b6795c496a79ff8d8d16d9b8a921834d8d2ff9ab.md	
+https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	4	summarized	notes/expanded/source-02ad7599b8407c45335d5af9b6795c496a79ff8d8d16d9b8a921834d8d2ff9ab.md	https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf
 https://context7.com/	4	summarized	notes/web/sol/source-1cc97d3135c68aaf.md	
 https://contributors.home-assistant.io/core/development/versioning		summarized	notes/web/sol/source-979cac6f0c76bc91.md	
 https://copilot.com/		summarized	notes/web/sol/source-8464b249ed367e9f.md	
@@ -7164,8 +7210,8 @@ https://creativecommons.org/licenses/by-sa/4.0	4	summarized	notes/web/sol/source
 https://creativecommons.org/licenses/by/3.0	4	summarized	notes/web/sol/source-bf244986c4a51383.md	
 https://creativecommons.org/licenses/by/3.0/deed.ja	4	summarized	notes/web/sol/source-36f77f837130e2d7.md	
 https://creativecommons.org/licenses/by/3.0/us/deed.en	5	summarized	notes/web/sol/source-64b89fd8e973bf12.md	
-https://creativecommons.org/licenses/by/4.0	4	summarized	notes/web/sol/source-54895d592300bdd2.md	
-https://creativecommons.org/licenses/by/4.0/legalcode.en	5	summarized	notes/web/sol/source-fc76e5194e160ec5.md	
+https://creativecommons.org/licenses/by/4.0	3	summarized	notes/web/sol/source-54895d592300bdd2.md	
+https://creativecommons.org/licenses/by/4.0/legalcode.en	4	summarized	notes/web/sol/source-fc76e5194e160ec5.md	
 https://creativecommons.org/licenses/list.en	4	summarized	notes/web/sol/source-11d807dec40e4240.md	
 https://creativecommons.org/publicdomain/list.en	4	summarized	notes/web/sol/source-b878f54a6ad4d983.md	
 https://creativecommons.org/publicdomain/zero/1.0	3	summarized	notes/web/sol/source-f96234b795f3267e.md	
@@ -10264,7 +10310,118 @@ https://docs.nvidia.com/dynamo/v1.0.0/backends/sg-lang/reference-guide.md	4	summ
 https://docs.nvidia.com/dynamo/v1.0.0/backends/tensor-rt-llm.md	4	summarized	notes/web/sol/source-a7cd6a17f64d0ecf.md	
 https://docs.nvidia.com/dynamo/v1.0.0/backends/tensor-rt-llm/examples.md	4	summarized	notes/web/sol/source-1f0751313ee07dcd.md	
 https://docs.nvidia.com/dynamo/v1.0.0/backends/tensor-rt-llm/known-issues-and-mitigations.md	4	summarized	notes/web/sol/source-c02311b01ee0ed25.md	
+https://docs.nvidia.com/dynamo/v1.0.0/backends/tensor-rt-llm/prometheus-metrics.md	4	summarized	notes/web/sol/source-c7f2bd6484eec832.md	
+https://docs.nvidia.com/dynamo/v1.0.0/backends/tensor-rt-llm/reference-guide.md	4	summarized	notes/web/sol/source-756e7d8c69085b5d.md	
+https://docs.nvidia.com/dynamo/v1.0.0/backends/v-llm.md	4	summarized	notes/web/sol/source-111ab79a37a9dcbe.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/frontend.md	4	summarized	notes/web/sol/source-fc1eb1868580de93.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/frontend/frontend-guide.md	4	summarized	notes/web/sol/source-9d2c4e4e30e75046.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/kvbm.md	4	summarized	notes/web/sol/source-894086e5a84afcbf.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/kvbm/kvbm-guide.md	4	summarized	notes/web/sol/source-b386f9f93c5d4771.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/planner.md	4	summarized	notes/web/sol/source-3abb388b53128165.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/planner/planner-examples.md	4	summarized	notes/web/sol/source-02ba1f9262f3356c.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/planner/planner-guide.md	4	summarized	notes/web/sol/source-26f2bd851483e594.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/profiler.md	4	summarized	notes/web/sol/source-92986be74060ab0c.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/profiler/profiler-examples.md	4	summarized	notes/web/sol/source-2666ead2f190c537.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/profiler/profiler-guide.md	4	summarized	notes/web/sol/source-eb4d0e9b469defbe.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/router.md	4	summarized	notes/web/sol/source-380f4b3044ff5bdb.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/router/kv-event-replay-dynamo-vs-v-llm.md	4	summarized	notes/web/sol/source-4fb3c5c5b419d1be.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/router/router-examples.md	4	summarized	notes/web/sol/source-f3b67d470e138362.md	
+https://docs.nvidia.com/dynamo/v1.0.0/components/router/router-guide.md	4	summarized	notes/web/sol/source-3a78234f987cbc4b.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/architecture-flow.md	4	summarized	notes/web/sol/source-c128375389d3a3aa.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/communication-planes/discovery-plane.md	4	summarized	notes/web/sol/source-893fc28ecfcd77ed.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/communication-planes/event-plane.md	4	summarized	notes/web/sol/source-a39492fa6fbab309.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/communication-planes/request-plane.md	4	summarized	notes/web/sol/source-e86fe4e678d1cca2.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/component-design/kvbm-design.md	4	summarized	notes/web/sol/source-d293b7686e43f905.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/component-design/planner-design.md	4	summarized	notes/web/sol/source-4434066a4b96b296.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/component-design/router-design.md	4	summarized	notes/web/sol/source-39000a04c2ce5eea.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/disaggregated-serving.md	4	summarized	notes/web/sol/source-c172005d2bbe5410.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/distributed-runtime.md	4	summarized	notes/web/sol/source-4f3d1e2d66936e9e.md	
+https://docs.nvidia.com/dynamo/v1.0.0/design-docs/overall-architecture.md	4	summarized	notes/web/sol/source-076b6c1b12d3603f.md	
+https://docs.nvidia.com/dynamo/v1.0.0/documentation/dynamo-docs-guide.md	4	summarized	notes/web/sol/source-6928363377ce4b64.md	
+https://docs.nvidia.com/dynamo/v1.0.0/getting-started/building-from-source.md	4	summarized	notes/web/sol/source-25bd1f58c25fac4b.md	
+https://docs.nvidia.com/dynamo/v1.0.0/getting-started/contribution-guide.md	4	summarized	notes/web/sol/source-5db36c5dab91e0e9.md	
+https://docs.nvidia.com/dynamo/v1.0.0/getting-started/introduction.md	4	summarized	notes/web/sol/source-18c20a3b652c0ddd.md	
+https://docs.nvidia.com/dynamo/v1.0.0/getting-started/local-installation.md	4	summarized	notes/web/sol/source-c2238a0f83b32d33.md	
+https://docs.nvidia.com/dynamo/v1.0.0/getting-started/quickstart.md	4	summarized	notes/web/sol/source-16a69d86b344aad6.md	
+https://docs.nvidia.com/dynamo/v1.0.0/integrations/flex-kv.md	4	summarized	notes/web/sol/source-3247ef2b69ab88a5.md	
+https://docs.nvidia.com/dynamo/v1.0.0/integrations/kv-events-for-custom-engines.md	4	summarized	notes/web/sol/source-a78a936eef02abb3.md	
+https://docs.nvidia.com/dynamo/v1.0.0/integrations/lm-cache.md	4	summarized	notes/web/sol/source-8da29363b1b4d814.md	
+https://docs.nvidia.com/dynamo/v1.0.0/integrations/sg-lang-hi-cache.md	4	summarized	notes/web/sol/source-f00b0a07eb5ccc01.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide.md	4	summarized	notes/web/sol/source-ef7019ef3d29c467.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/autoscaling.md	4	summarized	notes/web/sol/source-6e0f36046ff4e632.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/deploying-your-first-model.md	4	summarized	notes/web/sol/source-bd925339ccee1cb5.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/detailed-installation-guide.md	4	summarized	notes/web/sol/source-d6518015027d5514.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/dynamo-operator.md	4	summarized	notes/web/sol/source-d4b3ad83a5138696.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/inference-gateway-gaie.md	4	summarized	notes/web/sol/source-cabcf0efdb66d4c8.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/managing-models-with-dynamo-model.md	4	summarized	notes/web/sol/source-4c4d2d716bb1bd33.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/minikube-setup.md	4	summarized	notes/web/sol/source-25a19c47cc82f9af.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/rolling-update.md	4	summarized	notes/web/sol/source-a421e7e037da00a2.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/service-discovery.md	4	summarized	notes/web/sol/source-3092483016e70e59.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/snapshot.md	4	summarized	notes/web/sol/source-14e696cefdfa420a.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/deployment-guide/webhooks.md	4	summarized	notes/web/sol/source-2b2f30a4de5e9c93.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/multinode/grove.md	4	summarized	notes/web/sol/source-5345b5c2dac01293.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/multinode/multinode-deployments.md	4	summarized	notes/web/sol/source-773098d6e9225a37.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/observability-k-8-s/logging.md	4	summarized	notes/web/sol/source-1dff2a1e6a7a674c.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/observability-k-8-s/metrics.md	4	summarized	notes/web/sol/source-e8db7641ff9adddf.md	
+https://docs.nvidia.com/dynamo/v1.0.0/kubernetes-deployment/observability-k-8-s/operator-metrics.md	4	summarized	notes/web/sol/source-28078809dc8b41cc.md	
 https://docs.nvidia.com/dynamo/v1.0.0/llms.txt	3	summarized	notes/web/sol/source-8bdaa414713b5178.md	
+https://docs.nvidia.com/dynamo/v1.0.0/resources/examples.md	4	summarized	notes/web/sol/source-dc5598604c29ac0b.md	
+https://docs.nvidia.com/dynamo/v1.0.0/resources/feature-matrix.md	4	summarized	notes/web/sol/source-8deb0600b4ebc694.md	
+https://docs.nvidia.com/dynamo/v1.0.0/resources/release-artifacts.md	4	summarized	notes/web/sol/source-04e88071db861bde.md	
+https://docs.nvidia.com/dynamo/v1.0.0/resources/support-matrix.md	4	summarized	notes/web/sol/source-d377f56da9b4ada0.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/agents.md	4	summarized	notes/web/sol/source-5aa1d423b2c01a94.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/agents/sg-lang-for-agentic-workloads.md	4	summarized	notes/web/sol/source-0360f4058f4067b7.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/diffusion.md	4	summarized	notes/web/sol/source-ad19df403a6e5196.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/diffusion/fastvideo.md	4	summarized	notes/web/sol/source-b5f9d5bd57e56263.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/diffusion/sg-lang-diffusion.md	4	summarized	notes/web/sol/source-4338c56c60468eb0.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/diffusion/trt-llm-diffusion.md	4	summarized	notes/web/sol/source-2e48d087072faae5.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/diffusion/v-llm-omni.md	4	summarized	notes/web/sol/source-5d2519c57f59ff24.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/disaggregated-serving.md	4	summarized	notes/web/sol/source-ccdf978ef6143698.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/dynamo-benchmarking.md	4	summarized	notes/web/sol/source-dc7d3c51cfa754ef.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance.md	4	summarized	notes/web/sol/source-580f3c87b9a37d86.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance/graceful-shutdown.md	4	summarized	notes/web/sol/source-c26a46107a4351ad.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance/request-cancellation.md	4	summarized	notes/web/sol/source-d1f6f44363cc1753.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance/request-migration.md	4	summarized	notes/web/sol/source-ed9b626daba06f7a.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance/request-rejection.md	4	summarized	notes/web/sol/source-4e009df6c9f74e87.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/fault-tolerance/testing.md	4	summarized	notes/web/sol/source-b0e3579f0fa039c3.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/kv-cache-aware-routing.md	4	summarized	notes/web/sol/source-6089dbe8d5f2018a.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/kv-cache-offloading.md	4	summarized	notes/web/sol/source-c30485a10f3101d4.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/lo-ra-adapters.md	4	summarized	notes/web/sol/source-5c049e14dc69ccfe.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/multimodal.md	4	summarized	notes/web/sol/source-2470f3ecc030666a.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/multimodal/embedding-cache.md	4	summarized	notes/web/sol/source-205f881e9ebcd827.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/multimodal/encoder-disaggregation.md	4	summarized	notes/web/sol/source-4cce1c49c11ceee7.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/multimodal/multimodal-kv-routing.md	4	summarized	notes/web/sol/source-c90d29721996a7a4.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local.md	4	summarized	notes/web/sol/source-290b0dbb4d5d9c86.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/health-checks.md	4	summarized	notes/web/sol/source-816fa20f74654122.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/logging.md	4	summarized	notes/web/sol/source-cd456e3fcd902336.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/metrics-developer-guide.md	4	summarized	notes/web/sol/source-7b9e3e6606f53d24.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/metrics.md	4	summarized	notes/web/sol/source-956f9fb556833de6.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/prometheus-grafana-setup.md	4	summarized	notes/web/sol/source-d6dca877c288f41a.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/observability-local/tracing.md	4	summarized	notes/web/sol/source-b5f5226530553b01.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/tool-calling.md	4	summarized	notes/web/sol/source-88cdfc8fcd0d6319.md	
+https://docs.nvidia.com/dynamo/v1.0.0/user-guides/writing-python-workers.md	4	summarized	notes/web/sol/source-4e29e90bbb1c3468.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang.md	4	summarized	notes/web/sol/source-539deb7b7101da87.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/agentic-workloads.md	4	summarized	notes/web/sol/source-5e0a2ab012ea6cec.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/chat-processor.md	4	summarized	notes/web/sol/source-4e696cdab235c3ad.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/disaggregation.md	4	summarized	notes/web/sol/source-8b5a65b0b407af39.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/examples.md	4	summarized	notes/web/sol/source-665a737761f85559.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/observability.md	4	summarized	notes/web/sol/source-bcc7ee5296a9813c.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/sg-lang/reference-guide.md	4	summarized	notes/web/sol/source-f4b44628ee6de81f.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/tensor-rt-llm.md	4	summarized	notes/web/sol/source-4997bcc2d3b66106.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/tensor-rt-llm/examples.md	4	summarized	notes/web/sol/source-13d11070ac2f6de3.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/tensor-rt-llm/known-issues-and-mitigations.md	4	summarized	notes/web/sol/source-869532f53b80e7f9.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/tensor-rt-llm/prometheus-metrics.md	4	summarized	notes/web/sol/source-a99c523dcb745c64.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/tensor-rt-llm/reference-guide.md	4	summarized	notes/web/sol/source-1e143d306fe972bb.md	
+https://docs.nvidia.com/dynamo/v1.0.1/backends/v-llm.md	4	summarized	notes/web/sol/source-d4f24d1d7d8cd886.md	
+https://docs.nvidia.com/dynamo/v1.0.1/blog.md	4	summarized	notes/web/sol/source-2fd09cc4ea0a12a4.md	
+https://docs.nvidia.com/dynamo/v1.0.1/blog/agentic-inference.md	4	summarized	notes/web/sol/source-3bd4cd6b37ef4719.md	
+https://docs.nvidia.com/dynamo/v1.0.1/blog/flash-indexer.md	4	summarized	notes/web/sol/source-55047bfc5ffb3696.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/frontend.md	4	summarized	notes/web/sol/source-d711292f616ff626.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/frontend/frontend-guide.md	4	summarized	notes/web/sol/source-d69dbe3c01d5b603.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/kvbm.md	4	summarized	notes/web/sol/source-140c547c2bbf6b81.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/kvbm/kvbm-guide.md	4	summarized	notes/web/sol/source-80d54f4bd6458b2b.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/planner.md	4	summarized	notes/web/sol/source-39b8440520a72e0b.md	
+https://docs.nvidia.com/dynamo/v1.0.1/components/planner/planner-examples.md	4	summarized	notes/web/sol/source-44136ff66e41b33b.md	
 https://docs.nvidia.com/dynamo/v1.0.1/llms.txt	3	summarized	notes/web/sol/source-65e8a4f2ca64d66e.md	
 https://docs.nvidia.com/dynamo/v1.0.2/llms.txt	3	summarized	notes/web/sol/source-bd040df67c55544d.md	
 https://docs.nvidia.com/dynamo/v1.1.0/llms.txt	3	summarized	notes/web/sol/source-e826a25a0b2c95da.md	
@@ -10281,21 +10438,178 @@ https://docs.nvidia.com/dynamo/v1.6.0/llms.txt	3	summarized	notes/web/sol/source
 https://docs.nvidia.com/dynamo/v1.6.1/llms.txt	3	summarized	notes/web/sol/source-ae02ea006a3c0c81.md	
 https://docs.nvidia.com/dynamo/v1.6.2/llms.txt	3	summarized	notes/web/sol/source-fcb7dc86915dbe95.md	
 https://docs.nvidia.com/dynamo/v1.7.0/llms.txt	3	summarized	notes/web/sol/source-df20aa1383646e1e.md	
+https://docs.oasis-open.org/wss-m/wss/v1.1.1/os/wss-x509TokenProfile-v1.1.1-os.html	4	summarized	notes/web/sol/source-951aa4b663c97324.md	
 https://docs.openclaw.ai/	3	summarized	notes/web/sol/source-8b958b195f0c5a10.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/agent-runtime-architecture	5	summarized	notes/web/sol/source-7149fafac1aedf20.md	
+https://docs.openclaw.ai/auth-credential-semantics	4	summarized	notes/web/sol/source-c35ad50ffe2f2628.md	
+https://docs.openclaw.ai/automation	4	summarized	notes/web/sol/source-62f0d30efc5b69cf.md	
+https://docs.openclaw.ai/automation/cron-jobs	4	summarized	notes/web/sol/source-b239629cb2067093.md	
 https://docs.openclaw.ai/channels	3	summarized	notes/web/sol/source-6569d3b4860a9428.md	
+https://docs.openclaw.ai/channels.md	4	summarized	notes/web/sol/source-e5ef310a1f5c5723.md	
+https://docs.openclaw.ai/channels/a2a	4	summarized	notes/web/sol/source-1a39b7e203b806ee.md	
+https://docs.openclaw.ai/channels/access-groups	4	summarized	notes/web/sol/source-bf43be9bb0ec0035.md	
+https://docs.openclaw.ai/channels/ambient-room-events	4	summarized	notes/web/sol/source-d8daf034762df1c8.md	
+https://docs.openclaw.ai/channels/bot-loop-protection	4	summarized	notes/web/sol/source-02f87ac059ef347a.md	
+https://docs.openclaw.ai/channels/buzz	4	summarized	notes/web/sol/source-73b35b01c6e5c724.md	
+https://docs.openclaw.ai/channels/clickclack	4	summarized	notes/web/sol/source-b2165d85c6e0000c.md	
+https://docs.openclaw.ai/channels/discord	4	summarized	notes/web/sol/source-a024b6ceb59dfff7.md	
+https://docs.openclaw.ai/channels/feishu	4	summarized	notes/web/sol/source-90a33c432ca72234.md	
+https://docs.openclaw.ai/channels/googlechat	4	summarized	notes/web/sol/source-0562d7ddc1791bc5.md	
+https://docs.openclaw.ai/channels/groups	4	summarized	notes/web/sol/source-0bfb808e42c01e88.md	
+https://docs.openclaw.ai/channels/imessage	4	summarized	notes/web/sol/source-e75baa37cab1d459.md	
+https://docs.openclaw.ai/channels/irc	4	summarized	notes/web/sol/source-b184e4644aeb9a13.md	
+https://docs.openclaw.ai/channels/line	4	summarized	notes/web/sol/source-42045b85d52bdb94.md	
+https://docs.openclaw.ai/channels/matrix	4	summarized	notes/web/sol/source-ddcc2e4978a0538b.md	
+https://docs.openclaw.ai/channels/mattermost	4	summarized	notes/web/sol/source-129527317b3c67fd.md	
+https://docs.openclaw.ai/channels/msteams	4	summarized	notes/web/sol/source-d919509c3c698a43.md	
+https://docs.openclaw.ai/channels/nextcloud-talk	4	summarized	notes/web/sol/source-1700501a89ec8e7d.md	
+https://docs.openclaw.ai/channels/nostr	4	summarized	notes/web/sol/source-d24d07c4d4a4b0b4.md	
+https://docs.openclaw.ai/channels/pairing	4	summarized	notes/web/sol/source-919c126f314ff589.md	
+https://docs.openclaw.ai/channels/qqbot	4	summarized	notes/web/sol/source-4e50ef97f01abdd5.md	
+https://docs.openclaw.ai/channels/raft	4	summarized	notes/web/sol/source-240175b8d2448bdb.md	
+https://docs.openclaw.ai/channels/reef	4	summarized	notes/web/sol/source-ec8f59ce2fa9b871.md	
+https://docs.openclaw.ai/channels/signal	4	summarized	notes/web/sol/source-02cd55ea61e223f0.md	
+https://docs.openclaw.ai/channels/slack	4	summarized	notes/web/sol/source-b6515af4435b3b92.md	
+https://docs.openclaw.ai/channels/sms	4	summarized	notes/web/sol/source-b514d5fffb6e9042.md	
+https://docs.openclaw.ai/channels/synology-chat	4	summarized	notes/web/sol/source-13cc76f5a23d4c08.md	
+https://docs.openclaw.ai/channels/telegram	4	summarized	notes/web/sol/source-d423ce29f149be9e.md	
+https://docs.openclaw.ai/channels/tlon	4	summarized	notes/web/sol/source-53253a2a4981fa6f.md	
+https://docs.openclaw.ai/channels/troubleshooting	4	summarized	notes/web/sol/source-092023ff3523be47.md	
+https://docs.openclaw.ai/channels/twitch	4	summarized	notes/web/sol/source-1f5c16e331112b97.md	
+https://docs.openclaw.ai/channels/wechat	4	summarized	notes/web/sol/source-0bb22c642e039e24.md	
+https://docs.openclaw.ai/channels/wecom	4	summarized	notes/web/sol/source-7df337c54a774837.md	
+https://docs.openclaw.ai/channels/whatsapp	4	summarized	notes/web/sol/source-d09047a03b2d7943.md	
+https://docs.openclaw.ai/channels/x	4	summarized	notes/web/sol/source-3269d582bdb519bc.md	
+https://docs.openclaw.ai/channels/yuanbao	4	summarized	notes/web/sol/source-7aef9eb1fb958628.md	
+https://docs.openclaw.ai/channels/zalo	4	summarized	notes/web/sol/source-09a78ede02038c9d.md	
+https://docs.openclaw.ai/channels/zaloclawbot	4	summarized	notes/web/sol/source-3a37030299a35836.md	
+https://docs.openclaw.ai/channels/zalouser	4	summarized	notes/web/sol/source-a04a700a7bfcd0ee.md	
+https://docs.openclaw.ai/ci/pipeline	4	summarized	notes/web/sol/source-48bb1971676023b6.md	
+https://docs.openclaw.ai/clawhub	4	summarized	notes/web/sol/source-7a8af5be3e7d9779.md	
+https://docs.openclaw.ai/clawhub/publishing	4	summarized	notes/web/sol/source-a9cf1ae503cbab4b.md	
+https://docs.openclaw.ai/clawhub/security-audits	4	summarized	notes/web/sol/source-b4cfc4a2447b016e.md	
+https://docs.openclaw.ai/clawhub/telemetry	4	summarized	notes/web/sol/source-1468015a695f73ac.md	
 https://docs.openclaw.ai/cli	3	summarized	notes/web/sol/source-1c94e041aa129be8.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/cli.md	4	summarized	notes/web/sol/source-0ee5325756938c55.md	
+https://docs.openclaw.ai/cli/acp	4	summarized	notes/web/sol/source-c08dd32ad00e115b.md	
 https://docs.openclaw.ai/cli/agent	4	summarized	notes/web/sol/source-7fd0e2a6c7931f15.md	
+https://docs.openclaw.ai/cli/agents	4	summarized	notes/web/sol/source-da8f37ca2ef2aec2.md	
+https://docs.openclaw.ai/cli/approvals	4	summarized	notes/web/sol/source-9704f115a5b15253.md	
+https://docs.openclaw.ai/cli/attach	4	summarized	notes/web/sol/source-02657430b3c960a5.md	
+https://docs.openclaw.ai/cli/audit	4	summarized	notes/web/sol/source-d48b340a52902261.md	
+https://docs.openclaw.ai/cli/backup	4	summarized	notes/web/sol/source-a39df0da597543aa.md	
+https://docs.openclaw.ai/cli/browser	4	summarized	notes/web/sol/source-30ca891268fbdc15.md	
+https://docs.openclaw.ai/cli/channels	4	summarized	notes/web/sol/source-05d32796a1b06208.md	
+https://docs.openclaw.ai/cli/clawbot	4	summarized	notes/web/sol/source-54d7bd63549fd4c8.md	
+https://docs.openclaw.ai/cli/completion	4	summarized	notes/web/sol/source-5747e0399af3fcc8.md	
+https://docs.openclaw.ai/cli/config	4	summarized	notes/web/sol/source-618dc813d1361b31.md	
+https://docs.openclaw.ai/cli/configure	4	summarized	notes/web/sol/source-4d8dc153848207ca.md	
+https://docs.openclaw.ai/cli/connect	4	summarized	notes/web/sol/source-459aec48564c15aa.md	
+https://docs.openclaw.ai/cli/cron	4	summarized	notes/web/sol/source-08e3df49da14605f.md	
+https://docs.openclaw.ai/cli/daemon	4	summarized	notes/web/sol/source-c1d42d0f5b06178c.md	
+https://docs.openclaw.ai/cli/dashboard	4	summarized	notes/web/sol/source-afd5d6d1e2caf47a.md	
+https://docs.openclaw.ai/cli/devices	4	summarized	notes/web/sol/source-8e75b9a9da4a80b7.md	
+https://docs.openclaw.ai/cli/directory	4	summarized	notes/web/sol/source-bf4899c32b05b643.md	
+https://docs.openclaw.ai/cli/dns	4	summarized	notes/web/sol/source-f8905a13f88ea608.md	
+https://docs.openclaw.ai/cli/docs	4	summarized	notes/web/sol/source-7d93f7130599991a.md	
+https://docs.openclaw.ai/cli/doctor	4	summarized	notes/web/sol/source-84c6b63e9e1a9fbc.md	
+https://docs.openclaw.ai/cli/doctor/state-migrations	4	summarized	notes/web/sol/source-9c15383c5b5fa7a2.md	
+https://docs.openclaw.ai/cli/file-transfer	4	summarized	notes/web/sol/source-4f05c38d2d75208c.md	
+https://docs.openclaw.ai/cli/gateway	4	summarized	notes/web/sol/source-8ce4381e337fd20b.md	
+https://docs.openclaw.ai/cli/gateway/service	4	summarized	notes/web/sol/source-69d364a913b3d1ca.md	
+https://docs.openclaw.ai/cli/health	4	summarized	notes/web/sol/source-046c89f8d07f2004.md	
+https://docs.openclaw.ai/cli/hooks	4	summarized	notes/web/sol/source-3c95cfe900a6135d.md	
+https://docs.openclaw.ai/cli/id	4	summarized	notes/web/sol/source-86b9f99218cc5b93.md	
+https://docs.openclaw.ai/cli/infer	4	summarized	notes/web/sol/source-5690b403ea7dbab1.md	
+https://docs.openclaw.ai/cli/logs	4	summarized	notes/web/sol/source-359277d69d10cb51.md	
+https://docs.openclaw.ai/cli/mcp	4	summarized	notes/web/sol/source-08e524ee3c5fa013.md	
+https://docs.openclaw.ai/cli/mcp/apps	4	summarized	notes/web/sol/source-58ca2e8bf48a8df7.md	
+https://docs.openclaw.ai/cli/memory	4	summarized	notes/web/sol/source-b2da1fe4b41e64fd.md	
+https://docs.openclaw.ai/cli/message	4	summarized	notes/web/sol/source-418b0b5e5b6ee831.md	
+https://docs.openclaw.ai/cli/migrate	4	summarized	notes/web/sol/source-035682cc01462a1c.md	
 https://docs.openclaw.ai/cli/models	4	summarized	notes/web/sol/source-c76f184a7e27a261.md	
+https://docs.openclaw.ai/cli/node	4	summarized	notes/web/sol/source-ac6706f9ca72d8f4.md	
+https://docs.openclaw.ai/cli/nodes	4	summarized	notes/web/sol/source-1114c51a341a0f92.md	
+https://docs.openclaw.ai/cli/onboard	4	summarized	notes/web/sol/source-ca5d661f3b9901f4.md	
+https://docs.openclaw.ai/cli/openclaw	4	summarized	notes/web/sol/source-d14aa08f10916449.md	
+https://docs.openclaw.ai/cli/pair	4	summarized	notes/web/sol/source-0c6bbcf8c20dc9de.md	
+https://docs.openclaw.ai/cli/pairing	4	summarized	notes/web/sol/source-4ee0a266425da39b.md	
+https://docs.openclaw.ai/cli/path	4	summarized	notes/web/sol/source-331cf00e292c962e.md	
+https://docs.openclaw.ai/cli/plugins	4	summarized	notes/web/sol/source-b105826a2d23a51f.md	
+https://docs.openclaw.ai/cli/policy	4	summarized	notes/web/sol/source-b5787f2c5a04821b.md	
+https://docs.openclaw.ai/cli/promos	4	summarized	notes/web/sol/source-411e104a74e25f29.md	
+https://docs.openclaw.ai/cli/proxy	4	summarized	notes/web/sol/source-9633e71c9f01d36f.md	
+https://docs.openclaw.ai/cli/qr	4	summarized	notes/web/sol/source-8e3bd7247a3acec2.md	
+https://docs.openclaw.ai/cli/reset	4	summarized	notes/web/sol/source-31e18f7c01971729.md	
+https://docs.openclaw.ai/cli/resume	4	summarized	notes/web/sol/source-0915cb010d898836.md	
+https://docs.openclaw.ai/cli/sandbox	4	summarized	notes/web/sol/source-e4428ea8fbef167b.md	
+https://docs.openclaw.ai/cli/secrets	4	summarized	notes/web/sol/source-fa127c7653849198.md	
+https://docs.openclaw.ai/cli/security	4	summarized	notes/web/sol/source-a50e89884f4d9d72.md	
+https://docs.openclaw.ai/cli/sessions	4	summarized	notes/web/sol/source-a1ce82de9a5fd483.md	
+https://docs.openclaw.ai/cli/setup	4	summarized	notes/web/sol/source-0e697e29805dfbe4.md	
+https://docs.openclaw.ai/cli/skills	4	summarized	notes/web/sol/source-a27ed580ea4813d5.md	
+https://docs.openclaw.ai/cli/status	4	summarized	notes/web/sol/source-10321af65eaac75d.md	
+https://docs.openclaw.ai/cli/system	4	summarized	notes/web/sol/source-d4bc0c4aaa2030da.md	
+https://docs.openclaw.ai/cli/templates	4	summarized	notes/web/sol/source-75cbe8af3a906691.md	
+https://docs.openclaw.ai/cli/transcripts	4	summarized	notes/web/sol/source-89433ff97fe38c68.md	
+https://docs.openclaw.ai/cli/triage	4	summarized	notes/web/sol/source-33a08d082f502c54.md	
+https://docs.openclaw.ai/cli/tui	4	summarized	notes/web/sol/source-3c764840e54c62c4.md	
+https://docs.openclaw.ai/cli/uninstall	4	summarized	notes/web/sol/source-f24e88e1e59782c8.md	
+https://docs.openclaw.ai/cli/update	4	summarized	notes/web/sol/source-b535e6013e5f6034.md	
+https://docs.openclaw.ai/cli/update/how-updates-run	4	summarized	notes/web/sol/source-be1c789492c7248a.md	
+https://docs.openclaw.ai/cli/update/repair-and-recovery	4	summarized	notes/web/sol/source-f49a3cf45a59c681.md	
+https://docs.openclaw.ai/cli/update/status-and-history	4	summarized	notes/web/sol/source-d381a3e225da73dd.md	
+https://docs.openclaw.ai/cli/users	4	summarized	notes/web/sol/source-ff5a6a46c589001f.md	
+https://docs.openclaw.ai/cli/voicecall	4	summarized	notes/web/sol/source-5176896883086367.md	
+https://docs.openclaw.ai/cli/webhooks	4	summarized	notes/web/sol/source-f2eae486038cb657.md	
+https://docs.openclaw.ai/cli/wiki	4	summarized	notes/web/sol/source-80e496072e72dcf7.md	
+https://docs.openclaw.ai/cli/workboard	4	summarized	notes/web/sol/source-c11433d33b89bee3.md	
+https://docs.openclaw.ai/cli/worker	4	summarized	notes/web/sol/source-9ae03a12c9db9300.md	
 https://docs.openclaw.ai/concepts/agent	4	summarized	notes/web/sol/source-820cc6f234c09010.md	
+https://docs.openclaw.ai/concepts/agent-bindings	4	summarized	notes/web/sol/source-7f21614136be8809.md	
 https://docs.openclaw.ai/concepts/agent-loop	4	summarized	notes/web/sol/source-2b2ea893bc696ff4.md	
 https://docs.openclaw.ai/concepts/agent-runtimes	4	summarized	notes/web/sol/source-f742d2171c70545d.md	
 https://docs.openclaw.ai/concepts/agent-workspace	5	summarized	notes/web/sol/source-a2cc55f91f453934.md	
+https://docs.openclaw.ai/concepts/agents-and-templates	4	summarized	notes/web/sol/source-32efbd0484428bf4.md	
 https://docs.openclaw.ai/concepts/architecture	3	summarized	notes/web/sol/source-5b5d95decb12eedd.md	
+https://docs.openclaw.ai/concepts/architecture.md	4	summarized	notes/web/sol/source-dd2c62ae3264fe1e.md	
+https://docs.openclaw.ai/concepts/compaction	4	summarized	notes/web/sol/source-e819f4de518b9dab.md	
+https://docs.openclaw.ai/concepts/decision-models	4	summarized	notes/web/sol/source-0ad29d8001140b33.md	
+https://docs.openclaw.ai/concepts/dreaming	4	summarized	notes/web/sol/source-64d3e113db050143.md	
+https://docs.openclaw.ai/concepts/experimental-features	4	summarized	notes/web/sol/source-6f34e8cc359f8ae3.md	
+https://docs.openclaw.ai/concepts/features	4	summarized	notes/web/sol/source-1d0b3dca802cd695.md	
+https://docs.openclaw.ai/concepts/managed-worktrees	4	summarized	notes/web/sol/source-4582f748daaf5e81.md	
+https://docs.openclaw.ai/concepts/memory	4	summarized	notes/web/sol/source-a9620ada073c68d4.md	
+https://docs.openclaw.ai/concepts/memory-provenance	4	summarized	notes/web/sol/source-bd00c255c301624f.md	
+https://docs.openclaw.ai/concepts/model-failover	4	summarized	notes/web/sol/source-fea4741eea334470.md	
 https://docs.openclaw.ai/concepts/model-providers	3	summarized	notes/web/sol/source-765866245bcc1fc2.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/concepts/model-providers.md	4	summarized	notes/web/sol/source-26f80439bcadaf83.md	
+https://docs.openclaw.ai/concepts/model-providers/control-ui-and-keys	4	summarized	notes/web/sol/source-8180d7670813b8b4.md	
+https://docs.openclaw.ai/concepts/model-providers/custom-providers	4	summarized	notes/web/sol/source-59125b7766cac1c9.md	
+https://docs.openclaw.ai/concepts/model-providers/official-provider-plugins	4	summarized	notes/web/sol/source-3fa2a478cb777ff0.md	
+https://docs.openclaw.ai/concepts/model-providers/quick-rules	4	summarized	notes/web/sol/source-b6b8bd1393d338d5.md	
 https://docs.openclaw.ai/concepts/models	3	summarized	notes/web/sol/source-a33e7bf926eb475c.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/concepts/models.md	4	summarized	notes/web/sol/source-2f70b4242bb37912.md	
+https://docs.openclaw.ai/concepts/multi-agent	4	summarized	notes/web/sol/source-d16783eb8a01adb4.md	
+https://docs.openclaw.ai/concepts/multi-user	4	summarized	notes/web/sol/source-f57972e7a522ccbc.md	
+https://docs.openclaw.ai/concepts/presence	4	summarized	notes/web/sol/source-28ca6dd184eeb9e4.md	
+https://docs.openclaw.ai/concepts/queue	4	summarized	notes/web/sol/source-b9b1d0d736057b1e.md	
+https://docs.openclaw.ai/concepts/queue-steering	4	summarized	notes/web/sol/source-39bad9634734c981.md	
+https://docs.openclaw.ai/concepts/recommended-models	4	summarized	notes/web/sol/source-c6bfc637100b06e3.md	
+https://docs.openclaw.ai/concepts/session	4	summarized	notes/web/sol/source-e57e92b99a568bb5.md	
 https://docs.openclaw.ai/concepts/session-controller	5	summarized	notes/web/sol/source-2371473eab8f3986.md	
+https://docs.openclaw.ai/concepts/session-tool	4	summarized	notes/web/sol/source-ef4d2a9c53ea165d.md	
+https://docs.openclaw.ai/concepts/usage-tracking	4	summarized	notes/web/sol/source-2196b97b12802724.md	
+https://docs.openclaw.ai/concepts/user-model	4	summarized	notes/web/sol/source-3193a8cf10535439.md	
 https://docs.openclaw.ai/gateway	3	summarized	notes/web/sol/source-5d4c758348ef046a.md	notes/web/depth-first-path.md
+https://docs.openclaw.ai/gateway.md	4	summarized	notes/web/sol/source-bb906445d7d5432d.md	
+https://docs.openclaw.ai/gateway/audit	4	summarized	notes/web/sol/source-9fc8693407a66b94.md	
+https://docs.openclaw.ai/gateway/authentication	4	summarized	notes/web/sol/source-e3cbbe17fb011fae.md	
+https://docs.openclaw.ai/gateway/background-process	4	summarized	notes/web/sol/source-3e7e3d2b2927c132.md	
+https://docs.openclaw.ai/gateway/bonjour	4	summarized	notes/web/sol/source-8d65104a22819d47.md	
+https://docs.openclaw.ai/gateway/cli-backends	4	summarized	notes/web/sol/source-31a8c01a3d652389.md	
+https://docs.openclaw.ai/gateway/cloud-workers	4	summarized	notes/web/sol/source-5eac52ec036f4b0b.md	
+https://docs.openclaw.ai/gateway/cloudflare-access	4	summarized	notes/web/sol/source-80c947c255d7f8c5.md	
 https://docs.openclaw.ai/gateway/config-agents	4	summarized	notes/web/sol/source-024ad0831f3fb04f.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	5	summarized	notes/web/sol/source-57a4f5253b5c6550.md	notes/web/depth-first-path.md
 https://docs.openclaw.ai/gateway/config-agents/models	4	summarized	notes/web/sol/source-6c8d1c8373b89768.md	
@@ -11482,7 +11796,7 @@ https://github.com/martin-mfg	3	summarized	notes/web/sol/source-6c9d01a931719c13
 https://github.com/mccaffers	3	summarized	notes/web/sol/source-971e7ef945dcb43a.md	
 https://github.com/mefyl	3	summarized	notes/web/sol/source-5287a6001f9c0440.md	
 https://github.com/mercedes-benz	3	summarized	notes/web/sol/source-d3c61695efc7b9bd.md	
-https://github.com/meta-llama		summarized	notes/web/sol/source-753c3456378cf8c4.md	
+https://github.com/meta-llama	3	summarized	notes/web/sol/source-753c3456378cf8c4.md	
 https://github.com/meta-llama/llama-models	4	summarized	notes/web/llama-models.md	https://dev.meta.ai/llama/models/llama-4
 https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	5	summarized	notes/web/llama4-card.md	https://github.com/meta-llama/llama-models
 https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md	3	summarized	notes/web/sol/source-bfd2931f6cf94621.md	
@@ -11529,6 +11843,7 @@ https://github.com/nothings/stb_sprintf	3	summarized	notes/web/sol/source-d39a56
 https://github.com/nst/JSONTestSuite	3	summarized	notes/web/sol/source-bd854b4462fc6d79.md	
 https://github.com/ollama/ollama-js	3	summarized	notes/web/sol/source-ea497d3583a7fd24.md	
 https://github.com/ollama/ollama-python	3	summarized	notes/web/sol/source-9571133bf055c437.md	
+https://github.com/oneal2000/DRAGIN/tree/main	4	summarized	notes/web/sol/source-fb596d41a008a46c.md	https://aclanthology.org/2024.acl-long.702.pdf#page=1
 https://github.com/onqtam	3	summarized	notes/web/sol/source-5f25634f1ed8c851.md	
 https://github.com/oobabooga	3	summarized	notes/web/sol/source-00f99897e3df416d.md	
 https://github.com/oobabooga/textgen/pull/5677	4	summarized	notes/web/sol/source-cd793c78fff280cc.md	
@@ -12582,6 +12897,7 @@ https://metacpan.org/author/BJOERN		summarized	notes/web/sol/source-5525ff8fe0f1
 https://metro.co.uk/2012/10/01/french-fight-franglais-with-alternatives-for-english-technology-terms-590128		summarized	notes/web/sol/source-c574ced5e11a7bf6.md	
 https://mfinocchiaro.wordpress.com/	5	summarized	notes/web/sol/source-1d9563fe31f93d63.md	
 https://mharoldpage.substack.com/		summarized	notes/web/sol/source-ec85c72058c089a5.md	
+https://mi.eng.cam.ac.uk/~mjfg/mjfg_NOW.pdf		summarized	notes/expanded/W4205130185.md	
 https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	3	summarized	notes/web/sol/source-21249d163b8b45ef.md	notes/papers/droidspeak.md
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	2	summarized	notes/web/sol/source-83593b46916b741d.md	https://thinkingmachines.ai/model-card/inkling-2-mini
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-small	3	summarized	notes/web/sol/source-94d86f62fe84cb65.md	
@@ -12813,7 +13129,7 @@ https://people.csail.mit.edu/matei/papers/2015/sigmod_spark_sql.pdf		summarized	
 https://people.csail.mit.edu/ruijie/6834/ginsberg93a.pdf		summarized	notes/expanded/W2913258176.md	
 https://people.csail.mit.edu/yiqun/SHA1AttackProceedingVersion.pdf		summarized	notes/web/sol/source-9ef1761bc3df88b4.md	
 https://people.eecs.berkeley.edu/~daw/papers/diversevul-raid23.pdf		summarized	notes/expanded/W4387298393.md	
-https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf		summarized	notes/expanded/W2158150544.md	
+https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf		summarized	notes/expanded/W2158150544.md	https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf | https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf
 https://people.eecs.berkeley.edu/~matei	5	summarized	notes/web/sol/source-692029b27035147e.md	
 https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf	5	summarized	notes/expanded/W3021397474.md	
 https://people.freebsd.org/~schweikh/posix-utilities.html		summarized	notes/web/sol/source-5fbc8ed35d5d0939.md	
@@ -13766,6 +14082,7 @@ https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf		summarized	notes/expan
 https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf		summarized	notes/expanded/source-ab952041ea29e6fd525f8563336f2581461d6912170aaf4f5fa6c97dd8c193e6.md	
 https://www.cs.cit.tum.de/fileadmin/w00cfj/dis/_my_direct_uploads/vmcache.pdf		summarized	notes/expanded/W4380433184.md	
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf		summarized	notes/expanded/W2020842694.md	
+https://www.cs.columbia.edu/~blei/publications.html		pending		https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf
 https://www.cs.jhu.edu/~mdredze/datasets/sentiment		summarized	notes/web/sol/source-f0469022b6193946.md	
 https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/agents98.pdf		summarized	notes/expanded/W2028476706.md	
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf		summarized	notes/expanded/source-89e400c599497dd64369c0ca1eda4a9281d0bcd9b41d45c06e7412e71810ec52.md	
@@ -13775,6 +14092,7 @@ https://www.cs.purdue.edu/homes/csjgwang/pubs/SIGMOD25_TigerVector.pdf		summariz
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf	3	summarized	notes/expanded/W4384304728.md	
 https://www.cs.toronto.edu/~hinton/absps/colt93.pdf		summarized	notes/expanded/source-0d31cb9e75f2318bbb790cabb450491767d508a9a4302d96450a12bbee34d2ea.md	
 https://www.cs.umass.edu/~dganesan/papers/Ubicomp13-PPM.pdf		summarized	notes/expanded/W2102346651.md	
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf		summarized	notes/expanded/W2105594594.md	
 https://www.cs.unm.edu/~mccune/mace4		summarized	notes/web/sol/source-5f35d22e050fed50.md	
 https://www.csd.uwo.ca/~hlutfiyy/Perv/Papers/weiser91.pdf		summarized	notes/expanded/W1647826363.md	
 https://www.cse.iitb.ac.in/~pb/papers/icon11-marathi-kridant.pdf		summarized	notes/web/sol/source-08b0070ea616743e.md	
@@ -13787,7 +14105,7 @@ https://www.dagbladet.no/nyheter/brenner-nynorsk-bok-i-tonne/66123935		summarize
 https://www.daily-sun.com/		summarized	notes/web/sol/source-d07f2cd3248e4403.md	
 https://www.damninteresting.com/the-birthday-paradox		summarized	notes/web/sol/source-f468da42c0267c1d.md	
 https://www.databricks.com/	4	summarized	notes/web/sol/source-42aaa147ffc4a84e.md	
-https://www.databricks.com/blog	4	summarized	notes/web/sol/source-dbdbb37cd61bd05d.md	
+https://www.databricks.com/blog	3	summarized	notes/web/sol/source-dbdbb37cd61bd05d.md	
 https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	3	summarized	notes/web/sol/source-9da4da0ac3db1acb.md	notes/papers/cachegen.md
 https://www.databricks.com/blog/long-context-rag-performance-llms	3	summarized	notes/web/sol/source-0ebf0703f777406b.md	
 https://www.databricks.com/blog/mpt-7b	5	summarized	notes/web/sol/source-2d3d33cc72748f43.md	
@@ -13879,7 +14197,7 @@ https://www.engadget.com/	5	summarized	notes/web/sol/source-3304430e68803312.md
 https://www.engadget.com/2009-12-13-the-google-phone-what-we-know-and-what-we-dont.html		summarized	notes/web/sol/source-3af264b1595ca690.md	
 https://www.engr.mun.ca/~theo/Courses/fm/pub/context-free.pdf		summarized	notes/web/sol/source-e8411f70069dc256.md	
 https://www.enterprisedb.com/		summarized	notes/web/sol/source-a0b72535ae54fa50.md	
-https://www.epfl.ch/labs/la/wp-content/uploads/2018/08/SVDcomputation.pdf		summarized	notes/expanded/W2098502158.md	
+https://www.epfl.ch/labs/la/wp-content/uploads/2018/08/SVDcomputation.pdf		summarized	notes/expanded/W2098502158.md	https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf
 https://www.erlang.org/		summarized	notes/web/sol/source-2e7675b8f1897429.md	
 https://www.esperantofre.com/eks		summarized	notes/web/sol/source-e1136044205ce922.md	
 https://www.espn.com/mlb/story/_/id/25724823		summarized	notes/web/sol/source-a483e87847b7ac83.md	
@@ -14271,7 +14589,7 @@ https://www.ibm.com/software		summarized	notes/web/sol/source-9f8a18c1a90638cf.m
 https://www.ibm.com/us-en	5	summarized	notes/web/sol/source-eb1a5068a35234b1.md	
 https://www.ibtimes.com/snowden-reveals-microsoft-prism-cooperation-helped-nsa-decrypt-emails-chats-skype-conversations		summarized	notes/web/sol/source-5251ac981ad7ccb1.md	
 https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	5	pending		http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf
-https://www.icelds.org/2018/03/30/latgalian-language-in-latvia-between-politics-linguistics-and-law		summarized	notes/web/sol/source-36c7801e4dfdb396.md	
+https://www.icelds.org/2018/03/30/latgalian-language-in-latvia-between-politics-linguistics-and-law	5	summarized	notes/web/sol/source-36c7801e4dfdb396.md	
 https://www.idescat.cat/indicadors?id=basics&n=10364&t=200300&lang=en		summarized	notes/web/sol/source-4255adcae84c84c2.md	
 https://www.idescat.cat/indicadors?id=basics&n=10364&t=2008&lang=en		summarized	notes/web/sol/source-78d6153fb5793602.md	
 https://www.idnes.cz/zpravy/domaci/vietnamci-oficialni-narodnostni-mensinou.A130703_133019_domaci_jj		summarized	notes/web/sol/source-53d51e3d5fa4753c.md	
@@ -14355,7 +14673,7 @@ https://www.jewishgen.org/databases/givennames/yiddial.htm		summarized	notes/web
 https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf		summarized	notes/expanded/source-0ef744a0167511971a743c1b5e77908611a60c88bbcd15db7d266e838e935256.md	
 https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf		summarized	notes/expanded/W1486089539.md	
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf		summarized	notes/expanded/source-97604350d9ceaa51f2b225c53be7b7e56df9da177fac92996aa984e9f1aec1c3.md	
-https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf		summarized	notes/expanded/W1880262756.md	https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf
+https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf		summarized	notes/expanded/W1880262756.md	https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf | https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf | https://proceedings.neurips.cc/paper_files/paper/1999/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf | https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf
 https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf		summarized	notes/expanded/source-ef686399f72583f16996a94fcf60b09e30b53ebb471172374dbd14ed0dc1ff2b.md	
 https://www.jstatsoft.org/index.php/jss/article/view/v067i01/v67i01.pdf		summarized	notes/expanded/W1951724000.md	
 https://www.jstor.org/	4	summarized	notes/web/sol/source-4ed962d7895739dd.md	
@@ -15642,6 +15960,7 @@ https://www.zyma.me/publication/pie/pie.pdf		summarized	notes/expanded/W44147359
 https://www1.pbrc.hawaii.edu/STG/STGoverview.html		summarized	notes/web/sol/source-d1d5edbdea5f7a78.md	
 https://www12.senado.leg.br/noticias/materias/2009/06/18/entidades-manifestam-apoio-a-proposta-de-incluir-ensino-de-esperanto-na-grade-de-disciplinas-da-rede-publica		summarized	notes/web/sol/source-8c05a7d004d3a6bf.md	
 https://www2.bcs.rochester.edu/sites/robbie/jacobs.j.n.h.nc91.pdf		summarized	notes/expanded/W2150884987.md	
+https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf		pending		https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
 https://www2.math.uu.se/~cki26691/pau2008.pdf		summarized	notes/web/sol/source-5de8851fbd824379.md	
 https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf		summarized	notes/expanded/source-d60cd9ab0111cff1dd697fcbb5a5ceed3b8cad290be8e64a985517a8cdaf5605.md	
 https://www25.senado.leg.br/web/atividade/materias/-/materia/83989		summarized	notes/web/sol/source-1fe237d40950a975.md	
