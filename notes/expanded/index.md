@@ -3068,6 +3068,7 @@
 - [Frequency-based Distortions in Contextualized Word Embeddings](source-1714239d26f868c42838aaee3953925c9b0d90e45981a8f63c0dd72138d64f43.md) - Complete extracted-text review.
 - [Memory-Efficient Differentiable Transformer Architecture Search](source-177b5993ee7fc7ce514dd92fd8139d693723406d4f9b629048e487f01925e1e3.md) - Complete extracted-text review.
 - [A Survey of Large Language Models for Code: Evolution, Benchmarking, and Future Trends](source-17ef3e1430ef29839bf6ca28d0d39b3260b61bad69775b2d917e7643e5318f1a.md) - Complete extracted-text review.
+- [Is Attention Interpretable?](source-180475302be04a5e2a9bab22a39e9d1b94451835ba81b7b77dca1e0400e18b48.md) - Complete extracted-text review.
 - [Sparse Fine-tuning for Inference Acceleration of Large Language Models](source-183a9ad358c856cbb96bf92719f082e6d7eed0f29a590023746109a6bca8d44c.md) - Complete extracted-text review.
 - [Tractable Inference for Complex Stochastic Processes](source-184e18216b32154d7878393dfc6de9ec15934bc76ae1a6ba67d97bd492f84b64.md) - Complete extracted-text review.
 - [LLM-Evaluation Tropes: Perspectives on the Validity of LLM-Evaluations](source-18611b8f8ca6b0dfce84e0f8d2ecd9a5f2acfcefcad49136b730667033ac7f23.md) - Complete extracted-text review.
@@ -3415,6 +3416,7 @@
 - [Learning to Generate Explainable Stock Predictions using Self-Reflective Large Language Models](source-592f8ebd961897a0e16b19816d14d446b924aa7ca66e22bb335d06d1ff147b4a.md) - Complete extracted-text review.
 - [Robust Bayesian Mixture Modelling](source-59384ccf5eeb1e1ec950b237aad0037abd7ad95d2a92633fb38a81fd3d90e4c4.md) - Complete extracted-text review.
 - [KnowAgent: Knowledge-Augmented Planning for LLM-Based Agents](source-597a446c480d835e94c6063839fe925c0b813a67d49f6edae8a1648ecc9add02.md) - Complete extracted-text review.
+- [Hard Choices in Artificial Intelligence: Addressing Normative Uncertainty through Sociotechnical Commitments](source-59bb1e091765785537e9a2d7e096bdb1c0cf9a32550b992a6b824704fad1a075.md) - Complete extracted-text review.
 - [Charformer: Fast Character Transformers via Gradient-based Subword Tokenization](source-5a0b1769d2c2234d5014297c7ae427c9875da11c1d804c75a6440273fd0896de.md) - Complete extracted-text review.
 - [Language Model Crossover: Variation through Few-Shot Prompting](source-5a2bbb98b523158fe74efa9c5563e57d8fb00916b47bff185f2f0f9478d2c902.md) - Complete extracted-text review.
 - [Mapping Instructions and Visual Observations to Actions with Reinforcement Learning](source-5a409b9154dc9b136cca419d6c6cf888be4db45dd3e3d7a1ee71047dcde95d18.md) - Complete extracted-text review.
@@ -3431,6 +3433,7 @@
 - [Accelerating Deep Learning by Focusing on the Biggest Losers](source-5d3e32fd1b4dd8f5ca811bd65c7adae4e673491f5c758830e4b34d0d6491252c.md) - Complete extracted-text review.
 - [MobileSafetyBench: Evaluating Safety of Autonomous Agents in Mobile Device Control](source-5da0f961f6fde54a71003ce97175db083b66b63396e3c04b0840823d72961b17.md) - Complete extracted-text review.
 - [Real or Fake? Learning to Discriminate Machine from Human Generated Text](source-5db133058d55456f4e1065e7c98e77ce354f8610a9b3ee55a48b419100ece257.md) - Complete extracted-text review.
+- [Incorporating Priors with Feature Attribution on Text Classification](source-5dddf476f1873d8e64eefe575bb64833bd1346f6317b3a16b5559c2212268428.md) - Complete extracted-text review.
 - [PC Agent: While You Sleep, AI Works -- A Cognitive Journey into Digital World](source-5dec878337141e8300df9b1a60e99bf12742288e7578d21c60b82c54c429332a.md) - Complete extracted-text review.
 - [Roget's Thesaurus as a Lexical Resource for Natural Language Processing](source-5e502588700ca9bfd5b4e15163ce047a70805ba0e1a73553851e8ebe67be563a.md) - Complete extracted-text review.
 - [Introducing a new hyper-parameter for RAG: Context Window Utilization](source-5e5636238c378d012096d8727ae338b0d93ac9e579298e1476dd624cd4af7efb.md) - Complete extracted-text review.
@@ -3692,6 +3695,7 @@
 - [An Embarrassingly Simple Approach for LLM with Strong ASR Capacity](source-8c56329ca45d9f7408604d506d07211b5a8b51e96cca7a2852e898a49d48e8b0.md) - Complete extracted-text review.
 - [Few-shot Instruction Prompts for Pretrained Language Models to Detect Social Biases](source-8c5c86a320b0697df75bd929984f9cfc4e692673c82cd7247f3cc8917cad6d83.md) - Complete extracted-text review.
 - [Refusal in Language Models Is Mediated by a Single Direction](source-8c66810279da02c6d7a3c4b1bc3db6839b70f26d1304b73efd00a81b515c149f.md) - Selected abstract passages.
+- [Explain Yourself! Leveraging Language Models for Commonsense Reasoning](source-8c685e6bc36a2b87fc4d87074854dbef2275db483f515d7b0c7e43d2e4491d87.md) - Complete extracted-text review.
 - [Generative Recommendation: Towards Next-generation Recommender Paradigm](source-8c8d4c243b5f2db32aa32e2dec4aec3ce048c8997162b6a9907addcb3a04471b.md) - Complete extracted-text review.
 - [From BM25 to Corrective RAG: Benchmarking Retrieval Strategies for Text-and-Table Documents](source-8ce20f8554eb7af95f930a6cfcd3e7baa2012833f2fd1445f02f541e78b79276.md) - Complete extracted-text review.
 - [Caution for the Environment: Multimodal Agents are Susceptible to Environmental Distractions](source-8cebbb7ecf8195d172f6e808f30b8b6410c757e7cd2e25b1e897e52dd0c9b91d.md) - Selected abstract passages.
@@ -4299,6 +4303,7 @@
 - [Snips Voice Platform: an embedded Spoken Language Understanding system for private-by-design voice interfaces](source-f4fb8c6bd802c74d7d5f37b65934dfd67e5eba2ada4dcb963adbf6a5e51cf762.md) - Complete extracted-text review.
 - [Compositional Semantic Parsing on Semi-Structured Tables](source-f511c5f6667a31f4385b886e0f7408046342d46582b8af7d0f766a20a8da00c4.md) - Complete extracted-text review.
 - [Explaining Neural Scaling Laws](source-f52986a8f2d52fb20c395a69e37893cf9eec34f6b0baca5e366c5623228f22f5.md) - Complete extracted-text review.
+- [Similarity of Neural Networks with Gradients](source-f530c7f8d7fbe2dc69d9e12d80229e98a7b36f1dd21069941d304f3aaa66c29b.md) - Complete extracted-text review.
 - [Dynamic Self-adaptive Multiscale Distillation from Pre-trained Multimodal Large Model for Efficient Cross-modal Representation Learning](source-f5334bfba347756b695c7a1d1b65d23010191dc0d6c3bccfa1b391a1136a45e9.md) - Complete extracted-text review.
 - [Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2](source-f53db8dc0226657318649a45c77194fc104196194e19fcc1c9f6fc36c88a86fa.md) - Complete extracted-text review.
 - [Sparse Autoencoders Find Highly Interpretable Features in Language Models](source-f53df2dba686ccbebf6bdca373f6c13a26c35606f7caa005071ab8c4abd6b3f7.md) - Complete extracted-text review.
