@@ -647,7 +647,6 @@ def refresh_traversal(db):
     adjacency = defaultdict(set)
     unavailable_pages = {row["url"] for row in db.execute("""
         SELECT url FROM documents WHERE status='content unavailable'
-        AND error IN ('Publisher access interstitial', 'Publisher page not found')
     """)}
     links = db.execute("SELECT rowid, * FROM links").fetchall()
     for row in links:
