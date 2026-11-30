@@ -649,8 +649,9 @@ def refresh_traversal(db):
             row["source"] in unavailable_pages and row["kind"] == "navigation"
         ):
             kind = "navigation"
-        db.execute("UPDATE OR IGNORE links SET kind=?, anchor=?, locator=? WHERE rowid=?",
-                   (kind, anchor, locator, row["rowid"]))
+        if (kind, anchor, locator) != (row["kind"], row["anchor"], row["locator"]):
+            db.execute("UPDATE OR IGNORE links SET kind=?, anchor=?, locator=? WHERE rowid=?",
+                       (kind, anchor, locator, row["rowid"]))
         if kind == "web":
             adjacency[row["source"]].add(row["target"])
     db.execute("DELETE FROM links WHERE instr(anchor, char(0)) OR instr(locator, char(0))")
@@ -669,15 +670,16 @@ def refresh_traversal(db):
             if depth < depths.get(target, MAX_DEPTH + 1):
                 depths[target] = depth
                 frontier.append(target)
-    for row in db.execute("SELECT url, status FROM documents").fetchall():
+    for row in db.execute("SELECT url, depth, status FROM documents").fetchall():
         url = row["url"]
-        if url in depths:
+        depth = depths.pop(url, None)
+        if depth is not None:
             status = "pending" if row["status"] == "outside citation traversal" else row["status"]
-            db.execute("UPDATE documents SET depth=?, status=? WHERE url=?", (depths[url], status, url))
+            if (depth, status) != (row["depth"], row["status"]):
+                db.execute("UPDATE documents SET depth=?, status=? WHERE url=?", (depth, status, url))
         elif row["status"] in {"pending", "retry"}:
             db.execute("UPDATE documents SET status='outside citation traversal' WHERE url=?", (url,))
-    for url, depth in depths.items():
-        enqueue(db, url, depth)
+    db.executemany("INSERT INTO documents (url, depth) VALUES (?, ?)", depths.items())
 
 
 def write_snapshot(db, directory):
