@@ -2977,6 +2977,7 @@
 - [Learning to Find Pre-Images](source-19cab3515827bbcfe4cf2f143d8ae24ca2dd048c806c17d40cbc6e543c89c75a.md) - Complete extracted-text review.
 - [Learning Music Helps You Read: Using Transfer to Study Linguistic Structure in Language Models](source-19dd6ab972693024a5dac678f1d3fc153b031d0d9e434829630ba7271e4687e2.md) - Complete extracted-text review.
 - [The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies](source-19fb065aa3971d739a41dba823bf83f7fe77eeef7007176aa5c5d44fbbabebbb.md) - Selected abstract passages.
+- [Optimal Brain Damage](source-1a0ea2861f624c9d56a92cab7a8c16745d1733d61c78d4281458d21ee4f60f1e.md) - Complete extracted-text review.
 - [EHRAgent: Code Empowers Large Language Models for Complex Tabular Reasoning on Electronic Health Records](source-1a18e13c011159e755fc82e39ea9ccce31c00e669bdf6ea29e48264a66162006.md) - Complete extracted-text review.
 - [Tree Search for Language Model Agents](source-1a6086a116a1107f6d1114a906ecb483f8eb393eaa5f09ffefc24b183d0006bd.md) - Complete extracted-text review.
 - [A Token-level Reference-free Hallucination Detection Benchmark for Free-form Text Generation](source-1a6ee9a5b5d7ef708b2a02183a91ca1d8675b9f434087fd8102b8e512099456b.md) - Complete extracted-text review.
@@ -3048,6 +3049,7 @@
 - [EVA-CLIP: Improved Training Techniques for CLIP at Scale](source-27090f24060b30a6af0cdc2cb28f721d8f051d2c806f7bd41b9cfd7121c5ef1d.md) - Complete extracted-text review.
 - [GUI Action Narrator: Where and When Did That Action Take Place?](source-274ba0c6b1df69f7637f6c8e4693bb5fbc47a32709acf0bf7b81a35057496cae.md) - Complete extracted-text review.
 - [WebSuite: Systematically Evaluating Why Web Agents Fail](source-277d6377681f3e4367fa57222ff010ff7512ac5cb7bd330c8691965bea897c8b.md) - Complete extracted-text review.
+- [Bayesian Interpolation](source-2789f77f9ad79154b52ec596c57d9134d51c66ea2edab089a03444fbaa87673f.md) - Complete extracted-text review.
 - [LARP: Language-Agent Role Play for Open-World Games](source-27955948393f3fd2c39668320f2994686521295be8b23c5b8e1049df733ab9c8.md) - Complete extracted-text review.
 - [Are Pretrained Language Models Symbolic Reasoners Over Knowledge?](source-279daef98d0383f9560f8ba5252e9d9277c94d692151eec161405665880c7f4a.md) - Complete extracted-text review.
 - [Attention-Based Convolutional Neural Network for Machine Comprehension](source-27b0d60c81fe525761fc9945508a6d1202dfe7a44ec92cf14e6291073b19af75.md) - Complete extracted-text review.
@@ -3058,6 +3060,7 @@
 - [WavLLM: Towards Robust and Adaptive Speech Large Language Model](source-291ed13dc933b28e60e37e72a437cd8fdfe6553d10bfb4a271be59311ac2ba95.md) - Complete extracted-text review.
 - [Understanding Arithmetic Reasoning in Language Models using Causal Mediation Analysis](source-2951aa9f13760728fbd871ab844af8f633cc67e863a3afd19f07060745958959.md) - Complete extracted-text review.
 - [Recommender Systems in the Era of Large Language Models (LLMs)](source-2a29800e0c81ec0fd980835ef91035e339522bbc28d0e13266c034d5610e75ff.md) - Complete extracted-text review.
+- [Optimising Synchronisation Times for Mobile Devices](source-2a93bcc4b250872fc0f1487874b2b6123bb08755fe78b304a0a82f84b0f183cc.md) - Complete extracted-text review.
 - [Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](source-2aad80c1e8ccfa26e22cbbb2e8163b79c6f8be5c49779f1119bf1ac93444037a.md) - Complete extracted-text review.
 - [A Survey on Large Language Model Hallucination via a Creativity Perspective](source-2b62abe6a6bc54949de708c2be6accf7e520eb30c13612045e25368ec7e599df.md) - Complete extracted-text review.
 - [Self-Diagnosis and Self-Debiasing: A Proposal for Reducing Corpus-Based Bias in NLP](source-2bd48c9b30169d10694e134defdc88176e1e8ef5ce71e095f870a1c3ffc6f811.md) - Complete extracted-text review.
@@ -3218,6 +3221,7 @@
 - [Sampling Methods for Inner Product Sketching](source-4a99821056875fb711c877e85c4a87871f35372e01e3fff41329d86cb669791a.md) - Complete extracted-text review.
 - [WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents](source-4ab3970470e40206bb9e5b2443da6ff7cbf321b0ec17aaf6f04b8d7334107519.md) - Complete extracted-text review.
 - [Grounding Open-Domain Instructions to Automate Web Support Tasks](source-4accf2b263e34211ee44a74c65518ae1d080ff707e8c3f83e84b2e7028b4f214.md) - Complete extracted-text review.
+- [The Evidence Framework Applied to Classification Networks](source-4ae6cbdd2d1fc4a0ec47fd7fa7d4954936c5b812d5250f4ec8dfc5263337744b.md) - Complete extracted-text review.
 - [Localizing Paragraph Memorization in Language Models](source-4b15eead9f32f4f9ef7006b40cc42549802b7c1feb0c546efdea686983945154.md) - Complete extracted-text review.
 - [A Multimodal Automated Interpretability Agent](source-4b60964ed9c3fb769f349fb914446880d07ba4019c8629f400c0908ead77fc03.md) - Complete extracted-text review.
 - [Octopus v4: Graph of language models](source-4b71f42cf5e0e437b97fec8a3098b9cbf02674dc778377ce500893fae7b02885.md) - Complete extracted-text review.
@@ -3373,6 +3377,7 @@
 - [DOBF: A Deobfuscation Pre-Training Objective for Programming Languages](source-6ca0a0ff42aaf443deb80f359a841977946adc6368c258e9ecc88d9ec8c32898.md) - Complete extracted-text review.
 - [Scalable Second Order Optimization for Deep Learning](source-6cc216b448deddf3f2478b8a0e618f9f601f40f1384c28b23efdfedf1a1a293f.md) - Complete extracted-text review.
 - [Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models](source-6ce66932d1a983a986f68f34152bd1f0d579241cc8ccc6a506073f8a54b9c4d7.md) - Complete extracted-text review.
+- [Gradient-Based Learning Applied to Document Recognition](source-6d14dd89186c72fe9d00eb0117ebd222be0accc51d696473481da8956f93901e.md) - Complete extracted-text review.
 - [Long-CLIP: Unlocking the Long-Text Capability of CLIP](source-6d347a76e21b879c5e3dc5469844063aed08e0623cfb71aaa7f28ac17752ac77.md) - Complete extracted-text review.
 - [Democratizing Reasoning Ability: Tailored Learning from Large Language Model](source-6d6c75961c1a73868dceff7a0bee5737d0526def31d0b75a1e7cbbd0db6a4f49.md) - Complete extracted-text review.
 - [DepGraph: Towards Any Structural Pruning](source-6dc3ef2ac5e09347cf5a458c018ec059c60363b349d98a792148dc435269ad4a.md) - Complete extracted-text review.
@@ -3574,6 +3579,7 @@
 - [Content preserving text generation with attribute controls](source-913c9a0dbd1284430d263cdab78b31637fcb088fc3d8c9bdbe6911938e9d890f.md) - Complete extracted-text review.
 - [Revisiting the poverty of the stimulus: hierarchical generalization without a hierarchical bias in recurrent neural networks](source-916ca078eedd4d830498f60faafc72a38ffabd47bbc6612fd680b06f6aa5dde0.md) - Complete extracted-text review.
 - [Self-Distilled Quantization: Achieving High Compression Rates in Transformer-Based Language Models](source-918a93685d503ef2903d96d879ff4a35732a808a082aebe2f683aa98e7903c86.md) - Complete extracted-text review.
+- [A Practical Bayesian Framework for Backpropagation Networks](source-91af0b27466892e132e85dfe51b7ab726c94b964e5550a15191fc76c007f48b9.md) - Complete extracted-text review.
 - [BugCraft: End-to-End Crash Bug Reproduction Using LLM Agents in Minecraft](source-91c662369cd04491cf4d1d14b8f99d91447b3a3d0c30e65bb226210fe11c0912.md) - Selected abstract passages.
 - [Controllable Abstractive Dialogue Summarization with Sketch Supervision](source-920ce84b1a188d5a2c512f98773c62572cf99daa4cafc435ce6e9149c0736f30.md) - Complete extracted-text review.
 - [Quantized Transformer Language Model Implementations on Edge Devices](source-92a13bfb0858dc850beb49d7dbc9904943e609c4b9482889867717bdff78d307.md) - Complete extracted-text review.
