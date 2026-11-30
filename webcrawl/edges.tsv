@@ -240,6 +240,7 @@ https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	re
 https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
 https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest	source link
 https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
+https://haoxintu.github.io/files/7-code2vec%20Learning%20Distributed%20Representations%20of%20Code.pdf	https://link.springer.com/chapter/10.1007/978-3-642-03013-0_14	linked from note
 https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
@@ -265,6 +266,7 @@ https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
 https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf#page=135	https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	The 1996 Rasmussen thesis identifies the original September 1994 Berkeley Technical Report 421
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
 https://ninova.itu.edu.tr/en/courses/institute-of-science-and-technology/1032/bym-513/ekkaynaklar?g870594=	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
