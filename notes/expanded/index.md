@@ -62,6 +62,7 @@
 - [Similarity estimation techniques from rounding algorithms](W2012833704.md) - Complete extracted-text review.
 - [Modeling annotated data](W2020842694.md) - Complete extracted-text review.
 - [CloneCloud: elastic execution between mobile device and cloud](W2023380813.md) - Complete extracted-text review.
+- [Optimization by Simulated Annealing](W2024060531.md) - Complete extracted-text review.
 - [Pitfalls of agent-oriented development](W2028476706.md) - Complete extracted-text review.
 - [Employing the centering theory in pronoun resolution from the semantic perspective](W2034284413.md) - Complete extracted-text review.
 - [Selected Studies of the Principle of Relative Frequency in Language](W2037959956.md) - Complete extracted-text review.
