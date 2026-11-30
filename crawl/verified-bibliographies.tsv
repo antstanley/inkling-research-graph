@@ -144,6 +144,7 @@ W3108835732	https://arxiv.org/abs/1805.06085	https://link.springer.com/chapter/1
 W3108835732	https://arxiv.org/abs/1810.05488v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR31	Sole registered arXiv revision matches the original entry
 W3108835732	https://arxiv.org/abs/1905.11946	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR55	ArXiv family verified and exact cited revision unresolved
 W3108835732	https://arxiv.org/abs/1906.03193v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR13	Sole registered arXiv revision matches the original entry
+W3129944669	https://doi.org/10.2307/2137526	https://api.crossref.org/works/10.1002/9781118589397.ch8#e_1_2_1_112_1	Wiley-deposited DOI and journal issue verify the printed Lin 1994 reference at pages 423–448
 W3134642945	https://doi.org/10.1007/s11023-007-9079-x	https://arxiv.org/html/2103.03874v2#bib.bib21	Official arXiv v2 bibliography matches the 2007 journal title, byline, volume and pages.
 W3134642945	https://doi.org/10.1007/s11023-007-9079-x	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/be83ab3ecd0db773eb2dc1b0a17836a1-Paper-round2.pdf#page=11	Official proceedings bibliography matches the 2007 journal title, byline, volume and pages.
 W3177813494	https://github.com/EleutherAI/gpt-neo	https://arxiv.org/html/2107.03374v2#bib.bib18	unversioned software repository verified against author bibliography
@@ -1053,6 +1054,7 @@ W4404575065	https://arxiv.org/abs/2306.15195	https://link.springer.com/chapter/1
 W4404575065	https://arxiv.org/abs/2310.09478	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22#ref-CR5	ArXiv family verified and exact cited revision unresolved
 W4404575065	https://arxiv.org/abs/2311.07574	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22#ref-CR60	ArXiv family verified and exact cited revision unresolved
 W4404781952	https://arxiv.org/abs/2308.10410	https://aclanthology.org/2024.emnlp-main.924.pdf#page=6	arXiv work verified by registered metadata and author list, exact revision unresolved
+W4404782921	https://doi.org/10.1207/s15516709cog1402_1	https://aclanthology.org/2024.emnlp-main.1043.pdf#page=10	Exact bibliography names Elman’s 1990 Cognitive Science 14(2) journal article
 W4404906917	https://arxiv.org/abs/2311.05437	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4404906917	https://arxiv.org/abs/2311.14332	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4405033019	https://arxiv.org/abs/1211.6712v1	https://arxiv.org/html/2411.18279v12#bib.bib3	arXiv sole registered revision verified for the cited work
@@ -2066,6 +2068,12 @@ W4416010183	https://arxiv.org/abs/2503.20783	https://www.proceedings.com/content
 W4416010183	https://arxiv.org/abs/2504.08672	https://www.proceedings.com/content/085/085713-3534open.pdf#page=18	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://arxiv.org/abs/2504.16084	https://www.proceedings.com/content/085/085713-3534open.pdf#page=20	arXiv family verified from the original bibliography, exact revision unresolved
 W4416010183	https://doi.org/10.1038/s42256-022-00591-4	https://www.proceedings.com/content/085/085713-3534open.pdf#page=11	journal DOI verified against the printed bibliography
+W4416037109	https://arxiv.org/abs/2501.06741v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=27	Sole arXiv revision matches the printed bibliography
+W4416037109	https://arxiv.org/abs/2503.05049v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=12	Sole arXiv revision matches the printed bibliography
+W4416037109	https://arxiv.org/abs/2503.17489v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=20	Sole arXiv revision matches the printed bibliography
+W4416037109	https://arxiv.org/abs/2504.15068v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=20	Sole arXiv revision matches the printed bibliography
+W4416037109	https://arxiv.org/abs/2504.15253	https://aclanthology.org/2025.emnlp-main.138.pdf#page=28	Unpinned arXiv family. Both revisions predate the publication.
+W4416037109	https://arxiv.org/abs/2504.19076v1	https://aclanthology.org/2025.emnlp-main.138.pdf#page=13	Sole arXiv revision matches the printed bibliography
 W4416053139	https://arxiv.org/abs/2407.01284	https://arxiv.org/pdf/2503.07365v2#page=16	arXiv family verified from the original bibliography, exact revision unresolved
 W4416099982	https://arxiv.org/abs/2407.07000	https://arxiv.org/pdf/2503.22562v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4416284532	https://arxiv.org/abs/2307.13854	https://www.proceedings.com/content/085/085713-4208open.pdf#page=11	arXiv family verified from the original bibliography, exact revision unresolved
@@ -2156,6 +2164,7 @@ W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9
 W4417114725	source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224	https://arxiv.org/pdf/2506.06266v3#page=15	cited arXiv 2502.14617v1 verified by title and byline
 W67136431	source-ab952041ea29e6fd525f8563336f2581461d6912170aaf4f5fa6c97dd8c193e6	https://www.usenix.org/conference/usenix-1997-annual-technical-conference/using-smart-clients-build-scalable-services	Berkeley author rendition of the registered 1997 USENIX work
 W67472587	source-4041a046cab1138502a25c64bc8871164deee4abe581f64810ba7f95b7fa62ef	https://www.research.ed.ac.uk/en/publications/training-object-class-detectors-from-eye-tracking-data/	Author research-group accepted manuscript associated with the registered ECCV chapter
+W6891815739	https://doi.org/10.1207/s15516709cog1402_1	https://arxiv.org/pdf/2402.19427v1#page=15	Exact bibliography names Elman’s 1990 Cognitive Science 14(2) journal article
 W6941200200	https://arxiv.org/abs/1508.05326v1	https://arxiv.org/pdf/2312.00678v2#page=25	arXiv sole registered revision verified for the cited work
 W6941200200	https://arxiv.org/abs/1606.06160	https://arxiv.org/pdf/2312.00678v2#page=36	arXiv family verified by printed ID and title, exact revision unresolved
 W6941200200	https://arxiv.org/abs/1606.07947	https://arxiv.org/pdf/2312.00678v2#page=29	arXiv family verified by printed ID and title, exact revision unresolved
@@ -2249,6 +2258,8 @@ doi:10.1016/j.neucom.2004.11.018	source-59384ccf5eeb1e1ec950b237aad0037abd7ad95d
 doi:10.1023/a:1021840411064	source-281b2559b8b87b0065978fb4863c13f673838c4cd839ae26969a8955da3abfc7	https://doi.org/10.1023/A:1021840411064	Publisher PDF for the exact registered McAllester journal edition
 doi:10.1109/tpami.2005.167	source-4027893d3b5c599ef6caa6fd3263b0c70909beca8030760fae34ef00d59a20e3	https://doi.org/10.1109/TPAMI.2005.167	Exact IEEE pagination in the author organization’s PDF
 doi:10.1111/j.2517-6161.1977.tb01601.x	source-888dd0c70a1de8429c144e0e072bf337838ab20d1d0681e451996e36bf634538	https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=23	Exact registered discussion scope covers physical pages 23–39 beginning at the discussion heading
+doi:10.48550/arXiv.2504.15253	source-68bb46a70c23a00def748a2e760871fde3c37c735bb0f5a6c8825c03e7cd8b6b	https://arxiv.org/abs/2504.15253	Official arXiv history lists this compatible revision
+doi:10.48550/arXiv.2504.15253	source-7ac3615812d463bf37beb60c1d3e67c1c20a9bb15818e78da6f67583bccd0581	https://arxiv.org/abs/2504.15253	Official arXiv history lists this compatible revision
 https://arxiv.org/abs/1510.01444	https://arxiv.org/abs/1512.03107	https://arxiv.org/abs/1510.01444	arXiv withdrawal notice identifies the merged manuscript
 https://arxiv.org/abs/2210.17451v2	https://arxiv.org/abs/2205.12410	https://arxiv.org/abs/2210.17451v2	Author withdrawal notice links the separate arXiv deposit
 https://arxiv.org/abs/2309.04175v1	https://doi.org/10.1145/3686807	https://arxiv.org/abs/2309.04175v1	Official arXiv record identifies the separate registered publisher edition
