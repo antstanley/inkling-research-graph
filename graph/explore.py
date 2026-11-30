@@ -80,6 +80,7 @@ for key, path in db.execute('''SELECT id, reading_evidence FROM works w
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
     if path in notes:
         works[key] = path
+source_only_resources = {}
 for key, path, title, url in db.execute('''SELECT id, reading_evidence,
         json_extract(metadata,'$.title'),
         coalesce(nullif(json_extract(metadata,'$.primary_location.pdf_url'), ''),
@@ -92,6 +93,8 @@ for key, path, title, url in db.execute('''SELECT id, reading_evidence,
     elif url and url.startswith(('https://', 'http://')) and not referral_restriction(url):
         works[key] = url
         titles.setdefault(url, title or url)
+    if key in works:
+        source_only_resources[key] = note_resources.get(works[key], works[key])
 # The same work may enter via an arXiv link, a DOI or an OpenAlex ID.
 # Retain flagged metadata conflicts and distinct local edition notes separately.
 verified = ROOT/'crawl/verified-bibliographies.tsv'
@@ -152,18 +155,23 @@ scholarly = {
     for family in arxiv_families
     if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', family)
 }
-for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
+for alias, key, explicit in db.execute('''SELECT w.id,w.canonical_id,1 FROM works w
         WHERE w.id LIKE 'doi:%' AND w.canonical_id IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.canonical_id)
         UNION ALL
-        SELECT json_extract(metadata,'$.doi'),id FROM works w WHERE metadata IS NOT NULL
+        SELECT json_extract(metadata,'$.doi'),id,0 FROM works w WHERE metadata IS NOT NULL
         AND json_extract(metadata,'$.doi') IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
     doi = alias.translate(DOI_ASCII_CASE).removeprefix('doi:').removeprefix(DOI_PROXY)
     if doi.startswith('10.48550/arxiv.'):
-        arxiv = 'https://arxiv.org/abs/' + doi.split('arxiv.',1)[1]
+        family = doi.split('arxiv.', 1)[1]
+        arxiv = 'https://arxiv.org/abs/' + family
+        edition = PINNED_ARXIV.fullmatch(source_only_resources.get(key, ''))
         if arxiv in arxiv_families:
             key = arxiv
+        elif not explicit and edition and edition[1].split('v', 1)[0] == family:
+            # A bare DOI in versioned rendition metadata cannot create an exact binding.
+            key = scholarly.get(arxiv, arxiv)
         scholarly[arxiv] = key
     scholarly[DOI_PROXY + doi] = key
 
