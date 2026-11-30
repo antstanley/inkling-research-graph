@@ -423,6 +423,7 @@
 - [Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them](W2963381846.md) - Complete extracted-text review.
 - [Conditional Generation and Snapshot Learning in Neural Dialogue Systems](W2963412005.md) - Complete extracted-text review.
 - [Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs](W2963469388.md) - Complete extracted-text review.
+- [Finite Sample Prediction and Recovery Bounds for Ordinal Embedding](W2963485174.md) - Complete extracted-text review.
 - [Reducing Gender Bias in Word-Level Language Models with a Gender-Equalizing Loss Function](W2963524349.md) - Complete extracted-text review.
 - [TVQA: Localized, Compositional Video Question Answering](W2963541336.md) - Complete extracted-text review.
 - [A Syntactic Neural Model for General-Purpose Code Generation](W2963617989.md) - Complete extracted-text review.
@@ -2672,6 +2673,9 @@
 - [G1: Bootstrapping Perception and Reasoning Abilities of Vision-Language Model via Reinforcement Learning](W4417298391.md) - Complete extracted-text review.
 - [Hera: A Heterogeneity-Aware Multi-Tenant Inference Server for Personalized Recommendations](W4417403126.md) - Complete extracted-text review.
 - [Large-scale Simple Question Answering with Memory Networks](W580074167.md) - Complete extracted-text review.
+- [Eviction Based Cache Placement for Storage Caches](W67693709.md) - Complete extracted-text review.
+- [Local Ordinal Embedding](W68180256.md) - Complete extracted-text review.
+- [Framing Image Description as a Ranking Task: Data, Models and Evaluation Metrics](W68733909.md) - Complete extracted-text review.
 - [Space-Efficient Interior Point Method, with Applications to Linear Programming and Maximum Weight Bipartite Matching](W6891765472.md) - Complete extracted-text review.
 - [Nexus:Proactive Intra-GPU Disaggregation of Prefill and Decode in LLM Serving](W6891771506.md) - Complete extracted-text review.
 - [Griffin: Mixing Gated Linear Recurrences with Local Attention for Efficient Language Models](W6891815739.md) - Complete extracted-text review.
@@ -3077,6 +3081,7 @@
 - [What Makes for Good Views for Contrastive Learning?](source-2c5fa9814840cfb75b9e0f14b25c57364dde6bfc9e31987a2849069851848056.md) - Complete extracted-text review.
 - [Recursively Summarizing Enables Long-Term Dialogue Memory in Large Language Models](source-2c7907579377bd61071c20eeb9cc36d3679bcc1d92c595691c22c6350c694dfb.md) - Complete extracted-text review.
 - [Pruning Meets Low-Rank Parameter-Efficient Fine-Tuning](source-2c7b4f085c722dd4793281eed581dc323a1cc58c60d3b498d27439443bd26012.md) - Complete extracted-text review.
+- [Eye Tracking Assisted Extraction of Attentionally Important Objects from Videos](source-2ce1d877db76fc3eb2edddf7e8fa8168f379318d6482c7181507906e75565f48.md) - Complete extracted-text review.
 - [FireRedASR: Open-Source Industrial-Grade Mandarin Speech Recognition Models from Encoder-Decoder to LLM Integration](source-2cf112705c05c7f89fdb1483e9c9bcb0595e7cbd7897f7f9cb3a753e621c9275.md) - Complete extracted-text review.
 - [Training Verifiers to Solve Math Word Problems](source-2d1526ed7779dfe063f512fa80714c4bc9f5ce173734f8dfb8187ecf3b5cbd1a.md) - Complete extracted-text review.
 - [ByT5: Towards a token-free future with pre-trained byte-to-byte models](source-2d2566104ae984139894a5be095c0114207c74639e0b59a3e5b5ae119be6c32e.md) - Complete extracted-text review.
@@ -3167,6 +3172,7 @@
 - [High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models](source-3f7e22871a28985ec9e2e34c293adbe90b8d332ca253395c2d31365480a8ffb2.md) - Complete extracted-text review.
 - [Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents](source-3fdce72f570f510250a13208a1a69b27007a6a864d92dc43a01d0702175e22a2.md) - Complete extracted-text review.
 - [Improved Baselines with Momentum Contrastive Learning](source-4022cbdabba9653564da4fc545607fe1152b10ae484f0ce7e86820862efca9d8.md) - Complete extracted-text review.
+- [Training Object Class Detectors from Eye Tracking Data](source-4041a046cab1138502a25c64bc8871164deee4abe581f64810ba7f95b7fa62ef.md) - Complete extracted-text review.
 - [Understanding and Improving Knowledge Distillation for Quantization-Aware Training of Large Transformer Encoders](source-40721980a2ab966f6caf2ffde103a88e072288e932fa9fcb2ce40448c0a55b6d.md) - Complete extracted-text review.
 - [V-Zen: Efficient GUI Understanding and Precise Grounding With A Novel Multimodal LLM](source-4078231184b60a638c0dd92217f3b4de24ad3d6dd749e5c991b70998666b1f6b.md) - Complete extracted-text review.
 - [Fast Best-of-N Decoding via Speculative Rejection](source-408744be304167955edc739fbc51c265ca310a077457dd50397cd211b8690631.md) - Complete extracted-text review.
@@ -3733,6 +3739,7 @@
 - [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](source-ab4b0e014cac33a87ecbe7f5c51fad0b17f5c5729705050ef1cb043732b900fb.md) - Complete extracted-text review.
 - [CLEVRER: CoLlision Events for Video REpresentation and Reasoning](source-ab64a369c3e817e26c7da705152e47584cb552db68c4ca3610bf54df419d364f.md) - Complete extracted-text review.
 - [Knowledge-preserving Pruning for Pre-trained Language Models without Retraining](source-ab8e84c9a31194e3357b6caab121296088fd4bceabb4ec77b03484e53bd8ecb0.md) - Complete extracted-text review.
+- [Using Smart Clients to Build Scalable Services](source-ab952041ea29e6fd525f8563336f2581461d6912170aaf4f5fa6c97dd8c193e6.md) - Complete extracted-text review.
 - [CAAP: Context-Aware Action Planning Prompting to Solve Computer Tasks with Front-End UI Only](source-abc0978d752679e829cd8e3cb8c7cb5daad7340f4f1ee44f5cc6c8707ce446d5.md) - Complete extracted-text review.
 - [What Changed? Converting Representational Interventions to Natural Language](source-abd8046387bb5d0afee9afcdd5ba5592cabf772a8e47723fed8f678907c6433e.md) - Complete extracted-text review.
 - [Backpropagation Applied to Handwritten Zip Code Recognition](source-abdda9b35b222d7f8edc931f71212bf5ded744305a851c77fce0e9492c5808f1.md) - Source-linked findings.
