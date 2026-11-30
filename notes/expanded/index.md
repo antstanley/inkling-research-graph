@@ -146,6 +146,7 @@
 - [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
 - [Evaluation tool for rule-based anaphora resolution methods](W2159767973.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
+- [The Fast Downward Planning System](W2161414194.md) - Complete extracted-text review.
 - [An Input Output HMM Architecture](W2161523118.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
 - [Adapting boosting for information retrieval measures](W2162059449.md) - Complete extracted-text review.
