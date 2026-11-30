@@ -120,8 +120,10 @@
 - [Variational Bayesian Learning of ICA with Missing Data](W2139111279.md) - Complete extracted-text review.
 - [Nonlinear Component Analysis as a Kernel Eigenvalue Problem](W2140095548.md) - Complete extracted-text review.
 - [The viterbi algorithm](W2142384583.md) - Complete extracted-text review.
+- [Fast approximate energy minimization via graph cuts](W2143516773.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
+- [Fast approximate energy minimization via graph cuts](W2148852318.md) - Complete extracted-text review.
 - [A General Inductive Approach for Analyzing Qualitative Evaluation Data](W2150104072.md) - Complete extracted-text review.
 - [Adaptive Mixtures of Local Experts](W2150884987.md) - Complete extracted-text review.
 - [Distributed Representations of Words and Phrases and their Compositionality](W2153579005.md) - Complete extracted-text review.
@@ -3274,6 +3276,7 @@
 - [Ada-LEval: Evaluating long-context LLMs with length-adaptable benchmarks](source-3cd2beac3770fa8a043f445af5a46abff5793cfdf95e257461d15186d7defff2.md) - Complete extracted-text review.
 - [Simfluence: Modeling the Influence of Individual Training Examples by Simulating Training Runs](source-3d3f08504476f5db329234cd2913e1806f89415d0bf4b667d69b4c6005649fbf.md) - Complete extracted-text review.
 - [Detoxifying Large Language Models via Knowledge Editing](source-3d9497e9c7a531f193c5c992756112676754b1171fd4231224296987e214d609.md) - Complete extracted-text review.
+- [Monte Carlo Implementation of Gaussian Process Models for Bayesian Regression and Classification](source-3debfd131531314098f0c8e1929debe8288c278aa5926dee2eed02230cc49aab.md) - Source-linked findings.
 - [Overcoming the Curse of Sentence Length for Neural Machine Translation using Automatic Segmentation](source-3e09f129a01794974e906634b917ad2f15713e97584145199883a2d779a2ecac.md) - Complete extracted-text review.
 - [Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks](source-3ea72535fe4e4f4db799b56aa86f3167d6de86c43290136b53a92ff441da0f15.md) - Complete extracted-text review.
 - [Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs](source-3ed7653527db61bb0ae75f2a66c2d7ce74b9be405cda5e7faba7ba2adfcc44dc.md) - Complete extracted-text review.
@@ -3807,6 +3810,7 @@
 - [MP-GUI: Modality Perception with MLLMs for GUI Understanding](source-9e4a6e7f9b13ecdfcd27861339aad65c05e944c610252a65dcea066b6c178665.md) - Complete extracted-text review.
 - [Multimodal Few-Shot Learning with Frozen Language Models](source-9e761d23dc08fa8e856f9ae2a304fe1b367b776b180d207ad9692ff1e9aaf449.md) - Complete extracted-text review.
 - [Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale](source-9e7a3033db037ee35994785783d9685dbc115c3ca97b872ed8faa686c0119150.md) - Complete extracted-text review.
+- [Automated Essay Scoring With e-rater V.2](source-9edb26f94b562d464131474940297769c089ad7d90a5ed784b9a197296f9ccd7.md) - Complete extracted-text review.
 - [LegoSLM: Connecting LLM with Speech Encoder using CTC Posteriors](source-9efcd64740ce416afae156e1531fe81839e90f98737da6659d8c14ed96641b69.md) - Complete extracted-text review.
 - [Evaluating Document Representations for Content-based Legal Literature Recommendations](source-9f48783fa855cafbaf5b80532e5878e03fe6c5b2a0a11d1275fdf786e0d98015.md) - Complete extracted-text review.
 - [InfiGUIAgent: A Multimodal Generalist GUI Agent with Native Reasoning and Reflection](source-9f4ecdea63ec7bf0e2be03adb552fadd0c0ca0363a6a2941a9a65d293a0a8ea0.md) - Complete extracted-text review.
