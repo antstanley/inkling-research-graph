@@ -99,6 +99,21 @@ def strip_tracking(url):
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(retained), parts.fragment))
 
 
+def redacted_redirect_host(url):
+    try:
+        parts = urlsplit(url)
+        if parts.scheme not in PORT_BY_SCHEME or not parts.hostname:
+            return ""
+        host = parts.hostname.encode("idna").decode("ascii").rstrip(".").lower()
+    except ValueError:
+        return ""
+    safe_label = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,30}[a-z0-9])?")
+    if "." not in host or host.rsplit(".", 1)[-1].isnumeric():
+        return ""
+    return ".".join(label for label in host.split(".") if safe_label.fullmatch(label)
+                    and not re.fullmatch(r"[a-f0-9]{16,}", label))
+
+
 TRANSITION_NETWORKS = tuple(ip_network(network) for network in (
     "64:ff9b::/96", "64:ff9b:1::/48", "2001::/32", "2002::/16",
 ))
@@ -119,9 +134,13 @@ def public_address(value):
 def validate_url(url):
     if any(ord(character) <= 32 or ord(character) == 127 for character in url) or "\\" in url:
         raise ValueError("URL contains control characters or a backslash")
-    parts = urlsplit(url)
+    try:
+        parts = urlsplit(url)
+        explicit_port = parts.port
+    except ValueError:
+        raise ValueError("Malformed HTTP destination") from None
     port = PORT_BY_SCHEME.get(parts.scheme)
-    if port is None or not parts.hostname or parts.port not in {None, port}:
+    if port is None or not parts.hostname or explicit_port not in {None, port}:
         raise ValueError("Only HTTP and HTTPS on their standard ports are supported")
     if reason := referral_restriction(url):
         raise ValueError(f"Non-document URL: {reason}")
@@ -159,6 +178,7 @@ def main():
     parser.add_argument("url", nargs="?")
     parser.add_argument("--check-config", action="store_true")
     parser.add_argument("--answers", nargs=2)
+    parser.add_argument("--redacted-host", action="store_true")
     args = parser.parse_args()
     try:
         if args.check_config:
@@ -169,6 +189,9 @@ def main():
             return
         if args.url is None:
             raise ValueError("URL required")
+        if args.redacted_host:
+            print(redacted_redirect_host(args.url))
+            return
         host, port, url = validate_url(args.url)
         if args.answers:
             print(dns_pin(host, port, [json.loads(answer) for answer in args.answers]))

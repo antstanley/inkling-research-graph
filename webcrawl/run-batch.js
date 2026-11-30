@@ -111,16 +111,12 @@
         ? Number(retryHeader)
         : Math.max(0, Math.ceil((Date.parse(retryHeader) - Date.now()) / 1000));
       if (http_code >= 300 && http_code < 400 && redirect_url) {
-        const next = await execute(["python3", "webcrawl/public_fetch.py", redirect_url]);
+        const next = await execute(["python3", "webcrawl/public_fetch.py", "--", redirect_url]);
         if (next.exit_code !== 0) {
-          let blocked_redirect_host = "";
-          try {
-            blocked_redirect_host = new URL(redirect_url).hostname;
-          } catch {
-            // The referral was malformed and has no hostname to retain.
-          }
+          const redacted = await execute(["python3", "webcrawl/public_fetch.py", "--redacted-host", "--", redirect_url]);
           return {
-            exitcode: 2, blocked: true, http_code, blocked_redirect_host, redirects,
+            exitcode: 2, blocked: true, http_code, redirects,
+            blocked_redirect_host: redacted.exit_code === 0 ? redacted.output.trim() : "",
             url_effective, errormsg: next.output.trim() || "Redirect destination is disallowed",
           };
         }

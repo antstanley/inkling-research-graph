@@ -48,7 +48,8 @@ CODE_REGIONS = {"code", "pre", "kbd", "samp"}
 CACHE_ROOTS = (Path("/tmp").resolve(), Path(__file__).resolve().parents[1] / ".jj")
 FETCHED_BODY_LIMIT = 2_500_000
 REGISTERED_BODY_LIMIT = 10_000_000
-VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+VOID_TAGS = {"area", "base", "br", "col", "embed", "frame", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+FRAMESET_LOCATOR = "HTML frameset"
 CHROME_CLASSES = {"catlinks", "navbox", "vertical-navbox", "mw-editsection", "mw-hidden-catlinks"}
 IGNORED_PATH = re.compile(r"^/(?:login|signup|register|settings)(?:/|$)")
 NAVIGATION_ANCHOR = re.compile(r"^(?:back to top|edit this page)$", re.I)
@@ -189,6 +190,8 @@ class BodyParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "frame" and self.positions.get("frameset") and attrs.get("src"):
+            self.links.append((attrs["src"], attrs.get("title") or attrs.get("name") or "", FRAMESET_LOCATOR))
         if tag in VOID_TAGS:
             return
         role = (attrs.get("role") or "").lower()
@@ -332,6 +335,7 @@ def navigation_link(target, anchor, locator):
             return True
     return (
         locator.replace("_", " ").casefold() == "table of contents"
+        or (locator == FRAMESET_LOCATOR and anchor.strip().casefold() in {"contents", "menu", "navigation", "toc"})
         or bool(NAVIGATION_ANCHOR.fullmatch(anchor.strip("← ")))
         or bool(IGNORED_PATH.match(location.path))
     )
@@ -453,8 +457,10 @@ def ingest(db, url, body_path, metadata, *, cached=False):
     error = None
     if mime in {"text/html", "text/plain", "text/markdown"}:
         text = decode_publisher_text(data).replace("\x00", "")
+    historical_landing_redirect = False
     if mime == "text/html":
-        host = urlsplit(effective).hostname
+        original, destination = urlsplit(url), urlsplit(effective)
+        host = destination.hostname
         parser = BodyParser(html_content_regions(effective), include_printed=True)
         parser.feed(text)
         if host != "github.com" and not parser.links:
@@ -462,11 +468,20 @@ def ingest(db, url, body_path, metadata, *, cached=False):
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
-        error = unavailable_html_reason(title, text)
+        historical_landing_redirect = (
+            original.hostname == "www.itl.nist.gov"
+            and original.path.startswith("/iad/894.02/related_projects/muc/")
+            and host == "www.nist.gov" and destination.path.rstrip("/") == "/itl"
+        )
+        if historical_landing_redirect:
+            error = "Historical NIST MUC document redirects to the current ITL homepage"
+            db.execute("UPDATE links SET kind='navigation' WHERE source=?", (url,))
+        else:
+            error = unavailable_html_reason(title, text)
         status = "extracted" if (links or title) and not error else "content unavailable"
-        if error:
+        if error and not historical_landing_redirect:
             links = []
-        elif status == "content unavailable":
+        if status == "content unavailable" and not error:
             error = "Publisher response was empty" if not data else "Publisher response had no indexable page content"
     elif mime in {"text/plain", "text/markdown"}:
         title = next((line[2:] for line in text.splitlines() if line.startswith("# ")), "")
@@ -520,7 +535,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         target, fragment, is_academic = usable_target(effective, href, anchor)
         if target and target != url and target != canonical_url(effective):
             kind = "academic" if is_academic else "web"
-            if navigation_link(target, anchor, locator):
+            if historical_landing_redirect or navigation_link(target, anchor, locator):
                 kind = "navigation"
             db.execute("INSERT OR IGNORE INTO links VALUES (?, ?, ?, ?, ?, ?)",
                        (url, target, fragment, anchor, locator, kind))

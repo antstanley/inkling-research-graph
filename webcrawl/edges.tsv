@@ -2,14 +2,35 @@ source	target	relation
 http://altavista.digital.com/	http://web.archive.org/web/19961229213230/http://altavista.digital.com:80	Internet Archive lists a capture of the exact cited host on 1996-12-29. The bibliography specifies the year.
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
 http://www.dejanews.com/	http://web.archive.org/web/19971210111448/http://dejanews.com:80	Internet Archive returns a separate root-domain capture on 1997-12-10 for the cited www address. The original www capture remains unresolved.
+http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	https://www-nlpir.nist.gov/related_projects/muc/index.html	Same-authority NIST NLPIR MUC project page on the replacement host. The older URL redirects to the general ITL home page.
+http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.html	https://www-nlpir.nist.gov/related_projects/muc/proceedings/muc_7_toc.html	Same-authority NIST NLPIR MUC-7 table of contents has the matching proceedings title and document path.
+http://www.lycos.com/	http://web.archive.org/web/19961025120541/http://www.lycos.com:80	Internet Archive lists a capture of the exact cited host and path on 1996-10-25. The bibliography specifies the year.
+http://www.nist.gov/speech/tests/ACE	http://web.archive.org/web/20050201100648/http://www.nist.gov:80/speech/tests/ace	Availability API lists a later capture with different path casing on 2005-02-01. The publication-era rendition remains unresolved.
 http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
+http://www.nytimes.com/	http://web.archive.org/web/19961230230427/http://www3.nytimes.com:80	Internet Archive returns the separate www3.nytimes.com capture on 1996-12-30 for the cited address. The exact cited capture remains unresolved.
+http://www.sover.net/~ozus/cinema.htm	http://web.archive.org/web/20060118055231/http://www.sover.net:80/~ozus/cinema.htm	Availability API lists a later capture on 2006-01-18. The publication-era rendition remains unresolved.
+http://www.yahoo.com/headlines	http://web.archive.org/web/19961128074525/http://www8.yahoo.com:80/headlines	Internet Archive returns the separate www8.yahoo.com capture on 1996-11-28 for the cited address. The exact cited capture remains unresolved.
 https://aclanthology.org/2024.acl-long.702.pdf	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
 https://aclanthology.org/2024.acl-long.702.pdf#page=1	https://github.com/oneal2000/DRAGIN/tree/main	DRAGIN ACL 2024 proceedings footnote 1 prints the authors’ public project branch
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
+https://aclanthology.org/J01-4004.pdf#page=1	http://www.comp.nus.edu.sg/~nght	Author web address printed on the first page.
+https://aclanthology.org/J01-4004.pdf#page=10	http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	Footnote 1 gives the NIST MUC corpus information URL.
+https://aclanthology.org/J01-4004.pdf#page=23	http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.html	Chinchor 1998 citation gives the original NIST MUC-7 proceedings contents URL across three lines.
 https://aclanthology.org/J98-3005.pdf#page=29	http://altavista.digital.com/	The visually verified bibliography prints the AltaVista website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/J98-3005.pdf#page=29	http://www.clari.net/	The visually verified bibliography prints the ClariNet website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/J98-3005.pdf#page=29	http://www.cnn.com/	The visually verified bibliography prints the CNN Interactive website in 1996. The exact historical capture remains unresolved.
 https://aclanthology.org/J98-3005.pdf#page=29	http://www.dejanews.com/	The visually verified bibliography prints the DejaNews website in 1997. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=30	http://www.lycos.com/	The visually verified bibliography prints the Lycos website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.labs.bt.com/innovate/informat/netsumm/index.htm	The visually verified bibliography prints the NetSumm website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.nytimes.com/	The visually verified bibliography prints the New York Times website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.yahoo.com/headlines	The visually verified bibliography prints the Reuters News on Yahoo Headlines website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/L14-1070.pdf#page=2	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	Footnote 1 gives the public corpus repository URL across two lines.
+https://aclanthology.org/L14-1070.pdf#page=6	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	The conclusion repeats the public corpus repository URL.
+https://aclanthology.org/N04-4009.pdf#page=4	http://www.nist.gov/speech/tests/ACE	Acknowledgments identify the ACE program with the printed address www.nist.gov/speech/tests/ACE/ and no scheme.
+https://aclanthology.org/P05-1015.pdf#page=2	http://www.sover.net/~ozus/cinema.htm	Footnote 1 cites Dennis Schwartz’s public review page as the example source.
+https://aclanthology.org/P05-1015.pdf#page=3	http://www.cs.cornell.edu/People/pabo/movie-review-data	Footnote 3 cites the Cornell movie review repository’s scale dataset v1.0.
+https://aclanthology.org/P05-1015.pdf#page=5	http://www.cs.cornell.edu/People/pabo/movie-review-data	Footnote 7 cites the same Cornell movie review repository’s sentence polarity dataset v1.0.
+https://aclanthology.org/P05-1015.pdf#page=5	http://www.rottentomatoes.com/	The text prints www.rottentomatoes.com without a scheme and credits it as the source for review snippets and labels.
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
 https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -178,6 +199,9 @@ https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	https://www.microsoft.co
 https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf#page=35	https://openlibrary.org/books/OL2400814M/Perceptrons	Broomhead and Lowe p35 reference 18 identifies the 1988 expanded Perceptrons edition; the cited printing is unresolved
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=625	https://nr.no/en/publication/955970	MacKay names exact 1997 report 917 second edition and verifies the edition cited at the GPML locator.
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://academic.oup.com/jrsssb/issue/36/2	linked from note
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
 https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=1	https://eric.ed.gov/?id=ED276754	ERIC catalogues the same May 1986 UC San Diego technical report as ED276754
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
@@ -218,6 +242,7 @@ https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/
 https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf	https://www.rand.org/pubs/reports/R313.html	linked from note
 https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
 https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://ejournals.bc.edu/index.php/jtla/article/download/1650/1492/1779	https://ejournals.bc.edu/index.php/jtla/article/view/1650	linked from note
 https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
@@ -261,6 +286,9 @@ https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	re
 https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
 https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest	source link
 https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://www.cs.toronto.edu/~radford/ftp/mc-gp.pdf	linked from note
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://haoxintu.github.io/files/7-code2vec%20Learning%20Distributed%20Representations%20of%20Code.pdf	https://link.springer.com/chapter/10.1007/978-3-642-03013-0_14	linked from note
 https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -380,6 +408,7 @@ https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf	https://www.cs.berkeley.
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.cs.columbia.edu/~blei/publications.html	linked from note
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
 https://www.cs.toronto.edu/~hinton/absps/colt93.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -418,6 +447,7 @@ https://www.proceedings.com/content/079/079017-2940open.pdf	https://ojs.aaai.org
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	dataset repository printed in the coauthor manuscript
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	linked from note
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://sonar.rero.ch/api/documents/178780	linked from note
+https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	http://web.archive.org/web/20220630154351/https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	Availability API lists a later capture on 2022-06-30. The publication-era rendition remains unresolved.
 https://www.southampton.ac.uk/~sqc/listP/TNN1991-2-2.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.usenix.org/legacy/event/usenix03/tech/full_papers/chen/chen.pdf	https://www.pdl.cmu.edu/PDL-FTP/Storage/FIFOqueues-SOSP23.pdf	linked from note
 https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf	https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	linked from note
