@@ -123,16 +123,17 @@ for row in verified_rows:
 
 # Preserve the original citation URL in the edge table. The explorer can open a
 # specific rendition when that exact citation has a verified source binding.
-pinned_citations = {}
+source_citations = {}
 for citing_note, target, locator, relation, work in db.execute('''
         SELECT e.citing_note, e.target, e.source_locator, e.relation, w.id
         FROM graph_edges e JOIN works w ON w.id=e.cited_work
         WHERE e.state='enqueued' AND w.state='source_only'
-          AND e.target GLOB 'https://arxiv.org/abs/*v[0-9]*'
+          AND e.target GLOB 'https://*'
           AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.id)'''):
-    edition = PINNED_ARXIV.fullmatch(note_resources.get(works.get(work), ''))
-    if edition and target == 'https://arxiv.org/abs/' + edition[1]:
-        pinned_citations[(citing_note, target, locator, relation)] = work
+    resource = note_resources.get(works.get(work), '')
+    edition = PINNED_ARXIV.fullmatch(resource)
+    if target == resource or (edition and target == 'https://arxiv.org/abs/' + edition[1]):
+        source_citations[(citing_note, target, locator, relation)] = work
 
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
 if index_occurrences.is_file():
@@ -253,7 +254,7 @@ for row in citation_rows(PAGE/'citations.tsv'):
         if locator in corrected_locators:
             work = Path(source).stem if source.startswith('notes/') else source
             source = citing_editions.get((work, locator, correction_target(target)), source)
-        target = pinned_citations.get(key, target)
+        target = source_citations.get(key, target)
         edges.add((node(source),node(target),0))
 payload = serialize_graph(nodes, edges)
 (PAGE/'explorer-data.gz').write_bytes(gzip.compress(payload,mtime=0))
