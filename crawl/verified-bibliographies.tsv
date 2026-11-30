@@ -96,6 +96,8 @@ W2544860310	source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a
 W2544860310	source-d3f31f44c8f9924dd2f59d09b100b919a9a1f8ebdf68daad45036a187d816b61	https://arxiv.org/pdf/1506.01186v6#page=9	arXiv 1609.04747v1 identified by author, title and dates despite malformed printed ID
 W2741764761	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	coauthor manuscript associated by publication DOI, title, and authors
 W2982157693	https://doi.org/10.1007/978-3-540-71844-4_18	https://www.microsoft.com/en-us/research/wp-content/uploads/2021/08/nexus.pdf#page=15	Springer chapter DOI verified from the complete wrapped identifier and cited pages
+W2982316857	https://link.springer.com/book/9780387310732	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf#page=22	Verified sole-author Springer 2006 textbook entry with original hardcover ISBN
+W2982316857	https://link.springer.com/book/9780387310732	https://www.nature.com/articles/s41586-019-1724-z#ref-CR58	Verified sole-author Springer 2006 textbook entry with original hardcover ISBN
 W3027879771	https://arxiv.org/abs/1603.09320	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1909.03745	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=16	arXiv family verified by printed ID and title, exact revision unresolved
 W3027879771	https://arxiv.org/abs/1911.03587	https://proceedings.neurips.cc/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf#page=13	arXiv family verified by printed ID and title, exact revision unresolved
@@ -106,6 +108,27 @@ W3027879771	source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d5
 W3095488153	https://arxiv.org/abs/1506.01497	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv family verified by printed ID and title, exact revision unresolved
 W3095488153	https://arxiv.org/abs/1511.02799	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv family verified by printed ID and title, exact revision unresolved
 W3095488153	source-6b4620e87f78da1ecbfe9f1a84b4884be4a63181865fba8a71969a42d57fbbd8	https://par.nsf.gov/servlets/purl/10245792#page=14	arXiv 1710.03368v1 printed explicitly at reference 14
+W3096533519	https://arxiv.org/abs/1606.06160	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR34	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1611.02167	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR1	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1802.03268	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR15	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1805.06085	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR5	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1806.09055	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR12	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1811.01567v1	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR31	Sole registered arXiv revision matches the original entry
+W3096533519	https://arxiv.org/abs/1812.00090v1	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR24	Sole registered arXiv revision matches the original entry
+W3096533519	https://arxiv.org/abs/1812.09926	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR26	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1902.07638	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR10	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1905.13577	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR28	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/1912.12522	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR27	ArXiv family verified and exact cited revision unresolved
+W3096533519	https://arxiv.org/abs/2001.00326v1	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32#ref-CR7	Only one registered revision before the parent publication matches the printed title and byline
+W3108835732	https://arxiv.org/abs/1412.6115v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR15	Sole registered arXiv revision matches the original entry
+W3108835732	https://arxiv.org/abs/1510.00149	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR17	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1606.06160	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR64	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1612.01064	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR66	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1702.03044	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR63	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1805.06085	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR6	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1810.05488v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR31	Sole registered arXiv revision matches the original entry
+W3108835732	https://arxiv.org/abs/1905.11946	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR55	ArXiv family verified and exact cited revision unresolved
+W3108835732	https://arxiv.org/abs/1906.03193v1	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5#ref-CR13	Sole registered arXiv revision matches the original entry
 W3177813494	https://github.com/EleutherAI/gpt-neo	https://arxiv.org/html/2107.03374v2#bib.bib18	unversioned software repository verified against author bibliography
 W3190126809	https://doi.org/10.18653/v1/2020.emnlp-main.712	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
 W3190126809	https://doi.org/10.18653/v1/2021.naacl-main.200	https://aclanthology.org/2022.tacl-1.31.pdf#page=15	complete DOI verified against printed citation and primary publication
@@ -317,6 +340,7 @@ W3195577433	https://arxiv.org/abs/2111.06377	https://arxiv.org/pdf/2108.07258v3#
 W3195577433	https://arxiv.org/abs/2111.12062	https://arxiv.org/pdf/2108.07258v3#page=206	arXiv family verified by printed ID and title, exact revision unresolved
 W3195577433	https://arxiv.org/abs/2111.13654v1	https://arxiv.org/pdf/2108.07258v3#page=180	arXiv sole registered revision verified for the cited work
 W3195577433	https://arxiv.org/abs/2202.05520	https://arxiv.org/pdf/2108.07258v3#page=167	arXiv family verified by printed ID and title, exact revision unresolved
+W4212863985	source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	Microsoft Research first-printing PDF with hardcover ISBN 9780387310732
 W4281690148	https://arxiv.org/abs/1204.0140v1	https://arxiv.org/pdf/2206.04615v3#page=70	arXiv sole registered revision verified for the cited work
 W4281690148	https://arxiv.org/abs/1311.2252v1	https://arxiv.org/pdf/2206.04615v3#page=62	arXiv sole registered revision verified for the cited work
 W4281690148	https://arxiv.org/abs/1505.00468	https://arxiv.org/pdf/2206.04615v3#page=54	arXiv family verified by printed ID and title, exact revision unresolved
@@ -451,6 +475,12 @@ W4281690148	https://arxiv.org/abs/2112.07868	https://arxiv.org/pdf/2206.04615v3#
 W4281690148	https://arxiv.org/abs/2201.10066v1	https://arxiv.org/pdf/2206.04615v3#page=77	arXiv sole registered revision verified for the cited work
 W4281690148	source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5	https://arxiv.org/pdf/2206.04615v3#page=63	cited arXiv 2006.08381v1 verified by identifier and author list
 W4310428868	https://arxiv.org/abs/2204.02311	https://arxiv.org/pdf/2211.15533v1#page=16	arXiv family verified from the original bibliography, exact revision unresolved
+W4313047844	https://arxiv.org/abs/1703.07870	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR29	ArXiv family verified and exact cited revision unresolved
+W4313047844	https://arxiv.org/abs/1810.05270	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR27	ArXiv family verified and exact cited revision unresolved
+W4313047844	https://arxiv.org/abs/1903.11728	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR59	ArXiv family verified and exact cited revision unresolved
+W4313047844	https://arxiv.org/abs/2010.04159	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR67	ArXiv family verified and exact cited revision unresolved
+W4313047844	https://arxiv.org/abs/2103.00112	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR15	ArXiv family verified and exact cited revision unresolved
+W4313047844	https://arxiv.org/abs/2207.02027v1	https://link.springer.com/chapter/10.1007/978-3-031-19803-8_9#ref-CR50	Sole registered arXiv revision matches the original entry
 W4315881236	https://arxiv.org/abs/1911.00650	https://arxiv.org/pdf/2301.04246v1#page=56	arXiv family verified from the original bibliography, exact revision unresolved
 W4315881236	https://arxiv.org/abs/2104.05996	https://arxiv.org/pdf/2301.04246v1#page=45	arXiv family verified from the original bibliography, exact revision unresolved
 W4315881236	https://arxiv.org/abs/2104.09995	https://arxiv.org/pdf/2301.04246v1#page=77	arXiv family verified from the original bibliography, exact revision unresolved
@@ -811,11 +841,15 @@ W4400118952	https://arxiv.org/abs/2001.08361v1	https://link.springer.com/article
 W4400118952	https://arxiv.org/abs/2010.11967v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR57	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2101.07577	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR176	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2105.08318	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR114	ArXiv family verified and exact cited revision unresolved
+W4400118952	https://arxiv.org/abs/2201.11903	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR38	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2203.14257v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR220	Sole registered arXiv revision matches the original entry
+W4400118952	https://arxiv.org/abs/2205.08084	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR175	ArXiv family verified and exact cited revision unresolved
+W4400118952	https://arxiv.org/abs/2206.06336v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR236	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2207.06674v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR136	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2210.03629	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR230	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2210.05359v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR240	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2211.10435	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR241	ArXiv family verified and exact cited revision unresolved
+W4400118952	https://arxiv.org/abs/2302.14838	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR197	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2303.04226v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR267	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2303.04671v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR244	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2303.14524	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR225	ArXiv family verified and exact cited revision unresolved
@@ -827,8 +861,10 @@ W4400118952	https://arxiv.org/abs/2304.10970	https://link.springer.com/article/1
 W4400118952	https://arxiv.org/abs/2305.06474v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR120	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2305.07001v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR122	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2305.07622	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR121	ArXiv family verified and exact cited revision unresolved
+W4400118952	https://arxiv.org/abs/2305.08809	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR155	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2305.10601	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR228	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2305.11700v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR123	Only one registered revision before the parent publication matches the printed title and byline
+W4400118952	https://arxiv.org/abs/2305.17126	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR249	ArXiv family verified and exact cited revision unresolved
 W4400118952	https://arxiv.org/abs/2306.05212v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR251	Sole registered arXiv revision matches the original entry
 W4400118952	https://arxiv.org/abs/2306.10702v1	https://link.springer.com/article/10.1007/s11280-024-01276-1#ref-CR166	Sole registered arXiv revision matches the original entry
 W4400342789	https://arxiv.org/abs/2403.08540	https://arxiv.org/pdf/2407.01492v2#page=13	arXiv family verified from the original bibliography, exact revision unresolved
@@ -842,6 +878,7 @@ W4400681340	https://arxiv.org/abs/2305.10403	https://pmc-oa-opendata.s3.amazonaw
 W4401043863	https://github.com/jinlanfu/GPTScore	https://aclanthology.org/2024.naacl-long.365.pdf#page=1	project URL verified against NAACL PDF footnote 1
 W4401176373	https://doi.org/10.1184/R1/6605324.v1	https://arxiv.org/html/2310.07240v6#bib.bib42	KiltHub v1 verified by printed DOI and repository file checksum
 W4401176373	source-c00b2f07ade19859ca7bfca760fa7dcb0efb8c63f44faa7573a7c318b54e9b84	https://arxiv.org/html/2310.07240v6#bib.bib120	cited arXiv 2310.09499v2 verified by year and byline
+W4401834466	https://arxiv.org/abs/2205.08084	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR110	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2303.14524	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR6	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2304.03153v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR56	Sole registered arXiv revision matches the original entry
 W4401834466	https://arxiv.org/abs/2304.03516	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR68	ArXiv family verified and exact cited revision unresolved
@@ -857,6 +894,8 @@ W4401834466	https://arxiv.org/abs/2305.11700v1	https://link.springer.com/article
 W4401834466	https://arxiv.org/abs/2306.02552v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR70	Only one registered revision before the parent publication matches the printed title and byline
 W4401834466	https://arxiv.org/abs/2306.02841	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR117	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2306.11114v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR77	Sole registered arXiv revision matches the original entry
+W4401834466	https://arxiv.org/abs/2307.02157v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR105	Sole registered arXiv revision matches the original entry
+W4401834466	https://arxiv.org/abs/2307.05722	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR106	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2308.10835	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR57	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2308.16505	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR63	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2310.06491v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR93	Only one registered revision before the parent publication matches the printed title and byline
@@ -865,8 +904,11 @@ W4401834466	https://arxiv.org/abs/2310.19488v1	https://link.springer.com/article
 W4401834466	https://arxiv.org/abs/2310.20487v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR49	Sole registered arXiv revision matches the original entry
 W4401834466	https://arxiv.org/abs/2312.02443v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR99	Sole registered arXiv revision matches the original entry
 W4401834466	https://arxiv.org/abs/2312.02445	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR98	ArXiv family verified and exact cited revision unresolved
+W4401834466	https://arxiv.org/abs/2402.16539v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR100	Sole registered arXiv revision matches the original entry
 W4401834466	https://arxiv.org/abs/2402.18240	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR66	ArXiv family verified and exact cited revision unresolved
+W4401834466	https://arxiv.org/abs/2403.03952v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR119	Only one registered revision before the parent publication matches the printed title and byline
 W4401834466	https://arxiv.org/abs/2404.00702	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR72	ArXiv family verified and exact cited revision unresolved
+W4401834466	https://arxiv.org/abs/2404.11960	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR50	ArXiv family verified and exact cited revision unresolved
 W4401834466	https://arxiv.org/abs/2406.15504v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR102	Only one registered revision before the parent publication matches the printed title and byline
 W4401834466	https://arxiv.org/abs/2407.02833v1	https://link.springer.com/article/10.1007/s11280-024-01291-2#ref-CR108	Sole registered arXiv revision matches the original entry
 W4402671766	source-d5be6af3f94e88e471f19af54fc22ed7af9698112c30160e946b71563c9cba80	https://aclanthology.org/2024.acl-long.172.pdf#page=11	cited arXiv 2304.13343v1 verified by title and author list
@@ -926,6 +968,17 @@ W4403203873	https://proceedings.mlr.press/v202/li23q.html	https://link.springer.
 W4403324134	https://arxiv.org/abs/2310.06825	https://arxiv.org/pdf/2410.05229v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4403324134	https://arxiv.org/abs/2407.21783	https://arxiv.org/pdf/2410.05229v2#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4403324134	https://arxiv.org/abs/2408.00118	https://arxiv.org/pdf/2410.05229v2#page=14	arXiv family verified from the original bibliography, exact revision unresolved
+W4403757510	https://arxiv.org/abs/1705.02894	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR28	ArXiv family verified and exact cited revision unresolved
+W4403757510	https://arxiv.org/abs/2112.07804	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR66	ArXiv family verified and exact cited revision unresolved
+W4403757510	https://arxiv.org/abs/2204.13902	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR69	ArXiv family verified and exact cited revision unresolved
+W4403757510	https://arxiv.org/abs/2305.18455	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR38	ArXiv family verified and exact cited revision unresolved
+W4403757510	https://arxiv.org/abs/2306.12422v1	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR20	ArXiv v1 verified by the printed ID, six-author byline and title with an initial-letter omission
+W4403757510	https://arxiv.org/abs/2309.06380	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR32	ArXiv family verified and exact cited revision unresolved
+W4403757510	https://arxiv.org/abs/2310.04378v1	https://link.springer.com/chapter/10.1007/978-3-031-73016-0_6#ref-CR35	Sole registered arXiv revision matches the original entry
+W4403840670	https://arxiv.org/abs/2010.02502	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR25	ArXiv family verified and exact cited revision unresolved
+W4403840670	https://arxiv.org/abs/2204.06125v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR19	Sole registered arXiv revision matches the original entry
+W4403840670	https://arxiv.org/abs/2207.12598v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR10	Sole registered arXiv revision matches the original entry
+W4403840670	https://arxiv.org/abs/2310.04378v1	https://link.springer.com/chapter/10.1007/978-3-031-72980-5_1#ref-CR14	Sole registered arXiv revision matches the original entry
 W4403883066	https://arxiv.org/abs/2312.11819	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv family verified by printed ID and title, exact revision unresolved
 W4403883066	source-8ab961b1c9ecde8c07ad69ef234a405e5a251e9c93a1111a544993e68f9747e6	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf#page=17	arXiv sole registered revision matches the printed title and byline
 W4403884021	https://arxiv.org/abs/2305.14325	https://arxiv.org/pdf/2410.02506v1#page=12	arXiv family verified from the original bibliography, exact revision unresolved
