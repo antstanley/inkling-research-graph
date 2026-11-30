@@ -3024,6 +3024,7 @@
 - [Beyond Accuracy: Behavioral Testing of NLP models with CheckList](source-0b49a8e1a215b42bdbcaf10b751709fb289f126fffdebf777820414f4ad7d913.md) - Complete extracted-text review.
 - [The De-democratization of AI: Deep Learning and the Compute Divide in Artificial Intelligence Research](source-0b510c97c7e0ad79364c9cf017daf654dab0259ff5005f737e6a842697a438aa.md) - Complete extracted-text review.
 - [Benchmark Evaluations, Applications, and Challenges of Large Vision Language Models: A Survey](source-0ba556df2ff9ff1f9fc0fa42877d610ac3bd0a41f6a6ad6864836aa9cf12a1fa.md) - Complete extracted-text review.
+- [Probing neural networks with t-SNE, class-specific projections and a guided tour](source-0be5ce6018b0c2376a1b7cd2ef1a4b8e27b1af0a393925126ae1b8bbfd898978.md) - Complete extracted-text review.
 - [MLQA: Evaluating Cross-lingual Extractive Question Answering](source-0bed9f1639bf89fb93e145adfc05cfb8f183bcdb6f95d98d9b2fb0380f6f73b0.md) - Complete extracted-text review.
 - [Support-Vector Networks](source-0bf78d1ac5ea8fb50422f6e45bb47ea11a7565943360da218dd4b234f25e1add.md) - Complete extracted-text review.
 - [On the Out-Of-Distribution Generalization of Multimodal Large Language Models](source-0bfb04bd716ee29f6463f0a95cae7bf0cf9e70490471ec241cd86c5c9b37c45f.md) - Complete extracted-text review.
@@ -3589,6 +3590,7 @@
 - [Understanding Adversarial Training: Increasing Local Stability of Neural Nets through Robust Optimization](source-72ef236eb7a62eeb579e1c643c8bdbc911b3cf5b7da470e35fe586f8f7d4db4d.md) - Complete extracted-text review.
 - [DABS: A Domain-Agnostic Benchmark for Self-Supervised Learning](source-7326c44667ecc35910ff561beabea0db60506d78ead9c6ad27f299fec96b7c41.md) - Complete extracted-text review.
 - [Scaling Laws for Data Filtering--Data Curation cannot be Compute Agnostic](source-73617f26b261ee260ddc52a850b9c677d6270993ad90b7ba1b756d1ffaf8a45c.md) - Complete extracted-text review.
+- [Learning from learning machines: a new generation of AI technology to meet the needs of science](source-736b4ca52eff07af17a4c2ca1af02a2276dad0f8038aabc62f75b611b2fee0bc.md) - Complete extracted-text review.
 - [Identifying and Reducing Gender Bias in Word-Level Language Models](source-736cd606b1206407e88c3765de8a86f20f980b65fa31e53e485a162f5adc85a9.md) - Complete extracted-text review.
 - [Knowledge Distillation in Iterative Generative Models for Improved Sampling Speed](source-73ba463e87ac1a8ab916eff2dcd37176944a38999d0483926314c18494566cd1.md) - Complete extracted-text review.
 - [Measuring Bias in Contextualized Word Representations](source-73bacaa7ef855ebde3a02eaf92917b573b94bb680d28068303bdd526eabbd771.md) - Complete extracted-text review.
