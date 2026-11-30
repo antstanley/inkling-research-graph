@@ -2999,6 +2999,7 @@
 - [OSCAR: Operating System Control via State-Aware Reasoning and Re-Planning](source-04e31cee752e23ca2b3d4933a103b2cbfe07db42a65f7b6b34c590c351be80e4.md) - Complete extracted-text review.
 - [Captum: A unified and generic model interpretability library for PyTorch](source-04f0c8df72f45a443d621b16bed8763c91a391ad8db5ce7ef127efc397c99b72.md) - Complete extracted-text review.
 - [Auto-Intent: Automated Intent Discovery and Self-Exploration for Large Language Model Web Agents](source-04fe76842cb66439a78c519f015befd95e77d09a0918d92853ca37a52c16d2a3.md) - Complete extracted-text review.
+- [What the Mind's Eye Tells the Mind's Brain: A Critique of Mental Imagery](source-05c373baad7088223e8257c05b3f426512faf06ccc57e03e5ddea283f2ba38a4.md) - Complete extracted-text review.
 - [GUI-Bee: Align GUI Action Grounding to Novel Environments via Autonomous Exploration](source-06139a237c1fe0cfd26968032943b865a5eaf705038e6299e6935daf0a827a72.md) - Complete extracted-text review.
 - [TernaryBERT: Distillation-aware Ultra-low Bit BERT](source-061f737e29d46e85464c6f018df7e4af7e01ae020c8cdbc8bb10e8a49d2723ff.md) - Complete extracted-text review.
 - [Skip-Thought Vectors](source-0692a3a666dc8f9c901e61c512ef0c9a640cfa0f8e3eed296012f24e5e06e0ab.md) - Complete extracted-text review.
@@ -3085,6 +3086,7 @@
 - [Convolutional Neural Networks for Sentence Classification](source-12e40f78edc0e6af9450ed7d7bab2a8d9260bed22a2a16f1fd1acc5949dafd85.md) - Complete extracted-text review.
 - [ScaleTrack: Scaling and back-tracking Automated GUI Agents](source-1309f4e2d0964cde395e7d05118a66436e0865e997ef07e6723b1378e64bad45.md) - Complete extracted-text review.
 - [Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup](source-13215767049aceb5da68e6e806111ac6d7771cecff9260a8c00327159c0ea38f.md) - Complete extracted-text review.
+- [Maximum Likelihood Competitive Learning](source-133dc160450845d412c854ff9a01a19c4bcc93e3584371a07fef904276875189.md) - Complete extracted-text review.
 - [RCAgent: Cloud Root Cause Analysis by Autonomous Agents with Tool-Augmented Large Language Models](source-135456e55643b551dafe9e777d1dd9fb8afa2cd57676e3b42b1e7a069b716f8b.md) - Complete extracted-text review.
 - [Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs](source-135da94f6b5a51426a953c58e87b5a955eefc56b7c7cabb6bd613116d244f194.md) - Complete extracted-text review.
 - [EXION: Exploiting Inter- and Intra-Iteration Output Sparsity for Diffusion Models](source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b.md) - Complete extracted-text review.
@@ -3414,6 +3416,7 @@
 - [Clustering units in neural networks: upstream vs downstream information](source-4c19f07279c26009dc0c550d2443fd5bc182c157dca457e74cb85984c2fbb713.md) - Complete extracted-text review.
 - [HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models](source-4c7ceb99d8bd11672be20f3c2d0feddb9b930230e7df0bf27a078d275a67938c.md) - Complete extracted-text review.
 - [Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks](source-4ce8afb0cb70ba0087269c2e935a1c58437d83d66a588e19062b4081e6707324.md) - Complete extracted-text review.
+- [Minsky's Frame System Theory](source-4d1ae53c328da2ba96989c818bd5f5dcff65ba143832be6ae1012347d33c7445.md) - Complete extracted-text review.
 - [TrainerAgent: Customizable and Efficient Model Training through LLM-Powered Multi-Agent System](source-4d2ff79c55cf57d08fb3d397fad20a0edc8f0f8f39974bdb3f4e9022551b7719.md) - Complete extracted-text review.
 - [LLM-Powered GUI Agents in Phone Automation: Surveying Progress and Prospects](source-4d4b8386ff5eb5b5a1fd3d1a283771ee51bea5c2c434a0dda811a381e83e91e0.md) - Complete extracted-text review.
 - [A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity](source-4db2d89f0618a956f5beb33b153bac4ca6acc8d0add1f724dd40e09f18d0cc16.md) - Complete extracted-text review.
