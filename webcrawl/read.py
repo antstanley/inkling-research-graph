@@ -295,8 +295,9 @@ def stage_jobs(db, count, manifest, full_body, focus):
 
 def collect(db, directory, output):
     job = json.loads((directory / "job.json").read_text(encoding="utf-8"))
-    row = db.execute("SELECT fingerprint FROM documents WHERE url=?", (job["queued_url"],)).fetchone()
-    if row is None or row["fingerprint"] != job["fingerprint"]:
+    db.execute("BEGIN IMMEDIATE")
+    row = db.execute("SELECT fingerprint, status FROM documents WHERE url=?", (job["queued_url"],)).fetchone()
+    if row is None or row["status"] != "extracted" or row["fingerprint"] != job["fingerprint"]:
         raise ValueError("Reading job is stale")
     validate_url(job["url"])
     if job["scope"] not in {"Extracted publisher prose", "Selected publisher passages", "Full extracted publisher body"}:
@@ -361,7 +362,9 @@ def coverage(db, directory):
         "chunked_full_extracted_body": counts["Full extracted publisher body"],
         "chunked_pages_in_progress": db.execute("""
             SELECT count(*) FROM (
-                SELECT url, fingerprint FROM reading_chunks GROUP BY url, fingerprint
+                SELECT url, fingerprint FROM reading_chunks JOIN documents USING (url, fingerprint)
+                WHERE documents.status='extracted'
+                GROUP BY url, fingerprint
                 HAVING sum(state='reviewed') < max(total)
             )
         """).fetchone()[0],

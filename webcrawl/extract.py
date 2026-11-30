@@ -404,6 +404,9 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         is_interstitial = re.fullmatch(
             r"just a moment[.…]*|access denied|attention required!?|verify you are human",
             title, re.I,
+        ) or (
+            re.fullmatch(r"making sure you['’]re not a bot!?", title, re.I)
+            and "anubis" in text.lower()
         )
         status = "extracted" if (links or title) and not is_interstitial else "content unavailable"
         if is_interstitial:
