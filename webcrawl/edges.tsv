@@ -1,5 +1,6 @@
 source	target	relation
 http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
+http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
 https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
@@ -92,6 +93,7 @@ https://arxiv.org/pdf/2401.05965v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-euros
 https://arxiv.org/pdf/2401.10744v1	https://www.proceedings.com/content/079/079017-1097open.pdf	linked from note
 https://arxiv.org/pdf/2401.16818v2	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2402.10787v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.10787v2	https://api.crossref.org/works/10.1109/iccad66269.2025.11240685	linked from note
 https://arxiv.org/pdf/2402.11295v6	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/pdf/2402.13499v1	https://www.proceedings.com/content/079/079017-2193open.pdf	linked from note
 https://arxiv.org/pdf/2402.14658v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
@@ -140,6 +142,9 @@ https://arxiv.org/pdf/2606.22728v1	https://www.projectpro.io/article/agentic-rag
 https://arxiv.org/pdf/2607.24663v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2608.19235v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
 https://arxiv.org/pdf/2608.22228v2	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
@@ -253,6 +258,9 @@ https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f5227
 https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11250216/fullTextXML	linked from note
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972	linked from note
+https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
@@ -313,6 +321,7 @@ https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novel
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://openlibrary.org/books/OL5287711M	reference 4 identifies the 1973 Wiley first edition in the library catalogue
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://www.research.ed.ac.uk/en/publications/neural-network-validation-an-illustration-from-the-monitoring-of-	University of Edinburgh publication metadata confirms the cited 1993 IEE conference paper
 https://www.nealstephenson.com/anathem.html	https://www.harpercollins.com/pages/privacy-notice-highlights	current publisher notice for Privacy Policy anchor
+https://www.proceedings.com/content/079/079017-2940open.pdf	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	dataset repository printed in the coauthor manuscript
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	linked from note
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://sonar.rero.ch/api/documents/178780	linked from note

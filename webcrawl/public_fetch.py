@@ -30,6 +30,12 @@ ACTION_SEGMENTS = {
     "privacy-opt-out", "do-not-sell", "manage-subscriptions", "preference-center",
 }
 MARKETING_HOSTS = ("mkt4468.com", "rm02.net", "list-manage.com")
+BLOGGER_ACTION_PATHS = {
+    "/blogger.g", "/go/report-abuse", "/post-create.g", "/post-edit.g", "/template-edit.g",
+}
+BLOGGER_ACTION_PREFIXES = (
+    "/blog/post/edit/", "/comment/delete/", "/comment/fullpage/", "/share-page/", "/share-post/",
+)
 
 
 def referral_restriction(url):
@@ -59,7 +65,12 @@ def referral_restriction(url):
     if any(key.casefold().startswith("utm_") or key.casefold() in TRACKING_QUERY_FIELDS
            for key, _ in fragment_fields):
         return "individualized tracking fragment"
-    segments = set(unquote(parts.path).casefold().split("/"))
+    path = unquote(parts.path).casefold().rstrip("/")
+    if host in {"blogger.com", "www.blogger.com"} and (
+        path in BLOGGER_ACTION_PATHS or (path + "/").startswith(BLOGGER_ACTION_PREFIXES)
+    ):
+        return "Blogger interactive action"
+    segments = set(path.split("/"))
     if segments & ACTION_SEGMENTS and not segments & {"docs", "documentation", "guides", "reference"}:
         return "account or consent action"
     if any(
