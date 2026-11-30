@@ -14,7 +14,10 @@
     return {...result, output};
   };
   const reader = ["python3", "-B", "webcrawl/read.py", "--db", database];
-  const manifest = await runCommand(["mktemp", "/tmp/inkling-review-list.XXXXXX"]);
+  const location = "from pathlib import Path; root=Path.cwd()/'.jj'; print(root if root.is_dir() and not root.is_symlink() else '/tmp')";
+  const scratch = await runCommand(["python3", "-B", "-c", location]);
+  if (scratch.exit_code !== 0) throw new Error(scratch.output);
+  const manifest = await runCommand(["mktemp", scratch.output.trim() + "/inkling-review-list.XXXXXX"]);
   if (manifest.exit_code !== 0) throw new Error(manifest.output);
   const list = manifest.output.trim();
   const stage = await runCommand([...reader, "--count", count, "--manifest", list, ...(fullBody ? ["--full-body"] : []), ...focus.flatMap(url => ["--focus", url])]);

@@ -171,7 +171,9 @@ def read_state(db, url, status, detail=""):
 
 
 def make_job(row, url, passages, scope, *, ordinal=None, total=1, retry=False):
-    directory = Path(tempfile.mkdtemp(prefix="inkling-web-review-"))
+    jj = Path(__file__).resolve().parents[1] / ".jj"
+    scratch = jj if jj.is_dir() and not jj.is_symlink() else None
+    directory = Path(tempfile.mkdtemp(prefix="inkling-web-review-", dir=scratch))
     stage(directory, [("", paragraph) for paragraph in passages])
     finding_count = 1 if sum(len(passage.split()) for passage in passages) < 40 else 2
     options = evidence_options(passages) if retry else {}
