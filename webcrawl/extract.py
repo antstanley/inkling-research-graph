@@ -76,6 +76,8 @@ NON_DOCUMENT_REDIRECTS = {
         ("/article/",), "Historical New Scientist article redirects to the publisher homepage"),
     ("geocities.com", "www.yahoo.com", ""): (
         ("/",), "Historical GeoCities page redirects to the current Yahoo homepage"),
+    ("www.geocities.com", "www.yahoo.com", ""): (
+        ("/",), "Historical GeoCities page redirects to the current Yahoo homepage"),
     ("www.panafril10n.org", "www.elarenalhotel.com", "/panafril10norg"): (
         ("/index.php/PanAfrLoc/", "/wikidoc/pmwiki.php/PanAfrLoc/"),
         "Historical PanAfriL10n entry redirects to the general project landing"),

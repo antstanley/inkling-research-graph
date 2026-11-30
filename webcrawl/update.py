@@ -155,7 +155,8 @@ def main():
             if scope and scope["source_sha256"] == document["fingerprint"]:
                 unavailable_sources.add(url)
                 note = scope["old_scope_note"]
-                if note and scope["review_disposition"] == "historical note archived" and not (ROOT / note).is_file():
+                archived_note = scope["review_disposition"] in {"historical note archived", "unpublished scope note archived"}
+                if note and archived_note and not (ROOT / note).is_file():
                     unavailable_sources.add(note)
     for row in rows.values():
         if row["summary"] in unavailable_sources:
