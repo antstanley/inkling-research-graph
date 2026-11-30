@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Protecting customer data from government snooping - The Official Microsoft Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Protecting customer data from government snooping - The Official Microsoft Blog"
 resource: https://blogs.microsoft.com/blog/2013/12/04/protecting-customer-data-from-government-snooping/
 description: Findings from the retrieved public document.
 source_sha256: cbf91b46e12e9661ec4e5069bb48ccaf71cbb5947984fcd7136bcab61581201f

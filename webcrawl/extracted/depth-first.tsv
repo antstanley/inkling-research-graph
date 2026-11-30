@@ -3,7 +3,7 @@ technical-13	0	https://github.com/Eriskii/erisinky	0				notes/github/erisinky.md
 technical-13	1	https://github.com/Eriskii/inkling-ikv	1	https://github.com/Eriskii/erisinky	The Inference Paradigm: Two Independent Levers	inkling-ikv	notes/github/inkling-ikv.md
 technical-13	2	https://eriskii.net/research/inkling-ikv	0	https://github.com/Eriskii/inkling-ikv	inkling-ikv	Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	notes/article/inkling-ikv.md
 technical-13	3	https://arxiv.org/abs/2604.03143	1	https://eriskii.net/research/inkling-ikv	how-did-we-get-here	TokenDance	notes/papers/tokendance.md
-technical-13	4	https://github.com/openclaw/openclaw	2	https://arxiv.org/abs/2604.03143	https://arxiv.org/html/2604.03143v1#bib.bib24	OpenClaw contributors (2026)	notes/web/openclaw.md
+technical-13	4	https://github.com/openclaw/openclaw	2	https://arxiv.org/abs/2604.03143	https://arxiv.org/html/2604.03143v1#bib.bib24	OpenClaw contributors (2026)	notes/web/sol/source-0b5c4741d1c147be.md
 technical-13	5	https://docs.openclaw.ai/	3	https://github.com/openclaw/openclaw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	Docs	notes/web/sol/source-8b958b195f0c5a10.md
 technical-13	6	https://docs.openclaw.ai/platforms	3	https://docs.openclaw.ai/	browse-docs	Platforms macOS, Windows, iOS, Android, nodes, and web surfaces.	notes/web/sol/source-9eb6584637ccdec6.md
 technical-13	7	https://docs.openclaw.ai/install	3	https://docs.openclaw.ai/platforms	related	Install overview	notes/web/sol/source-8f6ae2f941a2a4b2.md

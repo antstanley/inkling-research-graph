@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Meet Surface Go, starting at $399 MSRP, it’s the smallest and most affordable Surface yet | Microsoft Devices Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Ic"
+title: "Meet Surface Go, starting at $399 MSRP, it’s the smallest and most affordable Surface yet | Microsoft Devices Blog"
 resource: https://blogs.windows.com/devices/2018/07/09/meet-surface-go-starting-at-399-msrp-its-the-smallest-and-most-affordable-surface-yet/
 description: Findings from the retrieved public document.
 source_sha256: d9b8b8552b24b6229dcf5084dbb65dd6e50244b708fccae71cad332e5034a1e3

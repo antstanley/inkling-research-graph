@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Experience the Power of AI with Windows 11 OS, Computers & Apps | Microsoft Windows Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Experience the Power of AI with Windows 11 OS, Computers & Apps | Microsoft Windows"
 resource: https://www.microsoft.com/en-za/windows/
 description: Findings from the retrieved public document.
 source_sha256: 02b8fc7c571af9f50f78a658efc534c132ae3ce29979673a138cf7339ac09d96

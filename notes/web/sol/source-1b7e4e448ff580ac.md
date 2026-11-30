@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Developer Community Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Developer Community"
 resource: https://developercommunity.visualstudio.com/report?entry=problem&space=61
 description: Findings from the retrieved public document.
 source_sha256: 8d0587472b4ddf92ae4d39ab7857bdd78993b10c676a1aa2a8b05276888f61b8

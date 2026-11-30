@@ -17,7 +17,7 @@ from docx_text import DOCX_MIME, docx_content
 from extract import BodyParser, READABLE_MIMES, decode_publisher_text, html_content_regions, open_database, scan_sources
 from pdf_text import pdf_pages
 from public_fetch import referral_restriction, validate_url
-from update import QUEUE, canonical_url
+from update import FULL_REVIEW_SCOPES, QUEUE, READING_SCOPE, canonical_url
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "workers"))
 from summary_worker import parse_events, sol_command, stage
@@ -209,13 +209,18 @@ def stage_jobs(db, count, manifest, full_body, focus):
         known_notes = {row["url"]: row["summary"] for row in csv.DictReader(queue, delimiter="\t")
                        if row["status"] == "summarized" and row["summary"]}
     reviewed = set()
-    partial = set()
+    upgrades = set()
     for url, filename in known_notes.items():
         path = Path(filename)
-        if full_body and path.is_file() and "reading_scope: Selected publisher passages" in path.read_text():
-            partial.add(url)
-        else:
-            reviewed.add(url)
+        if full_body and path.is_file():
+            scope_field = READING_SCOPE.search(path.read_text())
+            scope = scope_field[1] if scope_field else None
+            if scope == "Selected publisher passages" or (
+                path.parent == Path("notes/web") and scope not in FULL_REVIEW_SCOPES
+            ):
+                upgrades.add(url)
+                continue
+        reviewed.add(url)
     mime_parameters = ", ".join("?" for _ in READABLE_MIMES)
     ready = db.execute(f"""
         SELECT documents.*, readings.state AS review_state, readings.updated_at AS review_updated
@@ -236,10 +241,16 @@ def stage_jobs(db, count, manifest, full_body, focus):
             rows.append(row)
         elif focus and state == "insufficient source":
             rows.append(row)
-        elif full_body and (
-            state in {"invalid response", "partial review", "reviewing chunks"} or bool(urls & partial)
-        ):
+        elif full_body and state in {"invalid response", "partial review", "reviewing chunks"}:
             rows.append(row)
+        elif full_body and state == "reviewed" and urls & upgrades:
+            # A full review may have finished since queue.tsv was last refreshed.
+            complete = db.execute("""
+                SELECT 1 FROM reading_chunks WHERE url=? AND fingerprint=?
+                GROUP BY url, fingerprint HAVING sum(state='reviewed') = max(total)
+            """, (row["url"], row["fingerprint"])).fetchone()
+            if not complete:
+                rows.append(row)
     if full_body:
         rows.sort(key=lambda row: (row["review_state"] not in {"partial review", "reviewing chunks"}, row["depth"], row["url"]))
     matches = scan_sources(db, {row["fingerprint"] for row in rows})
@@ -355,7 +366,7 @@ def coverage(db, directory):
         resource = re.search(r"^resource: (.+)$", source, re.M)
         if resource and referral_restriction(resource[1]):
             continue
-        scope = re.search(r"^reading_scope: (.+)$", source, re.M)
+        scope = READING_SCOPE.search(source)
         if scope:
             counts[scope[1]] += 1
     result = {

@@ -1,6 +1,6 @@
 ---
 type: document
-title: "The history of change-packing tools at Microsoft (so far) - The Old New Thing Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "The history of change-packing tools at Microsoft (so far) - The Old New Thing"
 resource: https://devblogs.microsoft.com/oldnewthing/20180122-00/?p=97855/
 description: Findings from the retrieved public document.
 source_sha256: 7c654905b09f196d6440a11c0ef9f03de1b90636dd7ee8e99eb7dc2c0f423665

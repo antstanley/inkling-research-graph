@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Microsoft SQL Server Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Microsoft SQL Server"
 resource: https://www.microsoft.com/en-us/sql-server/
 description: Findings from the retrieved public document.
 source_sha256: fe11ca49818e81aafa2bd2fc48a6f6a15d35facd12c5a3f767c468d29e470f8c

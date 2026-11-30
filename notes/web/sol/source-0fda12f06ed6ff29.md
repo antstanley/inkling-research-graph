@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Announcing Intune for Education & new Windows 10 PCs for school starting at $189 | Windows Experience Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Announcing Intune for Education & new Windows 10 PCs for school starting at $189 | Windows Experience Blog"
 resource: https://blogs.windows.com/windowsexperience/2017/01/24/announcing-intune-education-new-windows-10-pcs-school-starting-189/
 description: Findings from the retrieved public document.
 source_sha256: af1bc62158577ab5daa4d6fce70a91f9497fb255dfe9b82d4c537489c3ce1ba0

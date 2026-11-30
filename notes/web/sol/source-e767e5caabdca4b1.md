@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Windows 7 Unveiled Today at PDC 2008 | Windows Experience Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Windows 7 Unveiled Today at PDC 2008 | Windows Experience Blog"
 resource: https://blogs.windows.com/windowsexperience/2008/10/28/windows-7-unveiled-today-at-pdc-2008/
 description: Findings from the retrieved public document.
 source_sha256: a1ab27dba8d2bf480abff527f12c94ca13239b15e66ca1b94b3c5dba96ef8b1f

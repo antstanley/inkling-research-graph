@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Why do registry keys have a default value? - The Old New Thing Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Why do registry keys have a default value? - The Old New Thing"
 resource: https://devblogs.microsoft.com/oldnewthing/20080118-00/?p=23773/
 description: Findings from the retrieved public document.
 source_sha256: 4120e3217d45670c285bbc623e2e1a569d5e765e7122dbc4cc0abe80959e14c4

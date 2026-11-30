@@ -17,6 +17,8 @@ FIELDS = ("url", "depth", "status", "summary", "cited_by")
 SEEDS = ("https://github.com/Eriskii/erisinky", "https://eriskii.net/research/inkling-ikv")
 LINK = re.compile(r"\]\((?=<?https?://)")
 URL_LINE = re.compile(r"^resource: ['\"]?(https?://[^\s'\"]+)", re.M)
+READING_SCOPE = re.compile(r"^reading_scope: (.+)$", re.M)
+FULL_REVIEW_SCOPES = {"Extracted publisher prose", "Full extracted publisher body"}
 ACADEMIC_HOSTS = {
     "arxiv.org", "aclanthology.org", "openreview.net", "doi.org", "dx.doi.org", "dl.acm.org",
     "proceedings.neurips.cc", "papers.neurips.cc", "proceedings.mlsys.org",
@@ -83,6 +85,7 @@ def main():
     rows = {row["url"]: row for row in read_rows(QUEUE) if canonical_url(row["url"])}
     discovered = {}
     summaries = {}
+    full_summaries = set()
     edges = set()
     adjacency = defaultdict(set)
     seed_depths = dict.fromkeys(SEEDS, 0)
@@ -104,7 +107,12 @@ def main():
         resource = URL_LINE.search(document)
         source = resource.group(1) if resource else note_path
         if resource and (url := canonical_url(source)):
-            summaries[url] = note_path
+            scope = READING_SCOPE.search(document) if note_path.startswith("notes/web/sol/") else None
+            if scope and scope[1] in FULL_REVIEW_SCOPES:
+                full_summaries.add(url)
+                summaries[url] = note_path
+            elif url not in full_summaries:
+                summaries[url] = note_path
             source = url
         if resource:
             alias(source, note_path)

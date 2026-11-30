@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Jennifer Chayes at Microsoft Research Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Jennifer Chayes at Microsoft Research"
 resource: https://www.microsoft.com/en-us/research/people/jchayes/
 description: Findings from the retrieved public document.
 source_sha256: 874151bdc71f343005725e1209d8356498f28daf18f6a7a6587d53b1fcafbb77

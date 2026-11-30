@@ -229,7 +229,7 @@ class BodyParser(HTMLParser):
             self.content_depths = {depth for depth in self.content_depths if depth < index}
 
     def handle_data(self, data):
-        if self.positions.get("title"):
+        if self.positions.get("title") and not self.positions.get("svg"):
             self.title_parts.append(data)
         if self.anchor is not None:
             self.anchor[1].append(data)

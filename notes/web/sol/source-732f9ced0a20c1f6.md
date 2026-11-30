@@ -1,6 +1,6 @@
 ---
 type: document
-title: "WSL 2 is now available in Windows Insiders - Windows Command Line Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "WSL 2 is now available in Windows Insiders - Windows Command Line"
 resource: https://devblogs.microsoft.com/commandline/wsl-2-is-now-available-in-windows-insiders/
 description: Findings from the retrieved public document.
 source_sha256: 774cceb7d932168db6b0a2302db0edbf29e90ab02db825d3eb20049e607db181

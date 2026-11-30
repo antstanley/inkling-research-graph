@@ -1,6 +1,6 @@
 ---
 type: document
-title: "An update to our SHA-1 deprecation roadmap - Microsoft Edge Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "An update to our SHA-1 deprecation roadmap - Microsoft Edge Blog"
 resource: https://blogs.windows.com/msedgedev/2016/04/29/sha1-deprecation-roadmap/
 description: Findings from the retrieved public document.
 source_sha256: b74f1022854a83a18881dbec4012e334b5e2a3c77058a9693c495342833bebc1

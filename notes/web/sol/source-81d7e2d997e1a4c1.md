@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Christian Borgs at Microsoft Research Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Christian Borgs at Microsoft Research"
 resource: https://www.microsoft.com/en-us/research/people/borgs/
 description: Findings from the retrieved public document.
 source_sha256: 5f15a6a838da0f0cdfd354895aaedfde76ab9e310949f4669ac1e15c1aa4c4bb

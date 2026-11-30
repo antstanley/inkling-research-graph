@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Visual Studio Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Visual Studio Blog"
 resource: https://devblogs.microsoft.com/visualstudio/
 description: Findings from the retrieved public document.
 source_sha256: e6a03bf0d83015fb755ada6a11ea0beb7d6b24ee2e8b7d5be88bb888686d5582

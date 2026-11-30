@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Microsoft Research – Emerging Technology, Computer, & Software Research Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Microsoft Research – Emerging Technology, Computer, & Software Research"
 resource: https://www.microsoft.com/en-us/research/
 description: Findings from the retrieved public document.
 source_sha256: 638b9624ffb0c999e4ee309b550850b89909758f6665db28a0d47c5f8ce8baeb

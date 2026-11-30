@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Announcing Windows 10 Insider Preview Build 20211 | Windows Insider Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Announcing Windows 10 Insider Preview Build 20211 | Windows Insider Blog"
 resource: https://blogs.windows.com/windows-insider/2020/09/10/announcing-windows-10-insider-preview-build-20211/
 description: Findings from the retrieved public document.
 source_sha256: ad45ee7e6f24486f5715e8fb1e1e7a48b74bd928472d844a541b774811c856d6

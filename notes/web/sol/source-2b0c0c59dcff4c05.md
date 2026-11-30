@@ -1,6 +1,6 @@
 ---
 type: document
-title: "What was the code name for Windows 7? - The Old New Thing Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "What was the code name for Windows 7? - The Old New Thing"
 resource: https://devblogs.microsoft.com/oldnewthing/20190722-00/?p=102724/
 description: Findings from the retrieved public document.
 source_sha256: eed00f8e6a534501711b683db1bf7648057acd4c973a4eac9ee615da8d66db80

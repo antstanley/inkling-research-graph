@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Why does COM express GUIDs in a mix of big-endian and little-endian? Why can't it just pick a side and stick with it? - The Old New Thing Your Privacy Choices Opt-Out Icon Your Pri"
+title: "Why does COM express GUIDs in a mix of big-endian and little-endian? Why can't it just pick a side and stick with it? - The Old New Thing"
 resource: http://web.archive.org/web/20250501212904/https://devblogs.microsoft.com/oldnewthing/20220928-00?p=107221
 description: Findings from the retrieved public document.
 source_sha256: 18c30afa90aaee66f97cc9cf73cc9374155de6b0bdc62e605e1356c28a2ebfaa

@@ -1,6 +1,6 @@
 ---
 type: document
-title: "PowerShell Team - Automating the world one-liner at a time… Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "PowerShell Team - Automating the world one-liner at a time…"
 resource: https://devblogs.microsoft.com/powershell/
 description: Findings from the retrieved public document.
 source_sha256: 38d492d4949fe7e31fee1c789ef18ed6994aa2e3d8116671ba1d6aae5eab257b

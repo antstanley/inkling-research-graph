@@ -1,6 +1,6 @@
 ---
 type: document
-title: "Learning from Tay’s introduction - The Official Microsoft Blog Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon"
+title: "Learning from Tay’s introduction - The Official Microsoft Blog"
 resource: https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/
 description: Findings from the retrieved public document.
 source_sha256: 607407a1d9ed18c881667da9b5594a7762377220720be59bfcd1422e98eabf8a

@@ -9,6 +9,7 @@ https://arxiv.org/abs/2504.15253v1	https://github.com/SalesforceAIResearch/jetts
 https://arxiv.org/abs/2504.15253v2	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
 https://arxiv.org/html/2101.02388v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
+https://arxiv.org/html/2309.12499v1#bib.bib84	https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits	CodePlan v1 bibliography prints the official Microsoft Research author landing
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
 https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
 https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
@@ -79,6 +80,7 @@ https://arxiv.org/pdf/2307.05722v3	https://link.springer.com/article/10.1007/s11
 https://arxiv.org/pdf/2308.15022v1	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
 https://arxiv.org/pdf/2309.07423v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
 https://arxiv.org/pdf/2309.10285v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2309.12499v1#page=34	https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits	CodePlan v1 bibliography prints the official Microsoft Research author landing
 https://arxiv.org/pdf/2309.16157v4	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928	linked from note
 https://arxiv.org/pdf/2310.09478v3	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
 https://arxiv.org/pdf/2310.11453v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
@@ -195,6 +197,7 @@ https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dyna
 https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
 https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
 https://doi.org/10.1145/3121264.3121266	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	associated coauthor manuscript
+https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
@@ -260,6 +263,8 @@ https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-v
 https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
 https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
 https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
 https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
 https://ninova.itu.edu.tr/en/courses/institute-of-science-and-technology/1032/bym-513/ekkaynaklar?g870594=	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
@@ -269,6 +274,7 @@ https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
 https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
+https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf#page=1	https://open.rijkswaterstaat.nl/@182192/albatross-learning-based-transportation	Official Rijkswaterstaat catalogue for the 2000 EIRASS book
 https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -284,6 +290,7 @@ https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
+https://publishwhatyoupay.no/sites/default/files/import/DistPubServNeedsDiffer_JPubE_August10.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
@@ -335,10 +342,12 @@ https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.gatsby.
 https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.harpercollins.com/pages/privacy-notice-highlights	https://www.nealstephenson.com/anathem.html	linked from note
 https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
 https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/	https://github.com/microsoft/codeplan	Microsoft publication metadata directly links the public CodePlan repository
+https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits/	https://github.com/Microsoft/msrc-dpu-learning-to-represent-edits	Official Microsoft Research author page directly links the public project repository
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf	linked from note
