@@ -2999,6 +2999,7 @@
 - [GUI-Xplore: Empowering Generalizable GUI Agents with One Exploration](source-1b09c9b4333607165305513edf84e528f039eb29724f6479d9694d92d352648b.md) - Complete extracted-text review.
 - [Privacy Issues in Large Language Models: A Survey](source-1b1a11d9e34db4845d1ce6f20e7db2f277c35a7ea27f3dfd9aeef63e0805992e.md) - Selected abstract passages.
 - [Unsupervised Domain Adaptation through Self-Supervision](source-1b2f2b09588dcf3dd802a1a4a2586db86f1b5f316086ec9ef4c9998d9308ed22.md) - Complete extracted-text review.
+- [Neurosymbolic Diffusion Models](source-1b4590f69df698f957282a48f6ae660c1410c3122b366a62ab3560dc92395722.md) - Source-linked findings.
 - [Biased Importance Sampling for Deep Neural Network Training](source-1b634a2ce11b2f8ca4656bcb858e791b40594872d9d6280be185811b1a34b776.md) - Complete extracted-text review.
 - [Hello Again! LLM-powered Personalized Agent for Long-term Dialogue](source-1bcd7a701b0833978986462c39f34fca33bac0dab596d851bd8c77a7dd7dfa2f.md) - Complete extracted-text review.
 - [Zero-Shot Next-Item Recommendation using Large Pretrained Language Models](source-1bde45d05669376f6eeabccf24a22ccbf02d418c318f85c025ddd1a41c2685f0.md) - Complete extracted-text review.
@@ -3385,6 +3386,7 @@
 - [LLM With Tools: A Survey](source-69716c10b68bb3764d2943a254ae12f66dbf6805995a438ada45b07c2f77a224.md) - Complete extracted-text review.
 - [Jump to Conclusions: Short-Cutting Transformers With Linear Transformations](source-6976cdb7b769cd5d2110a3e371ff7da0f1fdd812446328a3a734ff825e738b10.md) - Complete extracted-text review.
 - [Recent Advances in Speech Language Models: A Survey](source-6979d65c28bfd19ef245ecddc415b1e3e83d6fc30c8669271f8eb39abb65b090.md) - Complete extracted-text review.
+- [Neurosymbolic Diffusion Models](source-69ae734fb234f907149b76d2c6d8808b5196aa81d8e688f9b57b5bf9f0a837dc.md) - Complete extracted-text review.
 - [DeskVision: Large Scale Desktop Region Captioning for Advanced GUI Agents](source-69b0e8c355f4f9c138a3ee8519c03ce0fc5de3e6a7287aa21d449634683bdfbd.md) - Complete extracted-text review.
 - [A Theoretical Analysis of Contrastive Unsupervised Representation Learning](source-6a023630b927edad3e0950ae92c41ab0258b13aed827e0d1b3e03ea19cf9890f.md) - Complete extracted-text review.
 - [Training Compute-Optimal Large Language Models](source-6a6ae6966d81be561b243b9c44348f200e66ff1bf1c12824d504b777b285a3a7.md) - Complete extracted-text review.
