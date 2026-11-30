@@ -1,0 +1,28 @@
+work_id	lookup_state	depth	attempts	retry_at	active_inbound_occurrences	disposition
+doi:10.1007/978-3-319	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.1145/1014052	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.1145/3491102	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.1609/aaai	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.1609/aaai.v34i05	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/2020	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/2021	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/2021.acl-	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/2021.naacl-	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/2022	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/d16	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/d19	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/d191191	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.18653/v1/p19	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.48550/arXiv.2303.04226	queued	3	0	0.0	1	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2402.10787	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2404.10838	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2408.08927	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2410.07265	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2410.16942	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2411.17712	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2501.05680	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arXiv.2501.09464	queued	3	0	0.0	0	Verified arXiv family with separately tracked releases; retain the pending index lookup.
+doi:10.48550/arxiv.2204	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.48550/arxiv.2205	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.48550/arxiv.2302	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
+doi:10.48550/arxiv.2308	queued	3	0	0.0	0	Archived previous referral without an active path; retain the pending identifier and original evidence.
