@@ -2909,6 +2909,7 @@
 - [INT-FP-QSim: Mixed Precision and Formats For Large Language Models and Vision Transformers](source-1462940f1585a2fc03b43e20ce5fe43b8357d23838fce2bca2d3e9c94bcd095b.md) - Complete extracted-text review.
 - [Towards Unified Prompt Tuning for Few-shot Text Classification](source-1478fae5daa83f914a6e99c54e00d60167b7ff03ecc8a2152dfd54252a788c17.md) - Complete extracted-text review.
 - [Accelerating Sparse Deep Neural Networks](source-147ccacc2446c78e0b2b33a4431f11ee51dd15151bc54986ac3220101b2f8107.md) - Complete extracted-text review.
+- [Pattern Recognition and Machine Learning](source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a.md) - Complete extracted-text review.
 - [Measuring Progress in Dictionary Learning for Language Model Interpretability with Board Game Models](source-1503ade94c0d67f765f1947daf425bdf8af2970c5dc891df8bdf5844768dfd44.md) - Complete extracted-text review.
 - [From Text to Tactic: Evaluating LLMs Playing the Game of Avalon](source-150b8a0dd8e694b1a47f973e2b11809948dbf355041d83ea31cbbb8052db77bc.md) - Complete extracted-text review.
 - [The Linear Representation Hypothesis and the Geometry of Large Language Models](source-154682aed6f2de87add6ab9c71a1350717443d442b7f6be403f0e21e96c972da.md) - Complete extracted-text review.
