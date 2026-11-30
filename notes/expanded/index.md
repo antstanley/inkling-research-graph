@@ -3311,6 +3311,7 @@
 - [Negated and Misprimed Probes for Pretrained Language Models: Birds Can Talk, But Cannot Fly](source-3b6264d93b598a9b823c4be5053f7b32e84ae8ad4acf0e03ec255fcdf83a118f.md) - Complete extracted-text review.
 - [Dynamic Planning for LLM-based Graphical User Interface Automation](source-3be63995909fbb0f18965d4271f2996f3b379b44ea9a828a4193a39ac12db3b8.md) - Complete extracted-text review.
 - [Agent-OM: Leveraging Large Language Models for Ontology Matching](source-3c2a44c378ca08a1bc33bf91a9f304a4230f445c6417390ef8c054bdb0d0ab5b.md) - Complete extracted-text review.
+- [Interpreting Neural Networks through the Polytope Lens](source-3c2bb1394de4b46fdde004db74b3d772132d51b7c3f1f8261c6c5514ec815ca3.md) - Complete extracted-text review.
 - [Dynamic Sparse No Training: Training-Free Fine-tuning for Sparse LLMs](source-3c2e47e5d9f92400fadca1191c1ba6c6db7e178c71fa163d34a47d9aec36be0f.md) - Complete extracted-text review.
 - [Deep Visual-Semantic Alignments for Generating Image Descriptions](source-3c2fb262438efce301a3ec87f52ec691949d756d3eb8717b758bb1e2a6e4b1b4.md) - Complete extracted-text review.
 - [Rhyme-aware Chinese lyric generator based on GPT](source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651.md) - Complete extracted-text review.
@@ -4181,6 +4182,7 @@
 - [Language-Agnostic Representation Learning of Source Code from Structure and Context](source-d0fae4ba75e669285af1bfdc78d161d21e27c9ed57b578daf812f21b865d4671.md) - Complete extracted-text review.
 - [Model compression via distillation and quantization](source-d11fc059a0d8e2d35e311ef4c830fa79140b6433cc003225ee4dcb9401f5e7d7.md) - Complete extracted-text review.
 - [Samba-ASR: State-Of-The-Art Speech Recognition Leveraging Structured State-Space Models](source-d1213d7ad1210893212b8409e3c1324c735aa3371d9741bbe5a58165aacef70e.md) - Complete extracted-text review.
+- [RetroMAE: Pre-training Retrieval-oriented Transformers via Masked Auto-Encoder](source-d122d854f2f38a690fcc09e31486a19e23b5f68f3b04e5b5f085df34ee668abf.md) - Complete extracted-text review.
 - [Pruning Redundant Mappings in Transformer Models via Spectral-Normalized Identity Prior](source-d180d92cc269125fd1ee9a9ef884b03746362297a495c77eb3a770891b202429.md) - Complete extracted-text review.
 - [Making sense of sensory input](source-d1b37c9a46a08f8b63121a39392ba851e7afce939179ff62294ff138473ed534.md) - Complete extracted-text review.
 - [Gaussian Processes for Machine Learning](source-d1e5583ff0ba8024b5027ae95345d6febde31efb881e4a64319051e522d16ab2.md) - Complete extracted-text review.
@@ -4273,6 +4275,7 @@
 - [AI Agents for Computer Use: A Review of Instruction-based Computer Control, GUI Automation, and Operator Assistants](source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2.md) - Complete extracted-text review.
 - [Geometry and Dynamics of LayerNorm](source-def544eab3ced4e60251e585299a947e1451d1711d3cd9825f3dec1172ee37e7.md) - Complete extracted-text review.
 - [The BrowserGym Ecosystem for Web Agent Research](source-df17ac5be5e69c633a9c4a379e29353fb321b35515f6af253dcf7b9687580a80.md) - Complete extracted-text review.
+- [CLIP-Nav: Using CLIP for Zero-Shot Vision-and-Language Navigation](source-df2b55d21a29546b4b1208fc9cec576e3a02c5af386e14beb64dc6f1e7d318c2.md) - Complete extracted-text review.
 - [QED: A Framework and Dataset for Explanations in Question Answering](source-df557b9f23f3453d320f85fd258fa2b17af86714c7db2e4fc5858054427a72c1.md) - Complete extracted-text review.
 - [Entropy-SGD: Biasing Gradient Descent Into Wide Valleys](source-df5c6e8bfdc150118125019164d11c87e9ec68b2c6e5cc7e7abbcead64bf5300.md) - Complete extracted-text review.
 - [R-Judge: Benchmarking Safety Risk Awareness for LLM Agents](source-dfcfb25ce80924bc430fc8e354d7cd3e1d165999126c48d7bb7e4045d514a39d.md) - Complete extracted-text review.
