@@ -1,0 +1,158 @@
+{
+  "citations": [
+    {
+      "citing_work": "W4415796795",
+      "exact_target_work": "W2161414194",
+      "target": "https://doi.org/10.1613/jair.1705",
+      "parent_depth": 2,
+      "locator": "https://www.proceedings.com/content/079/079017-2447open.pdf#page=12",
+      "citing_sha256": "3a579ed9e684ca0654c05f7c012cb659b504d2b272a6ce96aa4fa588c45b46b3",
+      "scope": "Reference [20] prints the exact JAIR title, volume, pages and DOI."
+    },
+    {
+      "citing_work": "W2161414194",
+      "exact_target_work": "W1603771814",
+      "target": "https://doi.org/10.1016/b978-1-55860-137-6.50010-8",
+      "parent_depth": 3,
+      "locator": "https://jair.org/index.php/jair/article/download/10457/25068#page=55",
+      "citing_sha256": "af6fb9a8d892eaa97c1e99bc6bd78c4025194bb9c8269f151656bd50a35eb4de",
+      "scope": "Helmert prints the full 1991 Morgan Kaufmann chapter imprint and pp213–283. The publisher PDF returned HTTP 403."
+    },
+    {
+      "citing_work": "W2948036864",
+      "exact_target_work": "W2005814556",
+      "target": "https://doi.org/10.1016/0010-0285(72)90002-3",
+      "parent_depth": 3,
+      "locator": "https://aclanthology.org/P19-1487.pdf#page=11",
+      "citing_sha256": "d1adc2fd5b4463e2347f1b484cd40bd8b17001b2e94e9274ed8c41f0f543532c",
+      "scope": "The ACL bibliography prints Terry Winograd, 1972, journal volume 3(1), pp1–191."
+    },
+    {
+      "citing_work": "source-05c373baad7088223e8257c05b3f426512faf06ccc57e03e5ddea283f2ba38a4",
+      "exact_target_work": "W2005814556",
+      "target": "https://doi.org/10.1016/0010-0285(72)90002-3",
+      "parent_depth": 5,
+      "locator": "https://www.cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/pylyshyn73-mindseye-PsyBul.pdf#page=24",
+      "citing_sha256": "16de2ffc7b92f24f0d19334b6145b80c73ad6fe4b4578bf25cf0ff3273413a56",
+      "scope": "Pylyshyn independently cites the article by title, 1972 and original journal pagination."
+    },
+    {
+      "citing_work": "W2094208051",
+      "exact_target_work": "source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf",
+      "target": "https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf",
+      "parent_depth": 3,
+      "locator": "https://aclanthology.org/J08-3002.pdf#page=30",
+      "citing_sha256": "0d3102a6c1f38233ce9e22e8afa106f14ed01fc130f2cded682ea2d6904448cb",
+      "scope": "ACL physical page 30 prints Wilks, title, 1973 and the exact Stanford AIM-206 memo."
+    },
+    {
+      "citing_work": "W2094208051",
+      "exact_target_work": "source-0a36862985f491675d6a4d9b9d8eeff5a833379a10c2dc6541b2bcc4422d647e",
+      "target": "https://obnb.uk/p7679672-understanding-natural-language",
+      "parent_depth": 3,
+      "locator": "https://aclanthology.org/J08-3002.pdf#page=30",
+      "citing_sha256": "0d3102a6c1f38233ce9e22e8afa106f14ed01fc130f2cded682ea2d6904448cb",
+      "scope": "The same ACL page prints Terry Winograd’s separate Academic Press New York book edition with ISBN 0127597506 confirmed through national catalogue and archive. The catalogue scan has access restrictions."
+    },
+    {
+      "citing_work": "source-4d1ae53c328da2ba96989c818bd5f5dcff65ba143832be6ae1012347d33c7445",
+      "exact_target_work": "source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf",
+      "target": "https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf",
+      "parent_depth": 5,
+      "locator": "https://aclanthology.org/T75-2022.pdf#page=13",
+      "citing_sha256": "2ae0cb4fea7d72a05f1517a595a65306b2d818e54024bbf461282f05c4d6f9e1",
+      "scope": "TINLAP physical page 13 independently prints Wilks, the exact title, Stanford AIM-206 and July 1973. Verified in the original page image."
+    },
+    {
+      "citing_work": "source-b195a4da0f86f899034786c86bbb8dc786a3d35b05ba418846eb0d986475a76a",
+      "exact_target_work": "W1548502347",
+      "target": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf",
+      "parent_depth": 4,
+      "locator": "https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=630",
+      "citing_sha256": "2109a48944f8c0b33fd3ba46b9db97ff2f0a570531d14d8606c2d45c50ba8fa4",
+      "scope": "MacKay reference 239 prints the authors, title and exact 1989 MIT report number. The next entry cites their distinct IEEE 1990 article."
+    },
+    {
+      "citing_work": "source-133dc160450845d412c854ff9a01a19c4bcc93e3584371a07fef904276875189",
+      "exact_target_work": "W1548502347",
+      "target": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf",
+      "parent_depth": 5,
+      "locator": "https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf#page=9",
+      "citing_sha256": "3c4c0f289ac274ca4813af8662b97949e12cae17ccd9b6778424adcc3be9e111",
+      "scope": "Nowlan independently cites the same memo. The printed first initial G differs from Tomaso Poggio on the original MIT cover."
+    },
+    {
+      "citing_work": "source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf",
+      "exact_target_work": "source-02aeb752622f5a5df96796767b35bc934d56ff62f952ae597a279035e6be2ca1",
+      "target": "https://ci.nii.ac.jp/ncid/BA5918796X",
+      "parent_depth": 4,
+      "locator": "https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf#page=23",
+      "citing_sha256": "ec4480173a188faea30f7f9b7f3e00f43f3ab2b48db6110b3682914e4afb8131",
+      "scope": "Wilks prints Winograd’s title, Edinburgh and 1972. The CiNii catalogue identifies Edinburgh University Press ISBN 0852242271. The book remains unread and separate from the journal article and the US Academic Press book."
+    }
+  ],
+  "captured_pdfs": [
+    {
+      "url": "https://jair.org/index.php/jair/article/download/10457/25068",
+      "work": "W2161414194",
+      "physical_pages": 56,
+      "sha256": "af6fb9a8d892eaa97c1e99bc6bd78c4025194bb9c8269f151656bd50a35eb4de"
+    },
+    {
+      "url": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601",
+      "work": "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+      "physical_pages": 180,
+      "sha256": "06206fb68e11c13a88abbb85c5ced1037e64ae65509ea52eb1707d38b05e2fb1"
+    },
+    {
+      "url": "https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf",
+      "work": "W2005814556",
+      "physical_pages": 191,
+      "sha256": "57631e39410b6086cd6560204fb75612f2c7a15641d56833c1e5a74f620b2562"
+    },
+    {
+      "url": "https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf",
+      "work": "source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf",
+      "physical_pages": 23,
+      "sha256": "ec4480173a188faea30f7f9b7f3e00f43f3ab2b48db6110b3682914e4afb8131"
+    },
+    {
+      "url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf",
+      "work": "W1548502347",
+      "physical_pages": 65,
+      "sha256": "533e8172cdd45dfc3069a321a607913f2840789493ceca644fdb070b599c2d64"
+    }
+  ],
+  "tenenberg": {
+    "chapter_doi": "10.1016/b978-1-55860-137-6.50010-8",
+    "authority": "https://api.crossref.org/works/10.1016/b978-1-55860-137-6.50010-8",
+    "pdf_attempt": "https://www.sciencedirect.com/science/article/pii/B9781558601376500108/pdfft?isDTMRedir=true",
+    "pdf_http_status": 403,
+    "report_handle": "https://hdl.handle.net/1802/6054",
+    "report_landing_page": "https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601",
+    "report_year": 1988
+  },
+  "winograd_us_book": {
+    "work": "source-0a36862985f491675d6a4d9b9d8eeff5a833379a10c2dc6541b2bcc4422d647e",
+    "isbn": "0127597506",
+    "catalogue": "https://obnb.uk/p7679672-understanding-natural-language",
+    "archive": "https://archive.org/details/understandingnat0000wino",
+    "archive_metadata_sha256": "fb7f901469dd0b87de46df20c13da73044429a0d4c20bdcabdc681369f5f0476",
+    "archive_access": "restricted"
+  },
+  "wilks": {
+    "cover_visual_pages": [
+      1,
+      3
+    ],
+    "original_ocr_outcome": "Damaged text. Cover dates confirmed visually as July 1973.",
+    "alternate_ocr_url": "https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/OCR/CS-TR-73-377-ocr.pdf",
+    "alternate_ocr_sha256": "e1ef9466a91eec3a8acf3ebfbd698b1e4abbfe82416cc39a7b66ad147b3ee987"
+  },
+  "poggio_girosi": {
+    "native_lookup": "https://api.openalex.org/works/W1548502347?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "native_lookup_sha256": "7e6941833b0ffff0e60d1dde4eaca4d8725c3fababdf26d588294e7715c858ea",
+    "native_pdf": "https://apps.dtic.mil/sti/pdfs/ADA212359.pdf",
+    "native_pdf_http_status": 403
+  }
+}

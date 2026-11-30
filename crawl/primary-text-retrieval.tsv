@@ -58,6 +58,7 @@ https://aclanthology.org/J96-1002.pdf	W2096175520	retrieved_pdf_title_and_editio
 https://aclanthology.org/J98-3005.pdf	W1497212108	retrieved_pdf_title_and_edition_variant_verified	32	2354075	8fde0b9d5462205de766cc24087cddebfbc9e2932d68fe1e6588e6a996251066
 https://aclanthology.org/L14-1070.pdf	W2250829779	retrieved_pdf_title_and_edition_variant_verified	9	109441	807574a1f3d4b5e57c0c1578b23cb93076eec86f0004039a048181ed86c54b7e
 https://aclanthology.org/L14-1314.pdf	W2250790822	retrieved_pdf_title_and_edition_variant_verified	8	196297	28c0f932af47e3baa7f6f77a8eb484a7d677763b69489d35ff52c3a75f289900
+https://aclanthology.org/M92-1023.pdf	source-3bfe9ec58cc2456b6a2211c5b87c7a9ab6d6d56c1cb6cee3ec0baaebda9b1039	retrieved_pdf_title_and_edition_variant_verified	4	202228	2d592584b66c63ab089e363396c5a2bab5653ea60de73e565555a27abecee272
 https://aclanthology.org/N01-1008.pdf	W1966216266	retrieved_visually_verified_original_glyph_extraction_damaged	8	252785	c68d88e62bc15af7f682befe7114591def0538ee5fb92801b20519a4d726e0ef
 https://aclanthology.org/N04-1038.pdf	W2109286446	retrieved_pdf_title_and_edition_variant_verified	8	90695	cba7908eab75a64f997aa53496959885814f01fe90d1bfdb6e586928d52c290b
 https://aclanthology.org/N04-4009.pdf	W2068938212	retrieved_pdf_title_and_edition_variant_verified	4	108917	496d4d7586853cd7f289c75a117726faa4d6e215b0104bef8c34b511029320ea
@@ -113,6 +114,7 @@ https://aclanthology.org/W18-3022.pdf	W2963149412	retrieved_pdf_title_and_editio
 https://aclanthology.org/W18-5713.pdf	W2885421725	retrieved_pdf_title_and_edition_variant_verified	6	190591	94eac7c330f4c864497c84bfc0b222453cb98248e1506e6241a9d2dda0ed47cf
 https://aclanthology.org/W18-6545.pdf	W2902706465	retrieved_pdf_title_and_edition_variant_verified	10	353946	d90f33d33715595355804553f3c0ea53cad128b28360c44461774c77d4fb151d
 https://aclanthology.org/W19-5403.pdf		retrieved_pdf_title_verified	25	472413	1cdcfb84245553cbb6be14abfcff7b915ffad5c6f7f590fc6661bd71dc68589f
+https://aclanthology.org/X93-1001.pdf	W1972780171	retrieved_pdf_title_and_edition_variant_verified	2	114385	31dda4aa4712b0b7ed924a716ddd44f80b343904cb0ff8809065b388e46eda49
 https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf		retrieved_pdf_title_verified	21	1962719	1af209277cb95e163d04731a377f9dd5a852b548e25bd06caa6537c6503445d1
 https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf		retrieved_pdf_title_verified	10	184802	b4230f5eee8f6a6de3c09eda8df194db48ff51319d8458da4a9555023c2d6b9e
 https://aiichironakano.github.io/cs596/Rajbhandari-ZeRO-SC20.pdf		retrieved_pdf_sc20_format_verified	16	965205	0dd73a9492d0e2a15a11ddd9d07893c4d0530566bed4e446e9a3e7790f90f336
@@ -1101,6 +1103,7 @@ https://arxiv.org/pdf/2606.22728v1		retrieved_pdf_title_verified	46	1065660	c772
 https://arxiv.org/pdf/2607.24663v1		retrieved_pdf_title_verified	38	5652585	eea9e7fa8917ca11c62802765865265aa4961c959579cd34633d8622f88ede5c
 https://arxiv.org/pdf/2608.19235v1		retrieved_pdf_title_verified	9	170723	773eaea95d6e55f525574431797e5e29a008e93615d28a7070fa157aa4841577
 https://arxiv.org/pdf/2608.22228v2		retrieved_pdf_title_verified	19	741916	66f655f215d610ba22d6d3d6af417a02c4714d1341ad13903d8152e91b593d1f
+https://arxiv.org/pdf/cmp-lg/9505043v1	source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c	retrieved_pdf_title_and_edition_variant_verified	7	153748	a0ba536237b81bfcd0d254af6cdebaf649131382b506f5950bfd1c3b7c0ecebe
 https://arxiv.org/pdf/math/0003098v1	source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9	retrieved_pdf_title_and_edition_variant_verified	18	168269	eb9988988780238a08b654298d955f92fc828241dd512737ea4eef5832eca0f0
 https://arxiv.org/pdf/math/0003098v2	source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585	retrieved_pdf_title_and_edition_variant_verified	23	305375	29b49c15bb4532c505cb2dadedcefe38196568435ad39e5260eb1421a778cf06
 https://assets.cambridge.org/97805216/42989/copyright/9780521642989_copyright_info.pdf		retrieved_publisher_copyright_only	2	148613	6c4223698698773817f4d958c5d76c898714081226783e0373869dd66b065b69
@@ -1109,6 +1112,9 @@ https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/c
 https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content		retrieved_pdf_title_verified	17	916904	40c633801e4d8cb9f038d500e0109b3b27c9cb71eea55ce2bb7ae1839ea30fcd
 https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content		retrieved_pdf_title_verified	33	1761828	071eabe4507b195c80c7978bad1f701f448bf9a5e36e9683db2c081b4b7d4c15
 https://authors.library.caltech.edu/records/925sy-akr15/files/SMYnc97.pdf?download=1		retrieved_pdf_title_and_edition_variant_verified	43	429765	6e469e5e7d3886bc43fd9e00b66426f92ce5b831dca54b1af5f69502984c7ba6
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf	W1548502347	retrieved_pdf_title_and_edition_variant_verified	65	1744677	533e8172cdd45dfc3069a321a607913f2840789493ceca644fdb070b599c2d64
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/OCR/CS-TR-73-377-ocr.pdf	source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf	retrieved_pdf_alternate_ocr_same_pagination	23	12864035	e1ef9466a91eec3a8acf3ebfbd698b1e4abbfe82416cc39a7b66ad147b3ee987
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf	retrieved_pdf_title_and_edition_variant_verified	23	1020319	ec4480173a188faea30f7f9b7f3e00f43f3ab2b48db6110b3682914e4afb8131
 https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf		retrieved_pdf_title_verified	22	532164	297e9dc559c771e2922bfe7f89285c03b4a6920d98027f0af8b6056c5ccfc661
 https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf	W2095921114	retrieved_pdf_title_and_edition_variant_verified	9	239171	2b4648d7dad1dc72d7aea59948eab3ef480c0ff25d1f74baffb7922e9da04140
 https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf		retrieved_pdf_title_verified	35	5727617	375899eec91643b02d8888610926c5449ceb43aa40d0c52d27d7ce8f77c9edad
@@ -1137,10 +1143,12 @@ https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf		retrieved_image_scan_b
 https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf		retrieved_exact_title_and_edition_verified	25	2376602	561361e49eb22df6f5e14f8c19d681c6b596891f07057fc43703394383233002
 https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	W4403883066	retrieved_pdf_title_verified	19	1625744	b9579f0980c4ede818da353e30dd5f687717f670e724a8fd491cec0b572cc256
 https://ia801900.us.archive.org/27/items/bstj45-9-1563/bstj45-9-1563_text.pdf	W2089269509	retrieved_pdf_facsimile_ocr_verified	20	287143	348a65487eff96d26e4b9a954922ca5815ac6633383c98b6ae06d64ce4bae5fe
+https://ijcai.org/proceedings/1995/0136.pdf	source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d	retrieved_pdf_title_and_edition_variant_verified	6	4419556	043deba8455dd05590e5b58b404dd7444e4031919c14242da12ca0124284bd1e
 https://ijcai.org/proceedings/2019/0852.pdf		retrieved_pdf_title_verified	5	204998	a408f0f4073c90c45d1c2e25510140522a780aaebd6ccf3774ad0fb6ddfad882
 https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf		retrieved_anthology_rendition_verified	16	3438328	b4df69c838519d0c82437df45703a345ea19a93a864dcd7d48061803f7749505
 https://ipads.sjtu.edu.cn/_media/publications/ugache-sosp23.pdf	W4387321090	retrieved_pdf_title_verified	15	1166780	32019fd47e3353f299f56f71dd87f459d3327f519a3baf2a9a7fa22774b265de
 https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf		retrieved_pdf_scoped_to_article	7	1044020	0be35b195d2dd1b9c1e3ee0c88d1347a5e4af9ef7c59fc731712f1c4a2fce48c
+https://jair.org/index.php/jair/article/download/10457/25068	W2161414194	retrieved_pdf_title_and_edition_variant_verified	56	470665	af6fb9a8d892eaa97c1e99bc6bd78c4025194bb9c8269f151656bd50a35eb4de
 https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf		retrieved_pdf_container_edition_verified	39	1163485	f15daedda01cbe39a26b6df5694cfc2568210e8292bd2eb33bf4abe65d04331b
 https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link		retrieved_pdf_title_verified	15	355796	0ab02e0e084c08caec91088e4be4612e1eae6cb41685b0ba8dc7c58146dd5b03
 https://link.springer.com/content/pdf/10.1007/BF00058655.pdf	W2912934387	retrieved_pdf_facsimile_ocr_verified	18	829114	24bcc99bb70fde41be33a89c529a49fb7487e278db7401745796f20af4301702
@@ -1207,7 +1215,9 @@ https://stat.cmu.edu/~kass/papers/approxBayesian.pdf	W2168016523	retrieved_image
 https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf		retrieved_pdf_title_verified	20	165721	4a324699d065c3cf26a3239273f8f8f8ddbd82ba08e7772154078d07f59490bf
 https://storage.cs.tsinghua.edu.cn/papers/asplos23-Mobius.pdf	W4318541673	retrieved_pdf_title_verified	13	918349	7f41bdd4f96458a7ff4243dd047a283cefe42286e775902d898991717076e9c2
 https://storage.cs.tsinghua.edu.cn/papers/eurosys22fleche.pdf	W4220884018	retrieved_pdf_title_verified	15	856624	c453c8b4c0f694a315faaca84a83885cb3538b2f7a33e65bd0a016213aca476c
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf	W2005814556	retrieved_pdf_title_and_edition_variant_verified	191	11550750	57631e39410b6086cd6560204fb75612f2c7a15641d56833c1e5a74f620b2562
 https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf		retrieved_exact_doi_verified	14	1006362	fde4c5b823cf8f2353770118405c8dc9d8ab83594f309151506630de5a5f60c4
+https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601	source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a	retrieved_pdf_title_and_edition_variant_verified	180	6133382	06206fb68e11c13a88abbb85c5ced1037e64ae65509ea52eb1707d38b05e2fb1
 https://web.engr.oregonstate.edu/~huanlian/teaching/ML/2018spring/extra/boser-1992.pdf		retrieved_manuscript_imperfect_native_text	9	203021	d5c917a49c32895fdd8dd12963e5a3e3f87f5a6376fc3b5b830ee7b3b70814e6
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	W1979622972	retrieved_pdf_title_and_edition_variant_verified	14	3124485	ef59cf36363eaf31bb1318751c7c97c3cafd94e12e4971490eaef0f08a1c3de9
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf		retrieved_seventh_printing_with_corrections	714	6881335	40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e

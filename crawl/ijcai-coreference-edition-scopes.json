@@ -1,0 +1,112 @@
+{
+  "official_proceedings_landing": "https://ijcai.org/proceedings/1995/136",
+  "printed_pages": "1050–1055",
+  "landing_pages": "1050–1054",
+  "legacy_catalogue": {
+    "url": "http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24",
+    "sha256": "29dc86583f410ad9d10fdcced5123511c5570a8ad0ac59ec262e5494c1342a0f",
+    "title": "Using Decision Trees for Conference Resolution",
+    "printed_catalogue_start": 1050,
+    "original_pdf_href": "https://www.ijcai.org/Proceedings/95-2/Papers/005.pdf",
+    "pdf_redirect_final": "https://ijcai.org/proceedings/1995/0136.pdf",
+    "pdf_sha256": "043deba8455dd05590e5b58b404dd7444e4031919c14242da12ca0124284bd1e"
+  },
+  "separately_indexed_records": [
+    "W1576504150",
+    "W2953149585"
+  ],
+  "source_proofs": {
+    "https://aclanthology.org/P10-1142.pdf#page=13": "47624686ab84df624fe865da87f96f15ef401fb15e26867c6d5738cf378a48ae",
+    "https://aclanthology.org/J08-3002.pdf#page=29": "0d3102a6c1f38233ce9e22e8afa106f14ed01fc130f2cded682ea2d6904448cb",
+    "https://ijcai.org/proceedings/1995/0136.pdf#page=6": "043deba8455dd05590e5b58b404dd7444e4031919c14242da12ca0124284bd1e",
+    "https://aclanthology.org/M92-1023.pdf#page=1": "2d592584b66c63ab089e363396c5a2bab5653ea60de73e565555a27abecee272"
+  },
+  "scopes": [
+    [
+      "W2130848543",
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://aclanthology.org/P10-1142.pdf#page=13",
+      "Ng prints the exact 1995 IJCAI proceedings title and pp1050–1055. The archived proceedings scan physically prints p1055 on its final page.",
+      2,
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d"
+    ],
+    [
+      "W2094208051",
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://aclanthology.org/J08-3002.pdf#page=29",
+      "Independent original ACL bibliography gives the 1995 IJCAI edition and pp1050–1055.",
+      3,
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d"
+    ],
+    [
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://doi.org/10.3115/1119149.1119151",
+      "https://ijcai.org/proceedings/1995/0136.pdf#page=6",
+      "Merchant 1993, TIPSTER Phase I pp1–2. The exact title, author and pages match the official ACL registration and proceedings PDF.",
+      3,
+      "W1972780171"
+    ],
+    [
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://doi.org/10.3115/1072064.1072089",
+      "https://ijcai.org/proceedings/1995/0136.pdf#page=6",
+      "Exact six-author Moldovan et al. MUC-4 pp164–166. The publisher deposit prints abbreviated title USC and first page 164. The official PDF confirms its full title and final page.",
+      3,
+      "W1980885747"
+    ],
+    [
+      "W1980885747",
+      "source-3bfe9ec58cc2456b6a2211c5b87c7a9ab6d6d56c1cb6cee3ec0baaebda9b1039",
+      "https://aclanthology.org/M92-1023.pdf#page=1",
+      "Exact ACL proceedings article reading scope physical pp1–3, printed 164–166. The same container includes a separately headed part on p4.",
+      4,
+      "source-3bfe9ec58cc2456b6a2211c5b87c7a9ab6d6d56c1cb6cee3ec0baaebda9b1039"
+    ],
+    [
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c",
+      "https://arxiv.org/abs/cmp-lg/9505043v1",
+      "Separate sole arXiv v1 preprint. Its physical title page states that the conference paper is forthcoming. Ng explicitly cites the proceedings.",
+      3,
+      "source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c"
+    ]
+  ],
+  "pdfs": [
+    {
+      "work_id": "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "depth": 3,
+      "resource": "https://ijcai.org/proceedings/1995/0136.pdf",
+      "source_sha256": "043deba8455dd05590e5b58b404dd7444e4031919c14242da12ca0124284bd1e",
+      "pages": 6,
+      "total_chunks": 4
+    },
+    {
+      "work_id": "source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c",
+      "depth": 4,
+      "resource": "https://arxiv.org/pdf/cmp-lg/9505043v1",
+      "source_sha256": "a0ba536237b81bfcd0d254af6cdebaf649131382b506f5950bfd1c3b7c0ecebe",
+      "pages": 7,
+      "total_chunks": 4
+    },
+    {
+      "work_id": "W1972780171",
+      "depth": 4,
+      "resource": "https://aclanthology.org/X93-1001.pdf",
+      "source_sha256": "31dda4aa4712b0b7ed924a716ddd44f80b343904cb0ff8809065b388e46eda49",
+      "pages": 2,
+      "total_chunks": 1
+    },
+    {
+      "work_id": "source-3bfe9ec58cc2456b6a2211c5b87c7a9ab6d6d56c1cb6cee3ec0baaebda9b1039",
+      "depth": 4,
+      "resource": "https://aclanthology.org/M92-1023.pdf",
+      "source_sha256": "2d592584b66c63ab089e363396c5a2bab5653ea60de73e565555a27abecee272",
+      "pages": 4,
+      "total_chunks": 1
+    }
+  ],
+  "muc_original_printed_pages": "164–166",
+  "muc_reading_physical_pages": "1–3",
+  "muc_container_physical_pages": 4,
+  "muc_doi_registry": "https://api.crossref.org/works/10.3115/1072064.1072089"
+}
