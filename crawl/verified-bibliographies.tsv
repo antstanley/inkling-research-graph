@@ -1128,6 +1128,8 @@ W4404002404	https://arxiv.org/abs/2306.15195	https://link.springer.com/chapter/1
 W4404002404	https://arxiv.org/abs/2311.07574	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18#ref-CR102	ArXiv family verified and exact cited revision unresolved
 W4404088579	https://aclanthology.org/W04-1013/	https://arxiv.org/html/2410.15332v3#bib.bib23	Lin, the title, 2004 and pp74–81 identify the ACL workshop paper.
 W4404088579	https://doi.org/10.1109/ase56229.2023.00128	https://arxiv.org/html/2410.15332v3#bib.bib14	The seven cited authors, 2023 ASE and pp1808–1813 identify the IEEE article.
+W4404131920	https://doi.org/10.18653/v1/2024.findings-naacl.237	https://aclanthology.org/2024.tacl-1.78.pdf#page=17	ACL publisher DOI verified from the exact physical page and the Anthology record.
+W4404131920	https://doi.org/10.18653/v1/2024.naacl-long.462	https://aclanthology.org/2024.tacl-1.78.pdf#page=19	ACL publisher DOI verified from the exact physical page and the Anthology record.
 W4404340748	https://arxiv.org/abs/2404.14688	https://arxiv.org/pdf/2410.21465v3#page=12	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	https://arxiv.org/abs/2410.20290	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv family verified by printed ID and title, exact revision unresolved
 W4404340748	source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651	https://arxiv.org/pdf/2410.21465v3#page=13	arXiv 2408.10130v1 verified by sole registered revision and full byline
@@ -1790,6 +1792,8 @@ W4405033019	https://arxiv.org/abs/2505.00416v1	https://arxiv.org/html/2411.18279
 W4405033019	https://arxiv.org/abs/2505.00416v1	https://arxiv.org/pdf/2411.18279v12#page=93	arXiv sole registered revision verified for the cited work
 W4405033019	https://arxiv.org/abs/2505.00684	https://arxiv.org/html/2411.18279v12#bib.bib240	arXiv family verified by printed ID and title, exact revision unresolved
 W4405033019	https://arxiv.org/abs/2505.00684	https://arxiv.org/pdf/2411.18279v12#page=91	arXiv family verified by printed ID and title, exact revision unresolved
+W4405033019	source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://arxiv.org/html/2411.18279v12#bib.bib71	Sager and colleagues’ original title identifies arXiv v1; later revisions carry a different title.
+W4405033019	source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://arxiv.org/pdf/2411.18279v12#page=87	Sager and colleagues’ original title identifies arXiv v1; later revisions carry a different title.
 W4405114800	source-166aab67049a999424f56a497b9d05667dbe0605c3f477f61d85c12ece14b218	https://api.crossref.org/works/10.1145/3704262	Verified companion edition from exact arXiv and registry title/byline check
 W4405898980	source-b12c661f59af70d7fd7b2f7c86d42217656daec4b98c46bce1e18c8703823d13	https://arxiv.org/pdf/2412.05311v1#page=9	only predated version
 W4405903187	https://arxiv.org/abs/2307.09288	https://arxiv.org/pdf/2412.19437v2#page=43	arXiv family verified from the original bibliography, exact revision unresolved
@@ -2082,6 +2086,8 @@ W4412203333	source-da9d231498f38d97fd8d5b01f21005b6bd5f719a605984a889d906cee3418
 W4412203333	source-da9d231498f38d97fd8d5b01f21005b6bd5f719a605984a889d906cee34189f6	https://arxiv.org/pdf/2404.13501v1#page=37	sole arXiv revision matches primary citation
 W4412203333	source-eab1eb8d7f5309caa6523f2fb56a6cc49e7be0413df9ba1378d33f582428465c	https://arxiv.org/html/2404.13501v1#bib.bib29	sole arXiv revision matches primary citation
 W4412203333	source-eab1eb8d7f5309caa6523f2fb56a6cc49e7be0413df9ba1378d33f582428465c	https://arxiv.org/pdf/2404.13501v1#page=30	sole arXiv revision matches primary citation
+W4412377217	https://doi.org/10.18653/v1/2024.acl-long.702	https://arxiv.org/pdf/2501.15915v1#page=11	ACL publisher DOI verified from the exact physical page and the Anthology record.
+W4412930131	https://doi.org/10.18653/v1/2024.wmt-1.123	https://aclanthology.org/2025.tacl-1.42.pdf#page=13	ACL publisher DOI verified from the exact physical page and the Anthology record.
 W4414427923	https://proceedings.mlr.press/v37/sohl-dickstein15.html	https://arxiv.org/html/2507.17135v1#bib.bib42	The citation identifies ICML 2015, PMLR 37, pp2256–2265.
 W4414427923	source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6	https://arxiv.org/html/2507.17135v1#bib.bib7	cited arXiv 2406.01125v1 verified by title and author list
 W4414539870	source-a33c9b0cfd984057efdef6bd871e6084d56abe255807456eaff8e34e6d661131	https://api.crossref.org/works/10.1109/icc52391.2025.11161569	Verified companion edition from exact arXiv and registry title/byline check
@@ -2189,6 +2195,7 @@ W4416284532	https://arxiv.org/abs/2308.00352	https://www.proceedings.com/content
 W4416284532	https://arxiv.org/abs/2410.02506	https://www.proceedings.com/content/085/085713-4208open.pdf#page=13	arXiv family verified from the original bibliography, exact revision unresolved
 W4416284532	https://arxiv.org/abs/2502.13965	https://www.proceedings.com/content/085/085713-4208open.pdf#page=12	arXiv family verified from the original bibliography, exact revision unresolved
 W4416429839	source-4a586123163d3dabd376dcc05ab5768a95c7770dae82f9f221b75ba5281f584e	https://api.crossref.org/works/10.1109/iccad66269.2025.11240685	Verified companion edition from exact arXiv and registry title/byline check
+W4416872478	https://doi.org/10.18653/v1/2024.naacl-long.365	https://arxiv.org/pdf/2504.17192v5#page=12	ACL publisher DOI verified from the exact physical page and the Anthology record.
 W4417002762	https://arxiv.org/abs/1211.3711v1	https://arxiv.org/pdf/2410.18908v6#page=26	arXiv sole registered revision verified for the cited work
 W4417002762	https://arxiv.org/abs/1608.06378v1	https://arxiv.org/pdf/2410.18908v6#page=30	arXiv sole registered revision verified for the cited work
 W4417002762	https://arxiv.org/abs/1804.00320v1	https://arxiv.org/pdf/2410.18908v6#page=30	arXiv sole registered revision verified for the cited work
@@ -4384,6 +4391,8 @@ source-dc0cf0f65230c375f9dea472ea4956148eab4a0c96c53714dfdae53a75245e65	https://
 source-dc46b2d24f01d4d4d8c320a399b429836dcf5c109e80b9673b2d35623df6f95f	https://arxiv.org/pdf/1301.6676v1	https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	Later author arXiv rendition with distinct PDF bytes
 source-dc46b2d24f01d4d4d8c320a399b429836dcf5c109e80b9673b2d35623df6f95f	https://doi.org/10.1111/j.2517-6161.1977.tb01600.x	https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf#page=10	The independently viewed Attias citation gives the combined range. The journal article is registered on pages 1–22.
 source-dc46b2d24f01d4d4d8c320a399b429836dcf5c109e80b9673b2d35623df6f95f	https://doi.org/10.1111/j.2517-6161.1977.tb01601.x	https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf#page=10	The independently viewed Attias citation gives the combined range. The journal discussion is registered on pages 22–38.
+source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://doi.org/10.18653/v1/2024.findings-acl.186	https://arxiv.org/pdf/2501.16150v1#page=55	ACL publisher DOI verified from the exact physical page and the Anthology record.
+source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://doi.org/10.18653/v1/2024.findings-emnlp.599	https://arxiv.org/pdf/2501.16150v1#page=54	ACL publisher DOI verified from the exact physical page and the Anthology record.
 source-deaf02f37ab85203b775c45bb4f97bc66c37f6064f993edf0f40a373f690fefd	source-236bfe96010bc2a544fa8ea0d9641b3cd25ee15f6ec55d54ab870c778faf25b3	https://rodsmith.nz/wp-content/uploads/Minsky-and-Papert-Perceptrons.pdf#page=3	The scanned colophon identifies the 1988 third printing. Image-only scan with no completed review.
 source-e24ff103a699fb18e1d0512efce9d96c3c32a72efe095094d936c82608c65fe7	source-ad2bba7a39c0cf3deefd4032ac2249fe7b1132fe241ed89061f694f3f2a35979	https://stanford.edu/~jlmcc/papers/PublicationFiles/80-89_Add_To_ONLINE_Pubs/Servan-ScheiberCleeremansMcClelland89EncodingSequentialStruct.pdf#page=37	The printed bibliography identifies April 1988 CRL technical report 8801. The verified UC San Diego companion provides the author abstract; the report body remains unavailable.
 source-e24ff103a699fb18e1d0512efce9d96c3c32a72efe095094d936c82608c65fe7	source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05	https://stanford.edu/~jlmcc/papers/PublicationFiles/80-89_Add_To_ONLINE_Pubs/Servan-ScheiberCleeremansMcClelland89EncodingSequentialStruct.pdf#page=1	Institutional OCR scan of the same November 1988 technical report, with separate cover and blank pages
