@@ -1,12 +1,21 @@
 """Extract visible PDF text and public URI references without rendering pages."""
 
 import json
+import re
 import subprocess
 import tempfile
 
 from printed_refs import printed_references
 
 MAX_OUTPUT_BYTES = 16_000_000
+ACL_DOI_WRAP_SPACE = r"[ \t]*(?:\r?\n[ \t]*)?"
+WRAPPED_ACL_DOI = re.compile(
+    r"(?P<prefix>\b(?:https?://doi\.org/|doi:[ \t]*)10\.18653/v1/[0-9]{4})"
+    rf"{ACL_DOI_WRAP_SPACE}\.{ACL_DOI_WRAP_SPACE}"
+    rf"(?P<series>[a-z][a-z0-9]*(?:-{ACL_DOI_WRAP_SPACE}[a-z0-9]+)+)"
+    r"\.(?P<article>[0-9]+)(?![a-z0-9_-])",
+    re.I,
+)
 
 
 def extracted_output(command):
@@ -33,6 +42,11 @@ def pdf_pages(path):
 
 def printed_links(pages):
     for number, page in enumerate(pages, 1):
+        # ACL bibliography DOIs can wrap before the series or after its hyphen.
+        page = WRAPPED_ACL_DOI.sub(
+            lambda match: f"{match['prefix']}.{''.join(match['series'].split())}.{match['article']}",
+            page,
+        )
         yield from printed_references(page, f"PDF page {number}")
 
 

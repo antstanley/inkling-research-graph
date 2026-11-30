@@ -202,7 +202,9 @@ https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dyna
 https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
 https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
 https://doi.org/10.1145/3121264.3121266	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	associated coauthor manuscript
+https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=1	https://github.com/Deriq-Qian-Dong/DecoupledRAG	The exact WWW 2025 DecoupledRAG proceedings PDF prints the public project repository in its first-page footnote
 https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
+https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf	https://www.rand.org/pubs/reports/R313.html	linked from note
 https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
@@ -302,6 +304,7 @@ https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
+https://publications.idiap.ch/attachments/reports/2000/rr00-16.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://publishwhatyoupay.no/sites/default/files/import/DistPubServNeedsDiffer_JPubE_August10.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
@@ -387,6 +390,7 @@ https://www.proceedings.com/content/079/079017-2940open.pdf	https://ojs.aaai.org
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	dataset repository printed in the coauthor manuscript
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	linked from note
 https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://sonar.rero.ch/api/documents/178780	linked from note
+https://www.southampton.ac.uk/~sqc/listP/TNN1991-2-2.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.usenix.org/legacy/event/usenix03/tech/full_papers/chen/chen.pdf	https://www.pdl.cmu.edu/PDL-FTP/Storage/FIFOqueues-SOSP23.pdf	linked from note
 https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://zoo.cs.yale.edu/classes/cs671/12f/12f-papers/legg%2Bhutter-universal.pdf	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/be83ab3ecd0db773eb2dc1b0a17836a1-Paper-round2.pdf	linked from note
