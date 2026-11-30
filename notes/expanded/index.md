@@ -3565,6 +3565,7 @@
 - [Training Compute-Optimal Large Language Models](source-6a6ae6966d81be561b243b9c44348f200e66ff1bf1c12824d504b777b285a3a7.md) - Complete extracted-text review.
 - [Evaluating Models' Local Decision Boundaries via Contrast Sets](source-6a6e2a47c026a1cd6c1c583835a2a34354c4adacbae0e7d9a2f781c96f215674.md) - Complete extracted-text review.
 - [PatentBERT: Patent Classification with Fine-Tuning a pre-trained BERT Model](source-6a8450956ff8ef8d92ad29a246e3b14423625f666ab29809e495407cc87d12fb.md) - Complete extracted-text review.
+- [XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models](source-6aa26a09e4c9ec4395c287ed3c44a3629ad165a597cb919ef0e3d80dadd4182e.md) - Complete extracted-text review.
 - [A New Approach to Linear Filtering and Prediction Problems](source-6addd16fc411ff8184ef8375646c0186f85f52ee5e2c404c081b01ebe0b50bc9.md) - Complete extracted-text review.
 - [Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data](source-6af9706458e43d83ecbe62eacea42c3f6afa1acb4e5242a6843e2b84922d718d.md) - Complete extracted-text review.
 - [Energy-efficient Amortized Inference with Cascaded Deep Classifiers](source-6b4620e87f78da1ecbfe9f1a84b4884be4a63181865fba8a71969a42d57fbbd8.md) - Complete extracted-text review.
@@ -3828,6 +3829,7 @@
 - [Feature Representation in Convolutional Neural Networks](source-96ed9cbf240939925d363e378e14d142c41d72829fa274140be26167a13b68d4.md) - Complete extracted-text review.
 - [Can Neural Networks Understand Logical Entailment?](source-974590499f171b06bd8ff81c98f01a1230794a09be9b72f8022551d2b8c36f79.md) - Complete extracted-text review.
 - [Kernel Independent Component Analysis](source-97604350d9ceaa51f2b225c53be7b7e56df9da177fac92996aa984e9f1aec1c3.md) - Complete extracted-text review.
+- [On the Robustness of Explanations of Deep Neural Network Models: A Survey](source-977f691e2eedd914016bd23134638e5aca52f18938d7c5ff1667db38d84c8a94.md) - Complete extracted-text review.
 - [GigaSpeech: An Evolving, Multi-domain ASR Corpus with 10,000 Hours of Transcribed Audio](source-97d45a40d0a57b4c333fad38f530b3fbe9971d9049e49fd14daecab819dae2cd.md) - Complete extracted-text review.
 - [Evaluating Large Language Models: A Comprehensive Survey](source-984291014fa0621fbb0915968123e3f9c79f4dd95bf2b5d4816ce51a48018386.md) - Complete extracted-text review.
 - [Cognitive Mirage: A Review of Hallucinations in Large Language Models](source-98968d2c22552e74a04d8e8584be059c1a1d58158104fc62763b681874b087f1.md) - Complete extracted-text review.
