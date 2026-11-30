@@ -3010,6 +3010,7 @@
 - [Dynamic Planning with a LLM](source-0c26cb76ccd7633e11d42e196fb8e4b74cd22e0593fd173f30bf44901f17c6e4.md) - Complete extracted-text review.
 - [Why Do Pretrained Language Models Help in Downstream Tasks? An Analysis of Head and Prompt Tuning](source-0c61e62a21754fc32be0756f19826f516b71962a1d1e20da3cfb333432cb2099.md) - Complete extracted-text review.
 - [Out of Order: How Important Is The Sequential Order of Words in a Sentence in Natural Language Understanding Tasks?](source-0ca5c5599cca8e6b82db04fc5a81f87f98364bd429b77217c695592d4b201cce.md) - Complete extracted-text review.
+- [A Sober Look at the Unsupervised Learning of Disentangled Representations and their Evaluation](source-0cba646deb32f0a2a5a17f75bcd353aa145c8a14780c81a608caba6b3c6402f8.md) - Complete extracted-text review.
 - [MobA: A Two-Level Agent System for Efficient Mobile Task Automation](source-0cd7cc35d587283fc8e393f2550c168333eeb8bbc69b4d2e791363cce8a06671.md) - Complete extracted-text review.
 - [Keeping Neural Networks Simple by Minimizing the Description Length of the Weights](source-0d31cb9e75f2318bbb790cabb450491767d508a9a4302d96450a12bbee34d2ea.md) - Complete extracted-text review.
 - [Learning to Count Objects with Few Exemplar Annotations](source-0d4cbc02a644758813c4d298b159101c14d531d2d603305af37eeab7226628cf.md) - Complete extracted-text review.
@@ -3210,6 +3211,7 @@
 - [Discrete Diffusion in Large Language and Multimodal Models: A Survey](source-2f36f3829053d5f35efc7e5c0980763913dd0a2e05a66899dfed1fe589c0ff7f.md) - Complete extracted-text review.
 - [Data Selection for Language Models via Importance Resampling](source-2f8b83cce4d27373c6db719cf6e31b1266e5faac525bd9b554b8962cee09df56.md) - Complete extracted-text review.
 - [Shikra: Unleashing Multimodal LLM's Referential Dialogue Magic](source-2f93ab766199fd0d18bc970e45ea6037777c1f92a34055f28cce39d8e8eae35a.md) - Complete extracted-text review.
+- [Interpretation of NLP models through input marginalization](source-2fa4752d60385dc8aa7e534b3a6942a2e318bd002fb5cd4f9002974aeb439af6.md) - Complete extracted-text review.
 - [Well-Read Students Learn Better: On the Importance of Pre-training Compact Models](source-2feb78200039e159fb378efb623971cda72529bae15c5e601c97849c4ffd8563.md) - Complete extracted-text review.
 - [Sparse Networks from Scratch: Faster Training without Losing Performance](source-3007d6914430460cb1e050164655c74e15740c5150b61a03630f2ed8ffe5ba79.md) - Complete extracted-text review.
 - [ePiC: Employing Proverbs in Context as a Benchmark for Abstract Language Understanding](source-3021d152f187b920a4853abb73a483f54e89db537996ca1c27b9a8cca385cc00.md) - Complete extracted-text review.
@@ -3478,6 +3480,7 @@
 - [Diverse mini-batch Active Learning](source-620bb821e0cd72b638582324c8f5f1f16682ca1888ca96c4e7acd678a723438f.md) - Complete extracted-text review.
 - [To See is to Believe: Prompting GPT-4V for Better Visual Instruction Tuning](source-6259e8afe31fdda1ecd20f36640164c622fe2d16c9f4727e350f5e1a70c6ea24.md) - Complete extracted-text review.
 - [Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation](source-62c04582ae6e8e32e54133a68a9723dc06a0ffeba2aedd9ced72d93ed50cb98c.md) - Complete extracted-text review.
+- [LIREx: Augmenting Language Inference with Relevant Explanation](source-62c1af70fdaf6768facaf88468cee8c02a1f0c33f8c724c2e9534fd8d2716d74.md) - Complete extracted-text review.
 - [Δ-DiT: A Training-Free Acceleration Method Tailored for Diffusion Transformers](source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6.md) - Complete extracted-text review.
 - [HTLM: Hyper-Text Pre-Training and Prompting of Language Models](source-636bdaed0d6a6df5be7448e1b60f2b3ba6a0e4c41bdca93a1e5fd3028ea367fb.md) - Complete extracted-text review.
 - [A Survey on Hardware Accelerators for Large Language Models](source-63a36e9818b119eadc405493271278af2d72c260d7107bbd59a9e803c99f49ca.md) - Complete extracted-text review.
@@ -4377,6 +4380,7 @@
 - [RetGen: A Joint Framework for Retrieval and Grounded Text Generation Modeling](source-fe6e2075e6b29db072195e2adb00f3ca32ca279a19ebacbb8028b3611eb8b36c.md) - Complete extracted-text review.
 - [Self-Paced Learning for Neural Machine Translation](source-febb4028e4fab6fd1b323f8eed5cb7d443d0fc607ffffbca7571c5e4771a752d.md) - Complete extracted-text review.
 - [Otter: A Multi-Modal Model with In-Context Instruction Tuning](source-fefa0f38e38e7f983701815b907f74597682ec74aa376d05453c7122f2d6af03.md) - Complete extracted-text review.
+- [An overview of 11 proposals for building safe advanced AI](source-ff3325d51adf7742bd3a63b56b6b0974a095b3c09e6b6411c57ea5504587dad2.md) - Complete extracted-text review.
 - [GPTVoiceTasker: LLM-Powered Virtual Assistant for Smartphone](source-ff82784ef3c190493e992f8c22686a99f38517fc5de48f81c400db12bf587d63.md) - Complete extracted-text review.
 - [PBNR: Prompt-based News Recommender System](source-ffa50bfe368305812624020824950e7c9b12109071f6c2f91eaecd9444aecc18.md) - Complete extracted-text review.
 - [Fine-Tuning Large Vision-Language Models as Decision-Making Agents via Reinforcement Learning](source-ffc5b7a7b058b04caefd1ce497a2f11a8a35e9c89055cc4e8c816e653afb3b37.md) - Complete extracted-text review.
