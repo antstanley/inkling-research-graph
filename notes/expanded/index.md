@@ -73,12 +73,14 @@
 - [Multi-lingual coreference resolution with syntactic features](W2046731689.md) - Complete extracted-text review.
 - [Equation of State Calculations by Fast Computing Machines](W2056760934.md) - Complete extracted-text review.
 - [Competitive self-trained pronoun interpretation](W2068938212.md) - Complete extracted-text review.
+- [An NP-cluster based approach to coreference resolution](W2072823612.md) - Complete extracted-text review.
 - [The Foreground–Background queue: A survey](W2073219414.md) - Complete extracted-text review.
 - [The Proof and Measurement of Association between Two Things](W2078483536.md) - Complete extracted-text review.
 - [Accelerated high-performance computing through efficient multi-process GPU resource sharing](W2082453115.md) - Complete extracted-text review.
 - [Optimal Parameters for Locality-Sensitive Hashing](W2085168338.md) - Complete extracted-text review.
 - [Bounds for Certain Multiprocessing Anomalies](W2089269509.md) - Complete extracted-text review.
 - [Open question answering over curated and extracted knowledge bases](W2090243146.md) - Complete extracted-text review.
+- [A Twin-Candidate Model for Learning-Based Anaphora Resolution](W2094208051.md) - Complete extracted-text review.
 - [A maximum entropy approach to natural language processing](W2096175520.md) - Complete extracted-text review.
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
 - [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
@@ -100,6 +102,7 @@
 - [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](W2119144962.md) - Complete extracted-text review.
 - [Kernel-based pronoun resolution with structured syntactic knowledge](W2121028468.md) - Complete extracted-text review.
 - [TAGME: on-the-fly annotation of short text fragments (by wikipedia entities)](W2123142779.md) - Complete extracted-text review.
+- [The Stanford CoreNLP Natural Language Processing Toolkit](W2123442489.md) - Complete extracted-text review.
 - [CueFlik: interactive concept learning in image search](W2124332348.md) - Complete extracted-text review.
 - [Unsupervised models for coreference resolution](W2124700572.md) - Complete extracted-text review.
 - [Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks](W2126004407.md) - Complete extracted-text review.
@@ -261,6 +264,7 @@
 - [Crowdsourcing Multiple Choice Science Questions](W2738674657.md) - Complete extracted-text review.
 - [MEMEN: Multi-layer Embedding with Memory Networks for Machine Comprehension](W2739749670.md) - Complete extracted-text review.
 - [Learned in Translation: Contextualized Word Vectors](W2740711318.md) - Complete extracted-text review.
+- [Coarse-to-Fine Question Answering for Long Documents](W2741263286.md) - Complete extracted-text review.
 - [A Downsampled Variant of ImageNet as an Alternative to the CIFAR datasets](W2741430497.md) - Complete extracted-text review.
 - [Best-Worst Scaling More Reliable than Rating Scales: A Case Study on Sentiment Intensity Annotation](W2741691725.md) - Complete extracted-text review.
 - [Android Apps and User Feedback: A Dataset for Software Evolution and Quality Improvement](W2741764761.md) - Selected source passages.
@@ -356,6 +360,7 @@
 - [APPROXIMATE NEAREST NEIGHBOR SEARCH IN HIGH DIMENSIONS](W2811318564.md) - Complete extracted-text review.
 - [Contextual String Embeddings for Sequence Labeling](W2880875857.md) - Complete extracted-text review.
 - [SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing](W2885185669.md) - Complete extracted-text review.
+- [Retrieve and Refine: Improved Sequence Generation Models For Dialogue](W2885421725.md) - Complete extracted-text review.
 - [Character-Level Language Modeling with Deeper Self-Attention](W2886490473.md) - Complete extracted-text review.
 - [code2seq: Generating Sequences from Structured Representations of Code](W2887364112.md) - Complete extracted-text review.
 - [QuAC: Question Answering in Context](W2888302696.md) - Complete extracted-text review.
@@ -562,6 +567,7 @@
 - [Cross-lingual Language Model Pretraining](W2970049541.md) - Complete extracted-text review.
 - [Transformer Dissection: An Unified Understanding for Transformer’s Attention via the Lens of Kernel](W2970100546.md) - Complete extracted-text review.
 - [Large Memory Layers with Product Keys](W2970401203.md) - Complete extracted-text review.
+- [Language Models as Knowledge Bases?](W2970476646.md) - Complete extracted-text review.
 - [ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks](W2970608575.md) - Complete extracted-text review.
 - [Finding Generalizable Evidence by Learning to Convince Q&A Models](W2970630590.md) - Complete extracted-text review.
 - [FinBERT: Financial Sentiment Analysis with Pre-trained Language Models](W2970636124.md) - Complete extracted-text review.
@@ -691,6 +697,7 @@
 - [Resurrecting Submodularity for Neural Text Generation](W3034825540.md) - Complete extracted-text review.
 - [Adversarial NLI: A New Benchmark for Natural Language Understanding](W3034850762.md) - Complete extracted-text review.
 - [Leveraging Monolingual Data with Self-Supervision for Multilingual Neural Machine Translation](W3035144493.md) - Complete extracted-text review.
+- [R4C: A Benchmark for Evaluating RC Systems to Get the Right Answer for the Right Reason](W3035164567.md) - Complete extracted-text review.
 - [Few-Shot Generative Conversational Query Rewriting](W3035169992.md) - Complete extracted-text review.
 - [HAT: Hardware-Aware Transformers for Efficient Natural Language Processing](W3035251378.md) - Complete extracted-text review.
 - [Implicit Neural Representations with Periodic Activation Functions](W3036234074.md) - Complete extracted-text review.
