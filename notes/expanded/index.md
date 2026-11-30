@@ -24,6 +24,7 @@
 - [Learning both Weights and Connections for Efficient Neural Networks](W1845051632.md) - Complete extracted-text review.
 - [Qualitatively characterizing neural network optimization problems](W1850240193.md) - Complete extracted-text review.
 - [Listen, Attend and Spell](W1855892484.md) - Complete extracted-text review.
+- [Latent dirichlet allocation](W1880262756.md) - Complete extracted-text review.
 - [Microsoft COCO Captions: Data Collection and Evaluation Server](W1889081078.md) - Complete extracted-text review.
 - [Effective Approaches to Attention-based Neural Machine Translation](W1902237438.md) - Complete extracted-text review.
 - [An Introduction to Multi-Agent Systems](W1903683453.md) - Complete extracted-text review.
@@ -3257,6 +3258,7 @@
 - [Towards Sustainable Web Agents: A Plea for Transparency and Dedicated Metrics for Energy Consumption](source-4a1552d01aaa600857fa51aac4632e09393b9fc06d1a704cf946d3cb537be58c.md) - Complete extracted-text review.
 - [Squat: Quant Small Language Models on the Edge](source-4a586123163d3dabd376dcc05ab5768a95c7770dae82f9f221b75ba5281f584e.md) - Complete extracted-text review.
 - [Sampling Methods for Inner Product Sketching](source-4a99821056875fb711c877e85c4a87871f35372e01e3fff41329d86cb669791a.md) - Complete extracted-text review.
+- [Dream to Control: Learning Behaviors by Latent Imagination](source-4aaa5b1513f1a6636fa42e1046a8c4be919dfd6784fea7b837ed15259bc05271.md) - Complete extracted-text review.
 - [WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents](source-4ab3970470e40206bb9e5b2443da6ff7cbf321b0ec17aaf6f04b8d7334107519.md) - Complete extracted-text review.
 - [Grounding Open-Domain Instructions to Automate Web Support Tasks](source-4accf2b263e34211ee44a74c65518ae1d080ff707e8c3f83e84b2e7028b4f214.md) - Complete extracted-text review.
 - [The Evidence Framework Applied to Classification Networks](source-4ae6cbdd2d1fc4a0ec47fd7fa7d4954936c5b812d5250f4ec8dfc5263337744b.md) - Complete extracted-text review.
@@ -3934,6 +3936,7 @@
 - [FPTQ: Fine-grained Post-Training Quantization for Large Language Models](source-c3a4127e99570dbda936d0b6554784844fef87691aec415160810f122a636bcd.md) - Complete extracted-text review.
 - [On-Device Language Models: A Comprehensive Review](source-c3bb1f14a84c9a477ec776e623b98b9ca72ddbf7082c456d38b1372ad4002565.md) - Complete extracted-text review.
 - [A Survey on Evaluation of Multimodal Large Language Models](source-c3c306213e5a84e1244f6b9ee1e1e8677c970d4f8b9851465a371af676f56102.md) - Complete extracted-text review.
+- [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](source-c4062cb72922890b423a913ea6385454deb2af2f6b20f316dcefcfc17ab9c69d.md) - Complete extracted-text review.
 - [Multimodal datasets: misogyny, pornography, and malignant stereotypes](source-c40bf2912c0c6e8ca3f0ec18f96149aaad89eb02455e6d0e865ec103c48abf96.md) - Complete extracted-text review.
 - [EvoMoE: An Evolutional Mixture-of-Experts Training Framework via Dense-To-Sparse Gate](source-c4151d2e1aae714811bebcd958cbb5ded2e8b3306a7b45665569e4d73c0ac640.md) - Complete extracted-text review.
 - [A Report on the 2020 Sarcasm Detection Shared Task](source-c4457d5d32bb825ca43b4fb181c87701c423ce57f7a9b25c71b1378d98d3aa6d.md) - Complete extracted-text review.
@@ -4227,6 +4230,7 @@
 - [Universal Neural Machine Translation for Extremely Low Resource Languages](source-f95625d585c6665bec4fbbaa995c2f88e57fd2f230aadb126a8253dc029cf71a.md) - Complete extracted-text review.
 - [Learning Continuous Semantic Representations of Symbolic Expressions](source-f96afeab3e2f2274502ea1ac71a588a33805de3ad403cd2f44dcdbf66ae68ae9.md) - Complete extracted-text review.
 - [Towards Trustworthy GUI Agents: A Survey](source-f9866c2dda9c65b5924a334058b5d4db6f54c188b09c421001df2c1cd932af04.md) - Complete extracted-text review.
+- [Deep Unsupervised Learning using Nonequilibrium Thermodynamics](source-fa374ba02aa383a3c0f1233be672b2bd244dea5e4e33b39b08f579f652f98c5f.md) - Complete extracted-text review.
 - [What matters when building vision-language models?](source-fa5f25bfca9fadfa409e39cb4b92364efdc8fdb4d5685aef276e02b3aaea1ba3.md) - Complete extracted-text review.
 - [DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning](source-fab868ba8788306f09fc04b7ff0403d1d3293961120b9d2e3863eac0cfecdfd5.md) - Complete extracted-text review.
 - [RAR: Retrieving And Ranking Augmented MLLMs for Visual Recognition](source-fad62e519e289b43c32b043ccdf3f1e8e1a27e6ffc64cc3ea44fbcbfabd013a5.md) - Complete extracted-text review.
