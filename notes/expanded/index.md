@@ -1,5 +1,6 @@
 # Expanded academic notes
 
+- [SVMTorch: Support Vector Machines for Large-Scale Regression Problems](W1486089539.md) - Complete extracted-text review.
 - [A design-centred framework for social human-robot interaction](W1487719657.md) - Complete extracted-text review.
 - [Fight, Flight, or Negotiate: Believable Strategies for Conversing Under Crisis](W1497503445.md) - Selected abstract passages.
 - [VAX-11/780: A Virtual Address Extension to the DEC PDP-11 Family](W1501021587.md) - Complete extracted-text review.
@@ -3102,6 +3103,7 @@
 - [Well-Read Students Learn Better: On the Importance of Pre-training Compact Models](source-2feb78200039e159fb378efb623971cda72529bae15c5e601c97849c4ffd8563.md) - Complete extracted-text review.
 - [Sparse Networks from Scratch: Faster Training without Losing Performance](source-3007d6914430460cb1e050164655c74e15740c5150b61a03630f2ed8ffe5ba79.md) - Complete extracted-text review.
 - [ePiC: Employing Proverbs in Context as a Benchmark for Abstract Language Understanding](source-3021d152f187b920a4853abb73a483f54e89db537996ca1c27b9a8cca385cc00.md) - Complete extracted-text review.
+- [Evaluation of Gaussian Processes and Other Methods for Non-Linear Regression](source-30234c305601f9e9f5ceb8b4bb1d8a6fcbe295a82932f62ad433fba94fd15056.md) - Complete extracted-text review.
 - [Deep Compositional Question Answering with Neural Module Networks](source-30250cee781c3936d289f15bd597ae4f0a0ae545a52d78fa130044687571959d.md) - Complete extracted-text review.
 - [Length Extrapolation of Transformers: A Survey from the Perspective of Position Encoding](source-3029c06bc4684e0b4f92fbed207bdc58966ec548a9e52cc43e520df11b2727d2.md) - Complete extracted-text review.
 - [Recurrent Highway Networks](source-304fdf2b0586d0acabd1883bcebb54949cb5f1f8caed5f1015afb41eb022dd32.md) - Complete extracted-text review.
