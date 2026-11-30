@@ -1,0 +1,3 @@
+citing_work	source_locator	citing_sha256	target	work_id	publisher
+W4399115375	https://arxiv.org/pdf/2405.16178v1#page=12	5386df6c6f735837a58b6c40accb4a6c00787fa1dbe86f581740cfd79d7b4d1e	https://doi.org/10.18653/v1/2023.emnlp-main.741	W4389519598	https://aclanthology.org/2023.emnlp-main.741/
+W4404783080	https://aclanthology.org/2024.emnlp-main.948.pdf#page=12	b55057d431da8fb0b7ab470dfabd3441bfa251b9b0dce8c4a637c104a9bee88b	https://doi.org/10.18653/v1/2023.emnlp-main.741	W4389519598	https://aclanthology.org/2023.emnlp-main.741/
