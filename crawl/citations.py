@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 API = "https://api.openalex.org/works/"
 WORK = re.compile(r"W[0-9]+")
 ARXIV = re.compile(r"\d{4}\.\d{4,5}(?:v\d+)?")
+ARXIV_DOI_PREFIX = "doi:10.48550/arXiv."
 DOI = re.compile(r"10\.\d{4,9}/\S+", re.IGNORECASE)
 INLINE_ARXIV = re.compile(r"\barxiv:\s*(\d{4}\.\d{4,5}(?:v\d+)?)\b", re.IGNORECASE)
 MIN_FREE = 512 * 1024 * 1024
@@ -45,7 +46,7 @@ def lookup(value):
             value = re.sub(r"^/doi/(?:abs/|pdf/|full/)?", "", unquote(locator.path))
     value = value.removeprefix("doi:")
     if ARXIV.fullmatch(value):
-        return "doi:10.48550/arXiv." + value.split("v")[0]
+        return ARXIV_DOI_PREFIX + value.split("v")[0]
     if value.lower().startswith("10.48550/arxiv."):
         arxiv = value[len("10.48550/arxiv."):]
         if ARXIV.fullmatch(arxiv):
@@ -391,6 +392,9 @@ def project_metadata(data):
 
 def ingest(db, row, data, evidence=None, *, defer_depths=False):
     key = work_id(data["id"])
+    alias = academic_id(data.get("doi") or "")
+    if row["id"].startswith(ARXIV_DOI_PREFIX) and alias != row["id"]:
+        raise ValueError("OpenAlex returned a different canonical DOI for the arXiv work.")
     references = {work_id(url) for url in data["referenced_works"]}
     metadata = project_metadata(data)
     if WORK.fullmatch(row["id"]) and row["id"] != key:
@@ -410,7 +414,6 @@ def ingest(db, row, data, evidence=None, *, defer_depths=False):
     db.execute("INSERT OR IGNORE INTO sources (url) VALUES (?)", (evidence,))
     source_id = db.execute("SELECT id FROM sources WHERE url = ?", (evidence,)).fetchone()[0]
     db.execute("INSERT OR IGNORE INTO work_evidence VALUES (?, ?)", (key, source_id))
-    alias = academic_id(data.get("doi") or "")
     if alias and alias != row["id"]:
         matching = db.execute("""
             SELECT * FROM works WHERE id = ? AND state IN ('queued', 'retry', 'unavailable')
@@ -506,12 +509,15 @@ def import_batch(db, records, evidence):
                 raise ValueError("Batch response includes works outside the URL filter.")
             matches[key].append(record)
         else:
+            canonical_doi = academic_id(record.get("doi") or "")
             locators = [record.get("doi")]
             for location in record.get("locations") or []:
                 if location:
                     locators.extend(location.get(field) for field in ("doi", "landing_page_url"))
             identifiers = {academic_id(locator) for locator in locators if locator}
             for key in requested & identifiers:
+                if key.startswith(ARXIV_DOI_PREFIX) and key != canonical_doi:
+                    continue
                 matches[key].append(record)
 
     received = set()

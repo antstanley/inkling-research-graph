@@ -1,0 +1,95 @@
+{
+  "access_attempts": [
+    {
+      "headers_sha256": "a4d9a89e58211e38195fd37cc7843b096ed5353707a5b6c3980ced07d8620e63",
+      "http_status": 403,
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3704262"
+    },
+    {
+      "headers_sha256": "cde032d063df7baae7daad3770d470e06528ca9eff1d3003aa83faa5a071bccb",
+      "http_status": 403,
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3746027.3754844"
+    },
+    {
+      "headers_sha256": "9846493a4a556cb79edad051dcfe4648e18fdaa75bc685df8bac8b4b3a3e704c",
+      "http_status": 418,
+      "url": "https://ieeexplore.ieee.org/ielam/7384/10876813/10876858-aam.pdf"
+    },
+    {
+      "headers_sha256": "e652ee06e549d25a570fd5f2b50da6ddd1a526104ec14e8f39fca715faebcac3",
+      "http_status": 418,
+      "url": "https://xplorestaging.ieee.org/ielx8/7384/10876813/10876858.pdf?arnumber=10876858"
+    },
+    {
+      "headers_sha256": "b60feacd43aed26604cfa37eeb1a3e611549a16cd10b397fa1b26677c0251096",
+      "http_status": 418,
+      "url": "https://xplorestaging.ieee.org/ielx8/10946287/10946288/10946713.pdf?arnumber=10946713"
+    },
+    {
+      "headers_sha256": "9e335b2b671ce8ff648fb8512eed16658e2ca0aa18d6688d7aa8e060461dbfca",
+      "http_status": 418,
+      "url": "https://xplorestaging.ieee.org/ielx8/11160703/11160705/11161569.pdf?arnumber=11161569"
+    },
+    {
+      "headers_sha256": "47f32a7004224e16a23b34c7c4b4957e20bd57434859f8040a587d65d685c5c1",
+      "http_status": 418,
+      "url": "https://xplorestaging.ieee.org/ielx8/10887540/10887541/10890532.pdf?arnumber=10890532"
+    },
+    {
+      "headers_sha256": "42f4af7428c7b85ba7cdb15462b33eab48dc6d7df09cd8c8c1ed3bf81f1312b2",
+      "http_status": 418,
+      "url": "https://xplorestaging.ieee.org/ielx8/11240608/11240621/11240685.pdf?arnumber=11240685"
+    },
+    {
+      "headers_sha256": "45637803aebe9446af379a80e8b14d159832aeb48102c3e1fa305dba9d6c2bce",
+      "http_status": 429,
+      "url": "https://api.crossref.org/works/10.52202/079017-2940"
+    }
+  ],
+  "canonical_matches_imported": {
+    "10.48550/arxiv.2310.11453": "W4387797345"
+  },
+  "http_status": 200,
+  "prepared_sources": [
+    {
+      "depth": 3,
+      "pages": 8,
+      "resource": "https://ojs.aaai.org/index.php/AAAI/article/download/32007/34162",
+      "source_sha256": "2747fa4be34e287494ffe401a9e44ac8a9aa2058e436d83765e450d27690053a",
+      "total_chunks": 5,
+      "work_id": "W4409369309"
+    },
+    {
+      "depth": 3,
+      "pages": 24,
+      "resource": "https://www.proceedings.com/content/079/079017-2940open.pdf",
+      "source_sha256": "f3288cb3a737773f4ca46de67a88c4607072093a86da1edb63e104d012ff5e72",
+      "total_chunks": 9,
+      "work_id": "W4415796383"
+    },
+    {
+      "depth": 3,
+      "pages": 10,
+      "resource": "https://arxiv.org/pdf/2402.10787v2",
+      "source_sha256": "c27ac84b77815953d9ae9be6e9b714316cef5301012056ddac59ba5b4cef703f",
+      "total_chunks": 5,
+      "work_id": "source-4a586123163d3dabd376dcc05ab5768a95c7770dae82f9f221b75ba5281f584e"
+    }
+  ],
+  "remaining_daily_credits": 971,
+  "request": "https://api.openalex.org/works?per_page=10&filter=doi%3A10.48550%2FarXiv.2501.09464%7C10.48550%2FarXiv.2310.11453%7C10.48550%2FarXiv.2303.04226%7C10.48550%2FarXiv.2402.10787%7C10.48550%2FarXiv.2404.10838%7C10.48550%2FarXiv.2408.08927%7C10.48550%2FarXiv.2410.07265%7C10.48550%2FarXiv.2410.16942%7C10.48550%2FarXiv.2411.17712%7C10.48550%2FarXiv.2501.05680&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Creferenced_works_count%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Creferenced_works%2Clocations",
+  "requested_dois_retained_pending": [
+    "10.48550/arXiv.2303.04226",
+    "10.48550/arXiv.2402.10787",
+    "10.48550/arXiv.2404.10838",
+    "10.48550/arXiv.2408.08927",
+    "10.48550/arXiv.2410.07265",
+    "10.48550/arXiv.2410.16942",
+    "10.48550/arXiv.2411.17712",
+    "10.48550/arXiv.2501.05680",
+    "10.48550/arXiv.2501.09464"
+  ],
+  "response_date": "Mon, 30 Nov 2026 08:04:16 GMT",
+  "response_sha256": "343fe98c5fb627fa3cef3deda2660fc1d4bede0cdb890e2f39231e9922791194",
+  "returned_records": 10
+}
