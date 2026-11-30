@@ -2943,6 +2943,7 @@
 - [Stacked What-Where Auto-encoders](source-00e2c3bdd629fdf676a0b6cd142b2dd9246e85d6b3113d1656f3775e889d7c36.md) - Complete extracted-text review.
 - [Maximum Likelihood from Incomplete Data via the EM Algorithm](source-0126780caeed83398256350bf243866713a63863db2117007a77a514a55b5048.md) - Complete extracted-text review.
 - [CRAB: Cross-environment Agent Benchmark for Multimodal Language Model Agents](source-0157b0ff958f1a7f57c6424053bc18e2a723a1002556572ff2eef41cf34b7b01.md) - Complete extracted-text review.
+- [Analyzing Individual Neurons in Pre-trained Language Models](source-0168e3fccff6a0c70a81b6d2fde7dc8d65075f761cb68ebbcc7ce761d01d511f.md) - Complete extracted-text review.
 - [Feedback Effects in Repeat-Use Criminal Risk Assessments](source-017e4f41c15c46ffe53486ad482b435cc0538876b8567b480ef5eff565c6fbd8.md) - Complete extracted-text review.
 - [A3: Android Agent Arena for Mobile GUI Agents](source-01878f528fe617040a530a7b646d6b9debf580ad407b758c61bbd4f52da893b1.md) - Complete extracted-text review.
 - [InvestLM: A Large Language Model for Investment using Financial Domain Instruction Tuning](source-01ad2d89be358194376fdb5f223f61c89ad20d97d87fcd80b3ce4011eb80fdbe.md) - Complete extracted-text review.
@@ -2976,6 +2977,7 @@
 - [Attacking Vision-Language Computer Agents via Pop-ups](source-06d50c918a025688fd28eabcae33fc8f61c53877e48ad9c047f23676a4c1f0e9.md) - Selected abstract passages.
 - [QAConv: Question Answering on Informative Conversations](source-0711ef062f85b200997df74acdec70513d01c3088ed15db20eb07a181e60c529.md) - Complete extracted-text review.
 - [RecMind: Large Language Model Powered Agent For Recommendation](source-071f5ebd910c3402673b7638d6b369ef75a024f235237804959e66de9f4a1f8e.md) - Complete extracted-text review.
+- [A Survey of the State of Explainable AI for Natural Language Processing](source-072fc972bfc4c9b1cc83fd8c5c6efb98e84b9691cfc08f22d97b069e37a33b2c.md) - Complete extracted-text review.
 - [Deep Double Descent: Where Bigger Models and More Data Hurt](source-079419941d68b1d7ae71438375774bb01a1e44072b0efef5fe626d5688621150.md) - Complete extracted-text review.
 - [Compositional Explanations of Neurons](source-07a4db6919c6b61adc42e2236d64a113786a3a27c8932b228583dd48c9e33a92.md) - Complete extracted-text review.
 - [Large Language Models for Software Engineering: Survey and Open Problems](source-07e0f486071f57bf5985d2fc232937bf51d8faf1026ba036315c20c43b456cd4.md) - Complete extracted-text review.
@@ -3053,6 +3055,7 @@
 - [EXION: Exploiting Inter- and Intra-Iteration Output Sparsity for Diffusion Models](source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b.md) - Complete extracted-text review.
 - [Language Conditioned Imitation Learning over Unstructured Data](source-13add76f448c36a343ce6b039d94aacf6c3f2c0505340a45c5849ab0330b761f.md) - Complete extracted-text review.
 - [Are self-explanations from Large Language Models faithful?](source-142dec103303f34b3b403b0aeeadbff4860904c0e502a4bac7b1498ba6107bb4.md) - Complete extracted-text review.
+- [Impact of News on the Commodity Market: Dataset and Results](source-144732df5d67085fc7f0910fa5699686c1096c6c2c20ee95f03ef5ff945c902f.md) - Complete extracted-text review.
 - [UFO: A UI-Focused Agent for Windows OS Interaction](source-1452ede076e392974f864528ba7dd186f2181df5b0c40197f950ddcd4c49a1b6.md) - Complete extracted-text review.
 - [Squeezed Edge YOLO: Onboard Object Detection on Edge Devices](source-145dbdbee2765d8b0b52f11d94479327704bc00c4a16fbaeb8cf322d05aff30a.md) - Complete extracted-text review.
 - [INT-FP-QSim: Mixed Precision and Formats For Large Language Models and Vision Transformers](source-1462940f1585a2fc03b43e20ce5fe43b8357d23838fce2bca2d3e9c94bcd095b.md) - Complete extracted-text review.
@@ -3692,6 +3695,7 @@
 - [Mobile-Agent-v2: Mobile Device Operation Assistant with Effective Navigation via Multi-Agent Collaboration](source-89d66c1d08f2cbfc8e26cb48f45c4c7f0a2578d3c70450d4ac82019674b34bb6.md) - Complete extracted-text review.
 - [An Introduction to MCMC for Machine Learning](source-89e400c599497dd64369c0ca1eda4a9281d0bcd9b41d45c06e7412e71810ec52.md) - Complete extracted-text review.
 - [Scalability in Perception for Autonomous Driving: Waymo Open Dataset](source-8a19d3f455adf6e93595eaf56bdaf98acf6cc5cc5cb2223bb5d36c9f9643efe2.md) - Complete extracted-text review.
+- [Probing Neural Dialog Models for Conversational Understanding](source-8a287a0a4b1a292a88a669e144db60b7da3ecc436217b0a9144b0eeae6fbb657.md) - Complete extracted-text review.
 - [Neural Network Compression Via Sparse Optimization](source-8a34838d240cee90a77ae96c20e0f3e9197e788beff835023a32d77df847cc0f.md) - Complete extracted-text review.
 - [AutoEval: A Practical Framework for Autonomous Evaluation of Mobile Agents](source-8a84ad79b878e2828c685f0f46f8c73b779c919584ab13a6f91dd04b34b68546.md) - Complete extracted-text review.
 - [One-Shot Sensitivity-Aware Mixed Sparsity Pruning for Large Language Models](source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6.md) - Complete extracted-text review.
@@ -3807,6 +3811,7 @@
 - [Attention Meets Post-hoc Interpretability: A Mathematical Perspective](source-9e064706687c3fb9ac8d9ef752eb502936492b9221b794665f1d80fd1acbc366.md) - Complete extracted-text review.
 - [Revisiting Visual Grounding](source-9e1560f46044e9ab38b36a6c15f0fdb71a8ca5e268afb2c047919ebb1fa3fc24.md) - Complete extracted-text review.
 - [Sci-CoT: Leveraging Large Language Models for Enhanced Knowledge Distillation in Small Models for Scientific QA](source-9e15b8362fa42a81d04f7b44c5c1e6a1eb83b34239fcf16dbcf21530e973b5bb.md) - Complete extracted-text review.
+- [Transferred Discrepancy: Quantifying the Difference Between Representations](source-9e4037b3d72ed8ee76b6a92170e6038ca8e82dedeea611ba117baffc77497f51.md) - Complete extracted-text review.
 - [MP-GUI: Modality Perception with MLLMs for GUI Understanding](source-9e4a6e7f9b13ecdfcd27861339aad65c05e944c610252a65dcea066b6c178665.md) - Complete extracted-text review.
 - [Multimodal Few-Shot Learning with Frozen Language Models](source-9e761d23dc08fa8e856f9ae2a304fe1b367b776b180d207ad9692ff1e9aaf449.md) - Complete extracted-text review.
 - [Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale](source-9e7a3033db037ee35994785783d9685dbc115c3ca97b872ed8faa686c0119150.md) - Complete extracted-text review.
@@ -4198,6 +4203,7 @@
 - [Efficient tensor completion: Low-rank tensor train](source-dd089adf78586ff5e32287db09d9e95ecb1595b421ae553fde4cb7ce74891a36.md) - Complete extracted-text review.
 - [Training Language Models with Memory Augmentation](source-dd35d7f6418c0d912dabae407e704c6d4afebd751d31ad96ef0983e653e2b26b.md) - Complete extracted-text review.
 - [WebWalker: Benchmarking LLMs in Web Traversal](source-dd54d243c493455cf0d0881494f8e1f02ed180378698fc90ace0524730dfd789.md) - Complete extracted-text review.
+- [NILE : Natural Language Inference with Faithful Natural Language Explanations](source-dd69a8bdc98b46d586271ab618b9f6d69e74ed1e01056c1c17071be40f217888.md) - Complete extracted-text review.
 - [LlamaTouch: A Faithful and Scalable Testbed for Mobile UI Task Automation](source-dda3e870153b3b1d89adace81d37f89aa4cf05e66435cacb7b4b2e5f423c5f22.md) - Complete extracted-text review.
 - [Widget Captioning: Generating Natural Language Description for Mobile User Interface Elements](source-dde2fb3a706fe7a4b4492ad1c4f264b4fb1f63d71568259283e86e6cdb17cc2a.md) - Complete extracted-text review.
 - [Long Context vs. RAG for LLMs: An Evaluation and Revisits](source-de70fde8921847bf69012661177b9b32d293bb947f342eaead893211686110b0.md) - Complete extracted-text review.
@@ -4205,6 +4211,7 @@
 - [AI Agents for Computer Use: A Review of Instruction-based Computer Control, GUI Automation, and Operator Assistants](source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2.md) - Complete extracted-text review.
 - [Geometry and Dynamics of LayerNorm](source-def544eab3ced4e60251e585299a947e1451d1711d3cd9825f3dec1172ee37e7.md) - Complete extracted-text review.
 - [The BrowserGym Ecosystem for Web Agent Research](source-df17ac5be5e69c633a9c4a379e29353fb321b35515f6af253dcf7b9687580a80.md) - Complete extracted-text review.
+- [QED: A Framework and Dataset for Explanations in Question Answering](source-df557b9f23f3453d320f85fd258fa2b17af86714c7db2e4fc5858054427a72c1.md) - Complete extracted-text review.
 - [Entropy-SGD: Biasing Gradient Descent Into Wide Valleys](source-df5c6e8bfdc150118125019164d11c87e9ec68b2c6e5cc7e7abbcead64bf5300.md) - Complete extracted-text review.
 - [R-Judge: Benchmarking Safety Risk Awareness for LLM Agents](source-dfcfb25ce80924bc430fc8e354d7cd3e1d165999126c48d7bb7e4045d514a39d.md) - Complete extracted-text review.
 - [Invariant Risk Minimization](source-e00ac64cd421126843a1560cccde2cea9b357501eb89c9ca5f613346afeb5bf1.md) - Complete extracted-text review.
