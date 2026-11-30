@@ -58,6 +58,7 @@
 - [Roofline: An Insightful Visual Performance Model for Multicore Architectures](W2002555321.md) - Complete extracted-text review.
 - [Calculating the Singular Values and Pseudo-Inverse of a Matrix](W2005423095.md) - Complete extracted-text review.
 - [MARS: Mobile Application Relaunching Speed-Up through Flash-Aware Page Swapping](W2005697616.md) - Complete extracted-text review.
+- [Understanding natural language](W2005814556.md) - Complete extracted-text review.
 - [Reproducible Research in Computational Science](W2008985174.md) - Complete extracted-text review.
 - [Similarity estimation techniques from rounding algorithms](W2012833704.md) - Complete extracted-text review.
 - [Modeling annotated data](W2020842694.md) - Complete extracted-text review.
@@ -3242,6 +3243,7 @@
 - [Training Verifiers to Solve Math Word Problems](source-2d1526ed7779dfe063f512fa80714c4bc9f5ce173734f8dfb8187ecf3b5cbd1a.md) - Complete extracted-text review.
 - [ByT5: Towards a token-free future with pre-trained byte-to-byte models](source-2d2566104ae984139894a5be095c0114207c74639e0b59a3e5b5ae119be6c32e.md) - Complete extracted-text review.
 - [Poisoning and Backdooring Contrastive Learning](source-2d59fdc0a00353c01425c0f6ea6ed7c70a22adbc8bef5881e710d02c263d69c2.md) - Selected abstract passages.
+- [PALM: Pre-training an Autoencoding&Autoregressive Language Model for Context-conditioned Generation](source-2d73cf6699d3177ca06a5e67e643e404335af3e34c2e8335bdda58d5ca78ed5f.md) - Complete extracted-text review.
 - [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs](source-2daf0b7d863f55c0a9dd13b6886e98afa1ca04b158747d3b8b30609a43e3d062.md) - Complete extracted-text review.
 - [HomoDistil: Homotopic Task-Agnostic Distillation of Pre-trained Transformers](source-2f0db697167c1182501313f0eb5b15b1e6fc105f1a2dca6e1db34d9bd10ff71e.md) - Complete extracted-text review.
 - [Discrete Diffusion in Large Language and Multimodal Models: A Survey](source-2f36f3829053d5f35efc7e5c0980763913dd0a2e05a66899dfed1fe589c0ff7f.md) - Complete extracted-text review.
