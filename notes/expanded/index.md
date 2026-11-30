@@ -321,6 +321,7 @@
 - [Analysing Mathematical Reasoning Abilities of Neural Models](W2912007050.md) - Complete extracted-text review.
 - [End-to-End Open-Domain Question Answering with BERTserini](W2912817604.md) - Complete extracted-text review.
 - [Natural Questions: A Benchmark for Question Answering Research](W2912924812.md) - Complete extracted-text review.
+- [Bagging Predictors](W2912934387.md) - Complete extracted-text review.
 - [Dynamic Backtracking](W2913258176.md) - Complete extracted-text review.
 - [Go-Explore: a New Approach for Hard-Exploration Problems](W2914261249.md) - Complete extracted-text review.
 - [The State of Sparsity in Deep Neural Networks](W2915589364.md) - Complete extracted-text review.
@@ -2864,6 +2865,7 @@
 - [AdaMix: Mixture-of-Adaptations for Parameter-efficient Model Tuning](source-024c121aeb2c6227a00663f294cd5d31497c9324deb08401ea30a6bd73e03b60.md) - Complete extracted-text review.
 - [CHOP: Mobile Operating Assistant with Constrained High-frequency Optimized Subtask Planning](source-025dd5b00cd81b946f3ef02fee08d5b6de3780ebcc247546f0ff97d6f9fea9a3.md) - Complete extracted-text review.
 - [Explore, Select, Derive, and Recall: Augmenting LLM with Human-like Memory for Mobile Task Automation](source-027a168ed595481cb8633919e3a94bef035034a20a7a2bb137b6d72b62f1066b.md) - Complete extracted-text review.
+- [Multivariable Functional Interpolation and Adaptive Networks](source-02ad7599b8407c45335d5af9b6795c496a79ff8d8d16d9b8a921834d8d2ff9ab.md) - Complete extracted-text review.
 - [Localizing Model Behavior with Path Patching](source-02dd05a91b6dee78d556c7819328157d8e6a3f3b0618fd1a75bbe0ed66651fe5.md) - Complete extracted-text review.
 - [Tur\[k\]ingBench: A Challenge Benchmark for Web Agents](source-02de573e5f198c63daec5b60bd0fb2a9d9926f204ac02746feaefffad2f02de2.md) - Complete extracted-text review.
 - [Persuasive Natural Language Generation -- A Literature Review](source-02f5818828de66ae7d3ef02f0bfc73d79eccda86d373d72b3d6ca15c694e7471.md) - Complete extracted-text review.
