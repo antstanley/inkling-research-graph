@@ -212,6 +212,7 @@ https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://www.jmlr.org/pa
 https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
 https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
+https://files.library.northwestern.edu/public/Files/Baum.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://gaussianprocess.org/gpml/chapters/RW.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://gaussianprocess.org/gpml/chapters/RW.pdf#page=241	https://nr.no/en/publication/955970	Norwegian Computing Center 1997 report 917 catalogue, confirmed second edition, no full text credit.
 https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
@@ -316,6 +317,7 @@ https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
 https://research.nvidia.com/publication/2023-09_verilogeval-evaluating-large-language-models-verilog-code-generation	https://github.com/NVlabs/verilog-eval	NVIDIA publication metadata directly links the public VerilogEval repository
 https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://stat.cmu.edu/~kass/papers/approxBayesian.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
 https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
