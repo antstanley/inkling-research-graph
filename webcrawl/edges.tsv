@@ -5,6 +5,8 @@ https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinla
 https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
 https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
 https://api.crossref.org/works/10.1145/321075.321086	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	publisher-deposited reference resolved to the 1958 Dunod edition catalogue record
+https://arxiv.org/abs/2504.15253v1	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
+https://arxiv.org/abs/2504.15253v2	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
 https://arxiv.org/html/2101.02388v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
 https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
 https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
@@ -152,6 +154,7 @@ https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-
 https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
 https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
 https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
+https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
 https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://euclidesdb.readthedocs.io/	project bibliography reference 12
@@ -225,6 +228,7 @@ https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
 https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest	source link
 https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
 https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
 https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
@@ -309,7 +313,9 @@ https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https:
 https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.gatsby.ucl.ac.uk/publications/papers/index.html	linked from note
 https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.harpercollins.com/pages/privacy-notice-highlights	https://www.nealstephenson.com/anathem.html	linked from note
+https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf	linked from note
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://www.nature.com/articles/s41586-019-1724-z	linked from note
