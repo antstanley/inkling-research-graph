@@ -2994,6 +2994,7 @@
 - [Memory-Efficient Differentiable Transformer Architecture Search](source-177b5993ee7fc7ce514dd92fd8139d693723406d4f9b629048e487f01925e1e3.md) - Complete extracted-text review.
 - [A Survey of Large Language Models for Code: Evolution, Benchmarking, and Future Trends](source-17ef3e1430ef29839bf6ca28d0d39b3260b61bad69775b2d917e7643e5318f1a.md) - Complete extracted-text review.
 - [Sparse Fine-tuning for Inference Acceleration of Large Language Models](source-183a9ad358c856cbb96bf92719f082e6d7eed0f29a590023746109a6bca8d44c.md) - Complete extracted-text review.
+- [Tractable Inference for Complex Stochastic Processes](source-184e18216b32154d7878393dfc6de9ec15934bc76ae1a6ba67d97bd492f84b64.md) - Complete extracted-text review.
 - [LLM-Evaluation Tropes: Perspectives on the Validity of LLM-Evaluations](source-18611b8f8ca6b0dfce84e0f8d2ecd9a5f2acfcefcad49136b730667033ac7f23.md) - Complete extracted-text review.
 - [MemoChat: Tuning LLMs to Use Memos for Consistent Long-Range Open-Domain Conversation](source-188df2161d436cec3c185d9279c97b4df1dacd62ec0da7ef2140ae7d47a2b0e3.md) - Complete extracted-text review.
 - [TextWorld: A Learning Environment for Text-based Games](source-189013143ac5830e3f56bf013f20fab27855e28ab92a67b2a8c204454387185e.md) - Complete extracted-text review.
@@ -3338,6 +3339,7 @@
 - [Mapping Instructions and Visual Observations to Actions with Reinforcement Learning](source-5a409b9154dc9b136cca419d6c6cf888be4db45dd3e3d7a1ee71047dcde95d18.md) - Complete extracted-text review.
 - [Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](source-5a702836097de0474ee7376ae8dc6b1882d9d004d27dab178c15b965f10f7bae.md) - Complete extracted-text review.
 - [Fast Neural Networks with Circulant Projections](source-5adce902817f4e03934fe0f7a1afc7ca08b3394788afc8098e36f64a6b8213e6.md) - Complete extracted-text review.
+- [A Tourist Guide through Treewidth](source-5b8bb35781e50106640a2d64ded85ad8c0ca6582214488b19e53f9eb3eca73cf.md) - Complete extracted-text review.
 - [SyntaxShap: Syntax-aware Explainability Method for Text Generation](source-5b8e2a99db4ab65552f9c3f502fee910a7194eb26c34e799d284b8f1c8769a32.md) - Complete extracted-text review.
 - [Online Adaptation of Language Models with a Memory of Amortized Contexts](source-5b9571c8ebab7f964d91d516b1c13de6418bb891d7519f0fb8e0d04525196f72.md) - Complete extracted-text review.
 - [AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials](source-5bc17cd1f18b498ad919e557e357833265f6a62a4dfa904a756b3f633a49b947.md) - Complete extracted-text review.
