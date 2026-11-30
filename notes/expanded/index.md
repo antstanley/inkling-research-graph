@@ -5,6 +5,7 @@
 - [Fight, Flight, or Negotiate: Believable Strategies for Conversing Under Crisis](W1497503445.md) - Selected abstract passages.
 - [VAX-11/780: A Virtual Address Extension to the DEC PDP-11 Family](W1501021587.md) - Complete extracted-text review.
 - [Show, Attend and Tell: Neural Image Caption Generation with Visual Attention](W1514535095.md) - Complete extracted-text review.
+- [An Introduction to Variational Methods for Graphical Models](W1516111018.md) - Complete extracted-text review.
 - [Adam: A Method for Stochastic Optimization](W1522301498.md) - Complete extracted-text review.
 - [One billion word benchmark for measuring progress in statistical language modeling](W1539309091.md) - Complete extracted-text review.
 - [An Objective Character Believability Evaluation Procedure for Multi-agent Story Generation Systems](W1561555069.md) - Complete extracted-text review.
@@ -55,6 +56,7 @@
 - [Bounds for Certain Multiprocessing Anomalies](W2089269509.md) - Complete extracted-text review.
 - [Open question answering over curated and extracted knowledge bases](W2090243146.md) - Complete extracted-text review.
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
+- [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
 - [Recognizing players' activities and hidden state](W2100404728.md) - Complete extracted-text review.
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
@@ -2896,6 +2898,7 @@
 - [Compositional Explanations of Neurons](source-07a4db6919c6b61adc42e2236d64a113786a3a27c8932b228583dd48c9e33a92.md) - Complete extracted-text review.
 - [Large Language Models for Software Engineering: Survey and Open Problems](source-07e0f486071f57bf5985d2fc232937bf51d8faf1026ba036315c20c43b456cd4.md) - Complete extracted-text review.
 - [Generalization without systematicity: On the compositional skills of sequence-to-sequence recurrent networks](source-07f03ec48152aefc19d3b5cb61956f53476a5b7f83244e48e05e408cf0b0582e.md) - Complete extracted-text review.
+- [The Perceptron: A Model for Brain Functioning. I](source-0814a3226a137b2f4ca3a54b5750a28787d8a0813fae23cd85c90a413932d633.md) - Complete extracted-text review.
 - [Understanding Self-supervised Learning with Dual Deep Networks](source-08536e5c2d56f63b91769e1b959e5617116b59470d91f32fc895134149b94af2.md) - Complete extracted-text review.
 - [Search-in-the-Chain: Towards Accurate, Credible and Traceable Large Language Models for Knowledge-intensive Tasks](source-086a6ec9f1432dbcc5fce23fe8af5396803b3dbc509ca552ba8315ce83998b5c.md) - Complete extracted-text review.
 - [Language Conditioned Imitation Learning over Unstructured Data](source-08a778ce6f37ac516880afd3e97366a5cfce597fd046c22c4e7c5afaf766c384.md) - Complete extracted-text review.
