@@ -43,6 +43,7 @@
 - [DR. Swap: energy-efficient paging for smartphones](W1964531213.md) - Complete extracted-text review.
 - [Graph-cut-based anaphoricity determination for coreference resolution](W1965206833.md) - Complete extracted-text review.
 - [Text and Knowledge Mining for Coreference Resolution](W1966216266.md) - Source-linked findings.
+- [TIPSTER Program Overview](W1972780171.md) - Complete extracted-text review.
 - [Investigating the relationship between language model perplexity and IR precision-recall measures](W1975570633.md) - Complete extracted-text review.
 - [Exploring content models for multi-document summarization](W1975579663.md) - Complete extracted-text review.
 - [Experiments with a Heuristic Compiler](W1977384182.md) - Complete extracted-text review.
@@ -3315,6 +3316,7 @@
 - [Rethinking Explainability as a Dialogue: A Practitioner's Perspective](source-3afe00930529f68511e7f81f56c9eec8c6a33c59c368c50f2d141f488d27f2d7.md) - Complete extracted-text review.
 - [Negated and Misprimed Probes for Pretrained Language Models: Birds Can Talk, But Cannot Fly](source-3b6264d93b598a9b823c4be5053f7b32e84ae8ad4acf0e03ec255fcdf83a118f.md) - Complete extracted-text review.
 - [Dynamic Planning for LLM-based Graphical User Interface Automation](source-3be63995909fbb0f18965d4271f2996f3b379b44ea9a828a4193a39ac12db3b8.md) - Complete extracted-text review.
+- [USC: MUC-4 Test Results and Analysis](source-3bfe9ec58cc2456b6a2211c5b87c7a9ab6d6d56c1cb6cee3ec0baaebda9b1039.md) - Complete extracted-text review.
 - [Agent-OM: Leveraging Large Language Models for Ontology Matching](source-3c2a44c378ca08a1bc33bf91a9f304a4230f445c6417390ef8c054bdb0d0ab5b.md) - Complete extracted-text review.
 - [Interpreting Neural Networks through the Polytope Lens](source-3c2bb1394de4b46fdde004db74b3d772132d51b7c3f1f8261c6c5514ec815ca3.md) - Complete extracted-text review.
 - [Dynamic Sparse No Training: Training-Free Fine-tuning for Sparse LLMs](source-3c2e47e5d9f92400fadca1191c1ba6c6db7e178c71fa163d34a47d9aec36be0f.md) - Complete extracted-text review.
@@ -3372,6 +3374,7 @@
 - [Repository-Level Prompt Generation for Large Language Models of Code](source-44f4900f8b244913cf266004df74ce9392fa5fa2a388b9d8461b917c13c95fe3.md) - Complete extracted-text review.
 - [Discriminative Active Learning](source-44f8a1bac8ac350ee1a4c520dfdae4d160606a78345369c12b3543cffb587c8a.md) - Complete extracted-text review.
 - [Serving Models, Fast and Slow: Optimizing Heterogeneous LLM Inferencing Workloads at Scale](source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224.md) - Complete extracted-text review.
+- [Preference Semantics](source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf.md) - Source-linked findings.
 - [QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question Answering](source-45d06102f43701416e9279d92da50910a1078bfcc05783ff146a00cfd2693f2a.md) - Complete extracted-text review.
 - [StableToolBench: Towards Stable Large-Scale Benchmarking on Tool Learning of Large Language Models](source-45f4ec5b58caa0653cbad1b88514f2dd18624bba85c477c94b0e2c355d1489be.md) - Complete extracted-text review.
 - [On The Landscape of Spoken Language Models: A Comprehensive Survey](source-4635c3f7cd60962044b5578023a5efa581315e355e70a38dd3db2496470895ef.md) - Complete extracted-text review.
@@ -3530,6 +3533,7 @@
 - [End-to-end Spoken Conversational Question Answering: Task, Dataset and Model](source-6196b71726f7c9c0fcbd889649de12b7749c626e22b56055a07406d6ab713588.md) - Complete extracted-text review.
 - [Diverse mini-batch Active Learning](source-620bb821e0cd72b638582324c8f5f1f16682ca1888ca96c4e7acd678a723438f.md) - Complete extracted-text review.
 - [To See is to Believe: Prompting GPT-4V for Better Visual Instruction Tuning](source-6259e8afe31fdda1ecd20f36640164c622fe2d16c9f4727e350f5e1a70c6ea24.md) - Complete extracted-text review.
+- [Using Decision Trees for Coreference Resolution](source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c.md) - Complete extracted-text review.
 - [Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation](source-62c04582ae6e8e32e54133a68a9723dc06a0ffeba2aedd9ced72d93ed50cb98c.md) - Complete extracted-text review.
 - [LIREx: Augmenting Language Inference with Relevant Explanation](source-62c1af70fdaf6768facaf88468cee8c02a1f0c33f8c724c2e9534fd8d2716d74.md) - Complete extracted-text review.
 - [Δ-DiT: A Training-Free Acceleration Method Tailored for Diffusion Transformers](source-63045a6fd1d3af094ab49f320a9087e640b3bbe655f2f895e5967a295fdb74a6.md) - Complete extracted-text review.
@@ -3664,6 +3668,7 @@
 - [VEM: Environment-Free Exploration for Training GUI Agent with Value Environment Model](source-7a9c57b28b9ab616b9551774c77e5714489b3a8de71f9da8b1e0677d9577a274.md) - Complete extracted-text review.
 - [Synchronous Faithfulness Monitoring for Trustworthy Retrieval-Augmented Generation](source-7aaca156ed30633277e6f01468c0b9911714c02a3aaae52359a088ec5f20075b.md) - Complete extracted-text review.
 - [Evaluating Judges as Evaluators: The JETTS Benchmark of LLM-as-Judges as Test-Time Scaling Evaluators](source-7ac3615812d463bf37beb60c1d3e67c1c20a9bb15818e78da6f67583bccd0581.md) - Complete extracted-text review.
+- [Using Decision Trees for Coreference Resolution](source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d.md) - Complete extracted-text review.
 - [PALM: Pre-training an Autoencoding&Autoregressive Language Model for Context-conditioned Generation](source-7ae54bff19febe5b383e05405a3ed4fb9bb5b52235cc4632958f770da90d56fa.md) - Complete extracted-text review.
 - [Data and its (dis)contents: A survey of dataset development and use in machine learning research](source-7b0122cd52d0f5335366564cfa42a7a0bea92a0abb416e471ba0dcd61893a0be.md) - Complete extracted-text review.
 - [MobileVLM: A Vision-Language Model for Better Intra- and Inter-UI Understanding](source-7b2ae08e4b0b0e035a1a44d8ffb3e30255edaf56f384e5abeb75869dfbcf64ca.md) - Complete extracted-text review.
