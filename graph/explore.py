@@ -95,7 +95,7 @@ unresolved_editions = {
     row['target'].lower().rstrip('/') for row in citation_rows(verified)
     if row['target'].startswith('https://arxiv.org/abs/')
     and (row['relation'].endswith('revision unresolved')
-         or row['relation'].casefold().startswith('arxiv family verified')
+         or row['relation'].casefold().startswith(('arxiv family verified', 'unpinned arxiv family.'))
          or row['relation'] == 'family verified; citation does not specify a revision')
 } if verified.is_file() else set()
 index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
@@ -114,7 +114,11 @@ if doi_fragments.is_file():
         row['corrected_target'] for row in citation_rows(doi_fragments)
         if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', row['corrected_target'])
     )
-scholarly = {}
+scholarly = {
+    DOI_PROXY + '10.48550/arxiv.' + family.rsplit('/', 1)[1]: family
+    for family in unresolved_editions
+    if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', family)
+}
 for alias, key in db.execute('''SELECT w.id,w.canonical_id FROM works w
         WHERE w.id LIKE 'doi:%' AND w.canonical_id IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM work_flags WHERE work_id=w.canonical_id)
