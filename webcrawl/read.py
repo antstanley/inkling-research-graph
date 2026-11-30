@@ -14,7 +14,7 @@ import time
 from urllib.parse import urlsplit
 
 from docx_text import DOCX_MIME, docx_content
-from extract import BodyParser, READABLE_MIMES, html_content_regions, open_database, scan_sources
+from extract import BodyParser, READABLE_MIMES, decode_publisher_text, html_content_regions, open_database, scan_sources
 from pdf_text import pdf_pages
 from public_fetch import referral_restriction, validate_url
 from update import QUEUE, canonical_url
@@ -65,7 +65,7 @@ class ProseParser(BodyParser):
 
 def read_prose(path, mime, url):
     if mime == "text/html":
-        text = path.read_text(encoding="utf-8", errors="replace")
+        text = decode_publisher_text(path.read_bytes())
         host = urlsplit(url).hostname
         parser = ProseParser(html_content_regions(url))
         parser.feed(text)
@@ -84,13 +84,13 @@ def read_prose(path, mime, url):
     elif mime == DOCX_MIME:
         passages, _ = docx_content(path)
     else:
-        text = path.read_text(encoding="utf-8", errors="replace")
+        text = decode_publisher_text(path.read_bytes())
         passages = [" ".join(part.split()) for part in text.split("\n\n") if part.strip()]
     bounds = []
     for paragraph in passages:
         words = paragraph.split()
         bounds.extend(" ".join(words[start:start + 300]) for start in range(0, len(words), 300))
-    if not bounds:
+    if not any(len(paragraph.split()) >= 5 for paragraph in bounds):
         raise ValueError("Insufficient publisher prose")
     return bounds
 

@@ -91,11 +91,15 @@ unresolved_editions = {
     row['target'].lower().rstrip('/') for row in citation_rows(verified)
     if row['target'].startswith('https://arxiv.org/abs/')
     and (row['relation'].endswith('revision unresolved')
-         or row['relation'] in {
-             'family verified; citation does not specify a revision',
-             'ArXiv family verified in the cited bibliography; exact revision unspecified',
-         })
+         or row['relation'].casefold().startswith('arxiv family verified')
+         or row['relation'] == 'family verified; citation does not specify a revision')
 } if verified.is_file() else set()
+index_occurrences = ROOT/'crawl/omitted-openalex-reference-crosswalk.tsv'
+if index_occurrences.is_file():
+    unresolved_editions.update(
+        row['verified_target'] for row in citation_rows(index_occurrences)
+        if re.fullmatch(r'https://arxiv\.org/abs/\d{4}\.\d{4,5}', row['verified_target'])
+    )
 unresolved_editions.update(
     row['verified_target'] for row in source_corrections
     if row['edition_scope'] == 'arXiv family, cited revision unresolved'

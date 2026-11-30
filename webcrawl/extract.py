@@ -1,6 +1,7 @@
 """Persist retrieved documents and their body links in a resumable BFS queue."""
 
 import argparse
+from codecs import BOM_UTF16_BE, BOM_UTF16_LE, BOM_UTF32_BE, BOM_UTF32_LE
 import csv
 from collections import Counter, defaultdict, deque
 from hashlib import sha256
@@ -355,6 +356,14 @@ def record_redirects(db, url, redirects):
                    (url, redirect["source"], redirect["target"], redirect["status"]))
 
 
+def decode_publisher_text(data):
+    if data.startswith((BOM_UTF32_BE, BOM_UTF32_LE)):
+        return data.decode("utf-32", errors="replace")
+    if data.startswith((BOM_UTF16_BE, BOM_UTF16_LE)):
+        return data.decode("utf-16", errors="replace")
+    return data.decode("utf-8-sig", errors="replace")
+
+
 def unavailable_html_reason(title, text):
     title = title.casefold()
     body = text.casefold()
@@ -427,7 +436,7 @@ def ingest(db, url, body_path, metadata, *, cached=False):
         mime = "application/pdf"
     error = None
     if mime in {"text/html", "text/plain", "text/markdown"}:
-        text = data.decode("utf-8", errors="replace").replace("\x00", "")
+        text = decode_publisher_text(data).replace("\x00", "")
     if mime == "text/html":
         host = urlsplit(effective).hostname
         parser = BodyParser(html_content_regions(effective), include_printed=True)
