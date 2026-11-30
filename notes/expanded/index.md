@@ -4372,6 +4372,7 @@
 - [Diffusion Models With Learned Adaptive Noise](source-fbc5ffb910a35ca71cc8ec6a7728efeae42b62e353c6cc10c09db7e9d262b31f.md) - Complete extracted-text review.
 - [Understanding User Experience in Large Language Model Interactions](source-fc3525215e0ea1f3f066bc976e4da57f6495a2eac3a068abbc9051c9481bceb3.md) - Complete extracted-text review.
 - [How to use and interpret activation patching](source-fc7406297a043b601af418c678ec3ad3a03814411d34de445fc78afa30d3b528.md) - Complete extracted-text review.
+- [Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images](source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a.md) - Source-linked findings.
 - [AutoGUI: Scaling GUI Grounding with Automatic Functionality Annotations from LLMs](source-fc9787653c8ec5c9b08ce428f78acc84c5b82691e14c233b1322ae47ff0bc8f5.md) - Complete extracted-text review.
 - [Knowledge Editing for Large Language Models: A Survey](source-fcc2bfeee61668797d704b1dca7a56ee6b2e6bd13309c03c8fd96455dfc4b797.md) - Complete extracted-text review.
 - [LearnAct: Few-Shot Mobile GUI Agent with a Unified Demonstration Benchmark](source-fce8277a054e6c6e1a7ad58529c7e2d4275909c236cf2f0aecedac29ca03fcb3.md) - Complete extracted-text review.
