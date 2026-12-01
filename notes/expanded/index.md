@@ -93,6 +93,7 @@
 - [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
 - [The Singular Value Decomposition: Its Computation and Some Applications](W2098502158.md) - Complete extracted-text review.
 - [Bootstrapping path-based pronoun resolution](W2099115159.md) - Complete extracted-text review.
+- [Bayesian Modeling of Uncertainty in Low-Level Vision](W2099256125.md) - Complete extracted-text review.
 - [Recognizing players' activities and hidden state](W2100404728.md) - Complete extracted-text review.
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
@@ -147,6 +148,7 @@
 - [Runtime compilation techniques for data partitioning and communication schedule reuse](W2155266510.md) - Complete extracted-text review.
 - [Orthogonal Least Squares Learning Algorithm for Radial Basis Function Networks](W2155399784.md) - Source-linked findings.
 - [A taxonomy of web search](W2156037541.md) - Complete extracted-text review.
+- [Optimal Perceptual Inference](W2157629899.md) - Complete extracted-text review.
 - [Domain adaptation with structural correspondence learning](W2158108973.md) - Complete extracted-text review.
 - [Word Representations: A Simple and General Method for Semi-Supervised Learning](W2158139315.md) - Complete extracted-text review.
 - [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
@@ -412,6 +414,7 @@
 - [Adapting Neural Single-Document Summarization Model for Abstractive Multi-Document Summarization: A Pilot Study](W2902706465.md) - Complete extracted-text review.
 - [A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play](W2902907165.md) - Complete extracted-text review.
 - [An Empirical Model of Large-Batch Training](W2903697572.md) - Complete extracted-text review.
+- [Nearest-Neighbour Systems and the Auto-Logistic Model for Binary Data](W2905074708.md) - Complete extracted-text review.
 - [Pay Less Attention with Lightweight and Dynamic Convolutions](W2908336025.md) - Complete extracted-text review.
 - [Paired Open-Ended Trailblazer (POET): Endlessly Generating Increasingly Complex and Diverse Learning Environments and Their Solutions](W2908460759.md) - Complete extracted-text review.
 - [Decoupled Weight Decay Regularization](W2908510526.md) - Complete extracted-text review.
@@ -1780,6 +1783,7 @@
 - [Inverse Scaling Can Become U-Shaped](W4389519396.md) - Complete extracted-text review.
 - [Humanoid Agents: Platform for Simulating Human-like Generative Agents](W4389519442.md) - Complete extracted-text review.
 - [The CoT Collection: Improving Zero-shot and Few-shot Learning of Language Models via Chain-of-Thought Fine-Tuning](W4389519446.md) - Complete extracted-text review.
+- [Unlearn What You Want to Forget: Efficient Unlearning for LLMs](W4389519496.md) - Complete extracted-text review.
 - [LLM-FP4: 4-Bit Floating-Point Quantized Transformers](W4389519530.md) - Complete extracted-text review.
 - [SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization](W4389519535.md) - Complete extracted-text review.
 - [FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](W4389519598.md) - Complete extracted-text review.
