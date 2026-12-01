@@ -12,6 +12,7 @@
 - [One billion word benchmark for measuring progress in statistical language modeling](W1539309091.md) - Complete extracted-text review.
 - [Learning First-Order Horn Clauses from Web Text](W1543747524.md) - Complete extracted-text review.
 - [First-Order Probabilistic Models for Coreference Resolution](W1547546052.md) - Complete extracted-text review.
+- [A Theory of Networks for Approximation and Learning](W1548502347.md) - Complete extracted-text review.
 - [An Objective Character Believability Evaluation Procedure for Multi-agent Story Generation Systems](W1561555069.md) - Complete extracted-text review.
 - [Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books](W1566289585.md) - Complete extracted-text review.
 - [Learning to Execute](W1581407678.md) - Complete extracted-text review.
@@ -44,9 +45,11 @@
 - [Graph-cut-based anaphoricity determination for coreference resolution](W1965206833.md) - Complete extracted-text review.
 - [Text and Knowledge Mining for Coreference Resolution](W1966216266.md) - Source-linked findings.
 - [TIPSTER Program Overview](W1972780171.md) - Complete extracted-text review.
+- [A generalized inverse for matrices](W1974511160.md) - Complete extracted-text review.
 - [Investigating the relationship between language model perplexity and IR precision-recall measures](W1975570633.md) - Complete extracted-text review.
 - [Exploring content models for multi-document summarization](W1975579663.md) - Complete extracted-text review.
 - [Experiments with a Heuristic Compiler](W1977384182.md) - Complete extracted-text review.
+- [Scene Labeling by Relaxation Operations](W1979622972.md) - Complete extracted-text review.
 - [On Coreferring: Coreference in MUC and Related Annotation Schemes](W1980366261.md) - Complete extracted-text review.
 - [Unsupervised construction of large paraphrase corpora: exploiting massively parallel news sources](W1980776243.md) - Complete extracted-text review.
 - [The distributional impact of public services when needs differ](W1981744080.md) - Complete extracted-text review.
@@ -84,6 +87,7 @@
 - [Bounds for Certain Multiprocessing Anomalies](W2089269509.md) - Complete extracted-text review.
 - [Open question answering over curated and extracted knowledge bases](W2090243146.md) - Complete extracted-text review.
 - [A Twin-Candidate Model for Learning-Based Anaphora Resolution](W2094208051.md) - Complete extracted-text review.
+- [A new algorithm for Monte Carlo simulation of Ising spin systems](W2095921114.md) - Complete extracted-text review.
 - [A maximum entropy approach to natural language processing](W2096175520.md) - Complete extracted-text review.
 - [FaceNet: A unified embedding for face recognition and clustering](W2096733369.md) - Complete extracted-text review.
 - [An empirical study of smoothing techniques for language modeling](W2097927681.md) - Complete extracted-text review.
