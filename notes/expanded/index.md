@@ -3324,6 +3324,7 @@
 - [Graph Neural Networks with Continual Learning for Fake News Detection from Social Media](source-354bbc349c434caecab8351a1586def1b267dc95b04296e0079523e63b5a2c98.md) - Complete extracted-text review.
 - [Novelty detection and neural network validation](source-3600688632da2ab6e80d5681335734c40de1bec5d6f87bfec82cc38c3bb0cc1f.md) - Source-linked findings.
 - [Mobile Edge Intelligence for Large Language Models: A Contemporary Survey](source-36123934919bf24ac856572f1c533dcc571d42fb7466f4b84e4be44629d9e74a.md) - Complete extracted-text review.
+- [Polybrick: Adventures in the Domain of Parallelepipeds](source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8.md) - Source-linked findings.
 - [FSCNN: A Fast Sparse Convolution Neural Network Inference System](source-369850ad2afe17d0e0dcab047a157521fc3c107d86054d3888bb78e8c295bb3f.md) - Complete extracted-text review.
 - [Compressing BERT: Studying the Effects of Weight Pruning on Transfer Learning](source-36c0d65ac7148a14b0acd78178b80c4e647efd9b3e13235fc1a3e72269139abb.md) - Complete extracted-text review.
 - [Language Models as Few-Shot Learner for Task-Oriented Dialogue Systems](source-36c3534341a34d017c0485610035c72c429331cc0087fbc4de7d28d820dbb818.md) - Complete extracted-text review.
@@ -3921,6 +3922,7 @@
 - [Can Neural Networks Understand Logical Entailment?](source-974590499f171b06bd8ff81c98f01a1230794a09be9b72f8022551d2b8c36f79.md) - Complete extracted-text review.
 - [Kernel Independent Component Analysis](source-97604350d9ceaa51f2b225c53be7b7e56df9da177fac92996aa984e9f1aec1c3.md) - Complete extracted-text review.
 - [On the Robustness of Explanations of Deep Neural Network Models: A Survey](source-977f691e2eedd914016bd23134638e5aca52f18938d7c5ff1667db38d84c8a94.md) - Complete extracted-text review.
+- [Decomposition of a Visual Scene into Bodies](source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e.md) - Source-linked findings.
 - [GigaSpeech: An Evolving, Multi-domain ASR Corpus with 10,000 Hours of Transcribed Audio](source-97d45a40d0a57b4c333fad38f530b3fbe9971d9049e49fd14daecab819dae2cd.md) - Complete extracted-text review.
 - [Evaluating Large Language Models: A Comprehensive Survey](source-984291014fa0621fbb0915968123e3f9c79f4dd95bf2b5d4816ce51a48018386.md) - Complete extracted-text review.
 - [Cognitive Mirage: A Review of Hallucinations in Large Language Models](source-98968d2c22552e74a04d8e8584be059c1a1d58158104fc62763b681874b087f1.md) - Complete extracted-text review.
@@ -4498,6 +4500,7 @@
 - [Memory Networks](source-f36ab143095d83179a22c574d27688a4b5adb0a9962a9763d9e6f83747e594c4.md) - Complete extracted-text review.
 - [A Survey of Large Language Models for Healthcare: from Data, Technology, and Applications to Accountability and Ethics](source-f3ba7cdb90456809642aa6583904299d86e1f8c6f556121073bc1080b864bbf9.md) - Complete extracted-text review.
 - [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](source-f3d3f1060765c2a7241faf2b68e7193af5c03f779b443fffe4210e425f85e20b.md) - Complete extracted-text review.
+- [A Primitive Recognizer of Figures in a Scene](source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12.md) - Source-linked findings.
 - [Traveling Words: A Geometric Interpretation of Transformers](source-f427468b25931b1011192b19dc56fe54f556f378ebc8792d2fbba7b597f04dcd.md) - Complete extracted-text review.
 - [Prototypical Networks for Few-shot Learning](source-f454585afe93779ab6d6f960458b7e1783a42c3c19a371ad137f5f5fe7f0cb46.md) - Complete extracted-text review.
 - [Self-supervised Learning from a Multi-view Perspective](source-f49e3c5791cd0375b83291a7e6c74db5e0cb601e31b6d387a4f25f65deee2a57.md) - Complete extracted-text review.
