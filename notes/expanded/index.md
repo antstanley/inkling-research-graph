@@ -96,6 +96,7 @@
 - [Bootstrapping path-based pronoun resolution](W2099115159.md) - Complete extracted-text review.
 - [Bayesian Modeling of Uncertainty in Low-Level Vision](W2099256125.md) - Complete extracted-text review.
 - [Recognizing players' activities and hidden state](W2100404728.md) - Complete extracted-text review.
+- [A Machine-Oriented Logic Based on the Resolution Principle](W2100738443.md) - Complete extracted-text review.
 - [BLEU: a method for automatic evaluation of machine translation](W2101105183.md) - Complete extracted-text review.
 - [Universal Intelligence: A Definition of Machine Intelligence](W2101493843.md) - Complete extracted-text review.
 - [Practical prediction and prefetch for faster access to applications on mobile phones](W2102346651.md) - Complete extracted-text review.
@@ -3233,6 +3234,7 @@
 - [Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning](source-2604dba98d11a5ac08789d373b92d456f7f7bcf661c0a74bfcdb5109ad7dbafe.md) - Complete extracted-text review.
 - [Scaling Law for Recommendation Models: Towards General-purpose User Representations](source-262ece12f5f98c18f0e67b0d79f08d9cddf297120b8d341a72f4e7e4a3acb78b.md) - Complete extracted-text review.
 - [A Character-Level Decoder without Explicit Segmentation for Neural Machine Translation](source-2656b5b60f48a15341f98ab5829913345e44e6ce218f163ac76a7fe2684eac72.md) - Complete extracted-text review.
+- [Reconstruction of Gray-scale Images](source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585.md) - Complete extracted-text review.
 - [Recipes for Safety in Open-domain Chatbots](source-26e681ac0aef36b3710850718774c070a70f4d1f3a50e5396e434638b9ddbb80.md) - Complete extracted-text review.
 - [EVA-CLIP: Improved Training Techniques for CLIP at Scale](source-27090f24060b30a6af0cdc2cb28f721d8f051d2c806f7bd41b9cfd7121c5ef1d.md) - Complete extracted-text review.
 - [GUI Action Narrator: Where and When Did That Action Take Place?](source-274ba0c6b1df69f7637f6c8e4693bb5fbc47a32709acf0bf7b81a35057496cae.md) - Complete extracted-text review.
@@ -3360,6 +3362,7 @@
 - [Detoxifying Large Language Models via Knowledge Editing](source-3d9497e9c7a531f193c5c992756112676754b1171fd4231224296987e214d609.md) - Complete extracted-text review.
 - [Monte Carlo Implementation of Gaussian Process Models for Bayesian Regression and Classification](source-3debfd131531314098f0c8e1929debe8288c278aa5926dee2eed02230cc49aab.md) - Source-linked findings.
 - [Overcoming the Curse of Sentence Length for Neural Machine Translation using Automatic Segmentation](source-3e09f129a01794974e906634b917ad2f15713e97584145199883a2d779a2ecac.md) - Complete extracted-text review.
+- [Une contribution à la théorie de la mesure](source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7.md) - Source-linked findings.
 - [Mobile-Agent-E: Self-Evolving Mobile Assistant for Complex Tasks](source-3ea72535fe4e4f4db799b56aa86f3167d6de86c43290136b53a92ff441da0f15.md) - Complete extracted-text review.
 - [Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs](source-3ed7653527db61bb0ae75f2a66c2d7ce74b9be405cda5e7faba7ba2adfcc44dc.md) - Complete extracted-text review.
 - [Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications](source-3f2c972f50be871883ca0d0c045dcbc8fb373862b1b451efe5249bc457e28e9c.md) - Complete extracted-text review.
@@ -3508,6 +3511,7 @@
 - [Addressing Order Sensitivity of In-Context Demonstration Examples in Causal Language Models](source-566bb556e22d95a175364fd0a6b62a837007e778e8d99fb4744b852d8b027eb2.md) - Complete extracted-text review.
 - [Gradient-based Intra-attention Pruning on Pre-trained Language Models](source-5704201e94789e2eb45f642eaff1dea9d7110bc467be17d70d7b2c087f06df23.md) - Complete extracted-text review.
 - [Operating System And Artificial Intelligence: A Systematic Review](source-575f9e3c0b12e5801d727692786fe59e4467faefa1daa8146bfb5ed415dda6af.md) - Complete extracted-text review.
+- [Reconstruction of Gray-scale Images](source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9.md) - Complete extracted-text review.
 - [Teaching Machines to Read and Comprehend](source-57b9da05d7948f234594a122de4f99e1232a360432e4a8b0bf15c930b35d96cb.md) - Complete extracted-text review.
 - [STEVE: A Step Verification Pipeline for Computer-use Agent Training](source-57c7530e15f02974ed50b3caa5c6ac376b373b3065c73eb0256e5ca566c9ebbe.md) - Complete extracted-text review.
 - [Sequence Transduction with Recurrent Neural Networks](source-57d0dc0f2011da19378c4cf932319e40b14771042f4c5d833d94e554986be5d8.md) - Complete extracted-text review.
@@ -3741,6 +3745,7 @@
 - [Security Matrix for Multimodal Agents on Mobile Devices: A Systematic and Proof of Concept Study](source-7da39772685627f1fb9dc0a8b7ebd040fb11e9092755984b54de57f9b68ec6a8.md) - Selected abstract passages.
 - [Interpolation of Scattered Data: Distance Matrices and Conditionally Positive Definite Functions](source-7da7275bc6a3839d6e3ee9b50bedbd91b116bfae20ee320c78b84126644c755b.md) - Complete extracted-text review.
 - [ADADELTA: An Adaptive Learning Rate Method](source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9.md) - Complete extracted-text review.
+- [Sur l'application des espaces fonctionnels à la Théorie de la dimension](source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237.md) - Source-linked findings.
 - [LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning](source-7e050c8e8e17c73a27476cb2abec9c32cae5dfb7b6f0f999212336f97c22aa9b.md) - Complete extracted-text review.
 - [Vision-driven Automated Mobile GUI Testing via Multimodal Large Language Model](source-7e3d1ccea9692c06b4e44a59c3f887218a32fce5d4a2101745c6550ea2d04843.md) - Complete extracted-text review.
 - [Evaluating the Ability of LSTMs to Learn Context-Free Grammars](source-7e41cc4ff3e2fdc5473bbc840829d6aae008eae36938efb7f001ce63eb2e7e93.md) - Complete extracted-text review.
@@ -3824,6 +3829,7 @@
 - [Neural Network Compression Via Sparse Optimization](source-8a34838d240cee90a77ae96c20e0f3e9197e788beff835023a32d77df847cc0f.md) - Complete extracted-text review.
 - [AutoEval: A Practical Framework for Autonomous Evaluation of Mobile Agents](source-8a84ad79b878e2828c685f0f46f8c73b779c919584ab13a6f91dd04b34b68546.md) - Complete extracted-text review.
 - [One-Shot Sensitivity-Aware Mixed Sparsity Pruning for Large Language Models](source-8aa6a7fc32c482ec9294185e7011eda79fb4530696f451982c06020bcb099ce6.md) - Complete extracted-text review.
+- [Reasoning Using Exclusion: An Extension of Clausal Form](source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb.md) - Complete extracted-text review.
 - [HAP: SPMD DNN Training on Heterogeneous GPU Clusters with Automated Program Synthesis](source-8ab961b1c9ecde8c07ad69ef234a405e5a251e9c93a1111a544993e68f9747e6.md) - Complete extracted-text review.
 - [LLaVA-Plus: Learning to Use Tools for Creating Multimodal Agents](source-8ae2997c6c15f6738c1ad9b83146f8d541af156f55163d5ee0ead74db15cd1b3.md) - Complete extracted-text review.
 - [PaLI-3 Vision Language Models: Smaller, Faster, Stronger](source-8aeab42ee2de0ebe0c4ce470d10ce2108e83f27875d80b54d42c86409bdb2c96.md) - Complete extracted-text review.
