@@ -4342,6 +4342,7 @@
 - [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](source-e446d980304a274c7854e2c7549206200b3828e6099947de5b9fcfcb8064ca7e.md) - Complete extracted-text review.
 - [CausalGym: Benchmarking causal interpretability methods on linguistic tasks](source-e458f7555825a5ea52b27a530fd2a7f4eb07b33554938c5ba13db28914eb2092.md) - Complete extracted-text review.
 - [A Critical Review of Large Language Model on Software Engineering: An Example from ChatGPT and Automated Program Repair](source-e45e661d6aa21023d14868d91aa732a60c42877e7f8f1d23224825281d405502.md) - Complete extracted-text review.
+- [Abstraction in Planning](source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a.md) - Complete extracted-text review.
 - [SeamlessM4T: Massively Multilingual & Multimodal Machine Translation](source-e4c3d5dfdac54bd03715466a78681207f23020027fc45ac291cfa83ab6e6dc05.md) - Complete extracted-text review.
 - [Caffe: Convolutional Architecture for Fast Feature Embedding](source-e50c2bddec81365571163d679dc53c6a42e48809f0d6a465518ed57d0f7fd123.md) - Complete extracted-text review.
 - [Can We Rely on LLM Agents to Draft Long-Horizon Plans? Let's Take TravelPlanner as an Example](source-e549f366f717e1778a6db5b22043dbc5bc5126bd9a259206b90f1ca9ef74c970.md) - Complete extracted-text review.
