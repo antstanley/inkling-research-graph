@@ -4089,6 +4089,7 @@
 - [AndroidGen: Building an Android Language Agent under Data Scarcity](source-b1dc7062e41d9c4f2dd6d5364a04bb30aed438dd04adbcfe57b562872f416823.md) - Complete extracted-text review.
 - [Retroformer: Retrospective Large Language Agents with Policy Gradient Optimization](source-b1e42825ef87c956098e445b2d72088e7e5be1f604280f58eb6710d55095db08.md) - Complete extracted-text review.
 - [MT-Opt: Continuous Multi-Task Robotic Reinforcement Learning at Scale](source-b1fe6371e764d23178373cbd50c246e949d0abcdaa7864f37fdae739f7ded480.md) - Complete extracted-text review.
+- [Computer Recognition of Three-Dimensional Objects in a Visual Scene](source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf.md) - Source-linked findings.
 - [Learning Structural Descriptions from Examples](source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b.md) - Source-linked findings.
 - [User Preference-aware Fake News Detection](source-b2983f81a40532832493e85ee3c1c6907ca2d0542fe29e2ba174065c54166501.md) - Complete extracted-text review.
 - [Designing Neural Network Architectures using Reinforcement Learning](source-b2dbf29209408c010e4a600fb29cc2d932a930ff3da758f2740d0f80a8d01e01.md) - Complete extracted-text review.
@@ -4339,6 +4340,7 @@
 - [Neural Responding Machine for Short-Text Conversation](source-d86d25300f134619567f07ca1970f9ab1dc53ecc20383eabff26911c4321ad14.md) - Complete extracted-text review.
 - [The Deep Bootstrap Framework: Good Online Learners are Good Offline Generalizers](source-d8892388ed7ba9de7d1435a376497de1f95dcc137abe06b47d67b11b8a97aaad.md) - Complete extracted-text review.
 - [Patient Knowledge Distillation for BERT Model Compression](source-d8a526bcab74c74baead2c49df0f9ab578b9328c8039c31f1e13adaa79da654e.md) - Complete extracted-text review.
+- [Encoding Knowledge in Partitioned Networks](source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499.md) - Source-linked findings.
 - [Scalable agent alignment via reward modeling: a research direction](source-d8d6ddb2eb195d07fa85bc2d20403ed32278f47e5414f5cc9f247c5c29feb458.md) - Complete extracted-text review.
 - [E-BERT: Efficient-Yet-Effective Entity Embeddings for BERT](source-d95865c00406a0dafdb1923ad5395d7de768dccbbf6f3ba33680ebd781fb2167.md) - Complete extracted-text review.
 - [Towards Principled Evaluations of Sparse Autoencoders for Interpretability and Control](source-d9711c601e5a2128abe5d8365d3ae65ab4599f9c83104179b79db8162a55808d.md) - Complete extracted-text review.
