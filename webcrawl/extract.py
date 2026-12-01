@@ -362,6 +362,11 @@ def navigation_link(target, anchor, locator):
             or locator.casefold() == "read this next"
         ):
             return True
+    if location.hostname == "urresearch.rochester.edu" and location.path in {
+        "/about.action", "/contactUs.action", "/help.action", "/home.action",
+        "/privacyPolicy.action", "/user/workspace.action", "/viewUserRegistration.action",
+    }:
+        return True
     return (
         locator.replace("_", " ").casefold() == "table of contents"
         or (locator == FRAMESET_LOCATOR and anchor.strip().casefold() in {"contents", "menu", "navigation", "toc"})
