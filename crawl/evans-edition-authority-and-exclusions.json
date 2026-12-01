@@ -1,0 +1,124 @@
+{
+  "exact_citations": [
+    [
+      "W2114485587",
+      "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a",
+      "https://link.springer.com/article/10.1023/A:1008367325700#ref-CR9",
+      "Springer’s ninth reference identifies Evans’s original MIT PhD in 1963. The later report cover supplies exact submission date.",
+      3,
+      "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a"
+    ],
+    [
+      "W2114485587",
+      "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da",
+      "https://link.springer.com/article/10.1023/A:1008367325700#ref-CR9",
+      "The second part of the same printed reference separately names Minsky’s MIT Press reproduction and gives 1968. The chapter is distinct from the SJCC paper.",
+      3,
+      "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da"
+    ],
+    [
+      "W2963690694",
+      "https://doi.org/10.1145/1464122.1464156",
+      "https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhang_RAVEN_A_Dataset_for_Relational_and_Analogical_Visual_REasoNing_CVPR_2019_paper.pdf#page=9",
+      "RAVEN reference [11] identifies the April 21–23 1964 Spring Joint Computer Conference paper. The exact 12-page original prints pages 327–338.",
+      4,
+      "W1994565286"
+    ]
+  ],
+  "conference_facsimile": [
+    "W1994565286",
+    "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437",
+    "https://logical.ai/auai/p327-evans.pdf#page=1",
+    "Exact 12-page facsimile of the separate 1964 Spring Joint Computer Conference article, printed pp327–338. Its verified shortest route is the RAVEN [11] citation.",
+    5,
+    "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437"
+  ],
+  "raven_unresolved_thesis": [
+    "W2963690694",
+    "T. Evans | A Heuristic Program to Solve Geometric Analogy Problems | MIT PhD thesis, 1962",
+    "https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhang_RAVEN_A_Dataset_for_Relational_and_Analogical_Visual_REasoNing_CVPR_2019_paper.pdf#page=9",
+    "RAVEN reference [10] prints 1962 for the PhD. The known 1963 original and the separately dated 1962 progress memo are distinct candidates. Exact cited object unresolved.",
+    4,
+    null,
+    "unresolved"
+  ],
+  "citing_source_hashes": {
+    "https://softwarepreservation.computerhistory.org/CHBooks/ANNOTE/Minsky1968.html": "c07b2d38cc8e5130ca9a4130a8e95b450b1f3562cd077efb9d43ff97c08ae744",
+    "https://link.springer.com/article/10.1023/A:1008367325700": "f25bd630845929106df0a187a050cdc3d50503fdf7fec0d088e1c335c0241063",
+    "https://josephorallo.webs.upv.es/anynt/Beyond.pdf": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+    "https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhang_RAVEN_A_Dataset_for_Relational_and_Analogical_Visual_REasoNing_CVPR_2019_paper.pdf": "5c5e79ba953c2c72f8f0879112b6d07907db5ce5d2ee59d0f24ef46e1998d4c3",
+    "https://iiif.library.cmu.edu/file/Newell_box00097_fld07223_doc0001/Newell_box00097_fld07223_doc0001.pdf": "1afd78457d9620fd2b860abc2c29abc90cd2125d85080207317c62c3efb491ec"
+  },
+  "registered_springer_reference": {
+    "key": "269489_CR9",
+    "sha256": "e37e95407acc04e1327e075baa5d145f5bb0f64b1cee3c2b0ec3ee817735f685"
+  },
+  "book_scope": {
+    "mit_press": "https://mitpress.mit.edu/9780262516853/semantic-information-processing/",
+    "chm_contents": "https://softwarepreservation.computerhistory.org/CHBooks/ANNOTE/Minsky1968.html",
+    "hardcover_print_year": 1969,
+    "citing_imprint_year": 1968,
+    "paperback_print_year": 2003,
+    "library_of_congress": {
+      "url": "https://lccn.loc.gov/68018239/mods",
+      "sha256": "e63ee926831fa3119915f2a2fb1e1d9af4f9a564bc71262714013c3db81c51b4",
+      "scope": "1968 and [c1968] in original volume catalogue"
+    }
+  },
+  "source_only_records": {
+    "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a": {
+      "id": "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a",
+      "title": "A Heuristic Program to Solve Geometric-Analogy Problems",
+      "authors": [
+        "Thomas G. Evans"
+      ],
+      "exact_date": "1963-05-10",
+      "edition_scope": "Original MIT Mathematics PhD thesis. The later report cover confirms the title and exact submission date. The full thesis packet remains unavailable.",
+      "primary_location": {
+        "landing_page_url": "https://iiif.library.cmu.edu/file/Newell_box00097_fld07223_doc0001/Newell_box00097_fld07223_doc0001.pdf#page=1"
+      },
+      "evidence_scope": "Identification witness only"
+    },
+    "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da": {
+      "id": "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da",
+      "title": "A Program for the Solution of a Class of Geometric-Analogy Intelligence-Test Questions",
+      "authors": [
+        "Thomas G. Evans"
+      ],
+      "editor": "Marvin Minsky",
+      "edition_scope": "Separate chapter in Semantic Information Processing, printed pp271–353. Citing 1968 imprint retained. MIT Press currently lists 1969 hardback and 2003 paperback. Exact chapter scan remains open.",
+      "cited_book_imprint_year": 1968,
+      "primary_location": {
+        "landing_page_url": "https://mitpress.mit.edu/9780262516853/semantic-information-processing/"
+      },
+      "printed_pages": "271–353",
+      "evidence_scope": "Publisher volume metadata"
+    }
+  },
+  "excluded_native_occurrences": [
+    [
+      "W2114485587",
+      "W1994565286",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW107696075%7CW1532854728%7CW1599364940%7CW1889081078%7CW1902237438%7CW1903683453%7CW193524605%7CW1970409510%7CW1972501001%7CW1977182282%7CW1977655452%7CW1991109044%7CW1995875735%7CW2003239136%7CW2008713194%7CW2010931158%7CW2012833704%7CW2017851434%7CW2023380813%7CW2025653905%7CW2037959956%7CW2038227658%7CW2040336387%7CW2042690899%7CW2048305092%7CW2068071220%7CW2073031580%7CW2076063813%7CW2080133951%7CW2085168338%7CW2088658556%7CW2098760944%7CW2099617207%7CW2100591395%7CW2101493843%7CW2102515914%7CW2109690032%7CW2109808436%7CW2111006384%7CW2114485587%7CW2115305054%7CW2115934858%7CW2117489143%7CW2118323718%7CW2124509324%7CW2125126592%7CW2128084896%7CW2130158090%7CW2130237711%7CW2130540277%7CW2130848543%7CW2131846894%7CW2142228262%7CW2143177362%7CW2144209400%7CW2147717514%7CW2150376021%7CW2150468603%7CW2150593711%7CW2150884987%7CW2164184339%7CW2168405694%7CW2173248099%7CW2173520492%7CW2242818861%7CW2250342921%7CW2250539671%7CW2259472270%7CW2260756217%7CW2277195237%7CW2284660317%7CW2291986326%7CW2295072214%7CW2316577214%7CW2316776689%7CW2325237720%7CW2341790067%7CW2411707397%7CW2427497464%7CW2480004914%7CW2516186024%7CW2520762063%7CW2531327146%7CW2560730294%7CW2561715562%7CW2577374182%7CW2578206533%7CW2587690726%7CW2593649546%7CW2604653570%7CW2605102758%7CW2607131610%7CW2619602755%7CW2737041661%7CW2739898539%7CW2740711318%7CW2752074276%7CW2753160622%7CW2767286248%7CW2776202271&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution to a different publication edition",
+      "The exact Springer bibliography ref-CR9, matching Crossref deposit 269489_CR9 and author PDF p19, names the 1963 MIT PhD thesis and the 1968 Minsky volume, with no 1964 conference in that entry."
+    ]
+  ],
+  "verified_depth_changes": [
+    [
+      "W1994565286",
+      4,
+      5
+    ],
+    [
+      "doi:10.1145/1464122.1464156",
+      4,
+      5
+    ],
+    [
+      "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437",
+      4,
+      5
+    ]
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "citing_sources": {
+    "https://aclanthology.org/P10-1142.pdf#page=11": "47624686ab84df624fe865da87f96f15ef401fb15e26867c6d5738cf378a48ae",
+    "https://aclanthology.org/J86-3001.pdf": "a978acc61fb8abd04a94c3a4faa3d3093efdba261a666649b5c5e2bef120add8"
+  },
+  "original_articles": [
+    {
+      "version": "P83-1007",
+      "work_id": "W2146213370",
+      "doi": "https://doi.org/10.3115/981311.981320",
+      "resource": "https://aclanthology.org/P83-1007.pdf",
+      "publication": "https://aclanthology.org/P83-1007/",
+      "depth": 3,
+      "sha256": "384b50cc17b9d7a748c392055f9c2d284d5edf9c414fee2d3f8dac3ad04386d4",
+      "pages": 7,
+      "bytes": 607002
+    },
+    {
+      "version": "P83-1020",
+      "work_id": "W2124102576",
+      "doi": "https://doi.org/10.3115/981311.981337",
+      "resource": "https://aclanthology.org/P83-1020.pdf",
+      "publication": "https://aclanthology.org/P83-1020/",
+      "depth": 4,
+      "sha256": "d437d7c8f33134873dd706272ccfac15116938f777e5b27ef25cefd247b6e8c8",
+      "pages": 8,
+      "bytes": 821697
+    },
+    {
+      "version": "P84-1085",
+      "work_id": "W2125651364",
+      "doi": "https://doi.org/10.3115/980491.980576",
+      "resource": "https://aclanthology.org/P84-1085.pdf",
+      "publication": "https://aclanthology.org/P84-1085/",
+      "depth": 4,
+      "sha256": "2fcccd91274d7409fb6afe7f9b1245c8a536aa960af8714933005d9fbc34da9c",
+      "pages": 7,
+      "bytes": 702460
+    },
+    {
+      "version": "P85-1007",
+      "work_id": "W2158467128",
+      "doi": "https://doi.org/10.3115/981210.981217",
+      "resource": "https://aclanthology.org/P85-1007.pdf",
+      "publication": "https://aclanthology.org/P85-1007/",
+      "depth": 4,
+      "sha256": "895b0061cb9da9225cba58027fa50bd202ce36b40a0ffe7505ed4d8cbb7e92fb",
+      "pages": 12,
+      "bytes": 937041
+    },
+    {
+      "version": "P86-1021",
+      "work_id": "W2145054858",
+      "doi": "https://doi.org/10.3115/981131.981152",
+      "resource": "https://aclanthology.org/P86-1021.pdf",
+      "publication": "https://aclanthology.org/P86-1021/",
+      "depth": 4,
+      "sha256": "d72d9ffe6fa3f54ef19ee2e591bf7ba196226ba82a1270392108a49d8c993dfe",
+      "pages": 9,
+      "bytes": 813443
+    },
+    {
+      "version": "J81-1001",
+      "work_id": "W1521314354",
+      "doi": null,
+      "resource": "https://aclanthology.org/J81-1001.pdf",
+      "publication": "https://aclanthology.org/J81-1001/",
+      "depth": 4,
+      "sha256": "dc4ca52aa26d118b7f061feb0a1c544ffce6578a9b370c72f1839862cd4e6c2c",
+      "pages": 16,
+      "bytes": 1512776
+    }
+  ],
+  "exact_citations": [
+    [
+      "W2130848543",
+      "https://aclanthology.org/P83-1007/",
+      "https://aclanthology.org/P10-1142.pdf#page=11",
+      "Ng prints the exact three authors, 1983 ACL vol21, pp44–50. Official anthology archival PDF verified.",
+      2,
+      "W2146213370"
+    ],
+    [
+      "W2167702024",
+      "https://aclanthology.org/P83-1007/",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "Grosz–Sidner independently print the same three authors and precise 1983 ACL proceedings pages 44–50.",
+      3,
+      "W2146213370"
+    ],
+    [
+      "W2167702024",
+      "https://aclanthology.org/P83-1020/",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "The printed reference gives D-Theory and ACL pp129–136, with surname variant Hindel. Exact anthology PDF prints Hindle.",
+      3,
+      "W2124102576"
+    ],
+    [
+      "W2167702024",
+      "https://doi.org/10.3115/980431.980576",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "The printed reference names the International Conference on Computational Linguistics, Stanford, 413–419. The COLING DOI registration gives that venue.",
+      3,
+      "W2775172274"
+    ],
+    [
+      "W2167702024",
+      "https://aclanthology.org/P85-1007/",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "The printed entry gives Cohen and Levesque, 1985 ACL, 49–60. Exact anthology original verified.",
+      3,
+      "W2158467128"
+    ],
+    [
+      "W2167702024",
+      "https://aclanthology.org/P86-1021/",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "The printed reference gives the exact title/byline, 1986 ACL, 136–144. Exact anthology original verified.",
+      3,
+      "W2145054858"
+    ],
+    [
+      "W2167702024",
+      "https://aclanthology.org/J81-1001/",
+      "https://aclanthology.org/J86-3001.pdf#page=30",
+      "The printed reference names Ann Robinson, 1981 AJCL 7(1):1–16. Exact anthology original verified.",
+      3,
+      "W1521314354"
+    ],
+    [
+      "W2167702024",
+      "https://doi.org/10.2307/2184179",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "Print gives H. P. Grice, 1969, 147–177, with plural Intentions and volume 68(2). The registered article gives singular Intention, volume 78(2).",
+      3,
+      "W2110684749"
+    ]
+  ],
+  "same_joint_edition_separate_doi_registrations": {
+    "acl_doi": "10.3115/980491.980576",
+    "acl_deposit_sha256": "abfdb9405bfe1e8278f2702dd95b0b31df8486e40344b438b833c70f19728459",
+    "coling_doi": "10.3115/980431.980576",
+    "coling_deposit_sha256": "6bc0e0aa145970a5a9ae89bfecbee9029148be7f393c260e764776ea647b5910",
+    "relation": [
+      "W2775172274",
+      "https://aclanthology.org/P84-1085/",
+      "https://aclanthology.org/P84-1085/",
+      "COLING and ACL have two registered DOIs for the same joint proceedings article, same authors and pp413–419. The official ACL Anthology prefers the ACL DOI and links one original PDF.",
+      4,
+      "W2125651364"
+    ]
+  },
+  "grice": {
+    "doi": "https://doi.org/10.2307/2184179",
+    "deposit_sha256": "495d1c50d2e133fb63276def2edc14849bdb2c466219a821ebabbb0c7fa02250",
+    "pdf_attempt": "https://www.jstor.org/stable/pdf/2184179.pdf",
+    "response_kind": "HTML",
+    "response_sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea"
+  }
+}
