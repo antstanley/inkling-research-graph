@@ -4107,6 +4107,7 @@
 - [GUIDE: Graphical User Interface Data for Execution](source-b476cb9a36ab2c80dea5f978591a3a978313428fc91cbd96874cc7e750a4d7a2.md) - Complete extracted-text review.
 - [VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG](source-b4ab40c7623ddf162a61f63f4fa38dac3e81469096f6f114cfa65907be1fbbc5.md) - Complete extracted-text review.
 - [Cold-start Active Learning through Self-supervised Language Modeling](source-b4c101b49dd8f95a276630fd3402953254db9902580fd75cb776b342675296bb.md) - Complete extracted-text review.
+- [Computer Recognition of Prismatic Solids](source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0.md) - Source-linked findings.
 - [How Verb Subcategorization Frequencies Are Affected By Corpus Choice](source-b4ed76632274b9dedf9efc889332347df480f9cd849264b3c1e62988b7a4eef5.md) - Complete extracted-text review.
 - [Encoding Sequential Structure in Simple Recurrent Networks](source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05.md) - Complete extracted-text review.
 - [A Survey on Efficient Training of Transformers](source-b5111cb12214314088467254a658b3b74af08d6ab0734682ba3f08d20034e3d7.md) - Complete extracted-text review.
