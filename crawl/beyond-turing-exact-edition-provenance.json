@@ -1,0 +1,49 @@
+{
+  "source_sha256": {
+    "https://arxiv.org/pdf/2103.03874v2": "a6f448173e57d808a38679dd817bcc2e01324176cbf491d08c43cc0e7ca30bfe",
+    "https://arxiv.org/html/2103.03874v2": "97700b6871d81839648fda35e59f268afca45bab18128f9c9c90a125a7776229",
+    "https://josephorallo.webs.upv.es/anynt/Beyond.pdf": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc"
+  },
+  "verified_relationships": [
+    [
+      "W3134642945",
+      "https://doi.org/10.1023/A:1008367325700",
+      "https://arxiv.org/pdf/2103.03874v2#page=10",
+      "The original bibliography gives Hernández-Orallo, Journal of Logic, Language and Information 9:447–466 (2000). It identifies the Springer journal edition.",
+      2,
+      "W2114485587"
+    ],
+    [
+      "W3134642945",
+      "https://doi.org/10.1023/A:1008367325700",
+      "https://arxiv.org/html/2103.03874v2#bib.bib14",
+      "The exact same-revision official HTML names the same journal publication.",
+      2,
+      "W2114485587"
+    ],
+    [
+      "W2114485587",
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=1",
+      "February 2000 author companion of the same article. The independently registered October Springer journal publication has separate access status.",
+      3,
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008"
+    ],
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=19",
+      "The February author bibliography independently gives the 1963 MIT doctorate.",
+      3,
+      "source-760ac00e9cfbe11c34018b0f4d2e725f0a7a174451b12bdb8c25922d9950742a"
+    ],
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=19",
+      "The February author bibliography independently gives the 1968 Minsky volume reproduction.",
+      3,
+      "source-a56d91702ec07a5a31c235cc391b7ed308327b749e936014ca5d25cdafed15da"
+    ]
+  ]
+}
