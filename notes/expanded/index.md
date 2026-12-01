@@ -3083,6 +3083,7 @@
 - [Reducing Multiclass to Binary: A Unifying Approach for Margin Classifiers](source-0ef744a0167511971a743c1b5e77908611a60c88bbcd15db7d266e838e935256.md) - Complete extracted-text review.
 - [Learning a SAT Solver from Single-Bit Supervision](source-0efcd53900b71363f4ca1e39d08059e2f4315a36bfa8461dcddacc2d43428c41.md) - Complete extracted-text review.
 - [Aligning LLM Agents by Learning Latent Preference from User Edits](source-0f1ce0b439656017fc6fc4e7e8e71ad5d4cfdb118e3a785591ddde36a06068cc.md) - Complete extracted-text review.
+- [The SNePS Semantic Network Processing System](source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85.md) - Source-linked findings.
 - [Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders](source-0f33297fff346728c7d61dbc1bcfc64f22f81778b90c2855e56acddd284d0350.md) - Complete extracted-text review.
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](source-0f38feae35dad579e96c52e48595ac3ffe22e74214c2a23d97b0ad7d712e5b5b.md) - Complete extracted-text review.
 - [Inferring Parameters and Structure of Latent Variable Models by Variational Bayes](source-0f46e2dffe69c4d4257c9c37d3862446da89afd5f380872300ae079161b41c31.md) - Complete extracted-text review.
