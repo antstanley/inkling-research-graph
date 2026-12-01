@@ -140,6 +140,7 @@
 - [High-precision identification of discourse new and unique noun phrases](W2145020046.md) - Complete extracted-text review.
 - [EM works for pronoun anaphora resolution](W2145208835.md) - Complete extracted-text review.
 - [The Uncommon Denominator: A Proposal for Consistent Reporting of Pronoun Resolution Results](W2145964553.md) - Complete extracted-text review.
+- [Providing a unified account of definite noun phrases in discourse](W2146213370.md) - Complete extracted-text review.
 - [Distributional Identification of Non-Referential Pronouns](W2147649455.md) - Complete extracted-text review.
 - [Approximate nearest neighbors: towards removing the curse of dimensionality](W2147717514.md) - Complete extracted-text review.
 - [Fast approximate energy minimization via graph cuts](W2148852318.md) - Complete extracted-text review.
