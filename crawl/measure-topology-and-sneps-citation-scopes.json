@@ -1,0 +1,194 @@
+{
+  "citing_sources": {
+    "https://www.impan.pl/shop/publication/transaction/download/product/92849": "93a7f00fbb488888fba466c68b2d29f400fd1250ccfc9ea3df8300726a9e8078",
+    "https://www.impan.pl/shop/publication/transaction/download/product/92963": "c7f94acd2a524176c6d8d3fd838dced9268ecccb3799480f100a24a70866a89a",
+    "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258": "e2249ac22aeb6166420f9b1e071892b41c05635c3d092d382de35352ce741efa",
+    "https://ijcai.org/proceedings/1985/0035.pdf": "586faed9d37c861989cd8c39ee8849de86316f6172a0868d12e258ba70fae0db"
+  },
+  "canonical_editions": {
+    "W1008739972": [
+      "10.4064/fm-14-1-127-131",
+      1929,
+      8,
+      "Sur une généralisation du problème de la mesure",
+      "127–131"
+    ],
+    "W761507340": [
+      "10.4064/fm-4-1-7-33",
+      1923,
+      8,
+      "Sur le problème de la mesure",
+      "7–33"
+    ],
+    "W756977214": [
+      "10.4064/fm-14-1-231-233",
+      1929,
+      8,
+      "Concerning functions of sets",
+      "231–233"
+    ],
+    "W2318143827": [
+      "10.2307/1968151",
+      1930,
+      8,
+      "Ein Theorem Der Dimensionstheorie",
+      "176–180"
+    ],
+    "W1485222543": [
+      "10.1016/b978-0-12-256380-5.50011-6",
+      1979,
+      5,
+      "The SNePS Semantic Network Processing System",
+      "179–203"
+    ]
+  },
+  "scans": {
+    "W1008739972": {
+      "work_id": "source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62",
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92766",
+      "sha256": "8189211a7fd13782df5f02cb6903866e95adac56b435dc581fcf0a4b59639748",
+      "bytes": 297954,
+      "physical_pages": 3,
+      "scope": "Right half of physical page 1 and both halves of pages 2–3. The left half of page 1 is Sierpiński, printed page 126.",
+      "printed_pages": "127–131",
+      "depth": 8
+    },
+    "W761507340": {
+      "work_id": "source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10",
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92495",
+      "sha256": "ab98fac9b7b12a9bc2f761e3f9cc5c4faf6c81a3ffd9863c86510cb1079b8d0e",
+      "bytes": 1965402,
+      "physical_pages": 27,
+      "scope": "All 27 physical pages. Selectable text is the digital library watermark.",
+      "printed_pages": "7–33",
+      "depth": 8
+    },
+    "W756977214": {
+      "work_id": "source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49",
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92774",
+      "sha256": "a97db68a1e7e37559b76897c4d1096ab6ccf2b751c67038ff220f1c09a9f5d84",
+      "bytes": 185036,
+      "physical_pages": 2,
+      "scope": "Right half of physical page 1 and both halves of page 2. The left half of page 1 is Sierpiński, printed page 230.",
+      "printed_pages": "231–233",
+      "depth": 8
+    },
+    "W1485222543": {
+      "work_id": "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "resource": "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf",
+      "sha256": "4f46ed48e79607e8c9c08468b13de4d961bfebfb5d84900df72e4044e21cc3d1",
+      "bytes": 740503,
+      "physical_pages": 25,
+      "scope": "All image-only physical pages 1–25. Physical page 1 displays the Academic Press 1979 imprint and ISBN 0-12-256380-5.",
+      "printed_pages": "179–203",
+      "depth": 5
+    }
+  },
+  "verified_scopes": [
+    [
+      "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "https://doi.org/10.4064/fm-14-1-127-131",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92849#page=1",
+      "Left half, printed page 42 note [1], gives Banach and Kuratowski and pages 127–131. It prints “ce volume”; IMPAN registers the matching 1929 article in volume 14.",
+      7,
+      "W1008739972"
+    ],
+    [
+      "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "https://doi.org/10.4064/fm-4-1-7-33",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92849#page=1",
+      "Left half, printed page 42 note [3], gives Banach, Fundamenta Mathematicae IV, beginning page 7.",
+      7,
+      "W761507340"
+    ],
+    [
+      "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "https://doi.org/10.4064/fm-14-1-231-233",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92849#page=5",
+      "Left half, printed page 50 note [2], gives Ulam and page 231 in the preceding volume. It prints “Concernings functions of sets”.",
+      7,
+      "W756977214"
+    ],
+    [
+      "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237",
+      "https://doi.org/10.2307/1968151",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92963#page=4",
+      "Right half, printed page 291 note [2], gives Hurewicz, Annals of Mathematics 31 (1930), starting at page 176. The issue catalogue gives pages 176–180.",
+      7,
+      "W2318143827"
+    ],
+    [
+      "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237",
+      "https://doi.org/10.2307/1968151",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92963#page=5",
+      "Left half, printed page 292 note [1], repeats the reference to Hurewicz by journal and shorthand.",
+      7,
+      "W2318143827"
+    ],
+    [
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "https://doi.org/10.1016/b978-0-12-256380-5.50011-6",
+      "https://ijcai.org/proceedings/1985/0035.pdf#page=3",
+      "Original IJCAI reference [4] gives Shapiro’s title, the Findler anthology and the 1979 imprint.",
+      6,
+      "W1485222543"
+    ],
+    [
+      "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "https://doi.org/10.1016/b978-0-12-256380-5.50011-6",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258#page=22",
+      "Original Rochester TR147 reference [5] gives the same 1979 Findler chapter. Independent indexed paths give depth five.",
+      7,
+      "W1485222543"
+    ],
+    [
+      "W1008739972",
+      "source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92766",
+      "Original print facsimile with visual reading scope. Right half of physical page 1 and both halves of pages 2–3. The left half of page 1 is Sierpiński, printed page 126.",
+      8,
+      "source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62"
+    ],
+    [
+      "W761507340",
+      "source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92495",
+      "Original print facsimile with visual reading scope. All 27 physical pages. Selectable text is the digital library watermark.",
+      8,
+      "source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10"
+    ],
+    [
+      "W756977214",
+      "source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92774",
+      "Original print facsimile with visual reading scope. Right half of physical page 1 and both halves of page 2. The left half of page 1 is Sierpiński, printed page 230.",
+      8,
+      "source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49"
+    ],
+    [
+      "W1485222543",
+      "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf",
+      "Original print facsimile with visual reading scope. All image-only physical pages 1–25. Physical page 1 displays the Academic Press 1979 imprint and ISBN 0-12-256380-5.",
+      5,
+      "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85"
+    ]
+  ],
+  "native_response": {
+    "url": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.4064%2Ffm-14-1-127-131%7C10.4064%2Ffm-4-1-7-33%7C10.4064%2Ffm-14-1-231-233%7C10.2307%2F1968151&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations",
+    "sha256": "c9ee88825b87be6a790389ad1deb53a303a90634fd4bafb36b7dbea768a8586d"
+  },
+  "shapiro_metadata": {
+    "index_url": "https://api.openalex.org/works/W1485222543?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "sha256": "d897fe0261739b612fb0191dc27e89a60d653f4a01abcc26eff449bc1cb3fe30",
+    "publisher_url": "https://api.crossref.org/works/10.1016/B978-0-12-256380-5.50011-6",
+    "publisher_sha256": "f31ef4a0456253919600bd0546654b146c3900ecd9b3cbc40052debe32acffe3"
+  },
+  "hurewicz_retrieval": {
+    "url": "https://www.jstor.org/stable/pdf/1968151.pdf",
+    "http_status": 200,
+    "content_type": "text/html",
+    "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "article_bytes": false
+  }
+}
