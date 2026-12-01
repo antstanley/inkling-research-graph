@@ -3553,6 +3553,7 @@
 - [Dual-View Visual Contextualization for Web Navigation](source-5fd5c12dab10707d1819a65c77ef8caee4bec7ef91b855f1f42d0dd3c1e7be6f.md) - Complete extracted-text review.
 - [MobileExperts: A Dynamic Tool-Enabled Agent Team in Mobile Devices](source-600f73473bc68d0bcec9860180dc365752c730aad6ac06dee00ed243051cba96.md) - Complete extracted-text review.
 - [The workweek is the best time to start a family -- A Study of GPT-2 Based Claim Generation](source-602bba7346fc39c80e96a39dd19a994d4b93d8ad1982e4840f7ea70d354fd46d.md) - Complete extracted-text review.
+- [STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving](source-6076afe6a9f774b7984c45dacb71627d45343f4c3690daca700880d30c412902.md) - Complete extracted-text review.
 - [A Short Study on Compressing Decoder-Based Language Models](source-6097ffc66ab7eb4cfaeebcf760dfaea1f09dfec623837c27becc444bbcb59682.md) - Complete extracted-text review.
 - [Goldilocks: Just-Right Tuning of BERT for Technology-Assisted Review](source-60b65baa1b258ee6f5d26cb9be87da8d99d2986f46506bdf43846b6a0eecc17c.md) - Complete extracted-text review.
 - [MixKD: Towards Efficient Distillation of Large-scale Language Models](source-60f066c5c43dd2e1be961a48eda7836075f03e7aa06bc63065b55f7042b7d6da.md) - Complete extracted-text review.
