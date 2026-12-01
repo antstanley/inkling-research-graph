@@ -164,6 +164,7 @@
 - [Seeing stars: exploiting class relationships for sentiment categorization with respect to rating scales](W2163455955.md) - Complete extracted-text review.
 - [A Machine Learning Approach to Coreference Resolution of Noun Phrases](W2164455818.md) - Complete extracted-text review.
 - [High Throughput CABAC Entropy Coding in HEVC](W2167359416.md) - Complete extracted-text review.
+- [Attention, intentions, and the structure of discourse](W2167702024.md) - Complete extracted-text review.
 - [Neural Turing Machines](W2167839676.md) - Complete extracted-text review.
 - [Improving pronoun resolution using statistics-based semantic compatibility information](W2170167815.md) - Complete extracted-text review.
 - [Semi-supervised Sequence Learning](W2170973209.md) - Complete extracted-text review.
