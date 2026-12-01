@@ -4057,6 +4057,7 @@
 - [GUIDE: Graphical User Interface Data for Execution](source-b476cb9a36ab2c80dea5f978591a3a978313428fc91cbd96874cc7e750a4d7a2.md) - Complete extracted-text review.
 - [VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG](source-b4ab40c7623ddf162a61f63f4fa38dac3e81469096f6f114cfa65907be1fbbc5.md) - Complete extracted-text review.
 - [Cold-start Active Learning through Self-supervised Language Modeling](source-b4c101b49dd8f95a276630fd3402953254db9902580fd75cb776b342675296bb.md) - Complete extracted-text review.
+- [How Verb Subcategorization Frequencies Are Affected By Corpus Choice](source-b4ed76632274b9dedf9efc889332347df480f9cd849264b3c1e62988b7a4eef5.md) - Complete extracted-text review.
 - [Encoding Sequential Structure in Simple Recurrent Networks](source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05.md) - Complete extracted-text review.
 - [A Survey on Efficient Training of Transformers](source-b5111cb12214314088467254a658b3b74af08d6ab0734682ba3f08d20034e3d7.md) - Complete extracted-text review.
 - [UMBRELA: UMbrela is the (Open-Source Reproduction of the) Bing RELevance Assessor](source-b542fd2288f796d4cd48b3d6e2375ad41045b56c51e8a7089456dc6bc3c03ad2.md) - Complete extracted-text review.
@@ -4453,6 +4454,7 @@
 - [Dynamic-KGQA: A Scalable Framework for Generating Adaptive Question Answering Datasets](source-f636992e4f362df7f968c5017529e5ddc8f2341becb410b4f394293b39c53a71.md) - Complete extracted-text review.
 - [High Fidelity Neural Audio Compression](source-f644252431ad62a1985f2eb543af6517e96a4433c1d32fa933a4ff7001944a36.md) - Complete extracted-text review.
 - [Cloudy with high chance of DBMS: A 10-year prediction for Enterprise-Grade ML](source-f67dff368e12b48c60f7f267ee243ae8c33d8aed778fbffe2b0a3f9fe16c232d.md) - Complete extracted-text review.
+- [Open-Source LLMs for Text Annotation: A Practical Guide for Model Setting and Fine-Tuning](source-f69736408407feb3ac6658d855f68796c490842014fc74d3d02b481d0e14d8ed.md) - Complete extracted-text review.
 - [Generating Diverse Criteria On-the-Fly to Improve Point-wise LLM Rankers](source-f6a0f69de1443f237a8ce41bc035631cad320ebbae2f371560f0b4ea8ea2af7a.md) - Complete extracted-text review.
 - [Dynamic Neural Turing Machine with Continuous and Discrete Addressing Schemes](source-f6ac70f7292e566c969af1a8f75e062235f1e6a6a94a66b1ab91686188924b82.md) - Complete extracted-text review.
 - [Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation](source-f6c23640d9e67a92cd4339104a69d7c203a942bc0936ca04b838cf4c2c7d6cc6.md) - Complete extracted-text review.
