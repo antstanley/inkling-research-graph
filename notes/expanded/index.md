@@ -4420,6 +4420,7 @@
 - [Nearest Neighbor Pattern Classification](source-ebd5adaa5aa1d2ea7c01dc07ae9298a79e48df98ff6f9d7d5d07067f2f140d3a.md) - Complete extracted-text review.
 - [Enhancing Zero-shot Text-to-Speech Synthesis with Human Feedback](source-ebe4c2b44927098d1e270682d8d17886e89418be147e803b591bb4d9721f0da3.md) - Complete extracted-text review.
 - [Neural-Symbolic Learning and Reasoning: A Survey and Interpretation](source-ec0a6639afb8d4442d977305ffe4aca155f475ff0a041a70f039168bbf091874.md) - Complete extracted-text review.
+- [Large Automatic Learning, Rule Extraction, and Generalization](source-ec19a67c5b65f539c33a0cf44c74ce1fde4ac64b191bf72c73f496b3fc4cdd0c.md) - Complete extracted-text review.
 - [Bagging Predictors](source-ec626d569992dd9ca5ae1c066e99fe2b44c247f8fafbea704da7277cbace0e99.md) - Complete extracted-text review.
 - [Reset-Free Reinforcement Learning via Multi-Task Learning: Learning Dexterous Manipulation Behaviors without Human Intervention](source-eca2fce15c14b5b650de1385340f2e3a83fff5dc86ad205c85accd9f7869b014.md) - Complete extracted-text review.
 - [AdaMix: Mixture-of-Adaptations for Parameter-efficient Model Tuning](source-ecdbee165535f630f444686d1b7cd08ac6b8c3af477f9ed83ac86f3767097207.md) - Complete extracted-text review.
@@ -4481,6 +4482,7 @@
 - [VLM-Fuzz: Vision Language Model Assisted Recursive Depth-first Search Exploration for Effective UI Testing of Android Apps](source-f60a3b2b3f945a58e6f0543e83571a5d70201236e03292c7e87c2f1630713859.md) - Selected abstract passages.
 - [VisualAgentBench: Towards Large Multimodal Models as Visual Foundation Agents](source-f611076c3665de4f519e7c72d07e99cf6576757e5564e15220d921e3771d5172.md) - Complete extracted-text review.
 - [MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark](source-f61dcce65b0fa88ac118cc9821cabfe32f780ce86d9722f5025105d23df21085.md) - Complete extracted-text review.
+- [Experiments on Learning by Back Propagation](source-f62d37cf5688e1e5e87f6ad4f609477331f8ae4474456fc4a5f9276fefd85566.md) - Complete extracted-text review.
 - [Dynamic-KGQA: A Scalable Framework for Generating Adaptive Question Answering Datasets](source-f636992e4f362df7f968c5017529e5ddc8f2341becb410b4f394293b39c53a71.md) - Complete extracted-text review.
 - [High Fidelity Neural Audio Compression](source-f644252431ad62a1985f2eb543af6517e96a4433c1d32fa933a4ff7001944a36.md) - Complete extracted-text review.
 - [Cloudy with high chance of DBMS: A 10-year prediction for Enterprise-Grade ML](source-f67dff368e12b48c60f7f267ee243ae8c33d8aed778fbffe2b0a3f9fe16c232d.md) - Complete extracted-text review.
@@ -4521,6 +4523,7 @@
 - [Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images](source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a.md) - Source-linked findings.
 - [AutoGUI: Scaling GUI Grounding with Automatic Functionality Annotations from LLMs](source-fc9787653c8ec5c9b08ce428f78acc84c5b82691e14c233b1322ae47ff0bc8f5.md) - Complete extracted-text review.
 - [Knowledge Editing for Large Language Models: A Survey](source-fcc2bfeee61668797d704b1dca7a56ee6b2e6bd13309c03c8fd96455dfc4b797.md) - Complete extracted-text review.
+- [Exploiting Tractable Substructures in Intractable Networks](source-fcd9923a7a06774eb3e4db68156840f5a19513050702a1f0ff5bab8c255c4137.md) - Complete extracted-text review.
 - [LearnAct: Few-Shot Mobile GUI Agent with a Unified Demonstration Benchmark](source-fce8277a054e6c6e1a7ad58529c7e2d4275909c236cf2f0aecedac29ca03fcb3.md) - Complete extracted-text review.
 - [WEPO: Web Element Preference Optimization for LLM-based Web Navigation](source-fcfb1caa5ab43a8e3f2152557b75122cb5dc899e4e3c8e70da7e0463c1573718.md) - Complete extracted-text review.
 - [PalmTree: Learning an Assembly Language Model for Instruction Embedding](source-fd456c3b7d864fdb728dcbde2ea04544eef56a69ca043a1e10444ecee5a9c3b8.md) - Complete extracted-text review.
