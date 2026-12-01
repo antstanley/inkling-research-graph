@@ -3341,6 +3341,7 @@
 - [LLaST: Improved End-to-end Speech Translation System Leveraged by Large Language Models](source-3774fc3474b0f4a6b83dd6d442b6a1846699bb92f345a426753f8806430fa6eb.md) - Complete extracted-text review.
 - [A Theory of Label Propagation for Subpopulation Shift](source-37964437e4ce7e50df3fba51a6ee236da3ba013f9ae8259a6b6a057b5483260d.md) - Complete extracted-text review.
 - [Language Models are General-Purpose Interfaces](source-379ce0a351f77b3cb93eecd590b71068e8aeb216ac1cc39dcfeeebf1ff450556.md) - Complete extracted-text review.
+- [Queries and Concept Learning](source-37a85ad7e2d35dd37ecb757f96a944d4fddace746d0b6c55be29072cff1459da.md) - Complete extracted-text review.
 - [AppAgent: Multimodal Agents as Smartphone Users](source-37c5017f0f666ae8689d5a49fee28cc36869dd6ef4325a76b67c4c721297ac83.md) - Complete extracted-text review.
 - [ChatGPT MT: Competitive for High- (but not Low-) Resource Languages](source-37d2039328912af39726be0e3bd62c41b59d95e914c9a3cdf22f3842490a9d30.md) - Complete extracted-text review.
 - [Editing Large Language Models: Problems, Methods, and Opportunities](source-37ff364628d549087b3503e04fa1ae49f241459a2768026fdb9718b5b8da23a7.md) - Complete extracted-text review.
@@ -3421,6 +3422,7 @@
 - [Image-based Recommendations on Styles and Substitutes](source-44d421d5d1c1706dec391ce23ade3278bf3e423b7eef84bbb8f4d603315ccd99.md) - Complete extracted-text review.
 - [Turning Tables: Generating Examples from Semi-structured Tables for Endowing Language Models with Reasoning Skills](source-44debf3291b66296138f296c47162ef93062d0d4df9178b3d059a689455ff67c.md) - Complete extracted-text review.
 - [KroneckerBERT: Learning Kronecker Decomposition for Pre-trained Language Models via Knowledge Distillation](source-44e92bce93cd52d2292d22967f6b69ef7bbb3589e2b444516710313df9414199.md) - Complete extracted-text review.
+- [Language Identification in the Limit](source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a.md) - Source-linked findings.
 - [Repository-Level Prompt Generation for Large Language Models of Code](source-44f4900f8b244913cf266004df74ce9392fa5fa2a388b9d8461b917c13c95fe3.md) - Complete extracted-text review.
 - [Discriminative Active Learning](source-44f8a1bac8ac350ee1a4c520dfdae4d160606a78345369c12b3543cffb587c8a.md) - Complete extracted-text review.
 - [Serving Models, Fast and Slow: Optimizing Heterogeneous LLM Inferencing Workloads at Scale](source-4525d2de47ef21e8f06c0abb26aad2938386990570beab2a62cae533d78e9224.md) - Complete extracted-text review.
@@ -4582,6 +4584,7 @@
 - [Otter: A Multi-Modal Model with In-Context Instruction Tuning](source-fefa0f38e38e7f983701815b907f74597682ec74aa376d05453c7122f2d6af03.md) - Complete extracted-text review.
 - [An overview of 11 proposals for building safe advanced AI](source-ff3325d51adf7742bd3a63b56b6b0974a095b3c09e6b6411c57ea5504587dad2.md) - Complete extracted-text review.
 - [GPTVoiceTasker: LLM-Powered Virtual Assistant for Smartphone](source-ff82784ef3c190493e992f8c22686a99f38517fc5de48f81c400db12bf587d63.md) - Complete extracted-text review.
+- [A Theory of the Learnable](source-ff98c71dddd5aef2a3903db88beda83a3aa42751c7763b80f9dcb7190bea4895.md) - Complete extracted-text review.
 - [PBNR: Prompt-based News Recommender System](source-ffa50bfe368305812624020824950e7c9b12109071f6c2f91eaecd9444aecc18.md) - Complete extracted-text review.
 - [Fine-Tuning Large Vision-Language Models as Decision-Making Agents via Reinforcement Learning](source-ffc5b7a7b058b04caefd1ce497a2f11a8a35e9c89055cc4e8c816e653afb3b37.md) - Complete extracted-text review.
 - [Digi-Q: Learning VLM Q-Value Functions for Training Device-Control Agents](source-ffd5061d123f23a49adb89fc652adb4bcb0fb9a21031cf97e42ec7dadc8d82d2.md) - Complete extracted-text review.
