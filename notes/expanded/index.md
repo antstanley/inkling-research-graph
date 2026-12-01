@@ -3505,6 +3505,7 @@
 - [Self-Supervised Pretraining Improves Self-Supervised Pretraining](source-515978c2117de7057f7852ff26f722f10c89be95ef8924567f96a4878c8ada47.md) - Complete extracted-text review.
 - [CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges](source-515ca0fffcca73de965398730128ddbe94027adca62ccbb080092a00a8156956.md) - Complete extracted-text review.
 - [NExT-QA:Next Phase of Question-Answering to Explaining Temporal Actions](source-51c53dd6984bdd7c552666e8396321099a65ce87752fa64e2410e3dfc9a14e46.md) - Complete extracted-text review.
+- [Lessons from a Restricted Turing Test](source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d.md) - Source-linked findings.
 - [QuIP: 2-Bit Quantization of Large Language Models With Guarantees](source-52443c32818e43e6776ec658da59d49cb4250ec984275156e9ce29350cf81fcb.md) - Complete extracted-text review.
 - [Physics of Language Models: Part 3.1, Knowledge Storage and Extraction](source-527ee381f1505264051a7c8d9402473344dbacb5dc058a39ffadeb363797d918.md) - Complete extracted-text review.
 - [MiDashengLM: Efficient Audio Understanding with General Audio Captions](source-52b8c6f560f8b1d6109a97b879b3712de0576c913dcfe24ed5322d7f80998a90.md) - Complete extracted-text review.
@@ -4061,6 +4062,7 @@
 - [N-Gram Nearest Neighbor Machine Translation](source-ab0345db153ad1fa3d7ea9734c4be0875e861989a9fce2e6857595556a68e920.md) - Complete extracted-text review.
 - [A Systematic Literature Review of Automated Techniques for Functional GUI Testing of Mobile Applications](source-ab2e78c5c8d57bdf725fe0bef16bf521f71de5654f17efba150c85d37d04338c.md) - Complete extracted-text review.
 - [Are Autonomous Web Agents Good Testers?](source-ab32e66ae803e8afe8f4b3ce2eaada5a32aa916b931703da1d14b7709fb20866.md) - Complete extracted-text review.
+- [Lessons from a Restricted Turing Test](source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e.md) - Complete extracted-text review.
 - [AgentRewardBench: Evaluating Automatic Evaluations of Web Agent Trajectories](source-ab387ccad8924f888c48b70e9201d2415f0ae6ab6f1bd63ab9152345bda08c3d.md) - Complete extracted-text review.
 - [Hidden Stratification Causes Clinically Meaningful Failures in Machine Learning for Medical Imaging](source-ab3a01ad0c615f70d8fc0c381280115776cdfe71bb77de5dfea78b81f21a9482.md) - Complete extracted-text review.
 - [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](source-ab4b0e014cac33a87ecbe7f5c51fad0b17f5c5729705050ef1cb043732b900fb.md) - Complete extracted-text review.
