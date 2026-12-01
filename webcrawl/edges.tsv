@@ -57,6 +57,8 @@ https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/
 https://aclanthology.org/X93-1001.pdf	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
 https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf	https://hdl.handle.net/1721.1/6171	linked from note
+https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf	https://ijcai.org/proceedings/1969/22	linked from note
 https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://is.mpg.de/ei/publications/1509	linked from note
 https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://www.aoml.noaa.gov/ftp/pub/phod/thacker/SSAmanifoldPapers/SchoelkopfSmolaMueller1996.pdf	linked from note
 https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -218,6 +220,7 @@ https://arxiv.org/pdf/physics/9701026	https://gaussianprocess.org/gpml/chapters/
 https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/records/925sy-akr15/files/SMYnc97.pdf?download=1	https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	linked from note
 https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
 https://bard.google.com/	https://gemini.google.com/	redirect
 https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf	https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	linked from note
@@ -238,10 +241,14 @@ https://claude.com/blog/research	https://claude.com/resources/articles/research	
 https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
 https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf#page=35	https://openlibrary.org/books/OL2400814M/Perceptrons	Broomhead and Lowe p35 reference 18 identifies the 1988 expanded Perceptrons edition; the cited printing is unresolved
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/151740	Technical Report TR-271 physical p4 states that it reproduces the same-title September 1972 MIT doctoral thesis. This catalogue identifies the thesis separately.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	MIT’s related November 1972 catalogue identifies Working Paper WP-47. The catalogue and TR-271 describe reproductions of the September thesis.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	The related November 1972 MIT WP-47 catalogue initially returned HTTP 429 after two redirects. Rosenfeld’s printed p14 [13] names Technical Report TR-271.
 https://cs.brown.edu/courses/csci1950-f/cuts.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
 https://cs.brown.edu/courses/csci1950-f/cuts.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=625	https://nr.no/en/publication/955970	MacKay names exact 1997 report 917 second edition and verifies the edition cited at the GPML locator.
+https://cse.unl.edu/~choueiry/Documents/Allen-CACM1983.pdf	https://ijcai.org/proceedings/1983/180	linked from note
 https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://academic.oup.com/jrsssb/issue/36/2	linked from note
 https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
 https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
@@ -344,6 +351,7 @@ https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://www.microsoft.com/en-us/res
 https://haoxintu.github.io/files/7-code2vec%20Learning%20Distributed%20Representations%20of%20Code.pdf	https://link.springer.com/chapter/10.1007/978-3-642-03013-0_14	linked from note
 https://hdl.handle.net/1721.1/41205	https://hdl.handle.net/1721.1/151740	MIT describes the November report as a reproduction of Waltz’s September doctoral thesis. The separate thesis catalogue records a missing leaf in its copy.
 https://hdl.handle.net/1721.1/41205	https://hdl.handle.net/1721.1/151740	Related September 1972 MIT thesis catalogue entry on a distinct Handle. The first retrieval reached a different MIT landing and returned HTTP 429.
+https://hedibert.org/wp-content/uploads/2013/12/1974Besag.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
 https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf	https://cs.brown.edu/courses/csci1950-f/cuts.pdf	linked from note
 https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf	https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	linked from note
 https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -353,6 +361,7 @@ https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/tran
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
 https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
 https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ijcai.org/proceedings/1971/0063.pdf	https://ijcai.org/proceedings/1971/34	linked from note
 https://ijcai.org/proceedings/1995/0136.pdf#page=1	http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	The archived IJCAI table of contents preserves the historical title variant Using Decision Trees for Conference Resolution at printed page 1050. The 1995 proceedings PDF gives the correct title and ends at printed page 1055.
 https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -395,6 +404,7 @@ https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkli
 https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
 https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf#page=1	https://open.rijkswaterstaat.nl/@182192/albatross-learning-based-transportation	Official Rijkswaterstaat catalogue for the 2000 EIRASS book
 https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
+https://pages.stat.wisc.edu/~wahba/stat860public/pdf1/micchelli.interpolation.86.pdf	https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	linked from note
 https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	https://papers.nips.cc/paper_files/paper/1989/hash/d1c38a09acc34845c6be3a127a5aacaf-Abstract.html	linked from note
@@ -403,13 +413,22 @@ https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b6908
 https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f522747e-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://cdn.openai.com/papers/gpt-4-system-card.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://cdn.openai.com/papers/gpt-4.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003	linked from note
 https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11250216/fullTextXML	linked from note
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972	linked from note
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003	https://api.crossref.org/works/10.1145/3593013.3594102	linked from note
 https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1988/file/a97da629b098b75c294dffdc3e463904-Paper.pdf	https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa84fee5656d9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/4588e674d3f0faf985047d4c3f13ed0d-Paper.pdf	https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/7cce53cf90577442771720a370c3c723-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1996/file/ae5e3ce40e0404a45ecacaaf05e5f735-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1996/file/e53a0a2978c28872a4505bdb51db06dc-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1999/file/2451041557a22145b3701b0184109cab-Paper.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/1999/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -422,6 +441,7 @@ https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
 https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
 https://research.nvidia.com/publication/2023-09_verilogeval-evaluating-large-language-models-verilog-code-generation	https://github.com/NVlabs/verilog-eval	NVIDIA publication metadata directly links the public VerilogEval repository
+https://roke.eecs.ucf.edu/Reading/Papers/variational%20MCMC.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
 https://sites.google.com/site/shaneabergsma	http://old-site.clsp.jhu.edu/~sbergsma/ItBank/index.html	The author’s Code/Data section explicitly labels this destination It-Bank and links it as data for the identical 2008 paper.
 https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
 https://stat.cmu.edu/tr/tr809/tr809.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
@@ -467,10 +487,9 @@ https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFil
 https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://hdl.handle.net/1802/6054	linked from note
 https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://jair.org/index.php/jair/article/download/10457/25068	linked from note
 https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=5601&itemFileId=8645	linked from note
-https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://hdl.handle.net/1721.1/41205	linked from note
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	linked from note
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
-https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	The related November 1972 MIT WP-47 catalogue initially returned HTTP 429 after two redirects. Rosenfeld’s printed p14 [13] names Technical Report TR-271.
-https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	MIT’s related November 1972 catalogue identifies Working Paper WP-47. The catalogue and TR-271 describe reproductions of the September thesis.
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	Rosenfeld, Hummel and Zucker [13] cite the original November 1972 MIT AI Lab Technical Report TR-271.
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://www.cs.columbia.edu/~waltz/papers.html	Rosenfeld [13] cites two shorter versions. Waltz’s author publication list links the Winston chapter and lists the Yeh chapter as 1976, pages 468–529.
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=699	http://www.netlib.org/lapack	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
@@ -494,11 +513,13 @@ https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.cs.colum
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
 https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
 https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html	https://www.cs.columbia.edu/~waltz/papers.html	linked from note
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73	https://www.doc.ic.ac.uk/~shm/MI/mi6.html	Waltz’s reference 1 names Huffman in Machine Intelligence 6. The Imperial College contents lists the original chapter at printed p295.
 https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/74022334/mods	Library of Congress confirms the 1975 McGraw-Hill book that contains Waltz’s chapter, ISBN 0070710481.
 https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/74022334/mods	linked from note
 https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/75004517/mods	Library of Congress confirms the 1976 Prentice-Hall edition of the Yeh book, ISBN 0130393053. Rosenfeld’s reference prints 1975.
 https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/75004517/mods	linked from note
 https://www.cs.columbia.edu/~waltz/papers.html	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/papers.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
 https://www.cs.columbia.edu/~waltz/papers.html	https://www.cs.columbia.edu/~waltz/waltzCV.pdf	linked from note
 https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
@@ -512,6 +533,7 @@ https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://cs.uwaterloo.ca/~yboy
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	http://www.ime.usp.br/~pablo	Physical page 98 reference [17] gives the author’s university site as the location of the 1997 work by Ferrari, Gubitoso and Neves. The exact 1997 document remains to be located.
 https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	https://www.ime.usp.br/~pablo/abstracts/fgn.html	Veksler reference 17 identifies the title and authors. The same-author USP abstract provides a verified shorter route to the related 1998 source. The exact 1997 manuscript remains unresolved.
+https://www.doc.ic.ac.uk/~shm/MI/mi6.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
 https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	https://www.doi.org/the-identifier/resources/handbook	linked from note
 https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
 https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	linked from note
@@ -524,6 +546,7 @@ https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.micros
 https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
 https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.labri.fr/perso/courcell/Textes1/MSOL01%281990%29.pdf	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	linked from note
 https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
 https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/	https://github.com/microsoft/codeplan	Microsoft publication metadata directly links the public CodePlan repository
 https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits/	https://github.com/Microsoft/msrc-dpu-learning-to-represent-edits	Official Microsoft Research author page directly links the public project repository
@@ -765,5 +788,3 @@ notes/web/depth-first-path.md	https://eriskii.net/research/inkling-ikv	linked fr
 notes/web/depth-first-path.md	https://github.com/Eriskii/erisinky	linked from note
 notes/web/depth-first-path.md	https://github.com/Eriskii/inkling-ikv	linked from note
 notes/web/depth-first-path.md	https://github.com/openclaw/openclaw	linked from note
-https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	Rosenfeld, Hummel and Zucker [13] cite the original November 1972 MIT AI Lab Technical Report TR-271.
-https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/151740	Technical Report TR-271 physical p4 states that it reproduces the same-title September 1972 MIT doctoral thesis. This catalogue identifies the thesis separately.

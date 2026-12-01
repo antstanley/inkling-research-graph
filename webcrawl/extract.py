@@ -316,6 +316,7 @@ def markdown_links(text):
 
 
 def usable_target(base, raw_url, anchor):
+    raw_url = (raw_url or "").strip(" \t\r\n")
     if not raw_url or raw_url.startswith("#") or not anchor:
         return None, "", False
     try:
