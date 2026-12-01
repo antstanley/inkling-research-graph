@@ -3143,6 +3143,7 @@
 - [On Computable Numbers, with an Application to the Entscheidungsproblem. A Correction](source-1532642529edf13ce4fe64e1f85d95fc68fa915348088b6938e0836efc30715d.md) - Complete extracted-text review.
 - [The Linear Representation Hypothesis and the Geometry of Large Language Models](source-154682aed6f2de87add6ab9c71a1350717443d442b7f6be403f0e21e96c972da.md) - Complete extracted-text review.
 - [E-ANT: A Large-Scale Dataset for Efficient Automatic GUI NavigaTion](source-15813f05897e7fcf37e6dd541c0384110d5ba9e0e7c72f6268fe209d9dfad049.md) - Complete extracted-text review.
+- [Active Semantic Networks as a Model of Human Memory](source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a.md) - Complete extracted-text review.
 - [Exploring The Landscape of Distributional Robustness for Question Answering Models](source-15cc541de83812f25d9bb8f98d4136c47a7fca3ed5b5216d753e0ff196b9eeee.md) - Complete extracted-text review.
 - [A Glitch in the Matrix? Locating and Detecting Language Model Grounding with Fakepedia](source-15f3a4a35fba6405c598b122368d316d50b399711b66cdf4a3dce1c8c29e472e.md) - Complete extracted-text review.
 - [GUI Testing Arena: A Unified Benchmark for Advancing Autonomous GUI Testing Agent](source-160866a87a563e4a9ee086fb7bfe63bf3f0f8463b22c473681fd479bea5b39b2.md) - Complete extracted-text review.
@@ -4093,6 +4094,7 @@
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](source-af923726bbd0b0c677af6ae665b854053c7f89b4141a6586d2e83145e22a915b.md) - Complete extracted-text review.
 - [AllHands: Ask Me Anything on Large-scale Verbatim Feedback via Large Language Models](source-afb6e7a7fd3bf6629fdc7daf711ec2c1a8213ddc169b74df8abfb1c370ddffb1.md) - Complete extracted-text review.
 - [Model Assertions for Monitoring and Improving ML Models](source-afe0158f1f429d9dbe47a060bbc112bec9623c2d9a9670bc88b2143c36c6711e.md) - Complete extracted-text review.
+- [The List Set Generator: A Construct for Evaluating Set Expressions](source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36.md) - Complete extracted-text review.
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](source-b080fb9041e429788cf629cf02fd66aaa68ea26aae55cf24a6129aca80d639dd.md) - Complete extracted-text review.
 - [Latent State Estimation Helps UI Agents to Reason](source-b0a21fc16125cac7f9f6fda1e1789354acb9d28cce618216fa3b8ecee620dbcf.md) - Complete extracted-text review.
 - [Do Language Models Have Beliefs? Methods for Detecting, Updating, and Visualizing Model Beliefs](source-b0b4e8681030fb42a7f81e7c3163aa22d730e38912b20822d29d064b8b4cf3c5.md) - Complete extracted-text review.
@@ -4153,6 +4155,7 @@
 - [GUI Agents with Foundation Models: A Comprehensive Survey](source-b74294b80f0f6de2afd375fc55f155ad1a4924aeaf72ea197b101413d2367935.md) - Complete extracted-text review.
 - [Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](source-b7448327bcb9e43408edeb4638f190c04538acb0951e2b61d8893b05ec083186.md) - Complete extracted-text review.
 - [Contrastive estimation reveals topic posterior information to linear models](source-b768400e33f06029abf50aa89ad6888761bcc3b7ebe392483ab1478de80aa588.md) - Complete extracted-text review.
+- [Generation as Parsing from a Network into a Linear String](source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d.md) - Complete extracted-text review.
 - [CLUTRR: A Diagnostic Benchmark for Inductive Reasoning from Text](source-b7b994f4f1dd819b5a420005896188eaef919313e5045b8e1e88a224367102b3.md) - Complete extracted-text review.
 - [AndroidEnv: A Reinforcement Learning Platform for Android](source-b7e3d1583270e837f1ae32d370f5af1a6b1b66155c8409702e52bb763ed39976.md) - Complete extracted-text review.
 - [Alpha-CLIP: A CLIP Model Focusing on Wherever You Want](source-b7e73b64db389b07249787ddfe645b5c349163c915e3282d911d6dc661e86924.md) - Complete extracted-text review.
@@ -4586,6 +4589,7 @@
 - [LearnAct: Few-Shot Mobile GUI Agent with a Unified Demonstration Benchmark](source-fce8277a054e6c6e1a7ad58529c7e2d4275909c236cf2f0aecedac29ca03fcb3.md) - Complete extracted-text review.
 - [WEPO: Web Element Preference Optimization for LLM-based Web Navigation](source-fcfb1caa5ab43a8e3f2152557b75122cb5dc899e4e3c8e70da7e0463c1573718.md) - Complete extracted-text review.
 - [PalmTree: Learning an Assembly Language Model for Instruction Embedding](source-fd456c3b7d864fdb728dcbde2ea04544eef56a69ca043a1e10444ecee5a9c3b8.md) - Complete extracted-text review.
+- [A Net Structure Based Relational Question Answerer: Description and Examples](source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6.md) - Complete extracted-text review.
 - [RetGen: A Joint Framework for Retrieval and Grounded Text Generation Modeling](source-fe6e2075e6b29db072195e2adb00f3ca32ca279a19ebacbb8028b3611eb8b36c.md) - Complete extracted-text review.
 - [Self-Paced Learning for Neural Machine Translation](source-febb4028e4fab6fd1b323f8eed5cb7d443d0fc607ffffbca7571c5e4771a752d.md) - Complete extracted-text review.
 - [Otter: A Multi-Modal Model with In-Context Instruction Tuning](source-fefa0f38e38e7f983701815b907f74597682ec74aa376d05453c7122f2d6af03.md) - Complete extracted-text review.
