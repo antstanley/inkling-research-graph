@@ -61,6 +61,7 @@
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
 - [Roofline: An Insightful Visual Performance Model for Multicore Architectures](W2002555321.md) - Complete extracted-text review.
 - [Calculating the Singular Values and Pseudo-Inverse of a Matrix](W2005423095.md) - Complete extracted-text review.
+- [Boolean Algebras and Their Application to Topology](W2005606571.md) - Source-linked findings.
 - [MARS: Mobile Application Relaunching Speed-Up through Flash-Aware Page Swapping](W2005697616.md) - Complete extracted-text review.
 - [Understanding natural language](W2005814556.md) - Complete extracted-text review.
 - [Reproducible Research in Computational Science](W2008985174.md) - Complete extracted-text review.
@@ -2985,6 +2986,7 @@
 - [Illuminating search spaces by mapping elites](W758372786.md) - Complete extracted-text review.
 - [The Ubuntu Dialogue Corpus: A Large Dataset for Research in Unstructured Multi-Turn Dialogue Systems](W836999996.md) - Complete extracted-text review.
 - [LSUN: Construction of a Large-scale Image Dataset using Deep Learning with Humans in the Loop](W967544008.md) - Complete extracted-text review.
+- [A fast learning algorithm for deep belief nets](source-00272fd8ba055cbbd0ce7271dbec8040cd2756257951bc87d286abe205c12127.md) - Complete extracted-text review.
 - [Improved GUI Grounding via Iterative Narrowing](source-003a53b5271da9cab6dcda6520d0d2130608f91aa297c35f6c9586b93a25247a.md) - Complete extracted-text review.
 - [Theoretical Analysis of Self-Training with Deep Networks on Unlabeled Data](source-00b3f2115ec9f26525d140ae1f6c615bebf1b6f6604c08f2485a8bf2794329dc.md) - Complete extracted-text review.
 - [Stacked What-Where Auto-encoders](source-00e2c3bdd629fdf676a0b6cd142b2dd9246e85d6b3113d1656f3775e889d7c36.md) - Complete extracted-text review.
@@ -3886,6 +3888,7 @@
 - [Zero-Shot Entity Linking by Reading Entity Descriptions](source-9463daf5ba4d52a540e20acac4f0d86a30f47852c20a90525cca345684d0af2f.md) - Complete extracted-text review.
 - [BLEURT: Learning Robust Metrics for Text Generation](source-94786c9f65f79af4e36013a2e253f7c5c76042a85b6d52ffa137957f84d9cb08.md) - Complete extracted-text review.
 - [A Summary on GUI Agents with Foundation Models Enhanced by Reinforcement Learning](source-9538664a1e5d198460fae5f7effa4e6cc2941a339403d1749deef487f83584dc.md) - Complete extracted-text review.
+- [Topological Representations of Distributive Lattices and Brouwerian Logics](source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1.md) - Complete extracted-text review.
 - [FedMobileAgent: Training Mobile Agents Using Decentralized Self-Sourced Data from Diverse Users](source-9550856cd16e298fb1ecbe52e5211a3a7951900be26ae684cb0d553033a6125a.md) - Complete extracted-text review.
 - [The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation](source-958c3e7a0c1eadfe624b29eafb532a6568f6594cccdd4f2f10012055a5a910b5.md) - Selected abstract passages.
 - [AgentStudio: A Toolkit for Building General Virtual Agents](source-95eb99e1a7cb58c260a1730cab4f259c72f5cb90c0ca774381f4b04367da9dfb.md) - Complete extracted-text review.
@@ -4353,6 +4356,7 @@
 - [LlamaTouch: A Faithful and Scalable Testbed for Mobile UI Task Automation](source-dda3e870153b3b1d89adace81d37f89aa4cf05e66435cacb7b4b2e5f423c5f22.md) - Complete extracted-text review.
 - [A Convolutional Neural Network for Modelling Sentences](source-ddbdbd2fa63d607f7c98c6b7a4a0a0711aa9fdae1c5cace6040d411a8620f4e5.md) - Complete extracted-text review.
 - [Widget Captioning: Generating Natural Language Description for Mobile User Interface Elements](source-dde2fb3a706fe7a4b4492ad1c4f264b4fb1f63d71568259283e86e6cdb17cc2a.md) - Complete extracted-text review.
+- [Regression and Classification Using Gaussian Process Priors](source-ddf14c86554d187bb71a1aeac64dcafb700e3cdec7b28d1a72d4b2c0604b4108.md) - Complete extracted-text review.
 - [Long Context vs. RAG for LLMs: An Evaluation and Revisits](source-de70fde8921847bf69012661177b9b32d293bb947f342eaead893211686110b0.md) - Complete extracted-text review.
 - [Speech-MASSIVE: A Multilingual Speech Dataset for SLU and Beyond](source-de7be7f8ca1509ba127492222f02d78af3d124d4051326d21959cbdeb9d764f3.md) - Complete extracted-text review.
 - [AI Agents for Computer Use: A Review of Instruction-based Computer Control, GUI Automation, and Operator Assistants](source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2.md) - Complete extracted-text review.
