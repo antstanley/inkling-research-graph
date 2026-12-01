@@ -59,6 +59,7 @@
 - [Optimizing GPU energy efficiency with 3D die-stacking graphics memory and reconfigurable memory interface](W1990962327.md) - Complete extracted-text review.
 - [Joint unsupervised coreference resolution with Markov logic](W1992967856.md) - Complete extracted-text review.
 - [The role of emotion in believable agents](W1993584577.md) - Complete extracted-text review.
+- [A heuristic program to solve geometric-analogy problems](W1994565286.md) - Complete extracted-text review.
 - [Learning Attitudes and Attributes from Multi-aspect Reviews](W2001259128.md) - Complete extracted-text review.
 - [Roofline: An Insightful Visual Performance Model for Multicore Architectures](W2002555321.md) - Complete extracted-text review.
 - [Calculating the Singular Values and Pseudo-Inverse of a Matrix](W2005423095.md) - Complete extracted-text review.
@@ -4247,6 +4248,7 @@
 - [Extending Machine Language Models toward Human-Level Language Understanding](source-c8751c1c86b04a0625ad4bf8976794c7b803186decead615a4d2aa9f60c5fa89.md) - Complete extracted-text review.
 - [The Importance of Suppressing Domain Style in Authorship Analysis](source-c8a23941e8960eb6cd3bb294c5ac2ad54d24223d2f0a525172c7bbaffc31bcfa.md) - Complete extracted-text review.
 - [Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity](source-c8a2fda6a795b47f6d8dd6b4910e6554137753d88ae9134f8e5683721823d42f.md) - Complete extracted-text review.
+- [A Net Structure for Semantic Information Storage, Deduction and Retrieval](source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72.md) - Complete extracted-text review.
 - [On the Similarity of Circuits across Languages: a Case Study on the Subject-verb Agreement Task](source-c8f7cd8fdd9d7747ed2adfdc8cc0e3f728c5a4be501cdd84fc663f11f1d504bf.md) - Complete extracted-text review.
 - [Learning Syllogism with Euler Neural-Networks](source-c908199f3e82b30eed18a1f25badf097d07fdc4772054922471333b0b7808267.md) - Complete extracted-text review.
 - [Kernel and Rich Regimes in Overparametrized Models](source-c923ca38e3d77072eafb010ecb7ee5371bc6cc5b2d4d3b9f784e60923617187e.md) - Complete extracted-text review.
@@ -4474,6 +4476,7 @@
 - [Octo-planner: On-device Language Model for Planner-Action Agents](source-ee46ebdc100faace857eda74ab481a5a5cc7681536c4cf93c5a91288f46c7ffb.md) - Complete extracted-text review.
 - [HybridQA: A Dataset of Multi-Hop Question Answering over Tabular and Textual Data](source-ee8b02749a847497ff908fc1eb2f1ba6401ee9e4db48337e0ff13fd9caedb4aa.md) - Complete extracted-text review.
 - [BAE: BERT-based Adversarial Examples for Text Classification](source-ee9f4cfd9a53eeba1709d55c7dfb6de056538e0748e76c0bdd0f716ca6400d6e.md) - Selected abstract passages.
+- [Expanding the Utility of Semantic Networks Through Partitioning](source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c.md) - Complete extracted-text review.
 - [Learning N:M Fine-grained Structured Sparse Neural Networks From Scratch](source-ef2b1d98fc87039f48c169ea05f373cdec10d2aff55700e45cdaeff84ed4f5ba.md) - Complete extracted-text review.
 - [Meta-learning via Language Model In-context Tuning](source-ef2e6a08aa3153e7b56e3f4a45c310a7e9a25202be5f4ce947d0b1591b3c2b98.md) - Complete extracted-text review.
 - [ViMo: A Generative Visual GUI World Model for App Agent](source-ef5ec11a508fe94b9b285a762e4433d9de2cff4fd4894e59062870109dd86e61.md) - Complete extracted-text review.
