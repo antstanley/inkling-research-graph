@@ -3153,6 +3153,7 @@
 - [Neurosymbolic Diffusion Models](source-1b4590f69df698f957282a48f6ae660c1410c3122b366a62ab3560dc92395722.md) - Source-linked findings.
 - [Biased Importance Sampling for Deep Neural Network Training](source-1b634a2ce11b2f8ca4656bcb858e791b40594872d9d6280be185811b1a34b776.md) - Complete extracted-text review.
 - [Hello Again! LLM-powered Personalized Agent for Long-term Dialogue](source-1bcd7a701b0833978986462c39f34fca33bac0dab596d851bd8c77a7dd7dfa2f.md) - Complete extracted-text review.
+- [Case-based Reasoning for Natural Language Queries over Knowledge Bases](source-1bd7f42f25d91b0c5133b23f02aa13bddbda879a5898a2a36f42e8dfafb4cc02.md) - Complete extracted-text review.
 - [Zero-Shot Next-Item Recommendation using Large Pretrained Language Models](source-1bde45d05669376f6eeabccf24a22ccbf02d418c318f85c025ddd1a41c2685f0.md) - Complete extracted-text review.
 - [Stochastic Optimization of Sorting Networks via Continuous Relaxations](source-1c0e69e0cd72fc2bc44deface126c022085acbf03f128819ee4ab78a2d408899.md) - Complete extracted-text review.
 - [UFO2: The Desktop AgentOS](source-1c6c11db011d243d2434f083e59dcfafd5d69b560e7753042b61a8e9976b8204.md) - Complete extracted-text review.
@@ -3325,6 +3326,7 @@
 - [Interpreting Neural Networks through the Polytope Lens](source-3c2bb1394de4b46fdde004db74b3d772132d51b7c3f1f8261c6c5514ec815ca3.md) - Complete extracted-text review.
 - [Dynamic Sparse No Training: Training-Free Fine-tuning for Sparse LLMs](source-3c2e47e5d9f92400fadca1191c1ba6c6db7e178c71fa163d34a47d9aec36be0f.md) - Complete extracted-text review.
 - [Deep Visual-Semantic Alignments for Generating Image Descriptions](source-3c2fb262438efce301a3ec87f52ec691949d756d3eb8717b758bb1e2a6e4b1b4.md) - Complete extracted-text review.
+- [AI Transparency in the Age of LLMs: A Human-Centered Research Roadmap](source-3c30dfb55ec32c4429ecb3172496a036aaf337a76c3d43e39843ca74f0cef49e.md) - Complete extracted-text review.
 - [Rhyme-aware Chinese lyric generator based on GPT](source-3c4fcbeef5680dd14818c8af55a4b99efc0add611f616ec0118ee6b2c72ac651.md) - Complete extracted-text review.
 - [Regularization and nonlinearities for neural language models: when are they needed?](source-3c5ef1f4930121f7b59e0f4acbfd1d9ec7003e31bd71e08d8a2dfb191987373e.md) - Complete extracted-text review.
 - [Maximizing Parallelism in Distributed Training for Huge Neural Networks](source-3cd0b72ba32d676461de5e2c3f3debf4603bf93e3a73581215981c58f73ee267.md) - Complete extracted-text review.
@@ -4048,6 +4050,7 @@
 - [TPTU-v2: Boosting Task Planning and Tool Usage of Large Language Model-based Agents in Real-world Systems](source-b6021a5e8290620aa08d7d7fc5874efb8e9cc9859a2b9fc5fa016e6c3c9fea26.md) - Complete extracted-text review.
 - [Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models](source-b60375c8a56a4aa94cfaffe1bf7bec37262600d7aee8b5d4bd4ea49b1292a650.md) - Complete extracted-text review.
 - [Prompt-Based Abstention Fails Under Misleading Context: A Controlled Study of Small Frozen RAG Models](source-b604270cb863d7b22a62c9fc786e7fa50421ebd25d90bc11e4ebd94b3cef0a22.md) - Complete extracted-text review.
+- [Does Writing with Language Models Reduce Content Diversity?](source-b615dfb9e7fc20f5e9082d736cd595a723ca214f9722416a6fc33b24037ac0f2.md) - Complete extracted-text review.
 - [Implicit regularization for deep neural networks driven by an Ornstein-Uhlenbeck like process](source-b61e3d319b7556d9e0d4464321ff4c3e9ed12d97e99aefd121414b070e32b577.md) - Complete extracted-text review.
 - [Text Understanding with the Attention Sum Reader Network](source-b652dfb57fb74c14a299be98ae7dfed023fb96063a2dcf45a2bfc7a5ac188289.md) - Complete extracted-text review.
 - [Learning to Count Objects in Natural Images for Visual Question Answering](source-b6b2d42727c010b2bf1f1ffd8ab5f5521f5ff76179ac932c115178967aea441f.md) - Complete extracted-text review.
@@ -4345,6 +4348,7 @@
 - [Explorations of Self-Repair in Language Models](source-e66ee89fa63401ce1cdf7cdbf1a9856eb4c4dedf3801cff6025273789d4f972d.md) - Complete extracted-text review.
 - [All That's 'Human' Is Not Gold: Evaluating Human Evaluation of Generated Text](source-e6aa388fb28109f3bd5cca7fc9da9817671f1cfb45f89aec20ef83ad8a9166a8.md) - Complete extracted-text review.
 - [Breaking the Data Barrier -- Building GUI Agents Through Task Generalization](source-e70e623b0535b1f664b997751795ea3a874dc4a67b6c83538e6bd809edd9e3a0.md) - Complete extracted-text review.
+- [PullNet: Open Domain Question Answering with Iterative Retrieval on Knowledge Bases and Text](source-e723c50bf8f7f95c12c39eaa88d8b7cfa39ef9d62693c86e53b877c986581aec.md) - Complete extracted-text review.
 - [Dataset Decomposition: Faster LLM Training with Variable Sequence Length Curriculum](source-e767bf7fe401937773fdd9aeb44a7b8dcfd9a64bf0ac2b0d78142690d8e1cf60.md) - Complete extracted-text review.
 - [Measuring Faithfulness in Chain-of-Thought Reasoning](source-e79c6c667f4a130898ba42d1a204cadab4b7c963f40fb0f5c2b05d43786216f0.md) - Complete extracted-text review.
 - [Semi-Supervised Learning with Ladder Networks](source-e7e4cc8c69f7fe84f62f404f91996b6ccb434aa504d1e5f59f17dbb67b182715.md) - Complete extracted-text review.
