@@ -8,6 +8,7 @@
 - [VAX-11/780: A Virtual Address Extension to the DEC PDP-11 Family](W1501021587.md) - Complete extracted-text review.
 - [Show, Attend and Tell: Neural Image Caption Generation with Visual Attention](W1514535095.md) - Complete extracted-text review.
 - [An Introduction to Variational Methods for Graphical Models](W1516111018.md) - Complete extracted-text review.
+- [Determining verb phrase referents in dialogs](W1521314354.md) - Complete extracted-text review.
 - [Adam: A Method for Stochastic Optimization](W1522301498.md) - Complete extracted-text review.
 - [One billion word benchmark for measuring progress in statistical language modeling](W1539309091.md) - Complete extracted-text review.
 - [Learning First-Order Horn Clauses from Web Text](W1543747524.md) - Complete extracted-text review.
@@ -113,8 +114,10 @@
 - [Kernel-based pronoun resolution with structured syntactic knowledge](W2121028468.md) - Complete extracted-text review.
 - [TAGME: on-the-fly annotation of short text fragments (by wikipedia entities)](W2123142779.md) - Complete extracted-text review.
 - [The Stanford CoreNLP Natural Language Processing Toolkit](W2123442489.md) - Complete extracted-text review.
+- [D-theory: talking about talking about trees](W2124102576.md) - Complete extracted-text review.
 - [CueFlik: interactive concept learning in image search](W2124332348.md) - Complete extracted-text review.
 - [Unsupervised models for coreference resolution](W2124700572.md) - Complete extracted-text review.
+- [A Syntactic Approach to Discourse Semantics](W2125651364.md) - Complete extracted-text review.
 - [Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks](W2126004407.md) - Complete extracted-text review.
 - [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](W2126209950.md) - Complete extracted-text review.
 - [Neural networks and physical systems with emergent collective computational abilities.](W2128084896.md) - Complete extracted-text review.
@@ -138,6 +141,7 @@
 - [Fast approximate energy minimization via graph cuts](W2143516773.md) - Complete extracted-text review.
 - [Learning joint query interpretation and response ranking](W2144886574.md) - Complete extracted-text review.
 - [High-precision identification of discourse new and unique noun phrases](W2145020046.md) - Complete extracted-text review.
+- [The intonational structuring of discourse](W2145054858.md) - Complete extracted-text review.
 - [EM works for pronoun anaphora resolution](W2145208835.md) - Complete extracted-text review.
 - [The Uncommon Denominator: A Proposal for Consistent Reporting of Pronoun Resolution Results](W2145964553.md) - Complete extracted-text review.
 - [Providing a unified account of definite noun phrases in discourse](W2146213370.md) - Complete extracted-text review.
@@ -155,6 +159,7 @@
 - [Domain adaptation with structural correspondence learning](W2158108973.md) - Complete extracted-text review.
 - [Word Representations: A Simple and General Method for Semi-Supervised Learning](W2158139315.md) - Complete extracted-text review.
 - [Hierarchical Bayesian Models for Applications in Information Retrieval](W2158150544.md) - Complete extracted-text review.
+- [Speech acts and rationality](W2158467128.md) - Complete extracted-text review.
 - [Evaluation tool for rule-based anaphora resolution methods](W2159767973.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
 - [The Fast Downward Planning System](W2161414194.md) - Complete extracted-text review.
