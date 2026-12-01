@@ -3460,6 +3460,7 @@
 - [LLM-Powered GUI Agents in Phone Automation: Surveying Progress and Prospects](source-4d4b8386ff5eb5b5a1fd3d1a283771ee51bea5c2c434a0dda811a381e83e91e0.md) - Complete extracted-text review.
 - [A Human-AI Comparative Analysis of Prompt Sensitivity in LLM-Based Relevance Judgment](source-4dae565434499a6aa01d4147c3513a12771c5b3c204aada42f57826c55dcefc7.md) - Complete extracted-text review.
 - [A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity](source-4db2d89f0618a956f5beb33b153bac4ca6acc8d0add1f724dd40e09f18d0cc16.md) - Complete extracted-text review.
+- [Generating Semantic Descriptions From Drawings of Scenes With Shadows](source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c.md) - Source-linked findings.
 - [MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models](source-4dded91431d022e2ba22547bcab2bc9b1a023077df9a1663705ddddc6a0f7ab0.md) - Complete extracted-text review.
 - [Show Your Work: Improved Reporting of Experimental Results](source-4de06041a5f1bd47c356480108d663ddf9599446e30c80a2bf74345308648d59.md) - Complete extracted-text review.
 - [From Recognition to Cognition: Visual Commonsense Reasoning](source-4e0b542f32b32961d62f9e26cd216d15d6d65bd4f27906698e203cb8fc7f4e05.md) - Complete extracted-text review.
