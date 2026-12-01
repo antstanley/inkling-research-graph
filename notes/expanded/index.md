@@ -3100,6 +3100,7 @@
 - [Top-KAST: Top-K Always Sparse Training](source-10acace3e15726710c123eb709c2c57169e4f69d4f58ea5e3929f6d51fc4cfa2.md) - Complete extracted-text review.
 - [RAP: Retrieval-Augmented Planning with Contextual Memory for Multimodal LLM Agents](source-10c617459d31cadd6c8e3373a0fbfaa35e7f776deeccb5ad689939e9a39407be.md) - Complete extracted-text review.
 - [Bias and Fairness in Large Language Models: A Survey](source-10fc02c86b29433b9d12a958bc676acbb21a6de37b7a83d157973768264e30ed.md) - Complete extracted-text review.
+- [Sur le problème de la mesure](source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10.md) - Source-linked findings.
 - [Topic Augmented Neural Response Generation with a Joint Attention Mechanism](source-11458eb0cdc0e4a191ec3e40866cf7a10f614dd672966e78898edba5c86673e1.md) - Complete extracted-text review.
 - [Contrastive Learning Inverts the Data Generating Process](source-1150b0481ed9ad47abf7a4d519787c377581a1bce12ccb8f152b4988eb042c8e.md) - Complete extracted-text review.
 - [A Survey of Large Language Models in Medicine: Progress, Application, and Challenge](source-115df71376f5df8b543fdbc02eebc4ae1bc28d80233dcf270ce0c67808bd74e9.md) - Complete extracted-text review.
@@ -3251,6 +3252,7 @@
 - [PAC-Bayesian Stochastic Model Selection](source-281b2559b8b87b0065978fb4863c13f673838c4cd839ae26969a8955da3abfc7.md) - Complete extracted-text review.
 - [SLURP: A Spoken Language Understanding Resource Package](source-285c8f7586d485699c64529f404d4fff3abf91c723f05d3fcf7fb978db1d8a2d.md) - Complete extracted-text review.
 - [DoctorGLM: Fine-tuning your Chinese Doctor is not a Herculean Task](source-285f1db32ca487f491d5d626cf081f9b86be6e3d1fcfbc0f7f840ad1bb121825.md) - Complete extracted-text review.
+- [Macroscopic diffusive fluctuations for generalized hard rods dynamics](source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523.md) - Complete extracted-text review.
 - [AGI Is Coming... Right After AI Learns to Play Wordle](source-28ae411b95df9ad8334ada7649251047c33f584c230f9d86e299b11612ee44be.md) - Complete extracted-text review.
 - [True Few-Shot Learning with Language Models](source-28dbba4323eae526389cf81e3c03aeb7a7087c05b80dcade6d8d2ff2d342d178.md) - Complete extracted-text review.
 - [WavLLM: Towards Robust and Adaptive Speech Large Language Model](source-291ed13dc933b28e60e37e72a437cd8fdfe6553d10bfb4a271be59311ac2ba95.md) - Complete extracted-text review.
@@ -3259,6 +3261,7 @@
 - [Understanding the exploding gradient problem](source-2a66deb3055031f99820c83de0e4788aa8aa6cbb671b19e3c64eccbe11f457aa.md) - Complete extracted-text review.
 - [Optimising Synchronisation Times for Mobile Devices](source-2a93bcc4b250872fc0f1487874b2b6123bb08755fe78b304a0a82f84b0f183cc.md) - Complete extracted-text review.
 - [Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](source-2aad80c1e8ccfa26e22cbbb2e8163b79c6f8be5c49779f1119bf1ac93444037a.md) - Complete extracted-text review.
+- [Concerning functions of sets](source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49.md) - Source-linked findings.
 - [A Survey on Large Language Model Hallucination via a Creativity Perspective](source-2b62abe6a6bc54949de708c2be6accf7e520eb30c13612045e25368ec7e599df.md) - Complete extracted-text review.
 - [Self-Diagnosis and Self-Debiasing: A Proposal for Reducing Corpus-Based Bias in NLP](source-2bd48c9b30169d10694e134defdc88176e1e8ef5ce71e095f870a1c3ffc6f811.md) - Complete extracted-text review.
 - [Pointing the Unknown Words](source-2bf4fd10f5c2d24194c969535fcc3e1e38d47865244778b4c78ce7c6500a42ae.md) - Complete extracted-text review.
@@ -4117,6 +4120,7 @@
 - [Learning to Count Objects in Natural Images for Visual Question Answering](source-b6b2d42727c010b2bf1f1ffd8ab5f5521f5ff76179ac932c115178967aea441f.md) - Complete extracted-text review.
 - [ThreeDWorld: A Platform for Interactive Multi-Modal Physical Simulation](source-b6c17d53e37a095cfcf4602e895b881722f473c33dd391b74f9f78da4e9af1e3.md) - Complete extracted-text review.
 - [Predicting Attention Sparsity in Transformers](source-b6c842da8a69ae56c70e222f79b2ddd9c5dcc9a433bc406c1f6691000040ac49.md) - Complete extracted-text review.
+- [Sur une généralisation du problème de la mesure](source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62.md) - Source-linked findings.
 - [Text Editing by Command](source-b6fc465dff813b357641ea75c0581eb0b6d748b15246cc97e338e81cb66694c0.md) - Complete extracted-text review.
 - [The LLM Surgeon](source-b711a03d4be5cbb83e65c4c9d7242a914143ac3fbaf6d239b6e9ffdeb6eef056.md) - Complete extracted-text review.
 - [API Agents vs. GUI Agents: Divergence and Convergence](source-b723551a1b0dfaff7129ee054415e12f696a76ee4f43100933a8d230e3d9f583.md) - Complete extracted-text review.
