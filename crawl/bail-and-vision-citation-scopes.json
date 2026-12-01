@@ -1,0 +1,154 @@
+{
+  "scope": [
+    [
+      "W6891925823",
+      "https://doi.org/10.1073/pnas.2314021121",
+      "https://arxiv.org/html/2501.06322v1#bib.bib12",
+      "Original bibliography entry gives Bail, the complete article title and exact PNAS volume, issue and article number.",
+      2,
+      "W4396781199"
+    ],
+    [
+      "W4396781199",
+      "https://doi.org/10.1145/3531146.3533088",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003/#r69",
+      "Original printed reference 69 agrees with the Crossref publisher deposit for Weidinger et al., FAccT 2022 pp214–229.",
+      3,
+      "W4283170666"
+    ],
+    [
+      "W2908460759",
+      "https://arxiv.org/abs/1409.0575",
+      "https://arxiv.org/pdf/1901.01753v3#page=21",
+      "Reference [3] gives the 2014 arXiv family. September v1 and December v2 both match the citation year, and the exact cited revision is unresolved.",
+      3,
+      "doi:10.48550/arXiv.1409.0575"
+    ],
+    [
+      "W2775461895",
+      "source-9f896c407b51c3011b4533b9b659bca5ffdd67aac00ac01ad118fd44c0635c19",
+      "https://arxiv.org/pdf/1712.00409v1#page=15",
+      "The original bibliography gives January 2015 and the exact arXiv identifier. The official submission history identifies v3 as the sole January 2015 revision.",
+      3,
+      "source-9f896c407b51c3011b4533b9b659bca5ffdd67aac00ac01ad118fd44c0635c19"
+    ],
+    [
+      "W2908460759",
+      "source-5034f7e83589cd2b5b472d5ed2b29e56d6efafdab282864285eb50e17b8e6c48",
+      "https://arxiv.org/pdf/1901.01753v3#page=21",
+      "Reference [2] prints the full original author list, arXiv 1512.03385 and 2015. The official arXiv registration has a sole v1.",
+      3,
+      "source-5034f7e83589cd2b5b472d5ed2b29e56d6efafdab282864285eb50e17b8e6c48"
+    ],
+    [
+      "doi:10.48550/arXiv.1409.0575",
+      "source-03242279e262a0831e5260dac6c8bf5b37a3b065919d2a61bba81f8cee9fbf3f",
+      "https://arxiv.org/abs/1409.0575v2",
+      "December 2014 v2 is a reviewed representative of the arXiv family. The citing entry also permits September v1.",
+      4,
+      "source-03242279e262a0831e5260dac6c8bf5b37a3b065919d2a61bba81f8cee9fbf3f"
+    ],
+    [
+      "doi:10.48550/arXiv.1512.03385",
+      "source-5034f7e83589cd2b5b472d5ed2b29e56d6efafdab282864285eb50e17b8e6c48",
+      "https://arxiv.org/abs/1512.03385v1",
+      "Official arXiv registration identifies the sole preprint revision. CVPR 2016 is a distinct proceedings record.",
+      4,
+      "source-5034f7e83589cd2b5b472d5ed2b29e56d6efafdab282864285eb50e17b8e6c48"
+    ]
+  ],
+  "source_sha256": {
+    "https://arxiv.org/html/2501.06322v1#bib.bib12": "179e5de454a703490c44221b949d113beb5b80f67ba3ed6e52918994954a0499",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003/#r69": "15b5c4dd8bcd0847840a2a6863d3ef4e6509bd4d73580d04088f13f6da29c2b0",
+    "https://arxiv.org/pdf/1901.01753v3#page=21": "dd47d961249b0328d8d9e88801cdb7a74da6a8224dc08f0d23da7d6f79fa766c",
+    "https://arxiv.org/pdf/1712.00409v1#page=15": "4cc7cacb63fcd85586d27f6e8032e085b03f3040997c31a444e52607d69c26e9"
+  },
+  "datacite_sha256": {
+    "1409.0575": "2fc2f5d7db351f4dacf4af70fd96b3d3e7b9411f7e4390f83e5e39beefeec0ca",
+    "1512.03385": "a30a1948a0f64395f25333a8ccc23c3e69380385b249e9a33e7d56a275e2c2b6"
+  },
+  "crossref_sha256": {
+    "10.1145/3531146.3533088": "fc87ef8f26a234e2351eef882991fb36b80aace1b4cef020c6dea5b838677ebb",
+    "10.1145/3593013.3594102": "4923e50fc2a56d196c5c40df2a0794342249f9e8bb050d4225fa487733c346cb"
+  },
+  "exclusions": [
+    [
+      "W4396781199",
+      "https://doi.org/10.1145/3593013.3594102",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003/#r69",
+      "incorrect DOI supplied by the repository reference formatter",
+      "The exact reference text identifies Weidinger et al., FAccT 2022, pages 214–229. The inserted DOI identifies a different FAccT 2023 paper on pages 1599–1608."
+    ],
+    [
+      "W4396781199",
+      "W4380365787",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW4393407269%7CW4393924569%7CW4393967771%7CW4393968927%7CW4393969415%7CW4394007603%7CW4394593136%7CW4394638297%7CW4394642489%7CW4394647444%7CW4394656839%7CW4394698525%7CW4394708144%7CW4394708663%7CW4394709684%7CW4394745423%7CW4394769323%7CW4394781039%7CW4394805586%7CW4394828156%7CW4394867219%7CW4394948198%7CW4394971452%7CW4394972055%7CW4394973009%7CW4394973219%7CW4394973457%7CW4394998532%7CW4394998727%7CW4394998968%7CW4395064704%7CW4395064792%7CW4395065207%7CW4395065783%7CW4395106409%7CW4395112660%7CW4395117348%7CW4395443230%7CW4395474395%7CW4395479837%7CW4395482887%7CW4395659194%7CW4395686609%7CW4395686786%7CW4396570393%7CW4396623762%7CW4396633994%7CW4396648991%7CW4396668654%7CW4396718093%7CW4396758674%7CW4396758707%7CW4396773007%7CW4396781199%7CW4396815596%7CW4396819299%7CW4396821494%7CW4396822035%7CW4396822345%7CW4396822569%7CW4396870811%7CW4396905893%7CW4396945500%7CW4396982329%7CW4397024360%7CW4397049097%7CW4398143508%7CW4398156940%7CW4398191705%7CW4398239219%7CW4398757454%7CW4398836644%7CW4399061648%7CW4399114997%7CW4399115375%7CW4399150944%7CW4399151678%7CW4399174383%7CW4399175194%7CW4399214892%7CW4399317989%7CW4399391136%7CW4399393261%7CW4399399885%7CW4399401005%7CW4399414358%7CW4399448194%7CW4399452094%7CW4399453677%7CW4399454157%7CW4399455140%7CW4399487171%7CW4399511707%7CW4399511904%7CW4399554253%7CW4399557965%7CW4399596941%7CW4399597845%7CW4399598242%7CW4399601909&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution to a different work",
+      "The exact reference text identifies Weidinger et al., FAccT 2022, pages 214–229. The inserted DOI identifies a different FAccT 2023 paper on pages 1599–1608."
+    ]
+  ],
+  "independent_native_parents": 6,
+  "corrected_unrelated_publication_depth": 5,
+  "depth_changes": [
+    [
+      "W2958256483",
+      5,
+      6
+    ],
+    [
+      "W3047027698",
+      5,
+      6
+    ],
+    [
+      "W3111870364",
+      5,
+      6
+    ],
+    [
+      "W3193066552",
+      5,
+      6
+    ],
+    [
+      "W3211201700",
+      5,
+      6
+    ],
+    [
+      "W3213021941",
+      5,
+      6
+    ],
+    [
+      "W4225272053",
+      5,
+      6
+    ],
+    [
+      "W4320702157",
+      5,
+      6
+    ],
+    [
+      "W4380365787",
+      4,
+      5
+    ],
+    [
+      "W4396815674",
+      5,
+      6
+    ],
+    [
+      "W4402978077",
+      5,
+      6
+    ]
+  ],
+  "image_net_pins": {
+    "representative_2014": "source-03242279e262a0831e5260dac6c8bf5b37a3b065919d2a61bba81f8cee9fbf3f",
+    "exact_january_2015": "source-9f896c407b51c3011b4533b9b659bca5ffdd67aac00ac01ad118fd44c0635c19"
+  },
+  "resnet_sole_preprint": "source-5034f7e83589cd2b5b472d5ed2b29e56d6efafdab282864285eb50e17b8e6c48"
+}

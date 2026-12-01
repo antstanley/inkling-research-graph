@@ -1,0 +1,36 @@
+{
+  "pinned_destination": "https://arxiv.org/abs/1406.1078v3",
+  "registry_sha256": "aa6a41317bfec88ccc05c4f440e4f69e8c2ac6d09be24e1fce92b9a565b53f84",
+  "citing_proofs": [
+    {
+      "work": "W2970903692",
+      "arxiv": "1910.07467v1",
+      "page": 10,
+      "sha256": "a38ab771022fc10525d2b6b23de40307b2ca7b2bf463f5219da6a0ba1c41225f"
+    },
+    {
+      "work": "W3008088841",
+      "arxiv": "2002.08155v4",
+      "page": 9,
+      "sha256": "e37b37a4c38dc0ad3ba46f8269458c7ba5a726f1fa67deaa027b07e9eb3618fa"
+    }
+  ],
+  "scope": [
+    [
+      "W2970903692",
+      "source-5d2c0200cfdb736e28ef00d82faf16f8ccaed6b39fd83c0eab771be93115f049",
+      "https://arxiv.org/pdf/1910.07467v1#page=10",
+      "Original bibliography gives the 2014 arXiv identifier with seven authors including Dzmitry Bahdanau, which uniquely matches v3. The six-author v1 and v2 and the later proceedings have independent scopes.",
+      3,
+      "source-5d2c0200cfdb736e28ef00d82faf16f8ccaed6b39fd83c0eab771be93115f049"
+    ],
+    [
+      "W3008088841",
+      "source-5d2c0200cfdb736e28ef00d82faf16f8ccaed6b39fd83c0eab771be93115f049",
+      "https://arxiv.org/pdf/2002.08155v4#page=9",
+      "Original bibliography gives the 2014 arXiv identifier with seven authors including Dzmitry Bahdanau, which uniquely matches v3. The six-author v1 and v2 and the later proceedings have independent scopes.",
+      3,
+      "source-5d2c0200cfdb736e28ef00d82faf16f8ccaed6b39fd83c0eab771be93115f049"
+    ]
+  ]
+}
