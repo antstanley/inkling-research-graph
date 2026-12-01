@@ -3923,6 +3923,7 @@
 - [GigaSpeech: An Evolving, Multi-domain ASR Corpus with 10,000 Hours of Transcribed Audio](source-97d45a40d0a57b4c333fad38f530b3fbe9971d9049e49fd14daecab819dae2cd.md) - Complete extracted-text review.
 - [Evaluating Large Language Models: A Comprehensive Survey](source-984291014fa0621fbb0915968123e3f9c79f4dd95bf2b5d4816ce51a48018386.md) - Complete extracted-text review.
 - [Cognitive Mirage: A Review of Hallucinations in Large Language Models](source-98968d2c22552e74a04d8e8584be059c1a1d58158104fc62763b681874b087f1.md) - Complete extracted-text review.
+- [Decomposition of a Visual Scene into Three-Dimensional Bodies](source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada.md) - Source-linked findings.
 - [Flash-LLM: Enabling Cost-Effective and Highly-Efficient Large Generative Model Inference with Unstructured Sparsity](source-98e57e4ba7527bdb09d58028dbff0bcd34f4fc2d53f47a2dfe64960f258e7223.md) - Complete extracted-text review.
 - [Active Learning for Convolutional Neural Networks: A Core-Set Approach](source-98eae6e023b375674c9efff06f8839ea07379a0e4a5c62335917274dff707926.md) - Complete extracted-text review.
 - [TinyClick: Single-Turn Agent for Empowering GUI Automation](source-98f5b95b7105606d0d29329c295da91e059e4f740dcd7fa7a2e4705c9374e22b.md) - Complete extracted-text review.
@@ -4319,6 +4320,7 @@
 - [Low-Rank Prune-And-Factorize for Language Model Compression](source-d66b52ad82a95ea279699ea4cbd3dec6bc019920aaf0dc4e4ae346349139e016.md) - Complete extracted-text review.
 - [Causal Analysis of Agent Behavior for AI Safety](source-d6714c54d7272bd38aa8d7ddccb240b2754952bef7604cf866aa2b791120b24c.md) - Complete extracted-text review.
 - [Scalable Learning of Safety Guarantees for Autonomous Systems using Hamilton-Jacobi Reachability](source-d6845a90a18df87125e7a3898d7127f3236458459c7857e1525b887dad18c2ae.md) - Complete extracted-text review.
+- [Learning, Generality and Problem-Solving](source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175.md) - Complete extracted-text review.
 - [Large Language Models Empowered Personalized Web Agents](source-d693533a8b4bdfac70aab1ca06ea6235e901c0868de2ebb331ef56dec53e6a40.md) - Complete extracted-text review.
 - [Beyond the Limits: A Survey of Techniques to Extend the Context Length in Large Language Models](source-d6d8427a568ccd4faaf9269377c223e8aea3ae0f3388311e4e9c10133c0dde3c.md) - Complete extracted-text review.
 - [Predictive Inequity in Object Detection](source-d6e6b230ab6774f7354e3de56b43facb2e18070c1ce6ae1f2e7c7e2d60252652.md) - Complete extracted-text review.
