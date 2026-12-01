@@ -71,8 +71,11 @@ def referral_restriction(url):
     ):
         return "Blogger interactive action"
     segments = set(path.split("/"))
-    if segments & ACTION_SEGMENTS and not segments & {"docs", "documentation", "guides", "reference"}:
+    account_actions = {segment.replace("_", "-") for segment in segments}
+    if account_actions & ACTION_SEGMENTS and not segments & {"docs", "documentation", "guides", "reference"}:
         return "account or consent action"
+    if host in {"help.github.com", "support.github.com"} and path == "/request/landing":
+        return "account or support request action"
     if any(
         (key.casefold() == "action" and value.casefold() in {"edit", "delete", "submit", "register", "subscribe", "unsubscribe"})
         or (key.casefold() == "share" and value)

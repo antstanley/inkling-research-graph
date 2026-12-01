@@ -474,6 +474,24 @@ def unavailable_redirect_reason(original, destination):
     return None
 
 
+def publisher_response_reason(destination, title, text):
+    host = destination.hostname
+    title = title.casefold()
+    if host == "copilot.com" and title == "microsoft copilot | sign in":
+        if "sign in to start chatting with copilot" in text.casefold():
+            return "Publisher response requires sign-in"
+    if host == "www.imo-official.org" and title == "page not found":
+        if "international mathematical olympiad" in text.casefold():
+            return "Publisher page not found"
+    if host == "www.mea.gov.in" and title == (
+        "404 | page not found | ministry of external affairs, government of india"
+    ):
+        visible = " ".join(re.sub(r"<[^>]+>", " ", unescape(text)).casefold().split())
+        if "the page you're looking for is unavailable" in visible:
+            return "Publisher page not found"
+    return None
+
+
 def ingest(db, url, body_path, metadata, *, cached=False):
     record = db.execute("SELECT depth, attempts FROM documents WHERE url = ?", (url,)).fetchone()
     if record is None:
@@ -523,7 +541,10 @@ def ingest(db, url, body_path, metadata, *, cached=False):
             parser.feed(text)
         title = " ".join(" ".join(parser.title_parts).split())
         links = parser.links
-        redirect_reason = unavailable_redirect_reason(original, destination)
+        redirect_reason = (
+            unavailable_redirect_reason(original, destination)
+            or publisher_response_reason(destination, title, text)
+        )
         forwarding_page = (
             host == "opennlp.sourceforge.net" and destination.path == "/"
             and title.casefold() == "redirect" and 'http-equiv="refresh"' in text.casefold()
