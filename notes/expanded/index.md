@@ -3504,6 +3504,7 @@
 - [QuIP: 2-Bit Quantization of Large Language Models With Guarantees](source-52443c32818e43e6776ec658da59d49cb4250ec984275156e9ce29350cf81fcb.md) - Complete extracted-text review.
 - [Physics of Language Models: Part 3.1, Knowledge Storage and Extraction](source-527ee381f1505264051a7c8d9402473344dbacb5dc058a39ffadeb363797d918.md) - Complete extracted-text review.
 - [MiDashengLM: Efficient Audio Understanding with General Audio Captions](source-52b8c6f560f8b1d6109a97b879b3712de0576c913dcfe24ed5322d7f80998a90.md) - Complete extracted-text review.
+- [Sur quelques propriétés caractéristiques des images d’ensembles](source-52d23729184830fc4847ddbe234cd2335d7926ddd6a4ca3522645633c46085f8.md) - Source-linked findings.
 - [Inception-v4, Inception-ResNet and the Impact of Residual Connections on Learning](source-52f5c295130ebd9b7844bebab20dafaa553cf0c04c91af9f07bf1abb03fb9c89.md) - Complete extracted-text review.
 - [Computationally Efficient Measures of Internal Neuron Importance](source-5308c8472819bc189e1cbf0ee70591b14e5a85f7c1982153dda7f2bb3c7880a5.md) - Complete extracted-text review.
 - [The Pushshift Reddit Dataset](source-53137ebc79940ab4c4351138c00ab8bb6acd00b8f0b3cd7b1ce191fcab4b1980.md) - Complete extracted-text review.
@@ -3636,6 +3637,7 @@
 - [UIBert: Learning Generic Multimodal Representations for UI Understanding](source-6888f62a1c0d79c3e031651efd3a0ccafa0dab5bcfe8142706742f64c53521ad.md) - Complete extracted-text review.
 - [Guiding Language Models of Code with Global Context using Monitors](source-688c23122607c033d2419b0d78a14eacac1b0f6ba8e3af47483b79d7dc5e8957.md) - Complete extracted-text review.
 - [Evaluating Judges as Evaluators: The JETTS Benchmark of LLM-as-Judges as Test-Time Scaling Evaluators](source-68bb46a70c23a00def748a2e760871fde3c37c735bb0f5a6c8825c03e7cd8b6b.md) - Complete extracted-text review.
+- [Macroscopic diffusive fluctuations for generalized hard rods dynamics](source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb.md) - Complete extracted-text review.
 - [Concrete Problems in AI Safety](source-6952ef4cce341b91d8a1b3ff612670071d1c988344a4ab1b56826bebfcc45a70.md) - Complete extracted-text review.
 - [Learning Chess Blindfolded: Evaluating Language Models on State Tracking](source-696458df061b95f2717ac1b3c18042be8fbb7d314b4b33dc942d041dd51d9327.md) - Complete extracted-text review.
 - [LLM With Tools: A Survey](source-69716c10b68bb3764d2943a254ae12f66dbf6805995a438ada45b07c2f77a224.md) - Complete extracted-text review.
@@ -4002,6 +4004,7 @@
 - [Highway Long Short-Term Memory RNNs for Distant Speech Recognition](source-a34914147112c2e750a8c56820f8094a06b7ede8a0baedaa807fb33abd5e537b.md) - Complete extracted-text review.
 - [When Does Contrastive Visual Representation Learning Work?](source-a3a3c88a2f3cae09b5d40239ba07d7f2b0ccf3b5c5208baef4b59761d5171eac.md) - Complete extracted-text review.
 - [A Survey on LLM-as-a-Judge](source-a3bf59c389a207790b0d9e16122bd34ab203818708d531eef9912b0c400f744e.md) - Complete extracted-text review.
+- [Quelques théorèmes généraux sur les images d’ensembles](source-a3ea8abde8dfbbc70aa1c2a1fb57c50c37d5f7258b60edd298fff59691a0bca6.md) - Source-linked findings.
 - [Scruples: A Corpus of Community Ethical Judgments on 32,000 Real-Life Anecdotes](source-a404786c960feddc5c5f0350d641d82f2dd4639c3e64f27073854e385bf2488f.md) - Complete extracted-text review.
 - [On Adversarial Bias and the Robustness of Fair Machine Learning](source-a466315ac728e61597240e97ca255f039e2821f7ec4956c4486401ee0f5e784d.md) - Complete extracted-text review.
 - [Capturing Structural Locality in Non-parametric Language Models](source-a48bc9350094609b5f1de0c58ab4b75ec06e3f934a6f72e7556e8c2e70576d91.md) - Complete extracted-text review.
