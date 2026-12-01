@@ -3140,6 +3140,7 @@
 - [Pattern Recognition and Machine Learning](source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a.md) - Complete extracted-text review.
 - [Measuring Progress in Dictionary Learning for Language Model Interpretability with Board Game Models](source-1503ade94c0d67f765f1947daf425bdf8af2970c5dc891df8bdf5844768dfd44.md) - Complete extracted-text review.
 - [From Text to Tactic: Evaluating LLMs Playing the Game of Avalon](source-150b8a0dd8e694b1a47f973e2b11809948dbf355041d83ea31cbbb8052db77bc.md) - Complete extracted-text review.
+- [On Computable Numbers, with an Application to the Entscheidungsproblem. A Correction](source-1532642529edf13ce4fe64e1f85d95fc68fa915348088b6938e0836efc30715d.md) - Complete extracted-text review.
 - [The Linear Representation Hypothesis and the Geometry of Large Language Models](source-154682aed6f2de87add6ab9c71a1350717443d442b7f6be403f0e21e96c972da.md) - Complete extracted-text review.
 - [E-ANT: A Large-Scale Dataset for Efficient Automatic GUI NavigaTion](source-15813f05897e7fcf37e6dd541c0384110d5ba9e0e7c72f6268fe209d9dfad049.md) - Complete extracted-text review.
 - [Exploring The Landscape of Distributional Robustness for Question Answering Models](source-15cc541de83812f25d9bb8f98d4136c47a7fca3ed5b5216d753e0ff196b9eeee.md) - Complete extracted-text review.
@@ -3288,6 +3289,7 @@
 - [Poisoning and Backdooring Contrastive Learning](source-2d59fdc0a00353c01425c0f6ea6ed7c70a22adbc8bef5881e710d02c263d69c2.md) - Selected abstract passages.
 - [PALM: Pre-training an Autoencoding&Autoregressive Language Model for Context-conditioned Generation](source-2d73cf6699d3177ca06a5e67e643e404335af3e34c2e8335bdda58d5ca78ed5f.md) - Complete extracted-text review.
 - [Puzzle: Distillation-Based NAS for Inference-Optimized LLMs](source-2daf0b7d863f55c0a9dd13b6886e98afa1ca04b158747d3b8b30609a43e3d062.md) - Complete extracted-text review.
+- [A Formal Theory of Inductive Inference. Part I](source-2e48e95df874e2691d8474378965efb49693b5b3c57962acd5c4d76f0f67e8ec.md) - Complete extracted-text review.
 - [HomoDistil: Homotopic Task-Agnostic Distillation of Pre-trained Transformers](source-2f0db697167c1182501313f0eb5b15b1e6fc105f1a2dca6e1db34d9bd10ff71e.md) - Complete extracted-text review.
 - [Discrete Diffusion in Large Language and Multimodal Models: A Survey](source-2f36f3829053d5f35efc7e5c0980763913dd0a2e05a66899dfed1fe589c0ff7f.md) - Complete extracted-text review.
 - [Data Selection for Language Models via Importance Resampling](source-2f8b83cce4d27373c6db719cf6e31b1266e5faac525bd9b554b8962cee09df56.md) - Complete extracted-text review.
@@ -3556,6 +3558,7 @@
 - [Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence](source-5a702836097de0474ee7376ae8dc6b1882d9d004d27dab178c15b965f10f7bae.md) - Complete extracted-text review.
 - [Implicit Representations of Meaning in Neural Language Models](source-5aa86c0cadd191e4115a579c8a712ad55e67b500732c97bb113d7e17051bfa07.md) - Complete extracted-text review.
 - [Fast Neural Networks with Circulant Projections](source-5adce902817f4e03934fe0f7a1afc7ca08b3394788afc8098e36f64a6b8213e6.md) - Complete extracted-text review.
+- [A Formal Theory of Inductive Inference. Part II](source-5b8a16963a9da5688de4029cf47c8111fea86cfebb6f372802f74e1bd6ba177c.md) - Complete extracted-text review.
 - [A Tourist Guide through Treewidth](source-5b8bb35781e50106640a2d64ded85ad8c0ca6582214488b19e53f9eb3eca73cf.md) - Complete extracted-text review.
 - [SyntaxShap: Syntax-aware Explainability Method for Text Generation](source-5b8e2a99db4ab65552f9c3f502fee910a7194eb26c34e799d284b8f1c8769a32.md) - Complete extracted-text review.
 - [Online Adaptation of Language Models with a Memory of Amortized Contexts](source-5b9571c8ebab7f964d91d516b1c13de6418bb891d7519f0fb8e0d04525196f72.md) - Complete extracted-text review.
@@ -3710,6 +3713,7 @@
 - [VoxCeleb2: Deep Speaker Recognition](source-74aaf4adeba195f0754159f92e49882ac16019901bb28c3039be8302de7da45e.md) - Complete extracted-text review.
 - [Rankers, Judges, and Assistants: Towards Understanding the Interplay of LLMs in Information Retrieval Evaluation](source-75079dd354eddb75a3bb75a72859210b1e0c83e7283ea76f6cc9d42693deb051.md) - Complete extracted-text review.
 - [A Universal Law of Robustness via Isoperimetry](source-753575a3830c1217fd49454607ab56761e94fa4a2f1067ca99fe8385d868d805.md) - Complete extracted-text review.
+- ["General Intelligence," Objectively Determined and Measured](source-75525c0e85e3f4b0495dfa0f36f045175570b80b7832ce8a16c79f470fb3278f.md) - Complete extracted-text review.
 - [Large Language Models can Learn Rules](source-75643132cdc3943ef4c35271159c0faaedbfcbdc66c1c13879759a281a15c999.md) - Complete extracted-text review.
 - [SALMONN: Towards Generic Hearing Abilities for Large Language Models](source-75b83b22ae74c4161bca96574dd8d72b53c45874bbb99d4cb09463d4bba46565.md) - Complete extracted-text review.
 - [FMint: Bridging Human Designed and Data Pretrained Models for Differential Equation Foundation Model](source-761ad222d4c40fb949bd5255150c781b037ece30fd5bd22074cf4b402dc2a084.md) - Complete extracted-text review.
@@ -4310,6 +4314,7 @@
 - [Parameter-Efficient Mixture-of-Experts Architecture for Pre-trained Language Models](source-d271ae157e6f447dbfc9b46be8d98725c443a0dda344f6681ffd691e6bd64fac.md) - Complete extracted-text review.
 - [Attribution Patching Outperforms Automated Circuit Discovery](source-d2887bcd7d4fb19875f073e1a1e07530b7c87977c852527e90d06392273a94a3.md) - Complete extracted-text review.
 - [Reweighted Proximal Pruning for Large-Scale Language Representation](source-d2a71e87a1f6713839dc48469397e47cdd47d3d72a510a114f6ec812cd2c83c1.md) - Complete extracted-text review.
+- [On Computable Numbers, with an Application to the Entscheidungsproblem](source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb.md) - Complete extracted-text review.
 - [NeRF-SLAM: Real-Time Dense Monocular SLAM with Neural Radiance Fields](source-d2af11e0d585eb9a7dc9a0e2a6256e4af1ec8633040eeb63a7c24e3a1719b0fc.md) - Complete extracted-text review.
 - [A corrective agentic hybrid RAG and an operations-grounded evaluation for a scientific facility](source-d2c55bacb05c05105f88cc3e235b9e3e289d34f9e8ba90295e03fb4f5c7cba88.md) - Complete extracted-text review.
 - [Integrating Large Language Models with Graphical Session-Based Recommendation](source-d2d11d8c22316d26a2116abbc51b56fe42544fc7be70afa995b77e846bf580b8.md) - Complete extracted-text review.
