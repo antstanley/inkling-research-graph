@@ -4268,6 +4268,7 @@
 - [A corrective agentic hybrid RAG and an operations-grounded evaluation for a scientific facility](source-d2c55bacb05c05105f88cc3e235b9e3e289d34f9e8ba90295e03fb4f5c7cba88.md) - Complete extracted-text review.
 - [Integrating Large Language Models with Graphical Session-Based Recommendation](source-d2d11d8c22316d26a2116abbc51b56fe42544fc7be70afa995b77e846bf580b8.md) - Complete extracted-text review.
 - [Prompt Learning for News Recommendation](source-d2efbf481a447c586a3411c00354f088eaaff43dac0ae46a47a42f9df36dcf04.md) - Complete extracted-text review.
+- [Self-Delimiting Neural Networks](source-d3daea4563fa263f0e56c3cf992f8f6e15e5766bf445d1c7a85c9ab0048e002d.md) - Complete extracted-text review.
 - [An overview of gradient descent optimization algorithms](source-d3f31f44c8f9924dd2f59d09b100b919a9a1f8ebdf68daad45036a187d816b61.md) - Complete extracted-text review.
 - [GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents](source-d3f55959e3b3fd8063150b3e33dfc6b7b3b37d8e115bcf8adfd85d6a5dc4f4e2.md) - Complete extracted-text review.
 - [Prompt Programming for Large Language Models: Beyond the Few-Shot Paradigm](source-d400bf00a894e70dafb85c175c49f7f3d65f90a0497827dcd7da43ac4b108069.md) - Complete extracted-text review.
@@ -4288,6 +4289,7 @@
 - [Training Large Language Models Efficiently with Sparsity and Dataflow](source-d61dfbf7517f0dab70153718c03a1ffdaac44511e6269d12372bc1b6dc9def5b.md) - Complete extracted-text review.
 - [Agent-Initiated Interaction in Phone UI Automation](source-d62d3b58ff409eaeac5717f6002b782f0dd26ca43eb727f6a8b60c7d9c9bc74c.md) - Complete extracted-text review.
 - [Language Tasks and Language Games: On Methodology in Current Natural Language Processing Research](source-d64e7448154a42c3a8a77f541936b0ef06d81e9157b9e53c3d69f1fb3dfe706c.md) - Complete extracted-text review.
+- [Neocognitron: A Self-organizing Neural Network Model for a Mechanism of Pattern Recognition Unaffected by Shift in Position](source-d655d5204a27e31c6af10d00054e997afd5cb6ea0d8296c3886ab4db625702e7.md) - Complete extracted-text review.
 - [Low-Rank Prune-And-Factorize for Language Model Compression](source-d66b52ad82a95ea279699ea4cbd3dec6bc019920aaf0dc4e4ae346349139e016.md) - Complete extracted-text review.
 - [Causal Analysis of Agent Behavior for AI Safety](source-d6714c54d7272bd38aa8d7ddccb240b2754952bef7604cf866aa2b791120b24c.md) - Complete extracted-text review.
 - [Scalable Learning of Safety Guarantees for Autonomous Systems using Hamilton-Jacobi Reachability](source-d6845a90a18df87125e7a3898d7127f3236458459c7857e1525b887dad18c2ae.md) - Complete extracted-text review.
@@ -4335,6 +4337,7 @@
 - [The Great Nugget Recall: Automating Fact Extraction and RAG Evaluation with Large Language Models](source-dc0cf0f65230c375f9dea472ea4956148eab4a0c96c53714dfdae53a75245e65.md) - Complete extracted-text review.
 - [WebCanvas: Benchmarking Web Agents in Online Environments](source-dc25f4f808b4f0872e3d0c0b6038b36f929f8a7990cb139061e5b01b8b2c3bd4.md) - Complete extracted-text review.
 - [Inferring Parameters and Structure of Latent Variable Models by Variational Bayes](source-dc46b2d24f01d4d4d8c320a399b429836dcf5c109e80b9673b2d35623df6f95f.md) - Source-linked findings.
+- [Microsoft COCO: Common Objects in Context](source-dc52f5d8c508c31d51754d0e60d967634bb9a30221165c97f5413c1d55969290.md) - Complete extracted-text review.
 - [On the Cross-lingual Transferability of Monolingual Representations](source-dc7976a047484db7a26e0cbf6f2cb3f696abf22d59b7282a953f401ad68d62ad.md) - Complete extracted-text review.
 - [FinLLMs: A Framework for Financial Reasoning Dataset Generation with Large Language Models](source-dcc47a5ae192ec7035fd058cbc51b9cd6b86fe7da42bf21c325be561cd4514f9.md) - Complete extracted-text review.
 - [Efficient tensor completion: Low-rank tensor train](source-dd089adf78586ff5e32287db09d9e95ecb1595b421ae553fde4cb7ce74891a36.md) - Complete extracted-text review.
@@ -4343,6 +4346,7 @@
 - [NILE : Natural Language Inference with Faithful Natural Language Explanations](source-dd69a8bdc98b46d586271ab618b9f6d69e74ed1e01056c1c17071be40f217888.md) - Complete extracted-text review.
 - [Monte Carlo Implementation of Gaussian Process Models for Bayesian Regression and Classification](source-dd7883f22ecb1ce5b1432d2ce91f280c09a5df654ebe7f987a9ecdf248b920ea.md) - Complete extracted-text review.
 - [LlamaTouch: A Faithful and Scalable Testbed for Mobile UI Task Automation](source-dda3e870153b3b1d89adace81d37f89aa4cf05e66435cacb7b4b2e5f423c5f22.md) - Complete extracted-text review.
+- [A Convolutional Neural Network for Modelling Sentences](source-ddbdbd2fa63d607f7c98c6b7a4a0a0711aa9fdae1c5cace6040d411a8620f4e5.md) - Complete extracted-text review.
 - [Widget Captioning: Generating Natural Language Description for Mobile User Interface Elements](source-dde2fb3a706fe7a4b4492ad1c4f264b4fb1f63d71568259283e86e6cdb17cc2a.md) - Complete extracted-text review.
 - [Long Context vs. RAG for LLMs: An Evaluation and Revisits](source-de70fde8921847bf69012661177b9b32d293bb947f342eaead893211686110b0.md) - Complete extracted-text review.
 - [Speech-MASSIVE: A Multilingual Speech Dataset for SLU and Beyond](source-de7be7f8ca1509ba127492222f02d78af3d124d4051326d21959cbdeb9d764f3.md) - Complete extracted-text review.
@@ -4352,6 +4356,7 @@
 - [CLIP-Nav: Using CLIP for Zero-Shot Vision-and-Language Navigation](source-df2b55d21a29546b4b1208fc9cec576e3a02c5af386e14beb64dc6f1e7d318c2.md) - Complete extracted-text review.
 - [QED: A Framework and Dataset for Explanations in Question Answering](source-df557b9f23f3453d320f85fd258fa2b17af86714c7db2e4fc5858054427a72c1.md) - Complete extracted-text review.
 - [Entropy-SGD: Biasing Gradient Descent Into Wide Valleys](source-df5c6e8bfdc150118125019164d11c87e9ec68b2c6e5cc7e7abbcead64bf5300.md) - Complete extracted-text review.
+- [Microsoft COCO: Common Objects in Context](source-dfb3a8d31f41bf7bec2766faf5c2cdcfbb2c0f8574109141d0811df68aa47a4c.md) - Complete extracted-text review.
 - [R-Judge: Benchmarking Safety Risk Awareness for LLM Agents](source-dfcfb25ce80924bc430fc8e354d7cd3e1d165999126c48d7bb7e4045d514a39d.md) - Complete extracted-text review.
 - [Invariant Risk Minimization](source-e00ac64cd421126843a1560cccde2cea9b357501eb89c9ca5f613346afeb5bf1.md) - Complete extracted-text review.
 - [Same Pre-training Loss, Better Downstream: Implicit Bias Matters for Language Models](source-e0374deb1d5a37369c7ccbadd51a907d456b41b0be6a18c6b27c4cb30132c837.md) - Complete extracted-text review.
