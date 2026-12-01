@@ -2507,6 +2507,7 @@
 - [Lexico: Extreme KV Cache Compression via Sparse Coding over Universal Dictionaries](W4405354486.md) - Complete extracted-text review.
 - [Phi-4 Technical Report](W4405354744.md) - Complete extracted-text review.
 - [StructuredRAG: JSON Response Formatting with Large Language Models](W4405425153.md) - Complete extracted-text review.
+- [Open-source LLMs for text annotation: a practical guide for model setting and fine-tuning](W4405552797.md) - Complete extracted-text review.
 - [How far are we to GPT-4V? Closing the gap to commercial multimodal models with open-source suites](W4405595839.md) - Complete extracted-text review.
 - [Efficient Knowledge Injection in LLMs via Self-Distillation](W4405625293.md) - Complete extracted-text review.
 - [HashAttention: Semantic Sparsity for Faster Inference](W4405627519.md) - Complete extracted-text review.
@@ -3024,6 +3025,7 @@
 - [Grammar as a Foreign Language](source-06a9a99e21217cf76e29aea8d20c583ee8801d82a274a835a7bad6d826007f7f.md) - Complete extracted-text review.
 - [Towards Internet-Scale Training For Agents](source-06bff5755b9471dfce8bcb1511538c5ff1e6534e7fed9328fe5f32bb0974e9b9.md) - Complete extracted-text review.
 - [Attacking Vision-Language Computer Agents via Pop-ups](source-06d50c918a025688fd28eabcae33fc8f61c53877e48ad9c047f23676a4c1f0e9.md) - Selected abstract passages.
+- [A New Algorithm for Energy Minimization with Discontinuities](source-06d890ea2dfce6163fa832e3dd48384170521a9a48ea0b18b00450ad1c1e16ba.md) - Complete extracted-text review.
 - [QAConv: Question Answering on Informative Conversations](source-0711ef062f85b200997df74acdec70513d01c3088ed15db20eb07a181e60c529.md) - Complete extracted-text review.
 - [RecMind: Large Language Model Powered Agent For Recommendation](source-071f5ebd910c3402673b7638d6b369ef75a024f235237804959e66de9f4a1f8e.md) - Complete extracted-text review.
 - [A Survey of the State of Explainable AI for Natural Language Processing](source-072fc972bfc4c9b1cc83fd8c5c6efb98e84b9691cfc08f22d97b069e37a33b2c.md) - Complete extracted-text review.
@@ -3349,6 +3351,7 @@
 - [Regularization and nonlinearities for neural language models: when are they needed?](source-3c5ef1f4930121f7b59e0f4acbfd1d9ec7003e31bd71e08d8a2dfb191987373e.md) - Complete extracted-text review.
 - [Maximizing Parallelism in Distributed Training for Huge Neural Networks](source-3cd0b72ba32d676461de5e2c3f3debf4603bf93e3a73581215981c58f73ee267.md) - Complete extracted-text review.
 - [Ada-LEval: Evaluating long-context LLMs with length-adaptable benchmarks](source-3cd2beac3770fa8a043f445af5a46abff5793cfdf95e257461d15186d7defff2.md) - Complete extracted-text review.
+- [A Logic of Implicit and Explicit Belief](source-3cd95bd171c3729ce6d706292884c095df76683ae461b6fd16416e0801842ff5.md) - Complete extracted-text review.
 - [Simfluence: Modeling the Influence of Individual Training Examples by Simulating Training Runs](source-3d3f08504476f5db329234cd2913e1806f89415d0bf4b667d69b4c6005649fbf.md) - Complete extracted-text review.
 - [GSCLIP : A Framework for Explaining Distribution Shifts in Natural Language](source-3d5786774a8666be7a63ab132a3fbc23e69c6089c09cfebcdbc159adb1657541.md) - Complete extracted-text review.
 - [Detoxifying Large Language Models via Knowledge Editing](source-3d9497e9c7a531f193c5c992756112676754b1171fd4231224296987e214d609.md) - Complete extracted-text review.
@@ -3458,6 +3461,7 @@
 - [Show Your Work: Improved Reporting of Experimental Results](source-4de06041a5f1bd47c356480108d663ddf9599446e30c80a2bf74345308648d59.md) - Complete extracted-text review.
 - [From Recognition to Cognition: Visual Commonsense Reasoning](source-4e0b542f32b32961d62f9e26cd216d15d6d65bd4f27906698e203cb8fc7f4e05.md) - Complete extracted-text review.
 - [An In-depth Survey of Large Language Model-based Artificial Intelligence Agents](source-4e24edb7291456f19e25bbb3d5afe3de19d2d032c7e4858ee8246dc058bfa140.md) - Complete extracted-text review.
+- [Taxonomic Reasoning](source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613.md) - Complete extracted-text review.
 - [Should ChatGPT be Biased? Challenges and Risks of Bias in Large Language Models](source-4ee95462b5401ed89e5cc0b930ff10d3c3f1d82811c6e98cd1ac3a789302c2b1.md) - Complete extracted-text review.
 - [TaskWeaver: A Code-First Agent Framework](source-4f23f886aa0cc3d1d4d0d3c350c8040584799218cd94ec04712e387d9dd4f5b9.md) - Complete extracted-text review.
 - [GUI-WORLD: A Dataset for GUI-oriented Multimodal LLM-based Agents](source-4f3167b04c1656731f212c5e8fa0f7695d119abe48284d2dd958a0e476b0ad30.md) - Complete extracted-text review.
@@ -3577,6 +3581,7 @@
 - [A Survey on Hardware Accelerators for Large Language Models](source-63a36e9818b119eadc405493271278af2d72c260d7107bbd59a9e803c99f49ca.md) - Complete extracted-text review.
 - [MiMiC: Minimally Modified Counterfactuals in the Representation Space](source-64048a8980d0c90bf5f32ebdedd3d7f095f1efcc16e897440d5628787ad96fac.md) - Complete extracted-text review.
 - [LongHeads: Multi-Head Attention is Secretly a Long Context Processor](source-641460cd62bbbafbaee59c6563e5cd3101da0ff97535609f781ba339eb56675f.md) - Complete extracted-text review.
+- [TREC RAG 2024](source-6445d8fad7b0ed8f073d75fff50373c7b34cc4aba6cf0588251e0b7843bf64cd.md) - Complete extracted-text review.
 - [BERT Learns to Teach: Knowledge Distillation with Meta Learning](source-64835d1bc391772e9e3641faf82f9db0655dc2898836efc870716ed1e070b297.md) - Complete extracted-text review.
 - [PixelWeb: The First Web GUI Dataset with Pixel-Wise Labels](source-64a09ba8662301c91d8b7aa096e2e7670f34c9af79b29ef08858ded19df1783b.md) - Complete extracted-text review.
 - [TextArena](source-64a9ff0b0832345fcd0e22b984cea29bcf50ed0b475bfa15e85f1c0cd7bef395.md) - Complete extracted-text review.
