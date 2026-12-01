@@ -3171,6 +3171,7 @@
 - [A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility](source-1ea84beed5fda2932538f35cabbba781aee771de1df394e9f18afe8c7f07fbf7.md) - Complete extracted-text review.
 - [Fractional Max-Pooling](source-1eb15fb4c6cc72d77abf00351b556eeab0aa7bd756a1c3884e4108cd7bcb9b17.md) - Complete extracted-text review.
 - [Generalist Virtual Agents: A Survey on Autonomous Agents Across Digital Platforms](source-1ecbf6b1ef8b033ec1fe6c997c89bf83f50bb0d2c9a0305eba5aece47f5253a7.md) - Complete extracted-text review.
+- [DARG: Dynamic Evaluation of Large Language Models via Adaptive Reasoning Graph](source-1edf8e2a7dc494f9420a48ac1f38a18a41658d81e2a6db0ebb511cf87898d229.md) - Complete extracted-text review.
 - [MobileViews: A Large-Scale Mobile GUI Dataset](source-1ef5b2039089918e85b1b1bffd86347fd3c5e9587bdf8637f87d9b96b6c00498.md) - Complete extracted-text review.
 - [H2O-Danube-1.8B Technical Report](source-1f4017b8ab4265949accd1936ce8e95fc0c14c731b504dc7f8df7fa47a1142ba.md) - Complete extracted-text review.
 - [Model Editing at Scale leads to Gradual and Catastrophic Forgetting](source-1fd1d0ff707f8a56d1e4f88bbd5078e376faac4ffe23f75845642a71b1d04c81.md) - Complete extracted-text review.
@@ -3541,6 +3542,7 @@
 - [End-to-end Spoken Conversational Question Answering: Task, Dataset and Model](source-6196b71726f7c9c0fcbd889649de12b7749c626e22b56055a07406d6ab713588.md) - Complete extracted-text review.
 - [Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models](source-61a86112dc2cbf63a48aa67748efec3f320759341b6b753fa5ef6dafd93739a3.md) - Complete extracted-text review.
 - [Diverse mini-batch Active Learning](source-620bb821e0cd72b638582324c8f5f1f16682ca1888ca96c4e7acd678a723438f.md) - Complete extracted-text review.
+- [Elephants Never Forget: Memorization and Learning of Tabular Data in Large Language Models](source-621362c5584573e92af67db0d2e9a7326c2e9f811351057474815f4474aec164.md) - Complete extracted-text review.
 - [To See is to Believe: Prompting GPT-4V for Better Visual Instruction Tuning](source-6259e8afe31fdda1ecd20f36640164c622fe2d16c9f4727e350f5e1a70c6ea24.md) - Complete extracted-text review.
 - [Using Decision Trees for Coreference Resolution](source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c.md) - Complete extracted-text review.
 - [Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation](source-62c04582ae6e8e32e54133a68a9723dc06a0ffeba2aedd9ced72d93ed50cb98c.md) - Complete extracted-text review.
@@ -4013,6 +4015,7 @@
 - [Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models](source-b080fb9041e429788cf629cf02fd66aaa68ea26aae55cf24a6129aca80d639dd.md) - Complete extracted-text review.
 - [Latent State Estimation Helps UI Agents to Reason](source-b0a21fc16125cac7f9f6fda1e1789354acb9d28cce618216fa3b8ecee620dbcf.md) - Complete extracted-text review.
 - [Do Language Models Have Beliefs? Methods for Detecting, Updating, and Visualizing Model Beliefs](source-b0b4e8681030fb42a7f81e7c3163aa22d730e38912b20822d29d064b8b4cf3c5.md) - Complete extracted-text review.
+- [How to Evaluate Reward Models for RLHF](source-b0fd60b87d82b183a2991e88596ff24c398493b26eefb926b8cce3d0b076bdc5.md) - Complete extracted-text review.
 - [Provable Guarantees for Self-Supervised Deep Learning with Spectral Contrastive Loss](source-b12bdb5616daa88c53e251366e697ff6334cc02bb4e20a6dd1fdeb4c5af96e2e.md) - Complete extracted-text review.
 - [VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool](source-b12c661f59af70d7fd7b2f7c86d42217656daec4b98c46bce1e18c8703823d13.md) - Complete extracted-text review.
 - [What Matters In The Structured Pruning of Generative Language Models?](source-b13039b06ece4514f70ff764cf6124fc6bea76dd30e6ee1d9f8b4923b8e66240.md) - Complete extracted-text review.
