@@ -2103,6 +2103,7 @@
 - [Is Flash Attention Stable?](W4396718092.md) - Complete extracted-text review.
 - [IceFormer: Accelerated Inference with Long-Sequence Transformers on CPUs](W4396718093.md) - Complete extracted-text review.
 - [MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems](W4396758707.md) - Complete extracted-text review.
+- [Can Generative AI improve social science?](W4396781199.md) - Complete extracted-text review.
 - [Efficient Heterogeneous Large Language Model Decoding with Model-Attention Disaggregation](W4396788676.md) - Complete extracted-text review.
 - [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](W4396815229.md) - Complete extracted-text review.
 - [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](W4396815596.md) - Complete extracted-text review.
