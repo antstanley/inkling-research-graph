@@ -155,6 +155,7 @@
 - [Evaluation tool for rule-based anaphora resolution methods](W2159767973.md) - Complete extracted-text review.
 - [Scientific paper summarization using citation summary networks](W2160992478.md) - Complete extracted-text review.
 - [The Fast Downward Planning System](W2161414194.md) - Complete extracted-text review.
+- [Maintaining Knowledge about Temporal Intervals](W2161484642.md) - Complete extracted-text review.
 - [An Input Output HMM Architecture](W2161523118.md) - Complete extracted-text review.
 - [CommandSpace: modeling the relationships between tasks, descriptions and features](W2161968588.md) - Complete extracted-text review.
 - [Adapting boosting for information retrieval measures](W2162059449.md) - Complete extracted-text review.
@@ -3559,6 +3560,7 @@
 - [MixKD: Towards Efficient Distillation of Large-scale Language Models](source-60f066c5c43dd2e1be961a48eda7836075f03e7aa06bc63065b55f7042b7d6da.md) - Complete extracted-text review.
 - [Perceiver IO: A General Architecture for Structured Inputs & Outputs](source-60f0b13c18937eb861a712c04bc9408f8c574aa1f54d2bb691c5115ab1ca3dea.md) - Complete extracted-text review.
 - [Masked Autoencoders Are Scalable Vision Learners](source-60fc5b0c1280a12f3039a5068d1fdcb542cba0586411a4de82bdce4ef5970112.md) - Complete extracted-text review.
+- [Computing with infinite networks](source-611f5c6edfc2774d12e0a58f57bbed197138619db76cbcc9f01422cf21166485.md) - Complete extracted-text review.
 - [Hierarchical Divide-and-Conquer for Fine-Grained Alignment in LLM-Based Medical Evaluation](source-61693cf9be72d9de0dc403c0030511730008edfd6a3d6b35b50f75bf1e76f1e5.md) - Complete extracted-text review.
 - [Lightweight Neural App Control](source-6171171a07d2e08d94aaf58ab4e670785ceca9a69a58a424d3fe13d80c17f296.md) - Complete extracted-text review.
 - [Encode, Tag, Realize: High-Precision Text Editing](source-618033975dd23512ed8da7be2f5dee94419b7ae6efa6e95ce692da9714c10f1e.md) - Complete extracted-text review.
@@ -3617,6 +3619,7 @@
 - [A Survey on LLM-as-a-Judge](source-6a810cca8b0f766072123114b4dda3d490111f9fe98f0d6be1358054fa21f23d.md) - Complete extracted-text review.
 - [PatentBERT: Patent Classification with Fine-Tuning a pre-trained BERT Model](source-6a8450956ff8ef8d92ad29a246e3b14423625f666ab29809e495407cc87d12fb.md) - Complete extracted-text review.
 - [XMD: An End-to-End Framework for Interactive Explanation-Based Debugging of NLP Models](source-6aa26a09e4c9ec4395c287ed3c44a3629ad165a597cb919ef0e3d80dadd4182e.md) - Complete extracted-text review.
+- [Spatial Interaction and the Statistical Analysis of Lattice Systems](source-6ab665a52f9667c1286f8d09b64c06ab959c76cfdda7c0e8d2bdd3febd41b1a2.md) - Complete extracted-text review.
 - [A New Approach to Linear Filtering and Prediction Problems](source-6addd16fc411ff8184ef8375646c0186f85f52ee5e2c404c081b01ebe0b50bc9.md) - Complete extracted-text review.
 - [Baize: An Open-Source Chat Model with Parameter-Efficient Tuning on Self-Chat Data](source-6af9706458e43d83ecbe62eacea42c3f6afa1acb4e5242a6843e2b84922d718d.md) - Complete extracted-text review.
 - [Energy-efficient Amortized Inference with Cascaded Deep Classifiers](source-6b4620e87f78da1ecbfe9f1a84b4884be4a63181865fba8a71969a42d57fbbd8.md) - Complete extracted-text review.
@@ -3684,6 +3687,7 @@
 - [Adaptive Restart for Accelerated Gradient Schemes](source-76fe78cfff61674e9caab73ceb35094934e66638e2078a975ad69836aa4891dd.md) - Complete extracted-text review.
 - [Entities as Experts: Sparse Memory Access with Entity Supervision](source-7715a523e13d644e011c4ca7f744076c3b4b8f955332c56af23daa3a20eece05.md) - Complete extracted-text review.
 - [Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps](source-77465de3b9f3944b906c6fc20faec308e033947fb017f9c9b20da53b35a233bb.md) - Complete extracted-text review.
+- [Neural Network Recognizer for Hand-Written Zip Code Digits](source-77734723c5685858cafca11d4b4228d2c539330933d92ad929aa9808f55c9640.md) - Complete extracted-text review.
 - [Exploring the Limits of ChatGPT for Query or Aspect-based Text Summarization](source-778d660a22f8dfd0a93387151c838ebc990b8bf5284179fb597bab1cb6f3492c.md) - Complete extracted-text review.
 - [Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control](source-77947fa1ef5bbef12910f65320d77694c7050baa639b916a131e5fdb2c673709.md) - Complete extracted-text review.
 - [The Causal-Neural Connection: Expressiveness, Learnability, and Inference](source-77b85bedd3d1c885edcf3e96319c41fcc5097c246f6fa3786ca774ef6c876e16.md) - Complete extracted-text review.
@@ -3709,6 +3713,7 @@
 - [Data and its (dis)contents: A survey of dataset development and use in machine learning research](source-7b0122cd52d0f5335366564cfa42a7a0bea92a0abb416e471ba0dcd61893a0be.md) - Complete extracted-text review.
 - [MobileVLM: A Vision-Language Model for Better Intra- and Inter-UI Understanding](source-7b2ae08e4b0b0e035a1a44d8ffb3e30255edaf56f384e5abeb75869dfbcf64ca.md) - Complete extracted-text review.
 - [SLAM: A Unified Encoder for Speech and Language Modeling via Speech-Text Joint Pre-Training](source-7b47efb2ccb8aa0b701f8d964517874c15704654fd7b4ec01392e79f88ff2ee9.md) - Complete extracted-text review.
+- [Variational Inference for Bayesian Mixtures of Factor Analysers](source-7b5a20e46f80c2f0241221692f76c00fa3477c62a7e85817ea7f38d85d4f3596.md) - Complete extracted-text review.
 - [Identifying the Limits of Cross-Domain Knowledge Transfer for Pretrained Models](source-7b880991e5024b6a14d67e98440a5211c4abcad522e1895d1d04dc18e6018fcb.md) - Complete extracted-text review.
 - [InfiGUI-R1: Advancing Multimodal GUI Agents from Reactive Actors to Deliberative Reasoners](source-7ba2283940df5f287c61e0c2c31bdc4f23d0500966ff92d32775203bf850c6b2.md) - Complete extracted-text review.
 - [Toward Transparent AI: A Survey on Interpreting the Inner Structures of Deep Neural Networks](source-7bcac9983be118cf5ac756fe0d776e0fb3f2ef1c29a757a54fa9d15963315179.md) - Complete extracted-text review.
@@ -3724,6 +3729,7 @@
 - [Benchmarking Mobile Device Control Agents across Diverse Configurations](source-7ce479146c7017f9d27c7801fabcdbb1e250be27be2a3bd3d047f46d6a0d4b91.md) - Complete extracted-text review.
 - [A Survey on Multimodal Large Language Models](source-7d72547261e1021b0c1f6fd4550a3683b106a2d95f16cd410a29e69d52839af9.md) - Complete extracted-text review.
 - [Security Matrix for Multimodal Agents on Mobile Devices: A Systematic and Proof of Concept Study](source-7da39772685627f1fb9dc0a8b7ebd040fb11e9092755984b54de57f9b68ec6a8.md) - Selected abstract passages.
+- [Interpolation of Scattered Data: Distance Matrices and Conditionally Positive Definite Functions](source-7da7275bc6a3839d6e3ee9b50bedbd91b116bfae20ee320c78b84126644c755b.md) - Complete extracted-text review.
 - [ADADELTA: An Adaptive Learning Rate Method](source-7dd351243d533ca4859d559a98cc183eadc59807be1e2fe3182cf0698b69a9b9.md) - Complete extracted-text review.
 - [LogiQA: A Challenge Dataset for Machine Reading Comprehension with Logical Reasoning](source-7e050c8e8e17c73a27476cb2abec9c32cae5dfb7b6f0f999212336f97c22aa9b.md) - Complete extracted-text review.
 - [Vision-driven Automated Mobile GUI Testing via Multimodal Large Language Model](source-7e3d1ccea9692c06b4e44a59c3f887218a32fce5d4a2101745c6550ea2d04843.md) - Complete extracted-text review.
@@ -3862,6 +3868,7 @@
 - [LACoS-BLOOM: Low-rank Adaptation with Contrastive objective on 8 bits Siamese-BLOOM](source-92e877ef05c76a0c8a7a650f8d45f2c4f7e879b6f6151c390ebcce35f3fffb14.md) - Complete extracted-text review.
 - [Are ChatGPT and GPT-4 General-Purpose Solvers for Financial Text Analytics? An Examination on Several Typical Tasks](source-931b9ad230be98c906a4e6703160856775e65fdef6a37c1b059367a487cef9ae.md) - Complete extracted-text review.
 - [Training with Noise is Equivalent to Tikhonov Regularization](source-9335fff34b4308a98ed5460533b8fe4ae4e295a643552b634d6f19f593166c20.md) - Complete extracted-text review.
+- [Discussion of Mr Besag's Paper](source-93360e0c09c811bc635b39574539a37214e9e24914cb507544b65d787531e272.md) - Complete extracted-text review.
 - [Grounding Language in Play](source-934dab17896a1a30dc70ebe9f6cf7d233f71f948e60042760befad52b8f1bbb7.md) - Complete extracted-text review.
 - [RAVEL: Evaluating Interpretability Methods on Disentangling Language Model Representations](source-9368cf016ec83c38447cd69492cee8eaa8ce40cd539e61ded3414051e0b3a025.md) - Complete extracted-text review.
 - [Mobile Computational Photography: A Tour](source-93be0e4d729a11b9fcf046f3f4c14c5cf185608bc1c2a3a9b370f42a854fc1b5.md) - Complete extracted-text review.
