@@ -1,0 +1,91 @@
+{
+  "exact_scopes": [
+    [
+      "W2188233853",
+      "source-d3daea4563fa263f0e56c3cf992f8f6e15e5766bf445d1c7a85c9ab0048e002d",
+      "https://arxiv.org/pdf/1511.09249v1#page=31",
+      "Reference [242] explicitly gives 1210.0118v1 and report IDSIA-08-12.",
+      3,
+      "source-d3daea4563fa263f0e56c3cf992f8f6e15e5766bf445d1c7a85c9ab0048e002d"
+    ],
+    [
+      "W2954731415",
+      "source-d655d5204a27e31c6af10d00054e997afd5cb6ea0d8296c3886ab4db625702e7",
+      "https://arxiv.org/pdf/1907.00235v3#page=10",
+      "Reference [26] gives Fukushima’s exact 1980 Springer article and printed pages 193–202.",
+      3,
+      "source-d655d5204a27e31c6af10d00054e997afd5cb6ea0d8296c3886ab4db625702e7"
+    ],
+    [
+      "W2259472270",
+      "source-ddbdbd2fa63d607f7c98c6b7a4a0a0711aa9fdae1c5cace6040d411a8620f4e5",
+      "https://arxiv.org/pdf/1602.02410v2#page=10",
+      "The exact citation gives Kalchbrenner, Grefenstette and Blunsom’s arXiv 1404.2188. arXiv registers a sole v1.",
+      3,
+      "source-ddbdbd2fa63d607f7c98c6b7a4a0a0711aa9fdae1c5cace6040d411a8620f4e5"
+    ],
+    [
+      "W4412944756",
+      "source-dc52f5d8c508c31d51754d0e60d967634bb9a30221165c97f5413c1d55969290",
+      "https://aclanthology.org/2025.acl-long.1088.pdf#page=11",
+      "The 2015 ten-author entry explicitly gives arXiv 1405.0312. Only v3 matches the date and byline.",
+      3,
+      "source-dc52f5d8c508c31d51754d0e60d967634bb9a30221165c97f5413c1d55969290"
+    ],
+    [
+      "W4412944756",
+      "https://doi.org/10.1007/978-3-319-10602-1_48",
+      "https://aclanthology.org/2025.acl-long.1088.pdf#page=11",
+      "Separate eight-author 2014 entry gives ECCV and pages 740–755, matching Springer’s DOI.",
+      3,
+      "W1861492603"
+    ],
+    [
+      "W1861492603",
+      "https://arxiv.org/abs/1405.0312",
+      "https://api.crossref.org/works/10.1007/978-3-319-10602-1_48#48_CR19",
+      "The exact Springer-deposited reference [19] prints eight authors, CoRR abs/1405.0312 and 2014. Both 2014 arXiv revisions remain compatible. Crossref’s separate DOI field points back to the citing chapter and does not identify the target preprint.",
+      3,
+      "doi:10.48550/arXiv.1405.0312"
+    ],
+    [
+      "W1861492603",
+      "https://arxiv.org/abs/1405.0312",
+      "https://link.springer.com/chapter/10.1007/978-3-319-10602-1_48#ref-CR19",
+      "The public publisher bibliography independently prints the 2014 eight-author CoRR reference [19].",
+      3,
+      "doi:10.48550/arXiv.1405.0312"
+    ],
+    [
+      "doi:10.48550/arXiv.1405.0312",
+      "source-dfb3a8d31f41bf7bec2766faf5c2cdcfbb2c0f8574109141d0811df68aa47a4c",
+      "https://arxiv.org/abs/1405.0312v2",
+      "The exact 2014 v2 is a reviewed representative of the preprint family. The cited 2014 revision remains unresolved between v1 and v2.",
+      4,
+      "source-dfb3a8d31f41bf7bec2766faf5c2cdcfbb2c0f8574109141d0811df68aa47a4c"
+    ]
+  ],
+  "source_hashes": {
+    "https://arxiv.org/pdf/1511.09249v1#page=31": "8c819f63ffeadcc1c3fb57fe048e13ab8d9443a38222d575f372487e5a501c45",
+    "https://arxiv.org/pdf/1907.00235v3#page=10": "5d01bb2450d28bdd2344da1dca1b8f4eeb850da4141f29306acd0c73e82e8a8d",
+    "https://arxiv.org/pdf/1602.02410v2#page=10": "38095da0c38496d97fd6970d314b2fc5d0aa6ed3f9c50a1e67f85521af5d9af8",
+    "https://aclanthology.org/2025.acl-long.1088.pdf#page=11": "7d6f437c948f83d536c2034f1a7aa1543b7bf091b29a7b3b65718ffa99072909"
+  },
+  "coco_registration_sha256": "7d3261ddbbcff9ea3bad66af976cb2fd59ae52b84cde655ac10025da2d24ed98",
+  "coco_eccv_deposit_sha256": "6c004eab52d31b864bcddd966b144dbc7c6bc4e486310155407ea4759acee84b",
+  "coco_eccv_ref": {
+    "key": "48_CR19",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Lin, T., Maire, M., Belongie, S., Hays, J., Perona, P., Ramanan, D., Dollár, P., Zitnick, C.L.: Microsoft COCO: Common objects in context. CoRR abs/1405.0312 (2014)",
+    "DOI": "10.1007/978-3-319-10602-1_48"
+  },
+  "coco_exact_v3": {
+    "work": "source-dc52f5d8c508c31d51754d0e60d967634bb9a30221165c97f5413c1d55969290",
+    "resource": "https://arxiv.org/pdf/1405.0312v3",
+    "facts": [
+      15,
+      8068258,
+      "6aae2fd953d0e833addae77c4cc47dd2106a296a14169ec9587bbdf61f5d99d3"
+    ]
+  }
+}

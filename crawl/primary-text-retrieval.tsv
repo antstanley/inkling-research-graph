@@ -136,6 +136,7 @@ https://arxiv.org/pdf/1312.5650v1		retrieved_pdf_title_verified	8	91555	dcbe69a6
 https://arxiv.org/pdf/1312.5663v2		retrieved_pdf_title_verified	9	706768	f955051fb9c85c9d204a8ae5cf28b30f73dc5c5717d70e485c97ac52ff701483
 https://arxiv.org/pdf/1312.6034v2		retrieved_pdf_title_verified	8	2262025	fa812c1af4df881c4ddd94d5435f740d0695eb9e6ebc0f378adde48f3d7a7f65
 https://arxiv.org/pdf/1404.7828v4		retrieved_pdf_title_verified	88	1160859	9306f28e5eb896d2684114e7f0068d70fb6baaa2e26bbab47f686078013d309b
+https://arxiv.org/pdf/1405.0312v3	source-dc52f5d8c508c31d51754d0e60d967634bb9a30221165c97f5413c1d55969290	retrieved_pdf_exact_2015_cited_revision_verified	15	8068258	6aae2fd953d0e833addae77c4cc47dd2106a296a14169ec9587bbdf61f5d99d3
 https://arxiv.org/pdf/1406.1827v1		retrieved_pdf_title_verified	10	175079	ea4523ce2356abd6c0fa7c80d3a2c4990e9a64510440d0ccc2eeb8411f7ee830
 https://arxiv.org/pdf/1408.5093v1		retrieved_pdf_title_verified	4	1465000	a289f9f86c2335c426db910d19f1d04669aa802d1ab7dbddfab1d98f60b490ae
 https://arxiv.org/pdf/1408.5882v2		retrieved_pdf_title_verified	6	241635	8cf2c567064651cfd15273b4d80d2b6dab0e7545f14974922c3b53aa4e4eaff8
@@ -1119,6 +1120,9 @@ https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/c
 https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content		retrieved_pdf_title_verified	33	1761828	071eabe4507b195c80c7978bad1f701f448bf9a5e36e9683db2c081b4b7d4c15
 https://authors.library.caltech.edu/records/925sy-akr15/files/SMYnc97.pdf?download=1		retrieved_pdf_title_and_edition_variant_verified	43	429765	6e469e5e7d3886bc43fd9e00b66426f92ce5b831dca54b1af5f69502984c7ba6
 https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf	W1548502347	retrieved_pdf_title_and_edition_variant_verified	65	1744677	533e8172cdd45dfc3069a321a607913f2840789493ceca644fdb070b599c2d64
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13	retrieved_byte_match_to_mit_checksum_image_only_full_review_pending	43	697153	3e1affdb91ce75076f41d40df5965ba7978254fe71ca9ecfffce5ffd08800de7
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf	source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f	retrieved_byte_match_to_mit_checksum_image_only_full_review_pending	29	1367537	48d7e12a394fa8f25f585e16baa01f369cc8d397b6743c260d9fe4054dceb515
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf	source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b	retrieved_byte_match_to_mit_checksum_image_only_full_review_pending	268	7686304	d65b3aa59d9198ad5a5ed48c11f90ce9695f3c8988a28995a27001c573799b68
 https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/OCR/CS-TR-73-377-ocr.pdf	source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf	retrieved_pdf_alternate_ocr_same_pagination	23	12864035	e1ef9466a91eec3a8acf3ebfbd698b1e4abbfe82416cc39a7b66ad147b3ee987
 https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf	retrieved_pdf_title_and_edition_variant_verified	23	1020319	ec4480173a188faea30f7f9b7f3e00f43f3ab2b48db6110b3682914e4afb8131
 https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf		retrieved_pdf_title_verified	22	532164	297e9dc559c771e2922bfe7f89285c03b4a6920d98027f0af8b6056c5ccfc661

@@ -1,0 +1,20 @@
+{
+  "work": "W2042119491",
+  "doi": "10.1016/0004-3702(71)90005-1",
+  "work_depth": 5,
+  "resolved_alias_depth": 5,
+  "waltz_citing_route_depth": 7,
+  "publication_pages": "79\u2013116",
+  "native": {
+    "url": "https://api.openalex.org/works/W2042119491?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "sha256": "f530f97ad32b92e2b1f5f1d2b36301f9ed450995d5fb5ff7ea94c4ee28475cd5",
+    "http_status": 200,
+    "retrieved_at": "2026-12-01T04:47:03Z",
+    "outgoing_index_citations": 17
+  },
+  "publisher_registration": {
+    "url": "https://api.crossref.org/works/10.1016%2F0004-3702%2871%2990005-1",
+    "sha256": "c3010142da458c25664b55eb3bb770e5dd58c646cdbb4e7668254e9ea27724ad",
+    "http_status": 200
+  }
+}

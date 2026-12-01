@@ -1,0 +1,49 @@
+{
+  "primary_digests": {
+    "https://arxiv.org/pdf/2001.09977v3#page=17": "cf694aec270f9ecefd58b6cc1998720c4d9f4d050e30f747866274442d5ce85d",
+    "https://aclanthology.org/D15-1044.pdf#page=10": "340b8b78ddb6d4ceedf7bdc40c74f35a82301a08131e4a22cbb8d91156cf6c9e"
+  },
+  "exact_scopes": [
+    [
+      "W3000779003",
+      "source-87fb5cec89dc9adfeea1f26d6767b966621b2f555d446b2d416f14a6f5e099c6",
+      "https://arxiv.org/pdf/2001.09977v3#page=17",
+      "The 27 February 2020 Meena bibliography gives the November 2019 title, ordered byline, and arXiv ID. Versions v2 and v3 appeared later.",
+      3,
+      "source-87fb5cec89dc9adfeea1f26d6767b966621b2f555d446b2d416f14a6f5e099c6"
+    ],
+    [
+      "W1843891098",
+      "source-c39fca7781ea5db97465c2393528866e450fff1cb52df05a11fb3d4066f51e45",
+      "https://aclanthology.org/D15-1044.pdf#page=10",
+      "The original ACL bibliography gives the Hinton et al. arXiv work, whose sole revision is July 2012 v1. The later journal paper has its own bibliographic identity.",
+      3,
+      "source-c39fca7781ea5db97465c2393528866e450fff1cb52df05a11fb3d4066f51e45"
+    ]
+  ],
+  "arxiv_histories": [
+    {
+      "url": "https://arxiv.org/abs/1911.00536v1",
+      "sha256": "64cf2382a97db1127ddf2ff79a0720a817e5d1799d4e98929613cb320cb0e219",
+      "dates": [
+        "1 Nov 2019",
+        "28 Apr 2020",
+        "2 May 2020"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.09977v3",
+      "sha256": "81037fec47c6a9288edb185e986415e3789f70afc38d682cf29c57ad6f23030d",
+      "dates": [
+        "27 Feb 2020"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.0580v1",
+      "sha256": "d32421fd67b50ac5fb53e1260693024b7172ee1c5a78026de9b9628809aadbb5",
+      "dates": [
+        "3 Jul 2012"
+      ]
+    }
+  ]
+}
