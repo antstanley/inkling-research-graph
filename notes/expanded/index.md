@@ -4223,6 +4223,7 @@
 - [EvoMoE: An Evolutional Mixture-of-Experts Training Framework via Dense-To-Sparse Gate](source-c4151d2e1aae714811bebcd958cbb5ded2e8b3306a7b45665569e4d73c0ac640.md) - Complete extracted-text review.
 - [A Report on the 2020 Sarcasm Detection Shared Task](source-c4457d5d32bb825ca43b4fb181c87701c423ce57f7a9b25c71b1378d98d3aa6d.md) - Complete extracted-text review.
 - [How Grammatical is Character-level Neural Machine Translation? Assessing MT Quality with Contrastive Translation Pairs](source-c4587b9145c35a99b7a91f9eecc6416a0590298f197df64d8997e8be98dde458.md) - Complete extracted-text review.
+- [Some Aspects of Pattern Recognition by Computer](source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770.md) - Source-linked findings.
 - [Using Transformers to Provide Teachers with Personalized Feedback on their Classroom Discourse: The TalkMoves Application](source-c4c96c0ab0c379e3ddd89a80af13030985cfdeac13a9c3dc7a7e84ffce5ba194.md) - Complete extracted-text review.
 - [User Modeling in the Era of Large Language Models: Current Research and Future Directions](source-c4d53322179ca7bb97d4a35b23652bd807f5c7c7a744dba6fd4c5d18b8a5df65.md) - Complete extracted-text review.
 - [The Concrete Distribution: A Continuous Relaxation of Discrete Random Variables](source-c4fdcda9a6b8886af743411a965bb39dfc87cc529d60d76244206f84659a1a08.md) - Complete extracted-text review.
