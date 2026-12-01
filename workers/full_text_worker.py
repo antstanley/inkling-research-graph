@@ -178,10 +178,10 @@ def prepare_schema(db):
     """)
 
 
-def extracted_text(resource, raw, layout=False, content_order=False, page_range=None):
+def extracted_text(resource, raw, layout=False, content_order=False, page_range=None, *, scratch=None):
     if raw.startswith(b"%PDF-"):
         scope = "All extracted PDF text, by page. Includes references and appendices."
-        with tempfile.TemporaryDirectory(prefix="full-review-pdf-") as folder:
+        with tempfile.TemporaryDirectory(prefix="full-review-pdf-", dir=scratch) as folder:
             pdf = Path(folder) / "source.pdf"
             pdf.write_bytes(raw)
             command = ["pdftotext", "-enc", "UTF-8"]
@@ -318,6 +318,7 @@ def prepare(db, args, direct_metadata=None):
         blocks, scope = extracted_text(
             resource, raw, layout=getattr(args, "pdf_layout", False),
             content_order=getattr(args, "pdf_content_order", False), page_range=page_range,
+            scratch=getattr(args, "scratch", None),
         )
     digest = sha256(raw).hexdigest()
     chunks = list(split_chunks(blocks))
@@ -385,7 +386,7 @@ def prepare_direct_source(db, args):
     prepare(db, args, direct_metadata=metadata)
 
 
-def stage_chunk(db, work_id, source_hash=None):
+def stage_chunk(db, work_id, source_hash=None, *, scratch=None):
     now = time.time()
     token = uuid4().hex
     db.execute("BEGIN IMMEDIATE")
@@ -406,7 +407,7 @@ def stage_chunk(db, work_id, source_hash=None):
             UPDATE full_review_chunks SET state='leased',lease=?,lease_until=?
             WHERE work_id=? AND source_sha256=? AND position=?
         """, (token, now + LEASE_SECONDS, work_id, row["source_sha256"], row["position"]))
-        folder = Path(tempfile.mkdtemp(prefix=f"full-text-{work_id}-"))
+        folder = Path(tempfile.mkdtemp(prefix=f"full-text-{work_id}-", dir=scratch))
         stage(folder, json.loads(zlib.decompress(row["data"])))
         (folder / "job.json").write_text(json.dumps({
             "work_id": work_id, "source_sha256": row["source_sha256"],
@@ -421,13 +422,13 @@ def stage_chunk(db, work_id, source_hash=None):
     return folder, row["position"], command
 
 
-def stage_batch(db, work_id, limit):
+def stage_batch(db, work_id, limit, *, scratch=None):
     jobs = []
     source_chunks = []
     source_hash = None
     try:
         for _ in range(limit):
-            staged = stage_chunk(db, work_id, source_hash)
+            staged = stage_chunk(db, work_id, source_hash, scratch=scratch)
             if not staged:
                 break
             folder, position, _ = staged
@@ -438,7 +439,7 @@ def stage_batch(db, work_id, limit):
             source_chunks.append({"position": position, "passages": passages})
         if not jobs:
             return
-        directory = Path(tempfile.mkdtemp(prefix=f"full-text-batch-{work_id}-"))
+        directory = Path(tempfile.mkdtemp(prefix=f"full-text-batch-{work_id}-", dir=scratch))
         for name, value in (
             ("batch.json", jobs), ("source.json", source_chunks), ("schema.json", BATCH_SCHEMA),
         ):
@@ -454,7 +455,7 @@ def stage_batch(db, work_id, limit):
 
 def run_chunks(db, args):
     for _ in range(args.limit):
-        staged = stage_chunk(db, args.id)
+        staged = stage_chunk(db, args.id, scratch=getattr(args, "scratch", None))
         if not staged:
             break
         directory, _, command = staged
@@ -662,6 +663,7 @@ def main():
     parser.add_argument("--database", type=Path, default=Path("crawl/citations.sqlite"))
     parser.add_argument("--sources", type=Path, default=Path("workers/sources"))
     parser.add_argument("--output", type=Path, default=Path("notes/expanded"))
+    parser.add_argument("--scratch", type=Path, help="Directory for PDF extraction and detached review jobs")
     modes = parser.add_subparsers(dest="mode", required=True)
     setup = modes.add_parser("prepare")
     setup.add_argument("id")
@@ -739,6 +741,12 @@ def main():
         getattr(args, "pdf_url", None) or getattr(args, "arxiv", None) or getattr(args, "pmc_url", None)
     ):
         parser.error("a verified title variant requires an explicit primary source")
+    if args.scratch is not None:
+        try:
+            args.scratch = args.scratch.resolve()
+            args.scratch.mkdir(parents=True, exist_ok=True)
+        except OSError as error:
+            parser.error(f"could not create scratch directory: {error}")
     with closing(open_db(args.database)) as db:
         prepare_schema(db)
         try:
@@ -748,13 +756,18 @@ def main():
                 prepare_direct_source(db, args)
             elif args.mode in {"stage", "stage-batch"}:
                 batched = args.mode == "stage-batch"
-                staged = stage_batch(db, args.id, args.limit) if batched else stage_chunk(db, args.id)
+                if batched:
+                    staged = stage_batch(db, args.id, args.limit, scratch=args.scratch)
+                else:
+                    staged = stage_chunk(db, args.id, scratch=args.scratch)
                 if staged:
                     folder, positions, command = staged
+                    source = shlex.quote(str(folder / "source.json"))
+                    output = shlex.quote(str(folder / "output.jsonl"))
                     print(json.dumps({
                         "directory": str(folder),
                         ("positions" if batched else "position"): positions,
-                        "command": f"{shlex.join(command)} < {folder / 'source.json'} > {folder / 'output.jsonl'}",
+                        "command": f"{shlex.join(command)} < {source} > {output}",
                     }))
             elif args.mode == "run":
                 run_chunks(db, args)

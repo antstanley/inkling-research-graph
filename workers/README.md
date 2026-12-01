@@ -46,6 +46,8 @@ Use `prepare WORK_ID --arxiv ARXIV_ID` for a verified arXiv counterpart of a pub
 
 `stage-batch WORK_ID` stages up to four chunks of one pinned edition for a single tool-disabled Sol reader. Run the printed command in an approved shell and then call `collect-batch JOB_DIRECTORY`. The collector checks each result against its own chunk and retains valid results if another chunk needs a retry.
 
+Pass `--scratch DIRECTORY` before the subcommand to keep temporary PDFs and detached jobs on the selected volume. Keep detached job files available through collection so failed batches can reuse their existing leases and evidence.
+
 Use `prepare WORK_ID --pdf-url URL --file FILE` for an independently verified copy from a public publisher, institution, or author archive. The worker validates the PDF and its title locally, keeps the public URL as the source locator, and records the file’s SHA-256. Add `--title-page N` if a repository cover sheet comes before the paper’s title page.
 
 Use `--pdf-pages FIRST-LAST` with an explicit PDF URL to review a chapter or other page range. The review and bibliography preserve the physical page numbers and the hash of the original PDF. Title validation starts on the first selected page unless `--title-page` is supplied. Use the same page range when restoring packets. Direct source IDs include the selected range when supplied.
