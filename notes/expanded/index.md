@@ -3214,6 +3214,7 @@
 - [Taming Sparsely Activated Transformer with Stochastic Experts](source-21e5e3002e77d75bb7f154cc472236a814e140c56b497a2a8702582dfb6d79eb.md) - Complete extracted-text review.
 - [Human-Centered LLM-Agent User Interface: A Position Paper](source-2207f6cceb7f6d7ffd267802839db5f88e67041e898aa929f863ecc5f96d7257.md) - Complete extracted-text review.
 - [CoCo-Agent: A Comprehensive Cognitive MLLM Agent for Smartphone GUI Automation](source-221785c27bd3866f6658594354f59482a26efed9c6c5aabad208443a4597f1a7.md) - Complete extracted-text review.
+- [Understanding Line Drawings of Scenes with Shadows](source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8.md) - Source-linked findings.
 - [Zero-Shot Learning by Convex Combination of Semantic Embeddings](source-22bc1e5bf0fdd63209dc33f1584aee6b8c466dfd1cc7b116470ab80086708c13.md) - Complete extracted-text review.
 - [A Comprehensive Study of Knowledge Editing for Large Language Models](source-230abb01821a8861cebe88c7a38beefe46ad3746724c9ee507019aacf6205b57.md) - Complete extracted-text review.
 - [Decrypting Cryptic Crosswords: Semantically Complex Wordplay Puzzles as a Target for NLP](source-230d81a8449d5b059dfbe4a7c91d09cfa44bc1e2abc3128fbd52737c6cf50eec.md) - Complete extracted-text review.
@@ -3513,6 +3514,7 @@
 - [Who's to say what's funny? A computer using Language Models and Deep Learning, That's Who!](source-57db4913373fbc4354af4d10edc9e29ae6c50c597056f1a6bdc7db816ee3966f.md) - Complete extracted-text review.
 - [Contrastive Learning of Medical Visual Representations from Paired Images and Text](source-5800dae30fc4fe341728f2727f4169648f51920a3b105eb221bc8d5633f37a0a.md) - Complete extracted-text review.
 - [Open-Source Large Language Models Outperform Crowd Workers and Approach ChatGPT in Text-Annotation Tasks](source-582364c5d741b929ce1c710b65a7f8533312cfd05f6467eca7c9967953e23d3e.md) - Complete extracted-text review.
+- [Brain Tumor Type Classification via Capsule Networks](source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e.md) - Complete extracted-text review.
 - [GO FIGURE: A Meta Evaluation of Factuality in Summarization](source-58499053cb3fd8f182d679447c4e676f24dba80b2b441fdbb8a84257c841b22f.md) - Complete extracted-text review.
 - [Large Language Models can Deliver Accurate and Interpretable Time Series Anomaly Detection](source-585eef969f6ad31e52e2b6a0c57cb9c06229032404d0a0627f96f63615569f4c.md) - Complete extracted-text review.
 - [VQA: Visual Question Answering](source-5867810b4fd8df3127bd01c5d4d1aa5e046c173da6726117a1d2756fd33785fe.md) - Complete extracted-text review.
