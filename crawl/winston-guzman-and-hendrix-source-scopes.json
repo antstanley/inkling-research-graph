@@ -1,0 +1,354 @@
+{
+  "native": {
+    "W2048914355": {
+      "doi": "https://doi.org/10.1145/1476589.1476631",
+      "depth": 5,
+      "evidence": "https://api.openalex.org/works/https://doi.org/10.1145/1476589.1476631?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "raw_sha256": "854104e1d4ecb7e311ff1167b2a9839f6b11aefe690dc2d095ff31ea3b9126c7"
+    },
+    "W1559039072": {
+      "doi": "https://doi.org/10.1016/b978-0-12-256380-5.50008-6",
+      "depth": 4,
+      "evidence": "https://api.openalex.org/works/https://doi.org/10.1016/b978-0-12-256380-5.50008-6?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "raw_sha256": "1fce781493fcd8df637d3723890baeb799c0951cbe6939597f057c50752b4a2b"
+    },
+    "W2114302768": {
+      "doi": "https://doi.org/10.1093/brain/88.2.237",
+      "depth": 5,
+      "evidence": "https://api.openalex.org/works/https://doi.org/10.1093/brain/88.2.237?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "raw_sha256": "a8130d994cca6ec50225754450fe9c48732189fa3b039d3f5bc71a72ff347913"
+    },
+    "W2346578572": {
+      "doi": "https://doi.org/10.1093/brain/88.3.585",
+      "depth": 4,
+      "evidence": "https://api.openalex.org/works/https://doi.org/10.1093/brain/88.3.585?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "raw_sha256": "8abc54abea7f2fdf9633a68aefd5ad06729427ca70dec7662ebd69055bc2b538"
+    }
+  },
+  "source_scopes": [
+    {
+      "id": "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "title": "Decomposition of a Visual Scene Into Three-Dimensional Bodies",
+      "depth": 8,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/6173"
+      },
+      "pdf_sha256": "c355ba905f39153e480d3cca79fa3efd5ed9453044861be4ea3f0319b00f3ac2",
+      "pages": 19,
+      "bytes": 902370,
+      "source_scope": "Original cover prints MIT AI Memo 171 and MAC-M-391, January 1969. Separate from the 1968 AFIPS proceedings.",
+      "retrieval_state": "retrieved_byte_match_to_mit_checksum_image_only_full_review_pending",
+      "publisher_md5": "ca13eafc8bc5ec3e1dc7032084d22cbc"
+    },
+    {
+      "id": "source-5c142290567e5948bc15acbad38e166796724420b4fd247a9b9a4bbe47d2f716",
+      "title": "Computer Recognition of Three-Dimensional Objects in a Visual Scene",
+      "depth": 9,
+      "resource": "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-059.pdf",
+      "primary_location": {
+        "pdf_url": "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-059.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/149378"
+      },
+      "pdf_sha256": "5c8a85c515fb737f2f2d867f06445fb215db6d7ed685c2cd28acb155cc724919",
+      "pages": 288,
+      "bytes": 8871115,
+      "source_scope": "Original thesis cover dates December 1968. The Project MAC form on physical p288 identifies MAC-TR-59 and dates the report March 1969. Physical pp10 and 15 share the damage visible in the AITR-228 file.",
+      "retrieval_state": "retrieved_public_mit_csail_variant_with_same_scan_damage",
+      "publisher_md5": null
+    },
+    {
+      "id": "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0",
+      "title": "Computer Recognition of Prismatic Solids",
+      "depth": 8,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/6882"
+      },
+      "pdf_sha256": "06e471738e1f0f73f56c3dd83d6859548fd04ae0090d9fa04612b9b75f722abb",
+      "pages": 180,
+      "bytes": 6459282,
+      "source_scope": "August 1970 MIT Project MAC report AITR-230. Physical p2 explicitly says the report reproduces the same-title thesis.",
+      "retrieval_state": "retrieved_byte_match_to_mit_checksum_image_only_full_review_pending",
+      "publisher_md5": "0fdc4d21e3417dc2013808be54cb09a8"
+    },
+    {
+      "id": "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175",
+      "title": "Learning, Generality and Problem-Solving",
+      "depth": 8,
+      "resource": "https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf#pages=4-9",
+      "primary_location": {
+        "pdf_url": "https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf#pages=4-9",
+        "landing_page_url": "https://purl.stanford.edu/wy081pv4381"
+      },
+      "pdf_sha256": "40e1a1243fd04402445ecb77fac250fd6983c960918cc77f57d56b1cf03fca7d",
+      "pages": 11,
+      "bytes": 5341283,
+      "source_scope": "Physical pp4–9 (printed 407–412) in the North-Holland reprint. Physical p3 gives the 1962 Munich meeting.",
+      "retrieval_state": "retrieved_scoped_stanford_publisher_reprint",
+      "publisher_md5": "23041f96b8ed56fbc4de96dbc63bbebc"
+    },
+    {
+      "id": "source-8c509433cf7437ea23944e8ccaabf48abfe96c0a7e5a665f9c530867637977e5",
+      "title": "Learning, Generality and Problem-Solving",
+      "depth": 9,
+      "resource": "https://stacks.stanford.edu/file/druid:hh938gx7471/hh938gx7471.pdf#pages=3-8",
+      "primary_location": {
+        "pdf_url": "https://stacks.stanford.edu/file/druid:hh938gx7471/hh938gx7471.pdf#pages=3-8",
+        "landing_page_url": "https://purl.stanford.edu/hh938gx7471"
+      },
+      "pdf_sha256": "25fb92cabded3745bd63338784523264312ea95e0f5e9b92237dd6d3081b8a9e",
+      "pages": 8,
+      "bytes": 4793202,
+      "source_scope": "Different scan of the same North-Holland reprint, physical pp3–8. Physical p2 is a North-Holland advertisement.",
+      "retrieval_state": "retrieved_separate_archive_scan_same_print",
+      "publisher_md5": "918fef302d59a65d9674091c97d46049"
+    },
+    {
+      "id": "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123",
+      "title": "A Program for the Solution of a Class of Geometric-Analogy Intelligence-Test Questions",
+      "depth": 8,
+      "resource": "https://iiif.library.cmu.edu/file/Newell_box00097_fld07223_doc0001/Newell_box00097_fld07223_doc0001.pdf",
+      "primary_location": {
+        "pdf_url": "https://iiif.library.cmu.edu/file/Newell_box00097_fld07223_doc0001/Newell_box00097_fld07223_doc0001.pdf"
+      },
+      "pdf_sha256": "1afd78457d9620fd2b860abc2c29abc90cd2125d85080207317c62c3efb491ec",
+      "pages": 1,
+      "bytes": 50145,
+      "source_scope": "CMU holds only the cover. It explicitly identifies the 10 May 1963 MIT thesis, the November 1964 report, and the separate 1964 conference paper.",
+      "retrieval_state": "retrieved_cover_only_complete_report_unread",
+      "publisher_md5": null
+    },
+    {
+      "id": "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437",
+      "title": "A Heuristic Program to Solve Geometric-Analogy Problems",
+      "depth": 9,
+      "resource": "https://logical.ai/auai/p327-evans.pdf",
+      "primary_location": {
+        "pdf_url": "https://logical.ai/auai/p327-evans.pdf",
+        "landing_page_url": "https://doi.org/10.1145/1464122.1464156"
+      },
+      "pdf_sha256": "d628ecc3f2cd2242330856d93d30d7ce523526d38578fc2bc309933eaa2787f2",
+      "pages": 12,
+      "bytes": 1360379,
+      "source_scope": "1964 Spring Joint Computer Conference original printed pp327–338. Crossref separately identifies DOI 10.1145/1464122.1464156.",
+      "retrieval_state": "retrieved_printed_proceedings_facsimile",
+      "publisher_md5": null
+    },
+    {
+      "id": "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499",
+      "title": "Encoding Knowledge in Partitioned Networks",
+      "depth": 5,
+      "resource": "https://www.sri.com/wp-content/uploads/2021/12/734.pdf",
+      "primary_location": {
+        "pdf_url": "https://www.sri.com/wp-content/uploads/2021/12/734.pdf",
+        "landing_page_url": "https://www.sri.com/publication/artificial-intelligence-pubs/encoding-knowledge-in-partitioned-networks/"
+      },
+      "pdf_sha256": "5f7b7a92ce835013d0bc31387f56d2522f85def1efa56ddb8c15f98a6fab170c",
+      "pages": 63,
+      "bytes": 1706593,
+      "source_scope": "SRI Technical Note 164. Original cover prints 28 June 1978 and says it is to be published in the later Findler volume.",
+      "retrieval_state": "retrieved_sri_image_only_technical_report_review_pending",
+      "publisher_md5": null
+    }
+  ],
+  "separate_mit_print": {
+    "id": "source-29198a8926f4e6385e8adc84d702f854ae9532b97b964673eeb24b037f352492",
+    "title": "Computer Recognition of Three-Dimensional Objects in a Visual Scene",
+    "depth": 8,
+    "resource": "https://hdl.handle.net/1721.1/149378",
+    "primary_location": {
+      "landing_page_url": "https://hdl.handle.net/1721.1/149378"
+    },
+    "source_scope": "MIT separately catalogues the December 1968 MAC-TR-059 print rendition.",
+    "pdf_candidate": "https://dspace.mit.edu/bitstreams/21c14970-5d03-468e-b4f3-2f6cc8ffdd39/download",
+    "publisher_md5": "c38677731eebbf6d20f1add798a385e4"
+  },
+  "exact_print_citations": [
+    [
+      "W2130848543",
+      "https://aclanthology.org/J86-3001/",
+      "https://aclanthology.org/P10-1142.pdf#page=11",
+      "Ng’s bibliography prints Grosz and Sidner, Computational Linguistics 12(3), pp175–204, 1986.",
+      2,
+      "W2167702024"
+    ],
+    [
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "https://doi.org/10.1145/1476589.1476631",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf#page=21",
+      "AIM-177 reference [1] gives the distinct 1968 AFIPS paper, volume 33, pp291–304.",
+      7,
+      "W2048914355"
+    ],
+    [
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf#page=21",
+      "The same reference [1] names AI Memo 171/MAC-M-391. The original cover verifies both numbers.",
+      7,
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada"
+    ],
+    [
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf#page=21",
+      "Reference [2] explicitly gives the December 1968 MIT EE PhD. Exact thesis facsimile already has a shorter depth-seven route.",
+      7,
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf"
+    ],
+    [
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "source-29198a8926f4e6385e8adc84d702f854ae9532b97b964673eeb24b037f352492",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf#page=21",
+      "Reference [2] also names Project MAC TR-59 separately. The MIT report accession advertises a distinct PDF checksum.",
+      7,
+      "source-29198a8926f4e6385e8adc84d702f854ae9532b97b964673eeb24b037f352492"
+    ],
+    [
+      "W2167702024",
+      "https://doi.org/10.1016/b978-0-12-256380-5.50008-6",
+      "https://aclanthology.org/J86-3001.pdf#page=29",
+      "Grosz and Sidner print Hendrix, Findler, Academic Press, 1979, pp51–92.",
+      3,
+      "W1559039072"
+    ],
+    [
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "https://doi.org/10.1016/b978-0-12-256380-5.50008-6",
+      "https://ijcai.org/proceedings/1985/0035.pdf#page=3",
+      "Tenenberg IJCAI reference [2] identifies the 1979 Findler book chapter.",
+      6,
+      "W1559039072"
+    ],
+    [
+      "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "https://doi.org/10.1016/b978-0-12-256380-5.50008-6",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258#page=22",
+      "Tenenberg Rochester TR147 reference [2] also names the 1979 Findler book chapter.",
+      7,
+      "W1559039072"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "https://doi.org/10.1093/brain/88.2.237",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=267",
+      "Combined numbered reference [8] identifies Geschwind’s Brain 88(2), pp237–294.",
+      7,
+      "W2114302768"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "https://doi.org/10.1093/brain/88.3.585",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=267",
+      "Combined numbered reference [8] identifies Geschwind’s Brain 88(3), pp585–644.",
+      7,
+      "W2346578572"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "https://doi.org/10.1093/brain/88.2.237",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=268",
+      "Alphabetical Part I entry identifies Geschwind’s Brain 88(2), pp237–294.",
+      7,
+      "W2114302768"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "https://doi.org/10.1093/brain/88.3.585",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=268",
+      "Alphabetical Part II entry identifies Geschwind’s Brain 88(3), pp585–644.",
+      7,
+      "W2346578572"
+    ]
+  ],
+  "related_editions": [
+    [
+      "source-29198a8926f4e6385e8adc84d702f854ae9532b97b964673eeb24b037f352492",
+      "source-5c142290567e5948bc15acbad38e166796724420b4fd247a9b9a4bbe47d2f716",
+      "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-059.pdf#page=288",
+      "MIT CSAIL scan visibly identifies the March 1969 MAC-TR-59 on its last physical page. The December date on the signed title belongs to the PhD thesis. The DSpace accession lists a different file checksum.",
+      8,
+      "source-5c142290567e5948bc15acbad38e166796724420b4fd247a9b9a4bbe47d2f716"
+    ],
+    [
+      "W1559039072",
+      "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499",
+      "https://www.sri.com/wp-content/uploads/2021/12/734.pdf#page=1",
+      "The June 1978 SRI manuscript cover explicitly names the forthcoming Findler volume. Separate report and book-chapter editions.",
+      4,
+      "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499"
+    ],
+    [
+      "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175",
+      "source-8c509433cf7437ea23944e8ccaabf48abfe96c0a7e5a665f9c530867637977e5",
+      "https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf#page=3",
+      "Same printed proceedings article scanned separately by Stanford. Exact archival bodies have different checksums.",
+      8,
+      "source-8c509433cf7437ea23944e8ccaabf48abfe96c0a7e5a665f9c530867637977e5"
+    ],
+    [
+      "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123",
+      "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437",
+      "https://iiif.library.cmu.edu/file/Newell_box00097_fld07223_doc0001/Newell_box00097_fld07223_doc0001.pdf#page=1",
+      "The report cover distinguishes the April 1964 conference paper under the thesis title. Crossref and the printed proceedings independently verify it.",
+      8,
+      "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=267",
+      "Cites the June 1970 MIT thesis. The already retrieved August AITR-230 reproduces the same-title thesis, as its physical p2 explicitly states. Original June thesis access remains open.",
+      7,
+      "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=267",
+      "Cites the 10 May 1963 MIT thesis. The November 1964 separately titled report cover identifies it explicitly. The original thesis and full report remain open.",
+      7,
+      "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=267",
+      "Prints 1969. The title, author, publisher and pp407–412 match an original 1962 IFIP Congress reprint. NBS records the volume as 1963. The stated 1969 printing remains unresolved.",
+      7,
+      "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=268",
+      "Cites the June 1970 MIT thesis. The already retrieved August AITR-230 reproduces the same-title thesis, as its physical p2 explicitly states. Original June thesis access remains open.",
+      7,
+      "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=268",
+      "Cites the 10 May 1963 MIT thesis. The November 1964 separately titled report cover identifies it explicitly. The original thesis and full report remain open.",
+      7,
+      "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123"
+    ],
+    [
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf#page=268",
+      "Prints 1969. The title, author, publisher and pp407–412 match an original 1962 IFIP Congress reprint. NBS records the volume as 1963. The stated 1969 printing remains unresolved.",
+      7,
+      "source-d68f9e59cd85b2f00a07af346bfdb58da6fac76f544672f368aa1d9b0e716175"
+    ]
+  ],
+  "additional_authority": {
+    "nbs_1963_proceedings": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-6bc4ab1e066c8b52c315e752ba4267ea/pdf/GOVPUB-C13-6bc4ab1e066c8b52c315e752ba4267ea.pdf#page=139",
+    "evans_report_federal_catalogue": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-da2b520edc3b52ecb92b9b3c31677946/pdf/GOVPUB-GP3-da2b520edc3b52ecb92b9b3c31677946.pdf#page=23",
+    "guzman_later_author_text_report_number_scope": "Same MAC-M-391 number, but later indexed author text prints AI Memo 161. MIT’s original AIM-161 is Eastlake’s June 1968 ITS documentation and is independent."
+  }
+}

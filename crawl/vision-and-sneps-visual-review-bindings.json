@@ -1,0 +1,67 @@
+{
+  "completed_visual_scopes": [
+    {
+      "work_id": "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "depth": 7,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf",
+      "sha256": "48d7e12a394fa8f25f585e16baa01f369cc8d397b6743c260d9fe4054dceb515",
+      "visual_pages": 29,
+      "archive_note": "notes/expanded/source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f.md",
+      "reading_commit": "abfbc0f"
+    },
+    {
+      "work_id": "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "depth": 7,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf",
+      "sha256": "3e1affdb91ce75076f41d40df5965ba7978254fe71ca9ecfffce5ffd08800de7",
+      "visual_pages": 43,
+      "archive_note": "notes/expanded/source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13.md",
+      "reading_commit": "abfbc0f"
+    },
+    {
+      "work_id": "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "depth": 7,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf",
+      "sha256": "d65b3aa59d9198ad5a5ed48c11f90ce9695f3c8988a28995a27001c573799b68",
+      "visual_pages": 268,
+      "archive_note": "notes/expanded/source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b.md",
+      "reading_commit": "65c7161"
+    },
+    {
+      "work_id": "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "depth": 5,
+      "resource": "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf",
+      "sha256": "4f46ed48e79607e8c9c08468b13de4d961bfebfb5d84900df72e4044e21cc3d1",
+      "visual_pages": 25,
+      "archive_note": "notes/expanded/source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85.md",
+      "reading_commit": "6f67eb5"
+    },
+    {
+      "work_id": "source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10",
+      "depth": 8,
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92495",
+      "sha256": "ab98fac9b7b12a9bc2f761e3f9cc5c4faf6c81a3ffd9863c86510cb1079b8d0e",
+      "visual_pages": 27,
+      "archive_note": "notes/expanded/source-113ec4f92bea14fbc3c9cdd0111ab98a444e3a76ce9544ac24b4349fa1ec0a10.md",
+      "reading_commit": "d4499ab"
+    },
+    {
+      "work_id": "source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49",
+      "depth": 8,
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92774",
+      "sha256": "a97db68a1e7e37559b76897c4d1096ab6ccf2b751c67038ff220f1c09a9f5d84",
+      "visual_pages": 2,
+      "archive_note": "notes/expanded/source-2ad3015a0379c694361b58c909a3e1ed27f3ed2356789dbb4af84a8c941eac49.md",
+      "reading_commit": "d4499ab"
+    },
+    {
+      "work_id": "source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62",
+      "depth": 8,
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92766",
+      "sha256": "8189211a7fd13782df5f02cb6903866e95adac56b435dc581fcf0a4b59639748",
+      "visual_pages": 3,
+      "archive_note": "notes/expanded/source-b6e88514fc4ed761dc9f12753a296c1831f3ae795dd430ac1b4e375c474a3d62.md",
+      "reading_commit": "d4499ab"
+    }
+  ]
+}
