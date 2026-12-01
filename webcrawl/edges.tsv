@@ -469,8 +469,8 @@ https://urresearch.rochester.edu/institutionalPublicationPublicView.action?insti
 https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=5601&itemFileId=8645	linked from note
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://hdl.handle.net/1721.1/41205	linked from note
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
-https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://hdl.handle.net/1721.1/41205	Rosenfeld, Hummel and Zucker [13] identify Waltz’s November 1972 MIT technical report. The registered MIT landing returned HTTP 429 after two redirects.
-https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://hdl.handle.net/1721.1/41205	The MIT catalogue confirms this is the November 1972 AI Laboratory report cited at physical p14 [13].
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	The related November 1972 MIT WP-47 catalogue initially returned HTTP 429 after two redirects. Rosenfeld’s printed p14 [13] names Technical Report TR-271.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	MIT’s related November 1972 catalogue identifies Working Paper WP-47. The catalogue and TR-271 describe reproductions of the September thesis.
 https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://www.cs.columbia.edu/~waltz/papers.html	Rosenfeld [13] cites two shorter versions. Waltz’s author publication list links the Winston chapter and lists the Yeh chapter as 1976, pages 468–529.
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
 https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=699	http://www.netlib.org/lapack	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
@@ -765,3 +765,5 @@ notes/web/depth-first-path.md	https://eriskii.net/research/inkling-ikv	linked fr
 notes/web/depth-first-path.md	https://github.com/Eriskii/erisinky	linked from note
 notes/web/depth-first-path.md	https://github.com/Eriskii/inkling-ikv	linked from note
 notes/web/depth-first-path.md	https://github.com/openclaw/openclaw	linked from note
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	Rosenfeld, Hummel and Zucker [13] cite the original November 1972 MIT AI Lab Technical Report TR-271.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/151740	Technical Report TR-271 physical p4 states that it reproduces the same-title September 1972 MIT doctoral thesis. This catalogue identifies the thesis separately.
