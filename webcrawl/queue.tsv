@@ -2959,6 +2959,7 @@ https://ai.meta.com/static-resource/responsible-use-guide	4	summarized	notes/web
 https://ai.stanford.edu/~amaas/data/sentiment		summarized	notes/web/sol/source-d18e49751f6e511d.md	
 https://ai.stanford.edu/~ang/papers/icml00-irl.pdf	4	summarized	notes/web/sol/source-52e1622ed73a4e96.md	
 https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf		summarized	notes/expanded/source-184e18216b32154d7878393dfc6de9ec15934bc76ae1a6ba67d97bd492f84b64.md	https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
+https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf		summarized	notes/expanded/W2337392266.md	
 https://ai2-website.s3.amazonaws.com/publications/aristo-milestone.pdf		summarized	notes/expanded/W3122807568.md	
 https://aibrix.github.io/	4	summarized	notes/web/sol/source-7f2cc75dc91f1c78.md	
 https://aibrix.github.io/posts/2024-11-12-v0.1.0-release	4	summarized	notes/web/sol/source-28ad6c31cb97823e.md	
@@ -3986,6 +3987,7 @@ https://api.crossref.org/works/10.1090/S0002-9904-1967-11751-8		pending		https:/
 https://api.crossref.org/works/10.1109/iccad66269.2025.11240685		pending		https://arxiv.org/pdf/2402.10787v2
 https://api.crossref.org/works/10.1145/321075.321086	4	pending		https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf
 https://api.crossref.org/works/10.1145/3295748		pending		https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf
+https://api.crossref.org/works/10.1145/3593013.3594102		pending		https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003
 https://api.crossref.org/works/10.4018/IJDWM.298005		summarized	notes/expanded/W4224103871.md	
 https://api.pageplace.de/preview/DT0400.9781135084127_A23798125/preview-9781135084127_A23798125.pdf	4	summarized	notes/web/sol/source-0db839c9b0aee7cd.md	
 https://api.pageplace.de/preview/DT0400.9781136894602_A23875888/preview-9781136894602_A23875888.pdf	4	summarized	notes/web/sol/source-d895c118b81fd962.md	
@@ -4418,6 +4420,52 @@ https://ar.wikipedia.org/wiki/اللغة_السنسكريتية	4	summarized	not
 https://ar.wikipedia.org/wiki/اللغة_السنهالية	4	summarized	notes/web/sol/source-a8cfffbe82c6c223.md	
 https://ar.wikipedia.org/wiki/اللغة_السواحلية	4	summarized	notes/web/sol/source-5d8f8025bdda139b.md	
 https://ar.wikipedia.org/wiki/اللغة_السوتية	4	summarized	notes/web/sol/source-2fd2a36480a8a6ce.md	
+https://ar.wikipedia.org/wiki/اللغة_السوندية	4	summarized	notes/web/sol/source-69834c5e69848cd3.md	
+https://ar.wikipedia.org/wiki/اللغة_السويدية	4	summarized	notes/web/sol/source-1913320d3d4d5cd9.md	
+https://ar.wikipedia.org/wiki/اللغة_الشيشانية	4	summarized	notes/web/sol/source-02d463ea93b0ac0c.md	
+https://ar.wikipedia.org/wiki/اللغة_الصربية	4	summarized	notes/web/sol/source-4dc608c03142c15d.md	
+https://ar.wikipedia.org/wiki/اللغة_الصومالية	4	summarized	notes/web/sol/source-d9d3f601ba924c98.md	
+https://ar.wikipedia.org/wiki/اللغة_الصينية	4	summarized	notes/web/sol/source-fa3da92177e91672.md	
+https://ar.wikipedia.org/wiki/اللغة_الطاجيكية	4	summarized	notes/web/sol/source-bfe9d0e40dfcd3fb.md	
+https://ar.wikipedia.org/wiki/اللغة_العبرية	4	summarized	notes/web/sol/source-ebdfe68ea1224889.md	
+https://ar.wikipedia.org/wiki/اللغة_العربية	4	summarized	notes/web/sol/source-e4bfe4d3a2018e10.md	
+https://ar.wikipedia.org/wiki/اللغة_العفارية	4	summarized	notes/web/sol/source-48d9443e63a8fabb.md	
+https://ar.wikipedia.org/wiki/اللغة_الغاليسية	4	summarized	notes/web/sol/source-e6784daeecf5a1ca.md	
+https://ar.wikipedia.org/wiki/اللغة_الغوارانية	4	summarized	notes/web/sol/source-d5f2e397b92b8c6a.md	
+https://ar.wikipedia.org/wiki/اللغة_الغيلية_الإسكتلندية	4	summarized	notes/web/sol/source-b9304a1394ff8b7c.md	
+https://ar.wikipedia.org/wiki/اللغة_الفارسية	4	summarized	notes/web/sol/source-32484e20d5f27b5b.md	
+https://ar.wikipedia.org/wiki/اللغة_الفاروية	4	summarized	notes/web/sol/source-561cb2b92cf91fc5.md	
+https://ar.wikipedia.org/wiki/اللغة_الفرنسية	4	summarized	notes/web/sol/source-688bf058bec289e4.md	
+https://ar.wikipedia.org/wiki/اللغة_الفريزية_الغربية	4	summarized	notes/web/sol/source-64aa3329ff3ae98f.md	
+https://ar.wikipedia.org/wiki/اللغة_الفلبينية	4	summarized	notes/web/sol/source-9a5cc180ecf41303.md	
+https://ar.wikipedia.org/wiki/اللغة_الفنلندية	4	summarized	notes/web/sol/source-de0bc8692dff5dee.md	
+https://ar.wikipedia.org/wiki/اللغة_الفولانية	4	summarized	notes/web/sol/source-501cbd70f28de461.md	
+https://ar.wikipedia.org/wiki/اللغة_الفيتنامية	4	summarized	notes/web/sol/source-e0195e77438dc028.md	
+https://ar.wikipedia.org/wiki/اللغة_الفيجية	4	summarized	notes/web/sol/source-ce4885c8466ab1ab.md	
+https://ar.wikipedia.org/wiki/اللغة_الفيندية	4	summarized	notes/web/sol/source-a5d468a4ae393f59.md	
+https://ar.wikipedia.org/wiki/اللغة_القازاقية	4	summarized	notes/web/sol/source-b9bd34ae1e799e3c.md	
+https://ar.wikipedia.org/wiki/اللغة_القيرغيزية	4	summarized	notes/web/sol/source-8bc165107e008a61.md	
+https://ar.wikipedia.org/wiki/اللغة_الكانورية	4	summarized	notes/web/sol/source-20e89570b0747f85.md	
+https://ar.wikipedia.org/wiki/اللغة_الكتالونية	4	summarized	notes/web/sol/source-9f7db7150523518b.md	
+https://ar.wikipedia.org/wiki/اللغة_الكجراتية	4	summarized	notes/web/sol/source-3950e5fa3c6c5eee.md	
+https://ar.wikipedia.org/wiki/اللغة_الكردية	4	summarized	notes/web/sol/source-a285282fe196d9d6.md	
+https://ar.wikipedia.org/wiki/اللغة_الكرواتية	4	summarized	notes/web/sol/source-4f63ca8fd9cbe953.md	
+https://ar.wikipedia.org/wiki/اللغة_الكريولية_الهايتية	4	summarized	notes/web/sol/source-ec5c7437d7386a83.md	
+https://ar.wikipedia.org/wiki/اللغة_الكشميرية	4	summarized	notes/web/sol/source-d56664b19301654f.md	
+https://ar.wikipedia.org/wiki/اللغة_الكنادية	4	summarized	notes/web/sol/source-75bbb485f6bbc63e.md	
+https://ar.wikipedia.org/wiki/اللغة_الكورسيكية	4	summarized	notes/web/sol/source-73a318566a9aedda.md	
+https://ar.wikipedia.org/wiki/اللغة_الكورنية	4	summarized	notes/web/sol/source-4e167dd628bea428.md	
+https://ar.wikipedia.org/wiki/اللغة_الكورية	4	summarized	notes/web/sol/source-8b8227dcd8134471.md	
+https://ar.wikipedia.org/wiki/اللغة_الكوسية	4	summarized	notes/web/sol/source-21b12dd7975823f0.md	
+https://ar.wikipedia.org/wiki/اللغة_الكومية	4	summarized	notes/web/sol/source-467010b5da3a5f70.md	
+https://ar.wikipedia.org/wiki/اللغة_الكيروندية	4	summarized	notes/web/sol/source-95d5da6c01241f94.md	
+https://ar.wikipedia.org/wiki/اللغة_اللاتفية	4	summarized	notes/web/sol/source-e119f5f324e3c8c7.md	
+https://ar.wikipedia.org/wiki/اللغة_اللاتينية	4	summarized	notes/web/sol/source-46902e34ba37645c.md	
+https://ar.wikipedia.org/wiki/اللغة_اللوكسمبورغية	4	summarized	notes/web/sol/source-abac96c5f2a0d5f5.md	
+https://ar.wikipedia.org/wiki/اللغة_الليتوانية	4	summarized	notes/web/sol/source-8e0c9a7a9f386a65.md	
+https://ar.wikipedia.org/wiki/اللغة_الليمبورغية	4	summarized	notes/web/sol/source-b7f8134c28c2fcd8.md	
+https://ar.wikipedia.org/wiki/اللغة_المارشالية	4	summarized	notes/web/sol/source-cfc7283e82bc7ec8.md	
+https://ar.wikipedia.org/wiki/اللغة_المالطية	4	summarized	notes/web/sol/source-4dcb65ae0993da11.md	
 https://arablit.org/2015/11/18/on-why-i-translated-zakaria-tamers-stories-from-arabic-into-sardinian		summarized	notes/web/sol/source-14773afeae82d6ac.md	
 https://arak29.org/gotoroot/eastern-modern-armenian	4	summarized	notes/web/sol/source-7f0cc2400a880a02.md	
 https://arak29.org/gotoroot/western-modern-armenian	4	summarized	notes/web/sol/source-086babb934ebf290.md	
@@ -5310,6 +5358,7 @@ https://bit-tech.net/reviews/tech/storage/the-facts-4k-advanced-format-hard-disk
 https://bitchat.free/	4	summarized	notes/web/sol/source-f5907f9af99e1377.md	
 https://bitsavers.org/		summarized	notes/web/sol/source-27b0b989e79fc77a.md	
 https://bitsavers.org/pdf/dec/vax/ultrix-32/4.0_Jun90/AA-LY25C-TE_POSIX_Conformance_Document_Jun1990.pdf		summarized	notes/web/sol/source-48f3090ab0391139.md	
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf		summarized	notes/expanded/W1548502347.md	
 https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	4	summarized	notes/expanded/source-4589ed2b627ab85c4214c4e939a78dbd132b252a710555c1a05a556bf0192acf.md	https://ci.nii.ac.jp/ncid/BA5918796X
 https://bjoern.hoehrmann.de/	3	summarized	notes/web/sol/source-5c0ee980757c6d1f.md	
 https://blackbox.userweb.mwn.de/Algol-BNF.html	4	summarized	notes/web/sol/source-e6d4b455eaa1020b.md	
@@ -6431,8 +6480,36 @@ https://books.google.co.za/books?id=d_J5DwAAQBAJ&pg=PA253&redir_esc=y		summarize
 https://books.google.co.za/books?id=degUAAAAIAAJ&pg=PA155&redir_esc=y		summarized	notes/web/sol/source-44b8bd8b77d9976c.md	
 https://books.google.co.za/books?id=dgDi9qFT41oC&redir_esc=y		summarized	notes/web/sol/source-99360907d92fd738.md	
 https://books.google.co.za/books?id=dhbwDFfE9J8C&pg=PA161&redir_esc=y		summarized	notes/web/sol/source-99d0649eb66a4c03.md	
+https://books.google.co.za/books?id=dmpyCgAAQBAJ&redir_esc=y		summarized	notes/web/sol/source-1e05dd5398e8a89e.md	
 https://books.google.co.za/books?id=dpIwuwEACAAJ&redir_esc=y		summarized	notes/web/sol/source-f0798ecf978cdc8e.md	
 https://books.google.co.za/books?id=dtKe6XV8z7wC&pg=PA183&redir_esc=y		summarized	notes/web/sol/source-a393244b36021b81.md	
+https://books.google.co.za/books?id=dw7gAAAAMAAJ&pg=PA102&redir_esc=y		summarized	notes/web/sol/source-e460c9d4867c28a1.md	
+https://books.google.co.za/books?id=dw7gAAAAMAAJ&pg=PA2&redir_esc=y		summarized	notes/web/sol/source-55ebddc7d978459b.md	
+https://books.google.co.za/books?id=dxwiAwAAQBAJ&pg=PA366&redir_esc=y		summarized	notes/web/sol/source-4949211832177d4d.md	
+https://books.google.co.za/books?id=e5Az1lGCJwQC&redir_esc=y		summarized	notes/web/sol/source-25162626ad3b0640.md	
+https://books.google.co.za/books?id=e7qbBAAAQBAJ&pg=PA38&redir_esc=y		summarized	notes/web/sol/source-68093954a89e0c75.md	
+https://books.google.co.za/books?id=e8u8MR8MNaEC&redir_esc=y		summarized	notes/web/sol/source-4bec195ef680727c.md	
+https://books.google.co.za/books?id=eDFiAAAAMAAJ&redir_esc=y		summarized	notes/web/sol/source-7bb04771bed35cf5.md	
+https://books.google.co.za/books?id=eK6SBJIckIsC&pg=PR17&redir_esc=y		summarized	notes/web/sol/source-64dfe66de90c6322.md	
+https://books.google.co.za/books?id=eKYM6FVxYKIC&redir_esc=y		summarized	notes/web/sol/source-bcf3e8c50fcbe3e6.md	
+https://books.google.co.za/books?id=eUDf58WaqiUC&redir_esc=y		summarized	notes/web/sol/source-5e31f4e6f98ed75c.md	
+https://books.google.co.za/books?id=eVwpDwAAQBAJ&redir_esc=y		summarized	notes/web/sol/source-09a96215e073180b.md	
+https://books.google.co.za/books?id=eVwqAQAAIAAJ&redir_esc=y		summarized	notes/web/sol/source-d460fe4d5b3ae442.md	
+https://books.google.co.za/books?id=eXQ3DgAAQBAJ&pg=PA2&redir_esc=y		summarized	notes/web/sol/source-7e7a057a94bc0a42.md	
+https://books.google.co.za/books?id=eXQ3DgAAQBAJ&redir_esc=y		summarized	notes/web/sol/source-0374fdd11f9e43c3.md	
+https://books.google.co.za/books?id=eZliwaEUgmkC&redir_esc=y		summarized	notes/web/sol/source-3dca4f0ff55155fb.md	
+https://books.google.co.za/books?id=ed8OAAAAQAAJ&redir_esc=y		summarized	notes/web/sol/source-50f12d6e4d760c8e.md	
+https://books.google.co.za/books?id=efaOR_-YsIcC&pg=PA356&redir_esc=y		summarized	notes/web/sol/source-8c29ba33668e163d.md	
+https://books.google.co.za/books?id=efaOR_-YsIcC&redir_esc=y		summarized	notes/web/sol/source-fe0e23f8bfe2e0f0.md	
+https://books.google.co.za/books?id=ei6TGveKcuEC&pg=PA55&redir_esc=y		summarized	notes/web/sol/source-a0d9d3ef27147cd8.md	
+https://books.google.co.za/books?id=ejwEAAAAMBAJ&pg=PA29&redir_esc=y		summarized	notes/web/sol/source-e12d10d651ba4b13.md	
+https://books.google.co.za/books?id=en0OAAAAYAAJ&redir_esc=y		summarized	notes/web/sol/source-381fabae2b78ab6f.md	
+https://books.google.co.za/books?id=ep50AO-B06oC&redir_esc=y		summarized	notes/web/sol/source-3e42c164f92ed2ba.md	
+https://books.google.co.za/books?id=ephkAAAAMAAJ&redir_esc=y		summarized	notes/web/sol/source-47b92e3247ad2fab.md	
+https://books.google.co.za/books?id=euI4CQAAQBAJ&pg=PA239&redir_esc=y		summarized	notes/web/sol/source-eb85cfe01ce4c0f1.md	
+https://books.google.co.za/books?id=ewBfSBo8rRsC&redir_esc=y		summarized	notes/web/sol/source-7f48d5ddc597b6e6.md	
+https://books.google.co.za/books?id=eyBQn7JrBVwC&pg=PA72&redir_esc=y		summarized	notes/web/sol/source-60b80199cb52560e.md	
+https://books.google.co.za/books?id=f7E6varvZtcC&redir_esc=y		summarized	notes/web/sol/source-d1a1d5d396cc85a6.md	
 https://books.google.com/?hl=en		summarized	notes/web/sol/source-a8a93b45fe65e131.md	
 https://books.google.fr/books?id=5gUAXSdplZQC&pg=PA34&dq=Universally+unique+identifier+or+Globally+unique+identifier+Microsoft+systems+Open+Software+Foundation&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwjmis2Io-qIAxWlQ6QEHXDqAyUQ6AF6BAgKEAI	4	summarized	notes/web/sol/source-ebd73797087da710.md	
 https://books.google.fr/books?id=7OneDwAAQBAJ&pg=PT399&dq=Universally+unique+identifier+or+Globally+unique+identifier+Unix&hl=fr&newbks=1&newbks_redir=0&sa=X&ved=2ahUKEwiTypbqqeqIAxWRTqQEHc_mK5MQ6AF6BAgMEAI	4	summarized	notes/web/sol/source-a1d8b74324f1b090.md	
@@ -6999,6 +7076,7 @@ https://cmake.org/files/dev?C=M%3BO%3DD	4	summarized	notes/web/sol/source-8b5742
 https://cmake.org/getting-started	4	summarized	notes/web/sol/source-e0cbaf885961e8bc.md	
 https://cmake.org/rdrctcm.php?old_link=CMake_Cross_Compiling		summarized	notes/web/sol/source-9f219376dfd2a341.md	
 https://cmake.org/resources	4	summarized	notes/web/sol/source-9d9e5689a0e71985.md	
+https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf		summarized	notes/expanded/W2095921114.md	
 https://cmustrudel.github.io/papers/xu2022tosem.pdf		summarized	notes/expanded/W3123221944.md	
 https://cocoapods.org/	4	summarized	notes/web/sol/source-20d6fb009ef06fa6.md	
 https://cocoapods.org/pods/nlohmann_json	4	summarized	notes/web/sol/source-54dd2120207280c1.md	
@@ -7621,7 +7699,7 @@ https://cryptome.org/	5	summarized	notes/web/sol/source-e943f7169e61ba61.md
 https://crystal-lang.org/	4	summarized	notes/web/sol/source-c85d66e5364b3554.md	
 https://cs.brown.edu/courses/csci1950-f/cuts.pdf		summarized	notes/expanded/source-9b6a989d347766ce1921dd5cb3ca7e2c7b2bdc05b1a445e7961d65680855f689.md	https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf
 https://cs.cppreference.com/Main_Page	4	summarized	notes/web/sol/source-0f1dcc95966325a4.md	
-https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	4	summarized	notes/expanded/source-b195a4da0f86f899034786c86bbb8dc786a3d35b05ba418846eb0d986475a76a.md	
+https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	4	summarized	notes/expanded/source-b195a4da0f86f899034786c86bbb8dc786a3d35b05ba418846eb0d986475a76a.md	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf
 https://cs.nju.edu.cn/tianchen/lunwen/2026/sigmod26-liyuhang.pdf		summarized	notes/expanded/W7082968261.md	
 https://cs.stanford.edu/people/chrismre	4	summarized	notes/web/sol/source-c5966adfc4d97075.md	
 https://cs.stanford.edu/people/hongyang	4	summarized	notes/web/sol/source-617673cf3ddc26b6.md	
@@ -7636,7 +7714,7 @@ https://cs.wikipedia.org/wiki/Seznam_k%C3%B3d%C5%AF_ISO_639-1	3	summarized	notes
 https://cs.wikipedia.org/wiki/Univerz%C3%A1ln%C4%9B_unik%C3%A1tn%C3%AD_identifik%C3%A1tor	3	summarized	notes/web/sol/source-741567cfa3e884e4.md	
 https://cs186berkeley.net/	4	summarized	notes/web/sol/source-99690bb34c907843.md	
 https://cse.buffalo.edu/faculty/atri	4	summarized	notes/web/sol/source-2b9cab07683ca43b.md	
-https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf		summarized	notes/expanded/source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a.md	https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf		summarized	notes/expanded/source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a.md	https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf | https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf | https://www.cs.toronto.edu/~hinton/absps/optimal.pdf | https://www2.stat.duke.edu/~sschmid/Courses/Stat376/Papers/GibbsFieldEst/Besag1972.pdf
 https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf	4	summarized	notes/expanded/source-49f945fa59b414a3d83c8ece13f32e20ce25eed44cdcb747d51b37a639f1b416.md	
 https://csrc.nist.gov/News/2004/NIST-Brief-Comments-on-Recent-Cryptanalytic-Attack	4	summarized	notes/web/sol/source-de361976431dd34a.md	
 https://csrc.nist.gov/Projects/Hash-Functions/NIST-Policy-on-Hash-Functions	4	summarized	notes/web/sol/source-de6ac0e6b7f2a127.md	
@@ -8769,6 +8847,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import.meta	4	summarized	notes/web/sol/source-c20ea077b4439ea7.md	
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import.meta/resolve	4	summarized	notes/web/sol/source-c323d90bf5658e90.md	
 https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading		summarized	notes/web/sol/source-e69c10cba5655ec4.md	
+https://developer.mthreads.com/privacy	4	summarized	notes/web/sol/source-dc9a8654e311bdf3.md	
 https://developer.mthreads.com/resources/artifacts/musa-sdk-152-arti-01	4	summarized	notes/web/sol/source-9cb62a5924fa1429.md	
 https://developer.mthreads.com/resources/artifacts/musa-sdk-152-arti-02	4	summarized	notes/web/sol/source-8a416ba4c55e6ac3.md	
 https://developer.mthreads.com/resources/artifacts/musa-sdk-152-arti-03	4	summarized	notes/web/sol/source-aa8a775be0c4c152.md	
@@ -9218,7 +9297,7 @@ https://doc.rust-lang.org/std/primitive.i128.html	4	summarized	notes/web/sol/sou
 https://doc.rust-lang.org/std/sync/struct.LazyLock.html	4	summarized	notes/web/sol/source-2c2f7ca953ddd2da.md	
 https://docs.adonisjs.com/guides/digging-deeper/server-sent-events	4	summarized	notes/web/sol/source-7766db8c4a7e9827.md	
 https://docs.anastasis.lu/	4	summarized	notes/web/sol/source-ddd01296d97a9e23.md	
-https://docs.astral.sh/uv	4	summarized	notes/web/sol/source-3eec1b11d66cfd86.md	
+https://docs.astral.sh/uv	4	summarized	notes/web/sol/source-3eec1b11d66cfd86.md	https://github.com/castorini/umbrela
 https://docs.astral.sh/uv/concepts/projects/config	4	summarized	notes/web/sol/source-f9a185a3477eee8d.md	
 https://docs.astral.sh/uv/getting-started/installation	4	summarized	notes/web/sol/source-68aa7adcd56db2d0.md	
 https://docs.astral.sh/uv/guides/install-python	4	summarized	notes/web/sol/source-da48009cc225657c.md	
@@ -11004,10 +11083,56 @@ https://docs.nvidia.com/dynamo/v1.0.2/user-guides/kv-cache-aware-routing.md	4	su
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/kv-cache-offloading.md	4	summarized	notes/web/sol/source-a327306573294028.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/lo-ra-adapters.md	4	summarized	notes/web/sol/source-906d6f46f0b320fe.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/mocker/mocker-offline-trace-replay.md	4	summarized	notes/web/sol/source-7a7e31bc9169a473.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/mocker/testing-with-mocker.md	4	summarized	notes/web/sol/source-a027b7968443844a.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/multimodal.md	4	summarized	notes/web/sol/source-ef4f3de8cdeb1535.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/multimodal/embedding-cache.md	4	summarized	notes/web/sol/source-acd4e6ea386c08e8.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/multimodal/encoder-disaggregation.md	4	summarized	notes/web/sol/source-e2e80fc8b5faa381.md	
 https://docs.nvidia.com/dynamo/v1.0.2/user-guides/multimodal/multimodal-kv-routing.md	4	summarized	notes/web/sol/source-84ffe133426af0df.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local.md	4	summarized	notes/web/sol/source-c47891c7c4b663e2.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/health-checks.md	4	summarized	notes/web/sol/source-d64ec7f1ad9a09d6.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/logging.md	4	summarized	notes/web/sol/source-d370607de037d858.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/metrics-developer-guide.md	4	summarized	notes/web/sol/source-417378fe3713511e.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/metrics.md	4	summarized	notes/web/sol/source-aa58e9526efc3b65.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/prometheus-grafana-setup.md	4	summarized	notes/web/sol/source-4b162b09a0dc4864.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/observability-local/tracing.md	4	summarized	notes/web/sol/source-4affdc5e71268187.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/reasoning.md	4	summarized	notes/web/sol/source-98e6abe41398f0e8.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/tool-calling.md	4	summarized	notes/web/sol/source-b44cdd3a34ea4604.md	
+https://docs.nvidia.com/dynamo/v1.0.2/user-guides/writing-python-workers.md	4	summarized	notes/web/sol/source-affa2569185709e7.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang.md	4	summarized	notes/web/sol/source-7fb6997f4c92ac4e.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/agentic-workloads.md	4	summarized	notes/web/sol/source-3acbae8323f28b10.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/chat-processor.md	4	summarized	notes/web/sol/source-2dbbc855d3bc88be.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/diffusion.md	4	summarized	notes/web/sol/source-2b0b79a270ddf8d3.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/disaggregation.md	4	summarized	notes/web/sol/source-3de68d70e9f3f5a1.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/examples.md	4	summarized	notes/web/sol/source-03c6d9ca14f2b559.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/hi-cache.md	4	summarized	notes/web/sol/source-25cecc8611148d5d.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/observability.md	4	summarized	notes/web/sol/source-046b946d88bd7c01.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/sg-lang/reference-guide.md	4	summarized	notes/web/sol/source-a4142a3171b3de46.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm.md	4	summarized	notes/web/sol/source-69dc8aa9f7defad6.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm/diffusion-experimental.md	4	summarized	notes/web/sol/source-00b1d01b9d499b39.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm/examples.md	4	summarized	notes/web/sol/source-ec1495487ce0257c.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm/known-issues-and-mitigations.md	4	summarized	notes/web/sol/source-6ab4cdc93f3e883e.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm/observability.md	4	summarized	notes/web/sol/source-448d1072f26c126b.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/tensor-rt-llm/reference-guide.md	4	summarized	notes/web/sol/source-0b66a16b21df746d.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm.md	4	summarized	notes/web/sol/source-d8c45df7ecd8757f.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm/examples.md	4	summarized	notes/web/sol/source-4a88d0e75efcbf2d.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm/kv-cache-offloading.md	4	summarized	notes/web/sol/source-61d730c9f48d1274.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm/observability.md	4	summarized	notes/web/sol/source-d84683c76ae89847.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm/reference-guide.md	4	summarized	notes/web/sol/source-f9e8797c69f91b3f.md	
+https://docs.nvidia.com/dynamo/v1.1.0/backends/v-llm/v-llm-omni.md	4	summarized	notes/web/sol/source-f3f4142a908e1e62.md	
+https://docs.nvidia.com/dynamo/v1.1.0/blog.md	4	summarized	notes/web/sol/source-7505d037ea7efb76.md	
+https://docs.nvidia.com/dynamo/v1.1.0/blog/agentic-harnesses.md	4	summarized	notes/web/sol/source-e79191603f7ba52e.md	
+https://docs.nvidia.com/dynamo/v1.1.0/blog/agentic-inference.md	4	summarized	notes/web/sol/source-bad865e2e81eb3b3.md	
+https://docs.nvidia.com/dynamo/v1.1.0/blog/flash-indexer.md	4	summarized	notes/web/sol/source-d5d5beba5461a038.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/frontend.md	4	summarized	notes/web/sol/source-a4343621a1831967.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/frontend/frontend-guide.md	4	summarized	notes/web/sol/source-0bdaaba54eb2f85e.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/frontend/tokenizer.md	4	summarized	notes/web/sol/source-9842a66fc02c4514.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/kvbm.md	4	summarized	notes/web/sol/source-0eadd69e7e9ee2af.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/planner.md	4	summarized	notes/web/sol/source-bf79274324a6597b.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/planner/planner-examples.md	4	summarized	notes/web/sol/source-382ee476d23641be.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/planner/planner-guide.md	4	summarized	notes/web/sol/source-48955f6427f34641.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/profiler.md	4	summarized	notes/web/sol/source-70b54201cd8a388f.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/profiler/profiler-examples.md	4	summarized	notes/web/sol/source-6930549a219d31bd.md	
+https://docs.nvidia.com/dynamo/v1.1.0/components/profiler/profiler-guide.md	4	summarized	notes/web/sol/source-c72048183ba92031.md	
 https://docs.nvidia.com/dynamo/v1.1.0/llms.txt	3	summarized	notes/web/sol/source-e826a25a0b2c95da.md	
 https://docs.nvidia.com/dynamo/v1.1.1/llms.txt	3	summarized	notes/web/sol/source-8f68c94ed2ceb583.md	
 https://docs.nvidia.com/dynamo/v1.2.0/llms.txt	3	summarized	notes/web/sol/source-4d4ad47a052fc9de.md	
@@ -11895,6 +12020,8 @@ https://dspace.bcu-iasi.ro/static/web/viewer.html?file=http%3A%2F%2Fdspace.bcu-i
 https://dspace.library.uvic.ca/items/6686548b-5506-49b5-bf2a-39e5cf54ecca	4	summarized	notes/web/sol/source-85c64d368c2210dd.md	
 https://dspace.lu.lv/challenge?next=%2Fdspace%2Fhandle%2F7%2F54312		summarized	notes/web/sol/source-2280055d4dc2614c.md	
 https://dspace.mit.edu/entities/publication/6699d388-0e40-471f-a8cf-d005aa34f423		summarized	notes/web/sol/source-f5c59ce8bab5082c.md	
+https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df		summarized	notes/web/sol/source-e845112e9fcbd9e4.md	
+https://dspace.mit.edu/entities/publication/ffe9b083-d649-40af-99ef-82487a54653b		summarized	notes/web/sol/source-a9d0fc20ce0fa128.md	
 https://dtm.iom.int/reports/bangladesh-migration-snapshot-report-2024	4	summarized	notes/web/sol/source-20ceeba7e80e77b0.md	
 https://duckdb.org/	4	summarized	notes/web/sol/source-e567e1e36a985882.md	
 https://duckduckgo.com/	5	summarized	notes/web/sol/source-67e7f515b7bbd756.md	
@@ -12555,7 +12682,7 @@ https://en.wikipedia.org/wiki/Cryptographic_hash_function	3	summarized	notes/web
 https://en.wikipedia.org/wiki/Czech_language	3	summarized	notes/web/sol/source-ea1b2200c0869e84.md	
 https://en.wikipedia.org/wiki/Danish_language	3	summarized	notes/web/sol/source-f8fbc0a8b39d3481.md	
 https://en.wikipedia.org/wiki/Danny_Hillis		summarized	notes/web/sol/source-4e7c6a4429477be7.md	
-https://en.wikipedia.org/wiki/Darien_scheme		summarized	notes/web/sol/source-2bdcd13488b89c68.md	
+https://en.wikipedia.org/wiki/Darien_scheme	5	summarized	notes/web/sol/source-2bdcd13488b89c68.md	
 https://en.wikipedia.org/wiki/Dark_energy	5	summarized	notes/web/sol/source-c77d36634b87c933.md	
 https://en.wikipedia.org/wiki/Dark_matter	5	summarized	notes/web/sol/source-1096b3fe121a3cba.md	
 https://en.wikipedia.org/wiki/Data_Distribution_Service	3	summarized	notes/web/sol/source-c7c6492a0c2d8238.md	
@@ -12955,6 +13082,25 @@ https://en.yna.co.kr/view/AEN20151008003000315	4	summarized	notes/web/sol/source
 https://encoding.spec.whatwg.org/	3	summarized	notes/web/sol/source-abb30eea4a7779d8.md	
 https://encoding.spec.whatwg.org/big5.html	4	summarized	notes/web/sol/source-9c70f867bffa232c.md	
 https://encoding.spec.whatwg.org/ibm866.html	4	summarized	notes/web/sol/source-942fd4eef77e6cf7.md	
+https://encoding.spec.whatwg.org/index-big5.txt	4	summarized	notes/web/sol/source-f733b93edaa8c20c.md	
+https://encoding.spec.whatwg.org/index-euc-kr.txt	4	summarized	notes/web/sol/source-274d37ca60f6aec7.md	
+https://encoding.spec.whatwg.org/index-gb18030-ranges.txt	4	summarized	notes/web/sol/source-5385acd979454a48.md	
+https://encoding.spec.whatwg.org/index-gb18030.txt	4	summarized	notes/web/sol/source-e96f51d9b61bbe4f.md	
+https://encoding.spec.whatwg.org/index-ibm866.txt	4	summarized	notes/web/sol/source-b92b18089ed4264d.md	
+https://encoding.spec.whatwg.org/index-iso-2022-jp-katakana.txt	4	summarized	notes/web/sol/source-9d65a480ad68f6ce.md	
+https://encoding.spec.whatwg.org/index-iso-8859-10.txt	4	summarized	notes/web/sol/source-8bbfcf8ed1ab13df.md	
+https://encoding.spec.whatwg.org/index-iso-8859-13.txt	4	summarized	notes/web/sol/source-1484adab52c9acfe.md	
+https://encoding.spec.whatwg.org/index-iso-8859-14.txt	4	summarized	notes/web/sol/source-5fdecb5bd3fbcabc.md	
+https://encoding.spec.whatwg.org/index-iso-8859-15.txt	4	summarized	notes/web/sol/source-f87a3a59d048afdb.md	
+https://encoding.spec.whatwg.org/index-iso-8859-16.txt	4	summarized	notes/web/sol/source-7bffb3eaa81e8cb2.md	
+https://encoding.spec.whatwg.org/index-iso-8859-2.txt	4	summarized	notes/web/sol/source-60630fa81f39be75.md	
+https://encoding.spec.whatwg.org/index-iso-8859-3.txt	4	summarized	notes/web/sol/source-52a82402f444214b.md	
+https://encoding.spec.whatwg.org/index-iso-8859-4.txt	4	summarized	notes/web/sol/source-dde852af60b11b00.md	
+https://encoding.spec.whatwg.org/index-iso-8859-5.txt	4	summarized	notes/web/sol/source-c24541333eb817c2.md	
+https://encoding.spec.whatwg.org/index-iso-8859-6.txt	4	summarized	notes/web/sol/source-4368b7ac690702d6.md	
+https://encoding.spec.whatwg.org/index-iso-8859-7.txt	4	summarized	notes/web/sol/source-a33b9068b8493c7b.md	
+https://encoding.spec.whatwg.org/index-iso-8859-8.txt	4	summarized	notes/web/sol/source-83e048a1270f26bc.md	
+https://encoding.spec.whatwg.org/index-jis0208.txt	4	summarized	notes/web/sol/source-3f3c87312e8e033e.md	
 https://endpoints.huggingface.co/		summarized	notes/web/sol/source-f227af3a1e19f529.md	
 https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	3	summarized	notes/web/sol/source-e76dff12b3149bba.md	notes/papers/lmcache.md
 https://engineering.fb.com/wp-content/uploads/2024/08/sigcomm24-final246.pdf		summarized	notes/expanded/W4401176521.md	
@@ -13202,6 +13348,9 @@ https://github.com/bojone/rerope	3	summarized	notes/web/sol/source-4155402bb3bf8
 https://github.com/bytedance/InfiniStore	3	summarized	notes/web/sol/source-eb3f3e4b95e5c16b.md	notes/papers/lmcache.md
 https://github.com/bytedance/SandboxFusion?tab=readme-ov-file	3	summarized	notes/web/sol/source-d3b039a9b5441135.md	
 https://github.com/carlsmedstad	3	summarized	notes/web/sol/source-42e9d40afa99de2a.md	
+https://github.com/castorini/umbrela	6	summarized	notes/web/sol/source-9431a2556217804b.md	https://arxiv.org/pdf/2406.06519v1#page=1
+https://github.com/castorini/umbrela/blob/main/CONTRIBUTING.md	7	pending		https://github.com/castorini/umbrela
+https://github.com/castorini/umbrela/blob/main/docs/release-notes/release-notes-v0.0.7.md	7	pending		https://github.com/castorini/umbrela
 https://github.com/catchorg/Catch2	4	summarized	notes/web/sol/source-7ed1b98f5f1bc9da.md	
 https://github.com/codeclown	3	summarized	notes/web/sol/source-1e2c2d6d80581cf4.md	
 https://github.com/commit-msuyog	3	summarized	notes/web/sol/source-62ab2dfdb52259f8.md	
@@ -13760,7 +13909,9 @@ https://hbr.org/1958/11/management-in-the-1980s		summarized	notes/web/sol/source
 https://hbr.org/2012/08/dont-build-a-database-of-ruin		summarized	notes/web/sol/source-103a3aee43ac21fc.md	
 https://hci.stanford.edu/publications/2022/Park_SocialSimulacra_UIST22.pdf		summarized	notes/expanded/W4307475457.md	
 https://hdl.handle.net/11250/3156528	6	pending		https://nr.no/en/publication/955970/
-https://hdl.handle.net/1802/6054	5	pending		https://doi.org/10.1016/b978-1-55860-137-6.50010-8 | https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
+https://hdl.handle.net/1721.1/151740	7	pending		https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df | https://dspace.mit.edu/entities/publication/ffe9b083-d649-40af-99ef-82487a54653b | https://hdl.handle.net/1721.1/41205
+https://hdl.handle.net/1721.1/41205	6	pending		https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df | https://dspace.mit.edu/entities/publication/ffe9b083-d649-40af-99ef-82487a54653b | https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf | https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14
+https://hdl.handle.net/1802/6054	5	pending		https://doi.org/10.1016/b978-1-55860-137-6.50010-8 | https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601 | https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
 https://he.wikipedia.org/wiki/%D7%9E%D7%96%D7%94%D7%94_%D7%99%D7%97%D7%95%D7%93%D7%99_%D7%90%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1%D7%9C%D7%99	3	summarized	notes/web/sol/source-09bd9ce975aad7fc.md	
 https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf		summarized	notes/expanded/W2024060531.md	
 https://help.openai.com/en	4	summarized	notes/web/sol/source-1ae0d862b26b6618.md	
@@ -14117,7 +14268,7 @@ https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B9%E3%83%AD%E3%83%AA		summarized	n
 https://ja.wikipedia.org/wiki/ISO_639-1%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7	3	summarized	notes/web/sol/source-8a83f1dd983d6dbe.md	
 https://ja.wikipedia.org/wiki/UUID	3	summarized	notes/web/sol/source-02c265982f4cc84a.md	
 https://jaehyeonchoi.com/files/papers/2026-LMSurvey.pdf		summarized	notes/expanded/W4391417956.md	
-https://jair.org/index.php/jair/article/download/10457/25068		summarized	notes/expanded/W2161414194.md	https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
+https://jair.org/index.php/jair/article/download/10457/25068		summarized	notes/expanded/W2161414194.md	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601 | https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
 https://jair.org/index.php/jair/article/download/10833/25854		summarized	notes/expanded/W68733909.md	
 https://jair.org/index.php/jair/article/view/10457		pending		https://jair.org/index.php/jair/article/download/10457/25068
 https://jan.wildeboer.net/2010/01/why-i-will-not-sign-the-mysql-petition		summarized	notes/web/sol/source-6f2f143c6e5bec63.md	
@@ -14143,7 +14294,7 @@ https://jina.ai/reranker	2	summarized	notes/web/sol/source-714940277d1401f8.md
 https://journal.lppmunindra.ac.id/index.php/SAP/article/view/1024		summarized	notes/web/sol/source-cd887c85ac4372fe.md	
 https://journal.media-culture.org.au/mcjournal/article/view/1827		summarized	notes/web/sol/source-dc17d78be0047e29.md	
 https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/download/1905/1677/0		summarized	notes/web/sol/source-f71571b8c8dc998e.md	
-https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/26.641/3662/5290		summarized	notes/expanded/W2552258885.md	
+https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/26.641/3662/5290		summarized	notes/expanded/W2552258885.md	https://aclanthology.org/C98-2179.pdf
 https://journals.openedition.org/balkanologie/2272		summarized	notes/web/sol/source-42b1d5b54d6dd21e.md	
 https://journals.openedition.org/chinaperspectives/442	5	summarized	notes/web/sol/source-2817120710bf7120.md	
 https://journals.openedition.org/conflits/1709		summarized	notes/web/sol/source-e9f8eba8346ae7df.md	
@@ -14339,6 +14490,8 @@ https://lankalibrary.com/books/sinhala_history.htm		summarized	notes/web/sol/sou
 https://lark-parser.readthedocs.io/en/stable/index.html	3	summarized	notes/web/sol/source-79c3c7e568782092.md	
 https://latinosinlondon.wordpress.com/2011/11/18/kukuli		summarized	notes/web/sol/source-ac2a3faf1126d4b0.md	
 https://lcamtuf.coredump.cx/afl	3	summarized	notes/web/sol/source-1f51fe68366f175c.md	
+https://lccn.loc.gov/74022334/mods	7	pending		https://www.cs.columbia.edu/~waltz/papers.html
+https://lccn.loc.gov/75004517/mods	7	pending		https://www.cs.columbia.edu/~waltz/papers.html
 https://lccn.loc.gov/77190108	4	pending		https://aclanthology.org/J08-3002.pdf#page=30
 https://lccn.loc.gov/77190108/mods	5	pending		https://ci.nii.ac.jp/ncid/BA00882038
 https://learn.chatgpt.com/docs/agent-configuration/rules	5	summarized	notes/web/sol/source-8a14757a12d315b8.md	
@@ -14822,7 +14975,7 @@ https://openwrt.org/docs/guide-developer/mac.address	3	summarized	notes/web/sol/
 https://openzfs.org/wiki/Documentation/Read_Write_Lecture		summarized	notes/web/sol/source-7513b5563026e219.md	
 https://oqaasileriffik.gl/en		summarized	notes/web/sol/source-44184c325514cd7e.md	
 https://ordbok.woxikon.se/sv-en/smyglyssna		summarized	notes/web/sol/source-35aa0a19ec832f09.md	
-https://ordbokene.no/		summarized	notes/web/sol/source-96bc3a550f9ee1cd.md	
+https://ordbokene.no/	5	summarized	notes/web/sol/source-96bc3a550f9ee1cd.md	
 https://orthochristian.com/115685.html		summarized	notes/web/sol/source-b53a6c1dd84623e0.md	
 https://orthochristian.com/117117.html		summarized	notes/web/sol/source-52787d7f831aacf9.md	
 https://orthochristian.com/126060.html		summarized	notes/web/sol/source-191f8bebca11cdc8.md	
@@ -14836,7 +14989,7 @@ https://pages.di.unipi.it/ferragina/cikm2010.pdf		summarized	notes/expanded/W212
 https://panzaifeng.github.io/assets/pdf/tpds22gslide.pdf		summarized	notes/expanded/W4206314408.md	
 https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf		summarized	notes/expanded/W2139111279.md	
 https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf		summarized	notes/expanded/source-ea342e879f2d294518f598cdebeedc8bdadca23417db969ffe6f4c09790a7645.md	
-https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf		summarized	notes/expanded/source-133dc160450845d412c854ff9a01a19c4bcc93e3584371a07fef904276875189.md	
+https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf		summarized	notes/expanded/source-133dc160450845d412c854ff9a01a19c4bcc93e3584371a07fef904276875189.md	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf
 https://papers.nips.cc/paper_files/paper/1989/hash/d1c38a09acc34845c6be3a127a5aacaf-Abstract.html		pending		https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf
 https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf		summarized	notes/expanded/source-b1ad8c3105a1a99a5c7df4dc262e7e129cfe78995a523dc62040f24a1c0e4ed9.md	
 https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf		summarized	notes/expanded/source-38dd4007713f4eedbdffb9de071d2a535531b60202d66acf8fa0a9afbdb25ce6.md	
@@ -14908,6 +15061,7 @@ https://play.google.com/store/books/details?id=PctFEAAAQBAJ	3	summarized	notes/w
 https://play.jqlang.org/	3	summarized	notes/web/sol/source-ddff347fe1e757c9.md	
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf		summarized	notes/expanded/W4400681340.md	
 https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf		summarized	notes/expanded/W4399367209.md	
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003		summarized	notes/expanded/W4396781199.md	
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972		pending		https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3383002		summarized	notes/expanded/W2008985174.md	
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7863633		summarized	notes/expanded/W3112116031.md	
@@ -15048,6 +15202,7 @@ https://rocm.docs.amd.com/projects/install-on-linux/en/latest/install/quick-star
 https://roderic.uv.es/communities/dbc00795-58b1-42f1-985d-8f43d3edf840		summarized	notes/web/sol/source-e4d7b331bd6d8afd.md	
 https://rodsbooks.com/bios2uefi		summarized	notes/web/sol/source-eaeba93c1c564123.md	
 https://rodsbooks.com/gdisk/booting.html		summarized	notes/web/sol/source-7be9efcba2d2de06.md	
+https://roke.eecs.ucf.edu/Reading/Papers/variational%20MCMC.pdf		summarized	notes/expanded/source-14920e5f1f35eb1f64bb666334794d464115ee830e7a6eb58eab8a5621c1d802.md	
 https://roy.gbiv.com/	5	summarized	notes/web/sol/source-2045b5b06c513037.md	
 https://roy.gbiv.com/pubs/dissertation/top.htm	5	summarized	notes/web/sol/source-e5ebc4fd024382dd.md	
 https://rp5.ru/		summarized	notes/web/sol/source-99ae85a26eef5ba9.md	
@@ -15423,7 +15578,7 @@ https://upnp.org/resources/draft-leach-uuids-guids-00.txt	3	summarized	notes/web
 https://ur.wikipedia.org/wiki/%D8%A2%DB%8C%D8%B2%D9%88_639-1_%D8%B1%D9%85%D9%88%D8%B2_%DA%A9%DB%8C_%D9%81%DB%81%D8%B1%D8%B3%D8%AA	3	summarized	notes/web/sol/source-5fc0d28f6aa34be5.md	
 https://url.spec.whatwg.org/	3	summarized	notes/web/sol/source-3d0da7a961d5fb1a.md	
 https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601		summarized	notes/expanded/source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a.md	
-https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=5601&itemFileId=8645		pending		https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
+https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=5601&itemFileId=8645	6	pending		https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1
 https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1		summarized	notes/web/sol/source-7bdc012507250eda.md	
 https://us.norton.com/		summarized	notes/web/sol/source-4cf4cdc43542cc6a.md	
 https://users.ece.northwestern.edu/~choudhar/Publications/PonSal93B.pdf		summarized	notes/expanded/W2155266510.md	
@@ -15511,6 +15666,7 @@ https://web.dev/articles/rail		summarized	notes/web/sol/source-e0dac1b87634b188.
 https://web.dzs.hr/Hrv/censuses/Census2001/Popis/H01_02_03/H01_02_03.html		summarized	notes/web/sol/source-85274712e9e78804.md	
 https://web.dzs.hr/Hrv/censuses/census2011/results/htm/H01_01_09/H01_01_09.html		summarized	notes/web/sol/source-5769a7616ad4679d.md	
 https://web.eecs.umich.edu/~pmchen/papers/king06.pdf		summarized	notes/web/sol/source-82a84f2542a61a34.md	
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	5	summarized	notes/expanded/W1979622972.md	https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df | https://www.cs.columbia.edu/~waltz/papers.html
 https://web.mit.edu/flemming/www/paper/rosasroses.pdf		summarized	notes/web/sol/source-e11d926d2d9f7563.md	
 https://web.mit.edu/iandeseminar/Papers/Fall2006/Yates.pdf	5	summarized	notes/web/sol/source-a33fee56837a343a.md	
 https://web.mit.edu/iandeseminar/index2006.html		summarized	notes/web/sol/source-ad5b186f5c508d7c.md	
@@ -15785,6 +15941,7 @@ https://www.cablelabs.com/		summarized	notes/web/sol/source-e09c882a84e6b0da.md
 https://www.caidongqi.com/pdf/CSUR25-llm-survey.pdf		summarized	notes/expanded/W4404862388.md	
 https://www.cambridge.org/core/redirect-support		summarized	notes/web/sol/source-025e0755542dfdf3.md	
 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf		summarized	notes/expanded/source-310a634c926aa3754934af27adc77baf93de69ab86ca823c08ba9681644381bb.md	https://mproctor.net/docs/hussain17_punjabicoronals.pdf
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F4516D6B9989BB6563A4B267CC7D615/S0305004100030401a.pdf/div-class-title-a-generalized-inverse-for-matrices-div.pdf		summarized	notes/expanded/W1974511160.md	
 https://www.carbon60.com/		summarized	notes/web/sol/source-3f3f3d7336c82fc7.md	
 https://www.carmeq.de/		summarized	notes/web/sol/source-33fbe0a41f7a28ee.md	
 https://www.catalog.slsa.sa.gov.au/search/i?SEARCH=0897910818		summarized	notes/web/sol/source-fd9e21cf328afaac.md	
@@ -15840,8 +15997,12 @@ https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf		summarized	notes/expand
 https://www.cs.cit.tum.de/fileadmin/w00cfj/dis/_my_direct_uploads/vmcache.pdf		summarized	notes/expanded/W4380433184.md	
 https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf		summarized	notes/expanded/W2020842694.md	
 https://www.cs.columbia.edu/~blei/publications.html		pending		https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf
+https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html		summarized	notes/web/sol/source-169248136171226f.md	
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf		pending		https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html
+https://www.cs.columbia.edu/~waltz/papers.html	6	summarized	notes/web/sol/source-e6f7ea0885912591.md	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14 | https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html
+https://www.cs.columbia.edu/~waltz/waltzCV.pdf	7	pending		https://www.cs.columbia.edu/~waltz/papers.html
 https://www.cs.cornell.edu/people/pabo/movie-review-data		summarized	notes/web/sol/source-70ac007e6f85872d.md	
-https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	6	summarized	notes/expanded/W2143516773.md	https://cs.brown.edu/courses/csci1950-f/cuts.pdf | https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf | https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf
+https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	6	summarized	notes/expanded/W2143516773.md	https://cs.brown.edu/courses/csci1950-f/cuts.pdf | https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf | https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf | https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Szeliski-IJCV90.pdf
 https://www.cs.jhu.edu/~mdredze/datasets/sentiment		summarized	notes/web/sol/source-f0469022b6193946.md	
 https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/agents98.pdf		summarized	notes/expanded/W2028476706.md	
 https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf		summarized	notes/expanded/source-89e400c599497dd64369c0ca1eda4a9281d0bcd9b41d45c06e7412e71810ec52.md	
@@ -15850,6 +16011,7 @@ https://www.cs.purdue.edu/homes/csjgwang/pubs/SIGMOD21_Milvus.pdf		summarized	no
 https://www.cs.purdue.edu/homes/csjgwang/pubs/SIGMOD25_TigerVector.pdf		summarized	notes/expanded/W4411374210.md	
 https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf	3	summarized	notes/expanded/W4384304728.md	
 https://www.cs.toronto.edu/~hinton/absps/colt93.pdf		summarized	notes/expanded/source-0d31cb9e75f2318bbb790cabb450491767d508a9a4302d96450a12bbee34d2ea.md	
+https://www.cs.toronto.edu/~hinton/absps/optimal.pdf		summarized	notes/expanded/W2157629899.md	
 https://www.cs.toronto.edu/~radford/ftp/mc-gp.pdf		pending		https://glizen.com/radfordneal/ftp/mc-gp.pdf
 https://www.cs.umass.edu/~dganesan/papers/Ubicomp13-PPM.pdf		summarized	notes/expanded/W2102346651.md	
 https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf		summarized	notes/expanded/W2105594594.md	https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf
@@ -16490,6 +16652,7 @@ https://www.ksh.hu/nepszamlalas/tablak_teruleti_00		summarized	notes/web/sol/sou
 https://www.ksh.hu/nepszamlalas/tables_regional_00		summarized	notes/web/sol/source-9718c8de9bf5f626.md	
 https://www.kuntaliitto.fi/		summarized	notes/web/sol/source-cdd435c5773fe954.md	
 https://www.labarbagia.net/notizie/territorio/3686/gramsci-la-sardegna-la-lingua-sarda-le-tradizioni-popolari		summarized	notes/web/sol/source-6de040237609da57.md	
+https://www.labri.fr/perso/courcell/Textes1/MSOL01%281990%29.pdf		summarized	notes/expanded/source-1def3a13f735980f8c98c3488e513f5631b8168e2b1ff19fe640c93694c63d54.md	
 https://www.lancaster.ac.uk/social-sciences/linguistics-and-english-language		summarized	notes/web/sol/source-c48a6f9305b7a21f.md	
 https://www.langchain.com/	3	summarized	notes/web/sol/source-43e98c38a6c67f47.md	notes/papers/autellix.md
 https://www.langchain.com/blog	5	summarized	notes/web/sol/source-fd36049347d409f3.md	
@@ -16923,6 +17086,7 @@ https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits
 https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf		summarized	notes/expanded/source-44c49669c653bb7ca8fbfd7087674ff87497a1c33a49d4e360b6b48aeae1a951.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf		summarized	notes/expanded/source-4027893d3b5c599ef6caa6fd3263b0c70909beca8030760fae34ef00d59a20e3.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	3	summarized	notes/expanded/source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a.md	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf | https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf | https://alex.smola.org/papers/1998/SchSmoMul98.pdf | https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf | https://arxiv.org/pdf/1301.6676v1 | https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/content | https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content | https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content | https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf | https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf | https://files.library.northwestern.edu/public/Files/Baum.pdf | https://gaussianprocess.org/gpml/chapters/RW.pdf | https://glizen.com/radfordneal/ftp/mc-gp.pdf | https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf | https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf | https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf | https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf | https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf | https://link.springer.com/content/pdf/10.1007/BF00058655.pdf | https://link.springer.com/content/pdf/10.1023/A:1021840411064.pdf | https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf | https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf | https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf | https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf | https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf | https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f522747e-Paper.pdf | https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf | https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf | https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf | https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa84fee5656d9-Paper.pdf | https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf | https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf | https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf | https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf | https://publications.idiap.ch/attachments/reports/2000/rr00-16.pdf | https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf | https://wpmedia.wolfram.com/sites/13/2018/02/05-6-4.pdf | https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf | https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf | https://www.cs.toronto.edu/~hinton/absps/colt93.pdf | https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf | https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf | https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf | https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf | https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-gtm-mag-iee-97.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-robust-mixture-neurocomputing-04.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-tikhonov-nc-95.pdf | https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf | https://www.southampton.ac.uk/~sqc/listP/TNN1991-2-2.pdf | https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Szeliski-IJCV90.pdf		summarized	notes/expanded/W2099256125.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-gtm-mag-iee-97.pdf		summarized	notes/expanded/source-ee359307af85642c6a09ac706081e8fdfbbe238f42e4e5a4200b9c36a7be5699.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-robust-mixture-neurocomputing-04.pdf		summarized	notes/expanded/source-59384ccf5eeb1e1ec950b237aad0037abd7ad95d2a92633fb38a81fd3d90e4c4.md	
 https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-tikhonov-nc-95.pdf		summarized	notes/expanded/source-9335fff34b4308a98ed5460533b8fe4ae4e295a643552b634d6f19f593166c20.md	
@@ -17465,7 +17629,7 @@ https://www.sardiniapost.it/cronaca/533141		summarized	notes/web/sol/source-1f74
 https://www.sardiniapost.it/cronaca/cagliari-promosso-a-pieni-voti-il-tredicenne-che-ha-dato-lesame-in-sardo	5	summarized	notes/web/sol/source-3ba996389d96b3da.md	
 https://www.sardiniapost.it/cronaca/il-sardo-dialetto-campagna-boicottaggio-leditore-giunti		summarized	notes/web/sol/source-0c5eaed5c6933212.md	
 https://www.sardiniapost.it/cronaca/la-maturita-ad-orgosolo-studente-poeta-costume-sardo-tesina-limba		summarized	notes/web/sol/source-2197fe17595e3936.md	
-https://www.sardiniapost.it/cronaca/la-prof-continentale-dice-no-alla-studentessa-che-vuole-parlare-in-sardo-di-eleonora-darborea		summarized	notes/web/sol/source-be2436d205f09951.md	
+https://www.sardiniapost.it/cronaca/la-prof-continentale-dice-no-alla-studentessa-che-vuole-parlare-in-sardo-di-eleonora-darborea	5	summarized	notes/web/sol/source-be2436d205f09951.md	
 https://www.sardiniapost.it/culture/ecco-come-insegno-il-sardo-nella-repubblica-ceca		summarized	notes/web/sol/source-28c4fa01398418e5.md	
 https://www.sas.rochester.edu/cls/assets/pdf/working/Paauw.pdf		summarized	notes/web/sol/source-a03597bf68dbbf52.md	
 https://www.sba.unifi.it/		summarized	notes/web/sol/source-8bc5576cb789657d.md	
@@ -17733,8 +17897,9 @@ https://www2.bcs.rochester.edu/sites/robbie/jacobs.j.n.h.nc91.pdf		summarized	no
 https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf		summarized	notes/expanded/W2142384583.md	https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf
 https://www2.math.uu.se/~cki26691/pau2008.pdf		summarized	notes/web/sol/source-5de8851fbd824379.md	
 https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf		summarized	notes/expanded/source-d60cd9ab0111cff1dd697fcbb5a5ceed3b8cad290be8e64a985517a8cdaf5605.md	
+https://www2.stat.duke.edu/~sschmid/Courses/Stat376/Papers/GibbsFieldEst/Besag1972.pdf		summarized	notes/expanded/W2905074708.md	
 https://www25.senado.leg.br/web/atividade/materias/-/materia/83989		summarized	notes/web/sol/source-1fe237d40950a975.md	
-https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf		summarized	notes/expanded/W2005423095.md	
+https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf		summarized	notes/expanded/W2005423095.md	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F4516D6B9989BB6563A4B267CC7D615/S0305004100030401a.pdf/div-class-title-a-generalized-inverse-for-matrices-div.pdf
 https://www3.sqlite.org/cgi/src/info/088009efdd56160b		summarized	notes/web/sol/source-97193302fea4eed7.md	
 https://x.com/DimitrisPapail/status/1658091355632189440		summarized	notes/web/sol/source-b563280670dfd61a.md	
 https://x.com/GregKamradt/status/1722386725635580292		summarized	notes/web/sol/source-12fb29126a5c7bc9.md	

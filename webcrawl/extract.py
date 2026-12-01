@@ -330,6 +330,9 @@ def usable_target(base, raw_url, anchor):
         return None, "", False
     if host[0].isdigit() and re.fullmatch(r"[\d.]+", host):
         return None, "", False
+    if " " in parts.path:
+        parts = parts._replace(path=parts.path.replace(" ", "%20"))
+        addressed = parts.geturl()
     target = canonical_url(addressed)
     suffix = Path(parts.path).suffix
     if suffix.lower() in ASSET_EXTENSIONS:
