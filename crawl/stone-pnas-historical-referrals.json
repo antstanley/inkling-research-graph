@@ -1,0 +1,141 @@
+{
+  "pnas_image": {
+    "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+    "sha256": "7f5846c1a032eee7561f3ffea0f7b1c416ae68b87bfe9ba88cb09851fe698a08",
+    "printed_page": 202
+  },
+  "dml_pdf": {
+    "url": "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf",
+    "sha256": "4765b51cd456fe9781d1e6570135706c276ac9130204406ad9512c4af37bb0e8"
+  },
+  "book_citation": "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=290",
+  "indexed_editions": {
+    "W919378637": [
+      "10.4064/fm-15-1-42-50",
+      1930,
+      7,
+      "Une contribution à la théorie de la mesure",
+      "42–50"
+    ],
+    "W2124361119": [
+      "10.1017/S0305004100011464",
+      1933,
+      5,
+      "On the combination of subalgebras",
+      "441–464"
+    ],
+    "W790123703": [
+      "10.4064/fm-18-1-285-292",
+      1932,
+      7,
+      "Sur l'application des espaces fonctionnels à la Théorie de la dimension",
+      "285–292"
+    ]
+  },
+  "native_response": {
+    "url": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.4064%2Ffm-15-1-42-50%7C10.1017%2FS0305004100011464%7C10.4064%2Ffm-18-1-285-292&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations",
+    "sha256": "7ddc37c5095afe5e2e3c4f9a283d1110cc80efa514a62f8c75d03fa657085886"
+  },
+  "facsimiles": {
+    "W919378637": {
+      "work_id": "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "url": "https://www.impan.pl/shop/publication/transaction/download/product/92849",
+      "sha256": "93a7f00fbb488888fba466c68b2d29f400fd1250ccfc9ea3df8300726a9e8078",
+      "bytes": 554224,
+      "pages": 5,
+      "scope": "Physical pages 1–4 and the left half of page 5. The right half of page 5 begins Georg v. Alexits.",
+      "print_range": "42–50"
+    },
+    "W790123703": {
+      "work_id": "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237",
+      "url": "https://www.impan.pl/shop/publication/transaction/download/product/92963",
+      "sha256": "c7f94acd2a524176c6d8d3fd838dced9268ecccb3799480f100a24a70866a89a",
+      "bytes": 501841,
+      "pages": 5,
+      "scope": "Right half of physical page 1, all of pages 2–4 and left half of page 5. The other halves contain Sierpiński and Sudan.",
+      "print_range": "285–292"
+    }
+  },
+  "cambridge_retrieval": {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/848B24E326A568DCECF2294F626AC977/S0305004100011464a.pdf/on_the_combination_of_subalgebras.pdf",
+    "http_status": 200,
+    "content_type": "text/html",
+    "sha256": "564dcc8b376092e586e1ec5b11a068ed5d762b3d07e9658a997af6e46fff39bd",
+    "publisher_metadata": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/on-the-combination-of-subalgebras/848B24E326A568DCECF2294F626AC977",
+    "state": "full_text_pending"
+  },
+  "verified_scopes": [
+    [
+      "W2005606571",
+      "https://doi.org/10.4064/fm-15-1-42-50",
+      "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+      "PNAS printed page 202 continues footnote [5] with Tarski, Fundamenta Mathematicae 15 (1930), pages 42–50.",
+      6,
+      "W919378637"
+    ],
+    [
+      "W2005606571",
+      "https://doi.org/10.1017/S0305004100011464",
+      "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+      "PNAS printed page 202 footnote [6] gives Birkhoff, Cambridge Philosophical Society 29 (1933), pages 441–464, theorem 25.2.",
+      6,
+      "W2124361119"
+    ],
+    [
+      "W2005606571",
+      "https://doi.org/10.4064/fm-18-1-285-292",
+      "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+      "PNAS printed page 202 footnote [18] gives Kuratowski, Fundamenta Mathematicae 18 (1932), pages 285–292.",
+      6,
+      "W790123703"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1017/S0305004100011464",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=290",
+      "The 1948 revised book bibliography starts Birkhoff group 6 with this separately published 1933 Cambridge article.",
+      5,
+      "W2124361119"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1017/S0305004100011464",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Exact 1938 journal scan cites Birkhoff Cambridge volume 29, 1933, pages 441–464 at [2].",
+      6,
+      "W2124361119"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1017/S0305004100011464",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=3",
+      "Exact 1938 journal scan cites Birkhoff Cambridge volume 29, 1933, pages 441–464 at [4] and [6].",
+      6,
+      "W2124361119"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1017/S0305004100011464",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=8",
+      "Exact 1938 journal scan cites Birkhoff Cambridge volume 29, 1933, pages 441–464 at [8].",
+      6,
+      "W2124361119"
+    ],
+    [
+      "W919378637",
+      "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92849",
+      "Exact publisher facing-page scan of the printed edition. Physical pages 1–4 and the left half of page 5. The right half of page 5 begins Georg v. Alexits.",
+      7,
+      "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7"
+    ],
+    [
+      "W790123703",
+      "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237",
+      "https://www.impan.pl/shop/publication/transaction/download/product/92963",
+      "Exact publisher facing-page scan of the printed edition. Right half of physical page 1, all of pages 2–4 and left half of page 5. The other halves contain Sierpiński and Sudan.",
+      7,
+      "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237"
+    ]
+  ]
+}
