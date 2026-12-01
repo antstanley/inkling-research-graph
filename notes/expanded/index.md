@@ -3115,6 +3115,7 @@
 - [Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs](source-135da94f6b5a51426a953c58e87b5a955eefc56b7c7cabb6bd613116d244f194.md) - Complete extracted-text review.
 - [EXION: Exploiting Inter- and Intra-Iteration Output Sparsity for Diffusion Models](source-137933d86d952bd2e8c710780fe36d48a02828ad50fd79ff35703444aa4e6e9b.md) - Complete extracted-text review.
 - [Language Conditioned Imitation Learning over Unstructured Data](source-13add76f448c36a343ce6b039d94aacf6c3f2c0505340a45c5849ab0330b761f.md) - Complete extracted-text review.
+- [Micro-Planner Reference Manual (Update)](source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f.md) - Source-linked findings.
 - [Are self-explanations from Large Language Models faithful?](source-142dec103303f34b3b403b0aeeadbff4860904c0e502a4bac7b1498ba6107bb4.md) - Complete extracted-text review.
 - [Impact of News on the Commodity Market: Dataset and Results](source-144732df5d67085fc7f0910fa5699686c1096c6c2c20ee95f03ef5ff945c902f.md) - Complete extracted-text review.
 - [UFO: A UI-Focused Agent for Windows OS Interaction](source-1452ede076e392974f864528ba7dd186f2181df5b0c40197f950ddcd4c49a1b6.md) - Complete extracted-text review.
@@ -3218,6 +3219,7 @@
 - [Understanding Line Drawings of Scenes with Shadows](source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8.md) - Source-linked findings.
 - [Zero-Shot Learning by Convex Combination of Semantic Embeddings](source-22bc1e5bf0fdd63209dc33f1584aee6b8c466dfd1cc7b116470ab80086708c13.md) - Complete extracted-text review.
 - [A Comprehensive Study of Knowledge Editing for Large Language Models](source-230abb01821a8861cebe88c7a38beefe46ad3746724c9ee507019aacf6205b57.md) - Complete extracted-text review.
+- [Preprocessor for Programs which Recognize Scenes](source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13.md) - Source-linked findings.
 - [Decrypting Cryptic Crosswords: Semantically Complex Wordplay Puzzles as a Target for NLP](source-230d81a8449d5b059dfbe4a7c91d09cfa44bc1e2abc3128fbd52737c6cf50eec.md) - Complete extracted-text review.
 - [UniVL: A Unified Video and Language Pre-Training Model for Multimodal Understanding and Generation](source-23655f47b43cddc98b72a06361fa81f5dc56b0e674e3576112f8d70f289a6808.md) - Complete extracted-text review.
 - [The Law of Large Documents: Understanding the Structure of Legal Contracts Using Visual Cues](source-23b1bc91114ab9a924b2d69561d99e57f2a8745fac8139e941c6ac7d35531240.md) - Complete extracted-text review.
