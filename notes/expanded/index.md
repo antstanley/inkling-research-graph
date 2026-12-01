@@ -4083,6 +4083,7 @@
 - [AndroidGen: Building an Android Language Agent under Data Scarcity](source-b1dc7062e41d9c4f2dd6d5364a04bb30aed438dd04adbcfe57b562872f416823.md) - Complete extracted-text review.
 - [Retroformer: Retrospective Large Language Agents with Policy Gradient Optimization](source-b1e42825ef87c956098e445b2d72088e7e5be1f604280f58eb6710d55095db08.md) - Complete extracted-text review.
 - [MT-Opt: Continuous Multi-Task Robotic Reinforcement Learning at Scale](source-b1fe6371e764d23178373cbd50c246e949d0abcdaa7864f37fdae739f7ded480.md) - Complete extracted-text review.
+- [Learning Structural Descriptions from Examples](source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b.md) - Source-linked findings.
 - [User Preference-aware Fake News Detection](source-b2983f81a40532832493e85ee3c1c6907ca2d0542fe29e2ba174065c54166501.md) - Complete extracted-text review.
 - [Designing Neural Network Architectures using Reinforcement Learning](source-b2dbf29209408c010e4a600fb29cc2d932a930ff3da758f2740d0f80a8d01e01.md) - Complete extracted-text review.
 - [Seed-ASR: Understanding Diverse Speech and Contexts with LLM-based Speech Recognition](source-b2e8797524530134cfbfdb082704b488048422d791a3e66e484f7a15e1a5f8ca.md) - Complete extracted-text review.
