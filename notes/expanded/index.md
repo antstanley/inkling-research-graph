@@ -3420,6 +3420,7 @@
 - [Octopus v4: Graph of language models](source-4b71f42cf5e0e437b97fec8a3098b9cbf02674dc778377ce500893fae7b02885.md) - Complete extracted-text review.
 - [Reinforcement Learning in Healthcare: A Survey](source-4b79538614438e233dda90d8038b8fc552a5e55271f5eacabb51751be202cc42.md) - Complete extracted-text review.
 - [Low-resource Languages: A Review of Past Work and Future Challenges](source-4b8a4438605ee4039ab009843e72ac4c72085088c2042d950033a0d18eda3eea.md) - Complete extracted-text review.
+- [LLM-based relevance assessment still can't replace human relevance assessment](source-4bae86a792f95a89edd0beb12f69f86020d91c04f349f0d2b0e6fb35b839fdf1.md) - Complete extracted-text review.
 - [Bias and Debias in Recommender System: A Survey and Future Directions](source-4bca3319fba750b678225dafb44bca36d68a083f9dadda3bf7a862a868d492c4.md) - Complete extracted-text review.
 - [Scalable Multi-Robot Collaboration with Large Language Models: Centralized or Decentralized Systems?](source-4beaa27202a5370cc4a05f728945bd0cacbd1875346518dad71d275acd80d904.md) - Complete extracted-text review.
 - [The Emergence of Essential Sparsity in Large Pre-trained Models: The Weights that Matter](source-4bfce231ab2b6791f7e4c37f241d4b194816e7903cb7699d1005b2fbba4de66d.md) - Complete extracted-text review.
@@ -3643,6 +3644,7 @@
 - [Revealing Persona Biases in Dialogue Systems](source-746cc61a494bc1eac1e225cabdb205a90dd5a801272e45794635aae1a2d98810.md) - Complete extracted-text review.
 - [GPT Understands, Too](source-74964b643ddda922a576034407c13dd4249ebe95f3cb605ccc70804b7439ac05.md) - Complete extracted-text review.
 - [VoxCeleb2: Deep Speaker Recognition](source-74aaf4adeba195f0754159f92e49882ac16019901bb28c3039be8302de7da45e.md) - Complete extracted-text review.
+- [Rankers, Judges, and Assistants: Towards Understanding the Interplay of LLMs in Information Retrieval Evaluation](source-75079dd354eddb75a3bb75a72859210b1e0c83e7283ea76f6cc9d42693deb051.md) - Complete extracted-text review.
 - [A Universal Law of Robustness via Isoperimetry](source-753575a3830c1217fd49454607ab56761e94fa4a2f1067ca99fe8385d868d805.md) - Complete extracted-text review.
 - [Large Language Models can Learn Rules](source-75643132cdc3943ef4c35271159c0faaedbfcbdc66c1c13879759a281a15c999.md) - Complete extracted-text review.
 - [SALMONN: Towards Generic Hearing Abilities for Large Language Models](source-75b83b22ae74c4161bca96574dd8d72b53c45874bbb99d4cb09463d4bba46565.md) - Complete extracted-text review.
@@ -3925,6 +3927,7 @@
 - [TradingGPT: Multi-Agent System with Layered Memory and Distinct Characters for Enhanced Financial Trading Performance](source-a346d72651711a6ee4dc9896bca511f2f511949b5d643fa3f170e6e721015332.md) - Complete extracted-text review.
 - [Highway Long Short-Term Memory RNNs for Distant Speech Recognition](source-a34914147112c2e750a8c56820f8094a06b7ede8a0baedaa807fb33abd5e537b.md) - Complete extracted-text review.
 - [When Does Contrastive Visual Representation Learning Work?](source-a3a3c88a2f3cae09b5d40239ba07d7f2b0ccf3b5c5208baef4b59761d5171eac.md) - Complete extracted-text review.
+- [A Survey on LLM-as-a-Judge](source-a3bf59c389a207790b0d9e16122bd34ab203818708d531eef9912b0c400f744e.md) - Complete extracted-text review.
 - [Scruples: A Corpus of Community Ethical Judgments on 32,000 Real-Life Anecdotes](source-a404786c960feddc5c5f0350d641d82f2dd4639c3e64f27073854e385bf2488f.md) - Complete extracted-text review.
 - [On Adversarial Bias and the Robustness of Fair Machine Learning](source-a466315ac728e61597240e97ca255f039e2821f7ec4956c4486401ee0f5e784d.md) - Complete extracted-text review.
 - [Capturing Structural Locality in Non-parametric Language Models](source-a48bc9350094609b5f1de0c58ab4b75ec06e3f934a6f72e7556e8c2e70576d91.md) - Complete extracted-text review.
