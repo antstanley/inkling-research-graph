@@ -3434,6 +3434,7 @@
 - [Minsky's Frame System Theory](source-4d1ae53c328da2ba96989c818bd5f5dcff65ba143832be6ae1012347d33c7445.md) - Complete extracted-text review.
 - [TrainerAgent: Customizable and Efficient Model Training through LLM-Powered Multi-Agent System](source-4d2ff79c55cf57d08fb3d397fad20a0edc8f0f8f39974bdb3f4e9022551b7719.md) - Complete extracted-text review.
 - [LLM-Powered GUI Agents in Phone Automation: Surveying Progress and Prospects](source-4d4b8386ff5eb5b5a1fd3d1a283771ee51bea5c2c434a0dda811a381e83e91e0.md) - Complete extracted-text review.
+- [A Human-AI Comparative Analysis of Prompt Sensitivity in LLM-Based Relevance Judgment](source-4dae565434499a6aa01d4147c3513a12771c5b3c204aada42f57826c55dcefc7.md) - Complete extracted-text review.
 - [A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity](source-4db2d89f0618a956f5beb33b153bac4ca6acc8d0add1f724dd40e09f18d0cc16.md) - Complete extracted-text review.
 - [MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models](source-4dded91431d022e2ba22547bcab2bc9b1a023077df9a1663705ddddc6a0f7ab0.md) - Complete extracted-text review.
 - [Show Your Work: Improved Reporting of Experimental Results](source-4de06041a5f1bd47c356480108d663ddf9599446e30c80a2bf74345308648d59.md) - Complete extracted-text review.
@@ -3485,6 +3486,7 @@
 - [Advancing Mobile GUI Agents: A Verifier-Driven Approach to Practical Deployment](source-57d1f2585b391c696145dc41a86b76ccee3c849e94e3268383cf630b24f48159.md) - Complete extracted-text review.
 - [Who's to say what's funny? A computer using Language Models and Deep Learning, That's Who!](source-57db4913373fbc4354af4d10edc9e29ae6c50c597056f1a6bdc7db816ee3966f.md) - Complete extracted-text review.
 - [Contrastive Learning of Medical Visual Representations from Paired Images and Text](source-5800dae30fc4fe341728f2727f4169648f51920a3b105eb221bc8d5633f37a0a.md) - Complete extracted-text review.
+- [Open-Source Large Language Models Outperform Crowd Workers and Approach ChatGPT in Text-Annotation Tasks](source-582364c5d741b929ce1c710b65a7f8533312cfd05f6467eca7c9967953e23d3e.md) - Complete extracted-text review.
 - [GO FIGURE: A Meta Evaluation of Factuality in Summarization](source-58499053cb3fd8f182d679447c4e676f24dba80b2b441fdbb8a84257c841b22f.md) - Complete extracted-text review.
 - [Large Language Models can Deliver Accurate and Interpretable Time Series Anomaly Detection](source-585eef969f6ad31e52e2b6a0c57cb9c06229032404d0a0627f96f63615569f4c.md) - Complete extracted-text review.
 - [VQA: Visual Question Answering](source-5867810b4fd8df3127bd01c5d4d1aa5e046c173da6726117a1d2756fd33785fe.md) - Complete extracted-text review.
@@ -3776,6 +3778,7 @@
 - [ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents](source-891e53217d9e204855fa0f451d96248d65c7a0a17372d24e0d6ceaddab70447b.md) - Complete extracted-text review.
 - [Language-Specific Neurons: The Key to Multilingual Capabilities in Large Language Models](source-895145f16a0a21b496e6358332533968f28b71bc0ce2fa868b2eda7977e043a5.md) - Complete extracted-text review.
 - [SpokenNativQA: Multilingual Everyday Spoken Queries for LLMs](source-895bbe5e0e49bdd4e758a5d9180226cf08e15e8951bbf003527d93f975286cfe.md) - Complete extracted-text review.
+- [GLIDER: Grading LLM Interactions and Decisions using Explainable Ranking](source-899089e03ec9f81758f240e058c8afaaee3daca049aca7043c9c12c6026beef0.md) - Complete extracted-text review.
 - [Mobile-Agent-v2: Mobile Device Operation Assistant with Effective Navigation via Multi-Agent Collaboration](source-89d66c1d08f2cbfc8e26cb48f45c4c7f0a2578d3c70450d4ac82019674b34bb6.md) - Complete extracted-text review.
 - [An Introduction to MCMC for Machine Learning](source-89e400c599497dd64369c0ca1eda4a9281d0bcd9b41d45c06e7412e71810ec52.md) - Complete extracted-text review.
 - [Scalability in Perception for Autonomous Driving: Waymo Open Dataset](source-8a19d3f455adf6e93595eaf56bdaf98acf6cc5cc5cb2223bb5d36c9f9643efe2.md) - Complete extracted-text review.
