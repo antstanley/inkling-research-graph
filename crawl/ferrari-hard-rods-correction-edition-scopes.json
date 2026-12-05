@@ -1,0 +1,51 @@
+{
+  "official_history_sha256": {
+    "https://arxiv.org/abs/2305.13037v4": "8f01c0921674b9c621956196a47f46bcc183cd78f41475680fb1e2bcc5966a52",
+    "https://arxiv.org/abs/2305.13037v5": "6de9af6910e878e5f50474dc038fb4545f1243cee499f1e5eccbf9f1f363d9ed",
+    "https://hal.science/hal-04102725v4": "2412c734e126d8e0b6c39b520df796a643909de0d664ab0f76f04ae8973b189a",
+    "https://hal.science/hal-04102725v6": "88bbebf153b8b65e02e8e8163cd6ffcaad1e166040da270dcabdd389f7b7cf8c"
+  },
+  "repository_renditions": [
+    {
+      "work_id": "source-e8abdbcfe77487ece64d17cdc47d7cee667435ed84f9411d64fb30d1fdbeab55",
+      "resource": "https://arxiv.org/pdf/2305.13037v5",
+      "source_sha256": "1c6d1acf1f0bb90353f3b54f6d9bb0dec46c8047dec7d47fc1ef61d0218465a4",
+      "depth": 9,
+      "pin": "2305.13037v5",
+      "total_chunks": 4,
+      "physical_pages": 22,
+      "bytes": 421788,
+      "landing": "https://arxiv.org/abs/2305.13037v5"
+    },
+    {
+      "work_id": "source-695304c51018cafcca43fa367896d69db61bf88800645137a08cda8a1c3a58d6",
+      "resource": "https://hal.science/hal-04102725v6/file/forods-5corr-arxiv.pdf",
+      "source_sha256": "c3202ccd89e0b59555364556a9b956cde2896668bb61515fc2baa78a195336cb",
+      "depth": 10,
+      "pin": null,
+      "total_chunks": 4,
+      "physical_pages": 23,
+      "bytes": 551857,
+      "landing": "https://hal.science/hal-04102725v6"
+    }
+  ],
+  "revision_history_edges": [
+    [
+      "source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523",
+      "source-e8abdbcfe77487ece64d17cdc47d7cee667435ed84f9411d64fb30d1fdbeab55",
+      "https://arxiv.org/abs/2305.13037v4",
+      "The official v4 submission history links the later 12 November 2026 arXiv v5 correction. The authors describe a section 2 correction and an unchanged section 3 main result.",
+      8,
+      "source-e8abdbcfe77487ece64d17cdc47d7cee667435ed84f9411d64fb30d1fdbeab55"
+    ],
+    [
+      "source-607ca2e298d92394eff5d62da2e51258b006344468ef4ed190182b59b87ada47",
+      "source-695304c51018cafcca43fa367896d69db61bf88800645137a08cda8a1c3a58d6",
+      "https://hal.science/hal-04102725v4",
+      "The official HAL v4 revision history links exact HAL v6, submitted 12 November 2026. The PDF has a separate HAL cover and a closely aligning 22-page correction body.",
+      9,
+      "source-695304c51018cafcca43fa367896d69db61bf88800645137a08cda8a1c3a58d6"
+    ]
+  ],
+  "journal_scope": "2025 AAP version of record remains unread. The arXiv revision comment announces an erratum."
+}

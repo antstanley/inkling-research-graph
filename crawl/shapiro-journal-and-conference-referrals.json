@@ -1,0 +1,122 @@
+{
+  "citing_pdf_sha256": {
+    "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf": "4f46ed48e79607e8c9c08468b13de4d961bfebfb5d84900df72e4044e21cc3d1",
+    "https://www.ijcai.org/Proceedings/71/Papers/047.pdf": "137d38e5a94cd4b7e8e6a310ca7ed8fdd3a914acaea82d3a8bcb2bf65fb8a8d0",
+    "https://ijcai.org/proceedings/1975/0018.pdf": "8a94e6fcbdd03895bfac716a174ef689938bcc06d0b7a17cc567f15b79140913"
+  },
+  "p25_render_sha256": "ffac0d15045ed3cbc68c73cb25ca8680a23985912b86172383d0448fb4a0f6e5",
+  "verified_scopes": [
+    [
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://doi.org/10.1145/362814.362824",
+      "https://www.ijcai.org/Proceedings/71/Papers/047.pdf#page=12",
+      "Shapiro ref [15] identifies the December 1970 CACM article at pp741–744.",
+      6,
+      "W1984122393"
+    ],
+    [
+      "W1984122393",
+      "source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36",
+      "https://cse.buffalo.edu/~shapiro/Papers/lsg.pdf#page=1",
+      "The author-hosted original preserves the December 1970 journal folios, separately from Wisconsin technical report 86.",
+      7,
+      "source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36"
+    ],
+    [
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6",
+      "https://www.ijcai.org/Proceedings/71/Papers/047.pdf#page=12",
+      "Shapiro ref [17] prints IJCAI 1969 pp325–345. The official scan includes appendix Fig. 9 on printed p346.",
+      6,
+      "source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6"
+    ],
+    [
+      "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c",
+      "source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a",
+      "https://ijcai.org/proceedings/1975/0018.pdf#page=4",
+      "Hendrix cites Rumelhart and Norman at IJCAI 1973 pp450–457. Printed p457 is physically present.",
+      6,
+      "source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a"
+    ],
+    [
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://doi.org/10.1145/363196.363214",
+      "https://www.ijcai.org/Proceedings/71/Papers/047.pdf#page=12",
+      "Shapiro ref [12] gives Quillian’s August 1969 CACM original at pp459–476. Direct ACM PDF returned HTTP 403. The index holds an earlier depth-five route.",
+      6,
+      "W2127978962"
+    ],
+    [
+      "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d",
+      "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf#page=25",
+      "The 1979 chapter names Shapiro’s 1975 AJCL Microfiche 33 work, original pp45–62. The first and terminal folios and first-page title were checked on source images.",
+      5,
+      "source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d"
+    ],
+    [
+      "source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d",
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://aclanthology.org/J75-4019.pdf#page=18",
+      "The 1975 bibliography identifies Shapiro’s 1971 IJCAI article at pp512–523. The independent shorter D6 route remains.",
+      6,
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72"
+    ]
+  ],
+  "reading_plans": [
+    {
+      "work_id": "source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36",
+      "resource": "https://cse.buffalo.edu/~shapiro/Papers/lsg.pdf",
+      "physical_pages": 4,
+      "bytes": 424972,
+      "total_chunks": 3,
+      "source_sha256": "85e938c0365d69fa457b7efcb008cf12478ceb84a6334bdfcdfbe616f3161f81",
+      "depth": 7,
+      "pin": null
+    },
+    {
+      "work_id": "source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6",
+      "resource": "https://www.ijcai.org/proceedings/1969/0033.pdf",
+      "physical_pages": 22,
+      "bytes": 7309731,
+      "total_chunks": 5,
+      "source_sha256": "a91ceed99b1e43d76df4ddddb45c910ab9b87613b10cf667d4b522a7d347d007",
+      "depth": 7,
+      "pin": null
+    },
+    {
+      "work_id": "source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a",
+      "resource": "https://ijcai.org/proceedings/1973/0057.pdf",
+      "physical_pages": 8,
+      "bytes": 4187809,
+      "total_chunks": 4,
+      "source_sha256": "d066882ffe48d3539e2ef3c1a5bc469ca57e8f53ec94236e073faacfee1f78c1",
+      "depth": 7,
+      "pin": null
+    },
+    {
+      "work_id": "source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d",
+      "resource": "https://aclanthology.org/J75-4019.pdf",
+      "physical_pages": 18,
+      "bytes": 922607,
+      "total_chunks": 4,
+      "source_sha256": "a6c672e6bffabe8d8fc17dcd6ca84be6e5fa7521fbdf7573bf66c103f4463022",
+      "depth": 6,
+      "pin": null
+    }
+  ],
+  "native_metadata": [
+    {
+      "work": "W1984122393",
+      "depth": 7,
+      "source": "https://api.openalex.org/works/https://doi.org/10.1145%2F362814.362824?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "sha256": "61d47fe0a1cf051bdbca2015e9a92c56ecd494b4865d8596abebbca7c67797c6"
+    },
+    {
+      "work": "W2127978962",
+      "depth": 5,
+      "source": "https://api.openalex.org/works/https://doi.org/10.1145%2F363196.363214?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "sha256": "6acd7aee6839e521a32ee60287f6fbcab4ceeeb931143c4e6fb132409a32c9ea"
+    }
+  ]
+}

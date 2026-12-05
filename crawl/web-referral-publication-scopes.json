@@ -1,0 +1,212 @@
+{
+  "source_hashes": {
+    "https://www.frontiersin.org/articles/10.3389/fphar.2019.01631/full": "138ddf45014760610145f20cbeb2fe43ffb7e083e282c45e71974ff50ea97c3a",
+    "https://mate.dm.uba.ar/~pferrari/publications.html": "756bbd60169fd6ea5a3189b3356763e8e19330df1a332bea41172748fe9d23da",
+    "https://arxiv.org/pdf/2204.00598v2#page=11": "9dc41ce3a6d9659d11ad3d1357e5877098c2309548898366e36504a9ece8eb25",
+    "https://www.proceedings.com/content/079/079017-1817open.pdf#page=14": "74223c3fcb54fa6e765e3f2bbe9637dee3b185212cd9b3518c09567d1ad4d7ac",
+    "https://arxiv.org/pdf/1911.05588v1#page=8": "5df12c0181b07e6bc29ce1c27303bc2f5aa5584de71f414564beb7e588c00377"
+  },
+  "verified_edges": [
+    [
+      "W3003259175",
+      "https://doi.org/10.1109/ICIP.2018.8451379",
+      "https://www.frontiersin.org/articles/10.3389/fphar.2019.01631/full#B1",
+      "Printed ICIP 2018 pages 3129–3133 and publisher DOI. The whitespace after the link is HTML padding.",
+      4,
+      "W2787889308"
+    ],
+    [
+      "W3003259175",
+      "https://doi.org/10.1162/neco.2006.18.7.1527",
+      "https://www.frontiersin.org/articles/10.3389/fphar.2019.01631/full#B24",
+      "Printed Hinton, Osindero and Teh journal DOI. Independent depth-four journal routes survive.",
+      4,
+      "W2136922672"
+    ],
+    [
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "https://doi.org/10.1214/24-AAP2137",
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "Author bibliography line 52 gives the 2025 journal DOI and printed pages 1125–1142.",
+      7,
+      "W4409748788"
+    ],
+    [
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "https://arxiv.org/abs/2305.13037",
+      "https://mate.dm.uba.ar/~pferrari/publications.html",
+      "Author bibliography links the arXiv family separately, with the exact cited revision open.",
+      7,
+      "doi:10.48550/arXiv.2305.13037"
+    ],
+    [
+      "W2136922672",
+      "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+      "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+      "Related author-hosted 16-page rendition with matching title and authors. The 28-page journal article stays separately unread.",
+      4,
+      "source-00272fd8ba055cbbd0ce7271dbec8040cd2756257951bc87d286abe205c12127"
+    ],
+    [
+      "doi:10.48550/arXiv.1802.10200",
+      "source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e",
+      "https://arxiv.org/abs/1802.10200v2",
+      "Verified arXiv v2 is a reading representative. V1 and v2 both match the 2018 CoRR citation.",
+      6,
+      "source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e"
+    ],
+    [
+      "doi:10.48550/arXiv.2305.13037",
+      "source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523",
+      "https://arxiv.org/abs/2305.13037v4",
+      "Verified 19 November 2024 arXiv v4 is a reading representative. The author bibliography link is unversioned.",
+      8,
+      "source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523"
+    ],
+    [
+      "W4409748788",
+      "source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb",
+      "https://hal.science/hal-04102725v4/file/forods-4rev-arxiv.pdf",
+      "Distinct HAL in-press deposit v4 dated 26 November 2024. Its 22-page container includes a repository cover.",
+      8,
+      "source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb"
+    ],
+    [
+      "W4226352076",
+      "https://doi.org/10.1162/neco.2006.18.7.1527",
+      "https://arxiv.org/pdf/2204.00598v2#page=11",
+      "Exact journal title, three authors, 2006 and pages 1527–1554 identify this MIT Press article.",
+      3,
+      "W2136922672"
+    ],
+    [
+      "W7103751772",
+      "https://doi.org/10.1162/neco.2006.18.7.1527",
+      "https://www.proceedings.com/content/079/079017-1817open.pdf#page=14",
+      "Exact journal title, three authors, 2006 and pages 1527–1554 identify this MIT Press article.",
+      3,
+      "W2136922672"
+    ],
+    [
+      "source-24f69afb5086dc5d7c1bac62584444596a3b2b844230fc72f8266b6441c69ab8",
+      "https://arxiv.org/abs/1802.10200",
+      "https://arxiv.org/pdf/1911.05588v1#page=8",
+      "The printed 2018 CoRR citation names the bare arXiv identifier. The journal/conference route remains separate.",
+      5,
+      "doi:10.48550/arXiv.1802.10200"
+    ]
+  ],
+  "publisher_authorities": {
+    "hinton": "https://api.crossref.org/works/10.1162/neco.2006.18.7.1527",
+    "afshar": {
+      "url": "https://api.crossref.org/works/10.1109/ICIP.2018.8451379",
+      "sha256": "79d4b13d9d2b4801cf9467b1fffaa65d308315b3bc5f6fb20672b3d20bfef860"
+    },
+    "ferrari": "https://www.imstat.org/publications/aap/aap_35_2/aap_35_2.pdf#page=35"
+  },
+  "index_metadata": [
+    {
+      "work": "W3003259175",
+      "doi": "https://doi.org/10.3389/fphar.2019.01631",
+      "request": "https://api.openalex.org/works/https://doi.org/10.3389/fphar.2019.01631?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "depth": 4,
+      "response_sha256": "98d36109f3fb59824c221a06402c425f5439ce652f034eb53c0a3c132bda9591"
+    },
+    {
+      "work": "W2787889308",
+      "doi": "https://doi.org/10.1109/ICIP.2018.8451379",
+      "request": "https://api.openalex.org/works/W2963384288?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "depth": 5,
+      "response_sha256": "4790a8d2a5e4049add12bfe928bc8d83187eeb28921df22a6e495924fb93c4fa"
+    },
+    {
+      "work": "W4409748788",
+      "doi": "https://doi.org/10.1214/24-AAP2137",
+      "request": "https://api.openalex.org/works/https://doi.org/10.1214/24-AAP2137?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "depth": 8,
+      "response_sha256": "364b4fd427f92897a73c3a64ee8c6b675cb519ef529edb61493d859872acf814"
+    }
+  ],
+  "retrievals": [
+    {
+      "publication": "W2136922672",
+      "url": "https://www.mitpressjournals.org/doi/pdf/10.1162/neco.2006.18.7.1527",
+      "http_status": 403
+    },
+    {
+      "publication": "W2787889308",
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8451379",
+      "http_status": 418
+    },
+    {
+      "publication": "W4409748788",
+      "url": "https://projecteuclid.org/journals/annals-of-applied-probability/volume-35/issue-2/Macroscopic-diffusive-fluctuations-for-generalized-hard-rods-dynamics/10.1214/24-AAP2137.pdf",
+      "http_status": 200,
+      "content_type": "text/html",
+      "sha256": "be49379bb48304d519673d7faa64199a5c3a5341a73f808ccd6c36ae952542ea",
+      "readable_pdf": false
+    }
+  ],
+  "prepared_editions": {
+    "hinton-toronto": {
+      "work_id": "source-00272fd8ba055cbbd0ce7271dbec8040cd2756257951bc87d286abe205c12127",
+      "source_sha256": "8b7484127488743e79ae9dec711694d0852eec0b6b092922c4fae2c43649b548",
+      "state": "in_progress",
+      "total_chunks": 7,
+      "total_characters": 60687,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+      "depth": 5,
+      "pin": null,
+      "pages": 16,
+      "capture": "retrieved_separate_author_rendition_journal_pdf_http_403",
+      "bytes": 633269
+    },
+    "capsule-afshar-v2": {
+      "work_id": "source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e",
+      "source_sha256": "bcdb165a85153d272759183934de2f614cdfdb57554b0be58714d64f4b87ec7f",
+      "state": "in_progress",
+      "total_chunks": 3,
+      "total_characters": 25943,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://arxiv.org/pdf/1802.10200v2",
+      "depth": 6,
+      "pin": "1802.10200v2",
+      "pages": 5,
+      "capture": "retrieved_arxiv_family_representative_icip_pdf_http_418",
+      "bytes": 252327
+    },
+    "ferrari-arxiv-v4": {
+      "work_id": "source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523",
+      "source_sha256": "57560cf16122e584c852f66d03c85a50d71035187e81691494b2db1f2e3a9c4e",
+      "state": "in_progress",
+      "total_chunks": 4,
+      "total_characters": 33649,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://arxiv.org/pdf/2305.13037v4",
+      "depth": 8,
+      "pin": "2305.13037v4",
+      "pages": 21,
+      "capture": "retrieved_arxiv_family_representative_separate_journal",
+      "bytes": 501288
+    },
+    "ferrari-hal-v4": {
+      "work_id": "source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb",
+      "source_sha256": "8e91f6e242b9d38e35708a5f39686acd506d6c2db6fd2888483f737ac6da30a2",
+      "state": "in_progress",
+      "total_chunks": 4,
+      "total_characters": 35342,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://hal.science/hal-04102725v4/file/forods-4rev-arxiv.pdf",
+      "depth": 9,
+      "pin": null,
+      "pages": 22,
+      "capture": "retrieved_in_press_hal_v4_article_pages_2_22",
+      "bytes": 548653
+    }
+  }
+}

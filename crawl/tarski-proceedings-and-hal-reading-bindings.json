@@ -1,0 +1,32 @@
+{
+  "reading_checkpoint": "85568f2c21520eabb68a1a7e895fe20288b15e48",
+  "complete_hal_deposit": {
+    "work_id": "source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb",
+    "note": "notes/expanded/source-68ef9e12d0e27efa1510a387a78dbc05be947c8c9d93c276f8e7e18548246cdb.md",
+    "resource": "https://hal.science/hal-04102725v4/file/forods-4rev-arxiv.pdf",
+    "source_sha256": "8e91f6e242b9d38e35708a5f39686acd506d6c2db6fd2888483f737ac6da30a2",
+    "depth": 9,
+    "total_chunks": 4,
+    "pin": null
+  },
+  "separate_visual_scopes": [
+    {
+      "work_id": "source-52d23729184830fc4847ddbe234cd2335d7926ddd6a4ca3522645633c46085f8",
+      "note": "notes/expanded/source-52d23729184830fc4847ddbe234cd2335d7926ddd6a4ca3522645633c46085f8.md",
+      "resource": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf",
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf#pages=133-134",
+      "depth": 9,
+      "sha256": "282394d12a2eb0f122c1711f96062db7252300197cde65aa02eec95f4a1b2f48",
+      "visual_pages": 2
+    },
+    {
+      "work_id": "source-a3ea8abde8dfbbc70aa1c2a1fb57c50c37d5f7258b60edd298fff59691a0bca6",
+      "note": "notes/expanded/source-a3ea8abde8dfbbc70aa1c2a1fb57c50c37d5f7258b60edd298fff59691a0bca6.md",
+      "resource": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf",
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf#pages=138-139",
+      "depth": 9,
+      "sha256": "282394d12a2eb0f122c1711f96062db7252300197cde65aa02eec95f4a1b2f48",
+      "visual_pages": 2
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+source	target	relation
+http://altavista.digital.com/	http://web.archive.org/web/19961229213230/http://altavista.digital.com:80	Internet Archive lists a capture of the exact cited host on 1996-12-29. The bibliography specifies the year.
+http://myscale.com/	https://www.myscale.com/docs/en/overview	publisher documentation for cited project
+http://opennlp.sourceforge.net/	http://incubator.apache.org/opennlp	The original SourceForge address serves only a forwarding page whose HTML refresh and visible link both name the Apache incubator project.
+http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
+http://www.cs.ualberta.ca/~bergsma/ItBank	https://sites.google.com/site/shaneabergsma	The original Alberta It-Bank URL redirects to a directory path with HTTP 404. Its author publicly lists the project and an alternative address.
+http://www.dejanews.com/	http://web.archive.org/web/19971009004526/http://www.dejanews.com:80	The Wayback index lists this distinct same-year Deja News capture at the exact host printed in the bibliography. The original reference gives only the year.
+http://www.dejanews.com/	http://web.archive.org/web/19971210111448/http://dejanews.com:80	Internet Archive returns a separate root-domain capture on 1997-12-10 for the cited www address. The original www capture remains unresolved.
+http://www.ime.usp.br/~pablo	https://mate.dm.uba.ar/~pferrari/publications.html	Ferrari’s author publication listing records the later journal article and arXiv rendition. The 1997 source and its exact bytes remain unresolved.
+http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	https://www-nlpir.nist.gov/related_projects/muc/index.html	Same-authority NIST NLPIR MUC project page on the replacement host. The older URL redirects to the general ITL home page.
+http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.html	https://www-nlpir.nist.gov/related_projects/muc/proceedings/muc_7_toc.html	Same-authority NIST NLPIR MUC-7 table of contents has the matching proceedings title and document path.
+http://www.lycos.com/	http://web.archive.org/web/19961025120541/http://www.lycos.com:80	Internet Archive lists a capture of the exact cited host and path on 1996-10-25. The bibliography specifies the year.
+http://www.nist.gov/speech/tests/ACE	http://web.archive.org/web/20050201100648/http://www.nist.gov:80/speech/tests/ace	Availability API lists a later capture with different path casing on 2005-02-01. The publication-era rendition remains unresolved.
+http://www.ntia.doc.gov/files/ntia/publications/affirmation_of_commitments_2009.pdf	https://www.icann.org/en/governance/documents/affirmation-of-commitments-by-the-united-states-department-of-commerce-and-the-internet-corporation-for-assigned-names-and-numbers-icann-30-09-2009-en	same 30 September 2009 agreement reproduced as an official ICANN text rendition
+http://www.nytimes.com/	http://web.archive.org/web/19961220073509/http://www.nytimes.com:80	The Wayback index lists this distinct same-year The New York Times capture at the exact host printed in the bibliography. The original reference gives only the year.
+http://www.nytimes.com/	http://web.archive.org/web/19961230230427/http://www3.nytimes.com:80	Internet Archive returns the separate www3.nytimes.com capture on 1996-12-30 for the cited address. The exact cited capture remains unresolved.
+http://www.sover.net/~ozus/cinema.htm	http://web.archive.org/web/20060118055231/http://www.sover.net:80/~ozus/cinema.htm	Availability API lists a later capture on 2006-01-18. The publication-era rendition remains unresolved.
+http://www.yahoo.com/headlines	http://web.archive.org/web/19961128074525/http://www8.yahoo.com:80/headlines	Internet Archive returns the separate www8.yahoo.com capture on 1996-11-28 for the cited address. The exact cited capture remains unresolved.
+http://www.yahoo.com/headlines	http://web.archive.org/web/19961220160441/http://www.yahoo.com:80/headlines	The Wayback index lists this 1996 capture at the exact printed host and path. The replay body is Yahoo! News and Events. The specific Reuters feed remains unresolved.
+https://aclanthology.org/2024.acl-long.702.pdf	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
+https://aclanthology.org/2024.acl-long.702.pdf#page=1	https://github.com/oneal2000/DRAGIN/tree/main	DRAGIN ACL 2024 proceedings footnote 1 prints the authors’ public project branch
+https://aclanthology.org/2024.naacl-long.365.pdf#page=1	https://github.com/jinlanfu/GPTScore	GPTScore repository cited in footnote 1
+https://aclanthology.org/C98-2179.pdf	https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/26.641/3662/5290	linked from note
+https://aclanthology.org/D19-1250.pdf#page=1	https://github.com/facebookresearch/LAMA	The original ACL paper gives the LAMA repository in the abstract as the public analysis implementation.
+https://aclanthology.org/D19-1250.pdf#page=9	https://github.com/allenai/allennlp	Physical page 9 footnote 7 gives the original AllenNLP project URL.
+https://aclanthology.org/D19-1250.pdf#page=9	https://github.com/huggingface/pytorch-transformers	Physical page 9 footnote 9 gives the original Hugging Face PyTorch Transformers project URL.
+https://aclanthology.org/D19-1250.pdf#page=9	https://github.com/pytorch/fairseq	Physical page 9 footnote 8 gives the original Fairseq project URL.
+https://aclanthology.org/E09-1018.pdf#page=1	http://bllip.cs.brown.edu/download/emPronoun.tar.gz	The authors give the downloadable model archive as a research artifact.
+https://aclanthology.org/E09-1018.pdf#page=8	http://opennlp.sourceforge.net/	Gann Bierner 2005 bibliography entry gives the original OpenNLP toolkit project address.
+https://aclanthology.org/J01-4004.pdf#page=1	http://www.comp.nus.edu.sg/~nght	Author web address printed on the first page.
+https://aclanthology.org/J01-4004.pdf#page=10	http://www.itl.nist.gov/iad/894.02/related_projects/muc/index.html	Footnote 1 gives the NIST MUC corpus information URL.
+https://aclanthology.org/J01-4004.pdf#page=23	http://www.itl.nist.gov/iad/894.02/related_projects/muc/proceedings/muc_7_toc.html	Chinchor 1998 citation gives the original NIST MUC-7 proceedings contents URL across three lines.
+https://aclanthology.org/J08-3002.pdf#page=30	https://ci.nii.ac.jp/ncid/BA00882038	CiNii catalogue of the separate 1972 Academic Press book, ISBN 0127597506 and LCCN 77190108. The catalogue names its previous journal publication.
+https://aclanthology.org/J08-3002.pdf#page=30	https://lccn.loc.gov/77190108	Library of Congress book identifier 77190108. The public catalogue request redirects to a JavaScript shell. The separate MODS record identifies this book.
+https://aclanthology.org/J08-3002.pdf#page=30	https://obnb.uk/p7679672-understanding-natural-language	This national bibliography identifies the separate 1972 Academic Press book, ISBN 0127597506. The direct crawler response was HTTP 403.
+https://aclanthology.org/J98-3005.pdf#page=29	http://altavista.digital.com/	The visually verified bibliography prints the AltaVista website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=29	http://www.clari.net/	The visually verified bibliography prints the ClariNet website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=29	http://www.cnn.com/	The visually verified bibliography prints the CNN Interactive website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=29	http://www.dejanews.com/	The visually verified bibliography prints the DejaNews website in 1997. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=30	http://www.lycos.com/	The visually verified bibliography prints the Lycos website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.labs.bt.com/innovate/informat/netsumm/index.htm	The visually verified bibliography prints the NetSumm website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.nytimes.com/	The visually verified bibliography prints the New York Times website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/J98-3005.pdf#page=31	http://www.yahoo.com/headlines	The visually verified bibliography prints the Reuters News on Yahoo Headlines website in 1996. The exact historical capture remains unresolved.
+https://aclanthology.org/L14-1070.pdf#page=2	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	Footnote 1 gives the public corpus repository URL across two lines.
+https://aclanthology.org/L14-1070.pdf#page=6	https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	The conclusion repeats the public corpus repository URL.
+https://aclanthology.org/M92-1023.pdf	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
+https://aclanthology.org/N04-4009.pdf#page=4	http://www.nist.gov/speech/tests/ACE	Acknowledgments identify the ACE program with the printed address www.nist.gov/speech/tests/ACE/ and no scheme.
+https://aclanthology.org/P05-1015.pdf#page=2	http://www.sover.net/~ozus/cinema.htm	Footnote 1 cites Dennis Schwartz’s public review page as the example source.
+https://aclanthology.org/P05-1015.pdf#page=3	http://www.cs.cornell.edu/People/pabo/movie-review-data	Footnote 3 cites the Cornell movie review repository’s scale dataset v1.0.
+https://aclanthology.org/P05-1015.pdf#page=5	http://www.cs.cornell.edu/People/pabo/movie-review-data	Footnote 7 cites the same Cornell movie review repository’s sentence polarity dataset v1.0.
+https://aclanthology.org/P05-1015.pdf#page=5	http://www.rottentomatoes.com/	The text prints www.rottentomatoes.com without a scheme and credits it as the source for review snippets and labels.
+https://aclanthology.org/P08-1002.pdf#page=1	http://ucrel.lancs.ac.uk/bncfreq/flists.html	Footnote 1 gives the UCREL frequency lists as an example. The PDF prints an fl ligature in flists.html.
+https://aclanthology.org/P08-1002.pdf#page=5	http://www.cs.ualberta.ca/~bergsma/ItBank	Footnote 6 gives the It-Bank dataset URL. The print version omits a scheme.
+https://aclanthology.org/P08-1002.pdf#page=9	http://www.cs.cmu.edu/~mccallum/bow	McCallum 1996 bibliography entry prints the original Bow toolkit page.
+https://aclanthology.org/Q17-1010.pdf	https://www.jstor.org/stable/1412159	linked from note
+https://aclanthology.org/T75-2022.pdf#page=13	https://ndlsearch.ndl.go.jp/books/R100000002-I000006275601	printed bibliography identifies the 1969 MIT Press edition in the National Diet Library catalogue
+https://aclanthology.org/X93-1001.pdf	https://ijcai.org/proceedings/1995/0136.pdf	linked from note
+https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf	https://hdl.handle.net/1721.1/6171	linked from note
+https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf	https://ijcai.org/proceedings/1969/22	linked from note
+https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://is.mpg.de/ei/publications/1509	linked from note
+https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://www.aoml.noaa.gov/ftp/pub/phod/thacker/SSAmanifoldPapers/SchoelkopfSmolaMueller1996.pdf	linked from note
+https://alex.smola.org/papers/1998/SchSmoMul98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://api.crossref.org/works/10.1145/321075.321086	https://www.bibliotheque.nat.tn/KHNU/doc/SYRACUSE/99228/claude-berge-theorie-des-graphes-et-ses-applications?_lg=fr-FR	publisher-deposited reference resolved to the 1958 Dunod edition catalogue record
+https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
+https://appliedmaths.sun.ac.za/~htouchette/markovcourse/1953_equation%20of%20state%20calculations%20by%20fast%20computing0.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://archive.org/download/jstor-1412107/1412107.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://arxiv.org/abs/2504.15253v1	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
+https://arxiv.org/abs/2504.15253v2	https://github.com/SalesforceAIResearch/jetts-benchmark	official arXiv comments directly link the JETTS benchmark source repository
+https://arxiv.org/html/2101.02388v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/html/2107.03374v2#bib.bib18	https://github.com/EleutherAI/gpt-neo	unversioned repository cited in bibliography
+https://arxiv.org/html/2309.12499v1#bib.bib84	https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits	CodePlan v1 bibliography prints the official Microsoft Research author landing
+https://arxiv.org/html/2310.05209v2#bib.bib45	https://kexue.fm/archives/9617	length-extrapolation resource cited in reference 45
+https://arxiv.org/html/2310.05209v2#bib.bib46	https://spaces.ac.cn/archives/9444	length-extrapolation resource cited in reference 46
+https://arxiv.org/html/2310.05209v2#bib.bib47	https://github.com/bojone/rerope	length-extrapolation repository cited in reference 47
+https://arxiv.org/html/2408.08927v2#bib.bib27	https://www.linuxjournal.com/article/6001	VerilogCoder v2 bibliography identifies the 2002 Linux Journal Icarus Verilog article in issue 99
+https://arxiv.org/pdf/0809.4086v1	https://www.learningtheory.org/colt2009/papers/011.pdf	linked from note
+https://arxiv.org/pdf/1301.6676v1	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://arxiv.org/pdf/1405.0312v2	https://link.springer.com/chapter/10.1007/978-3-319-10602-1_48	linked from note
+https://arxiv.org/pdf/1503.02364v1	https://www.aclweb.org/anthology/D16-1128.pdf	linked from note
+https://arxiv.org/pdf/1506.01497v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
+https://arxiv.org/pdf/1508.00305v1	https://www.proceedings.com/content/079/079017-0047open.pdf	linked from note
+https://arxiv.org/pdf/1511.02799v2	https://par.nsf.gov/servlets/purl/10245792	linked from note
+https://arxiv.org/pdf/1606.02891v1	https://www.aclweb.org/anthology/E17-2025.pdf	linked from note
+https://arxiv.org/pdf/1607.00036v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
+https://arxiv.org/pdf/1607.00036v2	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
+https://arxiv.org/pdf/1611.01578v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/1611.02167v3	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32	linked from note
+https://arxiv.org/pdf/1704.04861v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/1706.06302v1	https://link.springer.com/article/10.1007/s10614-018-9802-0	linked from note
+https://arxiv.org/pdf/1710.03368v1	https://par.nsf.gov/servlets/purl/10245792	linked from note
+https://arxiv.org/pdf/1805.06085v2	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32	linked from note
+https://arxiv.org/pdf/1805.06085v2	https://link.springer.com/chapter/10.1007/978-3-030-58536-5_5	linked from note
+https://arxiv.org/pdf/1811.00706v1	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
+https://arxiv.org/pdf/1908.03557v1	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2001.00326v1	https://link.springer.com/chapter/10.1007/978-3-030-58517-4_32	linked from note
+https://arxiv.org/pdf/2002.00837v2	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
+https://arxiv.org/pdf/2004.13637v1	https://www.proceedings.com/content/079/079017-2034open.pdf	linked from note
+https://arxiv.org/pdf/2005.05402v1	https://ojs.aaai.org/index.php/AAAI/article/download/29722/31239	linked from note
+https://arxiv.org/pdf/2006.08381v1	https://pubmed.ncbi.nlm.nih.gov/37271169	linked from note
+https://arxiv.org/pdf/2007.03316v2	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
+https://arxiv.org/pdf/2010.03240v2	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2011.03327v4	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
+https://arxiv.org/pdf/2011.14522v3	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2102.07350v1	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf	linked from note
+https://arxiv.org/pdf/2104.07644v1	https://www.proceedings.com/content/079/079017-4224open.pdf	linked from note
+https://arxiv.org/pdf/2104.08786v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2104.12259v1	https://www.projectpro.io/article/fake-news-detection-project/854	linked from note
+https://arxiv.org/pdf/2105.08318v2	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2111.11294v5	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2202.13169v3	https://zenodo.org/records/5297715	linked from note
+https://arxiv.org/pdf/2205.08084v2	https://link.springer.com/article/10.1007/s11280-024-01276-1	linked from note
+https://arxiv.org/pdf/2205.08084v2	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2205.12035v2	https://dongqian.bj.cn/files/DecoupledRAG.pdf	linked from note
+https://arxiv.org/pdf/2206.06336v1	https://link.springer.com/article/10.1007/s11280-024-01276-1	linked from note
+https://arxiv.org/pdf/2207.00032v1	https://www.microsoft.com/en-us/research/publication/deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale	linked from note
+https://arxiv.org/pdf/2209.15099v1	https://www.dgp.toronto.edu/~bryanw/pdf/llm4ui.pdf	linked from note
+https://arxiv.org/pdf/2210.12517v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2302.04023v4	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250	linked from note
+https://arxiv.org/pdf/2302.14838v3	https://link.springer.com/article/10.1007/s11280-024-01276-1	linked from note
+https://arxiv.org/pdf/2303.08999v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2304.01196v4	https://huggingface.co/project-baize/baize-v2-13b	linked from note
+https://arxiv.org/pdf/2304.01926v1	https://machinelearning.apple.com/research/high-throughput-vector	linked from note
+https://arxiv.org/pdf/2304.03153v1	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2304.05263v1	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2304.07862v1	https://link.springer.com/chapter/10.1007/978-3-031-56060-6_24	linked from note
+https://arxiv.org/pdf/2304.10592v2	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
+https://arxiv.org/pdf/2304.10592v2	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2304.13343v1	https://link.springer.com/chapter/10.1007/978-981-95-4158-4_12	linked from note
+https://arxiv.org/pdf/2304.14732v6	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250	linked from note
+https://arxiv.org/pdf/2305.03726v1	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
+https://arxiv.org/pdf/2305.03726v1	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2305.04812v2	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250	linked from note
+https://arxiv.org/pdf/2305.05862v1	https://ojs.aaai.org/index.php/AAAI/article/download/29728/31250	linked from note
+https://arxiv.org/pdf/2305.08809v3	https://link.springer.com/article/10.1007/s11280-024-01276-1	linked from note
+https://arxiv.org/pdf/2305.13037v4	https://mate.dm.uba.ar/~pferrari/publications.html	linked from note
+https://arxiv.org/pdf/2305.14857v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2305.16938v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2305.17216v3	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2306.05392v1	https://www.proceedings.com/content/079/079017-4020open.pdf	linked from note
+https://arxiv.org/pdf/2306.15195v2	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
+https://arxiv.org/pdf/2306.15195v2	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2307.02157v1	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2307.02179v1	https://knowledge.uchicago.edu/records/hfxjn-h4609/files/Generative-Models-as-a-Complex-Systems-Science.pdf?download=1	linked from note
+https://arxiv.org/pdf/2307.05722v3	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2308.15022v1	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
+https://arxiv.org/pdf/2309.07423v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2309.10285v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2309.12499v1#page=34	https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits	CodePlan v1 bibliography prints the official Microsoft Research author landing
+https://arxiv.org/pdf/2309.16157v4	https://ojs.aaai.org/index.php/AAAI/article/download/34773/36928	linked from note
+https://arxiv.org/pdf/2310.09478v3	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
+https://arxiv.org/pdf/2310.11453v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2310.15916v1	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2311.05437v1	https://file.uhsea.com/2412/cb86087bc9345579338b0c2869fd4340ED.pdf	linked from note
+https://arxiv.org/pdf/2311.07574v2	https://link.springer.com/chapter/10.1007/978-3-031-72643-9_22	linked from note
+https://arxiv.org/pdf/2311.07574v2	https://link.springer.com/chapter/10.1007/978-3-031-73397-0_18	linked from note
+https://arxiv.org/pdf/2312.03818v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
+https://arxiv.org/pdf/2312.09542v1	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
+https://arxiv.org/pdf/2312.11716v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2312.11819v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
+https://arxiv.org/pdf/2312.13236v1	https://www.proceedings.com/content/079/079017-4135open.pdf	linked from note
+https://arxiv.org/pdf/2312.15503v2	https://huggingface.co/papers/2312.15503	linked from note
+https://arxiv.org/pdf/2401.05965v1	https://i.cs.hku.hk/~cwu/papers/gmsheng-eurosys25.pdf	linked from note
+https://arxiv.org/pdf/2401.10744v1	https://www.proceedings.com/content/079/079017-1097open.pdf	linked from note
+https://arxiv.org/pdf/2401.16818v2	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.10787v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.10787v2	https://api.crossref.org/works/10.1109/iccad66269.2025.11240685	linked from note
+https://arxiv.org/pdf/2402.11295v6	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2402.13499v1	https://www.proceedings.com/content/079/079017-2193open.pdf	linked from note
+https://arxiv.org/pdf/2402.14658v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
+https://arxiv.org/pdf/2402.15637v2	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://arxiv.org/pdf/2402.16539v1	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2403.03952v1	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2403.12844v4	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2403.13805v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
+https://arxiv.org/pdf/2403.15378v1	https://www.proceedings.com/content/079/079017-1348open.pdf	linked from note
+https://arxiv.org/pdf/2404.06480v2	https://www.proceedings.com/content/079/079017-3381open.pdf	linked from note
+https://arxiv.org/pdf/2404.10838v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2404.11960v2	https://link.springer.com/article/10.1007/s11280-024-01291-2	linked from note
+https://arxiv.org/pdf/2405.13226v1	https://www.proceedings.com/content/079/079017-0455open.pdf	linked from note
+https://arxiv.org/pdf/2406.01125v1	https://link.springer.com/article/10.1007/s11263-026-02871-7	linked from note
+https://arxiv.org/pdf/2406.06519v1#page=1	https://github.com/castorini/umbrela	The UMBRELA v1 abstract prints and links the unversioned public project repository.
+https://arxiv.org/pdf/2407.19794v2	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2408.08927v2#page=8	https://www.linuxjournal.com/article/6001	VerilogCoder v2 bibliography identifies the 2002 Linux Journal Icarus Verilog article in issue 99
+https://arxiv.org/pdf/2409.09913v1	https://repository.hkust.edu.hk/ir/Record/1783.1-149733	linked from note
+https://arxiv.org/pdf/2410.04199v3	https://www.proceedings.com/content/085/085713-0966open.pdf	linked from note
+https://arxiv.org/pdf/2410.07265v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2410.13056v3	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2410.16942v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.01628v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.12523v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.15594v1	https://www.lmsys.org/blog/2023-03-30-vicuna	linked from note
+https://arxiv.org/pdf/2411.15594v2	https://www.lmsys.org/blog/2023-03-30-vicuna	linked from note
+https://arxiv.org/pdf/2411.17712v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2411.19146v3	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2501.01880v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2501.02342v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2501.03262v1	https://www.proceedings.com/content/085/085713-2914open.pdf	linked from note
+https://arxiv.org/pdf/2501.05680v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2501.09136v4	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2501.09464v1	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://arxiv.org/pdf/2502.01718v1	https://www.proceedings.com/content/085/085713-3534open.pdf	linked from note
+https://arxiv.org/pdf/2503.05132v1	https://www.proceedings.com/content/085/085713-4126open.pdf	linked from note
+https://arxiv.org/pdf/2503.09516v5	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/search_tool/README.md	linked from note
+https://arxiv.org/pdf/2503.19092v1	https://ceur-ws.org/Vol-3854/emtcir-2.pdf	linked from note
+https://arxiv.org/pdf/2504.08672v1	https://www.proceedings.com/content/085/085713-3534open.pdf	linked from note
+https://arxiv.org/pdf/2504.08930v3	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2504.10326v1	https://ink.library.smu.edu.sg/sis_research/10277	linked from note
+https://arxiv.org/pdf/2504.11442v2	https://github.com/thinking-machines-lab/tinker-cookbook/blob/a8e719a50f21290d02e6e53899128ee37d1d2364/tinker_cookbook/recipes/multiplayer_rl/text_arena/README.md	linked from note
+https://arxiv.org/pdf/2504.16084v1	https://www.proceedings.com/content/085/085713-3534open.pdf	linked from note
+https://arxiv.org/pdf/2505.23416v2	https://github.com/NVIDIA/kvpress/blob/5ae296f5a6fd80a5ce0433336eeab07b9782949d/README.md	linked from note
+https://arxiv.org/pdf/2507.08143v2	https://github.com/NVIDIA/kvpress/blob/5ae296f5a6fd80a5ce0433336eeab07b9782949d/README.md	linked from note
+https://arxiv.org/pdf/2601.14123v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2601.14123v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2604.01733v1	https://www.projectpro.io/article/what-is-rag/1183	linked from note
+https://arxiv.org/pdf/2604.23581v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2606.22728v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2607.24663v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2608.19235v1	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/2608.22228v2	https://www.projectpro.io/article/agentic-rag/1185	linked from note
+https://arxiv.org/pdf/math/0003098v1	https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	linked from note
+https://arxiv.org/pdf/math/0003098v2	https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	linked from note
+https://arxiv.org/pdf/physics/9701026	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://authors.library.caltech.edu/api/records/8n76z-g9k64/files/MACnc92b.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/api/records/ap9rx-sa248/files/MACnc92d.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/api/records/r7qgh-q6g10/files/MACnc92a.pdf/content	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://authors.library.caltech.edu/records/925sy-akr15/files/SMYnc97.pdf?download=1	https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	linked from note
+https://aws.amazon.com/codewhisperer	https://aws.amazon.com/q/developer	redirect
+https://bard.google.com/	https://gemini.google.com/	redirect
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-096.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-096.pdf	https://hdl.handle.net/1721.1/5902	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf	https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-1140.pdf	https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf	https://hdl.handle.net/1721.1/5876	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-139.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-139.pdf	https://hdl.handle.net/1721.1/6146	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-139.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	https://hdl.handle.net/1721.1/6173	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	https://hdl.handle.net/1721.1/6179	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf	https://hdl.handle.net/1721.1/6184	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf	https://hdl.handle.net/1721.1/6902	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf	https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-059.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf	https://hdl.handle.net/1721.1/6150	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf	https://hdl.handle.net/1721.1/6882	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	linked from note
+https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf	https://hdl.handle.net/1721.1/6884	linked from note
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	https://ci.nii.ac.jp/ncid/BA5918796X	linked from note
+https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf#page=23	https://ci.nii.ac.jp/ncid/BA5918796X	Wilks prints Understanding Natural Language, Edinburgh, 1972. CiNii identifies the Edinburgh University Press book catalogue record for ISBN 0852242271. The catalogue scope is separate from the journal article.
+https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024	redirect
+https://bpb-us-w2.wpmucdn.com/blog.nus.edu.sg/dist/d/3920/files/2015/02/Lee-and-Van-Way-2016-21kp5hr.pdf	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
+https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://api.crossref.org/works/10.1145/3295748	linked from note
+https://calvin-vision.net/bigstuff/Publications/papadopouloseccv14.pdf	https://openaccess.thecvf.com/content_cvpr_2015/papers/Vadivel_Eye_Tracking_Assisted_2015_CVPR_paper.pdf	linked from note
+https://cdn.aaai.org/AAAI/1984/AAAI84-038.pdf	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601	linked from note
+https://chat.openai.com/gpts	https://chatgpt.com/gpts	redirect
+https://ci.nii.ac.jp/ncid/BA00882038	https://archive.org/details/understandingnat0000wino	linked from note
+https://ci.nii.ac.jp/ncid/BA00882038	https://lccn.loc.gov/77190108/mods	The printed CiNii LCCN leads to the Library of Congress catalogue record in its published MODS format.
+https://ci.nii.ac.jp/ncid/BA00882038	https://lccn.loc.gov/77190108/mods	linked from note
+https://ci.nii.ac.jp/ncid/BA5918796X	https://bitsavers.trailing-edge.com/pdf/stanford/Stanford_CS_TR_Collection_2025-12-12/PDF/1973/CS-TR-73-377.pdf	linked from note
+https://citeseerx.ist.psu.edu/document?doi=76a143a985b1e1a9064372b6b0d59ba74004b8b4&repid=rep1&type=pdf	https://link.springer.com/chapter/10.1007/11550617_24	linked from note
+https://claude.com/blog/research	https://claude.com/resources/articles/research	redirect
+https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/1975jcp-bortz_kalos_113.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
+https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf#page=35	https://openlibrary.org/books/OL2400814M/Perceptrons	Broomhead and Lowe p35 reference 18 identifies the 1988 expanded Perceptrons edition; the cited printing is unresolved
+https://content.wolfram.com/uploads/sites/13/2018/02/01-5-2.pdf	https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	linked from note
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-271.pdf	linked from note
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	linked from note
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305	https://aitopics.org/download/classics%3AD2462CB6	The report independently names the same Huffman chapter and prints 1970. The editor’s volume record identifies the 1970 workshop and the 1971 Edinburgh University Press publication.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/151740	Technical Report TR-271 physical p4 states that it reproduces the same-title September 1972 MIT doctoral thesis. This catalogue identifies the thesis separately.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	MIT’s related November 1972 catalogue identifies Working Paper WP-47. The catalogue and TR-271 describe reproductions of the September thesis.
+https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4	https://hdl.handle.net/1721.1/41205	The related November 1972 MIT WP-47 catalogue initially returned HTTP 429 after two redirects. Rosenfeld’s printed p14 [13] names Technical Report TR-271.
+https://courses.grainger.illinois.edu/ece544na/fa2014/valiant84.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://cs.brown.edu/courses/csci1950-f/cuts.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
+https://cs.brown.edu/courses/csci1950-f/cuts.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
+https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://cs.marlboro.college/2001_2006/spring04/ai/info_theory_book.pdf#page=625	https://nr.no/en/publication/955970	MacKay names exact 1997 report 917 second edition and verifies the edition cited at the GPML locator.
+https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf	https://ijcai.org/proceedings/1975/18	linked from note
+https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf	https://ijcai.org/proceedings/1985/0035.pdf	linked from note
+https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258	linked from note
+https://cse.unl.edu/~choueiry/Documents/Allen-CACM1983.pdf	https://ijcai.org/proceedings/1983/180	linked from note
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://academic.oup.com/jrsssb/issue/36/2	linked from note
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
+https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
+https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=1	https://eric.ed.gov/?id=ED276754	ERIC catalogues the same May 1986 UC San Diego technical report as ED276754
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://clickhouse.com/	project bibliography reference 20
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://elastic.co/	project bibliography reference 5
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://euclidesdb.readthedocs.io/	project bibliography reference 12
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/flann-lib/flann	project bibliography reference 13
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/microsoft/SPTAG	project bibliography reference 24
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/pgvector	project bibliography reference 7
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/spotify/annoy	project bibliography reference 3
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/vearch	project bibliography reference 15
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://github.com/yahoojapan/NGT	project bibliography reference 14
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://lucene.apache.org/	project bibliography reference 4
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://marqo.ai/	project bibliography reference 19
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://myscale.com/	project bibliography reference 21
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://nuclia.com/	project bibliography reference 18
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://opensearch.org/	project bibliography reference 22
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://pinecone.io/	project bibliography reference 2
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://qdrant.tech/	project bibliography reference 9
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://singlestore.com/	project bibliography reference 11
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://solr.apache.org/	project bibliography reference 23
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://trychroma.com/	project bibliography reference 10
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vald.vdaas.org/	project bibliography reference 8
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://vespa.ai/	project bibliography reference 17
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	http://weaviate.io/	project bibliography reference 1
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://github.com/facebookresearch/faiss	project bibliography reference 6
+https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/vldbj2024-vectordb.pdf#page=22	https://milvus.io/	project bibliography reference 16
+https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	linked from note
+https://dev.meta.ai/llama/models/llama-4	https://github.com/meta-llama/llama-models	source link
+https://dipot.ulb.ac.be/dspace/bitstream/2013/226486/4/95f9d551-cb52-4fcc-a196-ff4bc35566ed.txt	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf	https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf	linked from note
+https://docs.cohere.com/v1/docs/command-a	https://cohere.com/research/papers/command-a-technical-report.pdf	linked from note
+https://docs.cohere.com/v1/docs/command-a	https://docs.cohere.com/v1/docs/tool-use	linked from note
+https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	https://github.com/ai-dynamo/dynamo	linked from note
+https://docs.vllm.ai/	https://docs.vllm.ai/en/latest	redirect
+https://docs.vllm.ai/en/latest	https://docs.vllm.ai/en/latest/design/prefix_caching	related publisher documentation
+https://doi.org/10.1016/b978-1-55860-137-6.50010-8	https://hdl.handle.net/1802/6054	Separate May 1988 University of Rochester thesis and Technical Report 250 with the same title. Helmert’s cited 1991 chapter remains a distinct publisher edition.
+https://doi.org/10.1145/3121264.3121266	https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	associated coauthor manuscript
+https://dongqian.bj.cn/files/DecoupledRAG.pdf#page=1	https://github.com/Deriq-Qian-Dong/DecoupledRAG	The exact WWW 2025 DecoupledRAG proceedings PDF prints the public project repository in its first-page footnote
+https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df	https://hdl.handle.net/1721.1/151740	linked from note
+https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df	https://hdl.handle.net/1721.1/41205	linked from note
+https://dspace.mit.edu/entities/publication/9e2ad755-58dc-4d0e-abaf-dccba7c7b4df	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	linked from note
+https://dspace.mit.edu/entities/publication/ffe9b083-d649-40af-99ef-82487a54653b	https://hdl.handle.net/1721.1/151740	linked from note
+https://dspace.mit.edu/entities/publication/ffe9b083-d649-40af-99ef-82487a54653b	https://hdl.handle.net/1721.1/41205	linked from note
+https://ec.europa.eu/eurostat/documents/3217494/5722557/KS-31-10-555-EN.PDF.pdf/e8c0a679-be01-461c-a08b-7eb08a272767?t=1414775335000	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
+https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf	https://www.rand.org/pubs/reports/R313.html	linked from note
+https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://eecs.csuohio.edu/~sschung/DSA460/PLSIHoffman.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://ejournals.bc.edu/index.php/jtla/article/download/1650/1492/1779	https://ejournals.bc.edu/index.php/jtla/article/view/1650	linked from note
+https://en.wikipedia.org/wiki/Doi_(identifier)#Resolution	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
+https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	article engine link
+https://eriskii.net/research/inkling-ikv	https://github.com/Eriskii/erisinky	linked from note
+https://files.library.northwestern.edu/public/Files/Baum.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://gaussianprocess.org/gpml/chapters/RW.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://gaussianprocess.org/gpml/chapters/RW.pdf#page=241	https://nr.no/en/publication/955970	Norwegian Computing Center 1997 report 917 catalogue, confirmed second edition, no full text credit.
+https://github.com/Eriskii/erisinky	https://eriskii.net/research/inkling-ikv	README research write-up link
+https://github.com/Eriskii/erisinky	https://github.com/Eriskii/inkling-ikv	README companion link
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/Eriskii/erisinky/blob/4be5bed685e937e4cb6f0143bb17afa5cb51a763/README.md	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://github.com/ggml-org/llama.cpp	linked from note
+https://github.com/Eriskii/erisinky/tree/4be5bed685e937e4cb6f0143bb17afa5cb51a763	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://github.com/Eriskii/inkling-ikv	https://eriskii.net/research/inkling-ikv	README research write-up link
+https://github.com/Eriskii/inkling-ikv	https://github.com/Eriskii/erisinky	README engine link
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://dev.meta.ai/llama/models/llama-4	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://docs.cohere.com/v1/docs/command-a	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/RESEARCH_NOTES.md	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/BATCH1_AUDIT.md	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/pagoda_baseline_dense/REPORT.md	linked from note
+https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/matrix_v2/MASTER_REPORT.md	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/benchmarks/undo_ab_comparison.md	linked from note
+https://github.com/Eriskii/inkling-ikv/tree/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae	https://github.com/Eriskii/inkling-ikv/blob/ab18bc6d7a9e3e7bb5f237dd9853fc71407801ae/README.md	linked from note
+https://github.com/InternLM/lmdeploy	https://lmdeploy.readthedocs.io/en/latest	source link
+https://github.com/LMCache/LMCache	https://docs.lmcache.ai/	source link
+https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://github.com/NVIDIA/TensorRT-LLM	https://nvidia.github.io/TensorRT-LLM	source link
+https://github.com/Significant-Gravitas/Auto-GPT	https://github.com/Significant-Gravitas/AutoGPT	redirect
+https://github.com/castorini/umbrela	https://docs.astral.sh/uv	linked from note
+https://github.com/castorini/umbrela	https://github.com/castorini/umbrela/blob/main/CONTRIBUTING.md	linked from note
+https://github.com/castorini/umbrela	https://github.com/castorini/umbrela/blob/main/docs/release-notes/release-notes-v0.0.7.md	linked from note
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	linked from note
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	source link
+https://github.com/ggml-org/ggml	https://github.com/ggml-org/llama.cpp	linked from note
+https://github.com/ggml-org/ggml/blob/master/docs/gguf.md	https://github.com/ggml-org/ggml	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/ggml	source link
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	linked from note
+https://github.com/ggml-org/llama.cpp	https://github.com/ggml-org/llama.cpp/blob/master/docs/models.md	source link
+https://github.com/gkamradt/LLMTest_NeedleInAHaystack	https://github.com/gkamradt/needle-in-a-haystack	redirect
+https://github.com/imartinez/privateGPT	https://github.com/zylon-ai/private-gpt	redirect
+https://github.com/llm-d/llm-d	https://llm-d.ai/docs/architecture	source link
+https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	linked from note
+https://github.com/meta-llama/llama-models	https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md	source link
+https://github.com/pathwaycom/llm-app	https://github.com/pathwaycom/serviette	redirect
+https://github.com/tiangolo/fastapi	https://github.com/fastapi/fastapi	redirect
+https://github.com/vllm-project/aibrix	https://aibrix.readthedocs.io/latest	source link
+https://github.com/vllm-project/vllm	https://docs.vllm.ai/	source link
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://www.cs.toronto.edu/~radford/ftp/mc-gp.pdf	linked from note
+https://glizen.com/radfordneal/ftp/mc-gp.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://haoxintu.github.io/files/7-code2vec%20Learning%20Distributed%20Representations%20of%20Code.pdf	https://link.springer.com/chapter/10.1007/978-3-642-03013-0_14	linked from note
+https://hdl.handle.net/1721.1/41205	https://hdl.handle.net/1721.1/151740	MIT describes the November report as a reproduction of Waltz’s September doctoral thesis. The separate thesis catalogue records a missing leaf in its copy.
+https://hdl.handle.net/1721.1/41205	https://hdl.handle.net/1721.1/151740	Related September 1972 MIT thesis catalogue entry on a distinct Handle. The first retrieval reached a different MIT landing and returned HTTP 429.
+https://hedibert.org/wp-content/uploads/2013/12/1974Besag.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
+https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf	https://cs.brown.edu/courses/csci1950-f/cuts.pdf	linked from note
+https://hedibert.org/wp-content/uploads/2013/12/1983KirkpatrickGelattVecchi.pdf	https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	linked from note
+https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://homepages.math.uic.edu/~lreyzin/papers/angluin88.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://homepages.math.uic.edu/~lreyzin/papers/cortes95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/HuggingFaceTB/SmolLM3-3B/blob/main/config.json	linked from note
+https://huggingface.co/HuggingFaceTB/SmolLM3-3B	https://huggingface.co/docs/transformers/model_doc/smollm3	linked from note
+https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	linked from note
+https://huggingface.co/docs/transformers/model_doc/smollm3	https://huggingface.co/HuggingFaceTB/SmolLM3-3B	source link
+https://huggingface.co/thinkingmachines/Inkling-2-Mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ijcai.org/proceedings/1971/0063.pdf	https://ijcai.org/proceedings/1971/34	linked from note
+https://ijcai.org/proceedings/1975/0018.pdf	https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf	linked from note
+https://ijcai.org/proceedings/1975/0018.pdf	https://www.sri.com/wp-content/uploads/2021/12/734.pdf	linked from note
+https://ijcai.org/proceedings/1985/0035.pdf	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601	linked from note
+https://ijcai.org/proceedings/1995/0136.pdf#page=1	http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24	The archived IJCAI table of contents preserves the historical title variant Using Decision Trees for Conference Resolution at printed page 1050. The 1995 proceedings PDF gives the correct title and ends at printed page 1055.
+https://intelligentmachinerycourse.com/wp-content/uploads/2018/09/block_perceptron_1962p.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://isl.stanford.edu/~cover/papers/transIT/0021cove.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://jair.org/index.php/jair/article/download/10457/25068	https://jair.org/index.php/jair/article/view/10457	linked from note
+https://jair.org/index.php/jair/article/download/10457/25068	https://www.proceedings.com/content/079/079017-2447open.pdf	linked from note
+https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf	https://assets.cambridge.org/97805216/26064/toc/9780521626064_toc.pdf	linked from note
+https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf	https://www.impan.pl/shop/publication/transaction/download/product/92774	linked from note
+https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
+https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=22	https://iucat.iu.edu/catalog/814284/librarian_view	reference 1 identifies the original 1972 Princeton edition in the Indiana University catalogue
+https://jhanley.biostat.mcgill.ca/bios601/Likelihood/EM-DemsterLairdRubin1977.pdf#page=38	https://katalog.bibliothek.kit.edu/bib/161776	the printed reference identifies the 1975 MIT Press edition in the Karlsruhe Institute of Technology catalogue
+https://josephorallo.webs.upv.es/anynt/Beyond.pdf	https://link.springer.com/article/10.1023/A:1008367325700	linked from note
+https://josephorallo.webs.upv.es/anynt/Beyond.pdf	https://www.jstor.org/stable/1412107	linked from note
+https://languagelog.ldc.upenn.edu/myl/Lashley1951.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://link.springer.com/article/10.1023/A:1008367325700#ref-CR9	https://lccn.loc.gov/68018239/mods	The Library of Congress gives the cited Minsky volume’s 1968 MIT Press imprint. The MODS record describes the book.
+https://link.springer.com/article/10.1023/A:1008367325700#ref-CR9	https://softwarepreservation.computerhistory.org/CHBooks/ANNOTE/Minsky1968.html	The publisher bibliography cites Evans’s MIT thesis and its reprint in Minsky’s 1968 volume. The Computer History Museum contents identifies the Evans chapter. The chapter text remains pending.
+https://link.springer.com/chapter/10.1007/11550617_5	https://cdn.aaai.org/AAAI/2006/AAAI06-293.pdf	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://link.springer.com/chapter/10.1007/978-3-540-85483-8_12	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/EMA_Dynamics.pdf	linked from note
+https://link.springer.com/chapter/10.1007/11550617_5	https://www.stacymarsella.org/publications/pdf/saso-neg-final.pdf	linked from note
+https://link.springer.com/content/pdf/10.1007/978-981-19-7796-1_13.pdf?pdf=inline+link	https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	linked from note
+https://link.springer.com/content/pdf/10.1007/BF00058655.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://link.springer.com/content/pdf/10.1023/A:1021840411064.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://lmsys.org/blog/2023-03-30-vicuna	https://www.lmsys.org/blog/2023-03-30-vicuna	redirect
+https://lmsys.org/blog/2023-06-29-longchat	https://www.lmsys.org/blog/2023-06-29-longchat	redirect
+https://lmsys.org/blog/2025-07-08-ome	https://www.lmsys.org/blog/2025-07-08-ome	mirror host
+https://logical.ai/auai/p327-evans.pdf	https://link.springer.com/article/10.1023/A:1008367325700	linked from note
+https://logical.ai/auai/p327-evans.pdf	https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhang_RAVEN_A_Dataset_for_Relational_and_Analogical_Visual_REasoNing_CVPR_2019_paper.pdf	linked from note
+https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Egubi/MAP/index.html	The author’s listing explicitly links this software page through the original USP address. The literal HTTP request returned 403 after redirects.
+https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Egubi/MAP/samples.html	The author’s listing explicitly links this sample pictures page through the original USP address. The literal HTTP request returned 403 after redirects.
+https://mate.dm.uba.ar/~pferrari/publications.html	http://www.ime.usp.br/%7Epablo/abstracts/fgn.html	The author’s listing explicitly links this author abstract through the original USP address. The literal HTTP request returned 403 after redirects.
+https://mate.dm.uba.ar/~pferrari/publications.html	https://www.ime.usp.br/~pablo/abstracts/fgn.html	A separately successful HTTPS request retrieved the author-hosted abstract for this title. Its footer is dated September 1998, and the 1997 full text remains unresolved.
+https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf	https://api.crossref.org/works/10.1145/321075.321086	linked from note
+https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf#page=135	https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	The 1996 Rasmussen thesis identifies the original September 1994 Berkeley Technical Report 421
+https://modelcontextprotocol.io/specification/2025-06-18	https://modelcontextprotocol.io/specification/2025-06-18/architecture	source link
+https://mproctor.net/docs/hussain17_punjabicoronals.pdf	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	linked from note
+https://ninova.itu.edu.tr/en/courses/institute-of-science-and-technology/1032/bym-513/ekkaynaklar?g870594=	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://nr.no/en/publication/955970/	https://hdl.handle.net/11250/3156528	Official publisher catalogue links the institutional archive under ARKIV
+https://nr.no/en/publication/955970/	https://www.nb.no/items/4c55ecdb1b05c228486e3ae8a7187e9c?page=1&searchText=A+Review+of+Gaussian+random+fields+and+correlation+functions	Official publisher catalogue links the National Library viewer under FULLTEKST
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/model-card/inkling-2-mini	source link
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	linked from note
+https://ollama.com/library/inkling-2-mini	https://thinkingmachines.ai/news/inkling-2-mini	source link
+https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
+https://open.rijkswaterstaat.nl/publish/pages/127169/albatross_a_learning_based_transportation_oriented_simulation_system.pdf#page=1	https://open.rijkswaterstaat.nl/@182192/albatross-learning-based-transportation	Official Rijkswaterstaat catalogue for the 2000 EIRASS book
+https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/papers/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.pdf	https://openaccess.thecvf.com/content/ICCV2025W/U%26ME/html/Cheng_QAQ_Quality_Adaptive_Quantization_for_LLM_KV_Cache_ICCVW_2025_paper.html	linked from note
+https://pages.stat.wisc.edu/~wahba/stat860public/pdf1/micchelli.interpolation.86.pdf	https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	linked from note
+https://papers.cnl.salk.edu/PDFs/Variational%20Bayesian%20Learning%20of%20ICA%20with%20Missing%20Data%202003-3525.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://papers.nips.cc/paper/1997/file/e816c635cad85a60fabd6b97b03cbcc9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	https://papers.nips.cc/paper_files/paper/1989/hash/d1c38a09acc34845c6be3a127a5aacaf-Abstract.html	linked from note
+https://papers.nips.cc/paper_files/paper/1989/file/d1c38a09acc34845c6be3a127a5aacaf-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	linked from note
+https://papers.nips.cc/paper_files/paper/1995/file/e19347e1c3ca0c0b97de5fb3b690855a-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://papers.nips.cc/paper_files/paper/1996/file/7810ccd41bf26faaa2c4e1f20db70a71-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://papers.nips.cc/paper_files/paper/2003/file/ac1ad983e08ad3304a97e147f522747e-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://cdn.openai.com/papers/gpt-4-system-card.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://cdn.openai.com/papers/gpt-4.pdf	linked from note
+https://philsci-archive.pitt.edu/21523/1/3531146.3533088.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003	linked from note
+https://platform.moonshot.cn/docs/api/caching	https://platform.kimi.com/docs/get-api-key	redirect
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11250216.1/PMC11250216.1.pdf	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11250216/fullTextXML	linked from note
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11638972.1/PMC11638972.1.pdf	https://pmc.ncbi.nlm.nih.gov/articles/PMC11638972	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/0a1f4d9ce931/pnas01743-0055.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/4a460b7af5ed/pnas01743-0056.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/620db682e0a0/pnas01743-0059.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/9a91cc8a3a2e/pnas01743-0058.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/b5b717b9569f/pnas01743-0057.png	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376	https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf	linked from note
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11127003	https://api.crossref.org/works/10.1145/3593013.3594102	linked from note
+https://princetonuniversity.github.io/NEU-PSY-502/_static/pdf/Class%204/LeCunn1998.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1988/file/a97da629b098b75c294dffdc3e463904-Paper.pdf	https://henriquetmaia.github.io/pdf/papers/lecun1989.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1989/file/6c9882bbac1c7093bd25041881277658-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1994/file/8065d07da4a77621450aa84fee5656d9-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/285f89b802bcb2651801455c86d78f2a-Paper.pdf	https://authors.library.caltech.edu/records/925sy-akr15/files/SMYnc97.pdf?download=1	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/285f89b802bcb2651801455c86d78f2a-Paper.pdf	https://link.springer.com/content/pdf/10.1023/A:1007665907178.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/4588e674d3f0faf985047d4c3f13ed0d-Paper.pdf	https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1995/file/7cce53cf90577442771720a370c3c723-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1996/file/ae5e3ce40e0404a45ecacaaf05e5f735-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1996/file/e53a0a2978c28872a4505bdb51db06dc-Paper.pdf	https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1999/file/2451041557a22145b3701b0184109cab-Paper.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/1999/file/74563ba21a90da13dacf2a73e3ddefa7-Paper.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2001/file/253614bbac999b38b5b60cae531c4969-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2002/file/35936504a37d53e03abdfbc7318d9ec7-Paper.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://proceedings.neurips.cc/paper_files/paper/2024/file/1cc8db5884a7474b4771762b6f0c8ee1-Paper-Datasets_and_Benchmarks_Track.pdf#page=14	https://www.zora.uzh.ch/handle/20.500.14742/132329	institutional deposit DOI 10.5167/uzh-139426 resolves to the ZORA repository record
+https://publications.aston.ac.uk/id/eprint/4491/1/IEEE_transactions_on_pattern_analysis_20%2812%29.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-037.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf	linked from note
+https://publications.idiap.ch/attachments/reports/2000/rr00-16.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://publishwhatyoupay.no/sites/default/files/import/DistPubServNeedsDiffer_JPubE_August10.pdf	https://api.crossref.org/works/10.1002/9781118589397.ch8	linked from note
+https://pubmed.ncbi.nlm.nih.gov/35245196	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=35245196&retmode=xml	linked from note
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	linked from note
+https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini.json?hardware=gb200	source link
+https://research.nvidia.com/publication/2023-09_verilogeval-evaluating-large-language-models-verilog-code-generation	https://github.com/NVlabs/verilog-eval	NVIDIA publication metadata directly links the public VerilogEval repository
+https://roke.eecs.ucf.edu/Reading/Papers/variational%20MCMC.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://sites.google.com/site/shaneabergsma	http://old-site.clsp.jhu.edu/~sbergsma/ItBank/index.html	The author’s Code/Data section explicitly labels this destination It-Bank and links it as data for the identical 2008 paper.
+https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf	linked from note
+https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf	https://iiif.library.cmu.edu/file/Newell_box00038_fld02802_doc0001/Newell_box00038_fld02802_doc0001.pdf	linked from note
+https://stacks.stanford.edu/file/druid:wy081pv4381/wy081pv4381.pdf	https://purl.stanford.edu/wy081pv4381	linked from note
+https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	linked from note
+https://stat.cmu.edu/tr/tr809/tr809.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://stat.cmu.edu/~kass/papers/approxBayesian.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf	https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	linked from note
+https://statistics.berkeley.edu/sites/default/files/tech-reports/638.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf	https://www.cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/pylyshyn73-mindseye-PsyBul.pdf	linked from note
+https://teaching.bb-ai.net/Student-Projects/Winograd-Challenge-Papers/Winograd-1972-Understanding-Natural-Language.pdf	https://www.sciencedirect.com/science/article/pii/0010028572900023	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.nvidia.com/dynamo/recipes/inkling-2-mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.sglang.io/cookbook/autoregressive/ThinkingMachines/Inkling-2-Mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://docs.skyrl.ai/docs/models/inkling2	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/model-coverage/vlm/thinkingmachines/inkling-2-mini.mdx	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/ggml-org/llama.cpp	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://github.com/thinking-machines-lab/tinker-cookbook	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://huggingface.co/thinkingmachines/Inkling-2-Mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://miles.radixark.com/docs/models/thinkingmachines/inkling-2-mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://ollama.com/library/inkling-2-mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://pypi.org/project/tml-renderers	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://tinker.thinkingmachines.ai/	source link
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	linked from note
+https://thinkingmachines.ai/model-card/inkling-2-mini	https://unsloth.ai/docs/inkling-2-mini	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/basics/vision-fine-tuning.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
+https://unsloth.ai/docs/inkling-2-mini	https://unsloth.ai/docs/models/tutorials/inkling-2-small.md	source link
+https://unsloth.ai/docs/models/inkling-2-mini.md	https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	source link
+https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://github.com/unslothai/unsloth	source link
+https://unsloth.ai/docs/models/inkling-2-mini/fine-tuning.md	https://unsloth.ai/docs/models/inkling-2-mini.md	source link
+https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258	https://ijcai.org/proceedings/1985/0035.pdf	linked from note
+https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601	https://hdl.handle.net/1802/6054	linked from note
+https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601	https://jair.org/index.php/jair/article/download/10457/25068	linked from note
+https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://hdl.handle.net/1802/6054	linked from note
+https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://jair.org/index.php/jair/article/download/10457/25068	linked from note
+https://urresearch.rochester.edu/institutionalPublicationPublicView.action?institutionalItemId=5601&versionNumber=1	https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemId=5601&itemFileId=8645	linked from note
+https://uvatoc.github.io/docs/bugfix.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	linked from note
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf	Rosenfeld, Hummel and Zucker [13] cite the original November 1972 MIT AI Lab Technical Report TR-271.
+https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14	https://www.cs.columbia.edu/~waltz/papers.html	Rosenfeld [13] cites two shorter versions. Waltz’s author publication list links the Winston chapter and lists the Yeh chapter as 1976, pages 468–529.
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=699	http://www.netlib.org/lapack	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=699	http://www.netlib.org/linalg/spooles/spooles.2.2.html	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=700	http://www.nmt.edu/~borchers/csdp.html	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=701	http://www.cise.ufl.edu/research/sparse/umfpack	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=703	http://www.cs.umn.edu/~agupta/wsmp	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=706	http://www.mosek.com/	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=709	http://www.math.nus.edu.sg/~mattohkc/sdpt3.html	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=710	http://www.orfe.princeton.edu/~rvdb	Printed software or manual URL in the 2009 corrected seventh Stanford author printing
+https://wlv.openrepository.com/server/api/core/bitstreams/111991e0-375e-43b2-8143-faa45a694aa2/content	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
+https://wpmedia.wolfram.com/sites/13/2018/02/05-6-4.pdf	https://www.complex-systems.com/abstracts/v05_i06_a04	linked from note
+https://wpmedia.wolfram.com/sites/13/2018/02/05-6-4.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.aqiri.org/assets/library/creating-standards.pdf	https://en.wikipedia.org/w/index.php?title=Hausa_language&oldid=1388181325	linked from note
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/060E3FF5B0BF9E3226545BBA7C59D7EC/S0025100319000021a.pdf/punjabi_lyallpuri_variety.pdf	https://en.wikipedia.org/w/index.php?title=Punjabi_language&oldid=1388554634	linked from note
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5F4516D6B9989BB6563A4B267CC7D615/S0305004100030401a.pdf/div-class-title-a-generalized-inverse-for-matrices-div.pdf	https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf	linked from note
+https://www.cnbc.cmu.edu/~plaut/papers/pdf/PlautNowlanHinton86TR.backprop.pdf	https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	linked from note
+https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	https://webpages.charlotte.edu/sakella/courses/cloud/papers/DeanGhemawatACMJan2008.pdf	linked from note
+https://www.cs.berkeley.edu/~culler/papers/usenix97.pdf	https://www.cs.berkeley.edu/~brewer/papers/TACC-sosp.pdf	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://people.eecs.berkeley.edu/~jordan/papers/jordan-valencia.pdf	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.cs.columbia.edu/~blei/publications.html	linked from note
+https://www.cs.columbia.edu/~blei/papers/BleiJordan2003.pdf	https://www.jmlr.org/papers/volume3/blei03a/blei03a.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/Abstracts/linedrawings.html	https://www.cs.columbia.edu/~waltz/papers.html	linked from note
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73	https://aitopics.org/download/classics%3AD2462CB6	Reference 1 identifies the 1971 Huffman chapter. The indexed AAAI print scan shows chapter 19 and printed pages 295–323. Its live download returned HTTP 404. Full review remains pending.
+https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73	https://www.doc.ic.ac.uk/~shm/MI/mi6.html	Waltz’s reference 1 names Huffman in Machine Intelligence 6. The Imperial College contents lists the original chapter at printed p295.
+https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/74022334/mods	Library of Congress confirms the 1975 McGraw-Hill book that contains Waltz’s chapter, ISBN 0070710481.
+https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/74022334/mods	linked from note
+https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/75004517/mods	Library of Congress confirms the 1976 Prentice-Hall edition of the Yeh book, ISBN 0130393053. Rosenfeld’s reference prints 1975.
+https://www.cs.columbia.edu/~waltz/papers.html	https://lccn.loc.gov/75004517/mods	linked from note
+https://www.cs.columbia.edu/~waltz/papers.html	https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/papers.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
+https://www.cs.columbia.edu/~waltz/papers.html	https://www.cs.columbia.edu/~waltz/waltzCV.pdf	linked from note
+https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.cs.princeton.edu/courses/archive/spr06/cos598C/papers/AndrieuFreitasDoucetJordan2003.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.cs.princeton.edu/courses/archive/spring08/cos598B/Readings/Fukushima1980.pdf	https://ijcai.org/proceedings/1979/66	linked from note
+https://www.cs.purdue.edu/homes/lintan/publications/clm-icse23.pdf#page=13	https://github.com/lin-tan/clm	program repair study repository cited in reference 62
+https://www.cs.toronto.edu/~hinton/absps/colt93.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.cs.toronto.edu/~hinton/absps/optimal.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://ai.stanford.edu/~koller/Papers/Boyen%2BKoller%3AUAI98.pdf	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://api.crossref.org/works/10.1090/S0002-9904-1967-11751-8	linked from note
+https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf	linked from note
+https://www.csd.uwo.ca/~oveksler/Papers/BVZ-emmcvpr99.pdf	https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	linked from note
+https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf	linked from note
+https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
+https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	http://www.ime.usp.br/~pablo	Physical page 98 reference [17] gives the author’s university site as the location of the 1997 work by Ferrari, Gubitoso and Neves. The exact 1997 document remains to be located.
+https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf#page=98	https://www.ime.usp.br/~pablo/abstracts/fgn.html	Veksler reference 17 identifies the title and authors. The same-author USP abstract provides a verified shorter route to the related 1998 source. The exact 1997 manuscript remains unresolved.
+https://www.doc.ic.ac.uk/~shm/MI/mi6.html	https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf	linked from note
+https://www.doi.org/doi-handbook/DOIHandbook_2025.pdf	https://www.doi.org/the-identifier/resources/handbook	linked from note
+https://www.doi.org/the-identifier/what-is-a-doi#what-is-the-doi-handbook	https://www.doi.org/the-identifier/resources/handbook	DOI 10.1000/182 resolves to the Foundation handbook
+https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	linked from note
+https://www.eecis.udel.edu/~shatkay/Course/papers/Lauritzen1988.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.gatsby.ucl.ac.uk/publications/papers/index.html	linked from note
+https://www.gatsby.ucl.ac.uk/publications/papers/14-1999.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.harpercollins.com/pages/privacy-notice-highlights	https://www.nealstephenson.com/anathem.html	linked from note
+https://www.ijcai.org/Proceedings/71/Papers/047.pdf	https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf	linked from note
+https://www.ijcai.org/Proceedings/71/Papers/047.pdf	https://www.sri.com/wp-content/uploads/2021/12/734.pdf	linked from note
+https://www.ime.usp.br/~pablo/abstracts/fgn.html	http://www.ime.usp.br/~gubi/MAP/dirty.ps	The author abstract gives this literal PostScript link. It returned HTTP 404 after two publisher redirects.
+https://www.impan.pl/shop/publication/transaction/download/product/92495	https://www.impan.pl/shop/publication/transaction/download/product/92849	linked from note
+https://www.impan.pl/shop/publication/transaction/download/product/92766	https://www.impan.pl/shop/publication/transaction/download/product/92849	linked from note
+https://www.impan.pl/shop/publication/transaction/download/product/92774	https://mccuan.math.gatech.edu/courses/6455/Cartan1927.pdf	linked from note
+https://www.impan.pl/shop/publication/transaction/download/product/92774	https://www.impan.pl/shop/publication/transaction/download/product/92849	linked from note
+https://www.impan.pl/shop/publication/transaction/download/product/92849	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png	linked from note
+https://www.impan.pl/shop/publication/transaction/download/product/92963	https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png	linked from note
+https://www.jmlr.org/papers/volume1/allwein00a/allwein00a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf	https://gaussianprocess.org/gpml/chapters/RW.pdf	linked from note
+https://www.jmlr.org/papers/volume3/bach02a/bach02a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.jmlr.org/papers/volume6/winn05a/winn05a.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.labri.fr/perso/courcell/Textes1/MSOL01%281990%29.pdf	https://acta.bibl.u-szeged.hu/12517/1/cybernetica_011_numb_001_002_001-021.pdf	linked from note
+https://www.learningtheory.org/colt2009/papers/011.pdf	https://theory.stanford.edu/~valiant/papers/Pred_Mem.pdf	linked from note
+https://www.microsoft.com/en-us/research/publication/codeplan-repository-level-coding-using-llms-and-planning-2/	https://github.com/microsoft/codeplan	Microsoft publication metadata directly links the public CodePlan repository
+https://www.microsoft.com/en-us/research/publication/learning-to-represent-edits/	https://github.com/Microsoft/msrc-dpu-learning-to-represent-edits	Official Microsoft Research author page directly links the public project repository
+https://www.microsoft.com/en-us/research/wp-content/uploads/1998/01/bishop-gtm-ncomp-98.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2005/08/williams_pami05.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://storage.googleapis.com/deepmind-media/research/alphastar/AlphaStar_unformatted.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	https://www.nature.com/articles/s41586-019-1724-z	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=731	https://www.doverpublications.com/retailers/pdfs/2022/DoverMathBacklist2022.pdf	printed bibliography identifies the 1965 Dover reprint at physical catalogue page 51
+https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=744	https://gaussianprocess.org/gpml	Bishop reference 318 identifies the author website for the 2006 MIT Press book; cited printing is unresolved
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/Szeliski-IJCV90.pdf	https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-gtm-mag-iee-97.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-robust-mixture-neurocomputing-04.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bishop-tikhonov-nc-95.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://openlibrary.org/books/OL2540101M	reference 9 identifies the 1986 Chapman and Hall first edition in the library catalogue
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://openlibrary.org/books/OL5287711M	reference 4 identifies the 1973 Wiley first edition in the library catalogue
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/05/Bishop-Novelty-Detection_IEE-Proceedings-94b.pdf#page=6	https://www.research.ed.ac.uk/en/publications/neural-network-validation-an-illustration-from-the-monitoring-of-	University of Edinburgh publication metadata confirms the cited 1993 IEE conference paper
+https://www.nealstephenson.com/anathem.html	https://www.harpercollins.com/pages/privacy-notice-highlights	current publisher notice for Privacy Policy anchor
+https://www.proceedings.com/content/079/079017-2940open.pdf	https://ojs.aaai.org/index.php/AAAI-SS/article/download/35586/37741	linked from note
+https://www.raysolomonoff.com/publications/1964pt1.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://www.raysolomonoff.com/publications/1964pt1.pdf	https://www.eecs.harvard.edu/cs286r/courses/fall10/papers/McCarthy56.pdf	linked from note
+https://www.raysolomonoff.com/publications/1964pt2.pdf	https://josephorallo.webs.upv.es/anynt/Beyond.pdf	linked from note
+https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	dataset repository printed in the coauthor manuscript
+https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://github.com/sealuzh/user_quality	linked from note
+https://www.researchgate.net/publication/318317595_Android_Apps_and_User_Feedback_A_Dataset_for_Software_Evolution_and_Quality_Improvement	https://sonar.rero.ch/api/documents/178780	linked from note
+https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	http://web.archive.org/web/20220630154351/https://www.seas.upenn.edu/~nlp/corpora/sumrepo.html	Availability API lists a later capture on 2022-06-30. The publication-era rendition remains unresolved.
+https://www.southampton.ac.uk/~sqc/listP/TNN1991-2-2.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www.sri.com/wp-content/uploads/2021/12/734.pdf	https://ijcai.org/proceedings/1971/54	linked from note
+https://www.usenix.org/legacy/event/usenix03/tech/full_papers/chen/chen.pdf	https://www.pdl.cmu.edu/PDL-FTP/Storage/FIFOqueues-SOSP23.pdf	linked from note
+https://www2.ensc.sfu.ca/people/faculty/cavers/ENSC805/readings/61piee03-forney.pdf	https://www.cs.umb.edu/~rvetro/vetroBioComp/HMM/Rabiner1986%20An%20Introduction%20to%20Hidden%20Markov%20Models.pdf	linked from note
+https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf	https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf	linked from note
+https://www2.stat.duke.edu/~sschmid/Courses/Stat376/Papers/GibbsFieldEst/Besag1972.pdf	https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf	linked from note
+https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf	https://content.wolfram.com/sites/13/2018/02/02-3-5.pdf	linked from note
+https://www3.math.tu-berlin.de/Vorlesungen/SS14/MatricesGraphsPDEs/paper_for_students/GolubKahanSVD.pdf	https://www.epfl.ch/labs/la/wp-content/uploads/2018/08/SVDcomputation.pdf	linked from note
+https://zoo.cs.yale.edu/classes/cs671/12f/12f-papers/legg%2Bhutter-universal.pdf	https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/be83ab3ecd0db773eb2dc1b0a17836a1-Paper-round2.pdf	linked from note
+notes/papers/autellix.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/autellix.md	https://github.com/langchain-ai/langgraph	bibliography
+notes/papers/autellix.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	bibliography
+notes/papers/autellix.md	https://kubernetes.io/docs/home	bibliography
+notes/papers/autellix.md	https://openai.com/index/computer-using-agent	bibliography
+notes/papers/autellix.md	https://openai.com/o1	bibliography
+notes/papers/autellix.md	https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf	bibliography
+notes/papers/autellix.md	https://platform.openai.com/docs/api-reference/chat	bibliography
+notes/papers/autellix.md	https://platform.openai.com/docs/guides/chat-completions	bibliography
+notes/papers/autellix.md	https://tinyurl.com/brmnma2a	bibliography
+notes/papers/autellix.md	https://www.langchain.com/	bibliography
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html	bibliography
+notes/papers/cacheblend.md	https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html	bibliography
+notes/papers/cacheblend.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	bibliography
+notes/papers/cacheblend.md	https://datasciencedojo.com/blog/rag-with-llamaindex	bibliography
+notes/papers/cacheblend.md	https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb	bibliography
+notes/papers/cacheblend.md	https://indatalabs.com/blog/large-language-model-apps	bibliography
+notes/papers/cacheblend.md	https://python.langchain.com/docs/modules/chains	bibliography
+notes/papers/cacheblend.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	bibliography
+notes/papers/cacheblend.md	https://www.runpod.io/	bibliography
+notes/papers/cacheblend.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	bibliography
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/instance-types/p4	bibliography
+notes/papers/cachedattention.md	https://aws.amazon.com/ec2/pricing	bibliography
+notes/papers/cachedattention.md	https://github.com/InternLM/lmdeploy	bibliography
+notes/papers/cachedattention.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/cachedattention.md	https://github.com/vllm-project/vllm	bibliography
+notes/papers/cachedattention.md	https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset	bibliography
+notes/papers/cachedattention.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/cachedattention.md	https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages	bibliography
+notes/papers/cachedattention.md	https://sharegpt.com/	bibliography
+notes/papers/cachegen.md	https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217	bibliography
+notes/papers/cachegen.md	https://aisera.com/blog/large-language-models-in-financial-services-banking	bibliography
+notes/papers/cachegen.md	https://aws.amazon.com/bedrock/pricing	bibliography
+notes/papers/cachegen.md	https://aws.amazon.com/s3/pricing	bibliography
+notes/papers/cachegen.md	https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2	bibliography
+notes/papers/cachegen.md	https://chat.openai.com/gpts	bibliography
+notes/papers/cachegen.md	https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2	bibliography
+notes/papers/cachegen.md	https://datasciencedojo.com/blog/llm-for-lawyers	bibliography
+notes/papers/cachegen.md	https://docs.endpoints.anyscale.com/pricing	bibliography
+notes/papers/cachegen.md	https://ggml.ai/	bibliography
+notes/papers/cachegen.md	https://github.com/Significant-Gravitas/Auto-GPT	bibliography
+notes/papers/cachegen.md	https://github.com/facebookresearch/xformers	bibliography
+notes/papers/cachegen.md	https://github.com/ggerganov/llama.cpp	bibliography
+notes/papers/cachegen.md	https://github.com/imartinez/privateGPT	bibliography
+notes/papers/cachegen.md	https://github.com/langchain-ai/langchain	bibliography
+notes/papers/cachegen.md	https://github.com/pathwaycom/llm-app	bibliography
+notes/papers/cachegen.md	https://github.com/zilliztech/GPTCache	bibliography
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/index	bibliography
+notes/papers/cachegen.md	https://huggingface.co/docs/transformers/perplexity	bibliography
+notes/papers/cachegen.md	https://huggingface.co/transformers/v4.3.0/model_doc/rag.html	bibliography
+notes/papers/cachegen.md	https://indatalabs.com/blog/large-language-model-apps	bibliography
+notes/papers/cachegen.md	https://lmsys.org/blog/2023-06-29-longchat	bibliography
+notes/papers/cachegen.md	https://medium.com/@_aigeek/best-practices-for-deploying-large-language-models-llms-in-production-fdc5bf240d6a	bibliography
+notes/papers/cachegen.md	https://medium.com/jurdep/top-5-applications-of-large-language-models-llms-in-legal-practice-d29cde9c38ef	bibliography
+notes/papers/cachegen.md	https://openai.com/blog/gpt-4-api-general-availability	bibliography
+notes/papers/cachegen.md	https://pusher.com/blog/how-latency-affects-user-engagement	bibliography
+notes/papers/cachegen.md	https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db	bibliography
+notes/papers/cachegen.md	https://replicate.com/pricing	bibliography
+notes/papers/cachegen.md	https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf	bibliography
+notes/papers/cachegen.md	https://www.aclweb.org/anthology/2020.emnlp-demos.6	bibliography
+notes/papers/cachegen.md	https://www.anthropic.com/index/100k-context-windows	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-source-leaderboard-for-llm	bibliography
+notes/papers/cachegen.md	https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference	bibliography
+notes/papers/cachegen.md	https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices	bibliography
+notes/papers/cachegen.md	https://www.mturk.com/	bibliography
+notes/papers/cachegen.md	https://www.perplexity.ai/	bibliography
+notes/papers/cachegen.md	https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887	bibliography
+notes/papers/cachegen.md	https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history	bibliography
+notes/papers/cachegen.md	https://www.techopedia.com/12-practical-large-language-model-llm-applications	bibliography
+notes/papers/cachegen.md	https://www.together.ai/pricing	bibliography
+notes/papers/droidspeak.md	https://github.com/LMCache/LMCache	bibliography
+notes/papers/droidspeak.md	https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/ai-services/openai/api-version-deprecation.md	bibliography
+notes/papers/droidspeak.md	https://github.com/ai-dynamo/dynamo	bibliography
+notes/papers/droidspeak.md	https://github.com/features/copilot	bibliography
+notes/papers/droidspeak.md	https://github.com/vllm-project/aibrix	bibliography
+notes/papers/droidspeak.md	https://github.com/vllm-project/production-stack	bibliography
+notes/papers/droidspeak.md	https://manus.im/	bibliography
+notes/papers/droidspeak.md	https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution	bibliography
+notes/papers/droidspeak.md	https://predibase.com/customer-service-automation	bibliography
+notes/papers/droidspeak.md	https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html	bibliography
+notes/papers/droidspeak.md	https://www.cursor.com/	bibliography
+notes/papers/epic.md	https://ai.google.dev/gemini-api/docs/caching?lang=python	bibliography
+notes/papers/epic.md	https://gemini.google.com/	bibliography
+notes/papers/epic.md	https://github.com/LMCache	bibliography
+notes/papers/epic.md	https://github.com/gkamradt/LLMTest_NeedleInAHaystack	bibliography
+notes/papers/epic.md	https://platform.moonshot.cn/docs/api/caching	bibliography
+notes/papers/kvcomm.md	https://huggingface.co/datasets/ChuGyouk/AIME-22-25	bibliography
+notes/papers/kvlink.md	https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices	bibliography
+notes/papers/lmcache.md	https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale	bibliography
+notes/papers/lmcache.md	https://explodingtopics.com/blog/list-of-llms	bibliography
+notes/papers/lmcache.md	https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962	bibliography
+notes/papers/lmcache.md	https://github.com/NVIDIA/kvpress	bibliography
+notes/papers/lmcache.md	https://github.com/ai-dynamo/dynamo	bibliography
+notes/papers/lmcache.md	https://github.com/bytedance/InfiniStore	bibliography
+notes/papers/lmcache.md	https://github.com/deepseek-ai/3FS	bibliography
+notes/papers/lmcache.md	https://github.com/kserve/kserve	bibliography
+notes/papers/lmcache.md	https://github.com/llm-d/llm-d	bibliography
+notes/papers/lmcache.md	https://github.com/vllm-project/production-stack	bibliography
+notes/papers/lmcache.md	https://lmsys.org/blog/2025-07-08-ome	bibliography
+notes/papers/lmcache.md	https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus	bibliography
+notes/papers/lmcache.md	https://redis.io/docs/latest/operate/rs/references	bibliography
+notes/papers/lmcache.md	https://uccl-project.github.io/posts/kv-transfer-engine	bibliography
+notes/papers/lmcache.md	https://www.gmicloud.ai/	bibliography
+notes/papers/lragent.md	https://developers.google.com/custom-search/v1/introduction?hl=ko	bibliography
+notes/papers/lragent.md	https://pytorch.org/blog/flash-decoding	bibliography
+notes/papers/mooncake.md	https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024	bibliography
+notes/papers/mooncake.md	https://escholarship.org/uc/item/1bm0k1w0	bibliography
+notes/papers/mooncake.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/mooncake.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/mooncake.md	https://kimi.moonshot.cn/	bibliography
+notes/papers/mooncake.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/mooncake.md	https://platform.openai.com/docs/guides/batch	bibliography
+notes/papers/mooncake.md	https://research.character.ai/optimizing-inference	bibliography
+notes/papers/mooncake.md	https://resources.nvidia.com/en-us-tensor-core	bibliography
+notes/papers/mooncake.md	https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016	bibliography
+notes/papers/pagedattention.md	http://www.aclweb.org/anthology/W/W16/W16-2301	bibliography
+notes/papers/pagedattention.md	https://aws.amazon.com/bedrock	bibliography
+notes/papers/pagedattention.md	https://bard.google.com/	bibliography
+notes/papers/pagedattention.md	https://developer.nvidia.com/nccl	bibliography
+notes/papers/pagedattention.md	https://developer.nvidia.com/nvidia-triton-inference-server	bibliography
+notes/papers/pagedattention.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/pagedattention.md	https://github.com/features/copilot	bibliography
+notes/papers/pagedattention.md	https://github.com/tatsu-lab/stanford_alpaca	bibliography
+notes/papers/pagedattention.md	https://github.com/tiangolo/fastapi	bibliography
+notes/papers/pagedattention.md	https://lmsys.org/blog/2023-03-30-vicuna	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/chatgpt	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/custom-instructions-for-chatgpt	bibliography
+notes/papers/pagedattention.md	https://openai.com/blog/openai-api	bibliography
+notes/papers/pagedattention.md	https://sharegpt.com/	bibliography
+notes/papers/pagedattention.md	https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22	bibliography
+notes/papers/prompt-cache.md	https://github.com/features/copilot	bibliography
+notes/papers/prompt-cache.md	https://github.com/guidance-ai/guidance	bibliography
+notes/papers/prompt-cache.md	https://www.mosaicml.com/blog/mpt-7b	bibliography
+notes/papers/sarathi-serve.md	https://aws.amazon.com/codewhisperer	bibliography
+notes/papers/sarathi-serve.md	https://bard.google.com/	bibliography
+notes/papers/sarathi-serve.md	https://character.ai/	bibliography
+notes/papers/sarathi-serve.md	https://claude.ai/	bibliography
+notes/papers/sarathi-serve.md	https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere	bibliography
+notes/papers/sarathi-serve.md	https://developer.nvidia.com/nccl	bibliography
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html	bibliography
+notes/papers/sarathi-serve.md	https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html	bibliography
+notes/papers/sarathi-serve.md	https://github.com/ModelTC/lightllm	bibliography
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/FasterTransformer	bibliography
+notes/papers/sarathi-serve.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sarathi-serve.md	https://github.com/features/copilot	bibliography
+notes/papers/sarathi-serve.md	https://github.com/vllm-project/vllm	bibliography
+notes/papers/sarathi-serve.md	https://huggingface.co/01-ai/Yi-34B-200K	bibliography
+notes/papers/sarathi-serve.md	https://komo.ai/	bibliography
+notes/papers/sarathi-serve.md	https://replit.com/site/ghostwriter	bibliography
+notes/papers/sarathi-serve.md	https://workspace.google.com/solutions/ai	bibliography
+notes/papers/sarathi-serve.md	https://www.bing.com/chat	bibliography
+notes/papers/sarathi-serve.md	https://www.microsoft.com/en-us/microsoft-copilot	bibliography
+notes/papers/sarathi-serve.md	https://www.nvidia.com/en-us/data-center/dgx-platform	bibliography
+notes/papers/sarathi-serve.md	https://www.perplexity.ai/	bibliography
+notes/papers/sarathi-serve.md	https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture	bibliography
+notes/papers/sarathi-serve.md	https://you.com/	bibliography
+notes/papers/scalesim.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sglang.md	https://github.com/NVIDIA/TensorRT-LLM	bibliography
+notes/papers/sglang.md	https://github.com/guidance-ai/guidance	bibliography
+notes/papers/sglang.md	https://github.com/huggingface/text-generation-inference	bibliography
+notes/papers/sglang.md	https://github.com/langchain-ai/langchain	bibliography
+notes/papers/tokencake.md	https://claude.com/blog/research	bibliography
+notes/papers/tokencake.md	https://gemini.google/overview/deep-research	bibliography
+notes/papers/tokencake.md	https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart	bibliography
+notes/papers/tokencake.md	https://huggingface.co/datasets/AlignmentLab-AI/agentcode	bibliography
+notes/papers/tokencake.md	https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered	bibliography
+notes/papers/tokencake.md	https://modelcontextprotocol.io/specification/2025-06-18	bibliography
+notes/papers/tokencake.md	https://openai.com/index/introducing-deep-research	bibliography
+notes/papers/tokencake.md	https://openai.com/index/introducing-the-codex-app	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html	bibliography
+notes/papers/tokencake.md	https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously	bibliography
+notes/papers/tokendance.md	https://github.com/openclaw/openclaw	bibliography
+notes/papers/tokendance.md	https://www.moltbook.com/	bibliography
+notes/web/depth-first-path.md	https://docs.openclaw.ai/	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/cli	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/concepts/model-providers	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/concepts/models	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-agents	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-agents/entries-and-multi-agent	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-gateway	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/config-tools/sessions-and-subagents	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/configuration	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/configuration-reference	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/sandboxing	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/exposure-runbook	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/tool-permissions	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/gateway/security/trust-model	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/install	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/platforms	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/getting-started	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/multiplayer	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/setup	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/start/why-openclaw	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools/skills	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/tools/slash-commands	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/web/control-ui	linked from note
+notes/web/depth-first-path.md	https://docs.openclaw.ai/web/tui	linked from note
+notes/web/depth-first-path.md	https://eriskii.net/research/inkling-ikv	linked from note
+notes/web/depth-first-path.md	https://github.com/Eriskii/erisinky	linked from note
+notes/web/depth-first-path.md	https://github.com/Eriskii/inkling-ikv	linked from note
+notes/web/depth-first-path.md	https://github.com/openclaw/openclaw	linked from note

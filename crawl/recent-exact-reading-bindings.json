@@ -1,0 +1,26 @@
+{
+  "completed_scoped_full_text": [
+    {
+      "work_id": "source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523",
+      "resource": "https://arxiv.org/pdf/2305.13037v4",
+      "source_sha256": "57560cf16122e584c852f66d03c85a50d71035187e81691494b2db1f2e3a9c4e",
+      "total_chunks": 4,
+      "total_characters": 33649,
+      "depth": 8,
+      "pin": "2305.13037v4",
+      "reading_checkpoint": "d4499ab",
+      "note": "notes/expanded/source-289cc4dded20f7d6e469a86b3e621b6e6963df72de4ba71ac195feca7e4b5523.md"
+    },
+    {
+      "work_id": "W2167702024",
+      "resource": "https://aclanthology.org/J86-3001.pdf",
+      "source_sha256": "a978acc61fb8abd04a94c3a4faa3d3093efdba261a666649b5c5e2bef120add8",
+      "total_chunks": 16,
+      "total_characters": 144549,
+      "depth": 3,
+      "pin": null,
+      "reading_checkpoint": "824765a",
+      "note": "notes/expanded/W2167702024.md"
+    }
+  ]
+}

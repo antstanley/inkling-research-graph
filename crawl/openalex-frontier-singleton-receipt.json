@@ -1,0 +1,103 @@
+[
+  {
+    "http_status": 404,
+    "identifier": "W100419266",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W100419266?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:43 GMT"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W102593712",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W102593712?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:45 GMT"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W103785035",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W103785035?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:47 GMT"
+  },
+  {
+    "http_status": 200,
+    "identifier": "W107619411",
+    "references": 6,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W107619411?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:48 GMT",
+    "response_sha256": "12659803c2f317842c38c241374abe93e946b4df20c6f35eac73d9cc23d9857b"
+  },
+  {
+    "http_status": 200,
+    "identifier": "W135199175",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W135199175?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:50 GMT",
+    "response_sha256": "f3a58e6fb9d479b5c03eb2a64aeaf701c6e82983cb139e568dede73e418a61f1"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W1448681276",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1448681276?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:52 GMT"
+  },
+  {
+    "http_status": 200,
+    "identifier": "W1481727240",
+    "references": 5,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1481727240?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:53 GMT",
+    "response_sha256": "fbd912402d80d56ec0650cb2799c027f08b2909a76138709378d5c27e6648f08"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W1483444343",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1483444343?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:55 GMT"
+  },
+  {
+    "http_status": 200,
+    "identifier": "W1484443217",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1484443217?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:56 GMT",
+    "response_sha256": "fea471695e7ded660348f5432c3de0ab0f6cfa5ea0a1c6bda998d91fdb745244"
+  },
+  {
+    "http_status": 200,
+    "identifier": "W1488316563",
+    "references": 15,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1488316563?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:58 GMT",
+    "response_sha256": "71364cac149ba6ba42fa5d9a6131de3cb95075f7ca9eb9b4779c919b1a34016b"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W1493866418",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1493866418?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:28:59 GMT"
+  },
+  {
+    "http_status": 404,
+    "identifier": "W1496620858",
+    "references": 0,
+    "remaining_daily_credits": 957,
+    "request": "https://api.openalex.org/works/W1496620858?select=id,doi,title,display_name,publication_year,referenced_works_count,open_access,best_oa_location,primary_location,referenced_works",
+    "response_date": "Mon, 30 Nov 2026 12:29:01 GMT"
+  }
+]

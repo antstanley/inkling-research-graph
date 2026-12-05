@@ -1,0 +1,1120 @@
+{
+  "report": {
+    "work_id": "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+    "resource": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf",
+    "sha256": "a1f02ace7c62d8d93dc0f62ade4d68f2e6764af5f1a86482b8e664f662a7bfc2",
+    "publisher_mirror": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-271.pdf",
+    "physical_bibliography": [
+      303,
+      307
+    ],
+    "printed_bibliography": [
+      302,
+      306
+    ]
+  },
+  "chapter": {
+    "work_id": "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+    "resource": "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf",
+    "sha256": "f5d9fc37e4b356544c87a5657a2b09ed64757bf8d361fb76db828c383921b81a",
+    "physical_page": 73,
+    "printed_page": 91
+  },
+  "report_entries": [
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Blum M, Griffith A & Neuman B",
+      "title": "A Stability Test for Configurations of Blocks",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 188",
+      "printed_date": "February 1970",
+      "ordinal": 1,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "work_id": "source-7317c82281c6611dc43f4706364cb8c366e3a53fd93c7ab3445ea53c2036d82e",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Clowes M B",
+      "title": "On Seeing Things",
+      "series_or_imprint": "AI Journal",
+      "printed_date": "Spring 1971",
+      "ordinal": 2,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "work_id": "doi:10.1016/0004-3702(71)90005-1",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Clowes M B, Mackworth A K & Stanton R B",
+      "title": "Picture Interpretation as a Problem Solving Process",
+      "series_or_imprint": "Laboratory of Experimental Psychology, University of Sussex (England)",
+      "printed_date": "June 1971",
+      "ordinal": 3,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Dowson M",
+      "title": "What Corners Look Like",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 13",
+      "printed_date": "June 1971",
+      "ordinal": 4,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "work_id": "source-45c99abcc1ded5e39c27663373cdfa38fe47b0940ea3ad6865abb1cb248c7188",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Dowson M & Waltz D L",
+      "title": "Shadows and Cracks",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 14",
+      "printed_date": "June 1971",
+      "ordinal": 5,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "work_id": "source-904b0858c7fec54ee890f123a5f38ac58e3b8f0cd66001d32a6b7fb5a3371038",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Dowson M",
+      "title": "Progress in Extending the VIRGIN Program",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 20",
+      "printed_date": "October 1971",
+      "ordinal": 6,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "work_id": "source-be238b3f0d6ba225562d5c7890e9eab2a36661561bd2bde9e03e97968efb5091",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "303",
+      "printed_page": "302",
+      "authors": "Finin T",
+      "title": "Two Problems in Analyzing Scenes",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 12",
+      "printed_date": "June 1971",
+      "ordinal": 7,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Finin T",
+      "title": "Finding the Skeleton of a Brick",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 19",
+      "printed_date": "August 1971",
+      "ordinal": 8,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Finin T",
+      "title": "A Vision Potpourri",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 26",
+      "printed_date": "June 1972",
+      "ordinal": 9,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-8d879ec5876c1a5435d8f1a3e0151c0b26cc71ab9ec8d091663d29db5cbed6b7",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Freuder E",
+      "title": "The Object Partition Problem",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 4",
+      "printed_date": "February 1971",
+      "ordinal": 10,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Freuder E",
+      "title": "Views on Vision",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 5",
+      "printed_date": "February 1971",
+      "ordinal": 11,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-c7deaeaf724166cb358eeb4943c5175a3995fd72a8d6391ef6bdbe2da4e5372e",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Gaschnig J",
+      "title": "Resolving Visual Ambiguity With a Probe",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 17",
+      "printed_date": "July 1971",
+      "ordinal": 12,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-f2e627af0c29f495442ff75dfa105fbaa6b6248778cfba1ea6c34bb04e695569",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Gibson J J",
+      "title": "The Perception of the Visual World",
+      "series_or_imprint": "Houghton Mifflin, Boston",
+      "printed_date": "1950",
+      "ordinal": 13,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Guzman A",
+      "title": "Computer recognition of Three-dimensional Objects in a Visual Scene",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Technical Report AI-TR-228",
+      "printed_date": "December 1968",
+      "ordinal": 14,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "304",
+      "printed_page": "303",
+      "authors": "Horn B K P",
+      "title": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Technical Report AI-TR-232",
+      "printed_date": "November 1970",
+      "ordinal": 15,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "work_id": "source-b74ed85288af2eef5a7a2266c6177b2a4396960328d802b077ac34879fbe6e2e",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Horn B K P",
+      "title": "The Binford-Horn Line Finder",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 16",
+      "printed_date": "June 1971",
+      "ordinal": 16,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Huffman D A",
+      "title": "Impossible Objects as Nonsense Sentences",
+      "series_or_imprint": "Machine Intelligence 6, Edinburgh University Press",
+      "printed_date": "1970",
+      "ordinal": 17,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "work_id": "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Koffka K",
+      "title": "Principles of Gestalt Psychology",
+      "series_or_imprint": "Harcourt-Brace, New York",
+      "printed_date": "1935",
+      "ordinal": 18,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Lerman J B",
+      "title": "Computer Processing of Stereo Images for the Automatic Extraction of Range",
+      "series_or_imprint": "MIT Department of Electrical Engineering Thesis",
+      "printed_date": "June 1970",
+      "ordinal": 19,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Mahabala H N V",
+      "title": "Preprocessor for Programs Which Recognize Scenes",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 177",
+      "printed_date": "August 1969",
+      "ordinal": 20,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "work_id": "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "McDermott D L & Sussman G J",
+      "title": "The CONNIVER Reference Manual",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 259",
+      "printed_date": "May 1972",
+      "ordinal": 21,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Minsky M L & Papert S",
+      "title": "Progress Report",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 252",
+      "printed_date": "January 1972",
+      "ordinal": 22,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Orban R",
+      "title": "Removing Shadows in a Scene",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 192",
+      "printed_date": "August 1970",
+      "ordinal": 23,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "305",
+      "printed_page": "304",
+      "authors": "Rattner M H",
+      "title": "Extending Guzman's SEE Program",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 204",
+      "printed_date": "July 1970",
+      "ordinal": 24,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Roberts L",
+      "title": "Machine Perception of Three-Dimensional Solids",
+      "series_or_imprint": "MIT Lincoln Laboratory, Technical Report 315",
+      "printed_date": "May 1963",
+      "ordinal": 25,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Shirai Y",
+      "title": "Extraction of the Line Drawing of 3-Dimensional Objects by Sequential Lighting from Multidirections",
+      "series_or_imprint": "Electrotechnical Laboratory Technical Report, Tokyo",
+      "printed_date": "1971",
+      "ordinal": 26,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Shirai Y",
+      "title": "A Heterarchical Program for Recognition of Polyhedra",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 263",
+      "printed_date": "June 1972",
+      "ordinal": 27,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Sussman G J, Winograd T & Charniak E",
+      "title": "MICRO-PLANNER Reference Manual",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 203A",
+      "printed_date": "December 1971",
+      "ordinal": 28,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "work_id": "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Waltz D L",
+      "title": "Understanding Scenes with Shadows",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 21",
+      "printed_date": "November 1971",
+      "ordinal": 29,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "work_id": "source-8c2c778875d2b3f4c35391c3721dfd6b7741e2af110d570961a0d427781be7a3",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Waltz D L",
+      "title": "Shedding Light on Shadows",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 29",
+      "printed_date": "July 1972",
+      "ordinal": 30,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Winston P H",
+      "title": "Holes",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, AI Memo 163",
+      "printed_date": "August 1968",
+      "ordinal": 31,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "306",
+      "printed_page": "305",
+      "authors": "Winston P H",
+      "title": "Learning Structural Descriptions from Examples",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Technical Report MAC-TR-76",
+      "printed_date": "September 1970",
+      "ordinal": 32,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "work_id": "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "state": "authority_verified"
+    },
+    {
+      "physical_page": "307",
+      "printed_page": "306",
+      "authors": "Winston P H",
+      "title": "The MIT Robot",
+      "series_or_imprint": "Machine Intelligence 7, Edinburgh University Press",
+      "printed_date": "1972",
+      "ordinal": 33,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=307",
+      "state": "authority_pending"
+    },
+    {
+      "physical_page": "307",
+      "printed_page": "306",
+      "authors": "Winston P H",
+      "title": "Summary of Selected Vision Topics",
+      "series_or_imprint": "MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 30",
+      "printed_date": "July 1972",
+      "ordinal": 34,
+      "locator": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=307",
+      "state": "authority_pending"
+    }
+  ],
+  "primary_scopes": [
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-7317c82281c6611dc43f4706364cb8c366e3a53fd93c7ab3445ea53c2036d82e",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "MIT AIM-188 record matches title/date and gives Neumann, while the report prints Neuman.",
+      6,
+      "source-7317c82281c6611dc43f4706364cb8c366e3a53fd93c7ab3445ea53c2036d82e"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "https://doi.org/10.1016/0004-3702(71)90005-1",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "The Elsevier journal identifies the exact Clowes paper, Artificial Intelligence 2(1), pp79–116, 1971.",
+      6,
+      "doi:10.1016/0004-3702(71)90005-1"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-45c99abcc1ded5e39c27663373cdfa38fe47b0940ea3ad6865abb1cb248c7188",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "MIT WP-13 Vision Flash 13 matches title and June 1971. MIT lists both Dowson and Waltz. TR-271 prints Dowson only.",
+      6,
+      "source-45c99abcc1ded5e39c27663373cdfa38fe47b0940ea3ad6865abb1cb248c7188"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-904b0858c7fec54ee890f123a5f38ac58e3b8f0cd66001d32a6b7fb5a3371038",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "Exact Dowson and Waltz MIT Vision Flash 14, June 1971.",
+      6,
+      "source-904b0858c7fec54ee890f123a5f38ac58e3b8f0cd66001d32a6b7fb5a3371038"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-be238b3f0d6ba225562d5c7890e9eab2a36661561bd2bde9e03e97968efb5091",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "MIT WP-20 matches title and identifier. Repository date is September 1971 and TR-271 prints October 1971.",
+      6,
+      "source-be238b3f0d6ba225562d5c7890e9eab2a36661561bd2bde9e03e97968efb5091"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-8d879ec5876c1a5435d8f1a3e0151c0b26cc71ab9ec8d091663d29db5cbed6b7",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Tim Finin MIT Vision Flash 26, June 1972.",
+      6,
+      "source-8d879ec5876c1a5435d8f1a3e0151c0b26cc71ab9ec8d091663d29db5cbed6b7"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Exact February 1971 MIT Vision Flash 4 and WP-4 metadata. Direct library access returned HTTP 429. Full review pending.",
+      6,
+      "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-c7deaeaf724166cb358eeb4943c5175a3995fd72a8d6391ef6bdbe2da4e5372e",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Freuder MIT Vision Flash 5, February 1971, separate from Vision Flash 4.",
+      6,
+      "source-c7deaeaf724166cb358eeb4943c5175a3995fd72a8d6391ef6bdbe2da4e5372e"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-f2e627af0c29f495442ff75dfa105fbaa6b6248778cfba1ea6c34bb04e695569",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Gaschnig MIT Vision Flash 17, July 1971.",
+      6,
+      "source-f2e627af0c29f495442ff75dfa105fbaa6b6248778cfba1ea6c34bb04e695569"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Guzman MIT AITR-228, December 1968. The separately catalogued MAC-TR-059 has another PDF checksum.",
+      6,
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-b74ed85288af2eef5a7a2266c6177b2a4396960328d802b077ac34879fbe6e2e",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Horn MIT AITR-232, November 1970.",
+      6,
+      "source-b74ed85288af2eef5a7a2266c6177b2a4396960328d802b077ac34879fbe6e2e"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Chapter 19 in Machine Intelligence 6, Edinburgh University Press. Contents starts p295. The 1972 Waltz report prints 1970; the 1975 chapter prints 1971. Full text is pending.",
+      6,
+      "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "MIT AIM-177, August 1969. Cover says H. N. Mahabala. Waltz prints H. N. V. in both citations. Mirror bytes match the published MIT MD5 and the image-only scan awaits visual review.",
+      6,
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "MIT AIM-203A (Updates 203), December 1971. Cover says Sussman, Winograd, and Charniak. TR-271 agrees. The 1975 chapter prints McDermott as the third author. Exact image-only scan awaits visual review.",
+      6,
+      "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-8c2c778875d2b3f4c35391c3721dfd6b7741e2af110d570961a0d427781be7a3",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Waltz MIT Vision Flash 21, November 1971. Distinct from both the 1972 report and the 1975 chapter.",
+      6,
+      "source-8c2c778875d2b3f4c35391c3721dfd6b7741e2af110d570961a0d427781be7a3"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Exact September 1970 report. MIT catalogues it as AITR-231. Physical cover identifies MIT/LCS/TR-76, and p2 gives the Project MAC imprint and September 1970. The distinct original thesis accession and book chapter are independently registered.",
+      6,
+      "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [1] gives Huffman, Machine Intelligence volume 6, Edinburgh and 1971. Original catalogue starts the chapter at p295.",
+      6,
+      "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "https://doi.org/10.1016/0004-3702(71)90005-1",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [2] gives Clowes, Artificial Intelligence 2(1), pp79–116, 1971. The publisher DOI confirms the exact article.",
+      6,
+      "doi:10.1016/0004-3702(71)90005-1"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [3] specifies MIT AIM-203A and 1971. The exact primary cover names Charniak in the position where the chapter prints McDermott.",
+      6,
+      "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [4] gives Freuder and MIT Working Paper 4, verified by title and February 1971 in the institutional catalogue.",
+      6,
+      "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [5] names the exact 1969 AIM-177. The image-only cover gives H. N. Mahabala, while the chapter gives H. N. V.",
+      6,
+      "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-93bb7254b5d13cc1ba24b7944d1f9c36eda37752b0217863bbac2b90af1bc95e",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [6] names the 1970 MIT PhD thesis, verified by original institution catalogue.",
+      6,
+      "source-93bb7254b5d13cc1ba24b7944d1f9c36eda37752b0217863bbac2b90af1bc95e"
+    ],
+    [
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "source-a219a5f9e519a2137eb4ee5dfa02bbf4c45ac13b957ff970997686688f36f5bc",
+      "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf#page=73",
+      "Reference [6] also identifies the related same-title Chapter 5 within the 1975 McGraw-Hill book.",
+      6,
+      "source-a219a5f9e519a2137eb4ee5dfa02bbf4c45ac13b957ff970997686688f36f5bc"
+    ],
+    [
+      "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "source-094a0145317b4049e4201c2eec2adb4e741f609621276d7d44b642a5a38750eb",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf#page=1",
+      "The cover of the exact December 1971 AIM-203A explicitly says Updates 203. MIT lists the earlier July 1970 manual separately.",
+      7,
+      "source-094a0145317b4049e4201c2eec2adb4e741f609621276d7d44b642a5a38750eb"
+    ]
+  ],
+  "pending_rows": [
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Clowes M B, Mackworth A K & Stanton R B | Picture Interpretation as a Problem Solving Process | Laboratory of Experimental Psychology, University of Sussex (England) | June 1971",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Finin T | Two Problems in Analyzing Scenes | MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 12 | June 1971",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=303",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Finin T | Finding the Skeleton of a Brick | MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 19 | August 1971",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Gibson J J | The Perception of the Visual World | Houghton Mifflin, Boston | 1950",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=304",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Horn B K P | The Binford-Horn Line Finder | MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 16 | June 1971",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Koffka K | Principles of Gestalt Psychology | Harcourt-Brace, New York | 1935",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Lerman J B | Computer Processing of Stereo Images for the Automatic Extraction of Range | MIT Department of Electrical Engineering Thesis | June 1970",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "McDermott D L & Sussman G J | The CONNIVER Reference Manual | MIT Artificial Intelligence Laboratory, AI Memo 259 | May 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Minsky M L & Papert S | Progress Report | MIT Artificial Intelligence Laboratory, AI Memo 252 | January 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Orban R | Removing Shadows in a Scene | MIT Artificial Intelligence Laboratory, AI Memo 192 | August 1970",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Rattner M H | Extending Guzman's SEE Program | MIT Artificial Intelligence Laboratory, AI Memo 204 | July 1970",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=305",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Roberts L | Machine Perception of Three-Dimensional Solids | MIT Lincoln Laboratory, Technical Report 315 | May 1963",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Shirai Y | Extraction of the Line Drawing of 3-Dimensional Objects by Sequential Lighting from Multidirections | Electrotechnical Laboratory Technical Report, Tokyo | 1971",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Shirai Y | A Heterarchical Program for Recognition of Polyhedra | MIT Artificial Intelligence Laboratory, AI Memo 263 | June 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Waltz D L | Shedding Light on Shadows | MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 29 | July 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Winston P H | Holes | MIT Artificial Intelligence Laboratory, AI Memo 163 | August 1968",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=306",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Winston P H | The MIT Robot | Machine Intelligence 7, Edinburgh University Press | 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=307",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "Winston P H | Summary of Selected Vision Topics | MIT Artificial Intelligence Laboratory, Vision Group, Vision Flash 30 | July 1972",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=307",
+      "Printed bibliography entry, authority resolution pending.",
+      6,
+      null,
+      "unresolved"
+    ]
+  ],
+  "authorities": [
+    {
+      "work": "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73",
+      "depth": 7,
+      "title": "The Object Partition Problem",
+      "landing": "https://dspace.mit.edu/entities/publication/d1fac8c8-a9b0-493a-9725-08a6748e90c1",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-0b2dd269d879e28fee174da482bada88f538eddd715b07f5edf8612ccd535d73",
+        "title": "The Object Partition Problem",
+        "display_name": "The Object Partition Problem",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://dspace.mit.edu/entities/publication/d1fac8c8-a9b0-493a-9725-08a6748e90c1"
+        },
+        "source_scope": "Exact February 1971 MIT Vision Flash 4 and WP-4 metadata. Direct library access returned HTTP 429. Full review pending."
+      }
+    },
+    {
+      "work": "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c",
+      "depth": 7,
+      "title": "Impossible Objects as Nonsense Sentences",
+      "landing": "https://www.doc.ic.ac.uk/~shm/MI/mi6.html",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-263a7945474c5f94a590ce5ca69e44ede8cdfa528ff334c8ecd7120d0d94416c",
+        "title": "Impossible Objects as Nonsense Sentences",
+        "display_name": "Impossible Objects as Nonsense Sentences",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://www.doc.ic.ac.uk/~shm/MI/mi6.html"
+        },
+        "source_scope": "Chapter 19 in Machine Intelligence 6, Edinburgh University Press. Contents starts p295. The 1972 Waltz report prints 1970; the 1975 chapter prints 1971. Full text is pending."
+      }
+    },
+    {
+      "work": "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+      "depth": 7,
+      "title": "Preprocessor for Programs which Recognize Scenes",
+      "landing": "https://hdl.handle.net/1721.1/6179",
+      "pdf": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf",
+      "pdf_facts": [
+        43,
+        697153,
+        "3e1affdb91ce75076f41d40df5965ba7978254fe71ca9ecfffce5ffd08800de7"
+      ],
+      "metadata": {
+        "id": "source-230cd868f133543cf52b092b6ab2542f96a4afafc1f932fad0584d75edecda13",
+        "title": "Preprocessor for Programs which Recognize Scenes",
+        "display_name": "Preprocessor for Programs which Recognize Scenes",
+        "publication_year": 1969,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/6179",
+          "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-177.pdf"
+        },
+        "source_scope": "MIT AIM-177, August 1969. Cover says H. N. Mahabala. Waltz prints H. N. V. in both citations. Mirror bytes match the published MIT MD5 and the image-only scan awaits visual review.",
+        "source_sha256": "3e1affdb91ce75076f41d40df5965ba7978254fe71ca9ecfffce5ffd08800de7"
+      },
+      "publisher_md5": "bf3d8112b4af1f8fe657b163553b1de8"
+    },
+    {
+      "work": "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+      "depth": 7,
+      "title": "Micro-Planner Reference Manual (Update)",
+      "landing": "https://hdl.handle.net/1721.1/6184",
+      "pdf": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf",
+      "pdf_facts": [
+        29,
+        1367537,
+        "48d7e12a394fa8f25f585e16baa01f369cc8d397b6743c260d9fe4054dceb515"
+      ],
+      "metadata": {
+        "id": "source-13d5fb8f8fec4fe687f76ab44131c7824a456272140040278e426f693012438f",
+        "title": "Micro-Planner Reference Manual (Update)",
+        "display_name": "Micro-Planner Reference Manual (Update)",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/6184",
+          "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-203a.pdf"
+        },
+        "source_scope": "MIT AIM-203A (Updates 203), December 1971. Cover says Sussman, Winograd, and Charniak. TR-271 agrees. The 1975 chapter prints McDermott as the third author. Exact image-only scan awaits visual review.",
+        "source_sha256": "48d7e12a394fa8f25f585e16baa01f369cc8d397b6743c260d9fe4054dceb515"
+      },
+      "publisher_md5": "94fec3b68b1c38a231a88b105cd29624"
+    },
+    {
+      "work": "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+      "depth": 7,
+      "title": "Learning Structural Descriptions from Examples",
+      "landing": "https://hdl.handle.net/1721.1/6884",
+      "pdf": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf",
+      "pdf_facts": [
+        268,
+        7686304,
+        "d65b3aa59d9198ad5a5ed48c11f90ce9695f3c8988a28995a27001c573799b68"
+      ],
+      "metadata": {
+        "id": "source-b27822888622a15bc4c9f7dd42a843dfb9b0d093e82bd2786fd63da36b19e61b",
+        "title": "Learning Structural Descriptions from Examples",
+        "display_name": "Learning Structural Descriptions from Examples",
+        "publication_year": 1970,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/6884",
+          "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-231.pdf"
+        },
+        "source_scope": "Exact September 1970 report. MIT catalogues it as AITR-231. Physical cover identifies MIT/LCS/TR-76, and p2 gives the Project MAC imprint and September 1970. The distinct original thesis accession and book chapter are independently registered.",
+        "source_sha256": "d65b3aa59d9198ad5a5ed48c11f90ce9695f3c8988a28995a27001c573799b68"
+      },
+      "publisher_md5": "e400597d3f6239a9731787a9d07e9b99"
+    },
+    {
+      "work": "source-7317c82281c6611dc43f4706364cb8c366e3a53fd93c7ab3445ea53c2036d82e",
+      "depth": 7,
+      "title": "A Stability Test for Configurations of Blocks",
+      "landing": "https://hdl.handle.net/1721.1/5861",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-7317c82281c6611dc43f4706364cb8c366e3a53fd93c7ab3445ea53c2036d82e",
+        "title": "A Stability Test for Configurations of Blocks",
+        "display_name": "A Stability Test for Configurations of Blocks",
+        "publication_year": 1970,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/5861"
+        },
+        "source_scope": "MIT AIM-188 record matches title/date and gives Neumann, while the report prints Neuman."
+      }
+    },
+    {
+      "work": "source-45c99abcc1ded5e39c27663373cdfa38fe47b0940ea3ad6865abb1cb248c7188",
+      "depth": 7,
+      "title": "What Corners Look Like",
+      "landing": "https://hdl.handle.net/1721.1/41047",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-45c99abcc1ded5e39c27663373cdfa38fe47b0940ea3ad6865abb1cb248c7188",
+        "title": "What Corners Look Like",
+        "display_name": "What Corners Look Like",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41047"
+        },
+        "source_scope": "MIT WP-13 Vision Flash 13 matches title and June 1971. MIT lists both Dowson and Waltz. TR-271 prints Dowson only."
+      }
+    },
+    {
+      "work": "source-904b0858c7fec54ee890f123a5f38ac58e3b8f0cd66001d32a6b7fb5a3371038",
+      "depth": 7,
+      "title": "Shadows and Cracks",
+      "landing": "https://hdl.handle.net/1721.1/41512",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-904b0858c7fec54ee890f123a5f38ac58e3b8f0cd66001d32a6b7fb5a3371038",
+        "title": "Shadows and Cracks",
+        "display_name": "Shadows and Cracks",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41512"
+        },
+        "source_scope": "Exact Dowson and Waltz MIT Vision Flash 14, June 1971."
+      }
+    },
+    {
+      "work": "source-be238b3f0d6ba225562d5c7890e9eab2a36661561bd2bde9e03e97968efb5091",
+      "depth": 7,
+      "title": "Progress in Extending the VIRGIN Program",
+      "landing": "https://hdl.handle.net/1721.1/41053",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-be238b3f0d6ba225562d5c7890e9eab2a36661561bd2bde9e03e97968efb5091",
+        "title": "Progress in Extending the VIRGIN Program",
+        "display_name": "Progress in Extending the VIRGIN Program",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41053"
+        },
+        "source_scope": "MIT WP-20 matches title and identifier. Repository date is September 1971 and TR-271 prints October 1971."
+      }
+    },
+    {
+      "work": "source-8d879ec5876c1a5435d8f1a3e0151c0b26cc71ab9ec8d091663d29db5cbed6b7",
+      "depth": 7,
+      "title": "A Vision Potpourri",
+      "landing": "https://hdl.handle.net/1721.1/41060",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-8d879ec5876c1a5435d8f1a3e0151c0b26cc71ab9ec8d091663d29db5cbed6b7",
+        "title": "A Vision Potpourri",
+        "display_name": "A Vision Potpourri",
+        "publication_year": 1972,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41060"
+        },
+        "source_scope": "Tim Finin MIT Vision Flash 26, June 1972."
+      }
+    },
+    {
+      "work": "source-c7deaeaf724166cb358eeb4943c5175a3995fd72a8d6391ef6bdbe2da4e5372e",
+      "depth": 7,
+      "title": "Views on Vision",
+      "landing": "https://hdl.handle.net/1721.1/39837",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-c7deaeaf724166cb358eeb4943c5175a3995fd72a8d6391ef6bdbe2da4e5372e",
+        "title": "Views on Vision",
+        "display_name": "Views on Vision",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/39837"
+        },
+        "source_scope": "Freuder MIT Vision Flash 5, February 1971, separate from Vision Flash 4."
+      }
+    },
+    {
+      "work": "source-f2e627af0c29f495442ff75dfa105fbaa6b6248778cfba1ea6c34bb04e695569",
+      "depth": 7,
+      "title": "Resolving Visual Ambiguity with a Probe",
+      "landing": "https://hdl.handle.net/1721.1/41050",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-f2e627af0c29f495442ff75dfa105fbaa6b6248778cfba1ea6c34bb04e695569",
+        "title": "Resolving Visual Ambiguity with a Probe",
+        "display_name": "Resolving Visual Ambiguity with a Probe",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41050"
+        },
+        "source_scope": "Gaschnig MIT Vision Flash 17, July 1971."
+      }
+    },
+    {
+      "work": "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "depth": 7,
+      "title": "Computer Recognition of Three-Dimensional Objects in a Visual Scene",
+      "landing": "https://hdl.handle.net/1721.1/6902",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+        "title": "Computer Recognition of Three-Dimensional Objects in a Visual Scene",
+        "display_name": "Computer Recognition of Three-Dimensional Objects in a Visual Scene",
+        "publication_year": 1968,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/6902"
+        },
+        "source_scope": "Guzman MIT AITR-228, December 1968. The separately catalogued MAC-TR-059 has another PDF checksum."
+      }
+    },
+    {
+      "work": "source-b74ed85288af2eef5a7a2266c6177b2a4396960328d802b077ac34879fbe6e2e",
+      "depth": 7,
+      "title": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
+      "landing": "https://hdl.handle.net/1721.1/6885",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-b74ed85288af2eef5a7a2266c6177b2a4396960328d802b077ac34879fbe6e2e",
+        "title": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
+        "display_name": "Shape from Shading: A Method for Obtaining the Shape of a Smooth Opaque Object from One View",
+        "publication_year": 1970,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/6885"
+        },
+        "source_scope": "Horn MIT AITR-232, November 1970."
+      }
+    },
+    {
+      "work": "source-8c2c778875d2b3f4c35391c3721dfd6b7741e2af110d570961a0d427781be7a3",
+      "depth": 7,
+      "title": "Understanding Scenes With Shadows",
+      "landing": "https://hdl.handle.net/1721.1/41058",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-8c2c778875d2b3f4c35391c3721dfd6b7741e2af110d570961a0d427781be7a3",
+        "title": "Understanding Scenes With Shadows",
+        "display_name": "Understanding Scenes With Shadows",
+        "publication_year": 1971,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/41058"
+        },
+        "source_scope": "Waltz MIT Vision Flash 21, November 1971. Distinct from both the 1972 report and the 1975 chapter."
+      }
+    },
+    {
+      "work": "source-93bb7254b5d13cc1ba24b7944d1f9c36eda37752b0217863bbac2b90af1bc95e",
+      "depth": 7,
+      "title": "Learning Structural Descriptions from Examples",
+      "landing": "https://hdl.handle.net/1721.1/13800",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-93bb7254b5d13cc1ba24b7944d1f9c36eda37752b0217863bbac2b90af1bc95e",
+        "title": "Learning Structural Descriptions from Examples",
+        "display_name": "Learning Structural Descriptions from Examples",
+        "publication_year": 1970,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/13800"
+        },
+        "source_scope": "MIT Electrical Engineering PhD. The distinct original accession lists advisor Marvin Minsky and bibliography leaf 243. Direct full text pending."
+      }
+    },
+    {
+      "work": "source-a219a5f9e519a2137eb4ee5dfa02bbf4c45ac13b957ff970997686688f36f5bc",
+      "depth": 7,
+      "title": "Learning Structural Descriptions from Examples",
+      "landing": "https://aclanthology.org/J79-1058.pdf#page=44",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-a219a5f9e519a2137eb4ee5dfa02bbf4c45ac13b957ff970997686688f36f5bc",
+        "title": "Learning Structural Descriptions from Examples",
+        "display_name": "Learning Structural Descriptions from Examples",
+        "publication_year": 1975,
+        "primary_location": {
+          "landing_page_url": "https://aclanthology.org/J79-1058.pdf#page=44"
+        },
+        "source_scope": "Chapter 5 of the Psychology of Computer Vision, McGraw-Hill, pp157–209. A contemporary book notice confirms identity and ISBN. Original print full text pending."
+      }
+    },
+    {
+      "work": "source-094a0145317b4049e4201c2eec2adb4e741f609621276d7d44b642a5a38750eb",
+      "depth": 8,
+      "title": "Micro-Planner Reference Manual",
+      "landing": "https://hdl.handle.net/1721.1/5833",
+      "pdf": null,
+      "pdf_facts": null,
+      "metadata": {
+        "id": "source-094a0145317b4049e4201c2eec2adb4e741f609621276d7d44b642a5a38750eb",
+        "title": "Micro-Planner Reference Manual",
+        "display_name": "Micro-Planner Reference Manual",
+        "publication_year": 1970,
+        "primary_location": {
+          "landing_page_url": "https://hdl.handle.net/1721.1/5833"
+        },
+        "source_scope": "Separate July 1970 AIM-203, updated by the December 1971 AIM-203A."
+      }
+    }
+  ]
+}

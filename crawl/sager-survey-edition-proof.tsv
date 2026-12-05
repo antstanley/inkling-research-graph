@@ -1,0 +1,3 @@
+citing_note	target	source_locator	relation	source_sha256	edition_authority
+W4405033019	source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://arxiv.org/pdf/2411.18279v12#page=87	Sager and colleagues’ original title identifies arXiv v1; later revisions carry a different title.	8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea	https://arxiv.org/abs/2501.16150v1
+W4405033019	source-deacc44508f55cf882917b7d8e9c75392472470fada01dc217e20268598680e2	https://arxiv.org/html/2411.18279v12#bib.bib71	Sager and colleagues’ original title identifies arXiv v1; later revisions carry a different title.	173205065a9dfbc5f14f30cbf840c0d526795f1663369b780e0920e9b824fcb7	https://arxiv.org/abs/2501.16150v1

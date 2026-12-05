@@ -1,0 +1,252 @@
+{
+  "citing_source_sha256": {
+    "https://arxiv.org/pdf/1410.5401v2": "b8d2939cd7c76097f2cc2e5061188ca824ef8cad12de4500dfbd014b60dd16a9",
+    "https://josephorallo.webs.upv.es/anynt/Beyond.pdf": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+    "https://arxiv.org/pdf/1603.01121v2": "fe1642cf4fc43a2735330df83ad680d2003f4bc678a5332705f80a4821473e63",
+    "https://arxiv.org/pdf/1911.01547v2": "773b9ecec3df33e664ab5a784f9e48818e7fd0d8e211b3243f4f4e0fdecb2fee",
+    "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf": "a126650c315e998ba96ea8248a60bde0afe60fec3e810acfc2b6c70d3b0e9f36",
+    "https://www.raysolomonoff.com/publications/1964pt1.pdf": "bad9d0d3e7c889d35df94b2738f4c2e3a7648901bd6b78198897d4992f9b5e0c",
+    "https://www.raysolomonoff.com/publications/1964pt2.pdf": "775445c339b9e41d792678722b42ce7714233b2bf0dcb8ddf57ac1da1b7cda30",
+    "https://archive.org/download/jstor-1412107/1412107.pdf": "4abbb4b16e7e0d0793ab0d851544aadbe459f3f93de8a671f9dddf866f55efd2"
+  },
+  "exact_publication_relationships": [
+    [
+      "W2124479173",
+      "source-cf2272a3c72f1959e5cbe73756b8a52c7bcffa86485185a584200da3dda9bf2f",
+      "https://somr.info/lib/Chomsky_1956.pdf#page=1",
+      "IRE original, printed pp113–124. The title, byline, both folios and terminal bibliography were checked on the images.",
+      3,
+      "source-cf2272a3c72f1959e5cbe73756b8a52c7bcffa86485185a584200da3dda9bf2f"
+    ],
+    [
+      "W2001771035",
+      "source-b62424eccd6d853025b3fe9b273e80e91783561c3cf1a9c8c6865ad1c73b91b2",
+      "https://www.cs.princeton.edu/courses/archive/fall23/cos109/turingpaper.pdf#page=1",
+      "Oxford Mind original issue scan, printed pp433–460. King’s College separately holds AMT/B/19, an offprint.",
+      4,
+      "source-b62424eccd6d853025b3fe9b273e80e91783561c3cf1a9c8c6865ad1c73b91b2"
+    ],
+    [
+      "W3198350258",
+      "source-42c93552a39f3eae12b85a8ad2d1966e780aee35951d581e4e529947ba05b99f",
+      "https://zoo.cs.yale.edu/classes/cs458/lectures/Samuels.pdf#page=2",
+      "Journal facsimile printed pp210–229, physical pp2–21. The unnumbered cover image is outside the printed citation range.",
+      4,
+      "source-42c93552a39f3eae12b85a8ad2d1966e780aee35951d581e4e529947ba05b99f"
+    ],
+    [
+      "W1970001627",
+      "source-1ea0eb874fdbc02016a4fa398e7ceab261c772e4d3a3c022982ceffc094f1883",
+      "https://bitsavers.trailing-edge.com/pdf/ibm/IBM_Journal_of_Research_and_Development/021/ibmrd0201B.pdf#page=1",
+      "Exact January 1958 IBM journal facsimile, pp2–13, separate from the July 1959 Part II.",
+      4,
+      "source-1ea0eb874fdbc02016a4fa398e7ceab261c772e4d3a3c022982ceffc094f1883"
+    ],
+    [
+      "W2323777246",
+      "source-11fc4623b657e9de87cba7c9604d5f21046a7cb1aa61940d380a4cfbaa27d841",
+      "https://www.ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf#page=2",
+      "Original American Journal of Mathematics pp345–363, physical pp2–20 after JSTOR wrapper. The earlier abstract and JSL note are separate.",
+      4,
+      "source-11fc4623b657e9de87cba7c9604d5f21046a7cb1aa61940d380a4cfbaa27d841"
+    ],
+    [
+      "W2064811181",
+      "source-50aa6adf376d2a99b2c5e95b063de1c371aadee57565de01557f239f47b0340b",
+      "https://people.csail.mit.edu/brooks/idocs/church_ent.pdf#page=2",
+      "Original March 1936 Journal of Symbolic Logic pp40–41, physical pp2–3 after JSTOR wrapper. The separate correction and full number-theory work do not share this scope.",
+      5,
+      "source-50aa6adf376d2a99b2c5e95b063de1c371aadee57565de01557f239f47b0340b"
+    ],
+    [
+      "W2167839676",
+      "https://doi.org/10.1109/TIT.1956.1056813",
+      "https://arxiv.org/pdf/1410.5401v2#page=24",
+      "The exact D2 Neural Turing Machines bibliography gives Chomsky 1956, vol2(3):113–124.",
+      2,
+      "W2124479173"
+    ],
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://doi.org/10.1093/mind/LIX.236.433",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=20",
+      "The author bibliography identifies Turing’s October 1950 journal article, Mind 59:433–460.",
+      3,
+      "W2001771035"
+    ],
+    [
+      "W2291986326",
+      "https://doi.org/10.1147/rd.33.0210",
+      "https://arxiv.org/pdf/1603.01121v2#page=9",
+      "Heinrich and Silver give Samuel’s 1959 IBM journal volume 3(3):210–229.",
+      3,
+      "W3198350258"
+    ],
+    [
+      "W2984217758",
+      "https://doi.org/10.1147/rd.21.0002",
+      "https://arxiv.org/pdf/1911.01547v2#page=59",
+      "Chollet’s [26] gives the exact 1958 first part, vol2(1):2–13.",
+      3,
+      "W1970001627"
+    ],
+    [
+      "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "https://doi.org/10.1007/BF01700692",
+      "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf#page=1",
+      "The original footnote identifies Gödel’s German issue article, Monatshefte 38:173–198 (1931).",
+      4,
+      "W4256369010"
+    ],
+    [
+      "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "https://doi.org/10.2307/2371045",
+      "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf#page=2",
+      "The first Church footnote gives the full American Journal of Mathematics article, 58(2):345–363.",
+      4,
+      "W2323777246"
+    ],
+    [
+      "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "https://doi.org/10.2307/2269326",
+      "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf#page=2",
+      "The second Church footnote gives the separate March 1936 Journal of Symbolic Logic note, pp40–41.",
+      4,
+      "W2064811181"
+    ],
+    [
+      "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "https://doi.org/10.2307/2372027",
+      "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf#page=34",
+      "The Kleene entry’s first range names the separately published Part I, vol57 pp153–173.",
+      4,
+      "W4246081148"
+    ],
+    [
+      "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "https://doi.org/10.2307/2371199",
+      "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf#page=34",
+      "The same Kleene entry separately gives Part II, vol57 pp219–244.",
+      4,
+      "W2325612495"
+    ],
+    [
+      "source-2e48e95df874e2691d8474378965efb49693b5b3c57962acd5c4d76f0f67e8ec",
+      "https://doi.org/10.1112/plms/s2-42.1.230",
+      "https://www.raysolomonoff.com/publications/1964pt1.pdf#page=22",
+      "Solomonoff identifies Turing’s initial 1937 journal print at pp230–265.",
+      4,
+      "W2126160338"
+    ],
+    [
+      "source-2e48e95df874e2691d8474378965efb49693b5b3c57962acd5c4d76f0f67e8ec",
+      "https://doi.org/10.1109/TIT.1956.1056813",
+      "https://www.raysolomonoff.com/publications/1964pt1.pdf#page=22",
+      "The March 1964 first part identifies Chomsky’s original IRE pages 113–124.",
+      4,
+      "W2124479173"
+    ],
+    [
+      "source-5b8a16963a9da5688de4029cf47c8111fea86cfebb6f372802f74e1bd6ba177c",
+      "https://doi.org/10.1109/TIT.1956.1056813",
+      "https://www.raysolomonoff.com/publications/1964pt2.pdf#page=27",
+      "The separate author typesetting of Part II independently prints the same Chomsky citation.",
+      4,
+      "W2124479173"
+    ],
+    [
+      "source-75525c0e85e3f4b0495dfa0f36f045175570b80b7832ce8a16c79f470fb3278f",
+      "https://doi.org/10.2307/1412159",
+      "https://archive.org/download/jstor-1412107/1412107.pdf#page=38",
+      "Spearman’s footnote names his separate 1904 association article and explicitly gives pp72–101.",
+      4,
+      "W2078483536"
+    ]
+  ],
+  "pinned_reading_scopes": [
+    {
+      "work_id": "source-cf2272a3c72f1959e5cbe73756b8a52c7bcffa86485185a584200da3dda9bf2f",
+      "resource": "https://somr.info/lib/Chomsky_1956.pdf",
+      "source_sha256": "a3bfc97156feead2609ee9f0384eef4138f22b97776505d4bc852d882a5e1799",
+      "depth": 3,
+      "pin": null,
+      "total_chunks": 7,
+      "physical_pages": 12,
+      "bytes": 1532335,
+      "scope": null,
+      "canonical_work": "W2124479173"
+    },
+    {
+      "work_id": "source-b62424eccd6d853025b3fe9b273e80e91783561c3cf1a9c8c6865ad1c73b91b2",
+      "resource": "https://www.cs.princeton.edu/courses/archive/fall23/cos109/turingpaper.pdf",
+      "source_sha256": "40b751913caa343da200a56b6e608b29bd2a50e668b19e06f816c9536974e3ca",
+      "depth": 4,
+      "pin": null,
+      "total_chunks": 8,
+      "physical_pages": 28,
+      "bytes": 1362204,
+      "scope": null,
+      "canonical_work": "W2001771035"
+    },
+    {
+      "work_id": "source-42c93552a39f3eae12b85a8ad2d1966e780aee35951d581e4e529947ba05b99f",
+      "resource": "https://zoo.cs.yale.edu/classes/cs458/lectures/Samuels.pdf",
+      "source_sha256": "c81b74d32375d44b9b2cbc14d0dfde98cc3757d58c5a7bd229f30347057ac211",
+      "depth": 4,
+      "pin": null,
+      "total_chunks": 9,
+      "physical_pages": 21,
+      "bytes": 928001,
+      "scope": "2-21",
+      "canonical_work": "W3198350258"
+    },
+    {
+      "work_id": "source-1ea0eb874fdbc02016a4fa398e7ceab261c772e4d3a3c022982ceffc094f1883",
+      "resource": "https://bitsavers.trailing-edge.com/pdf/ibm/IBM_Journal_of_Research_and_Development/021/ibmrd0201B.pdf",
+      "source_sha256": "adc7af88bded2590821000c8d7c1b37b2dd8979fdfb18c5ac2c81dc3936d5570",
+      "depth": 4,
+      "pin": null,
+      "total_chunks": 6,
+      "physical_pages": 12,
+      "bytes": 1195712,
+      "scope": null,
+      "canonical_work": "W1970001627"
+    },
+    {
+      "work_id": "source-11fc4623b657e9de87cba7c9604d5f21046a7cb1aa61940d380a4cfbaa27d841",
+      "resource": "https://www.ics.uci.edu/~lopes/teaching/inf212W12/readings/church.pdf",
+      "source_sha256": "3e683416eaeb934d0a8daee9739f0211ba395e6e0973ac24c2b9588c330a7c25",
+      "depth": 4,
+      "pin": null,
+      "total_chunks": 6,
+      "physical_pages": 20,
+      "bytes": 493373,
+      "scope": "2-20",
+      "canonical_work": "W2323777246"
+    },
+    {
+      "work_id": "source-50aa6adf376d2a99b2c5e95b063de1c371aadee57565de01557f239f47b0340b",
+      "resource": "https://people.csail.mit.edu/brooks/idocs/church_ent.pdf",
+      "source_sha256": "4d3e2951858d8645a2bacbfdf688a0154bcb49a39cbd6feb4fe0cd52dfbe8b3f",
+      "depth": 5,
+      "pin": null,
+      "total_chunks": 1,
+      "physical_pages": 3,
+      "bytes": 85386,
+      "scope": "2-3",
+      "canonical_work": "W2064811181"
+    }
+  ],
+  "native": [
+    {
+      "work": "W2064811181",
+      "source": "https://api.openalex.org/works/https://doi.org/10.2307%2F2269326?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "sha256": "2513bca8eafb8a80b31ab8464f3bb38b34276f88346f050961422585b504f30d"
+    },
+    {
+      "work": "W2325612495",
+      "source": "https://api.openalex.org/works/https://doi.org/10.2307%2F2371199?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "sha256": "3794c5b73ad8d3947ebe81540a9bd0d2d4063e1cd686b6586dc21f7a9da1ee99"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "parent": "W2163455955",
+    "target": "https://doi.org/10.1109/iccv.1999.791245",
+    "locator": "https://aclanthology.org/P05-1015.pdf#page=9",
+    "scope": "The combined printed entry explicitly gives the original 1999 ICCV proceedings, pages 377–384.",
+    "depth": 3,
+    "work": "W2148852318",
+    "resource": "https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf",
+    "source_sha256": "fd4745067a9b583c882ed5161f13d873766b342b4e18dff7cc1a021dbacd685d",
+    "authority": "https://api.crossref.org/works/10.1109/iccv.1999.791245",
+    "authority_sha256": "104a74a8c159e93335479d73cb39a92d316759b3f05ab1cb543c6ad352928678"
+  },
+  {
+    "parent": "W2163455955",
+    "target": "https://doi.org/10.1109/34.969114",
+    "locator": "https://aclanthology.org/P05-1015.pdf#page=9",
+    "scope": "The same entry explicitly gives the separate November 2001 IEEE journal publication, pages 1222–1239.",
+    "depth": 3,
+    "work": "W2143516773",
+    "resource": "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf",
+    "source_sha256": "c01dca05645f73da845a815eff6c5a1ccafccfbc2a9d8e9eb639938628264e79",
+    "authority": "https://api.crossref.org/works/10.1109/34.969114",
+    "authority_sha256": "5f20d1c0cbdf196dd3dc99e02e31b6ee60c0825974a7b9561b9a47d3725ddcb5"
+  },
+  {
+    "parent": "source-14b74d85e424e6e80b0aba1c058b7e51807280055a7973e1e046633b9119ee5a",
+    "target": "https://doi.org/10.1109/34.969114",
+    "locator": "https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf#page=734",
+    "scope": "Bishop gives the journal’s author list, volume 23, issue 11 and pages 1222–1239.",
+    "depth": 3,
+    "work": "W2143516773",
+    "resource": "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf",
+    "source_sha256": "c01dca05645f73da845a815eff6c5a1ccafccfbc2a9d8e9eb639938628264e79",
+    "authority": "https://api.crossref.org/works/10.1109/34.969114",
+    "authority_sha256": "5f20d1c0cbdf196dd3dc99e02e31b6ee60c0825974a7b9561b9a47d3725ddcb5"
+  },
+  {
+    "parent": "W2572185161",
+    "target": "https://ejournals.bc.edu/index.php/jtla/article/download/1650/1492/1779",
+    "locator": "https://aclanthology.org/C16-1009.pdf#page=10",
+    "scope": "The 2006 JTLA issue identifies Attali and Burstein as the authors. The citing entry also includes names from the editorial front matter.",
+    "depth": 3,
+    "work": "source-9edb26f94b562d464131474940297769c089ad7d90a5ed784b9a197296f9ccd7",
+    "resource": "https://ejournals.bc.edu/index.php/jtla/article/download/1650/1492/1779",
+    "source_sha256": "dd6f63a48fe1f3188566a10f5dcffc4e11933ffcdfafdabbbb5d542962953151",
+    "authority": "https://ejournals.bc.edu/index.php/jtla/article/view/1650",
+    "authority_sha256": null
+  }
+]

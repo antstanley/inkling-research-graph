@@ -1,0 +1,46 @@
+{
+  "work": "W2100738443",
+  "doi": "https://doi.org/10.1145/321250.321253",
+  "depth": 4,
+  "source_sha256": "757c6bcef2e07fdae1e604cea0556413b82ad46f3f26d62dbc20f30675b9886b",
+  "resource": "https://web.stanford.edu/class/linguist289/robinson65.pdf",
+  "printed_pages": "23–41",
+  "physical_pages": 19,
+  "prepared_text_chunks": 6,
+  "publisher_registration": {
+    "url": "https://api.crossref.org/works/10.1145/321250.321253",
+    "sha256": "692d48128593f73f4d6c23c0b6324d2183bc17d9c8465ede3eaffe44b4e9cc4f"
+  },
+  "scope": "Printed title, author, JACM imprint and folios verified on physical pages 1 and 19. Embedded OCR title contains transcription errors.",
+  "raw_route_hashes": {
+    "https://arxiv.org/pdf/2312.12241v1#page=11": "736da3447f65b714694719a5850101d8526ff2d2115d85364181817d3b226c47",
+    "https://ijcai.org/proceedings/1985/0035.pdf#page=3": "586faed9d37c861989cd8c39ee8849de86316f6172a0868d12e258ba70fae0db",
+    "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258#page=22": "e2249ac22aeb6166420f9b1e071892b41c05635c3d092d382de35352ce741efa"
+  },
+  "routes": [
+    [
+      "W4390048370",
+      "https://doi.org/10.1145/321250.321253",
+      "https://arxiv.org/pdf/2312.12241v1#page=11",
+      "Print citation identifies Robinson’s 1965 JACM volume 12 article, pages 23–41.",
+      3,
+      "W2100738443"
+    ],
+    [
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "https://doi.org/10.1145/321250.321253",
+      "https://ijcai.org/proceedings/1985/0035.pdf#page=3",
+      "Print citation identifies Robinson’s 1965 JACM volume 12 article, pages 23–41.",
+      6,
+      "W2100738443"
+    ],
+    [
+      "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "https://doi.org/10.1145/321250.321253",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258#page=22",
+      "Print citation identifies Robinson’s 1965 JACM volume 12 article, pages 23–41.",
+      7,
+      "W2100738443"
+    ]
+  ]
+}

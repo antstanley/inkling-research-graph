@@ -1,0 +1,38 @@
+[
+  {
+    "print_page": 197,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/0a1f4d9ce931/pnas01743-0055.png",
+    "sha256": "82719e8d91518fa335c2fd23e13add2d8d61964ff2b06a3e6e4751fb329ae4f1",
+    "bytes": 89822
+  },
+  {
+    "print_page": 198,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/4a460b7af5ed/pnas01743-0056.png",
+    "sha256": "60c82824a4cfd2ffead70f212a7b583c17aaf5bf418ed7536b24fda2217cc6f6",
+    "bytes": 105696
+  },
+  {
+    "print_page": 199,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/b5b717b9569f/pnas01743-0057.png",
+    "sha256": "e15220a4df1d968b6349205d795cc2e7683f2aaeb8c98c817d2fc9e33ac835a8",
+    "bytes": 112693
+  },
+  {
+    "print_page": 200,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/9a91cc8a3a2e/pnas01743-0058.png",
+    "sha256": "ba2e436d99308be5cee1ee3d79f2412933ad42e3f169b89374b14fb3eb3adade",
+    "bytes": 107143
+  },
+  {
+    "print_page": 201,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/620db682e0a0/pnas01743-0059.png",
+    "sha256": "497cd5a03b83e81d1cc557ca4c555550940735f10e92cf2d23778c4a2694e6d2",
+    "bytes": 98291
+  },
+  {
+    "print_page": 202,
+    "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+    "sha256": "7f5846c1a032eee7561f3ffea0f7b1c416ae68b87bfe9ba88cb09851fe698a08",
+    "bytes": 77101
+  }
+]

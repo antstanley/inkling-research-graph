@@ -1,0 +1,7 @@
+separate_publisher_work	exact_attempt_locator	http_status	body_sha256	scope
+W4405114800	https://dl.acm.org/doi/pdf/10.1145/3704262	403		PDF request denied. The indexed DOI text confirms final title, 2025 year, volume 57 issue 5 and article 125.
+W4405114800	https://dl.acm.org/doi/full/10.1145/3704262	403		HTML request denied. Publisher text visible to the search index gives the publication identity but supplied no locally captured full body.
+W4415541331	https://dl.acm.org/doi/10.1145/3746027.3754844	403		Direct publisher landing denied. Different title ending and author list remain unresolved against the 2024 arXiv preprint.
+W4414539870	https://eprints.whiterose.ac.uk/id/eprint/232968/	200	b51c2a0bea867426ccf753a43fac8737eb1d9a719383f87376855e99b102dd8a	Leeds repository confirms article DOI and date, and reports no attached full text.
+W4407212618	https://scholars.duke.edu/publication/1666142	200	9afaf7a4d4cedda0bc553c8335cf43658c9fe94a4d777f395d384e35c95dc079	Duke verifies IEEE DOI, volume 25 issue 1 and pages 35–57. Captured record contains metadata and abstract.
+W4409248360	https://pure.kaist.ac.kr/en/publications/exion-exploiting-inter-and-intra-iteration-output-sparsity-for-di/	200	d4b8459597fcf4c4e2c06ba7b097d8d0dd2e4f66b6b97813127a13f1f76f453d	KAIST publication record verifies authors, 2025 proceedings DOI and pages 324–337. Full publisher edition remains unread.

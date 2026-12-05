@@ -1,0 +1,25 @@
+chain	position	url	known_shortest_depth	referrer	locator	anchor	review_note
+technical	0	https://github.com/Eriskii/erisinky	0				notes/github/erisinky.md
+technical	1	https://github.com/Eriskii/inkling-ikv	1	https://github.com/Eriskii/erisinky	The Inference Paradigm: Two Independent Levers	inkling-ikv	notes/github/inkling-ikv.md
+technical	2	https://eriskii.net/research/inkling-ikv	0	https://github.com/Eriskii/inkling-ikv	inkling-ikv	Pre-Processed KV Cartridges & Sparse Paging ( eriskii.net/research/inkling-ikv )	notes/article/inkling-ikv.md
+technical	3	https://arxiv.org/abs/2604.03143	1	https://eriskii.net/research/inkling-ikv	how-did-we-get-here	TokenDance	notes/papers/tokendance.md
+technical	4	https://github.com/openclaw/openclaw	2	https://arxiv.org/abs/2604.03143	https://arxiv.org/html/2604.03143v1#bib.bib24	OpenClaw contributors (2026)	notes/web/openclaw.md
+technical	5	https://docs.openclaw.ai/	3	https://github.com/openclaw/openclaw	OpenClaw 🦞 — Your assistant, on your devices, in your chats	Docs	notes/web/sol/source-8b958b195f0c5a10.md
+technical	6	https://docs.openclaw.ai/platforms	3	https://docs.openclaw.ai/	browse-docs	Platforms macOS, Windows, iOS, Android, nodes, and web surfaces.	notes/web/sol/source-9eb6584637ccdec6.md
+technical	7	https://docs.openclaw.ai/install	3	https://docs.openclaw.ai/platforms	related	Install overview	notes/web/sol/source-8f6ae2f941a2a4b2.md
+technical	8	https://docs.openclaw.ai/start/setup	3	https://docs.openclaw.ai/install	from-source	Setup	notes/web/sol/source-fc9c2b37ae09ccc5.md
+technical	9	https://docs.openclaw.ai/start/getting-started	3	https://docs.openclaw.ai/start/setup	Setup	Getting Started	notes/web/sol/source-35378b853faa8921.md
+technical	10	https://docs.openclaw.ai/tools	3	https://docs.openclaw.ai/start/getting-started	what-to-do-next	Browse tools Browser, exec, web search, skills, and plugins.	notes/web/sol/source-9d5922c2ac060c5c.md
+technical	11	https://docs.openclaw.ai/concepts/model-providers	3	https://docs.openclaw.ai/tools	troubleshoot-missing-tools	model provider	notes/web/sol/source-765866245bcc1fc2.md
+technical	12	https://docs.openclaw.ai/concepts/models	3	https://docs.openclaw.ai/concepts/model-providers	Model providers	Models	notes/web/sol/source-a33e7bf926eb475c.md
+technical	13	https://docs.openclaw.ai/tools/slash-commands	3	https://docs.openclaw.ai/concepts/models	%2Fmodel-in-chat	Slash commands	notes/web/sol/source-f4da0defa401e7f6.md
+technical	14	https://docs.openclaw.ai/tools/skills	3	https://docs.openclaw.ai/tools/slash-commands	related	Skills How skill slash commands are registered and gated.	notes/web/sol/source-7b31737420ddc694.md
+technical	15	https://docs.openclaw.ai/start/multiplayer	3	https://docs.openclaw.ai/tools/skills	ownership-and-sharing	one trust domain	notes/web/sol/source-2e90764bba74c387.md
+technical	16	https://docs.openclaw.ai/start/why-openclaw	3	https://docs.openclaw.ai/start/multiplayer	related	Why OpenClaw: working together	notes/web/sol/source-eccfa9f3aecf3033.md
+technical	17	https://docs.openclaw.ai/web/control-ui	3	https://docs.openclaw.ai/start/why-openclaw	working-together	Control UI	notes/web/sol/source-843f34d68c365501.md
+technical	18	https://docs.openclaw.ai/web/tui	3	https://docs.openclaw.ai/web/control-ui	related	TUI	notes/web/sol/source-d0e8bd20ee421ec7.md
+technical	19	https://docs.openclaw.ai/cli	3	https://docs.openclaw.ai/web/tui	related	CLI Reference	notes/web/sol/source-1c94e041aa129be8.md
+technical	20	https://docs.openclaw.ai/gateway/configuration	3	https://docs.openclaw.ai/cli	related	Configuration	notes/web/sol/source-4ddc0690c3356fd0.md
+technical	21	https://docs.openclaw.ai/gateway	3	https://docs.openclaw.ai/gateway/configuration	related	Gateway runbook	notes/web/sol/source-5d4c758348ef046a.md
+technical	22	https://docs.openclaw.ai/gateway/config-gateway	4	https://docs.openclaw.ai/gateway	resource-profile-and-worker-diagnostics	resource profile configuration	notes/web/sol/source-fd021eada97d6985.md
+technical	23	https://docs.openclaw.ai/gateway/secrets/runtime-model	5	https://docs.openclaw.ai/gateway/config-gateway	gateway	Secrets runtime model	notes/web/sol/source-cf72974c9483e072.md

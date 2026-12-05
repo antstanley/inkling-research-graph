@@ -1,0 +1,151 @@
+{
+  "publications": [
+    {
+      "work": "W2073385196",
+      "doi": "10.1109/tit.1965.1053827",
+      "target": "https://doi.org/10.1109/tit.1965.1053827",
+      "title": "Classification of binary random patterns",
+      "year": 1965,
+      "printed_pages": "538-544",
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tit.1965.1053827?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "83f0dd8d60ecdb89feea0215af06035a0d3ccc465768e89afc0052aae3a5acbf",
+      "authority": "https://api.crossref.org/works/10.1109/tit.1965.1053827",
+      "authority_sha256": "347d83baa17f4f32568bc36f5f0a5390f4c7719a843480ea1a016d3e92d1fcda"
+    },
+    {
+      "work": "W2037942041",
+      "doi": "10.1109/tit.1972.1054786",
+      "target": "https://doi.org/10.1109/tit.1972.1054786",
+      "title": "Two-dimensional discrete Markovian fields",
+      "year": 1972,
+      "printed_pages": "232-240",
+      "request": "https://api.openalex.org/works/https://doi.org/10.1109/tit.1972.1054786?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "9eb823ee86829d07699dc68fa1811d1f951a05dce4375e060595942ed1d56dd3",
+      "authority": "https://api.crossref.org/works/10.1109/tit.1972.1054786",
+      "authority_sha256": "e2458b3e02338f508734f8dc0adc30dd59eec6407bbf51c8dabdfb36cb61720d"
+    },
+    {
+      "work": "W1567885833",
+      "doi": "10.1090/conm/001",
+      "target": "https://doi.org/10.1090/conm/001",
+      "title": "Markov Random Fields and Their Applications",
+      "year": 1980,
+      "printed_pages": null,
+      "request": "https://api.openalex.org/works/https://doi.org/10.1090/conm/001?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "2ccfc64424df04498700a2d83b2536e9b0d2faa60ec518703c003471054edcca",
+      "authority": "https://api.crossref.org/works/10.1090/conm/001",
+      "authority_sha256": "cddd9e96dd2fb6eb39d1b08d1f95add48cc0523b164406151a7e5d2f5cc2a7a9"
+    },
+    {
+      "work": "W2157629899",
+      "doi": null,
+      "target": "https://www.cs.toronto.edu/~hinton/absps/optimal.pdf",
+      "title": "OPTIMAL PERCEPTUAL INFERENCE",
+      "year": 1983,
+      "printed_pages": "448-453",
+      "request": "https://api.openalex.org/works/W2157629899?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "native_sha256": "af05b5f4ca241c77c896fbfbe5f8e2ed96a583e4b392044c3ebe6d07edb6a0aa",
+      "authority": "https://www.cs.toronto.edu/~hinton/papers.html"
+    }
+  ],
+  "copies": [
+    {
+      "resource": "https://www.cs.toronto.edu/~hinton/absps/optimal.pdf",
+      "work": "W2157629899",
+      "physical_pages": 6,
+      "sha256": "738d697b476d6b7205d4dc322c41d7d7255a21f264a562ba96e7e92174447ab7"
+    },
+    {
+      "resource": "https://web.stanford.edu/~ngoodman/Hinton_Sejnowski_OptimalPerceptualDifference_1983.pdf",
+      "work": "W2157629899",
+      "physical_pages": 6,
+      "sha256": "c8866fe04a9704e954d0800553879e39bbb06f9753575a4a59309d5471c31483"
+    },
+    {
+      "resource": "https://www.cs.unm.edu/~williams/cs530/conm1-whole.pdf",
+      "work": "source-ad3e1ef6da26cdaaaec6b28ca651ac871fec213142e34e32ee85e9afae35cded",
+      "physical_pages": 147,
+      "sha256": "28efa7ab3b6e5ddef455edc636b626dbecdb004de6d26b57f8b5b8a80bd750d5"
+    }
+  ],
+  "scope_edges": [
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tit.1965.1053827",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=20",
+      "Geman and Geman reference [1] gives the 1965 article by title, full byline, volume IT-11 and pages 538–544.",
+      4,
+      "W2073385196"
+    ],
+    [
+      "source-d60cd9ab0111cff1dd697fcbb5a5ceed3b8cad290be8e64a985517a8cdaf5605",
+      "https://doi.org/10.1109/tit.1965.1053827",
+      "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/GibbsFieldEst/BesagDirtyPicsJRSSB1986.pdf#page=21",
+      "The original 1986 article independently prints Abend, Harley and Kanal with the same title, year and pages.",
+      4,
+      "W2073385196"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://www.cs.toronto.edu/~hinton/absps/optimal.pdf",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [29] names Hinton and Sejnowski and the exact 1983 IEEE CVPR title.",
+      4,
+      "W2157629899"
+    ],
+    [
+      "source-49f945fa59b414a3d83c8ece13f32e20ce25eed44cdcb747d51b37a639f1b416",
+      "https://www.cs.toronto.edu/~hinton/absps/optimal.pdf",
+      "https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf#page=44",
+      "Jordan independently cites the original 1983 IEEE CVPR paper by title, both authors and pages 448–453.",
+      4,
+      "W2157629899"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1090/conm/001",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [39] prints Kinderman, with one final n, and identifies the original 1980 AMS book by title, city and publisher.",
+      4,
+      "W1567885833"
+    ],
+    [
+      "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+      "https://doi.org/10.1109/tit.1972.1054786",
+      "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=21",
+      "Geman and Geman reference [51] gives the exact 1972 IEEE article title, Woods, volume IT-18 and pages 232–240.",
+      4,
+      "W2037942041"
+    ],
+    [
+      "W1567885833",
+      "source-ad3e1ef6da26cdaaaec6b28ca651ac871fec213142e34e32ee85e9afae35cded",
+      "https://www.cs.unm.edu/~williams/cs530/conm1-whole.pdf#page=2",
+      "Related AMS visual rendition. Copyright 1980 and the original ISBN are preserved. Number line 10 9 8 7 6 5 4 / 04 03 02 01 00 indicates a later fourth printing. The cited 1980 printing remains separate and unread.",
+      5,
+      "source-ad3e1ef6da26cdaaaec6b28ca651ac871fec213142e34e32ee85e9afae35cded"
+    ],
+    [
+      "W2157629899",
+      "https://doi.org/10.1063/1.1699114",
+      "https://www.cs.toronto.edu/~hinton/absps/optimal.pdf#page=6",
+      "Hinton and Sejnowski reference [9] independently prints the five authors and Journal of Chemical Physics 1953 starting page 1087. The shorter Bishop path remains verified.",
+      5,
+      "W2056760934"
+    ]
+  ],
+  "publisher_attempts": [
+    {
+      "work": "W2073385196",
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1053827",
+      "http_status": 418,
+      "result": "publisher PDF request denied, full source unread"
+    },
+    {
+      "work": "W2037942041",
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1054786",
+      "http_status": 418,
+      "result": "publisher PDF request denied, full source unread"
+    }
+  ]
+}

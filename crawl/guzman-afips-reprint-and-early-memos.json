@@ -1,0 +1,235 @@
+{
+  "scopes": [
+    {
+      "work_id": "source-9309c0f1041013e40a2ac32129c9e31cd7ce231349f65db33819f3d77aba670a",
+      "title": "Decomposition of a Visual Scene into Three-Dimensional Bodies",
+      "depth": 5,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#pages=3-16",
+      "sha256": "c355ba905f39153e480d3cca79fa3efd5ed9453044861be4ea3f0319b00f3ac2",
+      "container_pages": 19,
+      "bytes": 902370,
+      "scope": "Physical pp3–16 only. Physical p3 visibly says Reprinted from AFIPS, Vol. 33, Copyright 1968 and print p291. Physical p16 is print p304. The MIT wrapper and later pp17–19 are separate.",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#pages=3-16",
+        "landing_page_url": "https://doi.org/10.1145/1476589.1476631"
+      },
+      "official_catalogue_md5": null
+    },
+    {
+      "work_id": "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "title": "A Primitive Recognizer of Figures in a Scene",
+      "depth": 6,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf",
+      "sha256": "30f363c0d4caa674dd3edf924db0beabd7c449d17cc78784104c3817d2554220",
+      "container_pages": 32,
+      "bytes": 660424,
+      "scope": "Cover AI Vision Memo 119 / MAC-M-342, January 1967. The exact PDF is image-only.",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/5876"
+      },
+      "official_catalogue_md5": "87be214d6370d96ab343953616442274"
+    },
+    {
+      "work_id": "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e",
+      "title": "Decomposition of a Visual Scene into Bodies",
+      "depth": 6,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-139.pdf",
+      "sha256": "29b9e0950df29d39d9e7d081ec827fea5e714a95e9ca4f069ef4ed1ebce85731",
+      "container_pages": 47,
+      "bytes": 1491176,
+      "scope": "Cover AI Memo 139 / MAC-M-357, September 1967. The exact PDF is image-only.",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-139.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/6146"
+      },
+      "official_catalogue_md5": "0a62764853f7c7ea300cc4627371d0c9"
+    },
+    {
+      "work_id": "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8",
+      "title": "Polybrick: Adventures in the Domain of Parallelepipeds",
+      "depth": 7,
+      "resource": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-096.pdf",
+      "sha256": "fcefbd989a667c2ec941af2700a56aea5b566c0574209a6ce627ce9fbd705331",
+      "container_pages": 41,
+      "bytes": 1023482,
+      "scope": "Cover AI Memo 96 / MAC-M-308, May 1966. Whole exact image-only PDF.",
+      "primary_location": {
+        "pdf_url": "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-096.pdf",
+        "landing_page_url": "https://hdl.handle.net/1721.1/5902"
+      },
+      "official_catalogue_md5": "b952eb4ea80a0e60402b81eb48b5eef9"
+    },
+    {
+      "work_id": "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "title": "Some Aspects of Pattern Recognition by Computer",
+      "depth": 6,
+      "resource": "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-037.pdf",
+      "sha256": "4e5e9728c5b9cbbe503a7f087a15059fb2fa75ba5cc4673ddb17814d6657f4e6",
+      "container_pages": 129,
+      "bytes": 2522029,
+      "scope": "Official MIT CSAIL original report facsimile. Physical p1 is black and p2 is a pagination notice. Physical p3 prints the February 1967 MIT M.S. thesis title and author signature date January 15. Physical p128 identifies February 1967 MAC-TR-37.",
+      "primary_location": {
+        "pdf_url": "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-037.pdf",
+        "landing_page_url": "https://publications.csail.mit.edu/lcs/pubs/pdf/"
+      },
+      "official_catalogue_md5": null
+    }
+  ],
+  "primary_citations": [
+    [
+      "W2048914355",
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "AFIPS original-print reprint at printed p304 gives [4] AIM-119/MAC-M-342, January 1967.",
+      5,
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12"
+    ],
+    [
+      "W2048914355",
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "AFIPS original-print reprint at printed p304 gives [5] the February 1967 MIT M.S. thesis and explicitly says it is also available as MAC-TR-37.",
+      5,
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770"
+    ],
+    [
+      "W2048914355",
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "AFIPS original-print reprint at printed p304 gives [7] AIM-139/MAC-M-357, September 1967.",
+      5,
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e"
+    ],
+    [
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "MIT Memo 171 independently preserves the appearance of reference [4] in its AFIPS reprint.",
+      8,
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12"
+    ],
+    [
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "MIT Memo 171 independently preserves reference [5] in its AFIPS reprint.",
+      8,
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770"
+    ],
+    [
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=16",
+      "MIT Memo 171 independently preserves reference [7] in its AFIPS reprint.",
+      8,
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e"
+    ],
+    [
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=18",
+      "Memo 171 addendum cites the distinct 1966 Polybrick memorandum. The entry continues onto physical p19.",
+      8,
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8"
+    ],
+    [
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=19",
+      "Memo 171 addendum continuation cites the distinct 1966 Polybrick memorandum from physical p18.",
+      8,
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=286",
+      "Publication list [8] explicitly gives the May 1966 AIM-096 / MAC-M-308.",
+      7,
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=286",
+      "Publication list [10] explicitly gives January 1967 AI Vision Memo 119 / MAC-M-342.",
+      7,
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=286",
+      "Publication list [11] gives February 1967 MIT M.S., AD-656-041 and MAC-TR-37.",
+      7,
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=287",
+      "Publication list [15] gives the distinct September 1967 title and MAC-M-357 / AI Memo 139.",
+      7,
+      "source-97ba631b3397b304876351acdcc057e4aee5a173751be4426d503ff88095bb5e"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "https://doi.org/10.1145/1476589.1476631",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=287",
+      "Publication list [16] explicitly gives the December 1968 AFIPS proceedings vol33(1) pp291–304.",
+      7,
+      "W2048914355"
+    ],
+    [
+      "source-b23584d013a4f611a0fe339aa8be70ebb1ecf1526684d562566c620686f1daaf",
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf#page=287",
+      "Publication list [16] separately names the related MAC-M-391 / AI Memo 171.",
+      7,
+      "source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada"
+    ],
+    [
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf#page=27",
+      "Reference [10] visibly prints POLYBRICK, MAC-M-308 / AI Memo 96, MIT May 1966. This is the earlier depth-seven route.",
+      6,
+      "source-3677a71ec48d5df37e4794f3245628c379b805ee9781c0f3a13c530bc12082c8"
+    ],
+    [
+      "source-f4133fe9b6177df834cf184060e844da34420f7c6166bf469bbd24f963fdfd12",
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-119.pdf#page=27",
+      "Reference [11] separately identifies the February 1967 MIT Electrical Engineering M.S. thesis.",
+      6,
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770"
+    ],
+    [
+      "source-b4e8511a8cf4b6ea1317b53072fe6b1fb024d6ee59924a2fc77bf7e238fa75a0",
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+      "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf#page=178",
+      "Griffith’s bibliography independently records the February 1967 Project MAC report, distinct from the December 1968 thesis.",
+      8,
+      "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770"
+    ]
+  ],
+  "publisher_reprint_relation": [
+    "W2048914355",
+    "source-9309c0f1041013e40a2ac32129c9e31cd7ce231349f65db33819f3d77aba670a",
+    "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf#page=3",
+    "Original print reprint is present in the MIT memo container. The review links only its physical pp3–16 (printed 291–304). The separate MIT memo and its addendum retain their own reading scope.",
+    5,
+    "source-9309c0f1041013e40a2ac32129c9e31cd7ce231349f65db33819f3d77aba670a"
+  ],
+  "scope_review": {
+    "note": "notes/expanded/source-98ca76dbe554b0a0565cbaa5ffc4ef2c45dcb20c4fb12a50832bce8cbf32fada.md",
+    "commit": "496a2937c567d1d3914f06e73942cfcc7d1b8fa9",
+    "existing_visual_scope_only": true
+  },
+  "citing_assets": {
+    "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AIM-171.pdf": "c355ba905f39153e480d3cca79fa3efd5ed9453044861be4ea3f0319b00f3ac2",
+    "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-228.pdf": "e55f0aff59d29a4750bec181915f32deb44b506b07ed50867751fc3e1f5e19bd",
+    "https://bitsavers.trailing-edge.com/pdf/mit/ai/aim/AITR-230.pdf": "06e471738e1f0f73f56c3dd83d6859548fd04ae0090d9fa04612b9b75f722abb"
+  }
+}

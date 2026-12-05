@@ -1,0 +1,90 @@
+{
+  "full_text_reviews": [
+    {
+      "work_id": "source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e",
+      "source_sha256": "147d355dbbf8d43136e43bfe56ebeafa3e97525b694f220aecb8c909e54a0c12",
+      "total_chunks": 6,
+      "depth": 5,
+      "pin": null,
+      "note": "notes/expanded/source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e.md",
+      "resource": "https://arxiv.org/pdf/cmp-lg/9404002v1",
+      "reading_checkpoint": "4ad25cce96b44f4e8bfb49fe5eb8f1269340a0a3"
+    },
+    {
+      "work_id": "source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d",
+      "source_sha256": "a6c672e6bffabe8d8fc17dcd6ca84be6e5fa7521fbdf7573bf66c103f4463022",
+      "total_chunks": 4,
+      "depth": 6,
+      "pin": null,
+      "note": "notes/expanded/source-b78b621410dc716b943a39bf17782da5f650b104b4bb847b5c199de8a60e778d.md",
+      "resource": "https://aclanthology.org/J75-4019.pdf",
+      "reading_checkpoint": "880091be51129a523c97a0773a7f2f60410b13cc"
+    },
+    {
+      "work_id": "source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36",
+      "source_sha256": "85e938c0365d69fa457b7efcb008cf12478ceb84a6334bdfcdfbe616f3161f81",
+      "total_chunks": 3,
+      "depth": 7,
+      "pin": null,
+      "note": "notes/expanded/source-b028793a8db01743869527ebbe2b9c1b584131f485b9ecd5c4c8dc56e0826a36.md",
+      "resource": "https://cse.buffalo.edu/~shapiro/Papers/lsg.pdf",
+      "reading_checkpoint": "880091be51129a523c97a0773a7f2f60410b13cc"
+    },
+    {
+      "work_id": "source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6",
+      "source_sha256": "a91ceed99b1e43d76df4ddddb45c910ab9b87613b10cf667d4b522a7d347d007",
+      "total_chunks": 5,
+      "depth": 7,
+      "pin": null,
+      "note": "notes/expanded/source-fe2c64852cb038ffa0ab146223bf22adfd95600c9c7eead8575ceba50ca4b6c6.md",
+      "resource": "https://www.ijcai.org/proceedings/1969/0033.pdf",
+      "reading_checkpoint": "880091be51129a523c97a0773a7f2f60410b13cc"
+    },
+    {
+      "work_id": "source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a",
+      "source_sha256": "d066882ffe48d3539e2ef3c1a5bc469ca57e8f53ec94236e073faacfee1f78c1",
+      "total_chunks": 4,
+      "depth": 7,
+      "pin": null,
+      "note": "notes/expanded/source-159c534b9e7b19fdb59c6f70ea548e4f0d08291329f0c0bf2d9d726aeaa5839a.md",
+      "resource": "https://ijcai.org/proceedings/1973/0057.pdf",
+      "reading_checkpoint": "880091be51129a523c97a0773a7f2f60410b13cc"
+    },
+    {
+      "work_id": "source-695304c51018cafcca43fa367896d69db61bf88800645137a08cda8a1c3a58d6",
+      "source_sha256": "c3202ccd89e0b59555364556a9b956cde2896668bb61515fc2baa78a195336cb",
+      "total_chunks": 4,
+      "depth": 10,
+      "pin": null,
+      "note": "notes/expanded/source-695304c51018cafcca43fa367896d69db61bf88800645137a08cda8a1c3a58d6.md",
+      "resource": "https://hal.science/hal-04102725v6/file/forods-5corr-arxiv.pdf",
+      "reading_checkpoint": "2f33bcf5bda8374ec470e8630571003649cfba95"
+    }
+  ],
+  "report_visual": {
+    "work": "source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d",
+    "sha256": "a534e4164ef4be4f42e21511256ddc0c8f20200c50a72f3b30cac7e39d6e736e",
+    "resource": "https://www.eecs.harvard.edu/~shieber/Biblio/Papers/loebner-rev-5.pdf",
+    "note": "notes/expanded/source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d.md",
+    "physical_pages": 20,
+    "reading_checkpoint": "4ad25cce96b44f4e8bfb49fe5eb8f1269340a0a3"
+  },
+  "typed_references": [
+    [
+      "source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d",
+      "https://doi.org/10.1093/mind/LIX.236.433",
+      "https://www.eecs.harvard.edu/~shieber/Biblio/Papers/loebner-rev-5.pdf#page=20",
+      "Revision 5 physical p20 reference [28] names the exact October 1950 Mind journal article at pp433–460.",
+      5,
+      "W2001771035"
+    ],
+    [
+      "source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e",
+      "https://doi.org/10.1093/mind/LIX.236.433",
+      "https://arxiv.org/pdf/cmp-lg/9404002v1#page=20",
+      "Revision 6 physical p20 independently names the same original under its Turing 1950 entry.",
+      5,
+      "W2001771035"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+resource	work_id	sha256	disposition
+https://files.eric.ed.gov/fulltext/ED276754.pdf			HTTP 404. ERIC catalogue and UCSD report PDF retained separately.
+https://pubs.aip.org/asa/jasa/article-pdf/83/4/1615/11775674/1615_1_online.pdf	W2046432185		HTTP 403. ITU hosts all 12 journal pages of the original article.
+https://crl.ucsd.edu/~elman/Papers/Elman_Zipser-JASA1988.pdf	W2046432185		HTTP 404 from the author publication list link.
+https://stanford.edu/~jlmcc/papers/PDP/Chapter8.pdf			HTTP 403. The verified University of Toronto scan has no extractable text.
+https://apps.dtic.mil/sti/pdfs/ADA259504.pdf	W1554027614		HTTP 403. Official registration relates to the separate unresolved CRL citation.
+https://www.cs.utoronto.ca/~hinton/absps/pdp3.pdf	source-34ebfefd05a35412c43d3cadc99ade1893239d79ed1624284f3d027eb4a94520	f1f98886a8f6c80584505aededc48c2f039d32d5e0af44058a99f8eaa4d52b55	33 page visually identified scan, awaiting body review.
+https://www.cs.utoronto.ca/~hinton/absps/pdp8.pdf	source-0dc6b02ffd3a8f7f1ca9783f33e51205484f4dcbf82d7670a49a24e621577f29	e07ac110beb11000d9201b37d0203cd7a45c53f2a10519600b42772907e27d62	46 page visually identified scan, awaiting body review.
+https://stanford.edu/~jlmcc/papers/PublicationFiles/80-89_Add_To_ONLINE_Pubs/Servan-ScheiberCleeremansMcClelland89EncodingSequentialStruct.pdf	source-e24ff103a699fb18e1d0512efce9d96c3c32a72efe095094d936c82608c65fe7	f8c9f8139320cf6e795c71de4121b8d1f1b38df3bba7f7a7f9a7535a0bcd5e5e	37 page visually identified scan, awaiting body review.
+https://cseweb.ucsd.edu/~gary/PAPER-SUGGESTIONS/Jordan-TR-8604-OCRed.pdf	source-49f945fa59b414a3d83c8ece13f32e20ce25eed44cdcb747d51b37a639f1b416	d6a826e5fc44d07c8c8fc07db8913230afb9a88d907b304c3241233ca883c2ec	14 prepared text chunks for the verified rendition.
+https://ninova.itu.edu.tr/en/courses/institute-of-science-and-technology/1032/bym-513/ekkaynaklar?g870594=	W2046432185	5bb9729ed3ecc70638c3fb18cda227996f3d5dc935a2d664c3487f48447e2d85	6 prepared text chunks for the verified rendition.
+https://languagelog.ldc.upenn.edu/myl/Lashley1951.pdf	source-c23b5664c7396cb0168102be46b76651704b0d6427709dc03ba3ef8e4295e1f8	c7b205131e9e9cdad1621e08847a93dd007e4e43db8ea39858c8f7f9b0aec732	11 prepared text chunks for the verified rendition.
+https://dipot.ulb.ac.be/dspace/bitstream/2013/226486/4/95f9d551-cb52-4fcc-a196-ff4bc35566ed.txt	source-b503433e07b1a83943794af12743d760263509f657ac2abcb345423a5ee32e05	001794244eef985476c7a97c02de79bd9725a682b79282f518e2a14f1dc132e2	8 prepared text chunks for the verified rendition.
+https://stanford.edu/~jlmcc/papers/PDP/Chapter3.pdf	source-d7c92150d3356d7a407d870c7376578ea2486f5c6f5166bb4e2e2049f9517c85	d0760f867d84a95ca5f5e9b1fa0a0603cfdae58dbb8868fe5f14d66f51163f81	9 prepared text chunks for the verified rendition.

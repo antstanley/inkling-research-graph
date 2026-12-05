@@ -1,0 +1,95 @@
+{
+  "sources": {
+    "https://arxiv.org/pdf/2303.08774v6": {
+      "sha256": "c33a66dadca2388d7b172d6293b00dc32b71110c6f38fafe0d41112e61be7774",
+      "pages": 100,
+      "bytes": 5245564,
+      "index_work": "W4327810158"
+    },
+    "https://cdn.openai.com/papers/gpt-4.pdf": {
+      "sha256": "c971832d0583a2854ff339ed34a6490df82d47126bff533a87eb0cfaea4885c7",
+      "pages": 100,
+      "bytes": 5229908,
+      "index_work": "source-227c865a2154436efcc7e3ab5be33c2b835c5e0c140a5e444fe7bd8bf3c64c55"
+    },
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf": {
+      "sha256": "ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004",
+      "pages": 60,
+      "bytes": 1014552,
+      "index_work": "source-ebab6e05661645c5bcea79679d56edefc20fcd7f04860b44ff75c697a32c48a8"
+    }
+  },
+  "scope": [
+    [
+      "W4327810158",
+      "https://doi.org/10.1145/3531146.3533088",
+      "https://arxiv.org/pdf/2303.08774v6#page=72",
+      "System Card reference [24] prints Weidinger et al.’s exact FAccT 2022 title and pages 214–229.",
+      2,
+      "W4283170666"
+    ],
+    [
+      "W4327810158",
+      "https://arxiv.org/abs/2112.04359v1",
+      "https://arxiv.org/pdf/2303.08774v6#page=71",
+      "System Card reference [6] prints the distinct December 2021 preprint title and John Mellor as second author. arXiv records a sole v1.",
+      2,
+      "W4226112058"
+    ],
+    [
+      "source-227c865a2154436efcc7e3ab5be33c2b835c5e0c140a5e444fe7bd8bf3c64c55",
+      "https://doi.org/10.1145/3531146.3533088",
+      "https://cdn.openai.com/papers/gpt-4.pdf#page=72",
+      "System Card reference [24] prints Weidinger et al.’s exact FAccT 2022 title and pages 214–229.",
+      3,
+      "W4283170666"
+    ],
+    [
+      "source-227c865a2154436efcc7e3ab5be33c2b835c5e0c140a5e444fe7bd8bf3c64c55",
+      "https://arxiv.org/abs/2112.04359v1",
+      "https://cdn.openai.com/papers/gpt-4.pdf#page=71",
+      "System Card reference [6] prints the distinct December 2021 preprint title and John Mellor as second author. arXiv records a sole v1.",
+      3,
+      "W4226112058"
+    ],
+    [
+      "source-ebab6e05661645c5bcea79679d56edefc20fcd7f04860b44ff75c697a32c48a8",
+      "https://doi.org/10.1145/3531146.3533088",
+      "https://cdn.openai.com/papers/gpt-4-system-card.pdf#page=32",
+      "System Card reference [24] prints Weidinger et al.’s exact FAccT 2022 title and pages 214–229.",
+      3,
+      "W4283170666"
+    ],
+    [
+      "source-ebab6e05661645c5bcea79679d56edefc20fcd7f04860b44ff75c697a32c48a8",
+      "https://arxiv.org/abs/2112.04359v1",
+      "https://cdn.openai.com/papers/gpt-4-system-card.pdf#page=31",
+      "System Card reference [6] prints the distinct December 2021 preprint title and John Mellor as second author. arXiv records a sole v1.",
+      3,
+      "W4226112058"
+    ],
+    [
+      "W4327810158",
+      "source-227c865a2154436efcc7e3ab5be33c2b835c5e0c140a5e444fe7bd8bf3c64c55",
+      "https://cdn.openai.com/papers/gpt-4.pdf#page=1",
+      "Separate first-party 100-page combined PDF. Its opening identifies the 27 March 2023 submission; both PDF renditions contain a System Card appendix.",
+      2,
+      "source-227c865a2154436efcc7e3ab5be33c2b835c5e0c140a5e444fe7bd8bf3c64c55"
+    ],
+    [
+      "W4327810158",
+      "source-ebab6e05661645c5bcea79679d56edefc20fcd7f04860b44ff75c697a32c48a8",
+      "https://openai.com/index/gpt-4-research/",
+      "OpenAI links the arXiv paper and the separately downloadable standalone System Card from the same release page.",
+      2,
+      "source-ebab6e05661645c5bcea79679d56edefc20fcd7f04860b44ff75c697a32c48a8"
+    ]
+  ],
+  "openai_landing": "https://openai.com/index/gpt-4-research/",
+  "openai_landing_sha256": "60784c63d0b8ec5f1f028db75b7e8aec95a6580a3989cfa94e3ba0efe0bd01aa",
+  "html_review_scope": {
+    "url": "https://arxiv.org/html/2303.08774v6",
+    "sha256": "90b0c000d917dba02d604e1aae19c789b938dd7e9a6cad405e5ab793741038c4",
+    "coverage": "The arXiv v6 HTML rendering omits the appended System Card found in the exact PDF."
+  }
+}

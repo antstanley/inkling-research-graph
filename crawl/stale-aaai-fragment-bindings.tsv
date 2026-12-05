@@ -1,0 +1,3 @@
+archived_citing_identifier	citing_note	doi_fragment	older_locator	source_sha256	verified_doi	verified_physical_locator	actual_reference
+doi:10.48550/arXiv.2310.05209	notes/expanded/W4387559790.md	doi:10.1609/aaai	https://arxiv.org/pdf/2310.05209v2#page=25	c1bc6b0e916cfd8d8aa5f046b174f91b7305e367c3de70d5fab19a6d6784df17	https://doi.org/10.1609/aaai.v34i05.6239	https://arxiv.org/pdf/2310.05209v2#page=10	PIQA
+doi:10.48550/arXiv.2310.05209	notes/expanded/W4387559790.md	doi:10.1609/aaai.v34i05	https://arxiv.org/pdf/2310.05209v2#page=29	c1bc6b0e916cfd8d8aa5f046b174f91b7305e367c3de70d5fab19a6d6784df17	https://doi.org/10.1609/aaai.v34i05.6399	https://arxiv.org/pdf/2310.05209v2#page=14	WinoGrande

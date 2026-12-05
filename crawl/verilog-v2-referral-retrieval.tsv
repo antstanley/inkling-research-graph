@@ -1,0 +1,8 @@
+work_id	resource	sha256	prepared_chunks	scope
+W2795143051	https://haoxintu.github.io/files/7-code2vec%20Learning%20Distributed%20Representations%20of%20Code.pdf	9254e95fa0e1d123a6b884d638e70079e40da895f625f722e36d1cb45acf6b4d	12	Exact primary text plan.
+W347636100	https://arcoresearch.com/wp-content/uploads/2015_Book_AppliedReconfigurableComputing.pdf	c592111e7f506af22e981d42cecaec6bc51807550beeaa52c056ea1e04d93824	3	Exact primary text plan.
+source-8f28cd79e4613a889be424f04f180bc99975f352667ce87240659ff486d2d005	https://arxiv.org/pdf/2309.07544v1	a4dd8189c40063594c3141554acf42fdba0046b560a43961882817149a7c81f9	5	Exact primary text plan.
+W347636100	https://link.springer.com/content/pdf/10.1007/978-3-319-16214-0_42.pdf	9869348508d246cfc11cba25ac37c7ae56aec41e78b17bdc5a651b5deb3c01b3	0	HTTP 200 publisher preview HTML. The chapter was recovered independently in physical pages 461–470 of the verified proceedings.
+W4389166737	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10323812		0	HTTP 418. The separate September preprint is the verified readable edition.
+W4400582844	https://dl.acm.org/doi/pdf/10.1145/3643757		0	HTTP 403. The exact FSE article remains unread.
+W2795143051	https://api.openalex.org/works/W2964150020	68ebe3dc746e86419bf0230748712ab204d05f137ae44073b9132a3a529c8d00	0	OpenAlex returns this canonical index work for old W2964150020. Prior publication DOI unchanged.

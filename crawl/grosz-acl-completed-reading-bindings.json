@@ -1,0 +1,54 @@
+{
+  "verified_full_text_records": [
+    {
+      "work_id": "W2124102576",
+      "source_sha256": "d437d7c8f33134873dd706272ccfac15116938f777e5b27ef25cefd247b6e8c8",
+      "resource": "https://aclanthology.org/P83-1020.pdf",
+      "total_chunks": 6,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/W2124102576.md",
+      "reading_checkpoint": "07f880738c600f46d2f66f9c7a4c3b675c8a49bd"
+    },
+    {
+      "work_id": "W2125651364",
+      "source_sha256": "2fcccd91274d7409fb6afe7f9b1245c8a536aa960af8714933005d9fbc34da9c",
+      "resource": "https://aclanthology.org/P84-1085.pdf",
+      "total_chunks": 5,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/W2125651364.md",
+      "reading_checkpoint": "07f880738c600f46d2f66f9c7a4c3b675c8a49bd"
+    },
+    {
+      "work_id": "W2158467128",
+      "source_sha256": "895b0061cb9da9225cba58027fa50bd202ce36b40a0ffe7505ed4d8cbb7e92fb",
+      "resource": "https://aclanthology.org/P85-1007.pdf",
+      "total_chunks": 7,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/W2158467128.md",
+      "reading_checkpoint": "07f880738c600f46d2f66f9c7a4c3b675c8a49bd"
+    },
+    {
+      "work_id": "W2145054858",
+      "source_sha256": "d72d9ffe6fa3f54ef19ee2e591bf7ba196226ba82a1270392108a49d8c993dfe",
+      "resource": "https://aclanthology.org/P86-1021.pdf",
+      "total_chunks": 5,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/W2145054858.md",
+      "reading_checkpoint": "07f880738c600f46d2f66f9c7a4c3b675c8a49bd"
+    },
+    {
+      "work_id": "W1521314354",
+      "source_sha256": "dc4ca52aa26d118b7f061feb0a1c544ffce6578a9b370c72f1839862cd4e6c2c",
+      "resource": "https://aclanthology.org/J81-1001.pdf",
+      "total_chunks": 8,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/W1521314354.md",
+      "reading_checkpoint": "07f880738c600f46d2f66f9c7a4c3b675c8a49bd"
+    }
+  ]
+}

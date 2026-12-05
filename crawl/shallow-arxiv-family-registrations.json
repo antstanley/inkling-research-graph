@@ -1,0 +1,526 @@
+[
+  {
+    "work_id": "doi:10.48550/arXiv.2006.04768",
+    "first_observed_depth": 2,
+    "canonical_family_landing": "https://arxiv.org/abs/2006.04768",
+    "doi": "10.48550/arXiv.2006.04768",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2006.04768",
+    "authority_date": "Tue, 01 Dec 2026 04:38:39 GMT",
+    "authority_sha256": "4db61cc845ade349c219009d29d07b4c8b086fe3bd8d16db57a0784b3e7f1551",
+    "registration_title": "Linformer: Self-Attention with Linear Complexity",
+    "registered_authors": [
+      "Wang, Sinong",
+      "Li, Belinda Z.",
+      "Khabsa, Madian",
+      "Fang, Han",
+      "Ma, Hao"
+    ],
+    "publication_year": 2020,
+    "registered_revisions": [
+      {
+        "submitted": "2020-06-08",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2020-06-09",
+        "revision": "v2"
+      },
+      {
+        "submitted": "2020-06-14",
+        "revision": "v3"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.1911.03587",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/1911.03587",
+    "doi": "10.48550/arXiv.1911.03587",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.1911.03587",
+    "authority_date": "Tue, 01 Dec 2026 04:38:39 GMT",
+    "authority_sha256": "f1c88bbee39a28b24d3b9cf40002fb09553ef4cacea98c4c0a30c41b6f60d38f",
+    "registration_title": "How Decoding Strategies Affect the Verifiability of Generated Text",
+    "registered_authors": [
+      "Massarelli, Luca",
+      "Petroni, Fabio",
+      "Piktus, Aleksandra",
+      "Ott, Myle",
+      "Rocktäschel, Tim",
+      "Plachouras, Vassilis",
+      "Silvestri, Fabrizio",
+      "Riedel, Sebastian"
+    ],
+    "publication_year": 2019,
+    "registered_revisions": [
+      {
+        "submitted": "2019-11-09",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2020-09-29",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2004.07159",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2004.07159",
+    "doi": "10.48550/arXiv.2004.07159",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2004.07159",
+    "authority_date": "Tue, 01 Dec 2026 04:38:39 GMT",
+    "authority_sha256": "ff9e32dcd54d97556fb006b30463d13838ec225adec5148717b07e82c7454074",
+    "registration_title": "PALM: Pre-training an Autoencoding&amp;Autoregressive Language Model for Context-conditioned Generation",
+    "registered_authors": [
+      "Bi, Bin",
+      "Li, Chenliang",
+      "Wu, Chen",
+      "Yan, Ming",
+      "Wang, Wei",
+      "Huang, Songfang",
+      "Huang, Fei",
+      "Si, Luo"
+    ],
+    "publication_year": 2020,
+    "registered_revisions": [
+      {
+        "submitted": "2020-04-14",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2020-09-20",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2004.07202",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2004.07202",
+    "doi": "10.48550/arXiv.2004.07202",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2004.07202",
+    "authority_date": "Tue, 01 Dec 2026 04:38:40 GMT",
+    "authority_sha256": "9d3686b98b5f7c05d9c7913b4e7392d9bfb2cf927c38c06f6a2e9e6613dba025",
+    "registration_title": "Entities as Experts: Sparse Memory Access with Entity Supervision",
+    "registered_authors": [
+      "Févry, Thibault",
+      "Soares, Livio Baldini",
+      "FitzGerald, Nicholas",
+      "Choi, Eunsol",
+      "Kwiatkowski, Tom"
+    ],
+    "publication_year": 2020,
+    "registered_revisions": [
+      {
+        "submitted": "2020-04-15",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2020-10-06",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2004.07347",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2004.07347",
+    "doi": "10.48550/arXiv.2004.07347",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2004.07347",
+    "authority_date": "Tue, 01 Dec 2026 04:38:40 GMT",
+    "authority_sha256": "d1e3a3f5fd66d615c2e171bdd6d6632f6f3d8a5b2587b0b960969062635f5f0c",
+    "registration_title": "HybridQA: A Dataset of Multi-Hop Question Answering over Tabular and Textual Data",
+    "registered_authors": [
+      "Chen, Wenhu",
+      "Zha, Hanwen",
+      "Chen, Zhiyu",
+      "Xiong, Wenhan",
+      "Wang, Hong",
+      "Wang, William"
+    ],
+    "publication_year": 2020,
+    "registered_revisions": [
+      {
+        "submitted": "2020-04-15",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2020-10-06",
+        "revision": "v2"
+      },
+      {
+        "submitted": "2021-05-11",
+        "revision": "v3"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2004.14503",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2004.14503",
+    "doi": "10.48550/arXiv.2004.14503",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2004.14503",
+    "authority_date": "Tue, 01 Dec 2026 04:38:40 GMT",
+    "authority_sha256": "a81dddde98654bdef90774bd7967125e791ed6079dcf7e62a500224ac1194a28",
+    "registration_title": "Zero-shot Neural Passage Retrieval via Domain-targeted Synthetic Question Generation",
+    "registered_authors": [
+      "Ma, Ji",
+      "Korotkov, Ivan",
+      "Yang, Yinfei",
+      "Hall, Keith",
+      "McDonald, Ryan"
+    ],
+    "publication_year": 2020,
+    "registered_revisions": [
+      {
+        "submitted": "2020-04-29",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2021-01-23",
+        "revision": "v2"
+      },
+      {
+        "submitted": "2021-01-27",
+        "revision": "v3"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2205.12035",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2205.12035",
+    "doi": "10.48550/arXiv.2205.12035",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2205.12035",
+    "authority_date": "Tue, 01 Dec 2026 04:38:41 GMT",
+    "authority_sha256": "047010e3f512d6162b6a7baca06fbe1504dbe7aa2054457a8acd4f2a2b05f9d2",
+    "registration_title": "RetroMAE: Pre-Training Retrieval-oriented Language Models Via Masked Auto-Encoder",
+    "registered_authors": [
+      "Xiao, Shitao",
+      "Liu, Zheng",
+      "Shao, Yingxia",
+      "Cao, Zhao"
+    ],
+    "publication_year": 2022,
+    "registered_revisions": [
+      {
+        "submitted": "2022-05-24",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2022-10-17",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2303.04226",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2303.04226",
+    "doi": "10.48550/arXiv.2303.04226",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2303.04226",
+    "authority_date": "Tue, 01 Dec 2026 04:38:41 GMT",
+    "authority_sha256": "881438681b68574ac5ecb1a1cd8b8fffca223befef8fd1531cc90fe6c0df2d22",
+    "registration_title": "A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT",
+    "registered_authors": [
+      "Cao, Yihan",
+      "Li, Siyu",
+      "Liu, Yixin",
+      "Yan, Zhiling",
+      "Dai, Yutong",
+      "Yu, Philip S.",
+      "Sun, Lichao"
+    ],
+    "publication_year": 2023,
+    "registered_revisions": [
+      {
+        "submitted": "2023-03-07",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2305.14251",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2305.14251",
+    "doi": "10.48550/arXiv.2305.14251",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2305.14251",
+    "authority_date": "Tue, 01 Dec 2026 04:38:41 GMT",
+    "authority_sha256": "c8dcf594126c87ab22dc19ab10841fb2df75e63ffa3270a6de6f40adfbdf8841",
+    "registration_title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "registered_authors": [
+      "Min, Sewon",
+      "Krishna, Kalpesh",
+      "Lyu, Xinxi",
+      "Lewis, Mike",
+      "Yih, Wen-tau",
+      "Koh, Pang Wei",
+      "Iyyer, Mohit",
+      "Zettlemoyer, Luke",
+      "Hajishirzi, Hannaneh"
+    ],
+    "publication_year": 2023,
+    "registered_revisions": [
+      {
+        "submitted": "2023-05-23",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2023-10-11",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2402.10787",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2402.10787",
+    "doi": "10.48550/arXiv.2402.10787",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2402.10787",
+    "authority_date": "Tue, 01 Dec 2026 04:38:42 GMT",
+    "authority_sha256": "a8f62ffcbd73b8025d96878dbc48d7f8dac29312e3954b9d3ae5db4e82edc912",
+    "registration_title": "Squat: Quant Small Language Models on the Edge",
+    "registered_authors": [
+      "Shen, Xuan",
+      "Dong, Peiyan",
+      "Kong, Zhenglun",
+      "Gong, Yifan",
+      "Yang, Changdi",
+      "Han, Zhaoyang",
+      "Xie, Yanyue",
+      "Lu, Lei",
+      "Lyu, Cheng",
+      "Wu, Chao",
+      "Wang, Yanzhi",
+      "Zhao, Pu"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-02-16",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2025-07-01",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2404.10838",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2404.10838",
+    "doi": "10.48550/arXiv.2404.10838",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2404.10838",
+    "authority_date": "Tue, 01 Dec 2026 04:38:42 GMT",
+    "authority_sha256": "f9792c6c97e560e71f836893f617d9e813645f060701b4ba1712f4b35f2db554",
+    "registration_title": "Dynamic Self-adaptive Multiscale Distillation from Pre-trained Multimodal Large Model for Efficient Cross-modal Representation Learning",
+    "registered_authors": [
+      "Liang, Zhengyang",
+      "Liang, Meiyu",
+      "Huang, Wei",
+      "Li, Yawen",
+      "Xue, Zhe"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-04-16",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2408.08927",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2408.08927",
+    "doi": "10.48550/arXiv.2408.08927",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2408.08927",
+    "authority_date": "Tue, 01 Dec 2026 04:38:42 GMT",
+    "authority_sha256": "2dad867c9e0016078f39c8c1c0e4a0f8b59f2932ab003ba96898982cc54fd889",
+    "registration_title": "VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool",
+    "registered_authors": [
+      "Ho, Chia-Tung",
+      "Ren, Haoxing",
+      "Khailany, Brucek"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-08-15",
+        "revision": "v1"
+      },
+      {
+        "submitted": "2025-03-05",
+        "revision": "v2"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2410.07265",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2410.07265",
+    "doi": "10.48550/arXiv.2410.07265",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2410.07265",
+    "authority_date": "Tue, 01 Dec 2026 04:38:43 GMT",
+    "authority_sha256": "a81dc2f065507fb65ceb2a127fbebc2e829f2d00c5fe78f8ee888dc1fee5268f",
+    "registration_title": "A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models",
+    "registered_authors": [
+      "Guo, Cong",
+      "Cheng, Feng",
+      "Du, Zhixu",
+      "Kiessling, James",
+      "Ku, Jonathan",
+      "Li, Shiyu",
+      "Li, Ziru",
+      "Ma, Mingyuan",
+      "Molom-Ochir, Tergel",
+      "Morris, Benjamin",
+      "Shan, Haoxuan",
+      "Sun, Jingwei",
+      "Wang, Yitu",
+      "Wei, Chiyue",
+      "Wu, Xueying",
+      "Wu, Yuhao",
+      "Yang, Hao Frank",
+      "Zhang, Jingyang",
+      "Zhang, Junyao",
+      "Zheng, Qilin",
+      "Zhou, Guanglei",
+      "Hai",
+      "Li",
+      "Chen, Yiran"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-10-08",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2410.16942",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2410.16942",
+    "doi": "10.48550/arXiv.2410.16942",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2410.16942",
+    "authority_date": "Tue, 01 Dec 2026 04:38:43 GMT",
+    "authority_sha256": "0bc804b8bf2751bd4e2a7cc99d5b9b690b7ae4dd8ea407f08c9cc5667f93d1ee",
+    "registration_title": "DiP-GO: A Diffusion Pruner via Few-step Gradient Optimization",
+    "registered_authors": [
+      "Zhu, Haowei",
+      "Tang, Dehua",
+      "Liu, Ji",
+      "Lu, Mingjie",
+      "Zheng, Jintu",
+      "Peng, Jinzhang",
+      "Li, Dong",
+      "Wang, Yu",
+      "Jiang, Fan",
+      "Tian, Lu",
+      "Tiwari, Spandan",
+      "Sirasao, Ashish",
+      "Yong, Jun-Hai",
+      "Wang, Bin",
+      "Barsoum, Emad"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-10-22",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2411.17712",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2411.17712",
+    "doi": "10.48550/arXiv.2411.17712",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2411.17712",
+    "authority_date": "Tue, 01 Dec 2026 04:38:43 GMT",
+    "authority_sha256": "635581846aaab389c8b8f5b27f9ea6359520655d5dade01df7fc6a043a7f5c3d",
+    "registration_title": "Generative AI on the Edge: Architecture and Performance Evaluation",
+    "registered_authors": [
+      "Nezami, Zeinab",
+      "Hafeez, Maryam",
+      "Djemame, Karim",
+      "Zaidi, Syed Ali Raza"
+    ],
+    "publication_year": 2024,
+    "registered_revisions": [
+      {
+        "submitted": "2024-11-18",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2501.05680",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2501.05680",
+    "doi": "10.48550/arXiv.2501.05680",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2501.05680",
+    "authority_date": "Tue, 01 Dec 2026 04:38:44 GMT",
+    "authority_sha256": "33cdb8a4e5fcd4085eae0d6f82d96d5d135388655495ac4bb94477d24d091862",
+    "registration_title": "EXION: Exploiting Inter- and Intra-Iteration Output Sparsity for Diffusion Models",
+    "registered_authors": [
+      "Heo, Jaehoon",
+      "Putra, Adiwena",
+      "Yoon, Jieon",
+      "Yune, Sungwoong",
+      "Lee, Hangyeol",
+      "Kim, Ji-Hoon",
+      "Kim, Joo-Young"
+    ],
+    "publication_year": 2025,
+    "registered_revisions": [
+      {
+        "submitted": "2025-01-10",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  },
+  {
+    "work_id": "doi:10.48550/arXiv.2501.09464",
+    "first_observed_depth": 3,
+    "canonical_family_landing": "https://arxiv.org/abs/2501.09464",
+    "doi": "10.48550/arXiv.2501.09464",
+    "authority": "https://api.datacite.org/dois/10.48550/arXiv.2501.09464",
+    "authority_date": "Tue, 01 Dec 2026 04:38:44 GMT",
+    "authority_sha256": "6636f35d6448903a5d6d76ea5831cba66015e45de552bc99c082677048d1acbe",
+    "registration_title": "Pruning for Sparse Diffusion Models based on Gradient Flow",
+    "registered_authors": [
+      "Wan, Ben",
+      "Zheng, Tianyi",
+      "Chen, Zhaoyu",
+      "Wang, Yuxiao",
+      "Wang, Jia"
+    ],
+    "publication_year": 2025,
+    "registered_revisions": [
+      {
+        "submitted": "2025-01-16",
+        "revision": "v1"
+      }
+    ],
+    "source_scope": "Unversioned arXiv family registration. The title and contributor list are those currently registered. Exact reading or earlier citations use their independently verified revision records."
+  }
+]

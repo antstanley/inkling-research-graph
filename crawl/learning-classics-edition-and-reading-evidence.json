@@ -1,0 +1,88 @@
+{
+  "reading_checkpoint": "13f43adc7aebb89a1b3782e179cc5429cb35bfe3",
+  "author_source_sha256": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+  "full_text_facsimiles": [
+    {
+      "work_id": "source-37a85ad7e2d35dd37ecb757f96a944d4fddace746d0b6c55be29072cff1459da",
+      "resource": "https://homepages.math.uic.edu/~lreyzin/papers/angluin88.pdf",
+      "source_sha256": "2662d43f8a34689886a3e2f2b266e5c0f1059a66b30759a3c8366a6f37d2dd8c",
+      "total_chunks": 6,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/source-37a85ad7e2d35dd37ecb757f96a944d4fddace746d0b6c55be29072cff1459da.md",
+      "physical_pages": 24,
+      "bytes": 1445221,
+      "canonical": "W2139709458"
+    },
+    {
+      "work_id": "source-ff98c71dddd5aef2a3903db88beda83a3aa42751c7763b80f9dcb7190bea4895",
+      "resource": "https://courses.grainger.illinois.edu/ece544na/fa2014/valiant84.pdf",
+      "source_sha256": "381ee2e774542ccec25db2e8ed59e29c67e6dd106430e90bdd2debd50df558db",
+      "total_chunks": 6,
+      "depth": 4,
+      "pin": null,
+      "note": "notes/expanded/source-ff98c71dddd5aef2a3903db88beda83a3aa42751c7763b80f9dcb7190bea4895.md",
+      "physical_pages": 9,
+      "bytes": 802152,
+      "canonical": "W4238893454"
+    }
+  ],
+  "gold_visual": {
+    "source": "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a",
+    "resource": "https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf",
+    "sha256": "91b712ff8d7fcae7624134b0c6f19757bd3581ed89d7f6a71afda20d3b5acb13",
+    "reviewed_pages": 28,
+    "note": "notes/expanded/source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a.md",
+    "p20_render_sha256": "02128506057729e9bc5f6ad3a1b4b525d5a1401369bf9c03af29572b0b0e156e"
+  },
+  "scoped_relationships": [
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://doi.org/10.1007/BF00116828",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=19",
+      "Beyond names Angluin, Machine Learning 2(4):319–342 (1988). The Kluwer imprint spans the same folios in the captured facsimile.",
+      3,
+      "W2139709458"
+    ],
+    [
+      "W2139709458",
+      "source-37a85ad7e2d35dd37ecb757f96a944d4fddace746d0b6c55be29072cff1459da",
+      "https://homepages.math.uic.edu/~lreyzin/papers/angluin88.pdf#page=1",
+      "Original Kluwer journal facsimile hosted by UIC. The publisher PDF route with identifier 10.1023/A:1022821128753 shows the same title, author and 1988 imprint.",
+      4,
+      "source-37a85ad7e2d35dd37ecb757f96a944d4fddace746d0b6c55be29072cff1459da"
+    ],
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://doi.org/10.1145/1968.1972",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=20",
+      "Beyond gives Valiant, CACM 27(11):1134–1142. The November 1984 journal and the conference rendition have separate identifiers.",
+      3,
+      "W4238893454"
+    ],
+    [
+      "W4238893454",
+      "source-ff98c71dddd5aef2a3903db88beda83a3aa42751c7763b80f9dcb7190bea4895",
+      "https://courses.grainger.illinois.edu/ece544na/fa2014/valiant84.pdf#page=1",
+      "Original ACM journal folios pp1134–1142 in the University of Illinois course facsimile.",
+      4,
+      "source-ff98c71dddd5aef2a3903db88beda83a3aa42751c7763b80f9dcb7190bea4895"
+    ],
+    [
+      "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a",
+      "https://doi.org/10.1016/S0019-9958(64)90223-2",
+      "https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf#page=20",
+      "Gold p466 cites Solomonoff 1964 in one printed entry and gives Part I pp1–22.",
+      4,
+      "W4213350211"
+    ],
+    [
+      "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a",
+      "https://doi.org/10.1016/S0019-9958(64)90131-7",
+      "https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf#page=20",
+      "The same printed Gold entry gives separate Part II pp224–254.",
+      4,
+      "W2135625884"
+    ]
+  ]
+}

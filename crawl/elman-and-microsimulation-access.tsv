@@ -1,0 +1,7 @@
+work	locator	proof_sha256	disposition
+W2110485445	https://gwern.net/doc/ai/nn/rnn/1990-elman.pdf	e2967c704c68f8bd9d8dc6c60760fb17d77a3082007beaadea9a654c67aaf8c5	Exact issue-format 33-page journal facsimile, eight extracted chunks prepared.
+W2110485445	https://people.engr.tamu.edu/rgutier/web_courses/cpsc636_s10/elman1990findStructureTime.pdf	5d2674525c99b90ef92fb897505401053290bb2513af0449c54ec2653ce37fa9	Differently paginated 28-page retypeset rendition kept separate.
+W2110485445	https://onlinelibrary.wiley.com/doi/pdfdirect/10.1207/s15516709cog1402_1	058d470ac46f642a22dc164cb61578a123ad94a3e88a0a3ac484a4cf4e7c2ca9	Official PDF URL returned HTTP 403.
+W2110485445	https://api.crossref.org/works/10.1016/0364-0213%2890%2990002-e	9815d93dedc83fda09e9bb741a35ea2302ce933cef2e94e3a53c006ac4d791cb	Registrar redirect establishes exact alternate DOI.
+W3129944669	https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781118589397.ch8	36d249efa7032074d35f02f2b8913207b4716442d27848d05d977198931a8078	Exact Wiley chapter PDF returned HTTP 403.
+W69220972	https://www.jstor.org/stable/pdf/2137526.pdf	32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea	HTTP 200 client challenge. Publisher issue and DOI identify the article independently.

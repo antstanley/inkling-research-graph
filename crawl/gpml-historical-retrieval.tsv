@@ -1,0 +1,10 @@
+work_id	resource	sha256	prepared_chunks	disposition
+source-3a75f25ad5d0d89437cbd21c76b5d85c8e563dfb6df4ec2e44f8ffe6d7ff0d9b	https://statistics.berkeley.edu/sites/default/files/tech-reports/638.pdf	24fe18a5be49c936bdb2bb859fdf13187fa4a947d79251405dd404dc3576e97d	8	Pinned primary text
+source-01a7e5035f0d243c62ed2ed81c1fd248a3de2af0df6f7e5f07b3de4e3d3c232a	https://stat.cmu.edu/tr/tr809/tr809.pdf	0610440a8ce57d105fd727f9e965d1fc71923d21efb17366ef7fae4c0f38cd2d	8	Pinned primary text
+W1486089539	https://www.jmlr.org/papers/volume1/collobert01a/collobert01a.pdf	2cf69653f439ebd05290cc03569c96ed8267a51ef509f5e024b87ee4700f7483	4	Pinned primary text
+source-30234c305601f9e9f5ceb8b4bb1d8a6fcbe295a82932f62ad433fba94fd15056	https://mlg.eng.cam.ac.uk/pub/pdf/Ras96b.pdf	9e89b8625b7693d8c9b6413a552c198f3af85d21f1cc5927268e25516c3fd240	31	Pinned primary text
+source-dd7883f22ecb1ce5b1432d2ce91f280c09a5df654ebe7f987a9ecdf248b920ea	https://arxiv.org/pdf/physics/9701026	703a6d1ad34f72bafd26bf1288cbebfb0b1515d3663d0564df6bd85c89e36fc1	7	Pinned primary text
+source-4da2c0ada3037d9b4ae042bff33618a65f5ec9baafcbff72d233f07e4fd79a1e	https://www.cs.toronto.edu/~radford/ftp/mc-gp.pdf	4670d3cd1d5c8cc40800bc8519ae6106cee6f5600e8e2a1b81aaba766434f105	0	Original scan or typeset copy has damaged PDF text mapping. Separate corresponding version 2 prepared.
+source-4da2c0ada3037d9b4ae042bff33618a65f5ec9baafcbff72d233f07e4fd79a1e	https://arxiv.org/pdf/physics/9701026v1		0	HTTP 404. Official arXiv history marks this submission withdrawn.
+source-30234c305601f9e9f5ceb8b4bb1d8a6fcbe295a82932f62ad433fba94fd15056	https://hdl.handle.net/21.11116/0000-0005-F0C0-2		0	HTTP 403. The Max Planck archive labels the item 1997, and byte equivalence with the 1996 thesis remains unverified.
+source-51ebe16eff37f2bdaf53b937b1f727aff4d42bc2c1aa5f29259023b27e4aa0b8	https://nr.no/en/publication/955970/	7b97b543d4713855b3b1981c725cebad54e6f13b6c9dd46500e55d2f59b24c8b	0	Publisher catalogue confirms 1997 second edition. The printed http locator returned 404 when requested over HTTPS with the encoded space.

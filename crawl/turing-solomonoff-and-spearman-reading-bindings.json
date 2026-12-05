@@ -1,0 +1,80 @@
+{
+  "reading_checkpoint": "55dc6ea4f06e8a5d36f72decbde198539961fc79",
+  "complete_source_only_editions": [
+    {
+      "work_id": "source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb",
+      "resource": "https://bytes.usc.edu/cs270/docs/Turing_Paper_1936.pdf",
+      "source_sha256": "a126650c315e998ba96ea8248a60bde0afe60fec3e810acfc2b6c70d3b0e9f36",
+      "depth": 4,
+      "total_chunks": 8,
+      "physical_pages": 36,
+      "bytes": 2198146,
+      "pin": null,
+      "canonical": "W2126160338",
+      "doi": "https://doi.org/10.1112/plms/s2-42.1.230",
+      "scope": "USC public facsimile of original print pp230\u2013265. Physical pp1\u201336. Direct Wiley PDF transport returned HTTP 403.",
+      "native_metadata_sha256": "0a9e29d4f2f557566ed464a006eedcc7e451f3c0db677d91f5ed4b8f76f7bc9d",
+      "note": "notes/expanded/source-d2abcf833da3ece454f0a97a2cfe3b00dc67dd37b43d8b5b9cc11686569728bb.md"
+    },
+    {
+      "work_id": "source-1532642529edf13ce4fe64e1f85d95fc68fa915348088b6938e0836efc30715d",
+      "resource": "https://uvatoc.github.io/docs/bugfix.pdf",
+      "source_sha256": "fd0697ad1d61f894b8b77f3fafc3d833798b43604e6d6810c91bc5e1e0c9b4cf",
+      "depth": 4,
+      "total_chunks": 1,
+      "physical_pages": 3,
+      "bytes": 154376,
+      "pin": null,
+      "canonical": "W2022731279",
+      "doi": "https://doi.org/10.1112/plms/s2-43.6.544",
+      "scope": "University course facsimile of the separately published correction, physical pp1\u20133 and printed pp544\u2013546.",
+      "native_metadata_sha256": "fb0f40f6e3d96f5cf8aaba9d9210536bc38e997215d04cc1b6afcfd8df799e64",
+      "note": "notes/expanded/source-1532642529edf13ce4fe64e1f85d95fc68fa915348088b6938e0836efc30715d.md"
+    },
+    {
+      "work_id": "source-2e48e95df874e2691d8474378965efb49693b5b3c57962acd5c4d76f0f67e8ec",
+      "resource": "https://www.raysolomonoff.com/publications/1964pt1.pdf",
+      "source_sha256": "bad9d0d3e7c889d35df94b2738f4c2e3a7648901bd6b78198897d4992f9b5e0c",
+      "depth": 4,
+      "total_chunks": 6,
+      "physical_pages": 22,
+      "bytes": 1200086,
+      "pin": null,
+      "canonical": "W4213350211",
+      "doi": "https://doi.org/10.1016/S0019-9958(64)90223-2",
+      "scope": "Author-hosted exact original March 1964 print, with the journal imprint and continuous printed pp1\u201322.",
+      "native_metadata_sha256": "5b84406258d6e0dc75e5a59ece37acb788bc383f2d3f374a9db5bc5aca5ec299",
+      "note": "notes/expanded/source-2e48e95df874e2691d8474378965efb49693b5b3c57962acd5c4d76f0f67e8ec.md"
+    },
+    {
+      "work_id": "source-5b8a16963a9da5688de4029cf47c8111fea86cfebb6f372802f74e1bd6ba177c",
+      "resource": "https://www.raysolomonoff.com/publications/1964pt2.pdf",
+      "source_sha256": "775445c339b9e41d792678722b42ce7714233b2bf0dcb8ddf57ac1da1b7cda30",
+      "depth": 4,
+      "total_chunks": 7,
+      "physical_pages": 27,
+      "bytes": 211625,
+      "pin": null,
+      "canonical": "W2135625884",
+      "doi": "https://doi.org/10.1016/S0019-9958(64)90131-7",
+      "scope": "Later author typesetting with updated affiliation and separate pagination. The June 1964 Elsevier issue PDF remains unavailable by direct transport (HTTP 403).",
+      "native_metadata_sha256": "41e03712b188860cbe2c2bed199add88f3c894ff1dba229d6bc419eed830e102",
+      "note": "notes/expanded/source-5b8a16963a9da5688de4029cf47c8111fea86cfebb6f372802f74e1bd6ba177c.md"
+    },
+    {
+      "work_id": "source-75525c0e85e3f4b0495dfa0f36f045175570b80b7832ce8a16c79f470fb3278f",
+      "resource": "https://archive.org/download/jstor-1412107/1412107.pdf",
+      "source_sha256": "4abbb4b16e7e0d0793ab0d851544aadbe459f3f93de8a671f9dddf866f55efd2",
+      "depth": 4,
+      "total_chunks": 25,
+      "physical_pages": 93,
+      "bytes": 9969645,
+      "pin": null,
+      "canonical": "W2133487567",
+      "doi": "https://doi.org/10.2307/1412107",
+      "scope": "JSTOR public scan of printed pp201\u2013292, physical pp2\u201393. The first page is a separate Early Journal Content wrapper.",
+      "native_metadata_sha256": "5c6bad43fed5b3ee01adab33424ee61472a0769a7a58d89fddbb30e4ba43b3c3",
+      "note": "notes/expanded/source-75525c0e85e3f4b0495dfa0f36f045175570b80b7832ce8a16c79f470fb3278f.md"
+    }
+  ]
+}

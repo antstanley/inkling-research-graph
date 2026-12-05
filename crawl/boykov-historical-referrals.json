@@ -1,0 +1,102 @@
+{
+  "exact_rows": [
+    [
+      "W2148852318",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf",
+      "https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf#page=7",
+      "[8] names the Cornell dissertation and prints July 1999. The title page of the same author’s dissertation prints August 1999.",
+      4,
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6"
+    ],
+    [
+      "W2148852318",
+      "https://doi.org/10.1111/j.2517-6161.1989.tb01764.x",
+      "https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf#page=7",
+      "[4] gives the exact 1989 JRSS B article and pages 271–279.",
+      4,
+      "W79315950"
+    ],
+    [
+      "W2148852318",
+      "https://doi.org/10.1109/tpami.1984.4767596",
+      "https://cs.uwaterloo.ca/~yboykov/Papers/iccv99.pdf#page=7",
+      "[3] gives the exact 1984 IEEE article and pages 721–741.",
+      4,
+      "W2020999234"
+    ],
+    [
+      "W2143516773",
+      "https://www.csd.uwo.ca/~oveksler/Papers/thesis.pdf",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=18",
+      "[43] names the Cornell dissertation and prints July 1999. The title page of the same author’s dissertation prints August 1999.",
+      4,
+      "source-ba596e118e5e60eb144fda9f0c9641bc53688280f8da46cceef92f48428d3dd6"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1111/j.2517-6161.1989.tb01764.x",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=17",
+      "[20] gives the exact 1989 JRSS B article and pages 271–279.",
+      4,
+      "W79315950"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1109/tpami.1984.4767596",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=17",
+      "[19] gives the exact 1984 IEEE article and pages 721–741.",
+      4,
+      "W2020999234"
+    ],
+    [
+      "W2124700572",
+      "https://doi.org/10.1109/tpami.1984.4767596",
+      "https://aclanthology.org/D08-1067.pdf#page=10",
+      "The original ACL bibliography gives both authors, year, journal, and exact pages 721–741.",
+      3,
+      "W2020999234"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1111/j.2517-6161.1986.tb01412.x",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=17",
+      "[4] covers the full 259–302 publication and includes the separately registered article.",
+      4,
+      "W1554544485"
+    ],
+    [
+      "W2143516773",
+      "https://doi.org/10.1111/j.2517-6161.1986.tb01413.x",
+      "https://www.cs.cornell.edu/~rdz/Papers/BVZ-pami01-final.pdf#page=17",
+      "[4] explicitly names the discussion and gives the full 259–302 issue range.",
+      4,
+      "W4237244759"
+    ],
+    [
+      "W79315950",
+      "source-9b6a989d347766ce1921dd5cb3ca7e2c7b2bdc05b1a445e7961d65680855f689",
+      "https://cs.brown.edu/courses/csci1950-f/cuts.pdf#page=2",
+      "The original journal facsimile covers physical pages 2–10, printed 271–279. Physical page 1 is the JSTOR cover.",
+      5,
+      "source-9b6a989d347766ce1921dd5cb3ca7e2c7b2bdc05b1a445e7961d65680855f689"
+    ]
+  ],
+  "author_pdf_sha": "c3ca7468fd48466607050c303c16253c9808cc3e315ce4c068a19010c1097278",
+  "printed_facsimile_sha": "0c6b2a68950c24380934a07bd31a8c97eb600f3dd1a829b592683da2b8b53b96",
+  "verified_deposits": {
+    "W79315950": {
+      "doi": "10.1111/j.2517-6161.1989.tb01764.x",
+      "pages": "271-279",
+      "authority": "https://api.crossref.org/works/10.1111/j.2517-6161.1989.tb01764.x",
+      "authority_sha256": "3ed5d80cccca636b6cf5fc2c3a01bc84acbb4a4543ec15503dd3c6a9039b54e5"
+    },
+    "W2020999234": {
+      "doi": "10.1109/tpami.1984.4767596",
+      "pages": "721-741",
+      "authority": "https://api.crossref.org/works/10.1109/tpami.1984.4767596",
+      "authority_sha256": "d63de5e4a0a883e7a9ad5e3cca5613445daf9255653e57d6aaaec6a69a1e81d9"
+    }
+  },
+  "greig_openalex_request": "https://api.openalex.org/works/W79315950?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+  "greig_openalex_sha256": "ebe24dc3488281fc03c7589a32026a85de0dfe2324693b88e703c84a7547da7d"
+}

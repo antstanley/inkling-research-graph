@@ -1,0 +1,30 @@
+[
+  {
+    "authority": "https://api.crossref.org/works/10.1017/S0305004100030401",
+    "deposit_sha256": "04a7b516b463ba0afa15672de43c50251bdeef9057463d00e0552bbcd8bb4791",
+    "doi": "https://doi.org/10.1017/S0305004100030401",
+    "id": "W1974511160",
+    "key": "doi:10.1017/s0305004100030401",
+    "pages": "406-413",
+    "reference_count": 5,
+    "remaining_daily_credits": 933,
+    "request": "https://api.openalex.org/works/https://doi.org/10.1017/S0305004100030401?select=id,doi,title,publication_year,referenced_works,referenced_works_count,primary_location,best_oa_location",
+    "response_date": "Mon, 30 Nov 2026 15:14:21 GMT",
+    "response_sha256": "55b112880b8b021c2d144d1ec42dd43897e85cdb44e094e32452d86f0c930dc1",
+    "year": 1955
+  },
+  {
+    "authority": "https://api.crossref.org/works/10.1017/S0305004100030929",
+    "deposit_sha256": "d1212b44d19a8c7a55c7a51048d6a388d1657f218aa45eb851459069b366ee0c",
+    "doi": "https://doi.org/10.1017/S0305004100030929",
+    "id": "W2096450582",
+    "key": "doi:10.1017/s0305004100030929",
+    "pages": "17-19",
+    "reference_count": 2,
+    "remaining_daily_credits": 933,
+    "request": "https://api.openalex.org/works/https://doi.org/10.1017/S0305004100030929?select=id,doi,title,publication_year,referenced_works,referenced_works_count,primary_location,best_oa_location",
+    "response_date": "Mon, 30 Nov 2026 15:14:21 GMT",
+    "response_sha256": "8bfdc33cca735dde938f2743abf93a4f57cbaa86117f9fadf813f97b1ca90fa5",
+    "year": 1956
+  }
+]

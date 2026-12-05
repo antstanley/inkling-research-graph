@@ -1,0 +1,54 @@
+{
+  "completed_scoped_full_text": [
+    {
+      "work_id": "W1994565286",
+      "resource": "https://logical.ai/auai/p327-evans.pdf",
+      "source_sha256": "d628ecc3f2cd2242330856d93d30d7ce523526d38578fc2bc309933eaa2787f2",
+      "total_chunks": 5,
+      "depth": 5,
+      "pin": null,
+      "note": "notes/expanded/W1994565286.md",
+      "reading_checkpoint": "e50c3fedac573c01aeb806133b9fe55d15257121"
+    },
+    {
+      "work_id": "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "resource": "https://www.ijcai.org/Proceedings/71/Papers/047.pdf",
+      "source_sha256": "137d38e5a94cd4b7e8e6a310ca7ed8fdd3a914acaea82d3a8bcb2bf65fb8a8d0",
+      "total_chunks": 5,
+      "depth": 6,
+      "pin": null,
+      "note": "notes/expanded/source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72.md",
+      "reading_checkpoint": "e50c3fedac573c01aeb806133b9fe55d15257121"
+    },
+    {
+      "work_id": "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c",
+      "resource": "https://ijcai.org/proceedings/1975/0018.pdf",
+      "source_sha256": "8a94e6fcbdd03895bfac716a174ef689938bcc06d0b7a17cc567f15b79140913",
+      "total_chunks": 3,
+      "depth": 6,
+      "pin": null,
+      "note": "notes/expanded/source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c.md",
+      "reading_checkpoint": "e50c3fedac573c01aeb806133b9fe55d15257121"
+    },
+    {
+      "work_id": "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "resource": "https://josephorallo.webs.upv.es/anynt/Beyond.pdf",
+      "source_sha256": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+      "total_chunks": 7,
+      "depth": 3,
+      "pin": null,
+      "note": "notes/expanded/source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008.md",
+      "reading_checkpoint": "e51000b23629e508615e2fd7814fefb29510a946"
+    },
+    {
+      "work_id": "source-e8abdbcfe77487ece64d17cdc47d7cee667435ed84f9411d64fb30d1fdbeab55",
+      "resource": "https://arxiv.org/pdf/2305.13037v5",
+      "source_sha256": "1c6d1acf1f0bb90353f3b54f6d9bb0dec46c8047dec7d47fc1ef61d0218465a4",
+      "total_chunks": 4,
+      "depth": 9,
+      "pin": null,
+      "note": "notes/expanded/source-e8abdbcfe77487ece64d17cdc47d7cee667435ed84f9411d64fb30d1fdbeab55.md",
+      "reading_checkpoint": "9df45c3093e982f4a764660a93f158804756d141"
+    }
+  ]
+}

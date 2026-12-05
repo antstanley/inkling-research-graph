@@ -1,0 +1,54 @@
+{
+  "citing_source_sha256": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+  "report": {
+    "id": "source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d",
+    "title": "Lessons from a Restricted Turing Test",
+    "depth": 5,
+    "author": "Stuart M. Shieber",
+    "series": "Harvard Technical Report TR-19-92",
+    "report_date": "1993-04-15",
+    "revision": 5,
+    "container_pages": 20,
+    "sha256": "a534e4164ef4be4f42e21511256ddc0c8f20200c50a72f3b30cac7e39d6e736e",
+    "primary_location": {
+      "pdf_url": "https://www.eecs.harvard.edu/~shieber/Biblio/Papers/loebner-rev-5.pdf"
+    },
+    "edition_scope": "Twenty-page author report. The first page says Revision 5 and identifies the forthcoming journal. Its native glyph mapping is faulty."
+  },
+  "author_preprint": {
+    "work_id": "source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e",
+    "resource": "https://arxiv.org/pdf/cmp-lg/9404002v1",
+    "depth": 5,
+    "pin": null,
+    "total_chunks": 6,
+    "source_sha256": "147d355dbbf8d43136e43bfe56ebeafa3e97525b694f220aecb8c909e54a0c12"
+  },
+  "report_cover_render_sha256": "57cb20f15687e2056c3950daeae01227232c9945793ebb4f1b629770bf7ae1e9",
+  "graph_relationships": [
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://doi.org/10.1145/175208.175217",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=20",
+      "The author bibliography specifies the CACM volume 37 issue 6 publication from 1994. The Harvard report and arXiv author editions are separate.",
+      3,
+      "W2003453784"
+    ],
+    [
+      "W2003453784",
+      "source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d",
+      "https://www.eecs.harvard.edu/~shieber/Biblio/Papers/loebner-rev-5.pdf#page=1",
+      "The author archive supplies Harvard TR-19-92, Revision 5, dated April 15, 1993. Its cover describes the journal article as forthcoming.",
+      4,
+      "source-521b84be50d545e82e4fde9ab67c7ec270760352b1cbc6a7f2afd403d991982d"
+    ],
+    [
+      "W2003453784",
+      "source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e",
+      "https://arxiv.org/pdf/cmp-lg/9404002v1#page=1",
+      "The exact arXiv author edition is stamped April 4, 1994. Its title page says Revision 6, March 28, 1994 and the journal is forthcoming.",
+      4,
+      "source-ab3400c256c5279d525345c740f8378e945e1a725e197f43e261fa4a8a52289e"
+    ]
+  ],
+  "publisher_access": "The original CACM journal issue remains unread. The indexed Harvard DASH PDF cover cites the journal, while the paper title page labels the April 1993 report."
+}

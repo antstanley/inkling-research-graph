@@ -1,0 +1,7 @@
+work	url	status	expected_bytes	registrar_md5	evidence_sha256
+Baum and Eagon 1967	https://www.ams.org/bull/1967-73-03/S0002-9904-1967-11751-8/S0002-9904-1967-11751-8.pdf	HTTP 403			a0248cb411d7e58565be66a9e4cbd4fe0b2c4c856d05fded5f70f558f766a2b4
+Baum and Eagon 1967	https://projecteuclid.org/download/pdf_1/euclid.bams/1183528841	HTTP 200 interstitial HTML			ee0e82d7a18d51b4184033e39117ed4cf7eee018abdb4b8eab5187596736c25c
+Baum et al. 1970	https://projecteuclid.org/download/pdf_1/euclid.aoms/1177697196	HTTP 200 interstitial HTML			21c997bf858358608d7a9261f95d957ebb7aaf0d07ca2abae84dcbe246bd2e9a
+Blight 1970	https://academic.oup.com/biomet/article-pdf/57/2/389/5784593/57-2-389.pdf	HTTP 403			2462bd8faa080f49750d79e65a3e1872fba4128332838b390ac7e94b64dce156
+Fisher 1925	https://digital.library.adelaide.edu.au/server/api/core/bitstreams/7c9f6299-9de2-425e-a57f-c30c95c0b235/content	Verified repository object. Content request failed DNS resolution.	1531123	2fd08c58d5a416b835d8cc4063fcfbdc	82f9111b8797e23a7874dad4e34e2251c04762b05bb91041945bd030fa2b9554
+Fisher 1925	https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7A05FB68C83B36C0E91D42C76AB177D4/S0305004100009580a.pdf/theory-of-statistical-estimation.pdf	HTTP 200 HTML			6a49afb82e2403a4eed6329ff1277fa77cbe5df1dcdd01720551b60df1603d6a

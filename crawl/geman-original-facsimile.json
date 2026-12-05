@@ -1,0 +1,86 @@
+{
+  "url": "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf",
+  "stable_source": "source-fc80f1a628127a6c40df0a4b97583f6fb9e1c1ada4d14d7c278ea65596da9a6a",
+  "canonical": "W2020999234",
+  "verified_printed_range": "721\u2013741",
+  "physical_pages": 21,
+  "collection": {
+    "bytes": 8603074,
+    "sha256": "508598d72e7b3e44621383b5431c54653edd6e50683810a65d772f00d57d7584",
+    "etag": "\"8345c2-4d62c04117280\"",
+    "parts": [
+      {
+        "start": 0,
+        "requested_end": 999999,
+        "nbytes": 1000000,
+        "sha256": "0355f3832824517349f94f332b84a522f3ccae2a7a42c83c4e793a57a5ffd896"
+      },
+      {
+        "start": 1000000,
+        "requested_end": 1999999,
+        "nbytes": 1000000,
+        "sha256": "8893fffbc9f1e376a2ccf3713313f0d46df046648807c79f9a83f26f41cf8c63"
+      },
+      {
+        "start": 2000000,
+        "requested_end": 2999999,
+        "nbytes": 490368,
+        "sha256": "79a8e0a0776d93be6c9d6e4ccbbfac26580207d55f7e862aedca96bf17bbd228"
+      },
+      {
+        "start": 2490368,
+        "requested_end": 2999999,
+        "nbytes": 509632,
+        "sha256": "86e8e61bad9acdd5522aaf6616b7a7ae0d32371b916112663f142de0abaf02da"
+      },
+      {
+        "start": 3000000,
+        "requested_end": 3999999,
+        "nbytes": 1000000,
+        "sha256": "60e74a6ea601b013bd3a587275a3a237977a4d345fe029f2d19aa81dd623796f"
+      },
+      {
+        "start": 4000000,
+        "requested_end": 4999999,
+        "nbytes": 554752,
+        "sha256": "1bcdfa1bab65a997c814d466c8daac526e93dede4d3546abe7dad8e16ad642c7"
+      },
+      {
+        "start": 4554752,
+        "requested_end": 4999999,
+        "nbytes": 311296,
+        "sha256": "56b575b51445a4e991557d42f14bf78ff4b390aadb73d4882fd0b03362f2327c"
+      },
+      {
+        "start": 4866048,
+        "requested_end": 4999999,
+        "nbytes": 133952,
+        "sha256": "f7809b6f344de360f594591115ccffca084918562f83c4dfa856be91562305cf"
+      },
+      {
+        "start": 5000000,
+        "requested_end": 5999999,
+        "nbytes": 1000000,
+        "sha256": "e0f1844b3f24a45db770ee83c641b043bb12b7a860eb9cee3aa018088a528666"
+      },
+      {
+        "start": 6000000,
+        "requested_end": 6999999,
+        "nbytes": 1000000,
+        "sha256": "0761dcafbf279352f88d855aed09afff9c2e5dab0f46efa2da67fa851a1c0566"
+      },
+      {
+        "start": 7000000,
+        "requested_end": 7999999,
+        "nbytes": 1000000,
+        "sha256": "ab4d59cc26383e79713c26525a2af4e8db206bbc0fdf8f9f9b60225b793b3d0d"
+      },
+      {
+        "start": 8000000,
+        "requested_end": 8603073,
+        "nbytes": 603074,
+        "sha256": "672f29a2160674afddadbfc467f5b860dd612278d1c150dd35b7ea25ae2fa96a"
+      }
+    ]
+  }
+}

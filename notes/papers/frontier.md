@@ -1,0 +1,1404 @@
+---
+type: Research Index
+title: Academic reference frontier
+description: Attributed bibliography edges from the seed papers and reviewed serving papers.
+tags: [bibliography, provenance, kv-cache]
+sources:
+  - id: kvcomm
+    resource: https://arxiv.org/html/2510.12872v2
+  - id: tokendance
+    resource: https://arxiv.org/html/2604.03143v1
+  - id: cacheblend
+    resource: https://arxiv.org/html/2405.16444v3
+  - id: epic
+    resource: https://arxiv.org/html/2410.15332v3
+  - id: kvlink
+    resource: https://arxiv.org/html/2502.16002v4
+  - id: droidspeak
+    resource: https://arxiv.org/html/2411.02820v4
+  - id: lmcache
+    resource: https://arxiv.org/html/2510.09665v2
+  - id: tokencake
+    resource: https://arxiv.org/html/2510.18586v5
+  - id: autellix
+    resource: https://arxiv.org/html/2502.13965v1
+  - id: lragent
+    resource: https://arxiv.org/html/2602.01053v2
+  - id: pagedattention
+    resource: https://arxiv.org/html/2309.06180v1
+  - id: sglang
+    resource: https://arxiv.org/html/2312.07104v2
+  - id: prompt-cache
+    resource: https://arxiv.org/html/2311.04934v2
+  - id: cachegen
+    resource: https://arxiv.org/html/2310.07240v6
+  - id: scalesim
+    resource: https://arxiv.org/html/2601.21473v1
+  - id: cachedattention
+    resource: https://arxiv.org/html/2403.19708v3
+  - id: sarathi-serve
+    resource: https://arxiv.org/html/2403.02310v3
+  - id: mooncake
+    resource: https://arxiv.org/html/2407.00079v5
+
+---
+
+# Academic reference frontier
+
+The first two lists preserve all 109 literal seed bibliography rows, with 69 from KVComm and 40 from TokenDance. They include entries with no verified index match and repeated citations to the same work. The [first-hop retrieval ledger](../expanded/direct-first-hop-retrieval.tsv) shows source access and review status for the indexed works outstanding at the start of the follow-up pass.
+
+The following lists cover the outgoing bibliographies of reviewed serving papers. The citation label links to the entry in the citing paper. A separate link points to a candidate target when available. A resource may recur across papers and editions.
+
+## kvcomm
+
+[kvcomm research note](kvcomm.md). 69 bibliography entries.[^kvcomm]
+
+- [\[1\]](https://arxiv.org/html/2510.12872v2#bib.bib1) — [Gpt-4 technical report](https://arxiv.org/abs/2303.08774)
+- [\[2\]](https://arxiv.org/html/2510.12872v2#bib.bib2) — [Language models are few-shot learners](https://arxiv.org/abs/2005.14165)
+- [\[3\]](https://arxiv.org/html/2510.12872v2#bib.bib3) — Drc-coder: Automated drc checker code generation using llm autonomous agent
+- [\[4\]](https://arxiv.org/html/2510.12872v2#bib.bib4) — [Evaluating large language models trained on code](https://arxiv.org/abs/2107.03374)
+- [\[5\]](https://arxiv.org/html/2510.12872v2#bib.bib5) — [Lmcache: An efficient kv cache layer for enterprise-scale llm inference](lmcache.md)
+- [\[6\]](https://arxiv.org/html/2510.12872v2#bib.bib6) — [Aime-22-25](https://huggingface.co/datasets/ChuGyouk/AIME-22-25)
+- [\[7\]](https://arxiv.org/html/2510.12872v2#bib.bib7) — [Training verifiers to solve math word problems](https://arxiv.org/abs/2110.14168)
+- [\[8\]](https://arxiv.org/html/2510.12872v2#bib.bib8) — Softact: A high-precision softmax architecture for transformers supporting nonlinear functions
+- [\[9\]](https://arxiv.org/html/2510.12872v2#bib.bib9) — Openagi: When llm meets domain experts
+- [\[10\]](https://arxiv.org/html/2510.12872v2#bib.bib10) — [Prompt cache: Modular attention reuse for low-latency inference](prompt-cache.md)
+- [\[11\]](https://arxiv.org/html/2510.12872v2#bib.bib11) — [The llama 3 herd of models](https://arxiv.org/abs/2407.21783)
+- [\[12\]](https://arxiv.org/html/2510.12872v2#bib.bib12) — [Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning](https://arxiv.org/abs/2501.12948)
+- [\[13\]](https://arxiv.org/html/2510.12872v2#bib.bib13) — [Measuring massive multitask language understanding](https://arxiv.org/abs/2009.03300)
+- [\[14\]](https://arxiv.org/html/2510.12872v2#bib.bib14) — [Measuring mathematical problem solving with the math dataset](https://arxiv.org/abs/2103.03874)
+- [\[15\]](https://arxiv.org/html/2510.12872v2#bib.bib15) — [Arcmemo: Abstract reasoning composition with lifelong llm memory](https://arxiv.org/abs/2509.04439)
+- [\[16\]](https://arxiv.org/html/2510.12872v2#bib.bib16) — [Qwen2. 5-coder technical report](https://arxiv.org/abs/2409.12186)
+- [\[17\]](https://arxiv.org/html/2510.12872v2#bib.bib17) — AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents, 2025
+- [\[18\]](https://arxiv.org/html/2510.12872v2#bib.bib18) — [Sada: Stability-guided adaptive diffusion acceleration](https://arxiv.org/abs/2507.17135)
+- [\[19\]](https://arxiv.org/html/2510.12872v2#bib.bib19) — A comprehensive survey of llm-driven collective intelligence: Past, present, and future
+- [\[20\]](https://arxiv.org/html/2510.12872v2#bib.bib20) — The lipschitz constant of self-attention
+- [\[21\]](https://arxiv.org/html/2510.12872v2#bib.bib21) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[22\]](https://arxiv.org/html/2510.12872v2#bib.bib22) — [Camel: Communicative agents for "mind" exploration of large language model society](https://arxiv.org/abs/2303.17760)
+- [\[23\]](https://arxiv.org/html/2510.12872v2#bib.bib23) — [Speechprune: Context-aware token pruning for speech information retrieval](https://arxiv.org/abs/2412.12009)
+- [\[24\]](https://arxiv.org/html/2510.12872v2#bib.bib24) — [Hippomm: Hippocampal-inspired multimodal memory for long audiovisual event understanding](https://arxiv.org/abs/2504.10739)
+- [\[25\]](https://arxiv.org/html/2510.12872v2#bib.bib25) — [Deepseek-v2: A strong, economical, and efficient mixture-of-experts language model](https://arxiv.org/abs/2405.04434)
+- [\[26\]](https://arxiv.org/html/2510.12872v2#bib.bib26) — [Llm-powered hierarchical language agent for real-time human-ai coordination](https://arxiv.org/abs/2312.15224)
+- [\[27\]](https://arxiv.org/html/2510.12872v2#bib.bib27) — [Droidspeak: Kv cache sharing for cross-llm communication and multi-llm serving](droidspeak.md)
+- [\[28\]](https://arxiv.org/html/2510.12872v2#bib.bib28) — [Cachegen: Kv cache compression and streaming for fast large language model serving](cachegen.md)
+- [\[29\]](https://arxiv.org/html/2510.12872v2#bib.bib29) — Rethinking pooling in graph neural networks
+- [\[30\]](https://arxiv.org/html/2510.12872v2#bib.bib30) — Genai at the edge: Comprehensive survey on empowering edge devices
+- [\[31\]](https://arxiv.org/html/2510.12872v2#bib.bib31) — [Generative agents: Interactive simulacra of human behavior](https://arxiv.org/abs/2304.03442)
+- [\[32\]](https://arxiv.org/html/2510.12872v2#bib.bib32) — Llm augmented hierarchical agents
+- [\[33\]](https://arxiv.org/html/2510.12872v2#bib.bib33) — [Toolllm: Facilitating large language models to master 16000+ real-world apis](https://arxiv.org/abs/2307.16789)
+- [\[34\]](https://arxiv.org/html/2510.12872v2#bib.bib34) — [Structuredrag: Json response formatting with large language models](https://arxiv.org/abs/2408.11061)
+- [\[35\]](https://arxiv.org/html/2510.12872v2#bib.bib35) — AutoGPT
+- [\[36\]](https://arxiv.org/html/2510.12872v2#bib.bib36) — The proof and measurement of association between two things
+- [\[37\]](https://arxiv.org/html/2510.12872v2#bib.bib37) — [Roformer: Enhanced transformer with rotary position embedding](https://arxiv.org/abs/2104.09864)
+- [\[38\]](https://arxiv.org/html/2510.12872v2#bib.bib38) — [Multi-agent collaboration mechanisms: A survey of llms](https://arxiv.org/abs/2501.06322)
+- [\[39\]](https://arxiv.org/html/2510.12872v2#bib.bib39) — [Voyager: An open-ended embodied agent with large language models](https://arxiv.org/abs/2305.16291)
+- [\[40\]](https://arxiv.org/html/2510.12872v2#bib.bib40) — [Dobi-svd: Differentiable svd for llm compression and some new perspectives](https://arxiv.org/abs/2502.02723)
+- [\[41\]](https://arxiv.org/html/2510.12872v2#bib.bib41) — [Angles don’t lie: Unlocking training-efficient rl through the model’s own signals](https://arxiv.org/abs/2506.02281)
+- [\[42\]](https://arxiv.org/html/2510.12872v2#bib.bib42) — Vision-zero: Scalable vlm self-improvement via strategic gamified self-play, 2025
+- [\[43\]](https://arxiv.org/html/2510.12872v2#bib.bib43) — [Coreinfer: Accelerating large language model inference with semantics-inspired adaptive sparse activation](https://arxiv.org/abs/2410.18311)
+- [\[44\]](https://arxiv.org/html/2510.12872v2#bib.bib44) — [Corematching: A co-adaptive sparse inference framework with token and neuron pruning for comprehensive acceleration of vision-language models](https://arxiv.org/abs/2505.19235)
+- [\[45\]](https://arxiv.org/html/2510.12872v2#bib.bib45) — [Chain-of-thought prompting elicits reasoning in large language models](https://arxiv.org/abs/2201.11903)
+- [\[46\]](https://arxiv.org/html/2510.12872v2#bib.bib46) — Loongserve: Efficiently serving long-context large language models with elastic sequence parallelism
+- [\[47\]](https://arxiv.org/html/2510.12872v2#bib.bib47) — [Fast-dllm: Training-free acceleration of diffusion llm by enabling kv cache and parallel decoding](https://arxiv.org/abs/2505.22618)
+- [\[48\]](https://arxiv.org/html/2510.12872v2#bib.bib48) — [Autogen: Enabling next-gen llm applications via multi-agent conversations](https://arxiv.org/abs/2308.08155)
+- [\[49\]](https://arxiv.org/html/2510.12872v2#bib.bib49) — Mccs: A service-based approach to collective communication for multi-tenant cloud
+- [\[50\]](https://arxiv.org/html/2510.12872v2#bib.bib50) — [Agentless: Demystifying llm-based software engineering agents](https://arxiv.org/abs/2407.01489)
+- [\[51\]](https://arxiv.org/html/2510.12872v2#bib.bib51) — Structchart: On the schema, metric, and augmentation for visual chart understanding
+- [\[52\]](https://arxiv.org/html/2510.12872v2#bib.bib52) — [Chartx & chartvlm: A versatile benchmark and foundation model for complicated chart reasoning](https://arxiv.org/abs/2402.12185)
+- [\[53\]](https://arxiv.org/html/2510.12872v2#bib.bib53) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [\[54\]](https://arxiv.org/html/2510.12872v2#bib.bib54) — [Conveyor: Efficient tool-aware llm serving with tool partial execution](https://arxiv.org/abs/2406.00059)
+- [\[55\]](https://arxiv.org/html/2510.12872v2#bib.bib55) — [Surveyforge: On the outline heuristics, memory-driven generation, and multi-dimensional evaluation for automated survey writing](https://arxiv.org/abs/2503.04629)
+- [\[56\]](https://arxiv.org/html/2510.12872v2#bib.bib56) — [Kvlink: Accelerating large language models via efficient kv cache reuse](kvlink.md)
+- [\[57\]](https://arxiv.org/html/2510.12872v2#bib.bib57) — [Graphagent: Agentic graph language assistant](https://arxiv.org/abs/2412.17029)
+- [\[58\]](https://arxiv.org/html/2510.12872v2#bib.bib58) — [Cacheblend: Fast large language model serving for rag with cached knowledge fusion](cacheblend.md)
+- [\[59\]](https://arxiv.org/html/2510.12872v2#bib.bib59) — Once for both: Single stage of importance and sparsity search for vision transformer compression
+- [\[60\]](https://arxiv.org/html/2510.12872v2#bib.bib60) — Training-free adaptive diffusion with bounded difference approximation strategy
+- [\[61\]](https://arxiv.org/html/2510.12872v2#bib.bib61) — Hierarchical graph representation learning with differentiable pooling
+- [\[62\]](https://arxiv.org/html/2510.12872v2#bib.bib62) — [Dolphin: Closed-loop open-ended auto-research through thinking, practice, and feedback](https://arxiv.org/abs/2501.03916)
+- [\[63\]](https://arxiv.org/html/2510.12872v2#bib.bib63) — Agenttuning: Enabling generalized agent abilities for llms
+- [\[64\]](https://arxiv.org/html/2510.12872v2#bib.bib64) — Sample-centric feature generation for semi-supervised few-shot learning
+- [\[65\]](https://arxiv.org/html/2510.12872v2#bib.bib65) — Cut the crap: An economical communication pipeline for LLM-based multi-agent systems
+- [\[66\]](https://arxiv.org/html/2510.12872v2#bib.bib66) — [Agentfm: Role-aware failure management for distributed databases with llm-driven multi-agents](https://arxiv.org/abs/2504.06614)
+- [\[67\]](https://arxiv.org/html/2510.12872v2#bib.bib67) — [Prepacking: A simple method for fast prefilling and increased throughput in large language models](https://arxiv.org/abs/2404.09529)
+- [\[68\]](https://arxiv.org/html/2510.12872v2#bib.bib68) — [Sglang: Efficient execution of structured language model programs](sglang.md)
+- [\[69\]](https://arxiv.org/html/2510.12872v2#bib.bib69) — [Gptswarm: Language agents as optimizable graphs](https://arxiv.org/abs/2402.16823)
+
+## tokendance
+
+[tokendance research note](tokendance.md). 40 bibliography entries.[^tokendance]
+
+- [Agrawal et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib17) — [Taming throughput-latency tradeoff in llm inference with sarathi-serve](sarathi-serve.md)
+- [Bian et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib13) — [Tokencake: a kv-cache-centric serving framework for llm-based multi-agent applications](tokencake.md)
+- [Dao et al. (2022)](https://arxiv.org/html/2604.03143v1#bib.bib7) — [Flashattention: fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [Gao et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib32) — [Cost-efficient large language model serving for multi-turn conversations with cachedattention](cachedattention.md)
+- [Gao et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib14) — Fast state restoration in llm serving with hcache
+- [Ge et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib35) — [Model tells you what to discard: adaptive kv cache compression for llms](https://arxiv.org/abs/2310.01801)
+- [Gim et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib31) — [Prompt cache: modular attention reuse for low-latency inference](https://proceedings.mlsys.org/paper_files/paper/2024/file/a66caa1703fe34705a4368c3014c1966-Paper-Conference.pdf)
+- [Hong et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib28) — [MetaGPT: meta programming for a multi-agent collaborative framework](https://arxiv.org/abs/2308.00352)
+- [Hooper et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib40) — [KVQuant: towards 10 million context length llm inference with kv cache quantization](https://dx.doi.org/10.52202/079017-0040)
+- [Hu et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib4) — [EPIC: efficient position-independent caching for serving large language models](epic.md)
+- [Jeon et al. (2026)](https://arxiv.org/html/2604.03143v1#bib.bib34) — [LRAgent: efficient kv cache sharing for multi-lora llm agents](lragent.md)
+- [Kwon et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib1) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [Lee et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib18) — infinigen: Efficient generative inference of large language models with dynamic kv cache management
+- [Li et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib30) — [CAMEL: communicative agents for "mind" exploration of large language model society](https://proceedings.neurips.cc/paper_files/paper/2023/file/a3621ee907def47c1b952ade25c67698-Paper-Conference.pdf)
+- [Li et al. (2026)](https://arxiv.org/html/2604.03143v1#bib.bib26) — [What papers don’t tell you: recovering tacit knowledge for automated paper reproduction](https://arxiv.org/abs/2603.01801)
+- [Li et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib11) — [Opencity: open spatio-temporal foundation models for traffic prediction](https://arxiv.org/abs/2408.10269)
+- [Lin et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib21) — [Parrot: efficient serving of llm-based applications with semantic variable](https://arxiv.org/abs/2405.19888)
+- [Liu et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib33) — [DroidSpeak: kv cache sharing for cross-llm communication and multi-llm serving](droidspeak.md)
+- [Liu et al. (2024a)](https://arxiv.org/html/2604.03143v1#bib.bib19) — [Cachegen: kv cache compression and streaming for fast large language model serving](cachegen.md)
+- [Liu et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib36) — [Scissorhands: exploiting the persistence of importance hypothesis for llm kv cache compression at test time](https://arxiv.org/abs/2305.17118)
+- [Liu et al. (2024b)](https://arxiv.org/html/2604.03143v1#bib.bib38) — [KIVI: a tuning-free asymmetric 2bit quantization for kv cache](https://arxiv.org/abs/2402.02750)
+- [Luo et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib22) — [Autellix: an efficient serving engine for llm agents as general programs](autellix.md)
+- [moltbook (2026)](https://arxiv.org/html/2604.03143v1#bib.bib25) — [Moltbook: the front page of the agent internet](https://www.moltbook.com/)
+- [OpenClaw contributors (2026)](https://arxiv.org/html/2604.03143v1#bib.bib24) — [OpenClaw: your own personal ai assistant. any os. any platform. the lobster way](https://github.com/openclaw/openclaw)
+- [Pan et al. (2026)](https://arxiv.org/html/2604.03143v1#bib.bib12) — [ScaleSim: serving large-scale multi-agent simulation with invocation distance-based memory management](scalesim.md)
+- [Park et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib8) — [Generative agents: interactive simulacra of human behavior](https://arxiv.org/abs/2304.03442)
+- [Piao et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib9) — Agentsociety: large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society
+- [Puig et al. (2018)](https://arxiv.org/html/2604.03143v1#bib.bib10) — Virtualhome: simulating household activities via programs
+- [Qian et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib27) — [ChatDev: communicative agents for software development](https://aclanthology.org/2024.acl-long.810/)
+- [Qin et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib20) — [Mooncake: a kvcache-centric disaggregated architecture for llm serving](mooncake.md)
+- [Tan et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib23) — [Teola: towards end-to-end optimization of llm-based applications](https://arxiv.org/abs/2407.00326)
+- [Wu et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib29) — [AutoGen: enabling next-gen llm applications via multi-agent conversation](https://arxiv.org/abs/2308.08155)
+- [Xiao et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib37) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [Yang et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib5) — [Kvlink: accelerating large language models via efficient kv cache reuse](kvlink.md)
+- [Yao et al. (2025)](https://arxiv.org/html/2604.03143v1#bib.bib3) — [Cacheblend: fast large language model serving for rag with cached knowledge fusion](cacheblend.md)
+- [Ye et al. (2025a)](https://arxiv.org/html/2604.03143v1#bib.bib6) — [Kvcomm: online cross-context kv-cache communication for efficient llm-based multi-agent systems](kvcomm.md)
+- [Ye et al. (2025b)](https://arxiv.org/html/2604.03143v1#bib.bib15) — [Flashinfer: efficient and customizable attention engine for llm inference serving](https://arxiv.org/abs/2501.01005)
+- [Yu et al. (2022)](https://arxiv.org/html/2604.03143v1#bib.bib16) — Orca: a distributed serving system for transformer-based generative models
+- [Zhang et al. (2023)](https://arxiv.org/html/2604.03143v1#bib.bib39) — [H2O: heavy-hitter oracle for efficient generative inference of large language models](https://proceedings.neurips.cc/paper_files/paper/2023/file/6ceefa7b15572587b78ecfcebb2827f8-Paper-Conference.pdf)
+- [Zheng et al. (2024)](https://arxiv.org/html/2604.03143v1#bib.bib2) — [Sglang: efficient execution of structured language model programs](sglang.md)
+
+## cacheblend
+
+[cacheblend research note](cacheblend.md). 60 bibliography entries.[^cacheblend]
+
+- [\[1\]](https://arxiv.org/html/2405.16444v3#bib.bib1) — [https://www.techopedia.com/12-practical-large-language-model-llm-applications](https://www.techopedia.com/12-practical-large-language-model-llm-applications)
+- [\[2\]](https://arxiv.org/html/2405.16444v3#bib.bib2) — [https://arxiv.org/abs/2302.13971](https://arxiv.org/abs/2302.13971)
+- [\[3\]](https://arxiv.org/html/2405.16444v3#bib.bib3) — [https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887](https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887)
+- [\[4\]](https://arxiv.org/html/2405.16444v3#bib.bib4) — [https://indatalabs.com/blog/large-language-model-apps](https://indatalabs.com/blog/large-language-model-apps)
+- [\[5\]](https://arxiv.org/html/2405.16444v3#bib.bib5) — [https://python.langchain.com/docs/modules/chains/](https://python.langchain.com/docs/modules/chains/)
+- [\[6\]](https://arxiv.org/html/2405.16444v3#bib.bib6) — [https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb](https://github.com/fastforwardlabs/ff14_blog/blob/master/_notebooks/2020-06-09-Evaluating_BERT_on_SQuAD.ipynb)
+- [\[7\]](https://arxiv.org/html/2405.16444v3#bib.bib7) — [https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html#langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain](https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain.html#langchain.chains.combine_documents.map_reduce.MapReduceDocumentsChain)
+- [\[8\]](https://arxiv.org/html/2405.16444v3#bib.bib8) — [https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html](https://api.python.langchain.com/en/latest/chains/langchain.chains.combine_documents.map_rerank.MapRerankDocumentsChain.html)
+- [\[9\]](https://arxiv.org/html/2405.16444v3#bib.bib9) — [https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2](https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2)
+- [\[10\]](https://arxiv.org/html/2405.16444v3#bib.bib10) — [https://www.runpod.io/, 2024](https://www.runpod.io/)
+- [\[11\]](https://arxiv.org/html/2405.16444v3#bib.bib11) — Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023
+- [\[12\]](https://arxiv.org/html/2405.16444v3#bib.bib12) — [Longbench: A bilingual, multitask benchmark for long context understanding](https://arxiv.org/abs/2308.14508)
+- [\[13\]](https://arxiv.org/html/2405.16444v3#bib.bib13) — [Language models are few-shot learners](https://arxiv.org/abs/2005.14165)
+- [\[14\]](https://arxiv.org/html/2405.16444v3#bib.bib14) — Scatterbrain: Unifying sparse and low-rank attention
+- [\[15\]](https://arxiv.org/html/2405.16444v3#bib.bib15) — [Rethinking attention with performers](https://arxiv.org/abs/2009.14794)
+- [\[16\]](https://arxiv.org/html/2405.16444v3#bib.bib16) — [Palm: Scaling language modeling with pathways](https://arxiv.org/abs/2204.02311)
+- [\[17\]](https://arxiv.org/html/2405.16444v3#bib.bib17) — Griffin: Mixing gated linear recurrences with local attention for efficient language models, 2024
+- [\[18\]](https://arxiv.org/html/2405.16444v3#bib.bib18) — Mapreduce: simplified data processing on large clusters
+- [\[19\]](https://arxiv.org/html/2405.16444v3#bib.bib19) — [Get more with less: Synthesizing recurrence with kv cache compression for efficient llm inference](https://arxiv.org/abs/2402.09398)
+- [\[20\]](https://arxiv.org/html/2405.16444v3#bib.bib20) — [Multi-news: A large-scale multi-document summarization dataset and abstractive hierarchical model](https://arxiv.org/abs/1906.01749)
+- [\[21\]](https://arxiv.org/html/2405.16444v3#bib.bib21) — Attentionstore: Cost-effective attention reuse across multi-turn conversations in large language model serving, 2024
+- [\[22\]](https://arxiv.org/html/2405.16444v3#bib.bib22) — Retrieval-augmented generation for large language models: A survey, 2023
+- [\[23\]](https://arxiv.org/html/2405.16444v3#bib.bib23) — [Retrieval-augmented generation for large language models: A survey](https://arxiv.org/abs/2312.10997)
+- [\[24\]](https://arxiv.org/html/2405.16444v3#bib.bib24) — Prompt cache: Modular attention reuse for low-latency inference, 2023
+- [\[25\]](https://arxiv.org/html/2405.16444v3#bib.bib25) — [Samsum corpus: A human-annotated dialogue dataset for abstractive summarization](https://arxiv.org/abs/1911.12237)
+- [\[26\]](https://arxiv.org/html/2405.16444v3#bib.bib26) — Mamba: Linear-time sequence modeling with selective state spaces, 2023
+- [\[27\]](https://arxiv.org/html/2405.16444v3#bib.bib27) — [Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps](https://arxiv.org/abs/2011.01060)
+- [\[28\]](https://arxiv.org/html/2405.16444v3#bib.bib28) — [Kvquant: Towards 10 million context length llm inference with kv cache quantization](https://arxiv.org/abs/2401.18079)
+- [\[29\]](https://arxiv.org/html/2405.16444v3#bib.bib29) — [Optimize rag efficiency with llamaindex: The perfect chunk size](https://datasciencedojo.com/blog/rag-with-llamaindex/)
+- [\[30\]](https://arxiv.org/html/2405.16444v3#bib.bib30) — [Mistral 7b](https://arxiv.org/abs/2310.06825)
+- [\[31\]](https://arxiv.org/html/2405.16444v3#bib.bib31) — [Llmlingua: Compressing prompts for accelerated inference of large language models](https://arxiv.org/abs/2310.05736)
+- [\[32\]](https://arxiv.org/html/2405.16444v3#bib.bib32) — Longllmlingua: Accelerating and enhancing llms in long context scenarios via prompt compression, 2023
+- [\[33\]](https://arxiv.org/html/2405.16444v3#bib.bib33) — [Ragcache: Efficient knowledge caching for retrieval-augmented generation](https://arxiv.org/abs/2404.12457)
+- [\[34\]](https://arxiv.org/html/2405.16444v3#bib.bib34) — Billion-scale similarity search with GPUs, 2017
+- [\[35\]](https://arxiv.org/html/2405.16444v3#bib.bib35) — Gear: An efficient kv cache compression recipe for near-lossless generative inference of llm, 2024
+- [\[36\]](https://arxiv.org/html/2405.16444v3#bib.bib36) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[37\]](https://arxiv.org/html/2405.16444v3#bib.bib37) — [A survey on retrieval-augmented text generation](https://arxiv.org/abs/2202.01110)
+- [\[38\]](https://arxiv.org/html/2405.16444v3#bib.bib38) — [Parrot: Efficient serving of llm-based applications with semantic variable](https://arxiv.org/abs/2405.19888)
+- [\[39\]](https://arxiv.org/html/2405.16444v3#bib.bib39) — ROUGE: A package for automatic evaluation of summaries
+- [\[40\]](https://arxiv.org/html/2405.16444v3#bib.bib40) — [Lost in the middle: How language models use long contexts](https://arxiv.org/abs/2307.03172)
+- [\[41\]](https://arxiv.org/html/2405.16444v3#bib.bib41) — Optimizing llm queries in relational workloads, 2024
+- [\[42\]](https://arxiv.org/html/2405.16444v3#bib.bib42) — [Cachegen: Fast context loading for language model applications](cachegen.md)
+- [\[43\]](https://arxiv.org/html/2405.16444v3#bib.bib43) — [Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time](https://arxiv.org/abs/2305.17118)
+- [\[44\]](https://arxiv.org/html/2405.16444v3#bib.bib44) — Deja vu: Contextual sparsity for efficient llms at inference time
+- [\[45\]](https://arxiv.org/html/2405.16444v3#bib.bib45) — [Kivi: A tuning-free asymmetric 2bit quantization for kv cache](https://arxiv.org/abs/2402.02750)
+- [\[46\]](https://arxiv.org/html/2405.16444v3#bib.bib46) — [Generation-augmented retrieval for open-domain question answering](https://arxiv.org/abs/2009.08553)
+- [\[47\]](https://arxiv.org/html/2405.16444v3#bib.bib47) — [Fine-tuned transformers show clusters of similar representations across layers](https://arxiv.org/abs/2109.08406)
+- [\[48\]](https://arxiv.org/html/2405.16444v3#bib.bib48) — In-context retrieval-augmented language models
+- [\[49\]](https://arxiv.org/html/2405.16444v3#bib.bib49) — Sentence-bert: Sentence embeddings using siamese bert-networks
+- [\[50\]](https://arxiv.org/html/2405.16444v3#bib.bib50) — [Roformer: Enhanced transformer with rotary position embedding](https://arxiv.org/abs/2104.09864)
+- [\[51\]](https://arxiv.org/html/2405.16444v3#bib.bib51) — Musique: Multihop questions via single-hop question composition, 2022
+- [\[52\]](https://arxiv.org/html/2405.16444v3#bib.bib52) — Attention Is All You Need, 2023
+- [\[53\]](https://arxiv.org/html/2405.16444v3#bib.bib53) — Loongserve: Efficiently serving long-context large language models with elastic sequence parallelism, 2024
+- [\[54\]](https://arxiv.org/html/2405.16444v3#bib.bib54) — [Retrieval meets long context large language models](https://arxiv.org/abs/2310.03025)
+- [\[55\]](https://arxiv.org/html/2405.16444v3#bib.bib55) — Llm as a system service on mobile devices, 2024
+- [\[56\]](https://arxiv.org/html/2405.16444v3#bib.bib56) — [Yi: Open foundation models by 01. ai](https://arxiv.org/abs/2403.04652)
+- [\[57\]](https://arxiv.org/html/2405.16444v3#bib.bib57) — Orca: A distributed serving system for Transformer-Based generative models
+- [\[58\]](https://arxiv.org/html/2405.16444v3#bib.bib58) — H2o: Heavy-hitter oracle for efficient generative inference of large language models
+- [\[59\]](https://arxiv.org/html/2405.16444v3#bib.bib59) — [Efficiently programming large language models using sglang](sglang.md)
+- [\[60\]](https://arxiv.org/html/2405.16444v3#bib.bib60) — [Distserve: Disaggregating prefill and decoding for goodput-optimized large language model serving](https://arxiv.org/abs/2401.09670)
+
+## epic
+
+[epic research note](epic.md). 39 bibliography entries.[^epic]
+
+- [(1)](https://arxiv.org/html/2410.15332v3#bib.bib1) — [https://github.com/gkamradt/LLMTest_NeedleInAHaystack](https://github.com/gkamradt/LLMTest_NeedleInAHaystack)
+- [gem (a)](https://arxiv.org/html/2410.15332v3#bib.bib2) — [https://gemini.google.com/, a](https://gemini.google.com/)
+- [gem (b)](https://arxiv.org/html/2410.15332v3#bib.bib3) — [https://ai.google.dev/gemini-api/docs/caching?lang=python, b](https://ai.google.dev/gemini-api/docs/caching?lang=python)
+- [(4)](https://arxiv.org/html/2410.15332v3#bib.bib4) — [https://platform.moonshot.cn/docs/api/caching](https://platform.moonshot.cn/docs/api/caching)
+- [(5)](https://arxiv.org/html/2410.15332v3#bib.bib5) — [https://github.com/LMCache](https://github.com/LMCache)
+- [Bai et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib6) — LongBench: A bilingual, multitask benchmark for long context understanding
+- [Beltagy et al. (2020)](https://arxiv.org/html/2410.15332v3#bib.bib7) — Longformer: The long-document transformer
+- [Chen et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib8) — ArkVale: Efficient generative LLM inference with recallable key-value eviction
+- [Dubey et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib9) — The Llama 3 herd of models
+- [Gao et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib10) — Retrieval-augmented generation for large language models: A survey
+- [Gim et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib11) — [Prompt cache: Modular attention reuse for low-latency inference](prompt-cache.md)
+- [Hu et al. (2024a)](https://arxiv.org/html/2410.15332v3#bib.bib12) — MemServe: Context caching for disaggregated LLM serving with elastic memory pool
+- [Hu et al. (2024b)](https://arxiv.org/html/2410.15332v3#bib.bib13) — Inference without interference: Disaggregate LLM inference for mixed downstream workloads
+- [Hu et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib14) — Predicting compilation resources for adaptive build in an industrial setting
+- [Hu et al. (2025a)](https://arxiv.org/html/2410.15332v3#bib.bib15) — Efficient long-decoding inference with reasoning-aware attention sparsity
+- [Hu et al. (2025b)](https://arxiv.org/html/2410.15332v3#bib.bib16) — DeepFlow: Serverless large language model serving at scale
+- [Jeong et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib17) — Adaptive-RAG: Learning to adapt retrieval-augmented large language models through question complexity
+- [Jiang et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib18) — Mistral 7b
+- [Jin et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib19) — RAGCache: Efficient knowledge caching for retrieval-augmented generation
+- [Kwon et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib20) — [Efficient memory management for large language model serving with PagedAttention](pagedattention.md)
+- [Li et al. (2022)](https://arxiv.org/html/2410.15332v3#bib.bib21) — A survey on retrieval-augmented text generation
+- [Li et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib22) — CaraServe: CPU-assisted and rank-aware LoRA serving for generative LLM inference
+- [Lin (2004)](https://arxiv.org/html/2410.15332v3#bib.bib23) — Rouge: A package for automatic evaluation of summaries
+- [Liu et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib24) — [Cachegen: KV cache compression and streaming for fast large language model serving](cachegen.md)
+- [Mao et al. (2021)](https://arxiv.org/html/2410.15332v3#bib.bib25) — Generation-augmented retrieval for open-domain question answering
+- [Patel et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib26) — Splitwise: Efficient generative LLM inference using phase splitting
+- [Qin et al. (2025)](https://arxiv.org/html/2410.15332v3#bib.bib27) — Mooncake: Trading more storage for less computation - A KVCache-centric architecture for serving LLM chatbot
+- [Ram et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib28) — In-context retrieval-augmented language models
+- [Sheng et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib29) — SLoRA: Scalable serving of thousands of lora adapters
+- [Tang et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib30) — QUEST: query-aware sparsity for efficient long-context LLM inference
+- [Xiao et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib31) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [Yao et al. (2025)](https://arxiv.org/html/2410.15332v3#bib.bib32) — [CacheBlend: Fast large language model serving for RAG with cached knowledge fusion](cacheblend.md)
+- [Young et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib33) — Yi: Open foundation models by 01.AI
+- [Yu et al. (2022)](https://arxiv.org/html/2410.15332v3#bib.bib34) — Orca: A distributed serving system for transformer-based generative models
+- [Yu et al. (2025)](https://arxiv.org/html/2410.15332v3#bib.bib35) — Stateful large language model serving with Pensieve
+- [Zhang et al. (2023)](https://arxiv.org/html/2410.15332v3#bib.bib36) — H2O: heavy-hitter oracle for efficient generative inference of large language models
+- [Zheng et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib37) — [SGLang: Efficient execution of structured language model programs](sglang.md)
+- [Zhong et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib38) — DistServe: Disaggregating prefill and decoding for goodput-optimized LLM serving
+- [Zhou et al. (2024)](https://arxiv.org/html/2410.15332v3#bib.bib39) — A survey on efficient inference for large language models
+
+## kvlink
+
+[kvlink research note](kvlink.md). 75 bibliography entries.[^kvlink]
+
+- [\[1\]](https://arxiv.org/html/2502.16002v4#bib.bib31) — [Retrieval-augmented generation for large language models: a survey](https://arxiv.org/abs/2312.10997)
+- [\[2\]](https://arxiv.org/html/2502.16002v4#bib.bib29) — Searching for best practices in retrieval-augmented generation
+- [\[3\]](https://arxiv.org/html/2502.16002v4#bib.bib30) — Retrieval augmented generation or long-context llms? a comprehensive study and hybrid approach
+- [\[4\]](https://arxiv.org/html/2502.16002v4#bib.bib32) — [Autogen: enabling next-gen llm applications via multi-agent conversation framework](https://arxiv.org/abs/2308.08155)
+- [\[5\]](https://arxiv.org/html/2502.16002v4#bib.bib33) — A dynamic llm-powered agent network for task-oriented agent collaboration
+- [\[6\]](https://arxiv.org/html/2502.16002v4#bib.bib1) — [CacheBlend: fast large language model serving with cached knowledge fusion](cacheblend.md)
+- [\[7\]](https://arxiv.org/html/2502.16002v4#bib.bib3) — [Block-attention for efficient rag](https://arxiv.org/abs/2409.15355)
+- [\[8\]](https://arxiv.org/html/2502.16002v4#bib.bib2) — [Attention entropy is a key factor: an analysis of parallel context encoding with full-attention-based pre-trained language models](https://arxiv.org/abs/2412.16545)
+- [\[9\]](https://arxiv.org/html/2502.16002v4#bib.bib10) — [Prompt cache: modular attention reuse for low-latency inference](prompt-cache.md)
+- [\[10\]](https://arxiv.org/html/2502.16002v4#bib.bib36) — Natural questions: a benchmark for question answering research
+- [\[11\]](https://arxiv.org/html/2502.16002v4#bib.bib37) — [HotpotQA: a dataset for diverse, explainable multi-hop question answering](https://arxiv.org/abs/1809.09600)
+- [\[12\]](https://arxiv.org/html/2502.16002v4#bib.bib66) — [Llmlingua-2: data distillation for efficient and faithful task-agnostic prompt compression](https://arxiv.org/abs/2403.12968)
+- [\[13\]](https://arxiv.org/html/2502.16002v4#bib.bib74) — Anchor-based large language models
+- [\[14\]](https://arxiv.org/html/2502.16002v4#bib.bib34) — [Roformer: enhanced transformer with rotary position embedding](https://arxiv.org/abs/2104.09864)
+- [\[15\]](https://arxiv.org/html/2502.16002v4#bib.bib50) — [Llama 3 and vision: bringing next-gen ai to edge and mobile devices](https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/)
+- [\[16\]](https://arxiv.org/html/2502.16002v4#bib.bib5) — Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps
+- [\[17\]](https://arxiv.org/html/2502.16002v4#bib.bib4) — TriviaQA: a large scale distantly supervised challenge dataset for reading comprehension
+- [\[18\]](https://arxiv.org/html/2502.16002v4#bib.bib9) — The fineweb datasets: decanting the web for the finest text data at scale
+- [\[19\]](https://arxiv.org/html/2502.16002v4#bib.bib8) — [T\" ulu 3: pushing frontiers in open language model post-training](https://arxiv.org/abs/2411.15124)
+- [\[20\]](https://arxiv.org/html/2502.16002v4#bib.bib38) — MuSiQue: multihop questions via single-hop question composition
+- [\[21\]](https://arxiv.org/html/2502.16002v4#bib.bib35) — Lost in the middle: how language models use long contexts
+- [\[22\]](https://arxiv.org/html/2502.16002v4#bib.bib39) — [Unsupervised dense information retrieval with contrastive learning](https://arxiv.org/abs/2112.09118)
+- [\[23\]](https://arxiv.org/html/2502.16002v4#bib.bib40) — [Multi-news: a large-scale multi-document summarization dataset and abstractive hierarchical model](https://arxiv.org/abs/1906.01749)
+- [\[24\]](https://arxiv.org/html/2502.16002v4#bib.bib41) — [SAMSum corpus: a human-annotated dialogue dataset for abstractive summarization](https://arxiv.org/abs/1911.12237)
+- [\[25\]](https://arxiv.org/html/2502.16002v4#bib.bib55) — Rouge: a package for automatic evaluation of summaries
+- [\[26\]](https://arxiv.org/html/2502.16002v4#bib.bib42) — [Instruction-following evaluation for large language models](https://arxiv.org/abs/2311.07911)
+- [\[27\]](https://arxiv.org/html/2502.16002v4#bib.bib43) — [Training verifiers to solve math word problems](https://arxiv.org/abs/2110.14168)
+- [\[28\]](https://arxiv.org/html/2502.16002v4#bib.bib44) — [Measuring massive multitask language understanding](https://arxiv.org/abs/2009.03300)
+- [\[29\]](https://arxiv.org/html/2502.16002v4#bib.bib45) — [Think you have solved question answering? try arc, the ai2 reasoning challenge](https://arxiv.org/abs/1803.05457)
+- [\[30\]](https://arxiv.org/html/2502.16002v4#bib.bib46) — Piqa: reasoning about physical commonsense in natural language
+- [\[31\]](https://arxiv.org/html/2502.16002v4#bib.bib47) — [Crowdsourcing multiple choice science questions](https://arxiv.org/abs/1707.06209)
+- [\[32\]](https://arxiv.org/html/2502.16002v4#bib.bib48) — Winogrande: an adversarial winograd schema challenge at scale
+- [\[33\]](https://arxiv.org/html/2502.16002v4#bib.bib49) — [Hellaswag: can a machine really finish your sentence?](https://arxiv.org/abs/1905.07830)
+- [\[34\]](https://arxiv.org/html/2502.16002v4#bib.bib25) — [Duoattention: efficient long-context llm inference with retrieval and streaming heads](https://arxiv.org/abs/2410.10819)
+- [\[35\]](https://arxiv.org/html/2502.16002v4#bib.bib63) — [Shortgpt: layers in large language models are more redundant than you expect](https://arxiv.org/abs/2403.03853)
+- [\[36\]](https://arxiv.org/html/2502.16002v4#bib.bib64) — [Llm pruning and distillation in practice: the minitron approach](https://arxiv.org/abs/2408.11796)
+- [\[37\]](https://arxiv.org/html/2502.16002v4#bib.bib65) — Sheared llama: accelerating language model pre-training via structured pruning
+- [\[38\]](https://arxiv.org/html/2502.16002v4#bib.bib11) — Instruction-following pruning for large language models
+- [\[39\]](https://arxiv.org/html/2502.16002v4#bib.bib56) — AWQ: activation-aware weight quantization for on-device llm compression and acceleration
+- [\[40\]](https://arxiv.org/html/2502.16002v4#bib.bib60) — [Gptvq: the blessing of dimensionality for llm quantization](https://arxiv.org/abs/2402.15319)
+- [\[41\]](https://arxiv.org/html/2502.16002v4#bib.bib12) — [Gptq: accurate post-training quantization for generative pre-trained transformers](https://arxiv.org/abs/2210.17323)
+- [\[42\]](https://arxiv.org/html/2502.16002v4#bib.bib13) — Smoothquant: accurate and efficient post-training quantization for large language models
+- [\[43\]](https://arxiv.org/html/2502.16002v4#bib.bib14) — Zeroquant: efficient and affordable post-training quantization for large-scale transformers
+- [\[44\]](https://arxiv.org/html/2502.16002v4#bib.bib15) — Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale
+- [\[45\]](https://arxiv.org/html/2502.16002v4#bib.bib16) — [Accelerating transformer inference for translation via parallel decoding](https://arxiv.org/abs/2305.10427)
+- [\[46\]](https://arxiv.org/html/2502.16002v4#bib.bib61) — Speculative decoding with big little decoder
+- [\[47\]](https://arxiv.org/html/2502.16002v4#bib.bib62) — [Layer skip: enabling early exit inference and self-speculative decoding](https://arxiv.org/abs/2404.16710)
+- [\[48\]](https://arxiv.org/html/2502.16002v4#bib.bib17) — [SpecInfer: accelerating generative large language model serving with tree-based speculative inference and verification](https://arxiv.org/abs/2305.09781)
+- [\[49\]](https://arxiv.org/html/2502.16002v4#bib.bib18) — [Magic pyramid: accelerating inference with early exiting and token pruning](https://arxiv.org/abs/2111.00230)
+- [\[50\]](https://arxiv.org/html/2502.16002v4#bib.bib19) — Accelerating inference for pretrained language models by unified multi-perspective early exiting
+- [\[51\]](https://arxiv.org/html/2502.16002v4#bib.bib20) — [RAGCache: efficient knowledge caching for retrieval-augmented generation](https://arxiv.org/abs/2404.12457)
+- [\[52\]](https://arxiv.org/html/2502.16002v4#bib.bib21) — [Optimizing llm queries in relational workloads](https://arxiv.org/abs/2403.05821)
+- [\[53\]](https://arxiv.org/html/2502.16002v4#bib.bib22) — Efficiently programming large language models using sglang
+- [\[54\]](https://arxiv.org/html/2502.16002v4#bib.bib75) — [Turborag: accelerating retrieval-augmented generation with precomputed kv caches for chunked text](https://arxiv.org/abs/2410.07590)
+- [\[55\]](https://arxiv.org/html/2502.16002v4#bib.bib23) — H2o: heavy-hitter oracle for efficient generative inference of large language models
+- [\[56\]](https://arxiv.org/html/2502.16002v4#bib.bib27) — [Transformers are multi-state rnns](https://arxiv.org/abs/2401.06104)
+- [\[57\]](https://arxiv.org/html/2502.16002v4#bib.bib28) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [\[58\]](https://arxiv.org/html/2502.16002v4#bib.bib26) — [Model tells you what to discard: adaptive kv cache compression for llms](https://arxiv.org/abs/2310.01801)
+- [\[59\]](https://arxiv.org/html/2502.16002v4#bib.bib24) — [Kivi: a tuning-free asymmetric 2bit quantization for kv cache](https://arxiv.org/abs/2402.02750)
+- [\[60\]](https://arxiv.org/html/2502.16002v4#bib.bib57) — [Squeezellm: dense-and-sparse quantization](https://arxiv.org/abs/2306.07629)
+- [\[61\]](https://arxiv.org/html/2502.16002v4#bib.bib58) — Atom: low-bit quantization for efficient and accurate llm serving
+- [\[62\]](https://arxiv.org/html/2502.16002v4#bib.bib59) — Flexgen: high-throughput generative inference of large language models with a single gpu
+- [\[63\]](https://arxiv.org/html/2502.16002v4#bib.bib67) — [Learning dense representations of phrases at scale](https://arxiv.org/abs/2012.12624)
+- [\[64\]](https://arxiv.org/html/2502.16002v4#bib.bib68) — The probabilistic relevance framework: bm25 and beyond
+- [\[65\]](https://arxiv.org/html/2502.16002v4#bib.bib69) — [Leveraging passage retrieval with generative models for open domain question answering](https://arxiv.org/abs/2007.01282)
+- [\[66\]](https://arxiv.org/html/2502.16002v4#bib.bib70) — Augmenting language models with long-term memory
+- [\[67\]](https://arxiv.org/html/2502.16002v4#bib.bib72) — The power of noise: redefining retrieval for rag systems
+- [\[68\]](https://arxiv.org/html/2502.16002v4#bib.bib71) — Self-rag: learning to retrieve, generate, and critique through self-reflection
+- [\[69\]](https://arxiv.org/html/2502.16002v4#bib.bib73) — Raft: adapting language model to domain specific rag
+- [\[70\]](https://arxiv.org/html/2502.16002v4#bib.bib6) — [HelpSteer2: open-source dataset for training top-performing reward models](https://arxiv.org/abs/2406.08673)
+- [\[71\]](https://arxiv.org/html/2502.16002v4#bib.bib7) — Don’t give me the details, just the summary! topic-aware convolutional neural networks for extreme summarization
+- [\[72\]](https://arxiv.org/html/2502.16002v4#bib.bib51) — [Gpt-4 technical report](https://arxiv.org/abs/2303.08774)
+- [\[73\]](https://arxiv.org/html/2502.16002v4#bib.bib52) — Large language models struggle to learn long-tail knowledge
+- [\[74\]](https://arxiv.org/html/2502.16002v4#bib.bib53) — [When not to trust language models: investigating effectiveness of parametric and non-parametric memories](https://arxiv.org/abs/2212.10511)
+- [\[75\]](https://arxiv.org/html/2502.16002v4#bib.bib54) — [A framework for few-shot language model evaluation](https://dx.doi.org/10.5281/zenodo.12608602)
+
+## droidspeak
+
+[droidspeak research note](droidspeak.md). 106 bibliography entries.[^droidspeak]
+
+- [\[1\]](https://arxiv.org/html/2411.02820v4#bib.bib1) — Llm-coordination: Evaluating and analyzing multi-agent coordination abilities in large language models, 2024
+- [\[2\]](https://arxiv.org/html/2411.02820v4#bib.bib2) — Taming throughput-latency tradeoff in llm inference with sarathi-serve, 2024
+- [\[3\]](https://arxiv.org/html/2411.02820v4#bib.bib3) — [Manus ai agent](https://manus.im)
+- [\[4\]](https://arxiv.org/html/2411.02820v4#bib.bib4) — [Dynamo: A datacenter scale distributed inference serving framework](https://github.com/ai-dynamo/dynamo)
+- [\[5\]](https://arxiv.org/html/2411.02820v4#bib.bib5) — Llama 3 model card
+- [\[6\]](https://arxiv.org/html/2411.02820v4#bib.bib6) — [GQA: Training generalized multi-query transformer models from multi-head checkpoints](https://arxiv.org/abs/2305.13245)
+- [\[7\]](https://arxiv.org/html/2411.02820v4#bib.bib7) — [Cursor: The ai code editor](https://www.cursor.com/)
+- [\[8\]](https://arxiv.org/html/2411.02820v4#bib.bib8) — Automated test generation to evaluate tool-augmented llms as conversational ai agents, 2024
+- [\[9\]](https://arxiv.org/html/2411.02820v4#bib.bib9) — Sustainable digitalization of business with multi-agent rag and llm
+- [\[10\]](https://arxiv.org/html/2411.02820v4#bib.bib10) — Longbench: A bilingual, multitask benchmark for long context understanding, 2024
+- [\[11\]](https://arxiv.org/html/2411.02820v4#bib.bib11) — The role of ai-enhanced personalization in customer experiences
+- [\[12\]](https://arxiv.org/html/2411.02820v4#bib.bib12) — Distributed inference and fine-tuning of large language models over the internet, 2023
+- [\[13\]](https://arxiv.org/html/2411.02820v4#bib.bib13) — A general survey on attention mechanisms in deep learning
+- [\[14\]](https://arxiv.org/html/2411.02820v4#bib.bib14) — Fireact: Toward language agent fine-tuning, 2023
+- [\[15\]](https://arxiv.org/html/2411.02820v4#bib.bib15) — Coder: Issue resolving with multi-agent and task graphs, 2024
+- [\[16\]](https://arxiv.org/html/2411.02820v4#bib.bib16) — S-agents: Self-organizing agents in open-ended environments, 2024
+- [\[17\]](https://arxiv.org/html/2411.02820v4#bib.bib17) — When large language models meet personalization: Perspectives of challenges and opportunities
+- [\[18\]](https://arxiv.org/html/2411.02820v4#bib.bib18) — Punica: Multi-tenant lora serving, 2023
+- [\[19\]](https://arxiv.org/html/2411.02820v4#bib.bib19) — Is bigger and deeper always better? probing llama across scales and layers, 2024
+- [\[20\]](https://arxiv.org/html/2411.02820v4#bib.bib20) — Kvdirect: Distributed disaggregated llm inference, 2024
+- [\[21\]](https://arxiv.org/html/2411.02820v4#bib.bib21) — Understanding deep architecture with reasoning layer
+- [\[22\]](https://arxiv.org/html/2411.02820v4#bib.bib22) — Agent-flan: Designing data and methods of effective agent tuning for large language models, 2024
+- [\[23\]](https://arxiv.org/html/2411.02820v4#bib.bib23) — Atlas: Agent tuning via learning critical steps, 2025
+- [\[24\]](https://arxiv.org/html/2411.02820v4#bib.bib24) — [Do large language models need a content delivery network?](https://arxiv.org/abs/2409.13761)
+- [\[25\]](https://arxiv.org/html/2411.02820v4#bib.bib25) — [Lmcache: A kv cache sharing layer for fast distributed llm serving](https://github.com/LMCache/LMCache)
+- [\[26\]](https://arxiv.org/html/2411.02820v4#bib.bib26) — A complete survey on llm-based ai chatbots, 2024
+- [\[27\]](https://arxiv.org/html/2411.02820v4#bib.bib27) — Vall-t: Decoder-only generative transducer for robust and decoding-controllable text-to-speech, 2024
+- [\[28\]](https://arxiv.org/html/2411.02820v4#bib.bib28) — Multi-news: a large-scale multi-document summarization dataset and abstractive hierarchical model, 2019
+- [\[29\]](https://arxiv.org/html/2411.02820v4#bib.bib29) — A multi-agent conversational recommender system, 2024
+- [\[30\]](https://arxiv.org/html/2411.02820v4#bib.bib30) — A primer on the inner workings of transformer-based language models, 2024
+- [\[31\]](https://arxiv.org/html/2411.02820v4#bib.bib31) — Cost-efficient large language model serving for multi-turn conversations with cachedattention, 2024
+- [\[32\]](https://arxiv.org/html/2411.02820v4#bib.bib32) — Prompt cache: Modular attention reuse for low-latency inference, 2024
+- [\[33\]](https://arxiv.org/html/2411.02820v4#bib.bib33) — [Github copilot](https://github.com/features/copilot)
+- [\[34\]](https://arxiv.org/html/2411.02820v4#bib.bib34) — Mindagent: Emergent gaming interaction, 2023
+- [\[35\]](https://arxiv.org/html/2411.02820v4#bib.bib35) — Longcoder: A long-range pre-trained language model for code completion, 2023
+- [\[36\]](https://arxiv.org/html/2411.02820v4#bib.bib36) — Large language model based multi-agents: A survey of progress and challenges, 2024
+- [\[37\]](https://arxiv.org/html/2411.02820v4#bib.bib37) — Recent advances in generative ai and large language models: Current status, challenges, and perspectives, 2024
+- [\[38\]](https://arxiv.org/html/2411.02820v4#bib.bib38) — Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps, 2020
+- [\[39\]](https://arxiv.org/html/2411.02820v4#bib.bib39) — L2mac: Large language model automatic computer for extensive code generation, 2024
+- [\[40\]](https://arxiv.org/html/2411.02820v4#bib.bib40) — MetaGPT: Meta programming for a multi-agent collaborative framework
+- [\[41\]](https://arxiv.org/html/2411.02820v4#bib.bib41) — Cogagent: A visual language model for gui agents, 2024
+- [\[42\]](https://arxiv.org/html/2411.02820v4#bib.bib42) — Memserve: Context caching for disaggregated llm serving with elastic memory pool, 2024
+- [\[43\]](https://arxiv.org/html/2411.02820v4#bib.bib43) — Lora: Low-rank adaptation of large language models, 2021
+- [\[44\]](https://arxiv.org/html/2411.02820v4#bib.bib44) — Automated design of agentic systems, 2024
+- [\[45\]](https://arxiv.org/html/2411.02820v4#bib.bib45) — Agentcoder: Multi-agent-based code generation with iterative testing and optimisation, 2024
+- [\[46\]](https://arxiv.org/html/2411.02820v4#bib.bib46) — Alchemist: Towards the design of efficient online continual learning system, 2025
+- [\[47\]](https://arxiv.org/html/2411.02820v4#bib.bib47) — [Mapcoder: Multi-agent code generation for competitive problem solving](https://arxiv.org/abs/2405.11403)
+- [\[48\]](https://arxiv.org/html/2411.02820v4#bib.bib48) — Longrag: Enhancing retrieval-augmented generation with long-context llms, 2024
+- [\[49\]](https://arxiv.org/html/2411.02820v4#bib.bib49) — Ragcache: Efficient knowledge caching for retrieval-augmented generation, 2024
+- [\[50\]](https://arxiv.org/html/2411.02820v4#bib.bib50) — Compute or load kv cache? why not both?, 2025
+- [\[51\]](https://arxiv.org/html/2411.02820v4#bib.bib51) — Efficient memory management for large language model serving with pagedattention, 2023
+- [\[52\]](https://arxiv.org/html/2411.02820v4#bib.bib52) — InfiniGen: Efficient generative inference of large language models with dynamic KV cache management
+- [\[53\]](https://arxiv.org/html/2411.02820v4#bib.bib53) — Llm inference serving: Survey of recent advances and opportunities, 2024
+- [\[54\]](https://arxiv.org/html/2411.02820v4#bib.bib54) — More agents is all you need, 2024
+- [\[55\]](https://arxiv.org/html/2411.02820v4#bib.bib55) — Personal llm agents: Insights and survey about the capability, efficiency and security, 2024
+- [\[56\]](https://arxiv.org/html/2411.02820v4#bib.bib56) — [Parrot: Efficient serving of LLM-based applications with semantic variable](https://arxiv.org/abs/2405.19888)
+- [\[57\]](https://arxiv.org/html/2411.02820v4#bib.bib57) — Awq: Activation-aware weight quantization for llm compression and acceleration, 2024
+- [\[58\]](https://arxiv.org/html/2411.02820v4#bib.bib58) — A survey of transformers
+- [\[59\]](https://arxiv.org/html/2411.02820v4#bib.bib59) — Llm-powered hierarchical language agent for real-time human-ai coordination, 2024
+- [\[60\]](https://arxiv.org/html/2411.02820v4#bib.bib60) — Repobench: Benchmarking repository-level code auto-completion systems, 2023
+- [\[61\]](https://arxiv.org/html/2411.02820v4#bib.bib61) — Cachegen: Kv cache compression and streaming for fast large language model serving, 2024
+- [\[62\]](https://arxiv.org/html/2411.02820v4#bib.bib62) — Ghostnetv3: Exploring the training strategies for compact models, 2024
+- [\[63\]](https://arxiv.org/html/2411.02820v4#bib.bib63) — Spotserve: Serving generative large language models on preemptible instances, 2023
+- [\[64\]](https://arxiv.org/html/2411.02820v4#bib.bib64) — [Azure openai service api version lifecycle](https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/ai-services/openai/api-version-deprecation.md)
+- [\[65\]](https://arxiv.org/html/2411.02820v4#bib.bib65) — Online joint fine-tuning of multi-agent flows, 2024
+- [\[66\]](https://arxiv.org/html/2411.02820v4#bib.bib66) — Can llm-augmented autonomous agents cooperate?, an evaluation of their cooperative capabilities through melting pot, 2024
+- [\[67\]](https://arxiv.org/html/2411.02820v4#bib.bib67) — A review on the attention mechanism of deep learning
+- [\[68\]](https://arxiv.org/html/2411.02820v4#bib.bib68) — Transformers are multi-state rnns, 2024
+- [\[69\]](https://arxiv.org/html/2411.02820v4#bib.bib69) — Lisa: Layerwise importance sampling for memory-efficient large language model fine-tuning, 2024
+- [\[70\]](https://arxiv.org/html/2411.02820v4#bib.bib70) — [Generative agents: Interactive simulacra of human behavior](https://arxiv.org/abs/2304.03442)
+- [\[71\]](https://arxiv.org/html/2411.02820v4#bib.bib71) — Social simulacra: Creating populated prototypes for social computing systems
+- [\[72\]](https://arxiv.org/html/2411.02820v4#bib.bib72) — Splitwise: Efficient generative llm inference using phase splitting, 2024
+- [\[73\]](https://arxiv.org/html/2411.02820v4#bib.bib73) — [Predibase finetuning for customer service](https://predibase.com/customer-service-automation)
+- [\[74\]](https://arxiv.org/html/2411.02820v4#bib.bib74) — Distributed Communication Package - torch.distributed, 2024
+- [\[75\]](https://arxiv.org/html/2411.02820v4#bib.bib75) — [torch.cuda.stream — pytorch 2.2 documentation](https://pytorch.org/docs/stable/generated/torch.cuda.Stream.html)
+- [\[76\]](https://arxiv.org/html/2411.02820v4#bib.bib76) — Chatdev: Communicative agents for software development, 2024
+- [\[77\]](https://arxiv.org/html/2411.02820v4#bib.bib77) — Llama-nas: Efficient neural architecture search for large language models, 2024
+- [\[78\]](https://arxiv.org/html/2411.02820v4#bib.bib78) — Small llms are weak tool learners: A multi-llm agent, 2024
+- [\[79\]](https://arxiv.org/html/2411.02820v4#bib.bib79) — S-lora: Serving thousands of concurrent lora adapters, 2024
+- [\[80\]](https://arxiv.org/html/2411.02820v4#bib.bib80) — Fairness in serving large language models, 2024
+- [\[81\]](https://arxiv.org/html/2411.02820v4#bib.bib81) — [Agentbank: Towards generalized llm agents via fine-tuning on 50000+ interaction trajectories](https://arxiv.org/abs/2410.07706)
+- [\[82\]](https://arxiv.org/html/2411.02820v4#bib.bib82) — [Autogen 0.2 documentation - agentchat auto feedback from code execution](https://microsoft.github.io/autogen/0.2/docs/notebooks/agentchat_auto_feedback_from_code_execution)
+- [\[83\]](https://arxiv.org/html/2411.02820v4#bib.bib83) — Artificial intelligence (ai) applications
+- [\[84\]](https://arxiv.org/html/2411.02820v4#bib.bib84) — Attention is all you need, 2023
+- [\[85\]](https://arxiv.org/html/2411.02820v4#bib.bib85) — [vLLM Production Stack: reference system for k8s-native cluster-wide deployment with community-driven performance optimization](https://github.com/vllm-project/production-stack)
+- [\[86\]](https://arxiv.org/html/2411.02820v4#bib.bib86) — [AIBrix: Cost-efficient and pluggable infrastructure components for genai inference](https://github.com/vllm-project/aibrix)
+- [\[87\]](https://arxiv.org/html/2411.02820v4#bib.bib87) — Fast distributed inference serving for large language models, 2024
+- [\[88\]](https://arxiv.org/html/2411.02820v4#bib.bib88) — dLoRA: Dynamically orchestrating requests and adapters for LoRA LLM serving
+- [\[89\]](https://arxiv.org/html/2411.02820v4#bib.bib89) — Autogen: Enabling next-gen llm applications via multi-agent conversation framework
+- [\[90\]](https://arxiv.org/html/2411.02820v4#bib.bib90) — The rise and potential of large language model based agents: A survey, 2023
+- [\[91\]](https://arxiv.org/html/2411.02820v4#bib.bib91) — Efficient synthesis of compact deep neural networks, 2020
+- [\[92\]](https://arxiv.org/html/2411.02820v4#bib.bib92) — Efficient multi-task llm quantization and serving for multiple lora adapters
+- [\[93\]](https://arxiv.org/html/2411.02820v4#bib.bib93) — Duoattention: Efficient long-context llm inference with retrieval and streaming heads, 2024
+- [\[94\]](https://arxiv.org/html/2411.02820v4#bib.bib94) — Efficient streaming language models with attention sinks, 2024
+- [\[95\]](https://arxiv.org/html/2411.02820v4#bib.bib95) — [Multi-llm-agent systems: Techniques and business perspectives](https://arxiv.org/abs/2411.14033)
+- [\[96\]](https://arxiv.org/html/2411.02820v4#bib.bib96) — Hotpotqa: A dataset for diverse, explainable multi-hop question answering, 2018
+- [\[97\]](https://arxiv.org/html/2411.02820v4#bib.bib97) — Cacheblend: Fast large language model serving for rag with cached knowledge fusion, 2024
+- [\[98\]](https://arxiv.org/html/2411.02820v4#bib.bib98) — Layer-wise importance matters: Less memory for better performance in parameter-efficient fine-tuning of large language models, 2024
+- [\[99\]](https://arxiv.org/html/2411.02820v4#bib.bib99) — Attentionviz: A global view of transformer attention, 2023
+- [\[100\]](https://arxiv.org/html/2411.02820v4#bib.bib100) — amazon/MistralLite, 2023
+- [\[101\]](https://arxiv.org/html/2411.02820v4#bib.bib101) — Disc-lawllm: Fine-tuning large language models for intelligent legal services, 2023
+- [\[102\]](https://arxiv.org/html/2411.02820v4#bib.bib102) — Mammoth2: Scaling instructions from the web, 2024
+- [\[103\]](https://arxiv.org/html/2411.02820v4#bib.bib103) — Proagent: Building proactive cooperative agents with large language models
+- [\[104\]](https://arxiv.org/html/2411.02820v4#bib.bib104) — Building cooperative embodied agents modularly with large language models, 2024
+- [\[105\]](https://arxiv.org/html/2411.02820v4#bib.bib105) — H2o: Heavy-hitter oracle for efficient generative inference of large language models, 2023
+- [\[106\]](https://arxiv.org/html/2411.02820v4#bib.bib106) — Distserve: Disaggregating prefill and decoding for goodput-optimized large language model serving, 2024
+
+## lmcache
+
+[lmcache research note](lmcache.md). 51 bibliography entries.[^lmcache]
+
+- [Bai et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib32) — [LongBench: a bilingual, multitask benchmark for long context understanding](https://arxiv.org/abs/2308.14508)
+- [\[2\]](https://arxiv.org/html/2510.09665v2#bib.bib16) — [Best 44 large language models (llms) in 2025](https://explodingtopics.com/blog/list-of-llms)
+- [ByteDance (2025)](https://arxiv.org/html/2510.09665v2#bib.bib38) — [InfiniStore: kv cache store for distributed llm inference](https://github.com/bytedance/InfiniStore)
+- [Chen et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib21) — [KVDirect: distributed disaggregated llm inference](https://arxiv.org/abs/2501.14743)
+- [Chen et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib20) — [IMPRESS: an Importance-Informed Multi-Tier prefix KV storage system for large language model inference](https://www.usenix.org/conference/fast25/presentation/chen-weijian-impress)
+- [Contributors (2025a)](https://arxiv.org/html/2510.09665v2#bib.bib13) — [Deepseek-ai/3fs: a high-performance distributed file system for ai training and inference workloads](https://github.com/deepseek-ai/3FS)
+- [Contributors (2025b)](https://arxiv.org/html/2510.09665v2#bib.bib15) — [Kserve/kserve: standardized distributed generative and predictive ai inference platform for scalable, multi-framework deployment on kubernetes](https://github.com/kserve/kserve)
+- [Du et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib4) — [BitDecoding: unlocking tensor cores for long-context llms with low-bit kv cache](https://arxiv.org/abs/2503.18773)
+- [Gao et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib51) — [Cost-efficient large language model serving for multi-turn conversations with cachedattention](cachedattention.md)
+- [Ge et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib6) — [Model tells you what to discard: adaptive kv cache compression for llms](https://arxiv.org/abs/2310.01801)
+- [Gim et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib45) — [Prompt cache: modular attention reuse for low-latency inference](https://proceedings.mlsys.org/paper%5C_files/paper/2024/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html)
+- [GMI Cloud (2025)](https://arxiv.org/html/2510.09665v2#bib.bib29) — [GMI cloud: gpu cloud solutions for scalable ai & inference](https://www.gmicloud.ai/)
+- [Jegou et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib17) — [KVPress: efficient kv cache compression for long-context llms](https://github.com/NVIDIA/kvpress)
+- [Ji (2025)](https://arxiv.org/html/2510.09665v2#bib.bib1) — [Note: Blog post](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)
+- [Jin et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib22) — [RAGCache: efficient knowledge caching for retrieval-augmented generation](https://arxiv.org/abs/2404.12457)
+- [Jin et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib50) — [Compute or load KV cache? why not both?](https://openreview.net/forum?id=WOyOtaO6lQ)
+- [Kwon et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib10) — [Demystifying nccl: an in-depth analysis of gpu-based collective communication](https://arxiv.org/abs/2507.04786)
+- [Kwon et al. (2023)](https://arxiv.org/html/2510.09665v2#bib.bib31) — [Efficient memory management for large language model serving with pagedattention](https://doi.org/10.1145/3600006.3613165)
+- [Lee et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib47) — [InfiniGen: efficient generative inference of large language models with dynamic KV cache management](https://www.usenix.org/conference/osdi24/presentation/lee)
+- [Li et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib5) — [CommVQ: commutative vector quantization for kv cache compression](https://arxiv.org/abs/2506.18879)
+- [Li et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib2) — [SnapKV: llm knows what you are looking for before generation](https://arxiv.org/abs/2404.14469)
+- [Liu et al. (2024a)](https://arxiv.org/html/2510.09665v2#bib.bib49) — [CacheGen: kv cache compression and streaming for fast large language model serving](cachegen.md)
+- [Liu et al. (2024b)](https://arxiv.org/html/2510.09665v2#bib.bib37) — [KIVI: a tuning-free asymmetric 2bit quantization for kv cache](https://arxiv.org/abs/2402.02750)
+- [llm-d Project (2025)](https://arxiv.org/html/2510.09665v2#bib.bib40) — [llm-d: a kubernetes-native high-performance distributed llm inference framework](https://github.com/llm-d/llm-d)
+- [Meta Engineering (2024)](https://arxiv.org/html/2510.09665v2#bib.bib12) — [RoCE networks for distributed ai training at scale](https://engineering.fb.com/2024/08/05/data-center-engineering/roce-network-distributed-ai-training-at-scale/)
+- [NVIDIA Corporation (2025)](https://arxiv.org/html/2510.09665v2#bib.bib42) — [NVIDIA dynamo: a datacenter-scale distributed inference serving framework](https://github.com/ai-dynamo/dynamo)
+- [NVIDIA Developer Forums (2020)](https://arxiv.org/html/2510.09665v2#bib.bib11) — [Why is the transfer throughput low when transferring small size data (gpu host/device transfers)](https://forums.developer.nvidia.com/t/why-is-the-transfer-throughput-low-when-transferring-small-size-data-from-host-to-device-or-device-to-host/153962)
+- [Patel et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib18) — [Splitwise: efficient generative llm inference using phase splitting](https://arxiv.org/abs/2311.18677)
+- [Qin et al. (2025a)](https://arxiv.org/html/2510.09665v2#bib.bib23) — [Mooncake: trading more storage for less computation — a KVCache-centric architecture for serving LLM chatbot](https://www.usenix.org/conference/fast25/presentation/qin)
+- [Qin et al. (2025b)](https://arxiv.org/html/2510.09665v2#bib.bib41) — [Mooncake: a kvcache-centric disaggregated architecture for llm serving](mooncake.md)
+- [Qin et al. (2025c)](https://arxiv.org/html/2510.09665v2#bib.bib8) — [CAKE: cascading and adaptive kv cache eviction with layer preferences](https://arxiv.org/abs/2503.12491)
+- [Redis (2025)](https://arxiv.org/html/2510.09665v2#bib.bib39) — [Redis enterprise software reference — redis documentation](https://redis.io/docs/latest/operate/rs/references/)
+- [Ren et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib25) — [An i/o characterizing study of offloading llm models and kv caches to nvme ssd](https://doi.org/10.1145/3719330.3721230)
+- [Shi et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib26) — [Nexus:proactive intra-gpu disaggregation of prefill and decode in llm serving](https://arxiv.org/abs/2507.06608)
+- [Strecker (1978)](https://arxiv.org/html/2510.09665v2#bib.bib27) — VAX-11/780: a virtual address extension to the dec pdp-11 family
+- [Tang et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib7) — [Quest: query-aware sparsity for efficient long-context llm inference](https://arxiv.org/abs/2406.10774)
+- [Team et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib33) — [AIBrix: towards scalable, cost-effective large language model inference infrastructure](https://arxiv.org/abs/2504.03648)
+- [Team (2025)](https://arxiv.org/html/2510.09665v2#bib.bib14) — [OME: revolutionizing llm infrastructure with model-driven architecture](https://lmsys.org/blog/2025-07-08-ome/)
+- [UCCL Team (2025)](https://arxiv.org/html/2510.09665v2#bib.bib30) — [Everything you want to know about kv cache transfer engine](https://uccl-project.github.io/posts/kv-transfer-engine/)
+- [vLLM project (2025)](https://arxiv.org/html/2510.09665v2#bib.bib34) — [VLLM production stack: reference system for k8s-native cluster-wide deployment with community-driven performance optimization](https://github.com/vllm-project/production-stack)
+- [Xiao et al. (2024a)](https://arxiv.org/html/2510.09665v2#bib.bib35) — [DuoAttention: efficient long-context llm inference with retrieval and streaming heads](https://arxiv.org/abs/2410.10819)
+- [Xiao et al. (2024b)](https://arxiv.org/html/2510.09665v2#bib.bib36) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [Xie et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib28) — [Strata: hierarchical context caching for long context language model serving](https://arxiv.org/abs/2508.18572)
+- [Yang et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib19) — [KVShare: an llm service system with efficient and effective multi-tenant kv cache reuse](https://arxiv.org/abs/2503.16525)
+- [Ye et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib46) — [ChunkAttention: efficient self-attention with prefix-aware KV cache and two-phase partition](https://aclanthology.org/2024.acl-long.623/)
+- [Yu et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib9) — [Stateful large language model serving with pensieve](https://doi.org/10.1145/3689031.3696086)
+- [Zhang et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib3) — [PQCache: product quantization-based kvcache for long context llm inference](https://arxiv.org/abs/2407.12820)
+- [Zhao et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib48) — [BlendServe: optimizing offline inference for auto-regressive large models with resource-aware batching](https://arxiv.org/abs/2411.16102)
+- [Zheng et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib44) — [SGLang: efficient execution of structured language model programs](sglang.md)
+- [Zhong et al. (2024)](https://arxiv.org/html/2510.09665v2#bib.bib24) — [DistServe: disaggregating prefill and decoding for goodput-optimized large language model serving](https://arxiv.org/abs/2401.09670)
+- [Zhou et al. (2025)](https://arxiv.org/html/2510.09665v2#bib.bib43) — [An extensible software transport layer for gpu networking](https://arxiv.org/abs/2504.17307)
+
+## tokencake
+
+[tokencake research note](tokencake.md). 66 bibliography entries.[^tokencake]
+
+- [Abhyankar et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib5) — [InferCept: efficient intercept support for augmented large language model inference](https://proceedings.mlr.press/v235/abhyankar24a.html)
+- [AI (2024)](https://arxiv.org/html/2510.18586v5#bib.bib18) — [AgentCode: a dataset for code generated by llm agents](https://huggingface.co/datasets/AlignmentLab-AI/agentcode)
+- [anon8231489123 (2023)](https://arxiv.org/html/2510.18586v5#bib.bib17) — [ShareGPT vicuna unfiltered](https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered)
+- [Anthropic, Inc. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib15) — [Note: Accessed: 2026-09-17](https://modelcontextprotocol.io/specification/2025-06-18)
+- [Anthropic (2025a)](https://arxiv.org/html/2510.18586v5#bib.bib21) — [Enabling Claude Code to work more autonomously](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)
+- [Anthropic (2025b)](https://arxiv.org/html/2510.18586v5#bib.bib25) — [Introducing Claude research](https://claude.com/blog/research)
+- [Bian et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib65) — [TokenDance: scaling multi-agent LLM serving via collective KV cache sharing](tokendance.md)
+- [Chang et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib53) — [From LLM inference to agentic workloads: characterization and implications for serving systems](https://arxiv.org/abs/2608.15127)
+- [Chen et al. (2026a)](https://arxiv.org/html/2510.18586v5#bib.bib26) — [CoACT: action-preserving observation compression for coding agents](https://arxiv.org/abs/2607.02911)
+- [Chen et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib35) — [IMPRESS: an importance-informed multi-tier prefix KV storage system for large language model inference](https://www.usenix.org/conference/fast25/presentation/chen-weijian-impress)
+- [Chen et al. (2026b)](https://arxiv.org/html/2510.18586v5#bib.bib59) — [High throughput and low latency LLM serving via adaptive KV caching](https://dx.doi.org/10.1145/3767295.3803570)
+- [Gao et al. (2024a)](https://arxiv.org/html/2510.18586v5#bib.bib19) — Cost-efficient large language model serving for multi-turn conversations with cachedattention
+- [Gao et al. (2024b)](https://arxiv.org/html/2510.18586v5#bib.bib16) — [AgentScope: a flexible yet robust multi-agent platform](https://arxiv.org/abs/2402.14034)
+- [Gao et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib56) — [Fast state restoration in LLM serving with HCache](https://dx.doi.org/10.1145/3689031.3696072)
+- [Google (2024)](https://arxiv.org/html/2510.18586v5#bib.bib23) — [Gemini Deep Research: your personal AI research assistant](https://gemini.google/overview/deep-research/)
+- [Gou et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib46) — [Mind2Web 2: evaluating agentic search with agent-as-a-judge](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdcec9f5b99aa4fc8f4fb8487802d737-Abstract-Datasets_and_Benchmarks_Track.html)
+- [Hong et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib6) — [MetaGPT: meta programming for a multi-agent collaborative framework](https://arxiv.org/abs/2308.00352)
+- [Hwang et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib30) — Pre-gated moe: an algorithm-system co-design for fast and scalable mixture-of-expert inference
+- [Jeong and Ahn (2025)](https://arxiv.org/html/2510.18586v5#bib.bib57) — [Accelerating LLM serving for multi-turn dialogues with efficient resource management](https://dx.doi.org/10.1145/3676641.3716245)
+- [Jiang et al. (2024a)](https://arxiv.org/html/2510.18586v5#bib.bib29) — Longllmlingua: accelerating and enhancing llms in long context scenarios via prompt compression
+- [Jiang et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib60) — [NEO: saving GPU memory crisis with CPU offloading for online LLM inference](https://proceedings.mlsys.org/paper_files/paper/2025/hash/66a026c0d17040889b50f0dfa650e5e0-Abstract-Conference.html)
+- [Jiang et al. (2024b)](https://arxiv.org/html/2510.18586v5#bib.bib44) — [Into the unknown unknowns: engaged human learning through participation in language model agent conversations](https://dx.doi.org/10.18653/v1/2024.emnlp-main.554)
+- [Jimenez et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib42) — [SWE-bench: can language models resolve real-world GitHub issues?](https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html)
+- [Kang et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib54) — [ThunderAgent: a simple, fast and program-aware agentic inference system](https://arxiv.org/abs/2602.13692)
+- [Kwon et al. (2023)](https://arxiv.org/html/2510.18586v5#bib.bib11) — [Efficient memory management for large language model serving with pagedattention](https://doi.org/10.1145/3600006.3613165)
+- [Lee et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib33) — [InfiniGen: efficient generative inference of large language models with dynamic KV cache management](https://www.usenix.org/conference/osdi24/presentation/lee)
+- [Li et al. (2025a)](https://arxiv.org/html/2510.18586v5#bib.bib38) — [Continuum: efficient and robust multi-turn LLM agent scheduling with KV cache time-to-live](https://arxiv.org/abs/2511.02230)
+- [Li et al. (2025b)](https://arxiv.org/html/2510.18586v5#bib.bib45) — [WebThinker: empowering large reasoning models with deep research capability](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ae03bdef276132fae089692445725635-Abstract-Conference.html)
+- [Lin et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib4) — [Parrot: efficient serving of llm-based applications with semantic variable](https://www.usenix.org/conference/osdi24/presentation/lin-chaofan)
+- [Liu et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib37) — [CacheSlide: unlocking cross position-aware KV cache reuse for accelerating LLM serving](https://www.usenix.org/conference/fast26/presentation/liu-yang)
+- [Liu et al. (2025a)](https://arxiv.org/html/2510.18586v5#bib.bib2) — [Efficient serving of llm applications with probabilistic demand modeling](https://arxiv.org/abs/2506.14851)
+- [Liu et al. (2025b)](https://arxiv.org/html/2510.18586v5#bib.bib39) — [LMCache: an efficient KV cache layer for enterprise-scale LLM inference](lmcache.md)
+- [Liu et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib34) — [CacheGen: KV cache compression and streaming for fast large language model serving](https://dx.doi.org/10.1145/3651890.3672274)
+- [Luo et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib13) — [Agentix: an efficient serving engine for LLM agents as general programs](https://www.usenix.org/conference/nsdi26/presentation/luo)
+- [Luo and Shen (2026)](https://arxiv.org/html/2510.18586v5#bib.bib36) — [No buffer, no bottleneck: efficient zero-copy KV cache offloading for long-context LLMs](https://www.usenix.org/conference/osdi26/presentation/luo)
+- [Mialon et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib47) — [GAIA: a benchmark for general AI assistants](https://proceedings.iclr.cc/paper_files/paper/2024/hash/25ae35b5b1738d80f1f03a8713e405ec-Abstract-Conference.html)
+- [OpenAI (2025)](https://arxiv.org/html/2510.18586v5#bib.bib24) — [Introducing deep research](https://openai.com/index/introducing-deep-research/)
+- [OpenAI (2026)](https://arxiv.org/html/2510.18586v5#bib.bib22) — [Introducing the Codex app](https://openai.com/index/introducing-the-codex-app/)
+- [Pan et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib66) — [KVFlow: efficient prefix caching for accelerating LLM-based multi-agent workflows](https://dx.doi.org/10.52202/085713-4208)
+- [Pan et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib28) — Llmlingua-2: data distillation for efficient and faithful task-agnostic prompt compression
+- [Patil et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib51) — [The berkeley function calling leaderboard (BFCL): from tool use to agentic evaluation of large language models](https://proceedings.mlr.press/v267/patil25a.html)
+- [Piao et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib10) — [AgentSociety: large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society](https://arxiv.org/abs/2502.08691)
+- [Qian et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib7) — [ChatDev: communicative agents for software development](https://arxiv.org/abs/2307.07924)
+- [Qin et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib14) — [Mooncake: trading more storage for less computation—a KVCache-centric architecture for serving LLM chatbot](https://www.usenix.org/conference/fast25/presentation/qin)
+- [Qin et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib50) — [ToolLLM: facilitating large language models to master 16000+ real-world APIs](https://proceedings.iclr.cc/paper_files/paper/2024/hash/28e50ee5b72e90b50e7196fde8ea260e-Abstract-Conference.html)
+- [Schick et al. (2023)](https://arxiv.org/html/2510.18586v5#bib.bib49) — [Toolformer: language models can teach themselves to use tools](https://proceedings.neurips.cc/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html)
+- [Shao et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib43) — [Assisting in writing wikipedia-like articles from scratch with large language models](https://dx.doi.org/10.18653/v1/2024.naacl-long.347)
+- [Sheng et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib32) — [Fairness in serving large language models](https://www.usenix.org/conference/osdi24/presentation/sheng)
+- [Srivatsa et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib61) — [Preble: efficient distributed prompt scheduling for LLM serving](https://proceedings.iclr.cc/paper_files/paper/2025/hash/5bc342f48de8264779952fac378f96dc-Abstract-Conference.html)
+- [Sun et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib64) — [ShadowKV: KV cache in shadows for high-throughput long-context LLM inference](https://proceedings.mlr.press/v267/sun25b.html)
+- [Tan et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib1) — [Towards end-to-end optimization of LLM-based applications with Ayo](https://dx.doi.org/10.1145/3676641.3716278)
+- [Team (2025)](https://arxiv.org/html/2510.18586v5#bib.bib20) — [Gemini fullstack langgraph quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart)
+- [Wang et al. (2025a)](https://arxiv.org/html/2510.18586v5#bib.bib58) — [KVCache cache in the wild: characterizing and optimizing KVCache cache at a large cloud provider](https://www.usenix.org/conference/atc25/presentation/wang-jiahao)
+- [Wang et al. (2025b)](https://arxiv.org/html/2510.18586v5#bib.bib41) — [OpenHands: an open platform for AI software developers as generalist agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html)
+- [Wu et al. (2023)](https://arxiv.org/html/2510.18586v5#bib.bib8) — [AutoGen: enabling next-gen llm applications via multi-agent conversation](https://arxiv.org/abs/2308.08155)
+- [Wu et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib52) — [MCPMark: a benchmark for stress-testing realistic and comprehensive MCP use](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8138d211ce8790fdfbeeeb9781838a37-Abstract-Conference.html)
+- [Xiao et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib9) — [TradingAgents: multi-agents llm financial trading framework](https://arxiv.org/abs/2412.20138)
+- [Yang et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib40) — [SWE-agent: agent-computer interfaces enable automated software engineering](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html)
+- [Yao et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib3) — [CacheBlend: fast large language model serving for rag with cached knowledge fusion](https://doi.org/10.1145/3689031.3696098)
+- [Yao et al. (2023)](https://arxiv.org/html/2510.18586v5#bib.bib48) — [ReAct: synergizing reasoning and acting in language models](https://openreview.net/forum?id=WE_vluYUL-X)
+- [Yu et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib31) — Taming latency-memory trade-off in moe-based llm serving via fine-grained expert offloading
+- [Yu et al. (2025)](https://arxiv.org/html/2510.18586v5#bib.bib55) — [Stateful large language model serving with pensieve](https://dx.doi.org/10.1145/3689031.3696086)
+- [Zhang et al. (2025a)](https://arxiv.org/html/2510.18586v5#bib.bib63) — [Jenga: effective memory management for serving LLM with heterogeneity](https://dx.doi.org/10.1145/3731569.3764823)
+- [Zhang et al. (2025b)](https://arxiv.org/html/2510.18586v5#bib.bib62) — [DiffKV: differentiated memory management for large language models with parallel KV compaction](https://dx.doi.org/10.1145/3731569.3764810)
+- [Zheng et al. (2024)](https://arxiv.org/html/2510.18586v5#bib.bib12) — [SGLang: efficient execution of structured language model programs](https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html)
+- [Zhu et al. (2026)](https://arxiv.org/html/2510.18586v5#bib.bib27) — [ReMoE: boosting expert reuse through router fine-tuning in memory-constrained MoE LLM inference](https://openreview.net/forum?id=ylAhgNb2ak)
+
+## autellix
+
+[autellix research note](autellix.md). 95 bibliography entries.[^autellix]
+
+- [\[1\]](https://arxiv.org/html/2502.13965v1#bib.bib1) — [https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered, 2023](https://huggingface.co/datasets/anon8231489123/ShareGPT_Vicuna_unfiltered)
+- [\[2\]](https://arxiv.org/html/2502.13965v1#bib.bib2) — Taming throughput-latency tradeoff in llm inference with sarathi-serve, 2024
+- [\[3\]](https://arxiv.org/html/2502.13965v1#bib.bib3) — Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023
+- [\[4\]](https://arxiv.org/html/2502.13965v1#bib.bib4) — An optimized shortest job first scheduling algorithm for cpu scheduling
+- [\[5\]](https://arxiv.org/html/2502.13965v1#bib.bib5) — [Operating systems: Three easy pieces - cpu scheduling: Multi-level feedback queue](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf)
+- [\[6\]](https://arxiv.org/html/2502.13965v1#bib.bib6) — Digirl: Training in-the-wild device-control agents with autonomous reinforcement learning, 2024
+- [\[7\]](https://arxiv.org/html/2502.13965v1#bib.bib7) — Information-Agnostic flow scheduling for commodity data centers
+- [\[8\]](https://arxiv.org/html/2502.13965v1#bib.bib8) — Graph of thoughts: Solving elaborate problems with large language models
+- [\[9\]](https://arxiv.org/html/2502.13965v1#bib.bib9) — Large language monkeys: Scaling inference compute with repeated sampling, 2024
+- [\[10\]](https://arxiv.org/html/2502.13965v1#bib.bib10) — Language models are few-shot learners, 2020
+- [\[11\]](https://arxiv.org/html/2502.13965v1#bib.bib11) — Generative ai’s act i: The era of creation, 2024
+- [\[12\]](https://arxiv.org/html/2502.13965v1#bib.bib12) — Are more llm calls all you need? towards scaling laws of compound inference systems, 2024
+- [\[13\]](https://arxiv.org/html/2502.13965v1#bib.bib13) — Inference-aware fine-tuning for best-of-n sampling in large language models, 2024
+- [\[14\]](https://arxiv.org/html/2502.13965v1#bib.bib14) — Efficient coflow scheduling without prior knowledge
+- [\[15\]](https://arxiv.org/html/2502.13965v1#bib.bib15) — [Langchain: Building applications with llms through composability](https://www.langchain.com)
+- [\[16\]](https://arxiv.org/html/2502.13965v1#bib.bib16) — Flashattention: Fast and memory-efficient exact attention with io-awareness, 2022
+- [\[17\]](https://arxiv.org/html/2502.13965v1#bib.bib17) — Networks of networks: Complexity class principles applied to compound ai systems design, 2024
+- [\[18\]](https://arxiv.org/html/2502.13965v1#bib.bib18) — [Ai solves imo problems at silver medal level](https://tinyurl.com/brmnma2a)
+- [\[19\]](https://arxiv.org/html/2502.13965v1#bib.bib19) — Deepseek-r1: Incentivizing reasoning capability in llms via reinforcement learning, 2025
+- [\[20\]](https://arxiv.org/html/2502.13965v1#bib.bib20) — Improving factuality and reasoning in language models through multiagent debate, 2023
+- [\[21\]](https://arxiv.org/html/2502.13965v1#bib.bib21) — Improving factuality and reasoning in language models through multiagent debate, 2023
+- [\[22\]](https://arxiv.org/html/2502.13965v1#bib.bib22) — Heuristic and analytic processes in reasoning
+- [\[23\]](https://arxiv.org/html/2502.13965v1#bib.bib23) — Genspark: The ai agent engine, 2024
+- [\[24\]](https://arxiv.org/html/2502.13965v1#bib.bib24) — The llama 3 herd of models, 2024
+- [\[25\]](https://arxiv.org/html/2502.13965v1#bib.bib25) — Srpt for multiserver systems
+- [\[26\]](https://arxiv.org/html/2502.13965v1#bib.bib26) — Tiresias: A gpu cluster manager for distributed deep learning
+- [\[27\]](https://arxiv.org/html/2502.13965v1#bib.bib27) — A real-world webagent with planning, long context understanding, and program synthesis, 2024
+- [\[28\]](https://arxiv.org/html/2502.13965v1#bib.bib28) — Mistral 7b, 2023
+- [\[29\]](https://arxiv.org/html/2502.13965v1#bib.bib29) — SWE-bench: Can language models resolve real-world github issues?
+- [\[30\]](https://arxiv.org/html/2502.13965v1#bib.bib30) — Maps of bounded rationality: Psychology for behavioral economics
+- [\[31\]](https://arxiv.org/html/2502.13965v1#bib.bib31) — Thinking, Fast and Slow
+- [\[32\]](https://arxiv.org/html/2502.13965v1#bib.bib32) — Dspy: Compiling declarative language model calls into self-improving pipelines, 2023
+- [\[33\]](https://arxiv.org/html/2502.13965v1#bib.bib33) — [https://kubernetes.io/docs/home/, 2017](https://kubernetes.io/docs/home/)
+- [\[34\]](https://arxiv.org/html/2502.13965v1#bib.bib34) — Training language models to self-correct via reinforcement learning, 2024
+- [\[35\]](https://arxiv.org/html/2502.13965v1#bib.bib35) — Leanagent: Lifelong learning for formal theorem proving, 2024
+- [\[36\]](https://arxiv.org/html/2502.13965v1#bib.bib36) — Efficient memory management for large language model serving with pagedattention, 2023
+- [\[37\]](https://arxiv.org/html/2502.13965v1#bib.bib37) — [Langgraph: A library for building stateful, multi-actor applications with llms](https://github.com/langchain-ai/langgraph)
+- [\[38\]](https://arxiv.org/html/2502.13965v1#bib.bib38) — Evolving deeper llm thinking, 2025
+- [\[39\]](https://arxiv.org/html/2502.13965v1#bib.bib39) — Alpaserve: Statistical multiplexing with model parallelism for deep learning serving, 2023
+- [\[40\]](https://arxiv.org/html/2502.13965v1#bib.bib40) — Rllib: Abstractions for distributed reinforcement learning, 2018
+- [\[41\]](https://arxiv.org/html/2502.13965v1#bib.bib41) — Parrot: Efficient serving of llm-based applications with semantic variable, 2024
+- [\[42\]](https://arxiv.org/html/2502.13965v1#bib.bib42) — Stylus: Automatic adapter selection for diffusion models, 2024
+- [\[43\]](https://arxiv.org/html/2502.13965v1#bib.bib43) — Aios: Llm agent operating system, 2024
+- [\[44\]](https://arxiv.org/html/2502.13965v1#bib.bib44) — s1: Simple test-time scaling, 2025
+- [\[45\]](https://arxiv.org/html/2502.13965v1#bib.bib45) — The foreground–background queue: A survey
+- [\[46\]](https://arxiv.org/html/2502.13965v1#bib.bib46) — [Nvidia tensorrt-llm](https://github.com/NVIDIA/TensorRT-LLM)
+- [\[47\]](https://arxiv.org/html/2502.13965v1#bib.bib47) — [Openai operator: Computer using agent](https://openai.com/index/computer-using-agent/)
+- [\[48\]](https://arxiv.org/html/2502.13965v1#bib.bib48) — Gpt-4 technical report, 2023
+- [\[49\]](https://arxiv.org/html/2502.13965v1#bib.bib49) — [Chat Completions API](https://platform.openai.com/docs/guides/chat-completions)
+- [\[50\]](https://arxiv.org/html/2502.13965v1#bib.bib50) — Swarm - a github repository for swarm intelligence, 2024
+- [\[51\]](https://arxiv.org/html/2502.13965v1#bib.bib51) — [Chat completions](https://platform.openai.com/docs/api-reference/chat)
+- [\[52\]](https://arxiv.org/html/2502.13965v1#bib.bib52) — [Introducing OpenAI o1](https://openai.com/o1)
+- [\[53\]](https://arxiv.org/html/2502.13965v1#bib.bib53) — Memgpt: Towards llms as operating systems, 2024
+- [\[54\]](https://arxiv.org/html/2502.13965v1#bib.bib54) — Gorilla: Large language model connected with massive apis, 2023
+- [\[55\]](https://arxiv.org/html/2502.13965v1#bib.bib55) — Measuring and narrowing the compositionality gap in language models, 2023
+- [\[56\]](https://arxiv.org/html/2502.13965v1#bib.bib56) — Agent q: Advanced reasoning and learning for autonomous ai agents, 2024
+- [\[57\]](https://arxiv.org/html/2502.13965v1#bib.bib57) — Mooncake: A kvcache-centric disaggregated architecture for llm serving, 2024
+- [\[58\]](https://arxiv.org/html/2502.13965v1#bib.bib58) — Two heads are better than one: Collaborative llm embodied agents for human-robot interaction, 2024
+- [\[59\]](https://arxiv.org/html/2502.13965v1#bib.bib59) — Toolformer: Language models can teach themselves to use tools, 2023
+- [\[60\]](https://arxiv.org/html/2502.13965v1#bib.bib60) — Lm-nav: Robotic navigation with large pre-trained models of language, vision, and action, 2022
+- [\[61\]](https://arxiv.org/html/2502.13965v1#bib.bib61) — Hybridflow: A flexible and efficient rlhf framework
+- [\[62\]](https://arxiv.org/html/2502.13965v1#bib.bib62) — S-lora: Serving thousands of concurrent lora adapters, 2024
+- [\[63\]](https://arxiv.org/html/2502.13965v1#bib.bib63) — Flexgen: High-throughput generative inference of large language models with a single gpu, 2023
+- [\[64\]](https://arxiv.org/html/2502.13965v1#bib.bib64) — Reflexion: Language agents with verbal reinforcement learning, 2023
+- [\[65\]](https://arxiv.org/html/2502.13965v1#bib.bib65) — Scaling llm test-time compute optimally can be more effective than scaling model parameters, 2024
+- [\[66\]](https://arxiv.org/html/2502.13965v1#bib.bib66) — Preble: Efficient distributed prompt scheduling for llm serving, 2024
+- [\[67\]](https://arxiv.org/html/2502.13965v1#bib.bib67) — Llumnix: Dynamic scheduling for large language model serving, 2024
+- [\[68\]](https://arxiv.org/html/2502.13965v1#bib.bib68) — Llumnix: Dynamic scheduling for large language model serving, 2024
+- [\[69\]](https://arxiv.org/html/2502.13965v1#bib.bib69) — Llama: Open and efficient foundation language models, 2023
+- [\[70\]](https://arxiv.org/html/2502.13965v1#bib.bib70) — Llama 2: Open foundation and fine-tuned chat models, 2023
+- [\[71\]](https://arxiv.org/html/2502.13965v1#bib.bib71) — Attention is all you need, 2023
+- [\[72\]](https://arxiv.org/html/2502.13965v1#bib.bib72) — Performance update on vllm, September 2024
+- [\[73\]](https://arxiv.org/html/2502.13965v1#bib.bib73) — Mixture-of-agents enhances large language model capabilities, 2024
+- [\[74\]](https://arxiv.org/html/2502.13965v1#bib.bib74) — Openhands: An open platform for ai software developers as generalist agents, 2024
+- [\[75\]](https://arxiv.org/html/2502.13965v1#bib.bib75) — Ragen: A general-purpose reasoning agent training framework, 2025
+- [\[76\]](https://arxiv.org/html/2502.13965v1#bib.bib76) — Chain-of-thought prompting elicits reasoning in large language models, 2023
+- [\[77\]](https://arxiv.org/html/2502.13965v1#bib.bib77) — Fast distributed inference serving for large language models, 2024
+- [\[78\]](https://arxiv.org/html/2502.13965v1#bib.bib78) — Autogen: Enabling next-gen llm applications via multi-agent conversation, 2023
+- [\[79\]](https://arxiv.org/html/2502.13965v1#bib.bib79) — Berkeley function calling leaderboard
+- [\[80\]](https://arxiv.org/html/2502.13965v1#bib.bib80) — Swe-agent: Agent-computer interfaces enable automated software engineering, 2024
+- [\[81\]](https://arxiv.org/html/2502.13965v1#bib.bib81) — Buffer of thoughts: Thought-augmented reasoning with large language models, 2024
+- [\[82\]](https://arxiv.org/html/2502.13965v1#bib.bib82) — Hotpotqa: A dataset for diverse, explainable multi-hop question answering, 2018
+- [\[83\]](https://arxiv.org/html/2502.13965v1#bib.bib83) — Webshop: Towards scalable real-world web interaction with grounded language agents, 2023
+- [\[84\]](https://arxiv.org/html/2502.13965v1#bib.bib84) — Tree of thoughts: Deliberate problem solving with large language models, 2023
+- [\[85\]](https://arxiv.org/html/2502.13965v1#bib.bib85) — React: Synergizing reasoning and acting in language models, 2023
+- [\[86\]](https://arxiv.org/html/2502.13965v1#bib.bib86) — Orca: A distributed serving system for Transformer-Based generative models
+- [\[87\]](https://arxiv.org/html/2502.13965v1#bib.bib87) — Exact: Teaching ai agents to explore with reflective-mcts and exploratory learning, 2024
+- [\[88\]](https://arxiv.org/html/2502.13965v1#bib.bib88) — Dag scheduling and analysis on multiprocessor systems: Exploitation of parallelism and dependency
+- [\[89\]](https://arxiv.org/html/2502.13965v1#bib.bib89) — Judging llm-as-a-judge with mt-bench and chatbot arena, 2023
+- [\[90\]](https://arxiv.org/html/2502.13965v1#bib.bib90) — Sglang: Efficient execution of structured language model programs, 2024
+- [\[91\]](https://arxiv.org/html/2502.13965v1#bib.bib91) — Language agent tree search unifies reasoning acting and planning in language models, 2024
+- [\[92\]](https://arxiv.org/html/2502.13965v1#bib.bib92) — Webarena: A realistic web environment for building autonomous agents, 2024
+- [\[93\]](https://arxiv.org/html/2502.13965v1#bib.bib93) — Llm-enhanced data management, 2024
+- [\[94\]](https://arxiv.org/html/2502.13965v1#bib.bib94) — Nanoflow: Towards optimal large language model serving throughput, 2024
+- [\[95\]](https://arxiv.org/html/2502.13965v1#bib.bib95) — Language agents as optimizable graphs, 2024
+
+## lragent
+
+[lragent research note](lragent.md). 48 bibliography entries.[^lragent]
+
+- [Bai et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib17) — [Efficient pretraining data selection for language models via multi-actor collaboration](https://dx.doi.org/10.18653/v1/2025.acl-long.466)
+- [Bo et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib15) — [Reflective multi-agent collaboration based on large language models](https://dx.doi.org/10.52202/079017-4397)
+- [Chang et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib42) — [XKV: cross-layer svd for kv-cache compression](https://arxiv.org/abs/2503.18893)
+- [Dao et al. (2022)](https://arxiv.org/html/2602.01053v2#bib.bib35) — [FlashAttention: fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [Dao et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib36) — [Flash-decoding for long-context inference](https://pytorch.org/blog/flash-decoding/)
+- [DeepSeek-AI et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib37) — [DeepSeek-v3 technical report](https://arxiv.org/abs/2412.19437)
+- [Dubey et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib1) — [The llama 3 herd of models](https://arxiv.org/abs/2407.21783)
+- [Fu et al. (2025a)](https://arxiv.org/html/2602.01053v2#bib.bib18) — [AgentRefine: enhancing agent generalization through refinement tuning](https://arxiv.org/abs/2501.01702)
+- [Fu et al. (2025b)](https://arxiv.org/html/2602.01053v2#bib.bib29) — [Cache-to-Cache: direct semantic communication between large language models](https://arxiv.org/abs/2510.03215)
+- [Google Developers (2025)](https://arxiv.org/html/2602.01053v2#bib.bib45) — [Custom Search JSON API: Introduction](https://developers.google.com/custom-search/v1/introduction?hl=ko)
+- [Hu et al. (2022)](https://arxiv.org/html/2602.01053v2#bib.bib19) — [LoRA: low-rank adaptation of large language models](https://arxiv.org/abs/2106.09685)
+- [Jiang et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib2) — [Mistral 7b](https://arxiv.org/abs/2310.06825)
+- [Li et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib25) — [MobiLoRA: accelerating lora-based llm inference on mobile devices via context-aware kv cache optimization](https://dx.doi.org/10.18653/v1/2025.acl-long.1140)
+- [Liu et al. (2025a)](https://arxiv.org/html/2602.01053v2#bib.bib16) — [LLM collaboration with multi-agent reinforcement learning](https://arxiv.org/abs/2508.04652)
+- [Liu et al. (2025b)](https://arxiv.org/html/2602.01053v2#bib.bib24) — [VideoMind: a chain-of-LoRA agent for long video reasoning](https://arxiv.org/abs/2503.13444)
+- [Liu et al. (2026)](https://arxiv.org/html/2602.01053v2#bib.bib28) — [DroidSpeak: KV cache sharing for cross-LLM communication and multi-LLM serving](droidspeak.md)
+- [Lu et al. (2022)](https://arxiv.org/html/2602.01053v2#bib.bib44) — Learn to explain: multimodal reasoning via thought chains for science question answering
+- [Luong and Chen (2026)](https://arxiv.org/html/2602.01053v2#bib.bib47) — [Why LoRA fails to forget: regularized low-rank adaptation against backdoors in language models](https://arxiv.org/abs/2601.06305)
+- [OpenAI et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib38) — [GPT-4o system card](https://arxiv.org/abs/2410.21276)
+- [Pan et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib31) — [KVFlow: efficient prefix caching for accelerating LLM-based multi-agent workflows](https://arxiv.org/abs/2507.07400)
+- [Qiao et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib22) — [AutoAct: automatic agent learning from scratch for QA via self-planning](https://dx.doi.org/10.18653/v1/2024.acl-long.165)
+- [Qin et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib9) — ToolLLM: facilitating large language models to master 16000+ real-world apis
+- [Rasal (2024)](https://arxiv.org/html/2602.01053v2#bib.bib12) — [LLM harmony: multi-agent communication for problem solving](https://arxiv.org/abs/2401.01312)
+- [Shen et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib8) — Small llms are weak tool learners: a multi-llm agent
+- [Shinn et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib14) — Reflexion: language agents with verbal reinforcement learning
+- [Snell et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib6) — [Scaling llm test-time compute optimally can be more effective than scaling model parameters](https://arxiv.org/abs/2408.03314)
+- [Stoica et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib46) — Model merging with SVD to tie the knots
+- [Subramaniam et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib48) — [Multiagent finetuning: self improvement with diverse reasoning chains](https://arxiv.org/abs/2501.05707)
+- [Talebirad and Nadiri (2023)](https://arxiv.org/html/2602.01053v2#bib.bib10) — [Multi-agent collaboration: harnessing the power of intelligent llm agents](https://arxiv.org/abs/2306.03314)
+- [Tian et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib33) — [HydraLoRA: an asymmetric lora architecture for efficient fine-tuning](https://dx.doi.org/10.5555/3737916.3738220)
+- [Tomar et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib41) — [XQuant: breaking the memory wall for llm inference with kv cache rematerialization](https://arxiv.org/abs/2508.10395)
+- [Touvron et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib39) — [Llama 2: open foundation and fine-tuned chat models](https://arxiv.org/abs/2307.09288)
+- [Wang et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib20) — [MultiLoRA: democratizing lora for better multi-task learning](https://arxiv.org/abs/2311.11501)
+- [Wei et al. (2022)](https://arxiv.org/html/2602.01053v2#bib.bib4) — [Chain-of-thought prompting elicits reasoning in large language models](https://arxiv.org/abs/2201.11903)
+- [Woo et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib26) — [ICaRus: identical cache reuse for efficient multi-model inference](https://openreview.net/forum?id=qrMo6R7lOS)
+- [Wu et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib11) — [AutoGen: enabling next-gen llm applications via multi-agent conversations](https://openreview.net/forum?id=BAakY1hNKS)
+- [Xia et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib21) — [Efficient multi-task LLM quantization and serving for multiple LoRA adapters](https://dx.doi.org/10.5555/3737916.3739950)
+- [Yang et al. (2025a)](https://arxiv.org/html/2602.01053v2#bib.bib3) — [Qwen2.5-1m technical report](https://arxiv.org/abs/2501.15383)
+- [Yang et al. (2025b)](https://arxiv.org/html/2602.01053v2#bib.bib30) — [KVLink: accelerating large language models via efficient KV cache reuse](kvlink.md)
+- [Yang et al. (2025c)](https://arxiv.org/html/2602.01053v2#bib.bib34) — [MTL-lora: low-rank adaptation for multi-task learning](https://dx.doi.org/10.1609/aaai.v39i20.35509)
+- [Yang et al. (2018)](https://arxiv.org/html/2602.01053v2#bib.bib43) — [HotpotQA: a dataset for diverse, explainable multi-hop question answering](https://dx.doi.org/10.18653/v1/D18-1259)
+- [Yao et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib27) — [CacheBlend: fast large language model serving for RAG with cached knowledge fusion](cacheblend.md)
+- [Yao et al. (2023a)](https://arxiv.org/html/2602.01053v2#bib.bib5) — Tree of thoughts: deliberate problem solving with large language models
+- [Yao et al. (2023b)](https://arxiv.org/html/2602.01053v2#bib.bib7) — ReAct: synergizing reasoning and acting in language models
+- [Ye et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib32) — [KVCOMM: online cross-context KV-cache communication for efficient LLM-based multi-agent systems](kvcomm.md)
+- [Yu et al. (2024)](https://arxiv.org/html/2602.01053v2#bib.bib23) — [Neeko: leveraging dynamic LoRA for efficient multi-character role-playing agent](https://dx.doi.org/10.18653/v1/2024.emnlp-main.697)
+- [Yuan et al. (2023)](https://arxiv.org/html/2602.01053v2#bib.bib40) — [ASVD: activation-aware singular value decomposition for compressing large language models](https://arxiv.org/abs/2312.05821)
+- [Zhang et al. (2025)](https://arxiv.org/html/2602.01053v2#bib.bib13) — [Planning with multi-constraints via collaborative language agents](https://aclanthology.org/2025.coling-main.672/)
+
+## pagedattention
+
+[pagedattention research note](pagedattention.md). 64 bibliography entries.[^pagedattention]
+
+- [Aminabadi et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib2) — [DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale](https://arxiv.org/abs/2207.00032)
+- [Ba et al. (2016)](https://arxiv.org/html/2309.06180v1#bib.bib3) — [Layer normalization](https://arxiv.org/abs/1607.06450)
+- [Bengio et al. (2000)](https://arxiv.org/html/2309.06180v1#bib.bib4) — A neural probabilistic language model
+- [Bojar et al. (2016)](https://arxiv.org/html/2309.06180v1#bib.bib5) — [Findings of the 2016 Conference on Machine Translation. In Proceedings of the First Conference on Machine Translation. Association for Computational Linguistics, Berlin, Germany, 131–198](http://www.aclweb.org/anthology/W/W16/W16-2301)
+- [Brown et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib6) — [Language models are few-shot learners](https://arxiv.org/abs/2005.14165)
+- [Chen et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib7) — [Evaluating large language models trained on code](https://arxiv.org/abs/2107.03374)
+- [Chen et al. (2016)](https://arxiv.org/html/2309.06180v1#bib.bib8) — [Training deep nets with sublinear memory cost](https://arxiv.org/abs/1604.06174)
+- [Chiang et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib9) — [Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality](https://lmsys.org/blog/2023-03-30-vicuna/)
+- [Chowdhery et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib10) — [Palm: Scaling language modeling with pathways](https://arxiv.org/abs/2204.02311)
+- [Crankshaw et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib11) — InferLine: latency-aware provisioning and scaling for prediction serving pipelines. In Proceedings of the 11th ACM Symposium on Cloud Computing. 477–491
+- [Crankshaw et al. (2017)](https://arxiv.org/html/2309.06180v1#bib.bib12) — Clipper: A Low-Latency Online Prediction Serving System. In 14th USENIX Symposium on Networked Systems Design and Implementation (NSDI 17). 613–627
+- [Cui et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib13) — DVABatch: Diversity-aware Multi-Entry Multi-Exit Batching for Efficient Processing of DNN Services on GPUs. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 183–198
+- [Dao et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib14) — [Flashattention: Fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [Fang et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib15) — TurboTransformers: an efficient GPU serving system for transformer models. In Proceedings of the 26th ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming. 389–402
+- [FastAPI (2023)](https://arxiv.org/html/2309.06180v1#bib.bib16) — [FastAPI](https://github.com/tiangolo/fastapi)
+- [Gao et al. (2018)](https://arxiv.org/html/2309.06180v1#bib.bib17) — Low latency rnn inference with cellular batching. In Proceedings of the Thirteenth EuroSys Conference. 1–15
+- [Gholami et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib18) — Ai and memory wall
+- [Github (2022)](https://arxiv.org/html/2309.06180v1#bib.bib19) — [](https://github.com/features/copilot)
+- [Google (2023)](https://arxiv.org/html/2309.06180v1#bib.bib20) — [](https://bard.google.com/)
+- [Gujarati et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib21) — Serving DNNs like Clockwork: Performance Predictability from the Bottom Up. In 14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20). 443–462
+- [Han et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib22) — Microsecond-scale Preemption for Concurrent GPU-acceleratedDNN Inferences. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 539–558
+- [He et al. (2016)](https://arxiv.org/html/2309.06180v1#bib.bib23) — Deep residual learning for image recognition. In Proceedings of the IEEE conference on computer vision and pattern recognition. 770–778
+- [Huang et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib24) — Swapadvisor: Pushing deep learning beyond the gpu memory limit via smart swapping. In Proceedings of the Twenty-Fifth International Conference on Architectural Support for Programming Languages and Operating Systems. 1341–1355
+- [Jain et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib25) — Checkmate: Breaking the memory wall with optimal tensor rematerialization
+- [Kilburn et al. (1962)](https://arxiv.org/html/2309.06180v1#bib.bib26) — One-level storage system
+- [Lester et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib27) — [The power of scale for parameter-efficient prompt tuning](https://arxiv.org/abs/2104.08691)
+- [Li and Liang (2021)](https://arxiv.org/html/2309.06180v1#bib.bib28) — [Prefix-tuning: Optimizing continuous prompts for generation](https://arxiv.org/abs/2101.00190)
+- [Li et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib29) — [AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving](https://arxiv.org/abs/2302.11665)
+- [Ma et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib30) — Rammer: Enabling holistic deep learning compiler optimizations with rtasks. In Proceedings of the 14th USENIX Conference on Operating Systems Design and Implementation. 881–897
+- [NVIDIA (\[n. d.\])](https://arxiv.org/html/2309.06180v1#bib.bib31) — [Triton Inference Server](https://developer.nvidia.com/nvidia-triton-inference-server)
+- [NVIDIA (2023a)](https://arxiv.org/html/2309.06180v1#bib.bib32) — [FasterTransformer](https://github.com/NVIDIA/FasterTransformer)
+- [NVIDIA (2023b)](https://arxiv.org/html/2309.06180v1#bib.bib33) — [NCCL: The NVIDIA Collective Communication Library](https://developer.nvidia.com/nccl)
+- [Olston et al. (2017)](https://arxiv.org/html/2309.06180v1#bib.bib34) — [Tensorflow-serving: Flexible, high-performance ml serving](https://arxiv.org/abs/1712.06139)
+- [OpenAI (2020)](https://arxiv.org/html/2309.06180v1#bib.bib35) — [](https://openai.com/blog/openai-api)
+- [OpenAI (2022)](https://arxiv.org/html/2309.06180v1#bib.bib36) — [](https://openai.com/blog/chatgpt)
+- [OpenAI (2023a)](https://arxiv.org/html/2309.06180v1#bib.bib37) — [](https://openai.com/blog/custom-instructions-for-chatgpt)
+- [OpenAI (2023b)](https://arxiv.org/html/2309.06180v1#bib.bib38) — [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774)
+- [ORG (2023)](https://arxiv.org/html/2309.06180v1#bib.bib39) — Chatbot Arena Leaderboard Week 8: Introducing MT-Bench and Vicuna-33B
+- [Paszke et al. (2019)](https://arxiv.org/html/2309.06180v1#bib.bib40) — Pytorch: An imperative style, high-performance deep learning library
+- [Patil et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib41) — POET: Training Neural Networks on Tiny Devices with Integrated Rematerialization and Paging. In International Conference on Machine Learning. PMLR, 17573–17583
+- [Pope et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib42) — [Efficiently Scaling Transformer Inference](https://arxiv.org/abs/2211.05102)
+- [Ren et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib43) — ZeRO-Offload: Democratizing Billion-Scale Model Training.. In USENIX Annual Technical Conference. 551–564
+- [Reuters (2023)](https://arxiv.org/html/2309.06180v1#bib.bib44) — [](https://www.reuters.com/technology/tech-giants-ai-like-bing-bard-poses-billion-dollar-search-problem-2023-02-22/)
+- [Services (2023)](https://arxiv.org/html/2309.06180v1#bib.bib45) — [](https://aws.amazon.com/bedrock/)
+- [Shen et al. (2019)](https://arxiv.org/html/2309.06180v1#bib.bib46) — Nexus: A GPU cluster engine for accelerating DNN-based video analysis. In Proceedings of the 27th ACM Symposium on Operating Systems Principles. 322–337
+- [Sheng et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib47) — [High-throughput Generative Inference of Large Language Models with a Single GPU](https://arxiv.org/abs/2303.06865)
+- [Shoeybi et al. (2019)](https://arxiv.org/html/2309.06180v1#bib.bib48) — [Megatron-lm: Training multi-billion parameter language models using model parallelism](https://arxiv.org/abs/1909.08053)
+- [Steiner et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib49) — [OLLA: Optimizing the Lifetime and Location of Arrays to Reduce the Memory Usage of Neural Networks](https://arxiv.org/abs/2210.12924)
+- [Sutskever et al. (2014)](https://arxiv.org/html/2309.06180v1#bib.bib50) — Sequence to sequence learning with neural networks
+- [Taori et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib51) — [Stanford Alpaca: An Instruction-following LLaMA model](https://github.com/tatsu-lab/stanford_alpaca)
+- [Team (2023)](https://arxiv.org/html/2309.06180v1#bib.bib52) — [](https://sharegpt.com/)
+- [Touvron et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib53) — [Llama: Open and efficient foundation language models](https://arxiv.org/abs/2302.13971)
+- [Vaswani et al. (2017)](https://arxiv.org/html/2309.06180v1#bib.bib54) — Attention is all you need
+- [Wang et al. (2022b)](https://arxiv.org/html/2309.06180v1#bib.bib55) — Pacman: An Efficient Compaction Approach for Log-StructuredKey-Value Store on Persistent Memory. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 773–788
+- [Wang et al. (2018)](https://arxiv.org/html/2309.06180v1#bib.bib56) — Superneurons: Dynamic GPU memory management for training deep neural networks. In Proceedings of the 23rd ACM SIGPLAN symposium on principles and practice of parallel programming. 41–53
+- [Wang et al. (2021)](https://arxiv.org/html/2309.06180v1#bib.bib57) — LightSeq: A High Performance Inference Library for Transformers. In Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies: Industry Papers. 113–120
+- [Wang et al. (2022a)](https://arxiv.org/html/2309.06180v1#bib.bib58) — [Self-Instruct: Aligning Language Model with Self Generated Instructions](https://arxiv.org/abs/2212.10560)
+- [Wolf et al. (2020)](https://arxiv.org/html/2309.06180v1#bib.bib59) — Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 conference on empirical methods in natural language processing: system demonstrations. 38–45
+- [Wu et al. (2016)](https://arxiv.org/html/2309.06180v1#bib.bib60) — [Google’s neural machine translation system: Bridging the gap between human and machine translation](https://arxiv.org/abs/1609.08144)
+- [Yu et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib61) — Orca: A Distributed Serving System for Transformer-Based Generative Models. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 521–538
+- [Zhang et al. (2023)](https://arxiv.org/html/2309.06180v1#bib.bib62) — [SHEPHERD: Serving DNNs in the Wild. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23). USENIX Association, Boston, MA, 787–808](https://www.usenix.org/conference/nsdi23/presentation/zhang-hong)
+- [Zhang et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib63) — [Opt: Open pre-trained transformer language models](https://arxiv.org/abs/2205.01068)
+- [Zheng et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib64) — Alpa: Automating Inter-and Intra-Operator Parallelism for Distributed Deep Learning. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 559–578
+- [Zhou et al. (2022)](https://arxiv.org/html/2309.06180v1#bib.bib65) — PetS: A Unified Framework for Parameter-Efficient Transformers Serving. In 2022 USENIX Annual Technical Conference (USENIX ATC 22). 489–504
+
+## sglang
+
+[sglang research note](sglang.md). 62 bibliography entries.[^sglang]
+
+- [\[1\]](https://arxiv.org/html/2312.07104v2#bib.bib1) — [Apiserve: Efficient api support for large-language model inferencing](https://arxiv.org/abs/2402.01869)
+- [\[2\]](https://arxiv.org/html/2312.07104v2#bib.bib2) — Flamingo: a visual language model for few-shot learning
+- [\[3\]](https://arxiv.org/html/2312.07104v2#bib.bib3) — Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale
+- [\[4\]](https://arxiv.org/html/2312.07104v2#bib.bib4) — Prompting is programming: A query language for large language models
+- [\[5\]](https://arxiv.org/html/2312.07104v2#bib.bib5) — [Language models are few-shot learners](https://arxiv.org/abs/2005.14165)
+- [\[6\]](https://arxiv.org/html/2312.07104v2#bib.bib6) — [Sparks of artificial general intelligence: Early experiments with gpt-4](https://arxiv.org/abs/2303.12712)
+- [\[7\]](https://arxiv.org/html/2312.07104v2#bib.bib7) — Vicuna: An open-source chatbot impressing gpt-4 with 90%* chatgpt quality, March 2023
+- [\[8\]](https://arxiv.org/html/2312.07104v2#bib.bib8) — [Chatbot arena: An open platform for evaluating llms by human preference](https://arxiv.org/abs/2403.04132)
+- [\[9\]](https://arxiv.org/html/2312.07104v2#bib.bib9) — [Palm: Scaling language modeling with pathways](https://arxiv.org/abs/2204.02311)
+- [\[10\]](https://arxiv.org/html/2312.07104v2#bib.bib10) — [Flashattention: Fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [\[11\]](https://arxiv.org/html/2312.07104v2#bib.bib11) — Model tells you what to discard: Adaptive kv cache compression for llms
+- [\[12\]](https://arxiv.org/html/2312.07104v2#bib.bib12) — [Prompt cache: Modular attention reuse for low-latency inference](prompt-cache.md)
+- [\[13\]](https://arxiv.org/html/2312.07104v2#bib.bib13) — [A guidance language for controlling large language models](https://github.com/guidance-ai/guidance)
+- [\[14\]](https://arxiv.org/html/2312.07104v2#bib.bib14) — [Measuring massive multitask language understanding](https://arxiv.org/abs/2009.03300)
+- [\[15\]](https://arxiv.org/html/2312.07104v2#bib.bib15) — [Kvquant: Towards 10 million context length llm inference with kv cache quantization](https://arxiv.org/abs/2401.18079)
+- [\[16\]](https://arxiv.org/html/2312.07104v2#bib.bib16) — [Text generation inference](https://github.com/huggingface/text-generation-inference)
+- [\[17\]](https://arxiv.org/html/2312.07104v2#bib.bib17) — [Mixtral of experts](https://arxiv.org/abs/2401.04088)
+- [\[18\]](https://arxiv.org/html/2312.07104v2#bib.bib18) — [Hydragen: High-throughput llm inference with shared prefixes](https://arxiv.org/abs/2402.05099)
+- [\[19\]](https://arxiv.org/html/2312.07104v2#bib.bib19) — [Gear: An efficient kv cache compression recipefor near-lossless generative inference of llm](https://arxiv.org/abs/2403.05527)
+- [\[20\]](https://arxiv.org/html/2312.07104v2#bib.bib20) — [Dspy: Compiling declarative language model calls into self-improving pipelines](https://arxiv.org/abs/2310.03714)
+- [\[21\]](https://arxiv.org/html/2312.07104v2#bib.bib21) — [An llm compiler for parallel function calling](https://arxiv.org/abs/2312.04511)
+- [\[22\]](https://arxiv.org/html/2312.07104v2#bib.bib22) — Validating large language models with relm
+- [\[23\]](https://arxiv.org/html/2312.07104v2#bib.bib23) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[24\]](https://arxiv.org/html/2312.07104v2#bib.bib24) — [Langchain](https://github.com/langchain-ai/langchain)
+- [\[25\]](https://arxiv.org/html/2312.07104v2#bib.bib25) — Competition-level code generation with alphacode
+- [\[26\]](https://arxiv.org/html/2312.07104v2#bib.bib26) — [Awq: Activation-aware weight quantization for llm compression and acceleration](https://arxiv.org/abs/2306.00978)
+- [\[27\]](https://arxiv.org/html/2312.07104v2#bib.bib27) — [Improved baselines with visual instruction tuning](https://arxiv.org/abs/2310.03744)
+- [\[28\]](https://arxiv.org/html/2312.07104v2#bib.bib28) — Llava-next: Improved reasoning, ocr, and world knowledge, January 2024
+- [\[29\]](https://arxiv.org/html/2312.07104v2#bib.bib29) — [Optimizing llm queries in relational workloads](https://arxiv.org/abs/2403.05821)
+- [\[30\]](https://arxiv.org/html/2312.07104v2#bib.bib30) — [Prompting frameworks for large language models: A survey](https://arxiv.org/abs/2311.12785)
+- [\[31\]](https://arxiv.org/html/2312.07104v2#bib.bib31) — [Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time](https://arxiv.org/abs/2305.17118)
+- [\[32\]](https://arxiv.org/html/2312.07104v2#bib.bib32) — [Kivi: A tuning-free asymmetric 2bit quantization for kv cache](https://arxiv.org/abs/2402.02750)
+- [\[33\]](https://arxiv.org/html/2312.07104v2#bib.bib33) — Skeleton-of-thought: Prompting LLMs for efficient parallel generation
+- [\[34\]](https://arxiv.org/html/2312.07104v2#bib.bib34) — [Tensorrt-llm](https://github.com/NVIDIA/TensorRT-LLM)
+- [\[35\]](https://arxiv.org/html/2312.07104v2#bib.bib35) — Gpt-4 technical report, 2023
+- [\[36\]](https://arxiv.org/html/2312.07104v2#bib.bib36) — [Generative agents: Interactive simulacra of human behavior](https://arxiv.org/abs/2304.03442)
+- [\[37\]](https://arxiv.org/html/2312.07104v2#bib.bib37) — Pytorch: An imperative style, high-performance deep learning library
+- [\[38\]](https://arxiv.org/html/2312.07104v2#bib.bib38) — [Gorilla: Large language model connected with massive apis](https://arxiv.org/abs/2305.15334)
+- [\[39\]](https://arxiv.org/html/2312.07104v2#bib.bib39) — Efficiently scaling transformer inference
+- [\[40\]](https://arxiv.org/html/2312.07104v2#bib.bib40) — [Branch-solve-merge improves large language model evaluation and generation](https://arxiv.org/abs/2310.15123)
+- [\[41\]](https://arxiv.org/html/2312.07104v2#bib.bib41) — [Toolformer: Language models can teach themselves to use tools](https://arxiv.org/abs/2302.04761)
+- [\[42\]](https://arxiv.org/html/2312.07104v2#bib.bib42) — [Fairness in serving large language models](https://arxiv.org/abs/2401.00588)
+- [\[43\]](https://arxiv.org/html/2312.07104v2#bib.bib43) — Flexgen: high-throughput generative inference of large language models with a single gpu
+- [\[44\]](https://arxiv.org/html/2312.07104v2#bib.bib44) — [Megatron-lm: Training multi-billion parameter language models using model parallelism](https://arxiv.org/abs/1909.08053)
+- [\[45\]](https://arxiv.org/html/2312.07104v2#bib.bib45) — Preble: Efficient distributed prompt scheduling for llm serving
+- [\[46\]](https://arxiv.org/html/2312.07104v2#bib.bib46) — Cognitive architectures for language agents
+- [\[47\]](https://arxiv.org/html/2312.07104v2#bib.bib47) — [Gemini: a family of highly capable multimodal models](https://arxiv.org/abs/2312.11805)
+- [\[48\]](https://arxiv.org/html/2312.07104v2#bib.bib48) — Triton: an intermediate language and compiler for tiled neural network computations
+- [\[49\]](https://arxiv.org/html/2312.07104v2#bib.bib49) — [Llama 2: Open foundation and fine-tuned chat models](https://arxiv.org/abs/2307.09288)
+- [\[50\]](https://arxiv.org/html/2312.07104v2#bib.bib50) — Fast, high-fidelity llm decoding with regex constraints, 2024
+- [\[51\]](https://arxiv.org/html/2312.07104v2#bib.bib51) — Attention is all you need
+- [\[52\]](https://arxiv.org/html/2312.07104v2#bib.bib52) — [Voyager: An open-ended embodied agent with large language models](https://arxiv.org/abs/2305.16291)
+- [\[53\]](https://arxiv.org/html/2312.07104v2#bib.bib53) — Self-consistency improves chain of thought reasoning in language models
+- [\[54\]](https://arxiv.org/html/2312.07104v2#bib.bib54) — Efficient guided generation for large language models
+- [\[55\]](https://arxiv.org/html/2312.07104v2#bib.bib55) — [Autogen: Enabling next-gen llm applications via multi-agent conversation framework](https://arxiv.org/abs/2308.08155)
+- [\[56\]](https://arxiv.org/html/2312.07104v2#bib.bib56) — [Tree of thoughts: Deliberate problem solving with large language models](https://arxiv.org/abs/2305.10601)
+- [\[57\]](https://arxiv.org/html/2312.07104v2#bib.bib57) — React: Synergizing reasoning and acting in language models
+- [\[58\]](https://arxiv.org/html/2312.07104v2#bib.bib58) — [Chunkattention: Efficient self-attention with prefix-aware kv cache and two-phase partition](https://arxiv.org/abs/2402.15220)
+- [\[59\]](https://arxiv.org/html/2312.07104v2#bib.bib59) — Accelerating self-attentions for llm serving with flashinfer, February 2024
+- [\[60\]](https://arxiv.org/html/2312.07104v2#bib.bib60) — Orca: A distributed serving system for Transformer-Based generative models
+- [\[61\]](https://arxiv.org/html/2312.07104v2#bib.bib61) — Hellaswag: Can a machine really finish your sentence?
+- [\[62\]](https://arxiv.org/html/2312.07104v2#bib.bib62) — Llava-next: A strong zero-shot video understanding model, April 2024
+
+## prompt-cache
+
+[prompt-cache research note](prompt-cache.md). 48 bibliography entries.[^prompt-cache]
+
+- [Aminabadi et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib1) — [Deepspeed- inference: Enabling efficient inference of transformer models at unprecedented scale](https://arxiv.org/abs/2022.00051)
+- [Bai et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib2) — [Longbench: A bilingual, multitask benchmark for long context understanding](https://arxiv.org/abs/2308.14508)
+- [Beltagy et al. (2020)](https://arxiv.org/html/2311.04934v2#bib.bib3) — [Longformer: The long-document transformer](https://arxiv.org/abs/2004.05150)
+- [Beurer-Kellner et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib4) — Prompting is programming: A query language for large language models
+- [Cui et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib5) — Chatlaw: Open-source legal large language model with integrated external knowledge bases, 2023
+- [Dao et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib6) — [Flashattention: Fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [Driess et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib7) — Palm-e: An embodied multimodal language model, 2023
+- [Dufter et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib8) — Position information in transformers: An overview
+- [Fabbri et al. (2019)](https://arxiv.org/html/2311.04934v2#bib.bib9) — Multi-news: A large-scale multi-document summarization dataset and abstractive hierarchical model
+- [Feng et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib10) — Attmemo : Accelerating transformers with memoization on big memory systems, 2023
+- [GitHub (2023)](https://arxiv.org/html/2311.04934v2#bib.bib11) — [Github copilot · your ai pair programmer, 2023](https://github.com/features/copilot)
+- [Guidence (2023)](https://arxiv.org/html/2311.04934v2#bib.bib12) — [A guidance language for controlling large language models](https://github.com/guidance-ai/guidance)
+- [Guo et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib13) — [Longcoder: A long-range pre-trained language model for code completion](https://arxiv.org/abs/2306.14893)
+- [Ho et al. (2020)](https://arxiv.org/html/2311.04934v2#bib.bib14) — Constructing a multi-hop qa dataset for comprehensive evaluation of reasoning steps
+- [Huang et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib15) — Efficient attentions for long document summarization
+- [Huang et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib16) — [Language models as zero-shot planners: Extracting actionable knowledge for embodied agents](https://arxiv.org/abs/2201.07207)
+- [Joshi et al. (2017)](https://arxiv.org/html/2311.04934v2#bib.bib17) — Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension
+- [Keles et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib18) — On the computational complexity of self-attention, 2022
+- [Kočiskỳ et al. (2018)](https://arxiv.org/html/2311.04934v2#bib.bib19) — The narrativeqa reading comprehension challenge
+- [Kwon et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib20) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [Lew et al. (2018)](https://arxiv.org/html/2311.04934v2#bib.bib21) — Interactivity in online chat: Conversational contingency and response latency in computer-mediated communication
+- [Liu et al. (2023a)](https://arxiv.org/html/2311.04934v2#bib.bib22) — [Repobench: Benchmarking repository-level code auto-completion systems](https://arxiv.org/abs/2306.03091)
+- [Liu et al. (2023b)](https://arxiv.org/html/2311.04934v2#bib.bib23) — Cachegen: Fast context loading for language model applications, 2023b
+- [MosaicML (2023)](https://arxiv.org/html/2311.04934v2#bib.bib24) — [Introducing mpt-7b: A new standard for open-source, commercially usable llms, 2023](https://www.mosaicml.com/blog/mpt-7b)
+- [Nay et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib25) — Large language models as tax attorneys: A case study in legal capabilities emergence, 2023
+- [Paszke et al. (2019)](https://arxiv.org/html/2311.04934v2#bib.bib26) — [Pytorch: An imperative style, high-performance deep learning library](http://papers.neurips.cc/paper/9015-pytorch-an-imperative-style-high-performance-deep-learning-library.pdf)
+- [Penedo et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib27) — [The refinedweb dataset for falcon llm: outperforming curated corpora with web data, and web data only](https://arxiv.org/abs/2306.01116)
+- [Pope et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib28) — Efficiently scaling transformer inference, 2022
+- [Press et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib29) — [Train short, test long: Attention with linear biases enables input length extrapolation](https://openreview.net/forum?id=R8sQPpGCv0)
+- [Qin et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib30) — [Tool learning with foundation models](https://arxiv.org/abs/2304.08354)
+- [Radford et al. (2018)](https://arxiv.org/html/2311.04934v2#bib.bib31) — Improving language understanding by generative pre-training
+- [Rasmy et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib32) — [Med-bert: pretrained contextualized embeddings on large-scale structured electronic health records for disease prediction](https://doi.org/10.1038/s41746-021-00455-y)
+- [Rozière et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib33) — [Code llama: Open foundation models for code](https://arxiv.org/abs/2308.12950)
+- [Scao et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib34) — [BLOOM: A 176b-parameter open-access multilingual language model](https://arxiv.org/abs/2211.05100)
+- [Shen et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib35) — [Mathbert: A pre-trained language model for general NLP tasks in mathematics education](https://arxiv.org/abs/2106.07340)
+- [Sheng et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib36) — [Flexgen: High-throughput generative inference of large language models with a single GPU](https://proceedings.mlr.press/v202/sheng23a.html)
+- [Steinberg et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib37) — [Language models are an effective representation learning technique for electronic health record data](https://doi.org/10.1016/j.jbi.2020.103637)
+- [Su et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib38) — [Roformer: Enhanced transformer with rotary position embedding](https://arxiv.org/abs/2104.09864)
+- [Tay et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib39) — [Efficient transformers: A survey](https://doi.org/10.1145/3530811)
+- [Touvron et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib40) — Llama 2: Open foundation and fine-tuned chat models, 2023
+- [Trivedi et al. (2022)](https://arxiv.org/html/2311.04934v2#bib.bib41) — Musique: Multihop questions via single-hop question composition
+- [Vaswani et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib42) — Attention is all you need, 2023
+- [White et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib43) — [A prompt pattern catalog to enhance prompt engineering with chatgpt](https://arxiv.org/abs/2302.11382)
+- [Wolf et al. (2020)](https://arxiv.org/html/2311.04934v2#bib.bib44) — Huggingface’s transformers: State-of-the-art natural language processing, 2020
+- [Wu et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib45) — [A survey on large language models for recommendation](https://arxiv.org/abs/2305.19860)
+- [Yang et al. (2018)](https://arxiv.org/html/2311.04934v2#bib.bib46) — Hotpotqa: A dataset for diverse, explainable multi-hop question answering
+- [Zhang et al. (2023)](https://arxiv.org/html/2311.04934v2#bib.bib47) — H2o: Heavy-hitter oracle for efficient generative inference of large language models, 2023
+- [Zhong et al. (2021)](https://arxiv.org/html/2311.04934v2#bib.bib48) — Qmsum: A new benchmark for query-based multi-domain meeting summarization
+
+## cachegen
+
+[cachegen research note](cachegen.md). 157 bibliography entries.[^cachegen]
+
+- [lat (2021)](https://arxiv.org/html/2310.07240v6#bib.bib2) — [How latency affects user engagement](https://pusher.com/blog/how-latency-affects-user-engagement/)
+- [lat (2023)](https://arxiv.org/html/2310.07240v6#bib.bib3) — [Best Practices for Deploying Large Language Models (LLMs) in Production](https://medium.com/@_aigeek/best-practices-for-deploying-large-language-models-llms-in-production-fdc5bf240d6a)
+- [any (2023)](https://arxiv.org/html/2310.07240v6#bib.bib4) — [Building RAG-based LLM Applications for Production](https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1)
+- [ama (2024)](https://arxiv.org/html/2310.07240v6#bib.bib5) — [Amazon Bedrock Pricing](https://aws.amazon.com/bedrock/pricing/)
+- [any (2024)](https://arxiv.org/html/2310.07240v6#bib.bib6) — [Anyscale Pricing](https://docs.endpoints.anyscale.com/pricing)
+- [sto (2024)](https://arxiv.org/html/2310.07240v6#bib.bib7) — [AWS Pricing examples](https://aws.amazon.com/s3/pricing/)
+- [cha (2024)](https://arxiv.org/html/2310.07240v6#bib.bib8) — [ChatGPT](https://chat.openai.com/gpts)
+- [llm (2024)](https://arxiv.org/html/2310.07240v6#bib.bib9) — [pathwaycom/llmapp](https://github.com/pathwaycom/llm-app)
+- [per (2024)](https://arxiv.org/html/2310.07240v6#bib.bib10) — [Perplexity](https://www.perplexity.ai/)
+- [hug (2024)](https://arxiv.org/html/2310.07240v6#bib.bib11) — [RAG-Transform](https://huggingface.co/transformers/v4.3.0/model_doc/rag.html)
+- [rep (2024)](https://arxiv.org/html/2310.07240v6#bib.bib12) — [Replicate Pricing](https://replicate.com/pricing)
+- [tog (2024)](https://arxiv.org/html/2310.07240v6#bib.bib13) — [together.pricing](https://www.together.ai/pricing)
+- [Adiwardana et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib14) — [Towards a Human-like Open-Domain Chatbot](https://arxiv.org/abs/2001.09977)
+- [Agarwal et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib15) — [LLM Inference Performance Engineering: Best Practices](https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices)
+- [Agarwal et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib16) — [Accordion: Adaptive gradient communication via critical learning regime identification](https://arxiv.org/abs/2010.16248)
+- [Agarwal et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib17) — [On the Utility of Gradient Compression in Distributed Training Systems. In Proceedings of Machine Learning and Systems, D. Marculescu, Y. Chi, and C. Wu (Eds.), Vol. 4. 652–672](https://proceedings.mlsys.org/paper_files/paper/2022/file/773862fcc2e29f650d68960ba5bd1101-Paper.pdf)
+- [Agrawal et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib18) — [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](https://arxiv.org/abs/2308.16369)
+- [Ahmed and Devanbu (2023)](https://arxiv.org/html/2310.07240v6#bib.bib19) — [Few-shot training LLMs for project-specific code-summarization. In Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering (ASE ’22). Association for Computing Machinery, New York, NY, USA, Article 177, 5 pages](https://doi.org/10.1145/3551349.3559555)
+- [Ainslie et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib20) — [ETC: Encoding Long and Structured Inputs in Transformers](https://arxiv.org/abs/2004.08483)
+- [Amazon.com Inc. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib21) — [2023 Annual Report](https://s2.q4cdn.com/299287126/files/doc_financials/2024/ar/Amazon-com-Inc-2023-Annual-Report.pdf)
+- [Aminabadi et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib22) — DeepSpeed-inference: enabling efficient inference of transformer models at unprecedented scale. In SC22: International Conference for High Performance Computing, Networking, Storage and Analysis. IEEE, 1–15
+- [Anastasiya (2023)](https://arxiv.org/html/2310.07240v6#bib.bib23) — [Applications of Large Language Models - InData Labs](https://indatalabs.com/blog/large-language-model-apps)
+- [Anonymous (2024)](https://arxiv.org/html/2310.07240v6#bib.bib24) — [ChunkAttention: Efficient Attention on KV Cache with Chunking Sharing and Batching](https://openreview.net/forum?id=9k27IITeAZ)
+- [Anthropic (2023)](https://arxiv.org/html/2310.07240v6#bib.bib25) — [Anthropic \ Introducing 100K Context Windows](https://www.anthropic.com/index/100k-context-windows)
+- [Anyscale Team (2023)](https://arxiv.org/html/2310.07240v6#bib.bib26) — [Comparing LLM Performance: Introducing the Open Source Leaderboard for LLM APIs](https://www.anyscale.com/blog/comparing-llm-performance-introducing-the-open-source-leaderboard-for-llm)
+- [AuthorName (Year)](https://arxiv.org/html/2310.07240v6#bib.bib27) — [Can ChatGPT understand context and keep track of conversation history](https://www.quora.com/Can-ChatGPT-understand-context-and-keep-track-of-conversation-history)
+- [AutoGPT (2023)](https://arxiv.org/html/2310.07240v6#bib.bib28) — [Significant-Gravitas/Auto-GPT: An experimental open-source attempt to make GPT-4 fully autonomous](https://github.com/Significant-Gravitas/Auto-GPT)
+- [Azzopardi et al. (2003)](https://arxiv.org/html/2310.07240v6#bib.bib29) — [Investigating the Relationship between Language Model Perplexity and IR Precision-Recall Measures. In Proceedings of the 26th Annual International ACM SIGIR Conference on Research and Development in Informaion Retrieval (SIGIR ’03). Association for Computing Machinery, New York, NY, USA, 369–370](https://doi.org/10.1145/860435.860505)
+- [Bai et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib30) — [LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding](https://arxiv.org/abs/2308.14508)
+- [Bairi et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib31) — [CodePlan: Repository-level Coding using LLMs and Planning](https://arxiv.org/abs/2309.12499)
+- [Beltagy et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib32) — [Longformer: The Long-Document Transformer](https://arxiv.org/abs/2004.05150)
+- [Bertsch et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib33) — [Unlimiformer: Long-range transformers with unlimited length input](https://arxiv.org/abs/2305.01625)
+- [Beyer et al. (2016)](https://arxiv.org/html/2310.07240v6#bib.bib34) — Site Reliability Engineering: How Google Runs Production Systems (1st ed.)
+- [Bisk et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib35) — [PIQA: Reasoning about Physical Commonsense in Natural Language](https://arxiv.org/abs/1911.11641)
+- [Borgeaud et al. (2022a)](https://arxiv.org/html/2310.07240v6#bib.bib36) — [Improving language models by retrieving from trillions of tokens](https://arxiv.org/abs/2112.04426)
+- [Borgeaud et al. (2022b)](https://arxiv.org/html/2310.07240v6#bib.bib37) — [Improving language models by retrieving from trillions of tokens](https://arxiv.org/abs/2112.04426)
+- [Brown et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib38) — [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165)
+- [CellStrat (2023)](https://arxiv.org/html/2310.07240v6#bib.bib39) — [Real-World Use Cases for Large Language Models (LLMs) \| by CellStrat \| Medium](https://cellstrat.medium.com/real-world-use-cases-for-large-language-models-llms-d71c3a577bf2)
+- [Chase (2022)](https://arxiv.org/html/2310.07240v6#bib.bib40) — [LangChain](https://github.com/langchain-ai/langchain)
+- [Chen et al. (2017)](https://arxiv.org/html/2310.07240v6#bib.bib41) — [Reading Wikipedia to Answer Open-Domain Questions](https://arxiv.org/abs/1704.00051)
+- [Chen et al. (2008)](https://arxiv.org/html/2310.07240v6#bib.bib42) — [Evaluation Metrics For Language Models](https://doi.org/10.1184/R1/6605324.v1)
+- [Chen et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib43) — [Sparse MoE as the New Dropout: Scaling Dense and Self-Slimmable Transformers](https://arxiv.org/abs/2303.01610)
+- [Child et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib44) — [Generating Long Sequences with Sparse Transformers](https://arxiv.org/abs/1904.10509)
+- [Chowdhery et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib45) — [Palm: Scaling language modeling with pathways](https://arxiv.org/abs/2204.02311)
+- [Dai* et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib46) — [Transformer-XL: Language Modeling with Longer-Term Dependency](https://openreview.net/forum?id=HJePno0cYm)
+- [Daivi (21)](https://arxiv.org/html/2310.07240v6#bib.bib47) — [7 Top Large Language Model Use Cases And Applications](https://www.projectpro.io/article/large-language-model-use-cases-and-applications/887)
+- [Dao et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib48) — [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135)
+- [Dettmers et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib49) — [Llm. int8 (): 8-bit matrix multiplication for transformers at scale](https://arxiv.org/abs/2208.07339)
+- [Devlin et al. (2018)](https://arxiv.org/html/2310.07240v6#bib.bib50) — [Bert: Pre-training of deep bidirectional transformers for language understanding](https://arxiv.org/abs/1810.04805)
+- [Ding et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib51) — [LongNet: Scaling Transformers to 1,000,000,000 Tokens](https://arxiv.org/abs/2307.02486)
+- [Ding et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib52) — [LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens](https://arxiv.org/abs/2402.13753)
+- [Gao et al. (2024a)](https://arxiv.org/html/2310.07240v6#bib.bib53) — [AttentionStore: Cost-effective Attention Reuse across Multi-turn Conversations in Large Language Model Serving](cachedattention.md)
+- [Gao et al. (2024b)](https://arxiv.org/html/2310.07240v6#bib.bib54) — [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/abs/2312.10997)
+- [Ge et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib55) — [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](https://arxiv.org/abs/2310.01801)
+- [Ge et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib56) — [In-context Autoencoder for Context Compression in a Large Language Model](https://arxiv.org/abs/2307.06945)
+- [Ge et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib57) — [In-context Autoencoder for Context Compression in a Large Language Model. In The Twelfth International Conference on Learning Representations](https://openreview.net/forum?id=uREj4ZuGJE)
+- [GGML (\[n. d.\])](https://arxiv.org/html/2310.07240v6#bib.bib58) — [GGML - AI at the edge](https://ggml.ai/)
+- [Gim et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib59) — [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](prompt-cache.md)
+- [Gim et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib60) — [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](prompt-cache.md)
+- [Hawthorne et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib61) — [General-purpose, long-context autoregressive modeling with Perceiver AR. In Proceedings of the 39th International Conference on Machine Learning (Proceedings of Machine Learning Research), Kamalika Chaudhuri, Stefanie Jegelka, Le Song, Csaba Szepesvari, Gang Niu, and Sivan Sabato (Eds.), Vol. 162. PMLR, 8535–8558](https://proceedings.mlr.press/v162/hawthorne22a.html)
+- [Hellwagner et al. (2011)](https://arxiv.org/html/2310.07240v6#bib.bib62) — [Scalable Video Coding: Techniques and Applications for Adaptive Streaming](https://doi.org/10.4018/978-1-61692-831-5)
+- [Hooper et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib63) — [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](https://arxiv.org/abs/2401.18079)
+- [Hsieh et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib64) — [RULER: What’s the Real Context Size of Your Long-Context Language Models?](https://arxiv.org/abs/2404.06654)
+- [Huggingface (\[n. d.\]a)](https://arxiv.org/html/2310.07240v6#bib.bib65) — [Huggingface Transformers](https://huggingface.co/docs/transformers/index)
+- [Huggingface (\[n. d.\]b)](https://arxiv.org/html/2310.07240v6#bib.bib66) — [Perplexity in fixed length models](https://huggingface.co/docs/transformers/perplexity)
+- [Inc. (\[n. d.\])](https://arxiv.org/html/2310.07240v6#bib.bib67) — [Amazon Mechanical Turk](https://www.mturk.com/)
+- [Izacard and Grave (2021)](https://arxiv.org/html/2310.07240v6#bib.bib68) — [Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering](https://arxiv.org/abs/2007.01282)
+- [Izacard et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib69) — [Few-shot learning with retrieval augmented language models](https://arxiv.org/abs/2208.03299)
+- [Jain et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib70) — [LLM-Assisted Code Cleaning For Training Accurate Code Generators](https://arxiv.org/abs/2311.14904)
+- [Jain et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib71) — [Skyplane: Optimizing Transfer Cost and Throughput Using Cloud-Aware Overlays. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23). USENIX Association, Boston, MA, 1375–1389](https://www.usenix.org/conference/nsdi23/presentation/jain)
+- [Jiang et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib72) — [LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models](https://arxiv.org/abs/2310.05736)
+- [Jiang et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib73) — [LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression](https://arxiv.org/abs/2310.06839)
+- [Jimenez et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib74) — [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770)
+- [Jin et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib75) — [RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation](https://arxiv.org/abs/2404.12457)
+- [Joshi et al. (2017)](https://arxiv.org/html/2310.07240v6#bib.bib76) — [TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension](https://arxiv.org/abs/1705.03551)
+- [jwatte (2023)](https://arxiv.org/html/2310.07240v6#bib.bib77) — [How does ChatGPT store history of chat](https://community.openai.com/t/how-does-chatgpt-store-history-of-chat/319608/2)
+- [Kadous et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib78) — [Reproducible Performance Metrics for LLM Inference](https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference)
+- [Kang et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib79) — [Gear: An efficient kv cache compression recipefor near-lossless generative inference of llm](https://arxiv.org/abs/2403.05527)
+- [Karpukhin et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib80) — [Dense Passage Retrieval for Open-Domain Question Answering](https://arxiv.org/abs/2004.04906)
+- [Keahey et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib81) — [Lessons Learned from the Chameleon Testbed. In 2020 USENIX Annual Technical Conference (USENIX ATC 20). USENIX Association, 219–233](https://www.usenix.org/conference/atc20/presentation/keahey)
+- [Kočiský et al. (2017)](https://arxiv.org/html/2310.07240v6#bib.bib82) — [The NarrativeQA Reading Comprehension Challenge](https://arxiv.org/abs/1712.07040)
+- [Kwon et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib83) — Efficient Memory Management for Large Language Model Serving with PagedAttention. In Proceedings of the ACM SIGOPS 29th Symposium on Operating Systems Principles
+- [LangChain (2024a)](https://arxiv.org/html/2310.07240v6#bib.bib84) — [langchain-ai/langchain:Building applications with LLMs through composability](https://github.com/langchain-ai/langchain)
+- [LangChain (2024b)](https://arxiv.org/html/2310.07240v6#bib.bib85) — [Store and reference chat history \| Langchain](https://python.langchain.com/docs/use_cases/question_answering/how_to/chat_vector_db)
+- [Lefaudeux et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib86) — [xFormers: A modular and hackable Transformer modelling library](https://github.com/facebookresearch/xformers)
+- [Leviathan et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib87) — [Fast Inference from Transformers via Speculative Decoding. In International Conference on Machine Learning](https://api.semanticscholar.org/CorpusID:254096365)
+- [Lew et al. (2018)](https://arxiv.org/html/2310.07240v6#bib.bib88) — [Interactivity in Online Chat: Conversational Contingency and Response Latency in Computer-mediated Communication](https://doi.org/10.1093/jcmc/zmy009)
+- [Lewis et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib89) — Retrieval-augmented generation for knowledge-intensive nlp tasks
+- [Lewis et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib90) — [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+- [Li* et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib91) — [How Long Can Open-Source LLMs Truly Promise on Context Length?](https://lmsys.org/blog/2023-06-29-longchat)
+- [Lin et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib92) — [Infinite-LLM: Efficient LLM Service for Long Context with DistAttention and Distributed KVCache](https://arxiv.org/abs/2401.02669)
+- [Lin et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib93) — [A Survey of Transformers](https://arxiv.org/abs/2106.04554)
+- [Liu et al. (2024a)](https://arxiv.org/html/2310.07240v6#bib.bib94) — [Andes: Defining and Enhancing Quality-of-Experience in LLM-Based Text Streaming Services](https://arxiv.org/abs/2404.16283)
+- [Liu et al. (2023c)](https://arxiv.org/html/2310.07240v6#bib.bib95) — [Lost in the middle: How language models use long contexts](https://arxiv.org/abs/2307.03172)
+- [Liu et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib96) — [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](https://arxiv.org/abs/2305.17118)
+- [Liu et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib97) — [Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time](https://arxiv.org/abs/2305.17118)
+- [Liu et al. (2024b)](https://arxiv.org/html/2310.07240v6#bib.bib98) — [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](https://arxiv.org/abs/2402.02750)
+- [llama.cpp (\[n. d.\])](https://arxiv.org/html/2310.07240v6#bib.bib99) — [llama.cpp](https://github.com/ggerganov/llama.cpp/)
+- [Mani et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib100) — [Enhancing Network Management Using Code Generated by Large Language Models. In Proceedings of the 22nd ACM Workshop on Hot Topics in Networks (HotNets ’23). Association for Computing Machinery, New York, NY, USA, 196–204](https://doi.org/10.1145/3626111.3628183)
+- [Martinez (2023)](https://arxiv.org/html/2310.07240v6#bib.bib101) — [privateGPT](https://github.com/imartinez/privateGPT)
+- [Mentzer et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib102) — Practical Full Resolution Learned Lossless Image Compression. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+- [Merity et al. (2016)](https://arxiv.org/html/2310.07240v6#bib.bib103) — [Pointer Sentinel Mixture Models](https://arxiv.org/abs/1609.07843)
+- [Miao et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib104) — [SpecInfer: Accelerating Generative LLM Serving with Speculative Inference and Token Tree Verification](https://arxiv.org/abs/2305.09781)
+- [Mu et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib105) — [Learning to compress prompts with gist tokens](https://arxiv.org/abs/2304.08467)
+- [Name (tion)](https://arxiv.org/html/2310.07240v6#bib.bib106) — [LLMs in Finance: BloombergGPT and FinGPT - What You Need to Know](https://12gunika.medium.com/llms-in-finance-bloomberggpt-and-fingpt-what-you-need-to-know-2fdf3af29217)
+- [Nie et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib107) — [Revealing the Importance of Semantic Retrieval for Machine Reading at Scale](https://arxiv.org/abs/1909.08041)
+- [Nucci (2024)](https://arxiv.org/html/2310.07240v6#bib.bib108) — [Large Language Models in Financial Services & Banking](https://aisera.com/blog/large-language-models-in-financial-services-banking/)
+- [OpenAI (2024)](https://arxiv.org/html/2310.07240v6#bib.bib109) — [GPT-4 API general availability and deprecation of older models in the Completions API](https://openai.com/blog/gpt-4-api-general-availability)
+- [Oseledets (2011)](https://arxiv.org/html/2310.07240v6#bib.bib110) — [Tensor-Train Decomposition](https://doi.org/10.1137/090752286)
+- [Park et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib111) — [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)
+- [Patel et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib112) — [Splitwise: Efficient generative llm inference using phase splitting](https://arxiv.org/abs/2311.18677)
+- [Pope et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib113) — [Efficiently Scaling Transformer Inference](https://arxiv.org/abs/2211.05102)
+- [Ram et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib114) — [In-Context Retrieval-Augmented Language Models](https://arxiv.org/abs/2302.00083)
+- [Rasley et al. (2020)](https://arxiv.org/html/2310.07240v6#bib.bib115) — [DeepSpeed: System Optimizations Enable Training Deep Learning Models with Over 100 Billion Parameters. In Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD ’20). Association for Computing Machinery, New York, NY, USA, 3505–3506](https://doi.org/10.1145/3394486.3406703)
+- [Ribar et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib116) — [SparQ Attention: Bandwidth-Efficient LLM Inference](https://arxiv.org/abs/2312.04985)
+- [Roy et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib117) — Efficient content-based sparse attention with routing transformers
+- [Rubin and Berant (2023)](https://arxiv.org/html/2310.07240v6#bib.bib118) — [Long-range Language Modeling with Self-retrieval](https://arxiv.org/abs/2306.13421)
+- [Saleem (2023)](https://arxiv.org/html/2310.07240v6#bib.bib119) — [LLM for Lawyers, Enrich Your Precedents with the Use of AI](https://datasciencedojo.com/blog/llm-for-lawyers/)
+- [Shao et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib120) — [One-Shot Sensitivity-Aware Mixed Sparsity Pruning for Large Language Models](https://arxiv.org/abs/2310.09499)
+- [Sheng et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib121) — [High-throughput generative inference of large language models with a single gpu](https://arxiv.org/abs/2303.06865)
+- [Shi et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib122) — [Cooperation on the Fly: Exploring Language Agents for Ad Hoc Teamwork in the Avalon Game](https://arxiv.org/abs/2312.17515)
+- [Shoeybi et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib123) — [Megatron-lm: Training multi-billion parameter language models using model parallelism](https://arxiv.org/abs/1909.08053)
+- [Song et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib124) — [A Comprehensive Survey of Few-shot Learning: Evolution, Applications, Challenges, and Opportunities](https://doi.org/10.1145/3582688)
+- [Sun et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib125) — [Do long-range language models actually use long-range context?](https://arxiv.org/abs/2109.09115)
+- [Sydorenko (2023)](https://arxiv.org/html/2310.07240v6#bib.bib126) — [Top 5 Applications of Large Language Models (LLMs) in Legal Practice](https://medium.com/jurdep/top-5-applications-of-large-language-models-llms-in-legal-practice-d29cde9c38ef)
+- [Sze and Budagavi (2012)](https://arxiv.org/html/2310.07240v6#bib.bib127) — [High Throughput CABAC Entropy Coding in HEVC](https://doi.org/10.1109/TCSVT.2012.2221526)
+- [Technology (2023)](https://arxiv.org/html/2310.07240v6#bib.bib128) — [GPTCache](https://github.com/zilliztech/GPTCache)
+- [Tim (2024)](https://arxiv.org/html/2310.07240v6#bib.bib129) — [12 Practical Large Language Model (LLM) Applications - Techopedia](https://www.techopedia.com/12-practical-large-language-model-llm-applications)
+- [Touvron et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib130) — [LLaMA: Open and Efficient Foundation Language Models](https://arxiv.org/abs/2302.13971)
+- [Tworkowski et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib131) — [Focused transformer: Contrastive training for context scaling](https://arxiv.org/abs/2307.03170)
+- [Vaswani et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib132) — [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [Wang et al. (2023c)](https://arxiv.org/html/2310.07240v6#bib.bib133) — [Egeria: Efficient DNN Training with Knowledge-Guided Layer Freezing. In Proceedings of the Eighteenth European Conference on Computer Systems (EuroSys ’23). Association for Computing Machinery, New York, NY, USA, 851–866](https://doi.org/10.1145/3552326.3587451)
+- [Wang et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib134) — [Hi-Speed DNN Training with Espresso: Unleashing the Full Potential of Gradient Compression with Near-Optimal Usage Strategies. In Proceedings of the Eighteenth European Conference on Computer Systems (EuroSys ’23). Association for Computing Machinery, New York, NY, USA, 867–882](https://doi.org/10.1145/3552326.3567505)
+- [Wang et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib135) — [Zemi: Learning Zero-Shot Semi-Parametric Language Models from Multiple Tasks](https://arxiv.org/abs/2210.00185)
+- [Witten et al. (1987)](https://arxiv.org/html/2310.07240v6#bib.bib136) — [Arithmetic Coding for Data Compression](https://doi.org/10.1145/214762.214771)
+- [Wolf et al. (2020a)](https://arxiv.org/html/2310.07240v6#bib.bib137) — [Transformers: State-of-the-Art Natural Language Processing. Association for Computational Linguistics, 38–45](https://www.aclweb.org/anthology/2020.emnlp-demos.6)
+- [Wolf et al. (2020b)](https://arxiv.org/html/2310.07240v6#bib.bib138) — [Transformers: State-of-the-Art Natural Language Processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. Association for Computational Linguistics, Online, 38–45](https://www.aclweb.org/anthology/2020.emnlp-demos.6)
+- [Wu et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib139) — [LoongServe: Efficiently Serving Long-context Large Language Models with Elastic Sequence Parallelism](https://arxiv.org/abs/2404.09526)
+- [Wu et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib140) — [Fast Distributed Inference Serving for Large Language Models](https://arxiv.org/abs/2305.05920)
+- [Wu et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib141) — [Deciphering Digital Detectives: Understanding LLM Behaviors and Capabilities in Multi-Agent Mystery Games](https://arxiv.org/abs/2312.00746)
+- [Wu et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib142) — [Memorizing Transformers. In International Conference on Learning Representations](https://openreview.net/forum?id=TrjbxzRcnf-)
+- [Xiao et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib143) — Smoothquant: Accurate and efficient post-training quantization for large language models. In International Conference on Machine Learning. PMLR, 38087–38099
+- [Xiong et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib144) — [Progressively Pretrained Dense Corpus Index for Open-Domain Question Answering. In Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume. Association for Computational Linguistics, Online, 2803–2815](https://doi.org/10.18653/v1/2021.eacl-main.244)
+- [Xu et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib145) — [Retrieval meets Long Context Large Language Models](https://arxiv.org/abs/2310.03025)
+- [Yang et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib146) — [End-to-End Open-Domain Question Answering with. In Proceedings of the 2019 Conference of the North. Association for Computational Linguistics](https://doi.org/10.18653/v1/n19-4013)
+- [Yang et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib147) — [Lightweight Composite Re-Ranking for Efficient Keyword Search with BERT. In Proceedings of the Fifteenth ACM International Conference on Web Search and Data Mining (WSDM ’22). Association for Computing Machinery, New York, NY, USA, 1234–1244](https://doi.org/10.1145/3488560.3498495)
+- [Yao et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib148) — [CacheBlend: Fast Large Language Model Serving with Cached Knowledge Fusion](cacheblend.md)
+- [Yi et al. (2023)](https://arxiv.org/html/2310.07240v6#bib.bib149) — [EdgeMoE: Fast On-Device Inference of MoE-based Large Language Models](https://arxiv.org/abs/2308.14352)
+- [Yu et al. (2022)](https://arxiv.org/html/2310.07240v6#bib.bib150) — Orca: A distributed serving system for Transformer-Based generative models. In 16th USENIX Symposium on Operating Systems Design and Implementation (OSDI 22). 521–538
+- [Zaheer et al. (2021)](https://arxiv.org/html/2310.07240v6#bib.bib151) — [Big Bird: Transformers for Longer Sequences](https://arxiv.org/abs/2007.14062)
+- [Zehui et al. (2019)](https://arxiv.org/html/2310.07240v6#bib.bib152) — [DropAttention: A Regularization Method for Fully-Connected Self-Attention Networks](https://arxiv.org/abs/1907.11065)
+- [Zhang et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib153) — [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models. In Workshop on Efficient Systems for Foundation Models @ ICML2023](https://openreview.net/forum?id=ctPizehA9D)
+- [Zhang et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib154) — [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](https://arxiv.org/abs/2306.14048)
+- [Zhao et al. (2016)](https://arxiv.org/html/2310.07240v6#bib.bib155) — [Tensor Ring Decomposition](https://arxiv.org/abs/1606.05535)
+- [Zheng et al. (2023a)](https://arxiv.org/html/2310.07240v6#bib.bib156) — [Judging LLM-as-a-judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685)
+- [Zheng et al. (2023b)](https://arxiv.org/html/2310.07240v6#bib.bib157) — [Efficiently programming large language models using sglang](sglang.md)
+- [Zhong et al. (2024)](https://arxiv.org/html/2310.07240v6#bib.bib158) — [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](https://arxiv.org/abs/2401.09670)
+
+## scalesim
+
+[scalesim research note](scalesim.md). 56 bibliography entries.[^scalesim]
+
+- [Abhyankar et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib8) — [Infercept: efficient intercept support for augmented large language model inference](https://arxiv.org/abs/2402.01869)
+- [Agrawal et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib49) — [Taming throughput-latency tradeoff in llm inference with sarathi-serve](sarathi-serve.md)
+- [AL et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib45) — [Project sid: many-agent simulations toward ai civilization](https://arxiv.org/abs/2411.00114)
+- [Chen et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib53) — Punica: multi-tenant lora serving
+- [Chhikara et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib23) — [Mem0: building production-ready ai agents with scalable long-term memory](https://arxiv.org/abs/2504.19413)
+- [Dao et al. (2022)](https://arxiv.org/html/2601.21473v1#bib.bib54) — [Flashattention: fast and memory-efficient exact attention with io-awareness](https://arxiv.org/abs/2205.14135)
+- [Dong et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib48) — [Flex attention: a programming model for generating optimized attention kernels](https://arxiv.org/abs/2412.05496)
+- [Gao et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib18) — [S3: social-network simulation system with large language model-empowered agents](https://arxiv.org/abs/2307.14984)
+- [Gim et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib43) — [Prompt cache: modular attention reuse for low-latency inference](prompt-cache.md)
+- [Gim et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib30) — Pie: a programmable serving system for emerging llm applications
+- [Gulino et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib32) — Waymax: an accelerated, data-driven simulator for large-scale autonomous driving research
+- [Gur et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib28) — [A real-world webagent with planning, long context understanding, and program synthesis](https://arxiv.org/abs/2307.12856)
+- [Hu et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib25) — HedraRAG: co-optimizing generation and retrieval for heterogeneous rag workflows
+- [Jin et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib4) — [Ragcache: efficient knowledge caching for retrieval-augmented generation](https://arxiv.org/abs/2404.12457)
+- [Kannan et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib36) — Smart-llm: smart multi-agent robot task planning using large language models
+- [Kwon et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib1) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [Leviathan et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib10) — Fast inference from transformers via speculative decoding
+- [Li et al. (2023a)](https://arxiv.org/html/2601.21473v1#bib.bib35) — [Econagent: large language model-empowered agents for simulating macroeconomic activities](https://arxiv.org/abs/2310.10436)
+- [Li et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib39) — [Large language model-driven multi-agent simulation for news diffusion under different network structures](https://arxiv.org/abs/2410.13909)
+- [Li et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib38) — [Parallelized planning-acting for efficient llm-based multi-agent systems](https://arxiv.org/abs/2503.03505)
+- [Li et al. (2023b)](https://arxiv.org/html/2601.21473v1#bib.bib13) — [Metaagents: simulating interactions of human behaviors for llm-based task-oriented coordination via collaborative generative agents](https://arxiv.org/abs/2310.06500)
+- [Lin et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib9) — [Parrot: efficient serving of llm-based applications with semantic variable](https://arxiv.org/abs/2405.19888)
+- [Lin et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib26) — [Telerag: efficient retrieval-augmented generation inference with lookahead retrieval](https://arxiv.org/abs/2502.20969)
+- [Liu et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib50) — [Online speculative decoding](https://arxiv.org/abs/2310.07177)
+- [Liu et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib42) — [Cachegen: kv cache compression and streaming for fast large language model serving](cachegen.md)
+- [Miao et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib51) — Specinfer: accelerating large language model serving with tree-based speculative inference and verification
+- [Ni et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib34) — [Planning, living and judging: a multi-agent llm-based framework for cyclical urban planning](https://arxiv.org/abs/2412.20505)
+- [NVIDIA (2025)](https://arxiv.org/html/2601.21473v1#bib.bib3) — [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)
+- [Ouyang et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib22) — [ReasoningBank: scaling agent self-evolving with reasoning memory](https://arxiv.org/abs/2509.25140)
+- [Packer et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib21) — [MemGPT: towards llms as operating systems](https://arxiv.org/abs/2310.08560)
+- [Pan et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib41) — [Marconi: prefix caching for the era of hybrid llms](https://arxiv.org/abs/2411.19379)
+- [Pan et al. (2025a)](https://arxiv.org/html/2601.21473v1#bib.bib29) — FastTree: optimizing attention kernel and runtime for tree-structured llm inference
+- [Pan et al. (2025b)](https://arxiv.org/html/2601.21473v1#bib.bib17) — [KVFlow: efficient prefix caching for accelerating llm-based multi-agent workflows](https://arxiv.org/abs/2507.07400)
+- [Park et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib37) — [Maporl: multi-agent post-co-training for collaborative large language models with reinforcement learning](https://arxiv.org/abs/2502.18439)
+- [Park et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib5) — [Generative agents: interactive simulacra of human behavior](https://arxiv.org/abs/2304.03442)
+- [Park et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib11) — [Generative agent simulations of 1,000 people](https://arxiv.org/abs/2411.10109)
+- [Piao et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib19) — [Agentsociety: large-scale simulation of llm-driven generative agents advances understanding of human behaviors and society](https://arxiv.org/abs/2502.08691)
+- [Qin et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib55) — Mooncake: trading more storage for less computation—a kvcache-centric architecture for serving llm chatbot
+- [Ren et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib12) — [Emergence of social norms in generative agent societies: principles and architecture](https://arxiv.org/abs/2403.08251)
+- [Sheng et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib52) — Slora: scalable serving of thousands of lora adapters
+- [Sheng et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib47) — Flexgen: high-throughput generative inference of large language models with a single gpu
+- [Wan et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib15) — Reca: integrated acceleration for real-time and efficient cooperative embodied autonomous agents
+- [Wang et al. (2023a)](https://arxiv.org/html/2601.21473v1#bib.bib14) — [Voyager: an open-ended embodied agent with large language models](https://arxiv.org/abs/2305.16291)
+- [Wang et al. (2023b)](https://arxiv.org/html/2601.21473v1#bib.bib44) — [Humanoid agents: platform for simulating human-like generative agents](https://arxiv.org/abs/2310.05418)
+- [Xie et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib31) — [AI metropolis: scaling large language model-based multi-agent simulation with out-of-order execution](https://arxiv.org/abs/2411.03519)
+- [Xu et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib24) — [A-mem: agentic memory for llm agents](https://arxiv.org/abs/2502.12110)
+- [Ye et al. (2025)](https://arxiv.org/html/2601.21473v1#bib.bib46) — [FlashInfer: efficient and customizable attention engine for llm inference serving](https://arxiv.org/abs/2501.01005)
+- [Yu et al. (2022)](https://arxiv.org/html/2601.21473v1#bib.bib7) — Orca: a distributed serving system for transformer-based generative models
+- [Yu et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib20) — [Neeko: leveraging dynamic lora for efficient multi-character role-playing agent](https://arxiv.org/abs/2402.13717)
+- [Zhang et al. (2025a)](https://arxiv.org/html/2601.21473v1#bib.bib56) — [Improving the serving performance of multi-lora large language models via efficient lora and kv cache management](https://arxiv.org/abs/2505.03756)
+- [Zhang et al. (2025b)](https://arxiv.org/html/2601.21473v1#bib.bib40) — Llm-aidsim: llm-enhanced agent-based influence diffusion simulation in social networks
+- [Zheng et al. (2024a)](https://arxiv.org/html/2601.21473v1#bib.bib2) — [Sglang: efficient execution of structured language model programs](sglang.md)
+- [Zheng et al. (2024b)](https://arxiv.org/html/2601.21473v1#bib.bib16) — [Batchllm: optimizing large batched llm inference with global prefix sharing and throughput-oriented token batching](https://arxiv.org/abs/2412.03594)
+- [Zhou et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib6) — [Webarena: a realistic web environment for building autonomous agents](https://arxiv.org/abs/2307.13854)
+- [Zhou et al. (2024)](https://arxiv.org/html/2601.21473v1#bib.bib33) — Behaviorgpt: smart agent simulation for autonomous driving with next-patch prediction
+- [Zhu et al. (2023)](https://arxiv.org/html/2601.21473v1#bib.bib27) — [Ghost in the minecraft: generally capable agents for open-world environments via large language models with text-based knowledge and memory](https://arxiv.org/abs/2305.17144)
+
+## cachedattention
+
+[cachedattention research note](cachedattention.md). 63 bibliography entries.[^cachedattention]
+
+- [\[1\]](https://arxiv.org/html/2403.19708v3#bib.bib1) — [Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills](https://arxiv.org/abs/2308.16369)
+- [\[2\]](https://arxiv.org/html/2403.19708v3#bib.bib2) — [Llm in a flash: Efficient large language model inference with limited memory](https://arxiv.org/abs/2312.11514)
+- [\[3\]](https://arxiv.org/html/2403.19708v3#bib.bib3) — Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale
+- [\[4\]](https://arxiv.org/html/2403.19708v3#bib.bib4) — [Amazon ec2 p4d pricing](https://aws.amazon.com/ec2/instance-types/p4/)
+- [\[5\]](https://arxiv.org/html/2403.19708v3#bib.bib5) — [Amazon ec2 pricing](https://aws.amazon.com/ec2/pricing/)
+- [\[6\]](https://arxiv.org/html/2403.19708v3#bib.bib6) — Piqa: Reasoning about physical commonsense in natural language
+- [\[7\]](https://arxiv.org/html/2403.19708v3#bib.bib7) — [Transformer-xl: Attentive language models beyond a fixed-length context](https://arxiv.org/abs/1901.02860)
+- [\[8\]](https://arxiv.org/html/2403.19708v3#bib.bib8) — An approximate analysis of the lru and fifo buffer replacement schemes
+- [\[9\]](https://arxiv.org/html/2403.19708v3#bib.bib9) — [Skipdecode: Autoregressive skip decoding with batching and caching for efficient llm inference](https://arxiv.org/abs/2307.02628)
+- [\[10\]](https://arxiv.org/html/2403.19708v3#bib.bib10) — Gpt3. int8 (): 8-bit matrix multiplication for transformers at scale
+- [\[11\]](https://arxiv.org/html/2403.19708v3#bib.bib11) — [Bert: Pre-training of deep bidirectional transformers for language understanding](https://arxiv.org/abs/1810.04805)
+- [\[12\]](https://arxiv.org/html/2403.19708v3#bib.bib12) — [Model tells you what to discard: Adaptive kv cache compression for llms](https://arxiv.org/abs/2310.01801)
+- [\[13\]](https://arxiv.org/html/2403.19708v3#bib.bib13) — [Demystifying prompts in language models via perplexity estimation](https://arxiv.org/abs/2212.04037)
+- [\[14\]](https://arxiv.org/html/2403.19708v3#bib.bib14) — Frage: Frequency-agnostic word representation
+- [\[15\]](https://arxiv.org/html/2403.19708v3#bib.bib15) — [Lm-infinite: Simple on-the-fly length generalization for large language models](https://arxiv.org/abs/2308.16137)
+- [\[16\]](https://arxiv.org/html/2403.19708v3#bib.bib16) — Transformer in transformer
+- [\[17\]](https://arxiv.org/html/2403.19708v3#bib.bib17) — [Measuring massive multitask language understanding](https://arxiv.org/abs/2009.03300)
+- [\[18\]](https://arxiv.org/html/2403.19708v3#bib.bib18) — [Lmdeploy](https://github.com/InternLM/lmdeploy)
+- [\[19\]](https://arxiv.org/html/2403.19708v3#bib.bib19) — [Mistral 7b](https://arxiv.org/abs/2310.06825)
+- [\[20\]](https://arxiv.org/html/2403.19708v3#bib.bib20) — [Mixtral of experts](https://arxiv.org/abs/2401.04088)
+- [\[21\]](https://arxiv.org/html/2403.19708v3#bib.bib21) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[22\]](https://arxiv.org/html/2403.19708v3#bib.bib22) — How long can context length of open-source llms truly promise?
+- [\[23\]](https://arxiv.org/html/2403.19708v3#bib.bib23) — Accelerating distributed moe training and inference with lina
+- [\[24\]](https://arxiv.org/html/2403.19708v3#bib.bib24) — [Scissorhands: Exploiting the persistence of importance hypothesis for llm kv cache compression at test time](https://arxiv.org/abs/2305.17118)
+- [\[25\]](https://arxiv.org/html/2403.19708v3#bib.bib25) — Deja vu: Contextual sparsity for efficient llms at inference time
+- [\[26\]](https://arxiv.org/html/2403.19708v3#bib.bib26) — Building a large annotated corpus of english: The penn treebank
+- [\[27\]](https://arxiv.org/html/2403.19708v3#bib.bib27) — [Relu strikes back: Exploiting activation sparsity in large language models](https://arxiv.org/abs/2310.04564)
+- [\[28\]](https://arxiv.org/html/2403.19708v3#bib.bib28) — [Fastertransformer](https://github.com/NVIDIA/FasterTransformer)
+- [\[29\]](https://arxiv.org/html/2403.19708v3#bib.bib29) — [https://openai.com/blog/chatgpt, 2024](https://openai.com/blog/chatgpt)
+- [\[30\]](https://arxiv.org/html/2403.19708v3#bib.bib30) — [https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages, 2024](https://platform.openai.com/docs/assistants/how-it-works/managing-threads-and-messages)
+- [\[31\]](https://arxiv.org/html/2403.19708v3#bib.bib31) — [Splitwise: Efficient generative llm inference using phase splitting](https://arxiv.org/abs/2311.18677)
+- [\[32\]](https://arxiv.org/html/2403.19708v3#bib.bib32) — [The RefinedWeb dataset for Falcon LLM: outperforming curated corpora with web data, and web data only](https://arxiv.org/abs/2306.01116)
+- [\[33\]](https://arxiv.org/html/2403.19708v3#bib.bib33) — [Sharegpt raw](https://huggingface.co/datasets/philschmid/sharegpt-raw/tree/main/sharegpt_90k_raw_dataset)
+- [\[34\]](https://arxiv.org/html/2403.19708v3#bib.bib34) — Efficiently scaling transformer inference
+- [\[35\]](https://arxiv.org/html/2403.19708v3#bib.bib35) — Exploring the limits of transfer learning with a unified text-to-text transformer
+- [\[36\]](https://arxiv.org/html/2403.19708v3#bib.bib36) — Deepspeed-moe: Advancing mixture-of-experts inference and training to power next-generation ai scale
+- [\[37\]](https://arxiv.org/html/2403.19708v3#bib.bib37) — Zero-infinity: Breaking the gpu memory wall for extreme scale deep learning
+- [\[38\]](https://arxiv.org/html/2403.19708v3#bib.bib38) — [Sharegpt](https://sharegpt.com/)
+- [\[39\]](https://arxiv.org/html/2403.19708v3#bib.bib39) — Flexgen: High-throughput generative inference of large language models with a single gpu
+- [\[40\]](https://arxiv.org/html/2403.19708v3#bib.bib40) — [Powerinfer: Fast large language model serving with a consumer-grade gpu](https://arxiv.org/abs/2312.12456)
+- [\[41\]](https://arxiv.org/html/2403.19708v3#bib.bib41) — [Accelerating llm inference with staged speculative decoding](https://arxiv.org/abs/2308.04623)
+- [\[42\]](https://arxiv.org/html/2403.19708v3#bib.bib42) — [Roformer: Enhanced transformer with rotary position embedding](https://arxiv.org/abs/2104.09864)
+- [\[43\]](https://arxiv.org/html/2403.19708v3#bib.bib43) — [Gemini: a family of highly capable multimodal models](https://arxiv.org/abs/2312.11805)
+- [\[44\]](https://arxiv.org/html/2403.19708v3#bib.bib44) — [Llama: Open and efficient foundation language models](https://arxiv.org/abs/2302.13971)
+- [\[45\]](https://arxiv.org/html/2403.19708v3#bib.bib45) — [Llama 2: Open foundation and fine-tuned chat models](https://arxiv.org/abs/2307.09288)
+- [\[46\]](https://arxiv.org/html/2403.19708v3#bib.bib46) — Fast and exact analysis for lru caches
+- [\[47\]](https://arxiv.org/html/2403.19708v3#bib.bib47) — Attention is all you need
+- [\[48\]](https://arxiv.org/html/2403.19708v3#bib.bib48) — [vllm: Easy, fast, and cheap llm serving with pagedattention](https://github.com/vllm-project/vllm/)
+- [\[49\]](https://arxiv.org/html/2403.19708v3#bib.bib49) — [Mint: Evaluating llms in multi-turn interaction with tools and language feedback](https://arxiv.org/abs/2309.10691)
+- [\[50\]](https://arxiv.org/html/2403.19708v3#bib.bib50) — Tabi: An efficient multi-level inference system for large language models
+- [\[51\]](https://arxiv.org/html/2403.19708v3#bib.bib51) — [Huggingface’s transformers: State-of-the-art natural language processing](https://arxiv.org/abs/1910.03771)
+- [\[52\]](https://arxiv.org/html/2403.19708v3#bib.bib52) — [Fast distributed inference serving for large language models](https://arxiv.org/abs/2305.05920)
+- [\[53\]](https://arxiv.org/html/2403.19708v3#bib.bib53) — [Autogen: Enabling next-gen llm applications via multi-agent conversation framework](https://arxiv.org/abs/2308.08155)
+- [\[54\]](https://arxiv.org/html/2403.19708v3#bib.bib54) — [Efficient streaming language models with attention sinks](https://arxiv.org/abs/2309.17453)
+- [\[55\]](https://arxiv.org/html/2403.19708v3#bib.bib55) — [mt5: A massively multilingual pre-trained text-to-text transformer](https://arxiv.org/abs/2010.11934)
+- [\[56\]](https://arxiv.org/html/2403.19708v3#bib.bib56) — [Chunkattention: Efficient self-attention with prefix-aware kv cache and two-phase partition](https://arxiv.org/abs/2402.15220)
+- [\[57\]](https://arxiv.org/html/2403.19708v3#bib.bib57) — Orca: A distributed serving system for transformer-based generative models
+- [\[58\]](https://arxiv.org/html/2403.19708v3#bib.bib58) — [Stateful large language model serving with pensieve](https://arxiv.org/abs/2312.05516)
+- [\[59\]](https://arxiv.org/html/2403.19708v3#bib.bib59) — [Opt: Open pre-trained transformer language models](https://arxiv.org/abs/2205.01068)
+- [\[60\]](https://arxiv.org/html/2403.19708v3#bib.bib60) — [Ernie: Enhanced language representation with informative entities](https://arxiv.org/abs/1905.07129)
+- [\[61\]](https://arxiv.org/html/2403.19708v3#bib.bib61) — [H _​2 o: Heavy-hitter oracle for efficient generative inference of large language models](https://arxiv.org/abs/2306.14048)
+- [\[62\]](https://arxiv.org/html/2403.19708v3#bib.bib62) — [Judging llm-as-a-judge with mt-bench and chatbot arena](https://arxiv.org/abs/2306.05685)
+- [\[63\]](https://arxiv.org/html/2403.19708v3#bib.bib63) — [Efficiently programming large language models using sglang](sglang.md)
+
+## sarathi-serve
+
+[sarathi-serve research note](sarathi-serve.md). 77 bibliography entries.[^sarathi-serve]
+
+- [\[1\]](https://arxiv.org/html/2403.02310v3#bib.bib1) — [https://aws.amazon.com/codewhisperer/](https://aws.amazon.com/codewhisperer/)
+- [\[2\]](https://arxiv.org/html/2403.02310v3#bib.bib2) — [https://claude.ai](https://claude.ai)
+- [\[3\]](https://arxiv.org/html/2403.02310v3#bib.bib3) — [https://arxiv.org/](https://arxiv.org/)
+- [\[4\]](https://arxiv.org/html/2403.02310v3#bib.bib4) — [https://www.bing.com/chat](https://www.bing.com/chat)
+- [\[5\]](https://arxiv.org/html/2403.02310v3#bib.bib5) — [https://character.ai](https://character.ai)
+- [\[6\]](https://arxiv.org/html/2403.02310v3#bib.bib6) — https://chat.openai.com
+- [\[7\]](https://arxiv.org/html/2403.02310v3#bib.bib7) — [https://github.com/NVIDIA/FasterTransformer](https://github.com/NVIDIA/FasterTransformer)
+- [\[8\]](https://arxiv.org/html/2403.02310v3#bib.bib8) — [https://github.com/features/copilot](https://github.com/features/copilot)
+- [\[9\]](https://arxiv.org/html/2403.02310v3#bib.bib9) — [https://bard.google.com](https://bard.google.com)
+- [\[10\]](https://arxiv.org/html/2403.02310v3#bib.bib10) — [https://workspace.google.com/solutions/ai/](https://workspace.google.com/solutions/ai/)
+- [\[11\]](https://arxiv.org/html/2403.02310v3#bib.bib11) — [https://komo.ai/](https://komo.ai/)
+- [\[12\]](https://arxiv.org/html/2403.02310v3#bib.bib12) — [https://github.com/ModelTC/lightllm](https://github.com/ModelTC/lightllm)
+- [\[13\]](https://arxiv.org/html/2403.02310v3#bib.bib13) — [https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html](https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html)
+- [\[14\]](https://arxiv.org/html/2403.02310v3#bib.bib14) — [https://www.microsoft.com/en-us/microsoft-copilot](https://www.microsoft.com/en-us/microsoft-copilot)
+- [\[15\]](https://arxiv.org/html/2403.02310v3#bib.bib15) — [https://developer.nvidia.com/nccl](https://developer.nvidia.com/nccl)
+- [\[16\]](https://arxiv.org/html/2403.02310v3#bib.bib16) — [https://www.nvidia.com/en-us/data-center/dgx-platform/](https://www.nvidia.com/en-us/data-center/dgx-platform/)
+- [\[17\]](https://arxiv.org/html/2403.02310v3#bib.bib17) — [https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html#dynamic-batcher](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/user_guide/model_configuration.html#dynamic-batcher)
+- [\[18\]](https://arxiv.org/html/2403.02310v3#bib.bib18) — [https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture](https://www.theaidream.com/post/openai-gpt-3-understanding-the-architecture)
+- [\[19\]](https://arxiv.org/html/2403.02310v3#bib.bib19) — [https://www.perplexity.ai/](https://www.perplexity.ai/)
+- [\[20\]](https://arxiv.org/html/2403.02310v3#bib.bib20) — [https://replit.com/site/ghostwriter](https://replit.com/site/ghostwriter)
+- [\[21\]](https://arxiv.org/html/2403.02310v3#bib.bib21) — [https://github.com/NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM)
+- [\[22\]](https://arxiv.org/html/2403.02310v3#bib.bib22) — [https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere](https://core.vmware.com/blog/using-nvidias-aiml-frameworks-generative-ai-vmware-vsphere)
+- [\[23\]](https://arxiv.org/html/2403.02310v3#bib.bib23) — [https://github.com/vllm-project/vllm](https://github.com/vllm-project/vllm)
+- [\[24\]](https://arxiv.org/html/2403.02310v3#bib.bib24) — [https://huggingface.co/01-ai/Yi-34B-200K](https://huggingface.co/01-ai/Yi-34B-200K)
+- [\[25\]](https://arxiv.org/html/2403.02310v3#bib.bib25) — [https://you.com/](https://you.com/)
+- [\[26\]](https://arxiv.org/html/2403.02310v3#bib.bib26) — [Apiserve: Efficient api support for large-language model inferencing](https://arxiv.org/abs/2402.01869)
+- [\[27\]](https://arxiv.org/html/2403.02310v3#bib.bib27) — Deep learning using rectified linear units (relu), 2019
+- [\[28\]](https://arxiv.org/html/2403.02310v3#bib.bib28) — Vidur: A large-scale simulation framework for llm inference
+- [\[29\]](https://arxiv.org/html/2403.02310v3#bib.bib29) — Sarathi: Efficient llm inference by piggybacking decodes with chunked prefills, 2023
+- [\[30\]](https://arxiv.org/html/2403.02310v3#bib.bib30) — Gqa: Training generalized multi-query transformer models from multi-head checkpoints, 2023
+- [\[31\]](https://arxiv.org/html/2403.02310v3#bib.bib31) — The falcon series of open language models, 2023
+- [\[32\]](https://arxiv.org/html/2403.02310v3#bib.bib32) — Efficient large scale language modeling with mixtures of experts, 2022
+- [\[33\]](https://arxiv.org/html/2403.02310v3#bib.bib33) — Varuna: scalable, low-cost training of massive deep learning models
+- [\[34\]](https://arxiv.org/html/2403.02310v3#bib.bib34) — [Language models are few-shot learners](https://arxiv.org/abs/2005.14165)
+- [\[35\]](https://arxiv.org/html/2403.02310v3#bib.bib35) — [Palm: Scaling language modeling with pathways](https://arxiv.org/abs/2204.02311)
+- [\[36\]](https://arxiv.org/html/2403.02310v3#bib.bib36) — A discourse-aware attention model for abstractive summarization of long documents
+- [\[37\]](https://arxiv.org/html/2403.02310v3#bib.bib37) — Clipper: A Low-Latency online prediction serving system
+- [\[38\]](https://arxiv.org/html/2403.02310v3#bib.bib38) — Flashattention-2: Faster attention with better parallelism and work partitioning, 2023
+- [\[39\]](https://arxiv.org/html/2403.02310v3#bib.bib39) — Flashattention: Fast and memory-efficient exact attention with io-awareness, 2022
+- [\[40\]](https://arxiv.org/html/2403.02310v3#bib.bib40) — Llm.int8(): 8-bit matrix multiplication for transformers at scale, 2022
+- [\[41\]](https://arxiv.org/html/2403.02310v3#bib.bib41) — Qlora: Efficient finetuning of quantized llms, 2023
+- [\[42\]](https://arxiv.org/html/2403.02310v3#bib.bib42) — Turbotransformers: an efficient GPU serving system for transformer models
+- [\[43\]](https://arxiv.org/html/2403.02310v3#bib.bib43) — Gptq: Accurate post-training quantization for generative pre-trained transformers, 2023
+- [\[44\]](https://arxiv.org/html/2403.02310v3#bib.bib44) — Low latency rnn inference with cellular batching
+- [\[45\]](https://arxiv.org/html/2403.02310v3#bib.bib45) — Serving DNNs like clockwork: Performance predictability from the bottom up
+- [\[46\]](https://arxiv.org/html/2403.02310v3#bib.bib46) — Gaussian error linear units (gelus), 2023
+- [\[47\]](https://arxiv.org/html/2403.02310v3#bib.bib47) — [Inference without interference: Disaggregate llm inference for mixed downstream workloads](https://arxiv.org/abs/2401.11181)
+- [\[48\]](https://arxiv.org/html/2403.02310v3#bib.bib48) — Towards moe deployment: Mitigating inefficiencies in mixture-of-expert (moe) inference, 2023
+- [\[49\]](https://arxiv.org/html/2403.02310v3#bib.bib49) — Gpipe: Efficient training of giant neural networks using pipeline parallelism
+- [\[50\]](https://arxiv.org/html/2403.02310v3#bib.bib50) — Breaking the computation and communication abstraction barrier in distributed machine learning workloads
+- [\[51\]](https://arxiv.org/html/2403.02310v3#bib.bib51) — [Mistral 7b](https://arxiv.org/abs/2310.06825)
+- [\[52\]](https://arxiv.org/html/2403.02310v3#bib.bib52) — [Scaling laws for neural language models](https://arxiv.org/abs/2001.08361)
+- [\[53\]](https://arxiv.org/html/2403.02310v3#bib.bib53) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[54\]](https://arxiv.org/html/2403.02310v3#bib.bib54) — Accelerating distributed MoE training and inference with lina
+- [\[55\]](https://arxiv.org/html/2403.02310v3#bib.bib55) — Pipedream: generalized pipeline parallelism for dnn training
+- [\[56\]](https://arxiv.org/html/2403.02310v3#bib.bib56) — Tensorflow-serving: Flexible, high-performance ml serving, 2017
+- [\[57\]](https://arxiv.org/html/2403.02310v3#bib.bib57) — [GPT-4 technical report](https://arxiv.org/abs/2303.08774)
+- [\[58\]](https://arxiv.org/html/2403.02310v3#bib.bib58) — Splitwise: Efficient generative llm inference using phase splitting, 2023
+- [\[59\]](https://arxiv.org/html/2403.02310v3#bib.bib59) — Efficiently scaling transformer inference, 2022
+- [\[60\]](https://arxiv.org/html/2403.02310v3#bib.bib60) — Self-attention does not need o⁡(n2) memory, 2022
+- [\[61\]](https://arxiv.org/html/2403.02310v3#bib.bib61) — Fast transformer decoding: One write-head is all you need, 2019
+- [\[62\]](https://arxiv.org/html/2403.02310v3#bib.bib62) — [Fairness in serving large language models](https://arxiv.org/abs/2401.00588)
+- [\[63\]](https://arxiv.org/html/2403.02310v3#bib.bib63) — Flexgen: High-throughput generative inference of large language models with a single gpu, 2023
+- [\[64\]](https://arxiv.org/html/2403.02310v3#bib.bib64) — [Megatron-lm: Training multi-billion parameter language models using gpu model parallelism](https://arxiv.org/abs/1909.08053)
+- [\[65\]](https://arxiv.org/html/2403.02310v3#bib.bib65) — Retentive network: A successor to transformer for large language models, 2023
+- [\[66\]](https://arxiv.org/html/2403.02310v3#bib.bib66) — Llama 2: Open foundation and fine-tuned chat models, 2023
+- [\[67\]](https://arxiv.org/html/2403.02310v3#bib.bib67) — Attention is all you need
+- [\[68\]](https://arxiv.org/html/2403.02310v3#bib.bib68) — Openchat: Advancing open-source language models with mixed-quality data, 2023
+- [\[69\]](https://arxiv.org/html/2403.02310v3#bib.bib69) — Overlap communication with dependent computation via decomposition in large deep learning models
+- [\[70\]](https://arxiv.org/html/2403.02310v3#bib.bib70) — LightSeq: A high performance inference library for transformers
+- [\[71\]](https://arxiv.org/html/2403.02310v3#bib.bib71) — Emergent abilities of large language models
+- [\[72\]](https://arxiv.org/html/2403.02310v3#bib.bib72) — Fast distributed inference serving for large language models, 2023
+- [\[73\]](https://arxiv.org/html/2403.02310v3#bib.bib73) — Smoothquant: Accurate and efficient post-training quantization for large language models, 2023
+- [\[74\]](https://arxiv.org/html/2403.02310v3#bib.bib74) — Accelerating self-attentions for llm serving with flashinfer, February 2024
+- [\[75\]](https://arxiv.org/html/2403.02310v3#bib.bib75) — Orca: A distributed serving system for Transformer-Based generative models
+- [\[76\]](https://arxiv.org/html/2403.02310v3#bib.bib76) — Lmsys-chat-1m: A large-scale real-world llm conversation dataset, 2023
+- [\[77\]](https://arxiv.org/html/2403.02310v3#bib.bib77) — Distserve: Disaggregating prefill and decoding for goodput-optimized large language model serving, 2024
+
+## mooncake
+
+[mooncake research note](mooncake.md). 69 bibliography entries.[^mooncake]
+
+- [\[1\]](https://arxiv.org/html/2407.00079v5#bib.bib20) — [Introducing chatgpt](https://openai.com/blog/chatgpt)
+- [\[2\]](https://arxiv.org/html/2407.00079v5#bib.bib27) — [Llama 2: open foundation and fine-tuned chat models, 2023](https://arxiv.org/abs/2307.09288)
+- [\[3\]](https://arxiv.org/html/2407.00079v5#bib.bib26) — [Evaluating large language models trained on code](https://arxiv.org/abs/2107.03374)
+- [\[4\]](https://arxiv.org/html/2407.00079v5#bib.bib28) — [Memgpt: towards llms as operating systems](https://arxiv.org/abs/2310.08560)
+- [\[5\]](https://arxiv.org/html/2407.00079v5#bib.bib29) — [Kimi](https://kimi.moonshot.cn)
+- [\[6\]](https://arxiv.org/html/2407.00079v5#bib.bib58) — [NVIDIA h100 tensor core gpu architecture](https://resources.nvidia.com/en-us-tensor-core)
+- [\[7\]](https://arxiv.org/html/2407.00079v5#bib.bib14) — [Splitwise: efficient generative llm inference using phase splitting](https://arxiv.org/abs/2311.18677)
+- [\[8\]](https://arxiv.org/html/2407.00079v5#bib.bib15) — [DistServe: disaggregating prefill and decoding for goodput-optimized large language model serving](https://arxiv.org/abs/2401.09670)
+- [\[9\]](https://arxiv.org/html/2407.00079v5#bib.bib16) — [Inference without interference: disaggregate llm inference for mixed downstream workloads](https://arxiv.org/abs/2401.11181)
+- [\[10\]](https://arxiv.org/html/2407.00079v5#bib.bib21) — Language models are unsupervised multitask learners
+- [\[11\]](https://arxiv.org/html/2407.00079v5#bib.bib22) — [LLaMA: open and efficient foundation language models](https://arxiv.org/abs/2302.13971)
+- [\[12\]](https://arxiv.org/html/2407.00079v5#bib.bib9) — Orca: a distributed serving system for transformer-based generative models
+- [\[13\]](https://arxiv.org/html/2407.00079v5#bib.bib10) — [Efficient memory management for large language model serving with pagedattention](pagedattention.md)
+- [\[14\]](https://arxiv.org/html/2407.00079v5#bib.bib23) — [LoongServe: efficiently serving long-context large language models with elastic sequence parallelism](https://arxiv.org/abs/2404.09526)
+- [\[15\]](https://arxiv.org/html/2407.00079v5#bib.bib12) — [Taming throughput-latency tradeoff in llm inference with sarathi-serve](sarathi-serve.md)
+- [\[16\]](https://arxiv.org/html/2407.00079v5#bib.bib59) — [Our next-generation model: gemini 1.5](https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024)
+- [\[17\]](https://arxiv.org/html/2407.00079v5#bib.bib61) — [DeepSpeed ulysses: system optimizations for enabling training of extreme long sequence transformer models](https://arxiv.org/abs/2309.14509)
+- [\[18\]](https://arxiv.org/html/2407.00079v5#bib.bib62) — Ring attention with blockwise transformers for near-infinite context
+- [\[19\]](https://arxiv.org/html/2407.00079v5#bib.bib63) — [Striped attention: faster ring attention for causal transformers](https://arxiv.org/abs/2311.09431)
+- [\[20\]](https://arxiv.org/html/2407.00079v5#bib.bib64) — LightSeq:: sequence level parallelism for distributed training of long context transformers
+- [\[21\]](https://arxiv.org/html/2407.00079v5#bib.bib65) — Reducing activation recomputation in large transformer models
+- [\[22\]](https://arxiv.org/html/2407.00079v5#bib.bib66) — Sequence parallelism: long sequence training from system perspective
+- [\[23\]](https://arxiv.org/html/2407.00079v5#bib.bib69) — [USP: a unified sequence parallelism approach for long context generative ai](https://arxiv.org/abs/2405.07719)
+- [\[24\]](https://arxiv.org/html/2407.00079v5#bib.bib67) — Terapipe: token-level pipeline parallelism for training large-scale language models
+- [\[25\]](https://arxiv.org/html/2407.00079v5#bib.bib68) — [Batch api](https://platform.openai.com/docs/guides/batch)
+- [\[26\]](https://arxiv.org/html/2407.00079v5#bib.bib24) — A discourse-aware attention model for abstractive summarization of long documents
+- [\[27\]](https://arxiv.org/html/2407.00079v5#bib.bib25) — [L-eval: instituting standardized evaluation for long context language models](https://arxiv.org/abs/2307.11088)
+- [\[28\]](https://arxiv.org/html/2407.00079v5#bib.bib1) — [FasterTransformer](https://github.com/NVIDIA/FasterTransformer)
+- [\[29\]](https://arxiv.org/html/2407.00079v5#bib.bib2) — [TensorRT-llm](https://github.com/NVIDIA/TensorRT-LLM)
+- [\[30\]](https://arxiv.org/html/2407.00079v5#bib.bib8) — Deepspeed-inference: enabling efficient inference of transformer models at unprecedented scale
+- [\[31\]](https://arxiv.org/html/2407.00079v5#bib.bib11) — Flexgen: high-throughput generative inference of large language models with a single gpu
+- [\[32\]](https://arxiv.org/html/2407.00079v5#bib.bib13) — [Fast distributed inference serving for large language models](https://arxiv.org/abs/2305.05920)
+- [\[33\]](https://arxiv.org/html/2407.00079v5#bib.bib17) — [Prompt cache: modular attention reuse for low-latency inference](prompt-cache.md)
+- [\[34\]](https://arxiv.org/html/2407.00079v5#bib.bib18) — [Efficiently programming large language models using sglang](sglang.md)
+- [\[35\]](https://arxiv.org/html/2407.00079v5#bib.bib19) — [AttentionStore: cost-effective attention reuse across multi-turn conversations in large language model serving](cachedattention.md)
+- [\[36\]](https://arxiv.org/html/2407.00079v5#bib.bib60) — [Preble: efficient distributed prompt scheduling for llm serving](https://escholarship.org/uc/item/1bm0k1w0)
+- [\[37\]](https://arxiv.org/html/2407.00079v5#bib.bib3) — [ReTransformer: reram-based processing-in-memory architecture for transformer acceleration](https://doi.org/10.1145/3400302.3415640)
+- [\[38\]](https://arxiv.org/html/2407.00079v5#bib.bib4) — [In-memory computing based accelerator for transformer networks for long sequences](https://dx.doi.org/10.23919/DATE51398.2021.9474146)
+- [\[39\]](https://arxiv.org/html/2407.00079v5#bib.bib5) — [H3DAtten: heterogeneous 3-d integrated hybrid analog and digital compute-in-memory accelerator for vision transformer self-attention](https://dx.doi.org/10.1109/TVLSI.2023.3299509)
+- [\[40\]](https://arxiv.org/html/2407.00079v5#bib.bib6) — [X-former: in-memory acceleration of transformers](https://dx.doi.org/10.1109/TVLSI.2023.3282046)
+- [\[41\]](https://arxiv.org/html/2407.00079v5#bib.bib7) — [H3DM: a high-bandwidth high-capacity hybrid 3d memory design for gpus](https://doi.org/10.1145/3639038)
+- [\[42\]](https://arxiv.org/html/2407.00079v5#bib.bib31) — [Samsung to unveil 3D DRAM in 2025 to lead AI chip market](https://www.kedglobal.com/korean-chipmakers/newsView/ked202404020016)
+- [\[43\]](https://arxiv.org/html/2407.00079v5#bib.bib37) — [Optimizing gpu energy efficiency with 3d die-stacking graphics memory and reconfigurable memory interface](https://doi.org/10.1145/2541228.2541231)
+- [\[44\]](https://arxiv.org/html/2407.00079v5#bib.bib38) — [Overview of 3-d architecture design opportunities and techniques](https://dx.doi.org/10.1109/MDAT.2015.2463282)
+- [\[45\]](https://arxiv.org/html/2407.00079v5#bib.bib39) — [Neurocube: a programmable digital neuromorphic architecture with high-density 3d memory](https://dx.doi.org/10.1109/ISCA.2016.41)
+- [\[46\]](https://arxiv.org/html/2407.00079v5#bib.bib40) — [Efficient and economic large language model inference with attention offloading](https://arxiv.org/abs/2405.01814)
+- [\[47\]](https://arxiv.org/html/2407.00079v5#bib.bib57) — [DeepSeek-v2: a strong, economical, and efficient mixture-of-experts language model](https://arxiv.org/abs/2405.04434)
+- [\[48\]](https://arxiv.org/html/2407.00079v5#bib.bib54) — [Effectively compress kv heads for llm](https://arxiv.org/abs/2406.07056)
+- [\[49\]](https://arxiv.org/html/2407.00079v5#bib.bib53) — [PyramidKV: dynamic kv cache compression based on pyramidal information funneling](https://arxiv.org/abs/2406.02069)
+- [\[50\]](https://arxiv.org/html/2407.00079v5#bib.bib52) — [KIVI : plug-and-play 2bit kv cache quantization with streaming asymmetric quantization](https://dx.doi.org/10.13140/RG.2.2.28167.37282)
+- [\[51\]](https://arxiv.org/html/2407.00079v5#bib.bib51) — [ZipCache: accurate and efficient kv cache quantization with salient token identification](https://arxiv.org/abs/2405.14256)
+- [\[52\]](https://arxiv.org/html/2407.00079v5#bib.bib47) — [IntactKV: improving large language model quantization by keeping pivot tokens intact](https://arxiv.org/abs/2403.01241)
+- [\[53\]](https://arxiv.org/html/2407.00079v5#bib.bib45) — [MiniCache: kv cache compression in depth dimension for large language models](https://arxiv.org/abs/2405.14366)
+- [\[54\]](https://arxiv.org/html/2407.00079v5#bib.bib41) — [Attention score is not all you need for token importance indicator in kv cache reduction: value also matters](https://arxiv.org/abs/2406.12335)
+- [\[55\]](https://arxiv.org/html/2407.00079v5#bib.bib56) — [A simple and effective L2 norm-based strategy for kv cache compression](https://arxiv.org/abs/2406.11430)
+- [\[56\]](https://arxiv.org/html/2407.00079v5#bib.bib50) — [SirLLM: streaming infinite retentive llm](https://arxiv.org/abs/2405.12528)
+- [\[57\]](https://arxiv.org/html/2407.00079v5#bib.bib49) — [PyramidInfer: pyramid kv cache compression for high-throughput llm inference](https://arxiv.org/abs/2405.12532)
+- [\[58\]](https://arxiv.org/html/2407.00079v5#bib.bib44) — [Keyformer: kv cache reduction through key tokens selection for efficient generative inference](https://arxiv.org/abs/2403.09054)
+- [\[59\]](https://arxiv.org/html/2407.00079v5#bib.bib43) — [SnapKV: llm knows what you are looking for before generation](https://arxiv.org/abs/2404.14469)
+- [\[60\]](https://arxiv.org/html/2407.00079v5#bib.bib42) — [H2o: heavy-hitter oracle for efficient generative inference of large language models](https://arxiv.org/abs/2306.14048)
+- [\[61\]](https://arxiv.org/html/2407.00079v5#bib.bib55) — [MLKV: multi-layer key-value heads for memory efficient transformer decoding](https://arxiv.org/abs/2406.09297)
+- [\[62\]](https://arxiv.org/html/2407.00079v5#bib.bib46) — [Layer-condensed kv cache for efficient inference of large language models](https://arxiv.org/abs/2405.10637)
+- [\[63\]](https://arxiv.org/html/2407.00079v5#bib.bib30) — [Optimizing AI Inference at Character.AI](https://research.character.ai/optimizing-inference/)
+- [\[64\]](https://arxiv.org/html/2407.00079v5#bib.bib48) — [You only cache once: decoder-decoder architectures for language models](https://arxiv.org/abs/2405.05254)
+- [\[65\]](https://arxiv.org/html/2407.00079v5#bib.bib36) — [Mamba: linear-time sequence modeling with selective state spaces](https://arxiv.org/abs/2312.00752)
+- [\[66\]](https://arxiv.org/html/2407.00079v5#bib.bib35) — [RWKV: reinventing rnns for the transformer era](https://arxiv.org/abs/2305.13048)
+- [\[67\]](https://arxiv.org/html/2407.00079v5#bib.bib34) — [Transformers are ssms: generalized models and efficient algorithms through structured state space duality](https://arxiv.org/abs/2405.21060)
+- [\[68\]](https://arxiv.org/html/2407.00079v5#bib.bib33) — [Jamba: a hybrid transformer-mamba language model](https://arxiv.org/abs/2403.19887)
+- [\[69\]](https://arxiv.org/html/2407.00079v5#bib.bib32) — [RecurrentGemma: moving past transformers for efficient open language models](https://arxiv.org/abs/2404.07839)
+
+[^kvcomm]: [Bibliography of arXiv 2510.12872v2](https://arxiv.org/html/2510.12872v2#bib).
+[^tokendance]: [Bibliography of arXiv 2604.03143v1](https://arxiv.org/html/2604.03143v1#bib).
+[^cacheblend]: [Bibliography of arXiv 2405.16444v3](https://arxiv.org/html/2405.16444v3#bib).
+[^epic]: [Bibliography of arXiv 2410.15332v3](https://arxiv.org/html/2410.15332v3#bib).
+[^kvlink]: [Bibliography of arXiv 2502.16002v4](https://arxiv.org/html/2502.16002v4#bib).
+[^droidspeak]: [Bibliography of arXiv 2411.02820v4](https://arxiv.org/html/2411.02820v4#bib).
+[^lmcache]: [Bibliography of arXiv 2510.09665v2](https://arxiv.org/html/2510.09665v2#bib).
+[^tokencake]: [Bibliography of arXiv 2510.18586v5](https://arxiv.org/html/2510.18586v5#bib).
+[^autellix]: [Bibliography of arXiv 2502.13965v1](https://arxiv.org/html/2502.13965v1#bib).
+[^lragent]: [Bibliography of arXiv 2602.01053v2](https://arxiv.org/html/2602.01053v2#bib).
+[^pagedattention]: [Bibliography of arXiv 2309.06180v1](https://arxiv.org/html/2309.06180v1#bib).
+[^sglang]: [Bibliography of arXiv 2312.07104v2](https://arxiv.org/html/2312.07104v2#bib).
+[^prompt-cache]: [Bibliography of arXiv 2311.04934v2](https://arxiv.org/html/2311.04934v2#bib).
+[^cachegen]: [Bibliography of arXiv 2310.07240v6](https://arxiv.org/html/2310.07240v6#bib).
+[^scalesim]: [Bibliography of arXiv 2601.21473v1](https://arxiv.org/html/2601.21473v1#bib).
+[^cachedattention]: [Bibliography of arXiv 2403.19708v3](https://arxiv.org/html/2403.19708v3#bib).
+[^sarathi-serve]: [Bibliography of arXiv 2403.02310v3](https://arxiv.org/html/2403.02310v3#bib).
+[^mooncake]: [Bibliography of arXiv 2407.00079v5](https://arxiv.org/html/2407.00079v5#bib).

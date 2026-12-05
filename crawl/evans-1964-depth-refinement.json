@@ -1,0 +1,22 @@
+{
+  "exact_earlier_report_citation": [
+    "source-c4c66eb8c136b594f55d6b04e4d859fa36e3eeb632be92700677d371a45a0770",
+    "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123",
+    "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TR-037.pdf#page=124",
+    "Original reference [8], printed p116, gives Evans’s November 1964 Air Force report, citing AFCRL-64-88. The federal catalogue registers AFCRL-64-884 under the same title and date. CMU holds the cover.",
+    6,
+    "source-0755981103358fec2e28cd8e79ea0fda001707b576c92309b099959e4aa95123"
+  ],
+  "separate_conference_facsimile": [
+    "W1994565286",
+    "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437",
+    "https://logical.ai/auai/p327-evans.pdf#page=1",
+    "Exact 12-page facsimile of the separate 1964 Spring Joint Computer Conference article, printed pp327–338. Its verified shortest route is the RAVEN [11] citation.",
+    5,
+    "source-4cb18ab9536930752c40084119f0f2f9af1d428f8fa6c39f0808592b6236c437"
+  ],
+  "federal_catalogue": "https://www.govinfo.gov/content/pkg/GOVPUB-GP3-da2b520edc3b52ecb92b9b3c31677946/pdf/GOVPUB-GP3-da2b520edc3b52ecb92b9b3c31677946.pdf#page=23",
+  "thesis_status": "The 10 May 1963 original MIT thesis remains open.",
+  "airforce_report_status": "Cover only in physical holdings examined.",
+  "conference_native_evidence": "Verified shortest exact source is RAVEN physical page 9 reference [11]."
+}

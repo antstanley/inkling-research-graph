@@ -1,0 +1,36 @@
+[
+  {
+    "kind": "article",
+    "work": "W2114220616",
+    "doi": "10.1111/j.2517-6161.1974.tb00999.x",
+    "registered_pages": "192-225",
+    "physical_pages": "2-35",
+    "registry": "https://api.crossref.org/works/10.1111/j.2517-6161.1974.tb00999.x",
+    "registry_sha256": "c744782ef3980f0a9a936f8047a6c3490adbf671dc6a4b39693f5f5203617692",
+    "native_request": "https://api.openalex.org/works/https://doi.org/10.1111/j.2517-6161.1974.tb00999.x?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "native_sha256": "cdc68c100d7c76e5a0b73090f23eca1f6e556edd88b133fbcd401537d3f8b392",
+    "citing_locator": "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=20",
+    "citing_sha256": "508598d72e7b3e44621383b5431c54653edd6e50683810a65d772f00d57d7584",
+    "copy": "https://hedibert.org/wp-content/uploads/2013/12/1974Besag.pdf",
+    "copy_sha256": "725f43c20e65c8f818632135861add4e2503a19b4e3f98f1f93ce9df7ea69259",
+    "scope_id": "source-6ab665a52f9667c1286f8d09b64c06ab959c76cfdda7c0e8d2bdd3febd41b1a2",
+    "scope_chunks": 11
+  },
+  {
+    "kind": "discussion",
+    "work": "W4233105769",
+    "doi": "10.1111/j.2517-6161.1974.tb01000.x",
+    "registered_pages": "225-236",
+    "physical_pages": "35-46",
+    "registry": "https://api.crossref.org/works/10.1111/j.2517-6161.1974.tb01000.x",
+    "registry_sha256": "30f5a903225ffbb52347ab884a2edfedd1f029f26ceae2ea8e2dfeff90631500",
+    "native_request": "https://api.openalex.org/works/https://doi.org/10.1111/j.2517-6161.1974.tb01000.x?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "native_sha256": "2d501dd6c02fa18841fd773c33f45f945d62740f25052e0119788958a6bbce3a",
+    "citing_locator": "https://cseweb.ucsd.edu/~dasgupta/291-bayes/geman-geman.pdf#page=20",
+    "citing_sha256": "508598d72e7b3e44621383b5431c54653edd6e50683810a65d772f00d57d7584",
+    "copy": "https://hedibert.org/wp-content/uploads/2013/12/1974Besag.pdf",
+    "copy_sha256": "725f43c20e65c8f818632135861add4e2503a19b4e3f98f1f93ce9df7ea69259",
+    "scope_id": "source-93360e0c09c811bc635b39574539a37214e9e24914cb507544b65d787531e272",
+    "scope_chunks": 5
+  }
+]

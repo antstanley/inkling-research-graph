@@ -1,0 +1,74 @@
+{
+  "citing_sources": {
+    "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf": "4f46ed48e79607e8c9c08468b13de4d961bfebfb5d84900df72e4044e21cc3d1",
+    "https://www.sri.com/wp-content/uploads/2021/12/734.pdf": "5f7b7a92ce835013d0bc31387f56d2522f85def1efa56ddb8c15f98a6fab170c"
+  },
+  "original_publications": [
+    {
+      "work_id": "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c",
+      "title": "Expanding the Utility of Semantic Networks Through Partitioning",
+      "resource": "https://ijcai.org/proceedings/1975/0018.pdf",
+      "source_sha256": "8a94e6fcbdd03895bfac716a174ef689938bcc06d0b7a17cc567f15b79140913",
+      "total_chunks": 3,
+      "total_characters": 20255,
+      "pin": null,
+      "physical_pages": 7,
+      "depth": 6,
+      "scope": "Original physical pp1–7 print pp115–121. The final rotated page shows Figures 9–10 and print p121."
+    },
+    {
+      "work_id": "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "title": "A Net Structure for Semantic Information Storage, Deduction and Retrieval",
+      "resource": "https://www.ijcai.org/Proceedings/71/Papers/047.pdf",
+      "source_sha256": "137d38e5a94cd4b7e8e6a310ca7ed8fdd3a914acaea82d3a8bcb2bf65fb8a8d0",
+      "total_chunks": 5,
+      "total_characters": 44639,
+      "pin": null,
+      "physical_pages": 12,
+      "depth": 6,
+      "scope": "Original pp512–523. The first printed title spells “Deducation”; the citation and catalogue use “Deduction”."
+    }
+  ],
+  "exact_citation_scopes": [
+    [
+      "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c",
+      "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf#page=25",
+      "Shapiro’s 1979 chapter and the SRI technical note print Hendrix’s 1975 IJCAI paper, pp115–121. The official scan physically includes p121 with figures.",
+      5,
+      "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c"
+    ],
+    [
+      "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499",
+      "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c",
+      "https://www.sri.com/wp-content/uploads/2021/12/734.pdf#page=60",
+      "Shapiro’s 1979 chapter and the SRI technical note print Hendrix’s 1975 IJCAI paper, pp115–121. The official scan physically includes p121 with figures.",
+      5,
+      "source-eed2246bffa8e53a43544507d0ba34bfb9d396a3121aadfe805390223809d81c"
+    ],
+    [
+      "source-0f2194a3da5752ad20e46c784bbef37c2532908bdf115c035cd5136cd54abe85",
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://cse.buffalo.edu/~shapiro/Papers/sha79d.pdf#page=25",
+      "The exact 1971 Shapiro conference article prints pp512–523. Its front reads “Deducation”, while the citing publications use “Deduction”. The SRI entry spans physical pp61–62.",
+      5,
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72"
+    ],
+    [
+      "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499",
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://www.sri.com/wp-content/uploads/2021/12/734.pdf#page=61",
+      "The exact 1971 Shapiro conference article prints pp512–523. Its front reads “Deducation”, while the citing publications use “Deduction”. The SRI entry spans physical pp61–62.",
+      5,
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72"
+    ],
+    [
+      "source-d8d666ed0272cae558e7abc9ac82293e8f8c65bbb384901f3935251b4a679499",
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72",
+      "https://www.sri.com/wp-content/uploads/2021/12/734.pdf#page=62",
+      "Continuation of the exact 1971 Shapiro IJCAI reference from physical p61.",
+      5,
+      "source-c8f1b33174901a86df61f46b0b5dec796a4ef344692eed54cb0a36aa22596d72"
+    ]
+  ]
+}

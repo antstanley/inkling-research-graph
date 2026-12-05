@@ -1,0 +1,4 @@
+citing_work	target	locator	scope	citing_depth	target_work	citing_sha256
+W4401176373	https://arxiv.org/abs/2309.12499v1	https://arxiv.org/html/2310.07240v6#bib.bib31	The 2023 citation names the sole CodePlan arXiv revision.	2	source-336ca2c55069250163390f2b896d50305d34e773138115151e2254794ff84563	c6b74251973fa190963ab94c7968e28ca59d3b814d48eb04dfdac5fa932c99ba
+W4391901300	https://arxiv.org/abs/2309.12499v1	https://arxiv.org/pdf/2402.10171v1#page=9	The 2023 citation names the sole CodePlan arXiv revision.	2	source-336ca2c55069250163390f2b896d50305d34e773138115151e2254794ff84563	60cee248572696821b86e3b43583b5b562875a66df16c3a796cf3219fdeb596a
+W4415246034	https://doi.org/10.1145/3643757	https://arxiv.org/html/2505.02922v3#bib.bib49	RetroInfer explicitly cites the exact 2024 FSE DOI and pages 675–698.	2	W4400582844	07c8f989a9f495d729a0ed35cdb9487778b4ce977f4b49ce2a3c8e8bc83dd698

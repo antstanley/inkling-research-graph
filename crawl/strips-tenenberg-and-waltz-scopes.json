@@ -1,0 +1,258 @@
+{
+  "rows": [
+    [
+      "W3212795489",
+      "https://doi.org/10.1016/0004-3702(71)90010-5",
+      "https://arxiv.org/pdf/2110.00804v2#page=26",
+      "Original reference [30] gives the Artificial Intelligence journal, issue 2(3–4), pages 189–208 and 1971.",
+      3,
+      "W2337392266"
+    ],
+    [
+      "W3097484130",
+      "https://doi.org/10.1016/0004-3702(71)90010-5",
+      "https://arxiv.org/pdf/2011.01975v1#page=17",
+      "Original reference [25] names the journal and its 1971 double issue.",
+      3,
+      "W2337392266"
+    ],
+    [
+      "W4406800520",
+      "source-6076afe6a9f774b7984c45dacb71627d45343f4c3690daca700880d30c412902",
+      "https://arxiv.org/html/2309.07864v3#bib.bib13",
+      "Original reference [13] explicitly cites the separate 1971 IJCAI proceedings and pages 608–620, matching the publisher scan.",
+      3,
+      "source-6076afe6a9f774b7984c45dacb71627d45343f4c3690daca700880d30c412902"
+    ],
+    [
+      "source-031149950ac4df0362aa8c25ad61c2209aaa975aa01e2c1c7e1416ac953faf49",
+      "https://doi.org/10.1145/182.358434",
+      "https://arxiv.org/pdf/1902.01390v2#page=10",
+      "Original bibliography gives Allen, exact title, CACM 26(11), pages 832–843 and 1983.",
+      4,
+      "W2161484642"
+    ],
+    [
+      "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+      "https://doi.org/10.1145/182.358434",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601#page=149",
+      "Independent exact title, journal, volume, issue, year and printed pages for the 1983 Allen article.",
+      5,
+      "W2161484642"
+    ],
+    [
+      "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+      "https://doi.org/10.1016/0004-3702(71)90010-5",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601#page=150",
+      "Independent journal route via the exact title, byline, 1971 and pages 189–208.",
+      5,
+      "W2337392266"
+    ],
+    [
+      "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+      "source-3cd95bd171c3729ce6d706292884c095df76683ae461b6fd16416e0801842ff5",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601#page=153",
+      "Exact title and author with explicit 1984 AAAI proceeding attribution. Tenenberg prints Houston. AAAI records Austin and pp198–202.",
+      5,
+      "source-3cd95bd171c3729ce6d706292884c095df76683ae461b6fd16416e0801842ff5"
+    ],
+    [
+      "W1979622972",
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14",
+      "Reference [13] independently identifies the Winston chapter, 1975 pages 19–91, confirmed on the first and last pages of the author scan.",
+      5,
+      "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8"
+    ],
+    [
+      "source-2ed0b189f074c9a200e08b7bba0bdc89d60fe70146ac2eb4b96160c989af07ea",
+      "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c",
+      "https://hdl.handle.net/1721.1/41205",
+      "MIT’s report catalogue states that the November working paper reproduces the thesis submitted in September 1972. Institutional accessions and stated checksums are distinct.",
+      7,
+      "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c"
+    ],
+    [
+      "W1979622972",
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf#page=14",
+      "Reference [13] prints the MIT technical report number, exact title and November 1972. The facsimile cover gives Technical Report 271 and physical p2 states November 1972.",
+      5,
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c",
+      "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf#page=4",
+      "The original report explicitly states that it reproduces the September 1972 MIT PhD thesis. Distinct accession and scan.",
+      6,
+      "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c"
+    ],
+    [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-2ed0b189f074c9a200e08b7bba0bdc89d60fe70146ac2eb4b96160c989af07ea",
+      "https://hdl.handle.net/1721.1/41205",
+      "MIT DSpace separately catalogues same-title, same-month WP-47 and gives a distinct posted PDF checksum. The repository PDF remained unavailable after HTTP 429.",
+      6,
+      "source-2ed0b189f074c9a200e08b7bba0bdc89d60fe70146ac2eb4b96160c989af07ea"
+    ]
+  ],
+  "citing_source_sha256": {
+    "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601": "06206fb68e11c13a88abbb85c5ced1037e64ae65509ea52eb1707d38b05e2fb1",
+    "https://web.engr.oregonstate.edu/~sinisa/courses/OSU/CS556/literature/RelaxationLabeling.pdf": "ef59cf36363eaf31bb1318751c7c97c3cafd94e12e4971490eaef0f08a1c3de9",
+    "https://arxiv.org/pdf/2110.00804v2": "37f863ef6d57cd9e4c0606d8cef665a9b39d7e5d58b315c922c0dabd696bacfd",
+    "https://arxiv.org/pdf/2011.01975v1": "428c7777f6d7b2f06eb9aed34c2f047678086c37582f9f2cbe5b0d8846f5bbdd",
+    "https://arxiv.org/pdf/1902.01390v2": "99e2b973e1b03254809a0ec66a5627d2b864e15dba0e4878037e469ede2d5c06",
+    "https://arxiv.org/html/2309.07864v3": "c06fc46bf6c46346d2edfb8bf00515e53ecbb383ac8b6ad55fd95d31325ae5a9"
+  },
+  "exact_text_plans": [
+    {
+      "work_id": "W2337392266",
+      "source_sha256": "a6813d187806c1785bebe701b5baf5a891ecaef7fc606bc8ace13a6270d8b7a6",
+      "state": "in_progress",
+      "total_chunks": 5,
+      "total_characters": 44013,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://ai.stanford.edu/~nilsson/OnlinePubs-Nils/PublishedPapers/strips.pdf",
+      "depth": 4,
+      "pin": null,
+      "facts": [
+        20,
+        1618679,
+        "a6813d187806c1785bebe701b5baf5a891ecaef7fc606bc8ace13a6270d8b7a6"
+      ],
+      "proof": "Coauthor-hosted exact 20-page journal facsimile, printed 189–208."
+    },
+    {
+      "work_id": "source-6076afe6a9f774b7984c45dacb71627d45343f4c3690daca700880d30c412902",
+      "source_sha256": "293e2f5613b940bfa7f0f053d5669423fe08813cb23e19f1a356a8c47ea1c4bc",
+      "state": "in_progress",
+      "total_chunks": 5,
+      "total_characters": 43475,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://ijcai.org/proceedings/1971/0063.pdf",
+      "depth": 4,
+      "pin": null,
+      "facts": [
+        13,
+        5452272,
+        "293e2f5613b940bfa7f0f053d5669423fe08813cb23e19f1a356a8c47ea1c4bc"
+      ],
+      "proof": "Exact official proceedings scan. Opening title and byline verified visually. Last physical page prints 620, although the modern catalogue ends at 619."
+    },
+    {
+      "work_id": "W2161484642",
+      "source_sha256": "e71093c61aa6a4befac47212af959e97f09f6bdb4643bed4d9b267af728137f0",
+      "state": "in_progress",
+      "total_chunks": 7,
+      "total_characters": 60194,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://cse.unl.edu/~choueiry/Documents/Allen-CACM1983.pdf",
+      "depth": 5,
+      "pin": null,
+      "facts": [
+        12,
+        944456,
+        "e71093c61aa6a4befac47212af959e97f09f6bdb4643bed4d9b267af728137f0"
+      ],
+      "proof": "Course copy preserves the original CACM November 1983 publication, printed 832–843."
+    },
+    {
+      "work_id": "source-3cd95bd171c3729ce6d706292884c095df76683ae461b6fd16416e0801842ff5",
+      "source_sha256": "ffe5e1f95594f873947f480b6c0e152052e8007fbccfe9231406cf80ee3c2872",
+      "state": "in_progress",
+      "total_chunks": 4,
+      "total_characters": 30003,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://cdn.aaai.org/AAAI/1984/AAAI84-038.pdf",
+      "depth": 6,
+      "pin": null,
+      "facts": [
+        5,
+        871785,
+        "ffe5e1f95594f873947f480b6c0e152052e8007fbccfe9231406cf80ee3c2872"
+      ],
+      "proof": "Exact AAAI-84 proceedings edition, printed 198–202. Same-titled Fairchild technical report is separate."
+    }
+  ],
+  "waltz": {
+    "chapter": {
+      "id": "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "title": "Understanding Line Drawings of Scenes with Shadows",
+      "publication_year": 1975,
+      "primary_location": {
+        "landing_page_url": "https://www.cs.columbia.edu/~waltz/papers.html",
+        "pdf_url": "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf"
+      },
+      "source_sha256": "f5d9fc37e4b356544c87a5657a2b09ed64757bf8d361fb76db828c383921b81a",
+      "source_scope": "Image-only chapter in Patrick H. Winston (ed.), The Psychology of Computer Vision. Physical pages 1–73, printed 19–91; two title forms verified visually. Visual review pending."
+    },
+    "report": {
+      "id": "source-2ed0b189f074c9a200e08b7bba0bdc89d60fe70146ac2eb4b96160c989af07ea",
+      "title": "Generating Semantic Description from Drawings of Scenes with Shadows",
+      "publication_year": 1972,
+      "primary_location": {
+        "landing_page_url": "https://hdl.handle.net/1721.1/41205"
+      },
+      "source_scope": "MIT AI Laboratory WP-47, November 1972, listed as reproducing the September thesis. Printed Rosenfeld reference calls it Technical Report AI271. Exact repository PDF pending after HTTP 429."
+    },
+    "thesis": {
+      "id": "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c",
+      "title": "Generating semantic descriptions from drawing of scenes with shadows",
+      "publication_year": 1972,
+      "primary_location": {
+        "landing_page_url": "https://hdl.handle.net/1721.1/151740"
+      },
+      "source_scope": "September 1972 MIT PhD, distinct repository accession and checksum. MIT catalogue notes missing leaf 40. Full text not yet verified."
+    },
+    "verify_report": [
+      "https://dspace.mit.edu/bitstreams/6bd3f284-2761-4fea-aa71-3fca6cd7e72f/download",
+      "429",
+      "2026-12-01T03:23:30Z"
+    ],
+    "thesis_download": "https://dspace.mit.edu/bitstreams/3578fc52-c47d-4124-b7fe-cc5cac5931e9/download",
+    "report_registration_md5": "01ca6d87a8fccb37d8754abc24f1f566",
+    "thesis_registration_md5": "ef0a1d0ae81f70daa9e9ed48d0a38874",
+    "chapter_printed": [
+      19,
+      91
+    ],
+    "older_metadata_upper_page": 92,
+    "exact_report": {
+      "id": "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "title": "Generating Semantic Descriptions From Drawings of Scenes With Shadows",
+      "publication_year": 1972,
+      "primary_location": {
+        "pdf_url": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf"
+      },
+      "source_sha256": "a1f02ace7c62d8d93dc0f62ade4d68f2e6764af5f1a86482b8e664f662a7bfc2",
+      "source_scope": "MIT Artificial Intelligence Laboratory Technical Report 271. Exact 351-page cover-verified course facsimile, with physical p4 explicitly identifying the reproduced September 1972 MIT dissertation. Image-only scan; full visual review pending."
+    },
+    "exact_report_copy_md5": "7f2b031543c8b76ccb8c13b4c5ee67b2",
+    "exact_report_physical_pages": 351,
+    "verified_distinct_source_scopes": [
+      "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "source-2ed0b189f074c9a200e08b7bba0bdc89d60fe70146ac2eb4b96160c989af07ea",
+      "source-59aa9e17d813e15da5d9fef33fdd9de0ab3500c1946604f97150cdd0e5c45f3c"
+    ],
+    "report_pdf_access": {
+      "outcomes": [
+        {
+          "status": 429,
+          "time_utc": "2026-12-01T03:08:30Z",
+          "next_eligible_utc": "2026-12-01T03:23:30Z"
+        },
+        {
+          "status": 429,
+          "time_utc": "2026-12-01T03:40:06Z",
+          "next_eligible_utc": "2026-12-01T03:55:06Z"
+        }
+      ],
+      "retry_after_seconds": 900
+    }
+  }
+}

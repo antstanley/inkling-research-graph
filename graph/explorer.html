@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inkling citation explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(1rem,4vw,4rem);max-width:90rem;color:#20352c;background:#faf9f4;font:16px/1.45 system-ui,sans-serif}
+h1,h2{font-family:Georgia,serif;line-height:1.1}h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:normal;margin:.1em 0}h2{overflow-wrap:anywhere}label{display:block;margin-top:1rem}input,select,button{font:inherit;color:inherit}input{width:min(100%,42rem);padding:.6rem}button{cursor:pointer;background:white;border:1px solid #bbc7bd;border-radius:3px;padding:.45rem .7rem;text-align:left}button:hover,button:focus{background:#e1efe5}header{border-bottom:1px solid #a8b7a6;padding-bottom:1rem}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:1rem;margin-top:2rem}section{min-width:0}#focus{padding:1rem;background:#e4edde;align-self:start;border-top:4px solid #456341}p{margin:.5rem 0}ul{list-style:none;padding:0}li{margin:.35rem 0}li button{width:100%;overflow-wrap:anywhere}small{color:#526355}.more{width:auto}a{color:#234f68}#results{max-width:42rem} @media(max-width:750px){main{display:flex;flex-direction:column}#focus{order:-1;width:100%}}
+[hidden]{display:none!important}#data-file{display:block;width:100%;max-width:30rem;padding:.25rem 0}#data-file::file-selector-button{font:inherit;color:inherit;background:white;border:1px solid #bbc7bd;border-radius:3px;min-height:44px;padding:.4rem .7rem;margin-inline-end:.6rem;cursor:pointer}#data-file:focus-visible{outline:2px solid #456341;outline-offset:2px}
+</style>
+<header><h1>Inkling citation explorer</h1><p id="status" aria-live="polite">Opening the citation graph…</p>
+<div id="local-data" hidden><label for="data-file">Graph data file (.gz)</label><input id="data-file" type="file" accept=".gz,application/gzip" aria-describedby="status"></div>
+<div id="search-controls" hidden>
+<label for="query">Find a title, URL or OpenAlex ID</label><input id="query" type="search" autocomplete="off"><ul id="results"></ul>
+<label>Show <select id="filter"><option value="all">All relationships</option><option value="0">Document references and project membership</option><option value="1">OpenAlex citations</option></select></label></div></header>
+<main id="graph" hidden><section><h2>Referenced by →</h2><div id="incoming"></div></section><section id="focus"><small>Selected document</small><h2 id="title"></h2><p id="detail"></p><p id="links"></p></section><section><h2>→ References</h2><div id="outgoing"></div></section></main>
+<script type="module">
+const el = id => document.getElementById(id);
+function decodeGraph(buffer) {
+ const labelLength = new DataView(buffer).getUint32(0, true);
+ const labelBytes = new Uint8Array(buffer, 4, labelLength);
+ const nodes = JSON.parse(new TextDecoder().decode(labelBytes));
+ const encoded = new Uint8Array(buffer, 4 + labelLength);
+ const incomingOffsets = new Uint32Array(nodes.length + 1);
+ const outgoingOffsets = new Uint32Array(nodes.length + 1);
+ let offset = 0;
+ function readUnsigned() {
+   let value = 0;
+   for (let place = 1; offset < encoded.length && Number.isSafeInteger(place); place *= 128) {
+     const byte = encoded[offset++];
+     value += (byte & 127) * place;
+     if (byte < 128 && Number.isSafeInteger(value)) return value;
+   }
+   throw new Error('Invalid citation number');
+ }
+ function readEdges(visit) {
+   offset = 0;
+   let source = 0, target = 0;
+   while (offset < encoded.length) {
+     const sourceDelta = readUnsigned();
+     const targetAndKind = readUnsigned();
+     source += sourceDelta;
+     if (sourceDelta) target = 0;
+     target += Math.floor(targetAndKind / 2);
+     visit(source, target, targetAndKind % 2);
+   }
+ }
+ // Allocate each adjacency list in one contiguous buffer.
+ readEdges((source, target) => {
+   if (source >= nodes.length || target >= nodes.length) throw new Error('Invalid citation endpoint');
+   incomingOffsets[target + 1]++;
+   outgoingOffsets[source + 1]++;
+ });
+ for (let i = 1; i <= nodes.length; i++) {
+   incomingOffsets[i] += incomingOffsets[i - 1];
+   outgoingOffsets[i] += outgoingOffsets[i - 1];
+ }
+ const edgeCount = outgoingOffsets[nodes.length];
+ const incomingEntries = new Uint32Array(edgeCount);
+ const outgoingEntries = new Uint32Array(edgeCount);
+ const nextIncoming = incomingOffsets.slice(0, -1);
+ let nextOutgoing = 0;
+ readEdges((source, target, kind) => {
+   outgoingEntries[nextOutgoing++] = target * 2 + kind;
+   incomingEntries[nextIncoming[target]++] = source * 2 + kind;
+ });
+ return {
+   nodes, edgeCount,
+   incoming: {offsets: incomingOffsets, entries: incomingEntries},
+   outgoing: {offsets: outgoingOffsets, entries: outgoingEntries},
+ };
+}
+function showGraph({nodes,incoming,outgoing,edgeCount}) {
+ const labels=nodes.map(([key,title])=>(title+' '+key).toLowerCase());
+ let selected=nodes.findIndex(([key])=>key==='notes/article/inkling-ikv.md');
+ function button(title,action){const b=document.createElement('button');b.textContent=title;b.onclick=action;return b;}
+ function link(title,url){const a=document.createElement('a');a.href=url;a.textContent=title;return a;}
+ function choose(id){location.hash=String(id);show(id);el('results').replaceChildren();}
+ function list(container,{offsets,entries},node){const mode=el('filter').value;const relevant=[];let previous=-1;
+   for(let i=offsets[node];i<offsets[node+1];i++){
+     const entry=entries[i],id=Math.floor(entry/2);
+     if(id!==previous&&(mode==='all'||String(entry%2)===mode)){relevant.push(id);previous=id;}
+   }
+   container.replaceChildren();const count=document.createElement('small');count.textContent=relevant.length.toLocaleString()+' documents';container.append(count);
+   const ul=document.createElement('ul');container.append(ul);let cursor=0;const more=button('Show more',page);
+   function page(){for(const id of relevant.slice(cursor,cursor+20)){const li=document.createElement('li');li.append(button(nodes[id][1],()=>choose(id)));ul.append(li);}cursor+=20;more.hidden=cursor>=relevant.length;}
+   container.append(more);page();}
+ function show(id){if(!nodes[id])return;selected=id;const [key,title]=nodes[id];el('title').textContent=title;el('detail').textContent=/^W\d+$/.test(key)?'Indexed work · '+key:key.startsWith('notes/')?'Reviewed document':'Citation target';
+   const links=el('links');links.replaceChildren();if(key.startsWith('notes/'))links.append(link('Read summary','https://github.com/antstanley/inkling-research-graph/blob/main/'+key));
+   else if(/^W\d+$/.test(key))links.append(link('Open record','https://openalex.org/'+key));else if(/^https?:\/\//.test(key))links.append(link('Open source',key));
+   list(el('incoming'),incoming,id);list(el('outgoing'),outgoing,id);}
+ function navigate(){const raw=location.hash.slice(1);show(/^\d+$/.test(raw)?Number(raw):selected);}
+ addEventListener('hashchange',navigate);el('filter').onchange=()=>show(selected);
+ el('query').oninput=()=>{const s=el('query').value.trim().toLowerCase();const ul=el('results');ul.replaceChildren();if(!s)return;
+   for(let i=0;i<nodes.length&&ul.children.length<15;i++)if(labels[i].includes(s)){const li=document.createElement('li');li.append(button(nodes[i][1],()=>choose(i)));ul.append(li);}};
+ el('status').textContent=nodes.length.toLocaleString()+' nodes · '+edgeCount.toLocaleString()+' directed records. Select a neighbor to follow its references.';
+ el('local-data').hidden=true;
+ el('search-controls').hidden=false;
+ el('graph').hidden=false;
+ navigate();
+}
+async function openArchive(stream) {
+ const payload = await new Response(stream.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ showGraph(decodeGraph(payload));
+}
+function promptForData(message) {
+ el('status').textContent=message;
+ el('local-data').hidden=false;
+}
+const picker=el('data-file');
+picker.onchange=async () => {
+ const file=picker.files[0];
+ if (!file) return;
+ picker.disabled=true;
+ el('status').textContent='Opening the citation graph…';
+ try {
+   await openArchive(file.stream());
+   el('query').focus();
+ } catch {
+   promptForData('The graph data could not be opened. Choose a valid explorer-data.gz file.');
+ } finally {
+   picker.disabled=false;
+   picker.value='';
+ }
+};
+if (!('DecompressionStream' in globalThis)) {
+ el('status').textContent='Open this explorer in a browser that supports gzip decompression.';
+} else if (location.protocol === 'file:') {
+ promptForData('Choose the downloaded explorer-data.gz file.');
+} else {
+ try {
+   const response=await fetch('explorer-data.gz');
+   if (!response.ok || !response.body) throw new Error('Graph data unavailable');
+   await openArchive(response.body);
+ } catch {
+   promptForData('Automatic loading failed. Choose the downloaded explorer-data.gz file.');
+ }
+}
+</script></html>

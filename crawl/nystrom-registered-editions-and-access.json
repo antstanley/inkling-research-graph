@@ -1,0 +1,82 @@
+[
+  {
+    "work": "W1952127226",
+    "doi": "10.1109/sfcs.1998.743487",
+    "resource": "https://doi.org/10.1109/sfcs.1998.743487",
+    "title": "Fast Monte-Carlo algorithms for finding low-rank approximations",
+    "printed_pages": "370-378",
+    "publisher_pub_date": null,
+    "authority": "https://api.crossref.org/works/10.1109/sfcs.1998.743487",
+    "authority_sha": "bc219e950f77623d6df5e1d5c87805744510e98830b03dcf9579a1a21b4914d2",
+    "citing_locator": "https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf#page=7",
+    "citing_work": "source-4b2252accfd64b781134d4029bdfc8fe349cfd858ad3697bd44004876fc9a08e",
+    "citing_sha256": "0fe9ad9f679e2eee33307816daf5fb23e0096814c189bc828caea55fb6240d2f",
+    "publisher_pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=743487",
+    "publisher_pdf_status": 418,
+    "citing_scope": "The original Nyström proceedings bibliography and publisher deposit independently identify this edition. The exact 1998 FOCS proceedings is distinct from the later journal article."
+  },
+  {
+    "work": "W196162695",
+    "doi": "10.1093/oso/9780198504856.003.0021",
+    "resource": "https://doi.org/10.1093/oso/9780198504856.003.0021",
+    "title": "Regression and Classification Using Gaussian Process Priors",
+    "printed_pages": "475-502",
+    "publisher_pub_date": [
+      1999,
+      8,
+      12
+    ],
+    "authority": "https://api.crossref.org/works/10.1093/oso/9780198504856.003.0021",
+    "authority_sha": "2ce109486bdd761fbaa554f84a88b7a8574dd72c94708e6d55a1460d4aed6964",
+    "citing_locator": "https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf#page=7",
+    "citing_work": "source-4b2252accfd64b781134d4029bdfc8fe349cfd858ad3697bd44004876fc9a08e",
+    "citing_sha256": "0fe9ad9f679e2eee33307816daf5fb23e0096814c189bc828caea55fb6240d2f",
+    "publisher_pdf_url": "https://academic.oup.com/book/chapter-pdf/52444057/isbn-9780198504856-book-part-21.pdf",
+    "publisher_pdf_status": 403,
+    "openalex_request": "https://api.openalex.org/works/https://doi.org/10.1093/oso/9780198504856.003.0021?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "openalex_sha256": "6652356319ad2671c961e2988280751e004fa52be4a912a38112f357ff7a7bef",
+    "citing_scope": "The original Nyström proceedings bibliography and publisher deposit independently identify this edition. Nyström prints 1998 and pp475–501. Oxford registers the 1999 proceedings chapter at pp475–502.",
+    "related": {
+      "url": "https://glizen.com/radfordneal/ftp/val6gp.pdf",
+      "physical_pages": 16,
+      "scope": "The author PDF is dated 1998 and carries placeholders pp000–000. It contains the main chapter through its references and omits the print discussion.",
+      "work": "source-ddf14c86554d187bb71a1aeac64dcafb700e3cdec7b28d1a72d4b2c0604b4108",
+      "sha256": "051c5554c48f78c9c0c571ed7ab2b9d8c0acf3a83f47fb8a7fdac3df1fa69dbe"
+    }
+  },
+  {
+    "work": "W2088032561",
+    "doi": "10.1109/72.788641",
+    "resource": "https://doi.org/10.1109/72.788641",
+    "title": "Input space versus feature space in kernel-based methods",
+    "printed_pages": "1000-1017",
+    "publisher_pub_date": [
+      1999
+    ],
+    "authority": "https://api.crossref.org/works/10.1109/72.788641",
+    "authority_sha": "3c47b984a2fd7a148eeb984834ea559fcd417c50c44bcdea0bb7b6045bb3c05c",
+    "citing_locator": "https://proceedings.neurips.cc/paper_files/paper/2000/file/19de10adbaa1b2ee13f77f679fa1483a-Paper.pdf#page=7",
+    "citing_work": "source-4b2252accfd64b781134d4029bdfc8fe349cfd858ad3697bd44004876fc9a08e",
+    "citing_sha256": "0fe9ad9f679e2eee33307816daf5fb23e0096814c189bc828caea55fb6240d2f",
+    "publisher_pdf_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=788641",
+    "publisher_pdf_status": 418,
+    "openalex_request": "https://api.openalex.org/works/W2088032561?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+    "openalex_sha256": "8652de2683e6e08cd379c33ebfabd341731d678b43b9ff354a2358578faf8188",
+    "citing_scope": "The original Nyström proceedings bibliography and publisher deposit independently identify this edition. The bibliography abbreviates the word “versus” as “vs”. Authors, year, volume 10(5) and pp1000–1017 match IEEE.",
+    "related": {
+      "url": "https://doc.ml.tu-berlin.de/publications/publications/SchMikBurKniMueRaeSmo99.pdf",
+      "physical_pages": 19,
+      "scope": "The separate nineteen-page in-press copy is visually legible and numbered from 1. Its glyph mapping prevents native extraction.",
+      "work": "source-ee328700dca14a72e5d02fe9c602ca5ac6192edf173069bad6f3de7d18afc6db",
+      "sha256": "5e3cb26aea556492076802ec1c58e6e416238241eae66a9677e027b3a1fe58d9"
+    }
+  },
+  {
+    "work": "W1541459201",
+    "depth": 4,
+    "request": "https://api.openalex.org/works/W1541459201",
+    "status": 404,
+    "previous_batch": "https://api.openalex.org/works?per_page=100&filter=openalex%3AW1541092193%7CW1541106013%7CW1541288193%7CW1541356759%7CW1541394746%7CW1541427481%7CW1541432545%7CW1541457918%7CW1541459201%7CW1541482348%7CW1541518680%7CW1541547953%7CW1541642243%7CW1541660847%7CW1541665809%7CW1541680266%7CW1541729506%7CW1541755157%7CW1541765387%7CW1541806262%7CW1541844269%7CW154189223%7CW1542056213%7CW1542280630%7CW1542290855%7CW1542321590%7CW1542343170%7CW1542351050%7CW1542387531%7CW1542524953%7CW154253821%7CW154256836%7CW1542595278%7CW1542601440%7CW1542652324%7CW1542723449%7CW1542723682%7CW1542791059%7CW1542813492%7CW1542886857%7CW1542941925%7CW1542981317%7CW1543026666%7CW1543039027%7CW1543056552%7CW1543083364%7CW1543107604%7CW1543121739%7CW1543139530%7CW1543155826%7CW1543181810%7CW1543204590%7CW1543217731%7CW1543266722%7CW1543287511%7CW1543320899%7CW1543349795%7CW1543458631%7CW1543475572%7CW1543510660%7CW1543515964%7CW154351976%7CW1543611309%7CW1543621043%7CW1543635496%7CW1543661381%7CW1543753505%7CW1543775336%7CW1543778864%7CW1543810117%7CW1543862374%7CW1543878663%7CW1543942291%7CW1544060217%7CW1544123977%7CW1544133109%7CW1544133151%7CW1544145945%7CW1544168072%7CW1544283646%7CW1544320664%7CW1544383096%7CW1544426622%7CW1544467910%7CW1544505227%7CW1544532352%7CW1544557312%7CW1544600098%7CW1544616468%7CW1544649543%7CW154472438%7CW154477499%7CW1544837488%7CW1544875853%7CW1544892689%7CW1544906003%7CW1544916875%7CW1544921064%7CW1544943938%7CW1544959898&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Creferenced_works_count%2Copen_access%2Cbest_oa_location%2Cprimary_location%2Creferenced_works",
+    "response_date": "Mon, 30 Nov 2026 16:52:46 GMT"
+  }
+]

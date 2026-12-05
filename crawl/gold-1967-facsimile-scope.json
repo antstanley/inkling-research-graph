@@ -1,0 +1,41 @@
+{
+  "citing_source_sha256": "aa8a5d5fc0531c83ba997e01b7fe4f68b64cd850c5a86c474266ba8be7e613bc",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0019995867911655",
+  "source_record": {
+    "id": "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a",
+    "title": "Language Identification in the Limit",
+    "authors": [
+      "E. Mark Gold"
+    ],
+    "doi": "https://doi.org/10.1016/S0019-9958(67)91165-5",
+    "depth": 4,
+    "canonical_work": "W1969005071",
+    "year": 1967,
+    "container_pages": 28,
+    "printed_pages": "447–474",
+    "sha256": "91b712ff8d7fcae7624134b0c6f19757bd3581ed89d7f6a71afda20d3b5acb13",
+    "edition_scope": "Authoritatively matched Academic Press journal imprint, all 28 pages. UIC public facsimile. Elsevier PDF returned HTTP 403.",
+    "primary_location": {
+      "pdf_url": "https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf",
+      "landing_page_url": "https://www.sciencedirect.com/science/article/pii/S0019995867911655"
+    }
+  },
+  "scoped_relationships": [
+    [
+      "source-04d2774281e1735f7af340590ed2b83c605872f68f9291a0925d59d0d51d0008",
+      "https://doi.org/10.1016/S0019-9958(67)91165-5",
+      "https://josephorallo.webs.upv.es/anynt/Beyond.pdf#page=19",
+      "Hernández-Orallo’s author bibliography identifies Gold’s May 1967 publication, pages 447–474.",
+      3,
+      "W1969005071"
+    ],
+    [
+      "W1969005071",
+      "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a",
+      "https://homepages.math.uic.edu/~lreyzin/papers/gold67.pdf#page=1",
+      "The separately captured UIC facsimile shows the original Academic Press imprint, printed pp447–474 on physical pp1–28. Elsevier PDF transport returned HTTP 403.",
+      4,
+      "source-44f0c13651d389dc25a83a738764ac2dbf13381887b0f582688c3cbb3c08664a"
+    ]
+  ]
+}

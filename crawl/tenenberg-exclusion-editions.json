@@ -1,0 +1,76 @@
+{
+  "related": [
+    [
+      "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601#page=155",
+      "Related paper at the named IJCAI venue and year. The official title is Taxonomic Reasoning, so the printed title remains unresolved.",
+      5,
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613"
+    ],
+    [
+      "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "https://ijcai.org/proceedings/1985/0035.pdf#page=3",
+      "Original reference [6] gives the full technical report title, author, number 147 and the 1985 Rochester imprint.",
+      6,
+      "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb"
+    ]
+  ],
+  "unresolved": [
+    "source-e4a8458d411decae103733d5e3f27689e4665f26878899dc4e791cf656cddd5a",
+    "Tenenberg, J. “Reasoning with Exclusion”, Proceedings of the Ninth International Joint Conference on Artificial Intelligence, Los Angeles CA, 1985.",
+    "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601#page=155",
+    "Unresolved citation as printed. The archived IJCAI paper has a different title. Rochester independently registers the related technical report.",
+    5,
+    null,
+    "unresolved"
+  ],
+  "locations": {
+    "ijcai": "https://ijcai.org/proceedings/1985/35",
+    "tr147": "https://hdl.handle.net/1802/9169"
+  },
+  "pdf_sources": [
+    {
+      "work_id": "source-4eb79fff6224a7eefac5ff1635ff508981b1b5878478c588d21ba27db4e29613",
+      "source_sha256": "586faed9d37c861989cd8c39ee8849de86316f6172a0868d12e258ba70fae0db",
+      "state": "in_progress",
+      "total_chunks": 2,
+      "total_characters": 14156,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://ijcai.org/proceedings/1985/0035.pdf",
+      "depth": 6,
+      "pin": null,
+      "facts": [
+        3,
+        1785682,
+        "586faed9d37c861989cd8c39ee8849de86316f6172a0868d12e258ba70fae0db"
+      ]
+    },
+    {
+      "work_id": "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "source_sha256": "e2249ac22aeb6166420f9b1e071892b41c05635c3d092d382de35352ce741efa",
+      "state": "in_progress",
+      "total_chunks": 5,
+      "total_characters": 43730,
+      "reviewed_chunks": 0,
+      "note": null,
+      "resource": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258",
+      "depth": 7,
+      "pin": null,
+      "facts": [
+        24,
+        1041321,
+        "e2249ac22aeb6166420f9b1e071892b41c05635c3d092d382de35352ce741efa"
+      ]
+    }
+  ],
+  "rochester_landing_sha256": "374134616dd2e7d136d0b59a5520e671d22bac217d29decdb31de94329292da6",
+  "citing_sources": {
+    "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=8645&itemId=5601": "06206fb68e11c13a88abbb85c5ced1037e64ae65509ea52eb1707d38b05e2fb1",
+    "https://ijcai.org/proceedings/1985/0035.pdf": "586faed9d37c861989cd8c39ee8849de86316f6172a0868d12e258ba70fae0db"
+  },
+  "published_pages": "191–193",
+  "metadata_range": "The modern IJCAI catalogue gives 191–192. The exact physical final page prints 193."
+}

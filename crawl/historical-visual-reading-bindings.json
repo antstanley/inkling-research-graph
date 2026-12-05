@@ -1,0 +1,123 @@
+{
+  "visual_completions": [
+    {
+      "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1076376/",
+      "work_id": "W2005606571",
+      "sha256": "9b0b6c391880debcfcb47637db7c98eb9a9b1cef954eab970f14a52ba10ea169",
+      "visual_pages": 6,
+      "note": "notes/expanded/W2005606571.md",
+      "commit": "62ec882",
+      "sha256_scope": "Ordered manifest of six original PMC page images"
+    },
+    {
+      "resource": "https://www.cs.columbia.edu/~waltz/Papers/Understanding%20Line%20Drawing%20of%20Scenes%20with%20Shadows%20PH%20Winston%201975.pdf",
+      "work_id": "source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8",
+      "sha256": "f5d9fc37e4b356544c87a5657a2b09ed64757bf8d361fb76db828c383921b81a",
+      "visual_pages": 73,
+      "note": "notes/expanded/source-227b563aa8e2f0bed817fee67c04257a495eab9ff5507108fe2e3f31885ea2a8.md",
+      "commit": "25c335e",
+      "sha256_scope": "Complete original PDF container"
+    },
+    {
+      "resource": "https://courses.grainger.illinois.edu/cs440/fa2024/lectures/csp-figs/waltz-thesis-1972.pdf",
+      "work_id": "source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c",
+      "sha256": "a1f02ace7c62d8d93dc0f62ade4d68f2e6764af5f1a86482b8e664f662a7bfc2",
+      "visual_pages": 351,
+      "note": "notes/expanded/source-4dd721cedcd56f57aa63a4dbd28a5ad626ec12ac31ad86c1235b13bc3513ae3c.md",
+      "commit": "d568258",
+      "sha256_scope": "Complete original PDF container"
+    },
+    {
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92849",
+      "work_id": "source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7",
+      "sha256": "93a7f00fbb488888fba466c68b2d29f400fd1250ccfc9ea3df8300726a9e8078",
+      "visual_pages": 5,
+      "note": "notes/expanded/source-3e6d028ca5f444b47d183377d0590aaeb835170991160b1a1fa3209c31815bc7.md",
+      "commit": "042bdf7",
+      "sha256_scope": "Complete original PDF container"
+    },
+    {
+      "resource": "https://www.impan.pl/shop/publication/transaction/download/product/92963",
+      "work_id": "source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237",
+      "sha256": "c7f94acd2a524176c6d8d3fd838dced9268ecccb3799480f100a24a70866a89a",
+      "visual_pages": 5,
+      "note": "notes/expanded/source-7df603ff523790017132a07b6b971795c20e78c7a1fb30b2b5b9bb9bb3cea237.md",
+      "commit": "042bdf7",
+      "sha256_scope": "Complete original PDF container"
+    }
+  ],
+  "extracted_completions": [
+    {
+      "resource": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+      "work_id": "source-00272fd8ba055cbbd0ce7271dbec8040cd2756257951bc87d286abe205c12127",
+      "pin": null,
+      "source_sha256": "8b7484127488743e79ae9dec711694d0852eec0b6b092922c4fae2c43649b548",
+      "total_chunks": 7,
+      "commit": "62ec882",
+      "note": "notes/expanded/source-00272fd8ba055cbbd0ce7271dbec8040cd2756257951bc87d286abe205c12127.md"
+    },
+    {
+      "resource": "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf",
+      "work_id": "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "pin": null,
+      "source_sha256": "4765b51cd456fe9781d1e6570135706c276ac9130204406ad9512c4af37bb0e8",
+      "total_chunks": 7,
+      "commit": "62ec882",
+      "note": "notes/expanded/source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1.md"
+    },
+    {
+      "resource": "https://glizen.com/radfordneal/ftp/val6gp.pdf",
+      "work_id": "source-ddf14c86554d187bb71a1aeac64dcafb700e3cdec7b28d1a72d4b2c0604b4108",
+      "pin": null,
+      "source_sha256": "051c5554c48f78c9c0c571ed7ab2b9d8c0acf3a83f47fb8a7fdac3df1fa69dbe",
+      "total_chunks": 6,
+      "commit": "62ec882",
+      "note": "notes/expanded/source-ddf14c86554d187bb71a1aeac64dcafb700e3cdec7b28d1a72d4b2c0604b4108.md"
+    },
+    {
+      "resource": "https://arxiv.org/pdf/1802.10200v2",
+      "work_id": "source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e",
+      "pin": null,
+      "source_sha256": "bcdb165a85153d272759183934de2f614cdfdb57554b0be58714d64f4b87ec7f",
+      "total_chunks": 3,
+      "commit": "25c335e",
+      "note": "notes/expanded/source-583e75a1d6012e730bfb2c030a5b0a6e245de96ebea8d73f73946a94ed8da65e.md"
+    },
+    {
+      "resource": "https://web.stanford.edu/class/linguist289/robinson65.pdf",
+      "work_id": "W2100738443",
+      "pin": null,
+      "source_sha256": "757c6bcef2e07fdae1e604cea0556413b82ad46f3f26d62dbc20f30675b9886b",
+      "total_chunks": 6,
+      "commit": "042bdf7",
+      "note": "notes/expanded/W2100738443.md"
+    },
+    {
+      "resource": "https://arxiv.org/pdf/math/0003098v2",
+      "work_id": "source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585",
+      "pin": null,
+      "source_sha256": "29b49c15bb4532c505cb2dadedcefe38196568435ad39e5260eb1421a778cf06",
+      "total_chunks": 4,
+      "commit": "042bdf7",
+      "note": "notes/expanded/source-268410681002b95b554a59c975f95fdf599b745170ec486e48206e0cf95c4585.md"
+    },
+    {
+      "resource": "https://arxiv.org/pdf/math/0003098v1",
+      "work_id": "source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9",
+      "pin": null,
+      "source_sha256": "eb9988988780238a08b654298d955f92fc828241dd512737ea4eef5832eca0f0",
+      "total_chunks": 4,
+      "commit": "042bdf7",
+      "note": "notes/expanded/source-57ae6715e932d42bcd0ab59515d843063b3c2821bd60b57ef0a09332d6617dc9.md"
+    },
+    {
+      "resource": "https://urresearch.rochester.edu/fileDownloadForInstitutionalItem.action?itemFileId=17364&itemId=8258",
+      "work_id": "source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb",
+      "pin": null,
+      "source_sha256": "e2249ac22aeb6166420f9b1e071892b41c05635c3d092d382de35352ce741efa",
+      "total_chunks": 5,
+      "commit": "042bdf7",
+      "note": "notes/expanded/source-8aae1174fb200c04167e49b7561fbf41b9bb4eb90a746cac427264b8494c95fb.md"
+    }
+  ]
+}

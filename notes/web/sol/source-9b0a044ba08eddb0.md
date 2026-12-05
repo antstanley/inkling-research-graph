@@ -1,0 +1,12 @@
+---
+type: document
+title: "Endpoint settings - Runpod Documentation"
+resource: https://docs.runpod.io/serverless/endpoints/endpoint-configurations?_gl=1%2Awofsxg%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy
+description: Findings from the retrieved public document.
+source_sha256: 8dfa6fc4f7ec295984646a3e9dd054164392d010f4619129a92d245e942c1c30
+reading_scope: Full extracted publisher body
+reviewed_chunks: 1
+---
+
+- Runpod load-balancing endpoints send incoming traffic straight to workers, bypassing the built-in queue. [Primary source](https://docs.runpod.io/serverless/endpoints/endpoint-configurations?_gl=1%2Awofsxg%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy)
+- Runpod network volumes preserve stored data across worker restarts. [Primary source](https://docs.runpod.io/serverless/endpoints/endpoint-configurations?_gl=1%2Awofsxg%2A_ga%2AMTA2NzQ3NDUwMS4xNzc1MTE5OTA1%2A_ga_KMF5V28LQG%2AczE3NzY1MTUyMzYkbzM2JGcxJHQxNzc2NTE2MzUwJGo2MCRsMCRoMTg0MDU3MDM5MCRkaG10eGxBV0dLMWg4RURyZ1drLUItOUQ0WkpIV05VekVEUQ..%2A_gcl_au%2AMTY4OTUyOTEzNC4xNzc1MTE5OTA1LjExNTcwOTg4NTEuMTc3NjMxMzIyMi4xNzc2MzEzMjIy)

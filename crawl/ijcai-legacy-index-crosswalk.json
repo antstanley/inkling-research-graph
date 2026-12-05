@@ -1,0 +1,68 @@
+{
+  "suppression": [
+    [
+      "W2130848543",
+      "W2953149585",
+      "https://api.openalex.org/works?per_page=100&filter=openalex%3AW107696075%7CW1532854728%7CW1599364940%7CW1889081078%7CW1902237438%7CW1903683453%7CW193524605%7CW1970409510%7CW1972501001%7CW1977182282%7CW1977655452%7CW1991109044%7CW1995875735%7CW2003239136%7CW2008713194%7CW2010931158%7CW2012833704%7CW2017851434%7CW2023380813%7CW2025653905%7CW2037959956%7CW2038227658%7CW2040336387%7CW2042690899%7CW2048305092%7CW2068071220%7CW2073031580%7CW2076063813%7CW2080133951%7CW2085168338%7CW2088658556%7CW2098760944%7CW2099617207%7CW2100591395%7CW2101493843%7CW2102515914%7CW2109690032%7CW2109808436%7CW2111006384%7CW2114485587%7CW2115305054%7CW2115934858%7CW2117489143%7CW2118323718%7CW2124509324%7CW2125126592%7CW2128084896%7CW2130158090%7CW2130237711%7CW2130540277%7CW2130848543%7CW2131846894%7CW2142228262%7CW2143177362%7CW2144209400%7CW2147717514%7CW2150376021%7CW2150468603%7CW2150593711%7CW2150884987%7CW2164184339%7CW2168405694%7CW2173248099%7CW2173520492%7CW2242818861%7CW2250342921%7CW2250539671%7CW2259472270%7CW2260756217%7CW2277195237%7CW2284660317%7CW2291986326%7CW2295072214%7CW2316577214%7CW2316776689%7CW2325237720%7CW2341790067%7CW2411707397%7CW2427497464%7CW2480004914%7CW2516186024%7CW2520762063%7CW2531327146%7CW2560730294%7CW2561715562%7CW2577374182%7CW2578206533%7CW2587690726%7CW2593649546%7CW2604653570%7CW2605102758%7CW2607131610%7CW2619602755%7CW2737041661%7CW2739898539%7CW2740711318%7CW2752074276%7CW2753160622%7CW2767286248%7CW2776202271&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works%2Creferenced_works_count",
+      "secondary index attribution to a different publication edition",
+      "Ng’s exact P10-1142 original p13 prints the 1995 IJCAI proceedings and pp1050–1055. The May 1995 arXiv preprint says the proceedings are forthcoming. Other routes to the preprint stay active."
+    ]
+  ],
+  "depth_changes": [
+    [
+      "W1996844454",
+      5,
+      6
+    ],
+    [
+      "W2025641686",
+      5,
+      6
+    ],
+    [
+      "W2613386912",
+      4,
+      5
+    ],
+    [
+      "W2953149585",
+      3,
+      4
+    ]
+  ],
+  "independent_native_parents": 20,
+  "aliases": [
+    [
+      "W1576504150",
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "http://web.archive.org/web/20240124042228/https://www.ijcai.org/node/24",
+      "The older IJCAI catalogue spells the title Conference Resolution and links its original PDF. The old PDF path redirects to the byte-identical modern proceedings copy.",
+      3,
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d"
+    ],
+    [
+      "W1576504150",
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://www.ijcai.org/Proceedings/95-2/Papers/005.pdf",
+      "Two public HTTP redirects recovered the same verified six-page IJCAI PDF SHA-256. The original printed title is Coreference Resolution.",
+      3,
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d"
+    ],
+    [
+      "source-7ad846b8fea15859ad03fd5d4bc9d9a991396a494afb280002b13abebfd7092d",
+      "https://doi.org/10.48550/arXiv.cmp-lg/9505043",
+      "https://arxiv.org/abs/cmp-lg/9505043v1",
+      "Separately registered earlier arXiv edition. The sole submission carries the same byline and says the later proceedings publication is forthcoming.",
+      3,
+      "W2953149585"
+    ],
+    [
+      "W2953149585",
+      "source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c",
+      "https://arxiv.org/abs/cmp-lg/9505043v1",
+      "Exact sole version of arXiv cmp-lg/9505043, scoped separately from the actual proceedings citation.",
+      4,
+      "source-62959fc0ccef9b198fe4485be00e36294555ca9f56716a520b7e038b82c13b7c"
+    ]
+  ]
+}

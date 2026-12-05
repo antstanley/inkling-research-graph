@@ -1,0 +1,284 @@
+{
+  "birkhoff_pdf": "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf",
+  "birkhoff_sha256": "4e71fb2020537ff2c1f9fcdfe138d93bcee646af569c5adcb2865acc22fc649a",
+  "exact_rows": [
+    [
+      "W2889468083",
+      "https://doi.org/10.3765/salt.v26i0.3819",
+      "https://aclanthology.org/D18-1007.pdf#page=13",
+      "Poliak et al. name White and Rawlins, 2016, SALT 26, pages 641–663. The exact LSA proceedings PDF is staged.",
+      3,
+      "W2552258885"
+    ],
+    [
+      "W2552258885",
+      "https://doi.org/10.1090/s0002-9947-1936-1501865-8",
+      "https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/download/26.641/3662/5290#page=22",
+      "White and Rawlins print Stone 1936, AMS Transactions 40(1), pages 37–111. Their title uses singular representation; the original and Crossref use plural representations.",
+      4,
+      "W2017096836"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://math-dev.fas.harvard.edu/dissertations/index.html",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "MacNeille [1] is the unpublished Harvard 1935 dissertation. Harvard’s department list records Extensions of partially ordered sets. The thesis remains unread.",
+      5,
+      "source-babb2047f02847e04604ae1715cc0578096e7a67f30a2585b385439066a499bc"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1090/s0002-9947-1937-1501929-x",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "MacNeille [2] identifies the separate 1937 AMS Transactions 42 article, pp416–460.",
+      5,
+      "W2086636341"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1073/pnas.20.3.197",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "Stone [1] prints relation to topology; the original PNAS title says application to topology. Author, year and pp197–202 agree.",
+      5,
+      "W2005606571"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1073/pnas.21.2.103",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "Stone [2] identifies the separate 1935 PNAS article, volume 21 pp103–105. The original title adds the theory of.",
+      5,
+      "W1968818838"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1090/s0002-9947-1936-1501865-8",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "Stone [3] independently confirms the original 1936 AMS Transactions article, volume 40, pp37–111.",
+      5,
+      "W2017096836"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1090/s0002-9947-1937-1501905-7",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "Stone [4] gives the original 1937 AMS Transactions article, volume 41, pp375–481.",
+      5,
+      "W2080638865"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.21136/cpmf.1938.124080",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=291",
+      "Stone [5] begins on this page and continues on physical page 292. Birkhoff prints 1937; DML records volume 67 issue 1 as 1938.",
+      5,
+      "W2287405122"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.21136/cpmf.1938.124080",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=292",
+      "End of Stone [5] prints volume 67, pp1–25. The Czech Academy archive cover records the actual publication year 1938.",
+      5,
+      "W2287405122"
+    ],
+    [
+      "source-e8c6311b85cfc992e7cee0350f04a4eb5992cbd7be074ab5f3dd4e537a55fd5e",
+      "https://doi.org/10.1073/pnas.27.1.83",
+      "https://math.chapman.edu/~jipsen/summerschool/Birkhoff%201948%20Lattice%20Theory%20Revised%20Edition.pdf#page=292",
+      "Stone [6] identifies A General Theory of Spectra II, PNAS 27, pp83–87. The original is January 1941 issue 1.",
+      5,
+      "W4254272391"
+    ],
+    [
+      "W2287405122",
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://dml.cz/handle/10338.dmlcz/124080",
+      "Original DML journal scan. Physical pp2–26 are the article. Physical p1 is the archival cover sheet.",
+      6,
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1073/pnas.20.3.197",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Stone’s original journal footnote [1] independently identifies the 1934 PNAS item by volume and pages.",
+      6,
+      "W2005606571"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1073/pnas.21.2.103",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "The same original footnote [1] independently gives the separate 1935 PNAS volume 21, pp103–105.",
+      6,
+      "W1968818838"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1090/s0002-9947-1936-1501865-8",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Stone footnote [1] independently identifies the 1936 AMS article by volume 40 and pages 37–111.",
+      6,
+      "W2017096836"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1090/s0002-9947-1937-1501905-7",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Stone footnote [1] names an unpublished submission under the title of the separately registered 1937 AMS article.",
+      6,
+      "W2080638865"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://doi.org/10.1073/pnas.22.1.45",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Stone footnotes [2] and [3] identify the separate 1936 PNAS summary. Footnote [3] also mentions the Harvard 1935 thesis.",
+      6,
+      "W2077473981"
+    ],
+    [
+      "source-9540142a0efb6d82da13b9f530ea6874c9ed01de02821b6a36212116a80d45a1",
+      "https://math-dev.fas.harvard.edu/dissertations/index.html",
+      "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf#page=2",
+      "Independent footnote [3] prints The Theory of Partially Ordered Sets, Harvard, 1935. Harvard’s list uses Extensions of partially ordered sets.",
+      6,
+      "source-babb2047f02847e04604ae1715cc0578096e7a67f30a2585b385439066a499bc"
+    ]
+  ],
+  "official_records": {
+    "mac37": {
+      "work": "W2086636341",
+      "doi": "10.1090/s0002-9947-1937-1501929-x",
+      "year": 1937,
+      "depth": 6,
+      "pages": "416–460",
+      "title": "Partially Ordered Sets",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations",
+      "deposit_url": "https://api.crossref.org/works/10.1090/s0002-9947-1937-1501929-x",
+      "deposit_sha256": "855de9a827d5b68a274e91d8129c26e2c24bbdea5deb1c38963c2085bccfe1d8",
+      "publisher_title": "Partially ordered sets"
+    },
+    "stone34": {
+      "work": "W2005606571",
+      "doi": "10.1073/pnas.20.3.197",
+      "year": 1934,
+      "depth": 6,
+      "pages": "197–202",
+      "title": "Boolean Algebras and Their Application to Topology",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations"
+    },
+    "stone35": {
+      "work": "W1968818838",
+      "doi": "10.1073/pnas.21.2.103",
+      "year": 1935,
+      "depth": 6,
+      "pages": "103–105",
+      "title": "Subsumption of the Theory of Boolean Algebras under the Theory of Rings",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations"
+    },
+    "stone36": {
+      "work": "W2017096836",
+      "doi": "10.1090/s0002-9947-1936-1501865-8",
+      "year": 1936,
+      "depth": 5,
+      "pages": "37–111",
+      "title": "The Theory of Representation for Boolean Algebras",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations",
+      "deposit_url": "https://api.crossref.org/works/10.1090/s0002-9947-1936-1501865-8",
+      "deposit_sha256": "7f73cc5a1094dac8ed97d2a10310c368bd54584b698d0b197d55699554f168d4",
+      "publisher_title": "The theory of representations for Boolean algebras"
+    },
+    "stone37": {
+      "work": "W2080638865",
+      "doi": "10.1090/s0002-9947-1937-1501905-7",
+      "year": 1937,
+      "depth": 6,
+      "pages": "375–481",
+      "title": "Applications of the Theory of Boolean Rings to General Topology",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations",
+      "deposit_url": "https://api.crossref.org/works/10.1090/s0002-9947-1937-1501905-7",
+      "deposit_sha256": "a51d8bd1061a9f3b31b077af5a829502f342824313c96fc2628d40ae88e7d7c8",
+      "publisher_title": "Applications of the theory of Boolean rings to general topology"
+    },
+    "stone38": {
+      "work": "W2287405122",
+      "doi": "10.21136/cpmf.1938.124080",
+      "year": 1938,
+      "depth": 6,
+      "pages": "1–25",
+      "title": "Topological representations of distributive lattices and Brouwerian logics",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations"
+    },
+    "stone41": {
+      "work": "W4254272391",
+      "doi": "10.1073/pnas.27.1.83",
+      "year": 1941,
+      "depth": 6,
+      "pages": "83–87",
+      "title": "A General Theory of Spectra",
+      "evidence": "https://api.openalex.org/works/https://doi.org/10.1073/pnas.27.1.83?select=id,doi,title,publication_year,referenced_works_count,referenced_works,primary_location,best_oa_location",
+      "deposit_url": "https://api.crossref.org/works/10.1073/pnas.27.1.83",
+      "deposit_sha256": "0f21fe80dc5eb468b4022d68eab74cdbe7f420306255db792c8473d1b2c5a4f2",
+      "publisher_title": "A General Theory of Spectra"
+    },
+    "mac36": {
+      "work": "W2077473981",
+      "doi": "10.1073/pnas.22.1.45",
+      "year": 1936,
+      "depth": 7,
+      "pages": "45–50",
+      "title": "Extensions of Partially Ordered Sets",
+      "evidence": "https://api.openalex.org/works?per_page=20&filter=doi%3A10.1090%2FS0002-9947-1937-1501929-X%7C10.1090%2FS0002-9947-1937-1501905-7%7C10.1090%2FS0002-9947-1936-1501865-8%7C10.21136%2FCPMF.1938.124080%7C10.1073%2Fpnas.20.3.197%7C10.1073%2Fpnas.21.2.103%7C10.1073%2Fpnas.27.2.83%7C10.1073%2Fpnas.22.1.45&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Creferenced_works_count%2Creferenced_works%2Cprimary_location%2Cbest_oa_location%2Clocations"
+    }
+  },
+  "native_response_sha256": "3da0ec3ed96e337cdec3b563fafae2add84f70aa4429517d5bc3e96b101fcef6",
+  "spectra_native_response_sha256": "5410610c1a893b179748016310f54983c32384ce3e18825bda8de96f6249368e",
+  "harvard_thesis_catalogue": "https://math-dev.fas.harvard.edu/dissertations/index.html",
+  "dml_primary": "https://dml.cz/bitstream/handle/10338.dmlcz/124080/CasPestMatFys_067-1938-1_1.pdf",
+  "dml_primary_sha256": "4765b51cd456fe9781d1e6570135706c276ac9130204406ad9512c4af37bb0e8",
+  "stone_1934_pmc_pages": [
+    {
+      "print_page": 197,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/0a1f4d9ce931/pnas01743-0055.png",
+      "sha256": "82719e8d91518fa335c2fd23e13add2d8d61964ff2b06a3e6e4751fb329ae4f1",
+      "bytes": 89822
+    },
+    {
+      "print_page": 198,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/4a460b7af5ed/pnas01743-0056.png",
+      "sha256": "60c82824a4cfd2ffead70f212a7b583c17aaf5bf418ed7536b24fda2217cc6f6",
+      "bytes": 105696
+    },
+    {
+      "print_page": 199,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/b5b717b9569f/pnas01743-0057.png",
+      "sha256": "e15220a4df1d968b6349205d795cc2e7683f2aaeb8c98c817d2fc9e33ac835a8",
+      "bytes": 112693
+    },
+    {
+      "print_page": 200,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/9a91cc8a3a2e/pnas01743-0058.png",
+      "sha256": "ba2e436d99308be5cee1ee3d79f2412933ad42e3f169b89374b14fb3eb3adade",
+      "bytes": 107143
+    },
+    {
+      "print_page": 201,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/620db682e0a0/pnas01743-0059.png",
+      "sha256": "497cd5a03b83e81d1cc557ca4c555550940735f10e92cf2d23778c4a2694e6d2",
+      "bytes": 98291
+    },
+    {
+      "print_page": 202,
+      "resource": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/581e/1076376/7097add18372/pnas01743-0060.png",
+      "sha256": "7f5846c1a032eee7561f3ffea0f7b1c416ae68b87bfe9ba88cb09851fe698a08",
+      "bytes": 77101
+    }
+  ],
+  "stone_1934_pdf_access": "HTTP 200 HTML interstitial; six original page images captured independently.",
+  "unresolved_access": {
+    "ams_pdfs": "Three direct archive PDF requests returned HTTP 403; JSTOR public PDF endpoints returned HTTP 200 HTML.",
+    "pnas_1935": "The publisher PDF returned HTTP 403. The PMC PDF returned HTTP 200 HTML."
+  }
+}

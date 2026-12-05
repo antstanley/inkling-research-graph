@@ -1,0 +1,2 @@
+doi_lookup	old_binding	verified_binding	authority	authority_sha256	scope
+doi:10.48550/arXiv.2309.12499	W4400582844	source-336ca2c55069250163390f2b896d50305d34e773138115151e2254794ff84563	https://api.datacite.org/dois/10.48550/arXiv.2309.12499	512603e4cb45b2428e8c8a7c51ba11f8a3adbc698da2e54b8fb5ee3e314d0272	DataCite registers the 2023 preprint. The separately registered June 2024 ACM FSE publication remains a distinct work.

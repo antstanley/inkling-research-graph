@@ -1,0 +1,6 @@
+work_id	locator	sha256	scope
+W4401864068	https://dl.acm.org/doi/pdf/10.1145/3637528.3671847	00af38c211b270f843a5f2a830b45980753309cdf3807a8a55d55b8c184eb3b0	ACM primary PDF returned HTTP 403. Digest is the matching Crossref registration.
+W4388502413	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10298501	15f6cf111d516785265848a1d6e92c2dd272be3a0e203f06fb873346b25d34f9	IEEE primary PDF returned HTTP 418. Digest is the matching Crossref registration.
+W4292402161	https://www.jstor.org/stable/1422689		Official JSTOR item belongs to the 1987 special centennial issue. Verified access gap retained, with no extracted review for the reprint.
+source-96262a9e7591d56308d521f32ec6a11b039391125987a16eae8cf257a92fbbdc	https://aclanthology.org/C69-6902.pdf	13ab608e1eb88cd222bea5a6b78ec387fac6c4afbcb71fa672f7a8b6a27f1f25	One-page COLING No. 69 conference abstract, distinct from the complete No. 70 paper.
+W4409657405	https://dl.acm.org/doi/pdf/10.1145/3696410.3714608	b31cf51a5b77fb6a2e355dc04e44b31ffda3f1ab096cd23ca6593f6e7851804b	ACM PDF returned HTTP 403. Digest is the exact publisher-imprinted PDF in the author archive.

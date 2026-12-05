@@ -1,0 +1,6 @@
+work_id	request_url	outcome	sha256	scope
+W2017257315	https://link.springer.com/content/pdf/10.1007/BF00332918.pdf	HTTP 200 HTML	0f8bf7f649defb49177402aa3f3f7dfcafa462ee63e3c7cd26ca85131be799e7	Publisher metadata and abstract available. Original journal PDF remains unread.
+source-2604b635ba9c0806cc9f5092356352e9959c47c82fd338ca9967b44d57d32e0a	https://publications.idiap.ch/attachments/reports/2000/rr00-16.pdf	HTTP 200 PDF	0e265cbcf53f54ceced1af7f7668e4a5ef193f81a210ba780a46decadf10b51a	2000 author reprint with minor extensions. Visual p1 and p3 scope verified.
+source-27fe8666a73ba356920bb0937ee51b6e51145add7118bb75d32bb5be322c72be	https://wpmedia.wolfram.com/sites/13/2018/02/05-6-4.pdf	HTTP 200 identical PDF	6a2ad87d8abff640074bf654b2e19adb518f6a55b77dcf80bdf220c4ec2a46fb	Printed pages 612–613 absent from both official copies.
+W2119647652	https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=720250	HTTP 418		IEEE original PDF unavailable.
+W2119647652	https://www2.iap.fr/users/cardoso/papers/ProcIEEE.pdf	16-second connection timeout		Author draft remains pending. Publisher metadata records 86(10).

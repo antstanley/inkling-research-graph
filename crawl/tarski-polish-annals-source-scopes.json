@@ -1,0 +1,53 @@
+{
+  "citing_source": "https://www.impan.pl/shop/publication/transaction/download/product/92774#page=1",
+  "citing_source_sha256": "a97db68a1e7e37559b76897c4d1096ab6ccf2b751c67038ff220f1c09a9f5d84",
+  "original_volume": {
+    "url": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf",
+    "sha256": "282394d12a2eb0f122c1711f96062db7252300197cde65aa02eec95f4a1b2f48",
+    "physical_pages": 150,
+    "bytes": 10353375
+  },
+  "original_day_for_second_record": "1927-12-09",
+  "scoped_communications": [
+    {
+      "work_id": "source-52d23729184830fc4847ddbe234cd2335d7926ddd6a4ca3522645633c46085f8",
+      "title": "Sur quelques propriétés caractéristiques des images d’ensembles",
+      "resource": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf#pages=133-134",
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf",
+      "first_physical_page": 133,
+      "last_physical_page": 134,
+      "print_first": 127,
+      "print_last": 128,
+      "depth": 9,
+      "review_scope": "Heading A. Tarski on physical p133, after the previous Souslin text, through the last Tarski line on p134 before the separate Splawa-Neymann heading.",
+      "sha256": "282394d12a2eb0f122c1711f96062db7252300197cde65aa02eec95f4a1b2f48",
+      "authors": [
+        "Alfred Tarski"
+      ],
+      "journal": "Annales de la Société polonaise de mathématique",
+      "volume": "6",
+      "volume_year": 1927,
+      "print_year": 1928
+    },
+    {
+      "work_id": "source-a3ea8abde8dfbbc70aa1c2a1fb57c50c37d5f7258b60edd298fff59691a0bca6",
+      "title": "Quelques théorèmes généraux sur les images d’ensembles",
+      "resource": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf#pages=138-139",
+      "pdf_url": "https://jbc.bj.uj.edu.pl/Content/939167/NDIGCZAS094234_1927_001.pdf",
+      "first_physical_page": 138,
+      "last_physical_page": 139,
+      "print_first": 132,
+      "print_last": 133,
+      "depth": 9,
+      "review_scope": "Heading A. Tarski on physical p138, after the previous Sierpiński text, through the last Tarski line on p139 before the separate Knaster heading.",
+      "sha256": "282394d12a2eb0f122c1711f96062db7252300197cde65aa02eec95f4a1b2f48",
+      "authors": [
+        "Alfred Tarski"
+      ],
+      "journal": "Annales de la Société polonaise de mathématique",
+      "volume": "6",
+      "volume_year": 1927,
+      "print_year": 1928
+    }
+  ]
+}

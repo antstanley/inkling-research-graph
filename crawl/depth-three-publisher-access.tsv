@@ -1,0 +1,4 @@
+work_id	resource	sha256	scope
+W1560153690	https://projecteuclid.org/journals/annals-of-statistics/volume-28/issue-5/Adaptive-estimation-of-a-quadratic-functional-by-model-selection/10.1214/aos/1015957395.pdf	8c33c32de347aaf77f70d27368ff8b07187effe5492b6e6c85407d73bf25973b	Response was HTML instead of the Annals of Statistics PDF. Exact journal full review remains pending.
+W1560153690	https://projecteuclid.org/download/pdf_1/euclid.aos/1015957395	0083d708c2a47d237cbd8652716f8891166152d831bd59fbf02686bf1ae4330c	Documented legacy download also returned HTML.
+source-925df3b1804c1e443335b56fc89400be3a2d4ee08165ab0c0471da64d659f792	https://www.imo.universite-paris-saclay.fr/~biblio/pub/1998/fic/ppo_1998_81.ps	fa8007a194cfa26325c201a4d52560f51ade6ccf223734e09082ba3f4332e72c	Original Orsay prepublication No. 81, dated 15 December 1998 by the university. Original PostScript header has 38 pages.
