@@ -1,6 +1,0 @@
-packages:
-  - apps/web
-  - infra
-
-allowBuilds:
-  esbuild: true
